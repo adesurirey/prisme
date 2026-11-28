@@ -6,6 +6,28 @@
   "storyDay": "2026-11-28",
   "articles": [
     {
+      "id": "c983d91108f6",
+      "outletId": "cnews",
+      "headline": "Israël : Benjamin Netanyahou propose à son rival Gadi Eisenkot de devenir Premier ministre dans le cadre d'une présidence alternée",
+      "url": "https://www.cnews.fr/monde/2026-11-28/israel-benjamin-netanyahou-propose-son-rival-gadi-eisenkot-de-devenir-premier",
+      "publishedAt": "2026-11-28T21:31:42.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/whatsapp_image_2026-11-28_at_21.30.43_6b0b3a61558c3.jpeg?h=4b930fc0&itok=L6e5K-2P",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "2a9691ae6bb1",
+      "outletId": "rfi",
+      "headline": "Israël: Eisenkot invite Netanyahu à entamer de nouvelles négociations, une rencontre attendue dimanche",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche",
+      "publishedAt": "2026-11-28T20:51:36.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/54bf4b92-d707-11f1-a1f1-d18c5759e759/w:1024/p:16x9/combo-gadi-eisenkot-benyamin-netanyahu-oct26.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "32a2f355b238",
       "outletId": "ouest-france",
       "headline": "Benjamin Netanyahou, le Premier ministre d’Israël, propose à Gadi Eisenkot de gouverner le premier dans un cabinet à direction alternée",
@@ -87,20 +109,10 @@
     }
   ],
   "topicId": "a33bb0fdd2f6",
-  "titledArticleCount": 6,
+  "titledArticleCount": 9,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795813200000,
-      "end": 1795816800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795816800000,
       "end": 1795820400000,
@@ -326,33 +338,45 @@
       "end": 1795899600000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1795899600000,
+      "end": 1795903200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
       },
       "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Benyamin Nétanyahou propose à Gadi Eisenkot d'occuper en premier le poste de Premier ministre dans le cadre d'un exécutif rotatif.",
-      "Gadi Eisenkot, chargé de former un gouvernement après l'absence de majorité claire lors des législatives de fin octobre, n'a pas répondu à cette offre.",
-      "L'intéressé avait récemment exprimé son refus de partager le pouvoir avec son rival sortant."
+      "Benyamin Nétanyahou a proposé à Gadi Eisenkot d'exercer en premier les fonctions de Premier ministre au sein d'un exécutif fondé sur l'alternance.",
+      "Cette offre intervient après l'absence de majorité claire issue des scrutins législatifs de la fin du mois d'octobre en Israël.",
+      "Gadi Eisenkot, qui s'était initialement opposé à toute coalition avec son adversaire, n'a pas immédiatement répondu à cette proposition selon franceinfo."
     ],
     "centre": [
-      "Le chef du gouvernement sortant Benyamin Netanyahu propose une alternance à son rival Gadi Eisenkot, en revendiquant toutefois la primauté du poste.",
-      "Gadi Eisenkot, qui doit présenter sa formation gouvernementale avant le 6 décembre, n'a pas encore réagi à cette proposition d'union nationale."
+      "Le Premier ministre sortant Benyamin Netanyahu a offert à Gadi Eisenkot d'occuper la tête du gouvernement en premier dans le cadre d'un système rotatif.",
+      "Gadi Eisenkot a convié son opposant à des pourparlers immédiats et une entrevue entre les deux hommes est planifiée pour le dimanche matin.",
+      "Le chef centriste a pour mandat de constituer une équipe ministérielle avant la date limite fixée au 6 décembre."
     ],
     "droite": [
-      "Benyamin Netanyahou annonce accepter de céder la tête du gouvernement à Gadi Eisenkot, mandaté pour former une coalition.",
-      "Cette offre intervient alors que les élections législatives du 27 octobre n'ont pas permis à Benyamin Netanyahou et au Likoud d'obtenir une majorité."
+      "Benjamin Netanyahou a formulé une offre d'union nationale proposant à Gadi Eisenkot d'inaugurer une présidence alternée à la tête de l'État.",
+      "Le dirigeant sortant a publié sur la plateforme X un message affirmant placer ses responsabilités de chef d'État au-dessus des divergences politiques.",
+      "TF1 Info précise que cette initiative survient alors que les élections du 27 octobre n'ont dégagé aucune majorité absolue pour le Likoud."
     ]
   },
   "differences": [
-    "Le camp de gauche met l'accent sur l'absence de réaction immédiate de Gadi Eisenkot et sur son refus antérieur de tout partage du pouvoir.",
-    "Le camp du centre insiste sur le calendrier institutionnel serré du 6 décembre fixé pour la formation du cabinet et sur la formule d'union nationale proposée.",
-    "Le camp de droite souligne la volonté de compromis de Benyamin Netanyahou face à l'impasse issue des élections législatives d'octobre."
+    "La gauche met en lumière les réticences initiales de Gadi Eisenkot face au partage du pouvoir et l'absence de réaction immédiate de sa part.",
+    "Le centre focalise son traitement sur l'annonce concrète de pourparlers imminents et la perspective d'une rencontre entre les deux dirigeants.",
+    "La droite insiste sur la démarche de compromis affichée par Benjamin Netanyahou à travers une publication sur le réseau social X."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-11-28T20:01:38.099Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-11-28T23:01:32.855Z"
 }

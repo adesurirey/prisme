@@ -6,6 +6,17 @@
   "storyDay": "2026-11-28",
   "articles": [
     {
+      "id": "b4f472a5b0dd",
+      "outletId": "france-24",
+      "headline": "Gaza : deux gardiens de clinique pour MSF tués dans une frappe israélienne",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-gaza-deux-gardiens-de-clinique-pour-msf-tu%C3%A9s-dans-une-frappe-isra%C3%A9lienne",
+      "publishedAt": "2026-11-28T17:34:45.000Z",
+      "imageUrl": "https://s.france24.com/media/display/9f43cefc-eb4f-11f1-82ad-f9cf020caef6/w:1024/p:16x9/FR-20261128-160515-160648-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "fbba32d9d536",
       "outletId": "bfmtv",
       "headline": "Deux employés de Médecins sans frontières ont été tués dans une frappe israélienne à Gaza",
@@ -196,30 +207,10 @@
     }
   ],
   "topicId": "30bc834c173b",
-  "titledArticleCount": 14,
+  "titledArticleCount": 18,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795795200000,
-      "end": 1795798800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795798800000,
-      "end": 1795802400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795802400000,
       "end": 1795806000000,
@@ -439,32 +430,50 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1795881600000,
+      "end": 1795885200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1795885200000,
+      "end": 1795888800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Une frappe aérienne de l'armée israélienne a directement touché l'entrée d'une clinique de Médecins sans frontières à Gaza, tuant deux gardiens employés par l'ONG.",
-      "L'organisation humanitaire s'est dite bouleversée, indignée et révoltée par le meurtre de ses collaborateurs.",
-      "L'armée israélienne a qualifié sans preuves les deux victimes de terroristes du Hamas.",
-      "L'Humanité rappelle que 17 employés de MSF ont été tués par Israël en un peu plus de trois ans et que l'agrément de l'ONG a été retiré dans la bande de Gaza."
+      "L'organisation Médecins sans frontières déplore le décès de deux gardiens de clinique, tués par une frappe israélienne dans la ville de Gaza.",
+      "L'armée israélienne présente les deux victimes comme des membres du Hamas, sans apporter de preuves selon l'ONG.",
+      "Le bilan s'élève désormais à 17 collaborateurs de MSF tués par l'armée israélienne depuis le début du conflit dans l'enclave palestinienne."
     ],
     "centre": [
-      "Une frappe israélienne a tué deux employés de Médecins sans frontières, des gardiens d'une clinique, à Gaza.",
-      "L'organisation humanitaire a vivement condamné ce meurtre et s'est déclarée bouleversée par la mort de ses collègues.",
-      "L'armée israélienne a confirmé l'opération tout en affirmant que les deux hommes étaient des terroristes membres du Hamas."
+      "Deux employés de Médecins sans frontières ont perdu la vie dans une frappe menée par l'armée israélienne contre un local identifié à Gaza.",
+      "L'organisation humanitaire exprime son indignation et sa révolte face à la mort de ses deux gardiens de clinique.",
+      "L'armée israélienne confirme l'opération en affirmant que les deux hommes étaient des terroristes affiliés au Hamas."
     ],
     "droite": [
-      "L'armée israélienne a revendiqué la mort de deux terroristes travaillant pour Médecins sans frontières lors d'une frappe à Gaza.",
-      "L'organisation humanitaire a exprimé son indignation face à ces décès.",
-      "Le Figaro précise que ce bombardement porte à 17 le nombre de collaborateurs de MSF tués depuis le début du conflit dans la bande de Gaza."
+      "L'armée israélienne annonce avoir abattu deux terroristes qui travaillaient comme gardiens pour l'organisation Médecins sans frontières à Gaza.",
+      "L'ONG humanitaire exprime sa vive indignation suite à la frappe et comptabilise 17 collaborateurs tués dans l'enclave palestinienne."
     ]
   },
   "differences": [
-    "La gauche insiste sur le caractère meurtrier des actions israéliennes contre les travailleurs humanitaires en rappelant le nombre total de collaborateurs de MSF tués depuis trois ans et en qualifiant les accusations de Tsahal d'infondées.",
-    "Le centre adopte une approche factuelle en exposant de manière neutre les déclarations contradictoires de l'ONG humanitaire et de l'armée israélienne.",
-    "La droite met en avant en premier lieu la qualification de terroristes revendiquée par l'armée israélienne avant d'évoquer l'indignation de l'organisation humanitaire."
+    "La gauche insiste sur l'absence de preuves avancées par Israël pour qualifier les victimes de terroristes et rappelle le nombre total de collaborateurs de l'ONG tués.",
+    "Le centre adopte une couverture factuelle neutre en rapportant à parts égales la version de l'ONG humanitaire et celle de l'armée israélienne.",
+    "La droite met en avant les accusations de terrorisme formulées par l'armée israélienne dès les titres de ses articles."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 14,
-  "summarizedAt": "2026-11-28T12:01:34.828Z"
+  "summarizedArticleCount": 18,
+  "summarizedAt": "2026-11-28T23:01:32.855Z"
 }
