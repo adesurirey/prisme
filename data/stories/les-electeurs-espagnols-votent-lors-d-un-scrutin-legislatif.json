@@ -6,6 +6,41 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "8187309f0d6f",
+      "outletId": "le-figaro",
+      "headline": "Législatives en Espagne : le Parti populaire légèrement en tête, devant la gauche de Pedro Sanchez",
+      "url": "https://www.lefigaro.fr/international/legislatives-en-espagne-le-parti-populaire-legerement-en-tete-devant-la-gauche-de-pedro-sanchez-20261129",
+      "publishedAt": "2026-11-29T20:56:58.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/11/29/fe7f8ef780df3ab966112be00425936c247bbc42fce2eb6683d80c280aa789fc.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "f04713191a27",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, élections en Espagne : la droite en tête, en passe d’obtenir la majorité absolue avec l’extrême droite, selon des premiers résultats partiels",
+      "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
+      "publishedAt": "2026-11-29T20:56:43.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/29/470/0/5635/2817/644/322/60/0/9f055b2_ftp-1-pywoqvfz1cic-2026-11-29t134315z-539554458-rc2pxoao8tgz-rtrmadp-3-spain-election.JPG",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "27d1a25a0dad",
+      "outletId": "bfmtv",
+      "headline": "Législatives anticipées en Espagne: la droite et l'extrême droite en passe d'obtenir la majorité absolue",
+      "url": "https://www.bfmtv.com/international/europe/espagne/legislatives-anticipees-en-espagne-la-droite-et-l-extreme-droite-en-passe-d-obtenir-la-majorite-absolue_AD-202611290409.html",
+      "publishedAt": "2026-11-29T20:56:24.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5hWwRpMDh-GU4S1sd5khso2O75E=/0x106:2048x1258/800x0/images/Alberto-Nunez-Feijoe-2392782.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "0cd4b8b50d78",
       "outletId": "ouest-france",
       "headline": "Des élections législatives serrées en Espagne : Alberto Nuñez Feijoo arriverait en tête devant Pedro Sánchez, selon de premières estimations",
@@ -67,27 +102,17 @@
       "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-une-participation-record-a-18-heures-a-67-71_6816331_3210.html",
       "publishedAt": "2026-11-29T17:19:21.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/29/470/0/5635/2817/644/322/60/0/9f055b2_ftp-1-pywoqvfz1cic-2026-11-29t134315z-539554458-rc2pxoao8tgz-rtrmadp-3-spain-election.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "world",
       "everFrontPage": true
     }
   ],
   "topicId": "1441655c2672",
-  "titledArticleCount": 6,
+  "titledArticleCount": 9,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795896000000,
-      "end": 1795899600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795899600000,
       "end": 1795903200000,
@@ -317,24 +342,40 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1795982400000,
+      "end": 1795986000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Le journal Libération souligne la participation historique de 68 % recensée à 18 heures lors de ce scrutin législatif anticipé.",
-      "Le Monde note un taux de participation en forte hausse, atteignant 67,71 % à la même heure, soit environ 15 points de plus qu'en 2023."
+      "Le scrutin législatif anticipé en Espagne enregistre une participation record de 68 % à 18 heures, en hausse de quinze points par rapport à 2023.",
+      "Les premiers résultats partiels placent le Parti populaire en tête, avec une majorité absolue potentielle en alliance avec Vox.",
+      "Le Parti socialiste de Pedro Sanchez devance l'extrême droite avec 118 sièges selon les estimations sur les premiers bulletins dépouillés."
     ],
     "centre": [
-      "Les premières estimations placent le conservateur Alberto Nuñez Feijoo en tête devant le Premier ministre sortant Pedro Sánchez.",
-      "Les bureaux de vote ont fermé à 20 heures, à l'exception des îles Canaries, au terme d'une journée marquée par une participation record.",
-      "Le scrutin se déroule dans un climat d'incertitude quant à une possible alliance de la droite avec l'extrême droite, alors que Pedro Sánchez joue son avenir après huit ans de pouvoir."
+      "Les bureaux de vote ferment à 20 heures après un scrutin législatif marqué par une mobilisation historique des électeurs espagnols.",
+      "Le Premier ministre sortant Pedro Sanchez joue son avenir politique face à une opposition conservatrice menée par Alberto Nuñez Feijoo.",
+      "Les premiers sondages placent la droite en tête, ouvrant la perspective d'une alliance gouvernementale avec le parti Vox."
+    ],
+    "droite": [
+      "Le Parti populaire arrive légèrement en tête du scrutin législatif très serré qui s'est tenu ce dimanche en Espagne.",
+      "La formation conservatrice d'Alberto Nuñez Feijoo et le parti d'extrême droite Vox sont en passe d'atteindre la majorité absolue au parlement."
     ]
   },
   "differences": [
-    "La gauche se focalise principalement sur la mesure précise des taux de participation record communiqués au fil de la journée électorale.",
-    "Le centre met en avant l'incertitude des résultats, le duel entre Pedro Sánchez et Alberto Nuñez Feijoo ainsi que les enjeux politiques d'une éventuelle alternance."
+    "La gauche met l'accent sur l'ampleur historique de la mobilisation électorale tout en détaillant le rapport de force des sièges entre socialistes et conservateurs.",
+    "Le centre structure son récit autour du suspense électoral et de la menace politique pesant sur l'avenir du chef du gouvernement sortant.",
+    "La droite focalise son traitement sur l'avance de son candidat et sur la configuration mathématique de la future majorité parlementaire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-11-29T20:01:25.576Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-11-29T21:01:36.592Z"
 }
