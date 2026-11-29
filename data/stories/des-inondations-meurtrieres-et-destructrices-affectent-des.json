@@ -6,6 +6,17 @@
   "storyDay": "2026-11-28",
   "articles": [
     {
+      "id": "fbc2bf51582a",
+      "outletId": "rfi",
+      "headline": "Le Pérou et l'Équateur en proie à des inondations monstres attribuées à El Niño",
+      "url": "https://www.rfi.fr/fr/environnement/20261128-le-p%C3%A9rou-et-l-%C3%A9quateur-en-proie-%C3%A0-des-inondations-monstres-attribu%C3%A9es-%C3%A0-el-ni%C3%B1o",
+      "publishedAt": "2026-11-28T15:01:10.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/2c7e9c30-eb3b-11f1-8fd1-77d069279b82/w:1024/p:16x9/AFP-20261127-D8VC4QH-v1-HighRes-PeruClimateWeatherFloodElNino.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "331b59a0a110",
       "outletId": "20-minutes",
       "headline": "« Les égouts ont explosé » … Des milliers de personnes affectées par des inondations au Pérou et en Equateur",
@@ -52,40 +63,10 @@
     }
   ],
   "topicId": "6e124ef4229d",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795784400000,
-      "end": 1795788000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795788000000,
-      "end": 1795791600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795791600000,
-      "end": 1795795200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795795200000,
       "end": 1795798800000,
@@ -295,6 +276,61 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1795870800000,
+      "end": 1795874400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1795874400000,
+      "end": 1795878000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1795878000000,
+      "end": 1795881600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le nord-ouest de l'Amérique latine subit de vastes inondations et des glissements de terrain.",
+      "Ces intempéries affectent des milliers de familles au Pérou et en Équateur.",
+      "Le phénomène climatique El Niño aggrave ces destructions."
+    ],
+    "centre": [
+      "Des pluies diluviennes et des inondations monstres touchent le Pérou et l'Équateur en raison du phénomène El Niño.",
+      "L'Équateur déplore 34 morts et 47.000 personnes affectées selon les autorités, tandis que le Pérou achemine cinq tonnes d'aide humanitaire.",
+      "Des milliers de personnes sont touchées en Amérique du Sud et la presse locale souligne le caractère exceptionnel de ces intempéries."
+    ],
+    "droite": [
+      "Le Pérou et l'Équateur font face à d'importantes inondations depuis jeudi.",
+      "Les autorités équatoriennes recensent 34 décès dus à ces intempéries.",
+      "Des milliers de personnes touchées déclarent « nous baignons dans la boue depuis quatre jours »."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur la dimension structurelle et climatique des glissements de terrain dans le nord-ouest de l'Amérique latine.",
+    "Le centre dresse un panorama institutionnel et humanitaire précis en combinant le bilan chiffré de l'Équateur et les mesures logistiques du Pérou.",
+    "La droite privilégie une approche incarnée et dramaturgique en relayant les témoignages directs des sinistrés et le bilan lourd des décès."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-11-29T00:01:34.974Z"
 }
