@@ -6,6 +6,50 @@
   "storyDay": "2026-11-28",
   "articles": [
     {
+      "id": "11174c2ecafd",
+      "outletId": "le-parisien",
+      "headline": "« Qu’ils fassent ça chez eux, pas au Pays basque » : à Biarritz, sidération après les affrontements autour du Canon français",
+      "url": "https://www.leparisien.fr/faits-divers/quils-fassent-ca-chez-eux-pas-au-pays-basque-a-biarritz-sideration-apres-les-affrontements-autour-du-canon-francais-29-11-2026-UJQRET5MANDAPIEYRNFURA4VK4.php",
+      "publishedAt": "2026-11-29T20:01:25.576Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "society"
+    },
+    {
+      "id": "5b6e3022b5b7",
+      "outletId": "liberation",
+      "headline": "Au lendemain des incidents à Biarritz, polémiques sur les banquets du Canon français",
+      "url": "https://www.liberation.fr/politique/au-lendemain-des-incidents-a-biarritz-polemiques-sur-les-banquets-du-canon-francais-20261129_Y2SYJJ4CHNFENIAB36FIQWKRXQ/",
+      "publishedAt": "2026-11-29T19:10:57.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "075c8f4ad50e",
+      "outletId": "le-figaro",
+      "headline": "Canon français : l’Insoumise Mathilde Panot demande l'interdiction des banquets",
+      "url": "https://www.lefigaro.fr/actualite-france/canon-francais-l-insoumise-mathilde-panot-demande-l-interdiction-des-banquets-20261129",
+      "publishedAt": "2026-11-29T19:10:34.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/11/29/828ef02ef5e2157a48482679d90fb03ad6ca1ffe7da2b2abd47787fd14e89b8f.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "cb437f60a5e0",
+      "outletId": "le-monde",
+      "headline": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où se pratique selon elle « une valorisation du nazisme »",
+      "url": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html",
+      "publishedAt": "2026-11-29T18:57:19.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/07/596/0/7142/3571/644/322/60/0/e8b1cb0_ftp-1-e7xvhbfvnlqu-2026-11-07t213351z-1934844928-rc23joawaoz1-rtrmadp-3-france-politics-melenchon.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "3606405b680c",
       "outletId": "le-parisien",
       "headline": "« J’ai vu des milices d’extrême gauche armées » : la classe politique s’écharpe sur le Canon français",
@@ -1054,6 +1098,26 @@
     {
       "start": 1795975200000,
       "end": 1795978800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1795978800000,
+      "end": 1795982400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
+    },
+    {
+      "start": 1795982400000,
+      "end": 1795986000000,
       "counts": {
         "gauche": 0,
         "centre": 1,

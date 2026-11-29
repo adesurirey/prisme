@@ -6,6 +6,29 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "0cd4b8b50d78",
+      "outletId": "ouest-france",
+      "headline": "Des élections législatives serrées en Espagne : Alberto Nuñez Feijoo arriverait en tête devant Pedro Sánchez, selon de premières estimations",
+      "url": "https://www.ouest-france.fr/europe/espagne/elections-legislatives-en-espagne-alberto-nunez-feijoo-arrive-en-tete-devant-pedro-sanchez-selon-de-premieres-estimations-334a890c-ec0d-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-11-29T19:29:34.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExZjg4NDVjN2NmOTRhM2Q0MGZkM2U4ZmJlZTZmM2M2Y2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d8022086b8e2c342e306a939ba9d614f937848e87d02297fbfa6722797277b49",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "67cd7f1d34ad",
+      "outletId": "france-24",
+      "headline": "Élections législatives en Espagne : les premiers résultats tombent",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-les-premiers-r%C3%A9sultats-tombent",
+      "publishedAt": "2026-11-29T19:20:17.000Z",
+      "imageUrl": "https://s.france24.com/media/display/7dfa2158-ec29-11f1-8f7a-81bc2b1dcd65/w:1024/p:16x9/FR-20261129-200002-200435-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "5848e82c96a5",
       "outletId": "liberation",
       "headline": "EN DIRECT – Législatives en Espagne : 68% de participation à 18 heures, un taux record",
@@ -51,30 +74,10 @@
     }
   ],
   "topicId": "1441655c2672",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795888800000,
-      "end": 1795892400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795892400000,
-      "end": 1795896000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795896000000,
       "end": 1795899600000,
@@ -294,6 +297,44 @@
         "droite": 0
       },
       "total": 4
+    },
+    {
+      "start": 1795975200000,
+      "end": 1795978800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1795978800000,
+      "end": 1795982400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 2,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le journal Libération souligne la participation historique de 68 % recensée à 18 heures lors de ce scrutin législatif anticipé.",
+      "Le Monde note un taux de participation en forte hausse, atteignant 67,71 % à la même heure, soit environ 15 points de plus qu'en 2023."
+    ],
+    "centre": [
+      "Les premières estimations placent le conservateur Alberto Nuñez Feijoo en tête devant le Premier ministre sortant Pedro Sánchez.",
+      "Les bureaux de vote ont fermé à 20 heures, à l'exception des îles Canaries, au terme d'une journée marquée par une participation record.",
+      "Le scrutin se déroule dans un climat d'incertitude quant à une possible alliance de la droite avec l'extrême droite, alors que Pedro Sánchez joue son avenir après huit ans de pouvoir."
+    ]
+  },
+  "differences": [
+    "La gauche se focalise principalement sur la mesure précise des taux de participation record communiqués au fil de la journée électorale.",
+    "Le centre met en avant l'incertitude des résultats, le duel entre Pedro Sánchez et Alberto Nuñez Feijoo ainsi que les enjeux politiques d'une éventuelle alternance."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-11-29T20:01:25.576Z"
 }
