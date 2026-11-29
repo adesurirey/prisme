@@ -6,6 +6,29 @@
   "storyDay": "2026-11-28",
   "articles": [
     {
+      "id": "2049d397d3e3",
+      "outletId": "le-parisien",
+      "headline": "Violences en marge du Canon français à Biarritz : quatre personnes en garde à vue",
+      "url": "https://www.leparisien.fr/faits-divers/violences-en-marge-du-canon-francais-a-biarritz-quatre-personnes-en-garde-a-vue-29-11-2026-SPN7CLIAYJDCXNLMRVTKCD4J6M.php",
+      "publishedAt": "2026-11-29T14:01:28.244Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "f7d1fc6fe674",
+      "outletId": "le-figaro",
+      "headline": "Violences contre le banquet du «Canon français» : quatre personnes placées en garde à vue",
+      "url": "https://www.lefigaro.fr/faits-divers/violences-contre-le-banquet-du-canon-francais-quatre-personnes-placees-en-garde-a-vue-20261129",
+      "publishedAt": "2026-11-29T13:32:02.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1019x573_crop/2026/11/29/9aee789108b2e7d8bc6da41368c05b0b6c37888ddd031a2d305a243cb277ebf4.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "7db4ff5f2d7d",
       "outletId": "huffpost",
       "headline": "Après les affrontements au banquet du Canon français à Biarritz, ce que l’on sait",
@@ -507,7 +530,7 @@
       "url": "https://www.lefigaro.fr/faits-divers/banquet-du-canon-francais-a-biarritz-au-moins-8-policiers-blesses-dont-un-par-arme-blanche-20261128",
       "publishedAt": "2026-11-28T13:56:27.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/11/28/4059364af69621c4e31b20d8a879ff09b3d3eed4a1ef842e9f8efb37c9ec3c53.JPG",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -877,6 +900,26 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1795957200000,
+      "end": 1795960800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1795960800000,
+      "end": 1795964400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {

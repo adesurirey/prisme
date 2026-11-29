@@ -1,10 +1,22 @@
 {
   "id": "ee1253ac59d8",
   "slug": "l-hotel-de-ville-de-namur-en-belgique-est-ravage-par-un-incendie",
-  "title": "L'hôtel de ville de Namur en Belgique est ravagé par un incendie",
+  "title": "Belgique : l'hôtel de ville de Namur ravagé par un incendie",
   "createdAt": "2026-11-29T12:01:30.497Z",
   "storyDay": "2026-11-29",
   "articles": [
+    {
+      "id": "94163a2de5c6",
+      "outletId": "le-monde",
+      "headline": "En Belgique, l’hôtel de ville de Namur en grande partie détruit après un incendie",
+      "url": "https://www.lemonde.fr/international/article/2026/11/29/en-belgique-l-hotel-de-ville-de-namur-en-grande-partie-detruit-apres-un-incendie_6816347_3210.html",
+      "publishedAt": "2026-11-29T13:37:55.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/29/684/0/8192/4096/644/322/60/0/eb9f0d2_ftp-1-ek7zfe3zqmf0-afp-d8xu2up.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "2b65156e6f1b",
       "outletId": "le-parisien",
@@ -52,20 +64,10 @@
     }
   ],
   "topicId": "ee1253ac59d8",
-  "titledArticleCount": 4,
-  "section": "misc",
+  "titledArticleCount": 5,
+  "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795870800000,
-      "end": 1795874400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795874400000,
       "end": 1795878000000,
@@ -295,6 +297,38 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1795957200000,
+      "end": 1795960800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un violent incendie nocturne a ravagé l'hôtel de ville de Namur en Belgique.",
+      "Le bâtiment administratif, actuellement en rénovation, a vu la majorité de ses bureaux détruits par les flammes pour une cause encore indéterminée."
+    ],
+    "centre": [
+      "L'hôtel de ville de Namur en Belgique a subi un important incendie nocturne.",
+      "Le sinistre a détruit une grande partie de l'édifice municipal sans que l'origine ne soit connue."
+    ],
+    "droite": [
+      "Un incendie nocturne a lourdement frappé l'hôtel de ville de Namur, capitale de la région wallonne en Belgique.",
+      "Le feu, qualifié de drame absolu par le ministre Maxime Prévot, a détruit la majeure partie de la maison communale sans faire de victimes, bien qu'un pompier ait été blessé selon TF1 Info."
+    ]
+  },
+  "differences": [
+    "La gauche livre un compte-rendu factuel et sobre du sinistre en insistant sur l'état de rénovation du bâtiment.",
+    "Le centre propose une couverture succincte se limitant aux faits essentiels de l'incendie nocturne à Namur.",
+    "La droite dramatise l'événement en employant des citations fortes comme 'drame absolu' et en s'attardant sur l'ampleur des dégâts matériels et les réactions politiques."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-11-29T14:01:28.244Z"
 }

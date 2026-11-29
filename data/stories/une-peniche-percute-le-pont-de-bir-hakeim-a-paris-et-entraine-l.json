@@ -6,13 +6,24 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "41da6a05e027",
+      "outletId": "tf1-info",
+      "headline": "Une péniche percute un pont en plein Paris",
+      "url": "https://www.tf1info.fr/societe/videos/video-une-peniche-percute-un-pont-en-plein-paris-89476-2478813.html",
+      "publishedAt": "2026-11-29T13:35:11.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/une-peniche-percute-un-pont-en-plein-paris-562864-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "7459da4a5a29",
       "outletId": "le-figaro",
       "headline": "Paris : une péniche heurte le pont de Bir-Hakeim",
       "url": "https://www.lefigaro.fr/faits-divers/paris-une-peniche-heurte-le-pont-de-bir-hakeim-20261129",
       "publishedAt": "2026-11-29T12:32:11.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/11/29/2dabb19e184472a95a1e43024c78c3c64d3b9aa07f3481de6895546b3e932503.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -35,7 +46,7 @@
       "url": "https://www.ouest-france.fr/faits-divers/accidents/a-paris-une-peniche-heurte-le-pont-de-bir-hakeim-au-pied-de-la-tour-eiffel-et-menace-de-couler-aucune-victime-a-deplorer-579a63e8-ebe7-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-11-29T11:45:58.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExN2RiYjU3MmU5ZmQzODUxYzFlNDY3OWRlMTk2NDc5ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5e0ca26c5cfac5a8f72a2d7f3358dc1ab79a47dc7e6b73f96e7e3ce11bc192ea",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -101,16 +112,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795870800000,
-      "end": 1795874400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795874400000,
       "end": 1795878000000,
@@ -340,6 +341,16 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1795957200000,
+      "end": 1795960800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
