@@ -6,6 +6,17 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "c105ce2fdf7b",
+      "outletId": "cnews",
+      "headline": "«Je n'ai jamais commencé un combat pour ne pas le finir» : Teddy Riner maintient sa candidature à la présidentielle",
+      "url": "https://www.cnews.fr/france/2026-11-29/je-nai-jamais-commence-un-combat-pour-ne-pas-le-finir-teddy-riner-maintient-sa",
+      "publishedAt": "2026-11-29T22:13:07.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/2026-11-25t142212z_1729864300_rc21voa9g0gs_rtrmadp_3_france-politics_6b0c98454181d.jpg?itok=zeZruWHd",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "ae9d6ec69c9c",
       "outletId": "rfi",
       "headline": "France : le judoka Teddy Riner veut aller «au bout» de sa candidature à la présidentielle",
@@ -151,20 +162,10 @@
     }
   ],
   "topicId": "a7c1f976d6d1",
-  "titledArticleCount": 11,
+  "titledArticleCount": 14,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795903200000,
-      "end": 1795906800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795906800000,
       "end": 1795910400000,
@@ -394,30 +395,38 @@
         "droite": 0
       },
       "total": 4
+    },
+    {
+      "start": 1795989600000,
+      "end": 1795993200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Teddy Riner a accordé sa première interview télévisée sur France 2 pour défendre sa candidature après des débuts jugés difficiles.",
-      "Le judoka a réaffirmé sa volonté d'aller au bout de sa campagne tout en réinterrogeant la pertinence de l'aide française à l'Ukraine.",
-      "Ses interventions, marquées par des sorties remarquées comme « le monde il est méchant », peinent à crédibiliser sa démarche selon plusieurs analyses."
+      "Teddy Riner a défendu sa candidature sur France 2 après des débuts jugés difficiles et une polémique sur l'Ukraine.",
+      "L'Obs qualifie la semaine de l'athlète de « semaine horribilis » et Le HuffPost critique sa formule « le monde il est méchant »."
     ],
     "centre": [
-      "Teddy Riner a maintenu sa candidature à l'élection présidentielle de 2027 lors de son passage au journal télévisé de France 2.",
-      "Le candidat a qualifié sa démarche de « réponse à un monde dangereux » tout en reconnaissant les difficultés de ses débuts en politique.",
-      "Sa gestion de la polémique sur l'Ukraine interroge quant à la préparation de sa campagne."
+      "Teddy Riner a réaffirmé sa détermination à aller « au bout » de sa course à l'Élysée lors du 20 heures de France 2.",
+      "Le judoka a tenté de rectifier le tir après une première polémique concernant l'aide française à l'Ukraine et au Salon des maires."
     ],
     "droite": [
-      "Teddy Riner a confirmé sa détermination à poursuivre sa campagne présidentielle en affirmant n'avoir « jamais commencé un combat pour ne pas le finir ».",
-      "Ses prises de position sur l'Ukraine suscitent des réactions contrastées, qualifiées de « faute intellectuelle et morale » par la ministre Sabrina Roubache et saluées par Philippe de Villiers."
+      "Teddy Riner a déclaré qu'il ne comptait pas abandonner sa campagne, affirmant : « Je n'ai jamais commencé un combat pour ne pas le finir ».",
+      "Philippe de Villiers a salué la prise de position du candidat sur l'Ukraine, tandis que la ministre Sabrina Roubache a fustigé une « faute intellectuelle et morale »."
     ]
   },
   "differences": [
-    "La gauche insiste sur les maladresses et les difficultés d'un apprenti candidat en difficulté après une polémique sur l'Ukraine.",
-    "Le centre adopte un ton neutre en se concentrant sur les déclarations de Teddy Riner au 20 heures de France 2 et les défis de sa campagne.",
-    "La droite oscille entre la valorisation de la détermination du candidat et des critiques sévères sur sa vision de la politique internationale."
+    "La gauche insiste sur les difficultés et les maladresses d'un apprenti candidat en difficulté après sa première polémique.",
+    "Le centre se concentre sur les déclarations de détermination du candidat et son passage sur France 2 pour surmonter sa première crise.",
+    "La droite oscille entre l'éloge souverainiste des positions du candidat par des figures extérieures et la condamnation ministérielle de ses propos sur l'Ukraine."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 11,
-  "summarizedAt": "2026-11-29T21:01:36.592Z"
+  "summarizedArticleCount": 14,
+  "summarizedAt": "2026-11-29T23:01:35.366Z"
 }
