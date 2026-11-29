@@ -6,6 +6,28 @@
   "storyDay": "2026-11-26",
   "articles": [
     {
+      "id": "f8b6a09f615a",
+      "outletId": "la-croix",
+      "headline": "Élections en Espagne : Vox, le parti d’extrême droite qui séduit de plus en plus de jeunes",
+      "url": "https://www.la-croix.com/international/elections-en-espagne-vox-le-parti-d-extreme-droite-qui-seduit-de-plus-en-plus-de-jeunes-20261127",
+      "publishedAt": "2026-11-29T08:00:06.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/11/27/2600343-des-centaines-de-membres-et-sympathisants-de-la-ph.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "444e3e75d826",
+      "outletId": "rfi",
+      "headline": "Législatives en Espagne: Sanchez dos au mur, la droite et l'extrême droite aux portes du pouvoir",
+      "url": "https://www.rfi.fr/fr/europe/20261129-l%C3%A9gislatives-en-espagne-sanchez-dos-au-mur-la-droite-et-l-extr%C3%AAme-droite-aux-portes-du-pouvoir",
+      "publishedAt": "2026-11-29T07:07:40.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/3d845d70-ebc3-11f1-9544-77d069279b82/w:1024/p:16x9/AP26332515402631.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "a9effd1b71ac",
       "outletId": "ouest-france",
       "headline": "REPORTAGE. Législatives anticipées en Espagne : immigration et crise du logement divisent en profondeur les électeurs qui votent ce dimanche",
@@ -35,7 +57,7 @@
       "url": "https://www.ouest-france.fr/europe/espagne/elections-legislatives-en-espagne-favoris-enjeu-poids-des-regionalistes-tout-ce-quil-faut-savoir-sur-ce-scrutin-9f5c32e4-e97e-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-11-29T06:36:54.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExM2IxODgyZDBhZjIyMWU1MmJkNjEwNGU3ZmUyMDhkMzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=51f71638aa75f929c355426526c63ba1340d1824f71c42b2a4064dd60e511f0a",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -167,7 +189,7 @@
       "url": "https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html",
       "publishedAt": "2026-11-28T15:30:00.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/27/375/0/1501/750/644/322/60/0/cbe3870_upload-1-vqlwf0tez2rw-mediaappel-03.png",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -508,10 +530,10 @@
       "end": 1795993200000,
       "counts": {
         "gauche": 2,
-        "centre": 5,
+        "centre": 7,
         "droite": 2
       },
-      "total": 9
+      "total": 11
     }
   ],
   "summaries": {
