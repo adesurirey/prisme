@@ -1,10 +1,20 @@
 {
   "id": "15585d7188d2",
   "slug": "la-suisse-organise-un-referendum-sur-l-assouplissement-des",
-  "title": "Suisse : les électeurs approuvent par référendum l'assouplissement des exportations d'armes",
+  "title": "La Suisse approuve par référendum l'assouplissement des exportations d'armes",
   "createdAt": "2026-11-29T13:01:30.333Z",
   "storyDay": "2026-11-29",
   "articles": [
+    {
+      "id": "ab03a3630bed",
+      "outletId": "liberation",
+      "headline": "Les Suisses se disent prêts à alléger les règles encadrant les exportations d’armes dans un référendum",
+      "url": "https://www.liberation.fr/international/europe/les-suisses-se-disent-prets-a-alleger-les-regles-encadrant-les-exportations-darmes-dans-un-referendum-20261129_BGDQ32IX5FDS7P2B37C2HLC7OA/",
+      "publishedAt": "2026-11-29T14:41:07.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "7fc1add6d47a",
       "outletId": "le-monde",
@@ -52,20 +62,10 @@
     }
   ],
   "topicId": "15585d7188d2",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795874400000,
-      "end": 1795878000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795878000000,
       "end": 1795881600000,
@@ -295,6 +295,38 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1795960800000,
+      "end": 1795964400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Les citoyens ont validé lors d'un référendum l'allègement des réglementations sur la vente d'armements à l'étranger",
+      "Le Parlement a initié ce changement normatif principalement pour des motifs économiques et industriels",
+      "La gauche et plusieurs associations humanitaires ont manifesté leur opposition en redoutant des ventes à des nations bafouant les droits fondamentaux",
+      "Les partisans de la réforme affirment que le statut de neutralité de la Suisse sera maintenu",
+      "La Suisse occupe la vingtième place mondiale des pays exportateurs de matériel militaire, principalement vers le continent européen"
+    ],
+    "centre": [
+      "Un référendum s'est tenu en Suisse concernant la modification des conditions d'exportation du matériel militaire",
+      "Les défenseurs de la mesure estiment qu'elle est indispensable pour garantir la compétitivité de l'industrie helvétique de la défense",
+      "Même après l'adoption du texte, les livraisons directes d'armement vers l'Ukraine demeurent prohibées",
+      "Les transferts de matériel par l'intermédiaire de pays tiers continuent d'être soumis à des restrictions strictes"
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les craintes des associations humanitaires face aux risques de prolifération vers des États de non-droit.",
+    "Le centre insiste sur les enjeux de compétitivité économique de l'industrie de défense et précise les limites réglementaires maintenues, notamment concernant l'Ukraine."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-11-29T15:01:34.960Z"
 }

@@ -6,6 +6,18 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "a8dcbe734b6f",
+      "outletId": "le-monde",
+      "headline": "Biathlon : Eric Perrot s’impose sur le sprint et décroche la première victoire française de la saison de Coupe du monde",
+      "url": "https://www.lemonde.fr/sport/article/2026/11/29/biathlon-eric-perrot-s-impose-sur-le-sprint-et-decroche-la-premiere-victoire-francaise-de-la-saison-de-coupe-du-monde_6816349_3242.html",
+      "publishedAt": "2026-11-29T14:24:13.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/28/512/0/6144/3072/644/322/60/0/7009b27_ftp-1-jy4gmbiurqcg-afp-d8wd34x.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
       "id": "19ab4b403250",
       "outletId": "le-parisien",
       "headline": "Biathlon : « Que du bonheur ! », Éric Perrot signe la première victoire française de la saison en Coupe du monde sur le sprint de Kontiolahti",
@@ -23,7 +35,7 @@
       "url": "https://www.lefigaro.fr/sports/autres-sports/biathlon-eric-perrot-s-offre-le-sprint-de-kontiolahti-20261129",
       "publishedAt": "2026-11-29T13:53:43.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2850x1604_crop/2026/11/29/01f26b33639e2be7318f3c280b30e92ae6c5a7ed360535fbb06fba4e2ba62876.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -52,7 +64,7 @@
     }
   ],
   "topicId": "3ea51546187a",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "sport",
   "everInEdition": true,
   "activity": [
@@ -290,36 +302,35 @@
       "start": 1795960800000,
       "end": 1795964400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le biathlète français Éric Perrot s'impose sur le sprint de Kontiolahti en Finlande.",
-      "Le sportif réalise un sans-faute avec dix tirs réussis sur dix et le deuxième temps de ski.",
-      "Il signe ainsi la première victoire du clan français en Coupe du monde pour cette saison."
+      "Le biathlète français Éric Perrot a remporté le sprint de Kontiolahti en Finlande, offrant au clan tricolore son premier succès de la saison en Coupe du monde.",
+      "Le Savoyard de 25 ans, détenteur du gros globe de cristal, a signé une course parfaite avec un sans-faute au tir.",
+      "Son compatriote Gaëtan Paturel s'est classé septième, réalisant ainsi la meilleure performance de sa carrière au niveau international."
     ],
     "centre": [
-      "Éric Perrot remporte le sprint de Kontiolahti en Coupe du monde de biathlon.",
-      "Le Français décroche le premier succès de la saison pour la délégation française.",
-      "Il exprime sa joie à l'issue de cette course en Finlande."
+      "Éric Perrot s'est imposé lors de l'épreuve de sprint de Kontiolahti, marquant la première victoire française de la saison en Coupe du monde de biathlon.",
+      "Le sportif a qualifié cette performance de « que du bonheur ! »."
     ],
     "droite": [
-      "Éric Perrot s'adjuge la victoire lors du sprint de dix kilomètres à Kontiolahti.",
-      "Il signe un sans-faute derrière la carabine et devance l'Américain Campbell Wright ainsi que le Suédois Sebastian Samuelsson.",
-      "Le Savoyard de vingt-cinq ans ouvre son compteur cette saison et décroche sa huitième victoire en Coupe du monde."
+      "Le Français Éric Perrot a décroché la première victoire française de la saison en Coupe du monde en remportant le sprint de Kontiolahti en Finlande.",
+      "Le Savoyard a réalisé un sans-faute derrière la carabine et affiché le deuxième temps de ski pour devancer l'Américain Campbell Wright et le Suédois Sebastian Samuelsson.",
+      "Il s'agit de la huitième victoire en Coupe du monde pour le tenant du titre du gros globe de cristal dans ce format de compétition."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la performance technique du sportif et la première concrétisation du clan français cette saison.",
-    "Le centre livre un compte-rendu factuel et synthétique de la victoire, soulignant la satisfaction de l'athlète.",
-    "La droite détaille précisément les statistiques de la course, le classement final et le parcours du Savoyard en Coupe du monde."
+    "Le camp de gauche met l'accent sur la performance collective tricolore en associant la victoire d'Éric Perrot à la progression de Gaëtan Paturel.",
+    "Le camp central adopte un angle synthétique et expressif en relayant directement la réaction enthousiaste du vainqueur.",
+    "Le camp de droite livre un compte-rendu technique détaillé en mentionnant les statistiques de tir, les temps de ski et les dauphins du podium."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-11-29T14:01:28.244Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-11-29T15:01:34.960Z"
 }

@@ -6,6 +6,17 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "3eb232294982",
+      "outletId": "le-jdd",
+      "headline": "Des individus cagoulés s'en prennent à la convention des jeunes du RN : 12 interpellations, un policier blessé",
+      "url": "https://www.lejdd.fr/politique/des-individus-cagoules-sen-prennent-a-la-convention-des-jeunes-du-rn-12-interpellations-un-policier-blesse-190005",
+      "publishedAt": "2026-11-29T14:17:23.000Z",
+      "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/11/29/15/sipa_01320414_000037.jpg?VersionId=xsk.l3x_LpEPTIOgmDXk34eErWCyG3GP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "cb1121956058",
       "outletId": "la-croix",
       "headline": "Convention jeunes du RN : plusieurs blessés et des interpellations lors de heurts à Paris",
@@ -98,20 +109,10 @@
     }
   ],
   "topicId": "80d49a7b02bc",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795874400000,
-      "end": 1795878000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795878000000,
       "end": 1795881600000,
@@ -341,31 +342,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1795960800000,
+      "end": 1795964400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Des incidents ont éclaté samedi près du bois de Vincennes lors de la réunion des jeunes du Rassemblement national à laquelle participait Marine Le Pen.",
-      "Douze individus ont été arrêtés par les forces de l'ordre après des échauffourées survenues aux abords du Chalet du Lac.",
-      "Un policier a été blessé à la mâchoire et hospitalisé, tandis que deux agents du service d'ordre du parti et d'autres personnes ont subi des blessures légères."
+      "La convention des jeunes du Rassemblement national près du bois de Vincennes a été perturbée samedi par des groupes cagoulés.",
+      "Douze personnes ont été interpellées par les forces de l'ordre au cours de l'intervention.",
+      "Un policier a été blessé à la mâchoire et hospitalisé, tandis que deux membres du service de sécurité du parti ont été légèrement blessés."
     ],
     "centre": [
-      "Une manifestation houleuse s'est déroulée samedi soir autour du meeting du Rassemblement national à Paris.",
-      "La préfecture de police fait état d'une soixantaine de personnes cagoulées qui ont pris pour cible les forces de l'ordre avec des projectiles.",
-      "Le bilan des tensions fait état de douze interpellations et de plusieurs blessés, dont un fonctionnaire de police."
+      "Des heurts ont éclaté samedi soir aux abords de la convention des jeunes du Rassemblement national à Paris.",
+      "Une soixantaine d'individus cagoulés ont pris pour cible les policiers avec des jets de projectiles près du Chalet du Lac dans le bois de Vincennes.",
+      "Douze personnes ont été interpellées et plusieurs blessés sont à déplorer, dont un fonctionnaire touché à la mâchoire."
     ],
     "droite": [
-      "Un groupe d'environ soixante individus cagoulés a provoqué des troubles aux alentours du rassemblement des «Jeunes Bleu Marine» à Paris.",
-      "Les heurts survenus samedi soir près du lieu de la convention politique ont entraîné de multiples blessés.",
-      "Les autorités ont procédé à l'interpellation de douze personnes à la suite de ces violences."
+      "Une soixantaine d'individus cagoulés s'en sont pris à la convention des jeunes du Rassemblement national à Paris.",
+      "Douze interpellations ont eu lieu samedi soir à l'issue de ces heurts survenus autour du rassemblement des Jeunes Bleu Marine.",
+      "Un policier et deux membres du service de sécurité du parti ont été blessés lors des affrontements."
     ]
   },
   "differences": [
-    "La gauche insiste en premier lieu sur le déroulement global de l'événement de Marine Le Pen tout en détaillant précisément la liste des blessés, notamment le policier touché à la mâchoire et les membres du service d'ordre du RN.",
-    "Le centre met l'accent sur le bilan opérationnel des forces de l'ordre en décrivant l'action directe d'un groupe d'une soixantaine d'individus cagoulés ayant ciblé les policiers avec des projectiles.",
-    "La droite privilégie une mise en récit axée sur la perturbation directe du rassemblement des «Jeunes Bleu Marine» par un commando cagoulé provoquant des violences urbaines."
+    "La gauche met en avant la perturbation du meeting par des groupes cagoulés en insistant sur le déroulement de la soirée près du bois de Vincennes.",
+    "Le centre centre son traitement sur la violence des affrontements et le bilan précis des blessés et des interpellations face aux forces de l'ordre.",
+    "La droite insiste sur le profil des agresseurs cagoulés et qualifie explicitement le rassemblement visé sous l'appellation des Jeunes Bleu Marine."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-11-29T13:01:30.333Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-11-29T15:01:34.960Z"
 }

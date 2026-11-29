@@ -6,6 +6,28 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "6df0f26c44c8",
+      "outletId": "huffpost",
+      "headline": "Ce qui a conduit à l’exhumation du corps de Robert Boulin, 47 ans après sa mort",
+      "url": "https://www.huffingtonpost.fr/france/article/ce-qui-a-conduit-a-l-exhumation-du-corps-de-robert-boulin-47-ans-apres-sa-mort_366764.html",
+      "publishedAt": "2026-11-29T14:42:34.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/11/29/101/0/799/449/0/0/60/0/6b6c0b8_upload-1-os53eciwu2wf-afp-20261129-d8y6866-v1-midres-politiqueenquetejusticeboulin.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "8c733d55642e",
+      "outletId": "la-croix",
+      "headline": "Suicide ou assassinat ? Le corps de Robert Boulin exhumé et autopsié 50 ans après sa mort",
+      "url": "https://www.la-croix.com/societe/suicide-ou-assassinat-le-dossier-boulin-repris-par-le-pole-cold-cases-apres-50-ans-de-mysteres-20260630",
+      "publishedAt": "2026-11-29T14:24:07.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/06/30/24774964-trois-juges-d-instruction-du-pole-cold-cases-ont-e.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "4fad23840f1f",
       "outletId": "rfi",
       "headline": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
@@ -57,7 +79,7 @@
       "url": "https://www.ouest-france.fr/societe/justice/affaire-robert-boulin-le-corps-de-lancien-ministre-du-travail-exhume-pour-etre-autopsie-23c63e28-ebee-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-11-29T12:26:50.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExNGNmZjEyYzA1Yjc0NWFhODIzMGJkZDc3YjhmNzU4YWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=78830ea84057f99df4cce2d029b9e608a6a16125475eefd53c2e9fb5a3c2e6c0",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -153,20 +175,10 @@
     }
   ],
   "topicId": "748a5761023f",
-  "titledArticleCount": 12,
+  "titledArticleCount": 15,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795874400000,
-      "end": 1795878000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795878000000,
       "end": 1795881600000,
@@ -396,31 +408,41 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1795960800000,
+      "end": 1795964400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le pôle cold cases du tribunal judiciaire de Nanterre a ordonné l'exhumation du corps de l'ancien ministre du Travail Robert Boulin.",
-      "L'opération s'est déroulée jeudi 26 novembre, suivie d'une autopsie le lendemain, en vue de réaliser de nouvelles analyses demandées de longue date par la famille.",
-      "La fille de l'ancien ministre, Fabienne Boulin-Burgeat, persiste à dénoncer un assassinat politique et conteste la thèse officielle du suicide retenue depuis 1979."
+      "Le corps de Robert Boulin a été exhumé jeudi 26 novembre à la demande du pôle \"cold cases\" du tribunal judiciaire de Nanterre.",
+      "Une autopsie a été réalisée le vendredi 27 novembre, suivie d'expertises toxicologiques et anatomopathologiques dont les résultats sont attendus.",
+      "Fabienne Boulin-Burgeat poursuit son combat pour faire reconnaître qu'il ne s'agit pas d'un suicide survenu en 1979 mais d'un assassinat politique."
     ],
     "centre": [
-      "Le corps de l'ancien ministre du Travail Robert Boulin a été exhumé pour être autopsié, quarante-sept ans après son décès.",
-      "L'intervention a été dirigée par le pôle national des cold cases du parquet de Nanterre, qui a repris les investigations sur cette affaire aux circonstances troubles.",
-      "Une précédente exhumation avait déjà eu lieu en 1983 sur le corps de ce gaulliste historique retrouvé mort dans un étang de la forêt de Rambouillet."
+      "Le parquet de Nanterre a annoncé l'exhumation et l'autopsie du corps de Robert Boulin, mort en 1979 dans la forêt de Rambouillet.",
+      "L'opération s'inscrit dans le cadre de la reprise des investigations par les juges du pôle national des crimes non élucidés depuis l'été.",
+      "Les autorités judiciaires attendent désormais les conclusions des expertises toxicologiques pour faire progresser ce dossier emblématique."
     ],
     "droite": [
-      "Le pôle national des crimes sériels ou non élucidés de Nanterre a procédé à l'exhumation et à l'autopsie du corps de Robert Boulin.",
-      "Les investigations, relancées en juin dernier, visent à faire progresser ce dossier emblématique non élucidé depuis le 30 octobre 1979.",
-      "Les autorités judiciaires indiquent que des expertises toxicologiques et anatomopathologiques sont actuellement en cours pour analyser les causes de la mort du gaulliste historique."
+      "Le corps de l'ancien ministre gaulliste Robert Boulin a été exhumé quarante-sept ans après sa découverte tragique dans un étang des Yvelines.",
+      "Le pôle \"cold cases\" de Nanterre a procédé à ces actes médico-légaux dans le cadre de l'information judiciaire relancée en juin.",
+      "Des expertises toxicologiques et anatomopathologiques sont actuellement en cours pour analyser les circonstances exactes de son décès."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le combat de la famille et la qualification d'assassinat politique pour contrer la thèse officielle du suicide.",
-    "Le centre livre un récit factuel et centré sur l'actualité judiciaire de la réouverture du dossier par le pôle cold cases.",
-    "La droite détaille précisément le calendrier des expertises médico-légales et rappelle l'identité gaulliste historique de l'ancien ministre."
+    "La gauche met fortement en avant le combat de la famille et la thèse explicite de l'assassinat politique portée par la fille de l'ancien ministre.",
+    "Le centre adopte une approche strictement factuelle et institutionnelle en se focalisant sur les annonces du parquet et le déroulement technique de la procédure.",
+    "La droite insiste particulièrement sur le profil historique de gaulliste de Robert Boulin et le contexte biographique de sa mort en forêt de Rambouillet."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 12,
-  "summarizedAt": "2026-11-29T13:01:30.333Z"
+  "summarizedArticleCount": 15,
+  "summarizedAt": "2026-11-29T15:01:34.960Z"
 }
