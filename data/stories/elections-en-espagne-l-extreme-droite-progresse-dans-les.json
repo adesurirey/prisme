@@ -6,6 +6,17 @@
   "storyDay": "2026-11-26",
   "articles": [
     {
+      "id": "6483b00cfd8c",
+      "outletId": "le-jdd",
+      "headline": "Élections en Espagne : le traumatisme migratoire propulse la droite aux portes du pouvoir",
+      "url": "https://www.lejdd.fr/International/elections-en-espagne-le-traumatisme-migratoire-propulse-la-droite-aux-portes-du-pouvoir-189984",
+      "publishedAt": "2026-11-29T08:51:28.000Z",
+      "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/11/29/09/img_0759_master.jpg?VersionId=axrKdNZ.flgR7hJ1vGZsgPt0rN3R2sVF",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "f8b6a09f615a",
       "outletId": "la-croix",
       "headline": "Élections en Espagne : Vox, le parti d’extrême droite qui séduit de plus en plus de jeunes",
@@ -34,7 +45,7 @@
       "url": "https://www.ouest-france.fr/europe/espagne/reportage-legislatives-anticipees-en-espagne-immigration-et-crise-du-logement-divisent-en-profondeur-les-electeurs-qui-votent-ce-dimanche-3cfa3000-e1a5-11f1-9a29-f4bab172af08?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-11-29T06:45:05.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExN2MwMTkyNjQ4MWI1ZjQwZGIxZmI1YTU5YWI0MzIwMTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c4897feb30e9737ccb8833f320c62fd6e8c6a42f3442148fe4f61fc70f5aaf65",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -115,6 +126,18 @@
       "frontPage": false,
       "kind": "news",
       "section": "world"
+    },
+    {
+      "id": "43325f0b4ffd",
+      "outletId": "le-monde",
+      "headline": "Elections parlementaires en Espagne : le risque d’une entrée de l’extrême droite au gouvernement",
+      "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html",
+      "publishedAt": "2026-11-29T04:00:20.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/26/262/0/6500/3250/644/322/60/0/82a4a3e_ftp-1-cfk9euxqudpy-2026-11-26t205033z-1080737992-rc2wvoazg0up-rtrmadp-3-spain-election-debate.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "465a83c0d505",
@@ -529,11 +552,11 @@
       "start": 1795906800000,
       "end": 1795993200000,
       "counts": {
-        "gauche": 2,
+        "gauche": 3,
         "centre": 7,
-        "droite": 2
+        "droite": 3
       },
-      "total": 11
+      "total": 13
     }
   ],
   "summaries": {
