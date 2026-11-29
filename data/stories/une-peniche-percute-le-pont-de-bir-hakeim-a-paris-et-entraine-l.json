@@ -1,10 +1,21 @@
 {
   "id": "a72f8c871561",
   "slug": "une-peniche-percute-le-pont-de-bir-hakeim-a-paris-et-entraine-l",
-  "title": "Une péniche percute le pont de Bir-Hakeim à Paris et menace de couler",
+  "title": "Paris : une péniche percute le pont de Bir-Hakeim et menace de couler",
   "createdAt": "2026-11-29T11:01:32.407Z",
   "storyDay": "2026-11-29",
   "articles": [
+    {
+      "id": "3ad82db6c36c",
+      "outletId": "tf1-info",
+      "headline": "Une péniche percute un pont en plein Paris et manque de couler",
+      "url": "https://www.tf1info.fr/traditions-et-patrimoine/videos/video-une-peniche-percute-un-pont-en-plein-paris-et-manque-de-couler-71067-2478831.html",
+      "publishedAt": "2026-11-29T15:20:08.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/une-peniche-percute-un-pont-en-plein-paris-et-manque-de-couler-7441c3-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "41da6a05e027",
       "outletId": "tf1-info",
@@ -108,30 +119,10 @@
     }
   ],
   "topicId": "a72f8c871561",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795874400000,
-      "end": 1795878000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795878000000,
-      "end": 1795881600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795881600000,
       "end": 1795885200000,
@@ -351,29 +342,50 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1795960800000,
+      "end": 1795964400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1795964400000,
+      "end": 1795968000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Samedi 28 novembre au soir, une péniche transportant du métal a heurté un pilier du pont de Bir-Hakeim à Paris.",
-      "L'embarcation présentait une brèche sous la ligne de flottaison et menaçait de couler sur la Seine."
+      "Une péniche transportant du métal a percuté le pont de Bir-Hakeim sur la Seine à Paris dans la soirée du samedi 28 novembre.",
+      "L'embarcation présentait une brèche dans sa coque et a menacé de couler avant l'intervention des secours."
     ],
     "centre": [
-      "Une péniche de transport de matériaux a percuté le pont de Bir-Hakeim au pied de la Tour Eiffel, sans faire de blessés selon la préfecture de police.",
-      "Les secours sont intervenus pour pomper l'eau, colmater la coque et sécuriser l'embarcation amarrée au port du Gros-Caillou.",
-      "Le pilote a été interpellé par la brigade fluviale, notamment pour navigation sans équipage."
+      "Une péniche de transport marchand d'environ cinquante mètres a heurté une pile du pont de Bir-Hakeim samedi 28 novembre vers 20 heures, sans faire de blessés selon la préfecture de police.",
+      "L'embarcation, qui présentait une voie d'eau à l'avant et menaçait de couler, a nécessité une importante intervention nocturne des pompiers et de la brigade fluviale.",
+      "Le pilote naviguait seul et a été interpellé par la brigade fluviale pour navigation sans équipage."
     ],
     "droite": [
-      "Une péniche Freycinet longue d'environ 50 mètres a percuté une pile du pont de Bir-Hakeim dans le 15e arrondissement.",
-      "L'embarcation présentait une voie d'eau à l'avant et a nécessité un important dispositif de surveillance coordonné par la préfecture de police."
+      "Une péniche transportant du métal a percuté une pile du pont de Bir-Hakeim samedi soir dans le 15e arrondissement de Paris.",
+      "Les secours ont dû pomper l'eau infiltrée, colmater la brèche de la coque et pomper 350 litres de gazole pour éviter une pollution.",
+      "Le pilote qui naviguait seul à bord a été interpellé et l'embarcation a été acheminée au port du Gros-Caillou sous dispositif de surveillance."
     ]
   },
   "differences": [
-    "Le camp gauche se focalise sur l'incident technique immédiat et le danger de submersion de la barge sur la Seine.",
-    "Le camp centre élargit le compte rendu aux aspects opérationnels, en détaillant l'intervention des secours, l'absence de blessés et l'interpellation du pilote.",
-    "Le camp droite met l'accent sur les caractéristiques précises de l'embarcation et l'importance du dispositif de sécurité déployé par les services de l'État."
+    "La gauche privilégie un récit factuel et concis centré sur le choc de la barge et le risque de naufrage sur la Seine.",
+    "Le centre détaille l'intervention d'urgence des pompiers, le déploiement des secours et l'interpellation du pilote pour navigation sans équipage.",
+    "La droite accentue le dispositif technique de sécurisation, mentionnant le pompage des hydrocarbures, le remorquage au port du Gros-Caillou et l'arrestation du marinier."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-11-29T13:01:30.333Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-11-29T16:01:32.166Z"
 }
