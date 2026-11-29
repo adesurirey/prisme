@@ -6,6 +6,40 @@
   "storyDay": "2026-11-28",
   "articles": [
     {
+      "id": "06b2ec09f464",
+      "outletId": "ouest-france",
+      "headline": "Banquet du « Canon français » : policiers blessés, quatre interpellations… Ce que l’on sait des violences qui se sont déroulées à Biarritz",
+      "url": "https://www.ouest-france.fr/societe/faits-divers/banquet-du-canon-francais-policiers-blesses-quatre-interpellations-ce-que-lon-sait-des-violences-qui-se-sont-deroulees-a-biarritz-c0915e60-ec05-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-11-29T16:48:27.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExZDk1NTllMDk5ZjRhZmQyYzFmY2JlMjI0MTVjZjQ0ZDg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=1df84e553762a5da41138779f4145999cb29eaa6c8f512f6320a4b53099d789e",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
+    },
+    {
+      "id": "a62c8005ad66",
+      "outletId": "atlantico",
+      "headline": "Violences contre les participants du Canon français à Biarritz : « Dans quel monde vivons-nous ? », s’interroge Jean-Sébastien Ferjou",
+      "url": "https://atlantico.fr/article/video/violences-contre-les-participants-du-canon-francais-a-biarritz-dans-quel-monde-vivons-nous-sinterroge-jean-sebastien-ferjou",
+      "publishedAt": "2026-11-29T16:42:00.000Z",
+      "imageUrl": "https://atlantico.codexcdn.net/assets/as3NQ3aAQHY3BvtqV.png",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "f34bbe68bea8",
+      "outletId": "cnews",
+      "headline": "Banquet du Canon français à Biarritz : Serge Blanco condamne des «violences inadmissibles» et «loin des valeurs du Pays basque»",
+      "url": "https://www.cnews.fr/france/2026-11-29/banquet-du-canon-francais-biarritz-serge-blanco-condamne-des-violences",
+      "publishedAt": "2026-11-29T16:30:15.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20260328_a6298nq_v1_highres_francepoliticselectionmunicipal2026-taille1200_6b0c485238c38.jpg?itok=d5cruPr2",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "eb5479c1da0e",
       "outletId": "tf1-info",
       "headline": "Violences à Biarritz aux abords d'un banquet du Canon français : quatre personnes placées en garde à vue",
@@ -15,6 +49,17 @@
       "frontPage": false,
       "kind": "news",
       "section": "misc"
+    },
+    {
+      "id": "9a6338e12363",
+      "outletId": "rfi",
+      "headline": "France: des heurts en marge d'un rassemblement du banquet du Canon français près de Biarritz",
+      "url": "https://www.rfi.fr/fr/france/20261129-france-des-heurts-en-marge-d-un-rassemblement-du-banquet-du-canon-fran%C3%A7ais-pr%C3%A8s-de-biarritz",
+      "publishedAt": "2026-11-29T15:02:09.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/7bd78534-ec04-11f1-8274-f9cf020caef6/w:1024/p:16x9/AFP-20261128-HL-PBELTZAIZ-3406154-v1-HighRes-FranceBiarritzProtestCanonFrancais.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
     },
     {
       "id": "5fcd91cb5ff1",
@@ -200,7 +245,7 @@
       "url": "https://www.20minutes.fr/societe/4266553-20261129-banquet-canon-biarritz-aucun-moment-imagine-tel-niveau-violence?at_medium=display&at_campaign=149",
       "publishedAt": "2026-11-29T07:37:08.000Z",
       "imageUrl": "https://img.20mn.fr/guGNC6uWSK-oD0SKgAyERyk/1200x768_28-novembre-2026-biarritz-pyrenees-atlantiques-france-un-gendarme-anti-emeute-arme-d-une-matraque-saisit-une-banderole-blanche-a-des-manifestants-lors-d-un-affrontement-chaotique-sur-une-route-bordee-de-drapeaux-basques-agites-lors-d-un-banquet-controverse-du-canon-francais-a-biarritz-dans-le-sud-ouest-de-la-france-le-samedi-28-novembre-2026-l-evenement-soutenu-par-le-milliardaire-ultraconservateur-pierre-edouard-sterin-a-suscite-des-mois-d-opposition-farouche-de-la-part-des-syndicats-et-des-collectifs-antifascistes-accusant-les-fetes-traditionnelles-de-servir-de-facade-politique-a-l-extreme-droite-image-de-credit-guillaume-pinon-zuma-press-wire-20261128-zip-p307-032-zeus-2611282211",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -948,10 +993,20 @@
       "end": 1795968000000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 1
       },
-      "total": 1
+      "total": 2
+    },
+    {
+      "start": 1795968000000,
+      "end": 1795971600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 2
+      },
+      "total": 3
     }
   ],
   "summaries": {
