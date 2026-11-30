@@ -47,9 +47,10 @@ const MaskedView = MaskedViewPkg as ComponentType<
 
 // How far the frost keeps melting below the title block — the ramp
 // from full material under the text down to none. Android's solid
-// canvas reads as a shelf edge over the material's own 24pt ramp —
-// it melts more than twice as far before meeting the list.
-const HOME_FROST_FADE = Platform.OS === 'android' ? 56 : 24;
+// canvas needs a softer ramp than the material's 24pt, but it must
+// end where the content starts (the 12pt content gap) — any further
+// and the fade washes out the first story.
+const HOME_FROST_FADE = Platform.OS === 'android' ? 36 : 24;
 
 function BurgerIcon() {
   const theme = useTheme();

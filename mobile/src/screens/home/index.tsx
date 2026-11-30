@@ -292,6 +292,9 @@ export function Home() {
             keyExtractor={(story: Story) => story.id}
             refreshing={refreshing}
             onRefresh={refresh}
+            // Android's spinner starts at the screen top, behind the
+            // fixed header: drop it to where the content starts.
+            progressViewOffset={contentTopClearance(insets.top, headerBlock)}
             // iOS draws the scroll indicator from the very top, behind
             // the fixed header: start it where the content starts. iOS
             // already adds the safe-area top to the indicator inset
