@@ -88,7 +88,7 @@ describe('HomeHeader (issue #196, amended)', () => {
     // line.
     expect(
       StyleSheet.flatten(screen.getByTestId('pills-row').props.style).top,
-    ).toBe(59 + 2);
+    ).toBe(59 - 6);
     expect(
       StyleSheet.flatten(screen.getByTestId('pills').props.style).height,
     ).toBe(44);
@@ -110,7 +110,7 @@ describe('HomeHeader (issue #196, amended)', () => {
     expect(onBlockHeight).toHaveBeenLastCalledWith(140);
     const row = screen.getByTestId('pills-row');
     expect(StyleSheet.flatten(row.props.style).top).toBe(
-      59 + 6 + (54 - 44) / 2,
+      59 + 0 + (54 - 44) / 2,
     );
   });
 });

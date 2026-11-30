@@ -181,14 +181,14 @@ const styles = StyleSheet.create({
     paddingHorizontal: GUTTER,
   },
   title: {
-    fontSize: 30,
+    fontSize: 26,
     lineHeight: TITLE_LINE_HEIGHT,
     fontWeight: '700',
     letterSpacing: -0.5,
   },
   stamp: {
     marginTop: STAMP_GAP,
-    fontSize: 16,
+    fontSize: 14,
     lineHeight: STAMP_LINE_HEIGHT,
     fontWeight: '600',
   },

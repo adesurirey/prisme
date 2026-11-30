@@ -20,14 +20,14 @@ export const GUTTER = 20;
 export const PILL_GAP = 10;
 
 /** Where « À la une » starts, below the top safe-area inset. */
-export const HEADER_TOP_PADDING = 6;
+export const HEADER_TOP_PADDING = 0;
 
 /** The title's line at default text size — what the pills center on
  *  until the real line is measured. */
-export const TITLE_LINE_HEIGHT = 36;
+export const TITLE_LINE_HEIGHT = 32;
 
 /** The stamp's line at default text size. */
-export const STAMP_LINE_HEIGHT = 18;
+export const STAMP_LINE_HEIGHT = 16;
 
 /** Gap between the title line and the stamp. */
 export const STAMP_GAP = 2;
