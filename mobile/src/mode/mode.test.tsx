@@ -1,4 +1,4 @@
-import { renderHook, waitFor } from '@testing-library/react-native';
+import { act, renderHook, waitFor } from '@testing-library/react-native';
 import type { ReactNode } from 'react';
 
 import {
@@ -42,11 +42,23 @@ describe('useMode (issue #180)', () => {
   });
 
   test('is not ready until the stored mode is read (issue #205)', async () => {
+    let finishRead!: (value: string | null) => void;
+    const pending = {
+      getItem: () =>
+        new Promise<string | null>((resolve) => {
+          finishRead = resolve;
+        }),
+      setItem: () => Promise.resolve(),
+    };
     const { result } = await renderHook(() => useMode(), {
-      wrapper: withProvider(memoryStorage({ [MODE_STORAGE_KEY]: 'exposure' })),
+      wrapper: ({ children }: { children: ReactNode }) => (
+        <ModeProvider storage={pending}>{children}</ModeProvider>
+      ),
     });
 
-    await waitFor(() => expect(result.current.ready).toBe(true));
+    expect(result.current.ready).toBe(false);
+    await act(async () => finishRead('exposure'));
+    expect(result.current.ready).toBe(true);
     expect(result.current.mode).toBe('exposure');
   });
 
