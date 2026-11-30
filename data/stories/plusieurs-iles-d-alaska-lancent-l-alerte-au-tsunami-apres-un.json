@@ -307,5 +307,30 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un séisme de magnitude 7,4 a touché les îles Aléoutiennes en Alaska, entraînant une alerte au tsunami qui a ensuite été levée.",
+      "Le centre américain de surveillance a émis cet avertissement pour cet archipel de la mer de Béring comptant environ 7 000 habitants.",
+      "20 Minutes rappelle que cet événement survient après une secousse enregistrée la veille à Los Angeles."
+    ],
+    "centre": [
+      "Un séisme de magnitude 7,4 s'est produit dans l'ouest de l'Alaska, provoquant une alerte au tsunami pour les îles Aléoutiennes.",
+      "L'alerte émise pour cet archipel de 7 000 résidents a rapidement été levée par les autorités américaines.",
+      "Ouest-France précise que la secousse a eu lieu dimanche 29 novembre dans la soirée."
+    ],
+    "droite": [
+      "Un violent tremblement de terre de magnitude 7,4 a frappé les îles Aléoutiennes en mer de Béring.",
+      "Une alerte au tsunami a été déclenchée puis levée par les autorités américaines à la suite de cette secousse survenue dimanche 29 novembre.",
+      "L'épicentre de l'événement s'est localisé près d'îles inhabitées au sein de cet archipel peuplé de 7 000 résidents."
+    ]
+  },
+  "differences": [
+    "Le camp gauche contextualise l'événement en le rattachant à une secousse récente survenue à Los Angeles.",
+    "Le camp centre adopte une approche purement factuelle en insistant sur la chronologie précise du déclenchement et de la levée de l'alerte.",
+    "Le camp droite met l'accent sur la localisation exacte de l'épicentre à proximité d'îles inhabitées."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-11-30T12:01:35.298Z"
 }
