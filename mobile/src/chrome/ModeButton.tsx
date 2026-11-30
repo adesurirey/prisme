@@ -19,7 +19,7 @@
 
 import { TrueSheet } from '@lodev09/react-native-true-sheet';
 import * as Haptics from 'expo-haptics';
-import { Check } from 'lucide-react-native';
+import { Circle, CircleDot } from 'lucide-react-native';
 import { useEffect, useRef } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Animated, {
@@ -128,12 +128,9 @@ export function ModeButton({ style }: { style?: ModeButtonStyle }) {
               style={({ pressed }) => [
                 styles.row,
                 {
-                  backgroundColor:
-                    candidate === mode
-                      ? theme.canvas
-                      : pressed
-                        ? theme.hover
-                        : 'transparent',
+                  // The selection is the trailing check alone, no fill —
+                  // the system sheet's own idiom; the wash is press feedback.
+                  backgroundColor: pressed ? theme.hover : 'transparent',
                 },
               ]}
             >
@@ -144,18 +141,16 @@ export function ModeButton({ style }: { style?: ModeButtonStyle }) {
                 {/* The web toggle's own whisper sentences, one reading each. */}
                 {modeDescription(candidate)}
               </Text>
-              {candidate === mode && (
-                // The selected row's check — the lucide icon the rest
-                // of the chrome speaks (issue #199), no text glyph. A
-                // trailing checkmark, not a checkbox: the sheet is the
-                // system's own (UISheetPresentationController), the
-                // checkmark is iOS's single-selection idiom, and the
-                // radio semantics live in the row's accessibility
-                // role.
-                <View style={styles.rowCheck}>
-                  <Check size={18} strokeWidth={2} color={theme.ink} />
-                </View>
-              )}
+              {/* A radio indicator on every row: the lucide ring, filled
+                  for the reading in force — the radio semantics also live
+                  in the row's accessibility role. */}
+              <View style={styles.rowCheck}>
+                {candidate === mode ? (
+                  <CircleDot size={22} strokeWidth={2} color={theme.ink} />
+                ) : (
+                  <Circle size={22} strokeWidth={2} color={theme.ink} />
+                )}
+              </View>
             </Pressable>
           ))}
           <Text style={[styles.tip, { color: theme.muted }]}>
@@ -203,7 +198,7 @@ const styles = StyleSheet.create({
   rowCheck: {
     position: 'absolute',
     right: 16,
-    top: 18,
+    top: 16,
   },
   tip: {
     fontSize: 16,
