@@ -6,12 +6,46 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "010d7dffe604",
+      "outletId": "le-figaro",
+      "headline": "Philippines : ouverture du procès de l’ancien président Rodrigo Duterte devant la CPI",
+      "url": "https://www.lefigaro.fr/international/philippines-ouverture-du-proces-de-l-ancien-president-rodrigo-duterte-devant-la-cpi-20261130",
+      "publishedAt": "2026-11-30T09:46:19.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/30/d952e1e4db2b79fdf74ff5be372e000aa5d23262fa1ec2636721096774e076f7.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "8f7b55667373",
+      "outletId": "franceinfo",
+      "headline": "L'ancien président philippin Rodrigo Duterte plaide non coupable à l'ouverture de son procès pour crimes contre l'humanité devant la Cour pénale internationale",
+      "url": "https://www.franceinfo.fr/monde/asie/l-ancien-president-philippin-rodrigo-duterte-plaide-non-coupable-a-l-ouverture-de-son-proces-pour-crimes-contre-l-humanite-devant-la-cour-penale-internationale_8306697.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-11-30T09:39:59.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/C0UUOWQaZIYuXtTCMawOENvGiow/0x63:1200x738/432x243/filters:format(jpg)/2026/11/30/6b0d443a47d95688799351.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "f1fe5880d217",
       "outletId": "la-croix",
       "headline": "Philippines : le procès de Rodrigo Duterte pour « crime contre l’humanité » s’ouvre devant la CPI",
       "url": "https://www.la-croix.com/international/philippines-le-proces-de-rodrigo-duterte-pour-crime-contre-l-humanite-souvre-devant-la-cpi-20261129",
       "publishedAt": "2026-11-30T05:22:02.000Z",
       "imageUrl": "https://i.la-croix.com/x/2026/11/29/2601682-l-ancien-president-philippin-rodrigo-duterte-a-com.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "0ed0ab145082",
+      "outletId": "france-24",
+      "headline": "Crimes contre l'humanité : Duterte \"plaide non coupable\" à l'ouverture de son procès devant la CPI",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261130-cpi-le-proc%C3%A8s-pour-crimes-contre-l-humanit%C3%A9-de-l-ex-pr%C3%A9sident-philippin-rodrigo-duterte-s-ouvre",
+      "publishedAt": "2026-11-30T00:13:26.000Z",
+      "imageUrl": "https://s.france24.com/media/display/1e9ab09e-ec9f-11f1-8988-7f8fe5b7a3f8/w:1024/p:16x9/AP26334333685485.jpg",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -62,50 +96,10 @@
     }
   ],
   "topicId": "c2df32e7c3da",
-  "titledArticleCount": 5,
+  "titledArticleCount": 8,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795932000000,
-      "end": 1795935600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795935600000,
-      "end": 1795939200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795939200000,
-      "end": 1795942800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795942800000,
-      "end": 1795946400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795946400000,
       "end": 1795950000000,
@@ -251,10 +245,10 @@
       "end": 1796000400000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1796000400000,
@@ -305,26 +299,72 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796018400000,
+      "end": 1796022000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796022000000,
+      "end": 1796025600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796025600000,
+      "end": 1796029200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796029200000,
+      "end": 1796032800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le procès de Rodrigo Duterte s'ouvre le lundi 30 novembre 2026 devant la Cour pénale internationale à La Haye.",
-      "L'ancien président philippin est jugé pour des assassinats sommaires commis lors de sa politique antidrogue menée entre 2011 et 2019.",
-      "Le Monde met en lumière la détresse des familles de victimes issues de milieux vulnérables qui attendent un premier pas vers la justice.",
-      "Libération qualifie l'ex-dirigeant de shérif pour souligner la brutalité de sa campagne contre les toxicomanes et les trafiquants."
+      "L'ancien président Rodrigo Duterte comparaît à partir du 30 novembre devant la Cour pénale internationale à La Haye pour crimes contre l'humanité.",
+      "Il doit répondre d'assassinats sommaires et de son implication dans une sanglante campagne antidrogue menée entre 2011 et 2019 lorsqu'il dirigeait l'archipel.",
+      "Le Monde souligne que ce procès historique représente un espoir de justice pour les familles de victimes, vulnérables et marginalisées.",
+      "Libération qualifie l'ex-dirigeant de « shérif » de cette politique répressive."
     ],
     "centre": [
-      "La Cour pénale internationale juge à partir du lundi 30 novembre 2026 l'ancien chef d'État des Philippines pour des crimes contre l'humanité.",
-      "Les poursuites englobent les meurtres perpétrés durant sa politique répressive contre les stupéfiants lorsqu'il dirigeait la ville de Davao puis le pays.",
-      "Les articles rappellent que le mandat de Rodrigo Duterte a été marqué par des milliers d'exécutions extrajudiciaires."
+      "Le procès de Rodrigo Duterte s'ouvre le 30 novembre devant la Cour pénale internationale aux Pays-Bas pour des crimes commis entre 2011 et 2019.",
+      "L'ancien président philippin fait face à trois chefs d'accusation de crimes contre l'humanité pour meurtre et tentative de meurtre.",
+      "Il a plaidé non coupable en tant que coauteur indirect de ces violences liées à la guerre contre la drogue."
+    ],
+    "droite": [
+      "Le procès de l'ancien président philippin Rodrigo Duterte, âgé de 81 ans, s'ouvre devant la Cour pénale internationale.",
+      "Il est poursuivi pour son rôle présumé dans les meurtres commis lors de sa campagne antidrogue aux Philippines.",
+      "Cette politique répressive a fait des milliers de victimes au sein de la population."
     ]
   },
   "differences": [
-    "La gauche humaniste adopte un ton incisif en qualifiant l'accusé de shérif et insiste sur la détresse sociale des familles de victimes pauvres qui espèrent la fin de l'impunité.",
-    "Le centre privilégie un compte rendu factuel et institutionnel centré sur les chefs d'accusation de la Cour pénale internationale et l'ampleur chiffrée des homicides."
+    "La gauche met l'accent sur la violence systémique du régime et donne la parole aux proches des victimes qui espèrent une réparation judiciaire.",
+    "Le centre adopte un compte rendu institutionnel et factuel centré sur les chefs d'inculpation et la comparution de l'accusé.",
+    "La droite se focalise sur le profil de l'ancien dirigeant et l'ampleur chiffrée des victimes de sa politique sécuritaire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-11-30T06:01:30.975Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-11-30T10:01:33.268Z"
 }

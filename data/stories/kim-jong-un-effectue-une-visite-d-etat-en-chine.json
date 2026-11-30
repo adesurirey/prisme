@@ -6,6 +6,17 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "458dc25c4a2c",
+      "outletId": "franceinfo",
+      "headline": "Le dirigeant nord-coréen Kim Jong Un va effectuer une visite d'Etat en Chine",
+      "url": "https://www.franceinfo.fr/monde/coree-du-nord/le-dirigeant-nord-coreen-kim-jong-un-va-effectuer-une-visite-d-etat-en-chine_8306463.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-11-30T08:34:41.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/udZOZFewxcsWYDAXVnfPeP0Wh0E/0x0:1200x675/432x243/filters:format(jpg)/2026/11/30/6b0d33e3af31e693305297.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "a553cc65aea5",
       "outletId": "liberation",
       "headline": "Le Nord-Coréen Kim Jong-un prend le train pour une visite en voisin à Pékin",
@@ -106,20 +117,10 @@
     }
   ],
   "topicId": "01a8794735b3",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795939200000,
-      "end": 1795942800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795942800000,
       "end": 1795946400000,
@@ -349,26 +350,38 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796025600000,
+      "end": 1796029200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Le dirigeant nord-coréen Kim Jong Un entreprend un voyage en train vers Pékin pour répondre à une invitation de Xi Jinping.",
+      "Cette visite vise à consolider la confiance stratégique entre la Chine et la Corée du Nord, tout en contenant le rapprochement de Pyongyang avec Moscou selon Libération."
+    ],
     "centre": [
-      "Le dirigeant nord-coréen Kim Jong Un réalise une visite d'État en Chine à l'invitation de Xi Jinping.",
-      "Ce déplacement officiel est prévu du 1er au 3 décembre selon les services de renseignement sud-coréens.",
-      "L'événement intervient peu de temps après une réunion tripartite entre la Russie, les États-Unis et la Chine.",
-      "Les agences de presse des deux pays ont officialisé l'information ce lundi."
+      "Le dirigeant nord-coréen Kim Jong Un effectue une visite d'État en Chine à l'invitation du président chinois Xi Jinping.",
+      "Ce déplacement intervient peu de temps après une réunion tripartite entre la Chine, les États-Unis et la Russie, ainsi qu'une visite surprise en octobre dernier."
     ],
     "droite": [
-      "Kim Jong Un se prépare à effectuer un déplacement officiel en Chine pour y rencontrer Xi Jinping.",
-      "Les services de renseignement sud-coréens surveillent de près la situation à la frontière face à ces mouvements.",
-      "Ce voyage survient quelques semaines après un passage surprise du dirigeant à Dandong via un pont récemment inauguré."
+      "Le dirigeant nord-coréen Kim Jong Un se prépare à effectuer une nouvelle visite d'État en Chine pour rencontrer Xi Jinping.",
+      "Plusieurs mouvements à la frontière et le renseignement sud-coréen confirment ces préparatifs, rappelant un récent passage par le pont frontalier de Dandong."
     ]
   },
   "differences": [
-    "Les médias du centre se concentrent sur l'officialisation de la visite par les agences étatiques et son calendrier précis, tout en la rattachant au sommet tripartite récent.",
-    "Les médias de droite adoptent une approche plus prudente sur la matérialisation du voyage, en soulignant les indices frontaliers et les précédents déplacements du dirigeant nord-coréen."
+    "La gauche met l'accent sur les enjeux géopolitiques précis de cette rencontre bilatérale, notamment la volonté de Pékin de contrer l'influence de Moscou sur le régime nord-coréen.",
+    "Le centre dresse un panorama chronologique global de la séquence diplomatique, reliant cette visite d'État au récent sommet tripartite entre Xi Jinping, Donald Trump et Vladimir Poutine.",
+    "La droite se focalise sur les indices matériels et logistiques relevés par les services de renseignement pour annoncer l'imminence de ce déplacement diplomatique."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-11-30T06:01:30.975Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-11-30T10:01:33.268Z"
 }
