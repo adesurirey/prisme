@@ -1,10 +1,21 @@
 {
   "id": "99f0db63cb12",
   "slug": "ulf-kristersson-assure-un-second-mandat-a-la-tete-du",
-  "title": "Suède : Ulf Kristersson est reconduit au poste de Premier ministre grâce au ralliement du Parti du Centre",
+  "title": "Le Premier ministre suédois Ulf Kristersson est reconduit au pouvoir grâce au ralliement du Parti du Centre",
   "createdAt": "2026-11-30T00:01:38.562Z",
   "storyDay": "2026-11-29",
   "articles": [
+    {
+      "id": "d85d75419129",
+      "outletId": "courrier-international",
+      "headline": "En Suède, les conservateurs se maintiennent au pouvoir, contre toute attente",
+      "url": "https://www.courrierinternational.com/article/politique-en-suede-les-conservateurs-se-maintiennent-au-pouvoir-contre-toute-attente_291460",
+      "publishedAt": "2026-11-30T16:46:39.000Z",
+      "imageUrl": "https://focus.courrierinternational.com/2026/11/30/0/0/4978/2966/644/0/60/0/2df3b4e_ftp-1-06au7qiknlhc-2026-11-30t144809z-139064953-rc2byoaoa6qp-rtrmadp-3-sweden-politics.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "c16496b7e690",
       "outletId": "le-figaro",
@@ -52,20 +63,10 @@
     }
   ],
   "topicId": "99f0db63cb12",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795968000000,
-      "end": 1795971600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795971600000,
       "end": 1795975200000,
@@ -295,25 +296,35 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1796054400000,
+      "end": 1796058000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le Parti du Centre a approuvé dimanche 29 novembre son ralliement au conservateur Ulf Kristersson par 36 voix contre 23, mettant fin à un blocage politique de 78 jours en Suède.",
-      "Ce choix divise profondément le mouvement, qui accepte de soutenir une coalition de droite minoritaire tout en s'alliant de facto avec une ligne dépendante de l'extrême droite.",
-      "La future équipe gouvernementale réunit quatre formations, tandis que les Démocrates de Suède continueront d'exercer une influence déterminante pour faire voter les lois."
+      "Le Parlement a adoubé Ulf Kristersson comme Premier ministre après la volte-face du Parti du Centre.",
+      "Le soutien du Parti du Centre permet au conservateur de se maintenir malgré la victoire de l'opposition aux élections.",
+      "La décision du Parti du Centre, adoptée par 36 voix contre 23, divise sa propre formation en raison de l'influence de l'extrême droite."
     ],
     "droite": [
-      "Le Parlement suédois doit approuver lundi 30 novembre le second mandat d'Ulf Kristersson au poste de Premier ministre après deux mois et demi de crise institutionnelle.",
-      "Ce déblocage institutionnel est rendu possible par le soutien décisif du Parti du Centre, officialisé lors d'une réunion de son conseil dimanche.",
-      "Le nouveau gouvernement de centre droit sera composé de quatre partis : les Modérés, le Parti du centre, les Libéraux et les Chrétiens-démocrates."
+      "Le Parlement suédois a approuvé un nouveau mandat pour Ulf Kristersson après plusieurs semaines de blocage politique.",
+      "Le Parti du Centre a apporté un soutien décisif pour permettre la reconduction du Premier ministre sortant.",
+      "La future coalition gouvernementale doit rassembler quatre partis : les Modérés, le Parti du centre, les Libéraux et les Chrétiens-démocrates."
     ]
   },
   "differences": [
-    "Les médias centristes insistent sur la fracture interne provoquée par ce ralliement jugé paradoxal face à l'extrême droite.",
-    "Les médias de droite se focalisent sur la résolution du blocage institutionnel et la composition technique de la nouvelle coalition."
+    "Les médias du centre insistent sur le caractère inattendu de la volte-face du Parti du Centre et mettent en lumière les divisions internes qu'elle provoque face à l'extrême droite.",
+    "Les médias de droite adoptent un angle institutionnel en mettant en avant la fin d'une longue impasse politique et la composition de la future coalition gouvernementale."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-11-30T16:01:34.673Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-11-30T18:02:06.178Z"
 }
