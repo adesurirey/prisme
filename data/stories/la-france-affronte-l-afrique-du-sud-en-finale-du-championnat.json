@@ -6,6 +6,40 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "57abc7bdbed8",
+      "outletId": "cnews",
+      "headline": "Rugby : De quoi souffre Louis Bielle-Biarrey sorti sur civière lors de la finale France-Afrique du Sud ?",
+      "url": "https://www.cnews.fr/sport/2026-11-30/rugby-de-quoi-souffre-louis-bielle-biarrey-sorti-sur-civiere-lors-de-la-finale",
+      "publishedAt": "2026-11-30T14:48:28.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/iconsport_380803_0031-taille1200_6b0d8bd9e9119.jpg?h=97709946&itok=C08rb24L",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
+      "id": "b07355cf4a38",
+      "outletId": "20-minutes",
+      "headline": "France - Afrique du Sud : Louis Bielle-Biarrey victime d’une fracture du péroné sur le plaquage horrible d’Arendse",
+      "url": "https://www.20minutes.fr/sport/rugby/4266881-20261130-france-afrique-sud-louis-bielle-biarrey-victime-fracture-perone-plaquage-horrible-arendse?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-11-30T13:44:00.000Z",
+      "imageUrl": "https://img.20mn.fr/XCvd15X2QGiHsTHz5BHblyk/1200x768_l-irlande-sort-credit-obligatoire-photo-de-billy-stickland-inpho-shutterstock-17377924aj-france-vs-afrique-du-sud-le-francais-louis-bielle-biarrey-quitte-le-terrain-blesse-finale-du-championnat-des-nations-2026-allianz-stadium-twickenham-angleterre-29-novembre-2026-shutterstock-editorial-2026-nations-championship-fin-17377924aj-ireland-out-2611291825",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
+      "id": "1d2c5c0b2fce",
+      "outletId": "le-monde",
+      "headline": "Louis Bielle-Biarrey victime d’une fracture du péroné après son choc lors de France-Afrique du Sud",
+      "url": "https://www.lemonde.fr/sport/article/2026/11/30/louis-bielle-biarrey-victime-d-une-fracture-du-perone-apres-son-choc-lors-de-france-afrique-du-sud_6816634_3242.html",
+      "publishedAt": "2026-11-30T13:09:52.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/29/472/0/2245/1122/644/322/60/0/e11f0a3_ftp-1-e0m53qzvls1f-2026-11-29t190757z-665723073-up1embt1h58wr-rtrmadp-3-rugby-union-nationschamp-fra-zaf.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "785e07cb90b7",
       "outletId": "le-parisien",
       "headline": "XV de France : grave blessure confirmée pour Louis Bielle-Biarrey, qui va manquer plusieurs mois de compétition",
@@ -46,6 +80,18 @@
       "url": "https://www.lemonde.fr/sport/article/2026/11/30/le-plus-grand-match-dispute-a-twickenham-au-cours-de-ce-siecle-la-presse-etrangere-extatique-apres-la-finale-france-afrique-du-sud_6816623_3242.html",
       "publishedAt": "2026-11-30T10:48:49.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/30/271/0/2989/1494/644/322/60/0/9e114bd_ftp-1-fcgqyaa6mcsk-afp-d8zr2t4.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
+      "id": "8f7fd1954d1e",
+      "outletId": "le-figaro",
+      "headline": "France-Afrique du Sud : Attissogbe l’enchanteur, terrible coup d’arrêt pour Bielle-Biarrey, Twickenham ne fait pas le plein… Coups de cœur et coups de griffe",
+      "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/france-afrique-du-sud-attissogbe-l-enchanteur-verhaeghe-le-grand-bonhomme-terrible-coup-d-arret-pour-bielle-biarrey-coups-de-coeur-et-coups-de-griffe-20261130",
+      "publishedAt": "2026-11-30T10:44:35.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/11/30/97dacf6a2288a1d6566d2b0674e43c5c1866f2cf0e04adebc989a2e440573b65.jpg",
       "frontPage": true,
       "kind": "news",
       "section": "sport",
@@ -354,7 +400,7 @@
       "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/france-afrique-du-sud-c-est-enfantin-le-chambrage-d-antoine-dupont-qui-enerve-les-sud-africains-20261129",
       "publishedAt": "2026-11-29T20:52:26.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/11/29/f9bd2cc9f723aa02610ffd4f8f8654d02e80e6a72552cd771b93f95761f760fb.JPG",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -1129,9 +1175,9 @@
       "counts": {
         "gauche": 1,
         "centre": 1,
-        "droite": 1
+        "droite": 2
       },
-      "total": 3
+      "total": 4
     },
     {
       "start": 1796036400000,
@@ -1157,9 +1203,19 @@
       "start": 1796043600000,
       "end": 1796047200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
         "droite": 0
+      },
+      "total": 3
+    },
+    {
+      "start": 1796047200000,
+      "end": 1796050800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
       },
       "total": 1
     }
