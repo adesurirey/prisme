@@ -41,6 +41,30 @@ describe('useMode (issue #180)', () => {
     expect(storage.writes).toEqual([]);
   });
 
+  test('is not ready until the stored mode is read (issue #205)', async () => {
+    const { result } = await renderHook(() => useMode(), {
+      wrapper: withProvider(memoryStorage({ [MODE_STORAGE_KEY]: 'exposure' })),
+    });
+
+    await waitFor(() => expect(result.current.ready).toBe(true));
+    expect(result.current.mode).toBe('exposure');
+  });
+
+  test('is ready even when the storage is broken (issue #205)', async () => {
+    const broken = {
+      getItem: () => Promise.reject(new Error('disk')),
+      setItem: () => Promise.reject(new Error('disk')),
+    };
+    const { result } = await renderHook(() => useMode(), {
+      wrapper: ({ children }: { children: ReactNode }) => (
+        <ModeProvider storage={broken}>{children}</ModeProvider>
+      ),
+    });
+
+    await waitFor(() => expect(result.current.ready).toBe(true));
+    expect(result.current.mode).toBe('coverage');
+  });
+
   test('restores a persisted Exposition on mount', async () => {
     const storage = memoryStorage({ [MODE_STORAGE_KEY]: 'exposure' });
     const { result } = await renderHook(() => useMode(), {

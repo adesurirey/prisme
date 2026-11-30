@@ -51,6 +51,9 @@ export function storedMode(storage: ModeStorage): Promise<ReadingMode> {
 
 interface ModeContextValue {
   mode: ReadingMode;
+  /** True once the stored mode has been read (or failed to) — what the boot
+   *  gate waits on, so the first visible frame shows the right mode. */
+  ready: boolean;
   /** Flip the reading everywhere and persist the choice. */
   setMode: (mode: ReadingMode) => void;
 }
@@ -65,13 +68,16 @@ export function ModeProvider({
   storage?: ModeStorage;
 }) {
   const [mode, setModeState] = useState<ReadingMode>('coverage');
+  const [ready, setReady] = useState(false);
 
   // Restore the persisted mode once on mount — before any flip, the
   // default is what's on screen.
   useEffect(() => {
     let active = true;
     storedMode(storage).then((restored) => {
-      if (active) setModeState(restored);
+      if (!active) return;
+      setModeState(restored);
+      setReady(true);
     });
     return () => {
       active = false;
@@ -81,13 +87,14 @@ export function ModeProvider({
   const value = useMemo<ModeContextValue>(
     () => ({
       mode,
+      ready,
       setMode: (next) => {
         setModeState(next);
         // Fire-and-forget: a failed write never breaks the flip on screen.
         storage.setItem(MODE_STORAGE_KEY, next).catch(() => undefined);
       },
     }),
-    [mode, storage],
+    [mode, ready, storage],
   );
 
   return <ModeContext.Provider value={value}>{children}</ModeContext.Provider>;

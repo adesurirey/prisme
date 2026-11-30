@@ -2,6 +2,7 @@ import { dark, light } from '@prisme/tokens';
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { useColorScheme } from 'react-native';
+import { SplashGate } from '@/boot/splash-gate';
 import { EditionProvider } from '@/data/edition';
 import { ModeProvider } from '@/mode/mode';
 
@@ -21,6 +22,7 @@ export default function RootLayout() {
   return (
     <ModeProvider>
       <EditionProvider>
+        <SplashGate />
         <ThemeProvider value={theme}>
           <StatusBar style="auto" />
           {/* Burger-only navigation (issue #195): the root Stack owns every
