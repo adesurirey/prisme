@@ -6,6 +6,17 @@
   "storyDay": "2026-11-30",
   "articles": [
     {
+      "id": "2a622d7f2cca",
+      "outletId": "bfmtv",
+      "headline": "\"Les divergences entre les participants demeurent\": Gérard Larcher s'exprime après la réunion des candidats de la droite et du centre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/les-divergences-entre-les-participants-demeurent-gerard-larcher-s-exprime-apres-la-reunion-des-candidats-de-la-droite-et-du-centre_AN-202611300913.html",
+      "publishedAt": "2026-11-30T22:52:08.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/aq6Hx83a7qFyBIdzN7qsoxlhUlg=/0x0:1920x1080/800x0/images/Gabriel-Attal-Edouard-Philippe-David-Lisnard-et-Bruno-Retailleau-2378624.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "de3af4809739",
       "outletId": "bfmtv",
       "headline": "Larcher dîne avec les candidats de droite et du centre - 30/11",
@@ -56,7 +67,7 @@
       "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-candidats-du-centre-et-de-la-droite-autour-de-gerard-larcher-pour-sortir-de-l-impasse-20261130",
       "publishedAt": "2026-11-30T17:38:03.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/11/30/02c7257195ddf00cb020cca3f3ae1f23d778f1ad9c88d684bf5059c3e32871e8.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "live",
       "section": "politics",
       "everFrontPage": true
@@ -146,16 +157,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795989600000,
-      "end": 1795993200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795993200000,
       "end": 1795996800000,
@@ -379,6 +380,16 @@
     {
       "start": 1796072400000,
       "end": 1796076000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1796076000000,
+      "end": 1796079600000,
       "counts": {
         "gauche": 0,
         "centre": 1,
