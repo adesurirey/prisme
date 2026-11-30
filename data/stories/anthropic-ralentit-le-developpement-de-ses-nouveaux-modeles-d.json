@@ -6,6 +6,17 @@
   "storyDay": "2026-11-30",
   "articles": [
     {
+      "id": "bef49ce5816f",
+      "outletId": "franceinfo",
+      "headline": "Pour éviter des dérapages, Anthropic a ralenti le rythme de développement de ses nouveaux modèles d'IA, selon son patron",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/pour-eviter-des-derapages-anthropic-a-ralenti-le-rythme-de-developpement-de-ses-nouveaux-modeles-d-ia-selon-son-patron_8307471.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-11-30T18:57:11.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/7dIGVrvBONzMwdE4_zPMrD0VPjA/0x195:4000x2445/432x243/filters:format(jpg)/2026/11/30/6b0dc44589f84245895842.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "cfdedc91dd39",
       "outletId": "le-parisien",
       "headline": "Une « prudence extraordinaire » : pour éviter des dérapages, Anthropic a ralenti le rythme de développement de ses nouveaux modèles d’IA",
@@ -45,14 +56,14 @@
       "url": "https://www.lefigaro.fr/secteur/high-tech/anthropic-a-ralenti-le-rythme-de-developpement-de-ses-nouveaux-modeles-d-ia-selon-son-patron-20261130",
       "publishedAt": "2026-11-30T17:13:35.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/11/30/b916f469da52aa7536fc6a9c61793f3c06b49f85378b7ce56d01aac08902a1d0.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
     }
   ],
   "topicId": "528c6da3d646",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "science",
   "everInEdition": true,
   "activity": [
@@ -290,11 +301,34 @@
       "start": 1796061600000,
       "end": 1796065200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La start-up américaine Anthropic a choisi de freiner la cadence de conception de ses futures intelligences artificielles afin de prévenir d'éventuels dérapages.",
+      "L'entreprise a alloué six semaines de plus au paramétrage des modèles avant leur phase d'entraînement sur des ensembles de données."
+    ],
+    "centre": [
+      "Dario Amodei, dirigeant d'Anthropic, a officialisé un ralentissement volontaire dans l'élaboration de la prochaine génération d'intelligences artificielles pour garantir leur sécurité.",
+      "La firme a repoussé à janvier le pré-entraînement de son futur modèle afin d'affiner son alignement avec des valeurs humaines fondamentales.",
+      "Le PDG a exposé dans une publication de blog les mesures prises pour appliquer à sa propre structure cette exigence de prudence."
+    ],
+    "droite": [
+      "Anthropic a décidé de ralentir la conception de ses nouveaux outils d'intelligence artificielle pour en accroître la maîtrise sécuritaire.",
+      "La société octroie un délai supplémentaire de six semaines pour le calibrage des programmes avant d'entamer l'étape d'entraînement sur des données."
+    ]
+  },
+  "differences": [
+    "Le camp gauche privilégie un compte rendu synthétique et direct, centré sur la décision technique de la firme américaine sans mentionner l'auteur des déclarations.",
+    "Le camp centre adopte un angle narratif plus personnel, mettant en avant la démarche du PDG Dario Amodei et ses explications détaillées publiées sur un blog d'entreprise.",
+    "Le camp droite propose un format factuel et concis, insistant sur les aspects techniques de la période de calibrage supplémentaire avant l'entraînement."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-11-30T19:01:35.226Z"
 }
