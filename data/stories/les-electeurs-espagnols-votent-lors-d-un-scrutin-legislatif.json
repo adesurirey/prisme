@@ -6,6 +6,39 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "21a4327615f6",
+      "outletId": "le-parisien",
+      "headline": "« C’est un séisme » : l’Espagne aux portes d’une alliance avec l’extrême droite, un nouveau tournant pour l’Europe ?",
+      "url": "https://www.leparisien.fr/international/espagne/cest-un-seisme-lespagne-aux-portes-dune-alliance-avec-lextreme-droite-un-nouveau-tournant-pour-leurope-30-11-2026-W5TGV4MEHJBNJGT7P6F23THZDA.php",
+      "publishedAt": "2026-11-30T21:01:42.515Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "8d95ab9af551",
+      "outletId": "tf1-info",
+      "headline": "Espagne : la droite et l'extrême droite au pouvoir",
+      "url": "https://www.tf1info.fr/international/videos/video-espagne-la-droite-et-l-extreme-droite-au-pouvoir-18372-2479096.html",
+      "publishedAt": "2026-11-30T20:20:17.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/espagne-la-droite-et-l-extreme-droite-au-pouvoir-2c72d8-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "d4796c366073",
+      "outletId": "humanite",
+      "headline": "Espagne : pourquoi l’extrême droite de Vox est la véritable gagnante des élections",
+      "url": "https://www.humanite.fr/monde/elections-en-espagne/espagne-pourquoi-lextreme-droite-de-vox-est-la-veritable-gagnante-des-elections",
+      "publishedAt": "2026-11-30T19:05:16.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/11/p2-3-photo1_MAR.jpg?w=1200",
+      "frontPage": false,
+      "kind": "opinion",
+      "section": "world"
+    },
+    {
       "id": "8dc27b69c14d",
       "outletId": "europe-1",
       "headline": "«Il faudra travailler intelligemment avec eux» : en Espagne, les électeurs attendent beaucoup de l'alliance entre le PP et VOX",
@@ -34,7 +67,7 @@
       "url": "https://www.lefigaro.fr/conjoncture/reguler-l-immigration-baisser-les-impots-batir-des-logements-ce-que-contiennent-les-programmes-du-parti-populaire-et-de-vox-en-espagne-20261130",
       "publishedAt": "2026-11-30T18:19:21.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/30/99cf5e6032d7d58f962d1451aeb4ce5d645b79e65b45226d92d44db8c606cef8.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -46,6 +79,17 @@
       "url": "https://www.franceinfo.fr/monde/espagne/la-droite-est-dans-une-position-d-otage-comment-l-extreme-droite-entend-peser-sur-le-futur-gouvernement-apres-les-elections-en-espagne_8306712.html#xtor=RSS-3-[lestitres]",
       "publishedAt": "2026-11-30T18:13:47.000Z",
       "imageUrl": "https://www.franceinfo.fr/pictures/grOUimts7chrBuUyovGUwSwRJFk/0x552:6000x3927/432x243/filters:format(jpg)/2026/11/30/6b0d8c225b7f3289611088.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "fd88a01c2cc9",
+      "outletId": "huffpost",
+      "headline": "Extrême droite au pouvoir, chute de la gauche… les 5 leçons à retenir des élections en Espagne",
+      "url": "https://www.huffingtonpost.fr/international/article/extreme-droite-au-pouvoir-chute-de-la-gauche-les-5-lecons-a-retenir-des-elections-en-espagne_367335.html",
+      "publishedAt": "2026-11-30T18:01:15.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/11/29/266/0/8337/4689/0/0/60/0/312085d_upload-1-wcoputz7g5bo-afp-20261129-d8z63w6-v1-highres-spainelectionpoliticsvote.jpg",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -146,7 +190,7 @@
       "url": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130",
       "publishedAt": "2026-11-30T16:39:10.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/11/30/5a42ebbe56ce209bbf5ce8c77b603b14bd4acecd34e51fa6308b62a17c7dcd4d.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -1704,11 +1748,41 @@
       "start": 1796061600000,
       "end": 1796065200000,
       "counts": {
-        "gauche": 2,
+        "gauche": 3,
         "centre": 0,
         "droite": 2
       },
-      "total": 4
+      "total": 5
+    },
+    {
+      "start": 1796065200000,
+      "end": 1796068800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1796068800000,
+      "end": 1796072400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1796072400000,
+      "end": 1796076000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {

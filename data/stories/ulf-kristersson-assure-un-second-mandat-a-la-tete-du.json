@@ -6,6 +6,17 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "149833a7dea6",
+      "outletId": "le-point",
+      "headline": "En Suède, le Premier ministre sauvé par la volte-face des centristes sur l’extrême droite",
+      "url": "https://www.lepoint.fr/monde/en-suede-le-premier-ministre-sauve-par-la-volte-face-des-centristes-sur-lextreme-droite-CDETPOIVZRCAVKT3MQ64ZBCSDI/",
+      "publishedAt": "2026-11-30T19:23:19.000Z",
+      "imageUrl": "https://www.lepoint.fr/resizer/v2/QYLXHPOCFRHDJIPFHJ7DN763XI.jpg?auth=55c8929b5a655352dc7346489e174a241a86f6b36e552ede902c8987dff518f6&smart=true&width=1200&height=900",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "d85d75419129",
       "outletId": "courrier-international",
       "headline": "En Suède, les conservateurs se maintiennent au pouvoir, contre toute attente",
@@ -74,40 +85,10 @@
     }
   ],
   "topicId": "99f0db63cb12",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795971600000,
-      "end": 1795975200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795975200000,
-      "end": 1795978800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795978800000,
-      "end": 1795982400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795982400000,
       "end": 1795986000000,
@@ -317,25 +298,56 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796058000000,
+      "end": 1796061600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796061600000,
+      "end": 1796065200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796065200000,
+      "end": 1796068800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le Parlement a adoubé Ulf Kristersson comme Premier ministre après la volte-face du Parti du Centre.",
-      "Le soutien du Parti du Centre permet au conservateur de se maintenir malgré la victoire de l'opposition aux élections.",
-      "La décision du Parti du Centre, adoptée par 36 voix contre 23, divise sa propre formation en raison de l'influence de l'extrême droite."
+      "Le Parlement suédois a réélu Ulf Kristersson au poste de Premier ministre au terme de onze semaines d'impasse politique.",
+      "Cette reconduction a été rendue possible par le ralliement inattendu du Parti du Centre, qui a voté le maintien du gouvernement conservateur.",
+      "Le conseil du Parti du Centre a approuvé ce choix par 36 voix contre 23, malgré les critiques internes sur l'alliance avec la droite et l'extrême droite.",
+      "Le gouvernement minoritaire dirigé par Ulf Kristersson devra s'appuyer sur le parti nationaliste des Démocrates de Suède pour faire adopter ses textes."
     ],
     "droite": [
-      "Le Parlement suédois a approuvé un nouveau mandat pour Ulf Kristersson après plusieurs semaines de blocage politique.",
-      "Le Parti du Centre a apporté un soutien décisif pour permettre la reconduction du Premier ministre sortant.",
-      "La future coalition gouvernementale doit rassembler quatre partis : les Modérés, le Parti du centre, les Libéraux et les Chrétiens-démocrates."
+      "Le Premier ministre conservateur sortant Ulf Kristersson a été reconduit au pouvoir après 78 jours de blocage politique.",
+      "Le Parti du centre a acté son soutien décisif à Ulf Kristersson, permettant de former un nouveau gouvernement de coalition minoritaire.",
+      "La future équipe gouvernementale rassemble quatre formations politiques, à savoir les Modérés, le Parti du centre, les Libéraux et les Chrétiens-démocrates."
     ]
   },
   "differences": [
-    "Les médias du centre insistent sur le caractère inattendu de la volte-face du Parti du Centre et mettent en lumière les divisions internes qu'elle provoque face à l'extrême droite.",
-    "Les médias de droite adoptent un angle institutionnel en mettant en avant la fin d'une longue impasse politique et la composition de la future coalition gouvernementale."
+    "Les médias du centre insistent sur le caractère paradoxal et inattendu de la volte-face du Parti du Centre, qui revient sur ses promesses en soutenant une coalition dépendante de l'extrême droite.",
+    "Les médias de droite adoptent un angle institutionnel en soulignant la résolution rapide du blocage politique et la composition détaillée de la nouvelle coalition gouvernementale."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-11-30T18:02:06.178Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-11-30T21:01:42.515Z"
 }
