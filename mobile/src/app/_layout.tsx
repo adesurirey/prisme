@@ -30,7 +30,7 @@ export default function RootLayout() {
             <Stack.Screen name="index" />
             <Stack.Screen name="classement" />
             <Stack.Screen name="methode" />
-            <Stack.Screen name="story/[id]" />
+            <Stack.Screen name="[day]/[slug]" />
           </Stack>
         </ThemeProvider>
       </EditionProvider>

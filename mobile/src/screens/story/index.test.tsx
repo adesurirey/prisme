@@ -1,15 +1,18 @@
+import type { Edition, Outlet } from '@prisme/domain';
 import {
+  act,
   fireEvent,
   render,
   screen,
   waitFor,
 } from '@testing-library/react-native';
 import { File } from 'expo-file-system';
-import { Share } from 'react-native';
+import { AppState, type AppStateStatus, Linking, Share } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
 import { EditionProvider } from '@/data/edition';
+import type { EditionClient, EditionSnapshot } from '@/data/edition-client';
 import { editionCacheDirectory } from '@/data/runtime';
 import { ModeProvider } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
@@ -57,8 +60,11 @@ afterAll(() => {
   globalThis.fetch = realFetch;
 });
 
-// The pushed id becomes a prop at the route (issue #195's seam).
-function storyTree(id: string) {
+const DAY = '2026-11-10';
+const SLUG = 'budget-2027-en-commission';
+
+// The route's day and slug become props at the route (issue #204's seam).
+function storyTree(day: string, slug: string, client?: EditionClient) {
   return (
     <ModeProvider>
       <SafeAreaProvider
@@ -67,21 +73,21 @@ function storyTree(id: string) {
           frame: { x: 0, y: 0, width: 393, height: 852 },
         }}
       >
-        <EditionProvider>
-          <Story id={id} />
+        <EditionProvider {...(client != null && { client })}>
+          <Story key={`${day}/${slug}`} day={day} slug={slug} />
         </EditionProvider>
       </SafeAreaProvider>
     </ModeProvider>
   );
 }
 
-describe('the story screen (issue #199)', () => {
+describe('the story screen (issues #199, #204)', () => {
   test('the share pill offers the story’s public page, built from the snapshot', async () => {
     const share = jest
       .spyOn(Share, 'share')
       .mockResolvedValue({ action: 'sharedAction', activityType: undefined });
     try {
-      const view = await render(storyTree('b0a1d2e3f4a5'));
+      const view = await render(storyTree(DAY, SLUG));
 
       // The pill starts disabled; the cached Edition enables it.
       const pill = await waitFor(() => {
@@ -93,7 +99,7 @@ describe('the story screen (issue #199)', () => {
       // The mode rides the same surface (the grilling decision).
       expect(screen.getByTestId('mode-button')).toBeTruthy();
 
-      fireEvent.press(pill);
+      await fireEvent.press(pill);
       // The literal target — the spec's shape over the fixture facts.
       expect(share).toHaveBeenCalledWith({
         url: 'https://leprisme.info/2026-11-10/budget-2027-en-commission/',
@@ -104,38 +110,138 @@ describe('the story screen (issue #199)', () => {
   });
 
   test('the back pill pops the route', async () => {
-    await render(storyTree('b0a1d2e3f4a5'));
+    await render(storyTree(DAY, SLUG));
 
-    fireEvent.press(screen.getByTestId('back-button'));
+    await fireEvent.press(screen.getByTestId('back-button'));
     expect(mockBack).toHaveBeenCalledTimes(1);
   });
 
-  test('an id the Edition does not carry keeps the share pill disabled', async () => {
+  test('the share pill offers the web path from the first frame — even before the Edition lands', async () => {
     const share = jest
       .spyOn(Share, 'share')
       .mockResolvedValue({ action: 'sharedAction', activityType: undefined });
     try {
-      const view = await render(storyTree('b0a1d2e3f4a5'));
+      await render(storyTree(DAY, SLUG));
 
-      // Readiness first — disabled must mean « unknown », not « loading ».
-      await waitFor(() =>
-        expect(
-          view.getByTestId('share-button').props.accessibilityState?.disabled,
-        ).toBe(false),
-      );
-
-      await view.rerender(storyTree('inconnu'));
-      const pill = view.getByTestId('share-button');
-      expect(pill.props.accessibilityState?.disabled).toBe(true);
-      fireEvent.press(pill);
-      expect(share).not.toHaveBeenCalled();
+      await fireEvent.press(screen.getByTestId('share-button'));
+      expect(share).toHaveBeenCalledWith({
+        url: 'https://leprisme.info/2026-11-10/budget-2027-en-commission/',
+      });
     } finally {
       share.mockRestore();
     }
   });
 
+  test('a path the Edition does not carry shows the no-longer-à-la-une state', async () => {
+    await render(storyTree(DAY, 'sujet-disparu'));
+
+    await waitFor(() =>
+      expect(screen.getByTestId('story-not-found')).toBeTruthy(),
+    );
+    expect(screen.getByText('Ce sujet n’est plus à la une.')).toBeTruthy();
+    expect(screen.queryByTestId('story-body')).toBeNull();
+  });
+
+  test('« Lire sur leprisme.info » opens the web page — and the share pill still works', async () => {
+    const open = jest.spyOn(Linking, 'openURL').mockResolvedValue();
+    const share = jest
+      .spyOn(Share, 'share')
+      .mockResolvedValue({ action: 'sharedAction', activityType: undefined });
+    try {
+      await render(storyTree(DAY, 'sujet-disparu'));
+      await waitFor(() => screen.getByTestId('story-not-found'));
+
+      await fireEvent.press(
+        screen.getByRole('button', { name: 'Lire sur leprisme.info' }),
+      );
+      expect(open).toHaveBeenCalledWith(
+        'https://leprisme.info/2026-11-10/sujet-disparu/',
+      );
+
+      await fireEvent.press(screen.getByTestId('share-button'));
+      expect(share).toHaveBeenCalledWith({
+        url: 'https://leprisme.info/2026-11-10/sujet-disparu/',
+      });
+    } finally {
+      open.mockRestore();
+      share.mockRestore();
+    }
+  });
+
+  test('a failed cold open still offers the way out — never a dead end', async () => {
+    const client = {
+      readCache: jest.fn().mockResolvedValue(null),
+      revalidate: jest
+        .fn()
+        .mockResolvedValue({ kind: 'unavailable', error: new Error('off') }),
+    } as unknown as EditionClient;
+
+    await render(storyTree(DAY, SLUG, client));
+
+    await waitFor(() => screen.getByTestId('story-not-found'));
+  });
+
+  test('no not-found flash while the Edition is still loading', async () => {
+    const client = {
+      readCache: jest.fn().mockResolvedValue(null),
+      revalidate: jest.fn(() => new Promise(() => undefined)),
+    } as unknown as EditionClient;
+
+    await render(storyTree(DAY, SLUG, client));
+
+    expect(screen.queryByTestId('story-not-found')).toBeNull();
+  });
+
+  test('the story stays pinned when a refresh drops it from the Edition', async () => {
+    const cached: EditionSnapshot = {
+      edition: fixtureEdition as unknown as Edition,
+      outlets: fixtureOutlets as unknown as Outlet[],
+      builtAt: fixtureEdition.builtAt,
+    };
+    const emptied: EditionSnapshot = {
+      ...cached,
+      edition: {
+        ...cached.edition,
+        stories: [],
+        feedStories: [],
+        latestStories: [],
+      },
+    };
+    const client = {
+      readCache: jest.fn().mockResolvedValue(cached),
+      revalidate: jest
+        .fn()
+        .mockResolvedValueOnce({ kind: 'unchanged', snapshot: cached })
+        .mockResolvedValue({ kind: 'fresh', snapshot: emptied }),
+    } as unknown as EditionClient;
+
+    // Capture the foreground listener — the refresh arrives through it.
+    let wake: ((state: AppStateStatus) => void) | undefined;
+    const original = AppState.addEventListener;
+    AppState.addEventListener = ((_type: string, listener: typeof wake) => {
+      wake = listener;
+      return { remove: jest.fn() };
+    }) as typeof AppState.addEventListener;
+    try {
+      await render(storyTree(DAY, SLUG, client));
+      await waitFor(() => screen.getByTestId('story-body'));
+
+      await act(async () => {
+        wake?.('active');
+      });
+      await waitFor(() => expect(client.revalidate).toHaveBeenCalledTimes(2));
+
+      // The Edition no longer carries the Story; the page is unchanged.
+      expect(screen.getByTestId('story-body')).toBeTruthy();
+      expect(screen.getByText(/budget 2027/i)).toBeTruthy();
+      expect(screen.queryByTestId('story-not-found')).toBeNull();
+    } finally {
+      AppState.addEventListener = original;
+    }
+  });
+
   test('the chrome renders above the content — the pills win hit-testing', async () => {
-    const { toJSON } = await render(storyTree('b0a1d2e3f4a5'));
+    const { toJSON } = await render(storyTree(DAY, SLUG));
 
     // RN presses land on the topmost later sibling: the header must
     // render AFTER the screen's body, or the pills go dead (the

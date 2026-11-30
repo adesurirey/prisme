@@ -21,7 +21,7 @@ import { Home } from './index';
 // the network down — the app still renders the Edition.
 const realFetch = globalThis.fetch;
 
-// The 5a navigation seam: a row tap pushes the story route (#195).
+// The 5a navigation seam: a row tap pushes the story's web path (#195, #204).
 const mockPush = jest.fn();
 
 jest.mock('expo-router', () => ({
@@ -125,7 +125,7 @@ describe('Home', () => {
     expect(screen.getByText('Dernier point à 14h')).toBeTruthy();
   });
 
-  it('pushes the story route when a Brûlant row is tapped (#195)', async () => {
+  it('pushes the web path of the story when a Brûlant row is tapped (#195, #204)', async () => {
     await renderHome();
 
     fireEvent.press(
@@ -133,7 +133,9 @@ describe('Home', () => {
         name: "Le budget 2027 arrive en commission à l'Assemblée",
       }),
     );
-    expect(mockPush).toHaveBeenCalledWith('/story/b0a1d2e3f4a5');
+    expect(mockPush).toHaveBeenCalledWith(
+      '/2026-11-10/budget-2027-en-commission',
+    );
   });
 
   // The row order, read from the rendered titles (issue #197): the

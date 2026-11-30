@@ -306,7 +306,7 @@ export function Home() {
                 // Material's touch feedback: the rectangular row ripple
                 // is the pressed state Android lists speak.
                 android_ripple={{ color: theme.line }}
-                onPress={() => router.push(`/story/${item.id}`)}
+                onPress={() => router.push(`/${item.storyDay}/${item.slug}`)}
               >
                 <Text style={[styles.story, { color: theme.ink }]}>
                   {item.title}

@@ -20,15 +20,21 @@ function aStory(id: string, slug: string): Story {
   };
 }
 
-describe('the story seam (issue #199)', () => {
-  test('findStory resolves a Story by id', () => {
-    expect(findStory('b0a1d2e3f4a5', theEdition())?.slug).toBe(
-      'budget-2027-en-commission',
-    );
+describe('the story seam (issues #199, #204)', () => {
+  test('findStory resolves a Story by its web path — day and slug', () => {
+    expect(
+      findStory('2026-11-10', 'budget-2027-en-commission', theEdition())?.id,
+    ).toBe('b0a1d2e3f4a5');
+  });
+
+  test('findStory needs both halves of the path — the slug alone on another day misses', () => {
+    expect(
+      findStory('2026-11-11', 'budget-2027-en-commission', theEdition()),
+    ).toBeNull();
   });
 
   test('findStory searches past the first list — a Story riding only a later ranking still resolves', () => {
-    // The fixture's ids ride all three lists, so they first-hit in Top —
+    // The fixture's Stories ride all three lists, so they first-hit in Top —
     // this one rides ONLY Nouveau: a search stopped at the first list
     // misses it (review P2, #199).
     const edition: Edition = {
@@ -37,17 +43,21 @@ describe('the story seam (issue #199)', () => {
       feedStories: [],
       latestStories: [aStory('nouveau-seul', 'seul-dans-nouveau')],
     };
-    expect(findStory('nouveau-seul', edition)?.slug).toBe('seul-dans-nouveau');
+    expect(findStory('2026-11-12', 'seul-dans-nouveau', edition)?.id).toBe(
+      'nouveau-seul',
+    );
   });
 
-  test('findStory misses an id the Edition does not carry', () => {
-    expect(findStory('inconnu', theEdition())).toBeNull();
+  test('findStory misses a path the Edition does not carry', () => {
+    expect(findStory('2026-11-10', 'inconnu', theEdition())).toBeNull();
   });
 
   test('storyWebUrl builds the story page URL — the share target', () => {
-    const story = findStory('b0a1d2e3f4a5', theEdition());
-    expect(story && storyWebUrl(story)).toBe(
-      'https://leprisme.info/2026-11-10/budget-2027-en-commission/',
-    );
+    expect(
+      storyWebUrl({
+        storyDay: '2026-11-10',
+        slug: 'budget-2027-en-commission',
+      }),
+    ).toBe('https://leprisme.info/2026-11-10/budget-2027-en-commission/');
   });
 });
