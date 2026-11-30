@@ -36,7 +36,9 @@ function BackIcon() {
   // Material's arrow back on Android — the chevron is iOS's idiom;
   // lucide's shared stroke language on both (issue #199).
   const Glyph = Platform.OS === 'android' ? ArrowLeft : ChevronLeft;
-  return <Glyph size={20} strokeWidth={2} color={theme.ink} />;
+  // The chevron's path fills only 6×12 of lucide's 24 box, so it needs a
+  // bigger size than the share glyph (16×20) to read as the same weight.
+  return <Glyph size={28} strokeWidth={2} color={theme.ink} />;
 }
 
 function ShareIcon() {
