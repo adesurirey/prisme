@@ -11,8 +11,8 @@ import { useRouter } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 
 import { ScreenHeader } from '@/chrome/ScreenHeader';
+import { useEdition } from '@/data/edition';
 import { findStory, storyWebUrl } from '@/data/story';
-import { useEdition } from '@/data/use-edition';
 import { useTheme } from '@/theme';
 
 export function Story({ id }: { id: string }) {

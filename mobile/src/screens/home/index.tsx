@@ -40,7 +40,7 @@ import {
   HomeHeader,
 } from '@/chrome/HomeHeader';
 import { SortSwitcher } from '@/chrome/SortSwitcher';
-import { useEdition } from '@/data/use-edition';
+import { useEdition } from '@/data/edition';
 import { DEFAULT_SORT_INDEX, SORTS, sortLists } from '@/sorts';
 import { useTheme } from '@/theme';
 

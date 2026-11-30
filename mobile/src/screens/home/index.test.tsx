@@ -12,6 +12,7 @@ import { mockDrawerMethods } from '@/chrome/drawer-layout.mock';
 import { mockPagerMethods } from '@/chrome/pager-view.mock';
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
+import { EditionProvider } from '@/data/edition';
 import { editionCacheDirectory } from '@/data/runtime';
 import { ModeProvider } from '@/mode/mode';
 import { Home } from './index';
@@ -69,7 +70,9 @@ function renderHome() {
           frame: { x: 0, y: 0, width: 393, height: 852 },
         }}
       >
-        <Home />
+        <EditionProvider>
+          <Home />
+        </EditionProvider>
       </SafeAreaProvider>
     </ModeProvider>,
   );

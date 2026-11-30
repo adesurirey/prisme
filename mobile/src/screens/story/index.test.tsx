@@ -9,6 +9,7 @@ import { Share } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
+import { EditionProvider } from '@/data/edition';
 import { editionCacheDirectory } from '@/data/runtime';
 import { ModeProvider } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
@@ -66,7 +67,9 @@ function storyTree(id: string) {
           frame: { x: 0, y: 0, width: 393, height: 852 },
         }}
       >
-        <Story id={id} />
+        <EditionProvider>
+          <Story id={id} />
+        </EditionProvider>
       </SafeAreaProvider>
     </ModeProvider>
   );
