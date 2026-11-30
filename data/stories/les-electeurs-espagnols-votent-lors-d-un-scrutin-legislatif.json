@@ -6,6 +6,18 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "b379d55bbae4",
+      "outletId": "le-figaro",
+      "headline": "Législatives en Espagne : Pedro Sanchez démissionne de la tête du Parti socialiste après sa défaite",
+      "url": "https://www.lefigaro.fr/international/espagne-pedro-sanchez-demissionne-de-la-tete-du-parti-socialiste-apres-sa-defaite-aux-legislatives-20261130",
+      "publishedAt": "2026-11-30T10:58:52.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/11/30/43540c52d3d7548b9de442ad424d640ad936bab3d7d17134654ff047bf3368f4.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "7604a071069c",
       "outletId": "le-parisien",
       "headline": "Élections en Espagne : Meloni, Milei, Mitsotákis… Le club des « M » félicite la victoire de la droite et de l’extrême droite",
@@ -25,6 +37,18 @@
       "frontPage": false,
       "kind": "news",
       "section": "world"
+    },
+    {
+      "id": "252f1bb4daf7",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, élections en Espagne : après la défaite de Pedro Sanchez et la victoire des conservateurs, suivez les dernières informations et réactions",
+      "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-defaite-de-pedro-sanchez-et-la-victoire-des-conservateurs-suivez-les-dernieres-informations-et-reactions_6816331_3210.html",
+      "publishedAt": "2026-11-30T09:58:17.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/30/380/0/5500/2750/644/322/60/0/1d8d152_ftp-1-plrmweojqqvt-2026-11-30t080748z-1297538183-rc27yoapu505-rtrmadp-3-spain-election.JPG",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "4cf7e96e0889",
@@ -121,7 +145,7 @@
       "url": "https://www.lemonde.fr/idees/article/2026/11/30/l-ombre-de-l-extreme-droite-en-espagne_6816610_3232.html",
       "publishedAt": "2026-11-30T08:45:06.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/27/548/0/6000/3000/644/322/60/0/890f4b3_ftp-1-btbb858qsw1o-2026-11-27t210740z-1597178849-rc2kwoa2voz5-rtrmadp-3-spain-election-vox.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "opinion",
       "section": "world",
       "everFrontPage": true
@@ -674,7 +698,7 @@
       "url": "https://www.lefigaro.fr/international/legislatives-en-espagne-le-parti-populaire-legerement-en-tete-devant-la-gauche-de-pedro-sanchez-20261129",
       "publishedAt": "2026-11-29T20:56:58.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/11/29/fe7f8ef780df3ab966112be00425936c247bbc42fce2eb6683d80c280aa789fc.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -1043,11 +1067,11 @@
       "start": 1796029200000,
       "end": 1796032800000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 1,
         "droite": 4
       },
-      "total": 6
+      "total": 7
     },
     {
       "start": 1796032800000,
@@ -1055,9 +1079,9 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {

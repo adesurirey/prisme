@@ -6,6 +6,29 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "025fae5f202d",
+      "outletId": "le-figaro",
+      "headline": "France-Afrique du Sud : 8,5 millions de téléspectateurs en moyenne, le record d’audience des Bleus sur TF1",
+      "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/france-afrique-du-sud-8-5-millions-de-telespectateurs-en-moyenne-le-record-d-audience-des-bleus-sur-tf1-20261130",
+      "publishedAt": "2026-11-30T10:49:43.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/11/30/fbb211abf3ca50f5a72191aae89eff7c1a75f081304638c6b0e09913ea13ed9d.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
+      "id": "82e4eb8c8f3d",
+      "outletId": "le-monde",
+      "headline": "« Le plus grand match disputé à Twickenham au cours de ce siècle » : la finale entre le XV de France et l’Afrique du Sud encensée par la presse internationale",
+      "url": "https://www.lemonde.fr/sport/article/2026/11/30/le-plus-grand-match-dispute-a-twickenham-au-cours-de-ce-siecle-la-presse-etrangere-extatique-apres-la-finale-france-afrique-du-sud_6816623_3242.html",
+      "publishedAt": "2026-11-30T10:48:49.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/30/271/0/2989/1494/644/322/60/0/9e114bd_ftp-1-fcgqyaa6mcsk-afp-d8zr2t4.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
       "id": "95ee33bb511a",
       "outletId": "le-parisien",
       "headline": "France-Afrique du Sud (40-34) : quand Isabelle Ithurburu explose de joie après l’essai de la victoire tricolore",
@@ -23,7 +46,7 @@
       "url": "https://www.ouest-france.fr/sport/rugby/equipe-de-france/france-afrique-du-sud-carton-daudience-pour-tf1-et-les-bleus-pour-leur-victoire-lors-du-championnat-des-nations-abda7bec-ec9f-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-11-30T09:47:32.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExNTkwM2FiNWVlZWRhZDc1ZjIwNmVkZGQ3MDQ1MjY2Mzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bd37f55a18e5e760a678b3198df0cbe01dfe2e70366ff47a1802dda35f87e1b4",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -102,7 +125,7 @@
       "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/france-afrique-du-sud-pour-toujours-dans-la-legende-20261130",
       "publishedAt": "2026-11-30T07:34:46.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1280x720_crop/2026/11/30/d2ee1fd79677bacaab1d3756702829cf2b5026ccfcc2bea6dc746c494172083d.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "opinion",
       "section": "sport",
       "everFrontPage": true
@@ -1081,11 +1104,11 @@
       "start": 1796032800000,
       "end": 1796036400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
