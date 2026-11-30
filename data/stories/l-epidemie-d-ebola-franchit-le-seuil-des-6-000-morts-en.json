@@ -6,6 +6,17 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "80e1b6085a05",
+      "outletId": "le-parisien",
+      "headline": "En République démocratique du Congo, la moitié des personnes contaminées par Ebola sont décédées, la barre des 6000 morts franchie",
+      "url": "https://www.leparisien.fr/societe/sante/en-republique-democratique-du-congo-la-moitie-des-personnes-contaminees-par-ebola-sont-decedees-la-barre-des-6000-morts-franchie-30-11-2026-PCP2IYJQYNFXBIYTASIKM4ILHY.php",
+      "publishedAt": "2026-11-30T05:01:35.880Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "12e70d8f852f",
       "outletId": "le-monde",
       "headline": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
@@ -52,30 +63,10 @@
     }
   ],
   "topicId": "bdee67ae3ca1",
-  "titledArticleCount": 4,
-  "section": "world",
+  "titledArticleCount": 5,
+  "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795924800000,
-      "end": 1795928400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795928400000,
-      "end": 1795932000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795932000000,
       "end": 1795935600000,
@@ -295,6 +286,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796011200000,
+      "end": 1796014800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796014800000,
+      "end": 1796018400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le bilan officiel dépasse les six mille décès en République démocratique du Congo selon les autorités sanitaires.",
+      "Le lancement des essais de deux nouveaux vaccins expérimentaux est prévu dès lundi dans l'est du territoire congolais.",
+      "La riposte sanitaire fait face à une situation sanitaire marquée par une forte défiance des populations et par l'insécurité liée aux groupes armés."
+    ],
+    "centre": [
+      "La barre des six mille morts a été franchie en République démocratique du Congo depuis le début de l'épidémie.",
+      "Le taux de mortalité atteint environ cinquante pour cent des personnes contaminées sur l'ensemble des cas recensés.",
+      "Des essais portant sur deux vaccins expérimentaux doivent débuter pour endiguer cette crise sanitaire inédite."
+    ],
+    "droite": [
+      "L'épidémie en République démocratique du Congo franchit le seuil des six mille décès officiels.",
+      "Le bilan global fait état de plus de douze mille cas enregistrés, entraînant plus de six mille morts et près de trois mille quatre cents guérisons.",
+      "Cette crise sanitaire dépasse largement en ampleur la pire épidémie précédemment connue dans le pays."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les difficultés opérationnelles de la riposte, en insistant sur le climat de défiance envers les hôpitaux et la menace des groupes armés dans l'est du pays.",
+    "Le centre livre un compte-rendu factuel axé sur le franchissement du seuil épidémique et l'annonce imminente d'essais vaccinaux par l'Organisation mondiale de la santé.",
+    "La droite privilégie l'analyse des données chiffrées détaillées et compare l'ampleur inédite de cette crise avec les précédents historiques connus en République démocratique du Congo."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-11-30T05:01:35.880Z"
 }

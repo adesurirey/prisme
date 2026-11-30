@@ -6,6 +6,18 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "b251f50f86fa",
+      "outletId": "le-monde",
+      "headline": "En Espagne, la victoire des conservateurs aux législatives ouvre les portes du pouvoir au parti d’extrême droite Vox",
+      "url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
+      "publishedAt": "2026-11-30T04:30:26.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/29/1000/0/6000/3000/644/322/60/0/c4c0635_ftp-1-swl0ekanirce-fa2422c57aec4ee69498685d4b289ecc-0-ab8ac5583d59498eb22c04663f085b5d.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "7daf9cea374f",
       "outletId": "france-24",
       "headline": "Élections en Espagne : la droite (PP) obtient la majorité absolue avec l'extrême droite de Vox",
@@ -102,7 +114,7 @@
       "url": "https://www.ouest-france.fr/europe/espagne/elections-legislatives-en-espagne-la-mue-de-lextreme-droite-pour-se-hisser-aux-portes-du-pouvoir-c0e6e8e0-ec40-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-11-29T22:49:02.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExMDZjY2Y0MGE4ZjZjMDc3OTYwZGFkYTQ0MjFhZWE4NzQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d4c93563d957ae0d6e5a29b77fd17eda24eeda0c65a73f2cb9582954d3a3ffb2",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -334,7 +346,7 @@
       "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
       "publishedAt": "2026-11-29T20:56:43.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/29/470/0/5635/2817/644/322/60/0/9f055b2_ftp-1-pywoqvfz1cic-2026-11-29t134315z-539554458-rc2pxoao8tgz-rtrmadp-3-spain-election.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "world",
       "everFrontPage": true
@@ -390,7 +402,7 @@
       "url": "https://www.ouest-france.fr/europe/espagne/elections-legislatives-en-espagne-alberto-nunez-feijoo-arrive-en-tete-devant-pedro-sanchez-selon-de-premieres-estimations-334a890c-ec0d-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-11-29T19:29:34.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExZjg4NDVjN2NmOTRhM2Q0MGZkM2U4ZmJlZTZmM2M2Y2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d8022086b8e2c342e306a939ba9d614f937848e87d02297fbfa6722797277b49",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -463,30 +475,10 @@
     }
   ],
   "topicId": "1441655c2672",
-  "titledArticleCount": 33,
+  "titledArticleCount": 42,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1795921200000,
-      "end": 1795924800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1795924800000,
-      "end": 1795928400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1795928400000,
       "end": 1795932000000,
@@ -706,32 +698,51 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1796007600000,
+      "end": 1796011200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796011200000,
+      "end": 1796014800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Parti socialiste ouvrier espagnol mené par Pedro Sánchez est battu aux élections législatives anticipées après huit années d'exercice du pouvoir.",
-      "Le Parti populaire d'Alberto Núñez Feijóo arrive en tête du scrutin et obtient une majorité absolue au Congrès des députés grâce à une alliance avec Vox, le parti d'extrême droite.",
-      "La participation atteint un niveau record lors de ce scrutin marqué par une forte mobilisation des électeurs."
+      "Le Parti populaire et le parti Vox obtiennent une majorité absolue au Parlement, battant le premier ministre socialiste sortant Pedro Sanchez.",
+      "La participation atteint un niveau record lors de ce scrutin anticipé convoqué après huit ans de gouvernement socialiste.",
+      "Le parti Vox remporte 52 sièges, marquant une percée historique grâce à une campagne axée sur l'immigration."
     ],
     "centre": [
-      "Le Parti populaire de droite remporte les élections législatives anticipées et devance le Parti socialiste du Premier ministre sortant Pedro Sánchez.",
-      "Une alliance avec le parti d'extrême droite Vox, qui obtient une cinquantaine de sièges, permet au bloc de droite d'atteindre la majorité absolue au Parlement.",
-      "Pedro Sánchez qualifie les résultats de « triste nuit pour notre pays », tandis que plusieurs dirigeants internationaux réagissent à la défaite des socialistes.",
-      "Le scrutin est caractérisé par un taux de participation historique recensé dans l'ensemble des bureaux de vote espagnols."
+      "Alberto Nuñez Feijoo et le Parti populaire remportent les élections législatives anticipées et doivent s'allier avec Vox pour gouverner.",
+      "Pedro Sanchez qualifie les résultats de triste nuit pour le pays après la défaite du Parti socialiste.",
+      "Plusieurs dirigeants internationaux réagissent à l'issue du scrutin espagnol et à la perspective d'une coalition incluant l'extrême droite."
     ],
     "droite": [
-      "Le Parti populaire mené par Alberto Núñez Feijóo remporte les élections législatives anticipées et bat le Premier ministre socialiste Pedro Sánchez.",
-      "La coalition formée avec le parti d'extrême droite Vox permet à l'union des droites de dépasser le seuil des 176 sièges pour obtenir une majorité absolue au Congrès.",
-      "Plusieurs dirigeants politiques étrangers saluent le changement politique en Espagne consécutif à ce scrutin."
+      "Le Parti populaire d'Alberto Nuñez Feijoo devance le PSOE et décroche une majorité absolue avec l'appui de Vox.",
+      "Pedro Sanchez est chassé du pouvoir à l'issue d'un scrutin marqué par une forte mobilisation des électeurs.",
+      "Des personnalités politiques étrangères saluent la défaite du premier ministre socialiste et la victoire du bloc conservateur."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le basculement politique national et la fin de huit ans de gouvernement socialiste face à une alliance qualifiée de critique avec l'extrême droite.",
-    "Le centre adopte un ton informatif centré sur le déroulement du scrutin, les chiffres de participation record et les réactions institutionnelles nationales et internationales.",
-    "La droite insiste sur l'ampleur de la victoire électorale de son camp, qualifiant le résultat d'événement historique et mettant en avant la défaite définitive de Pedro Sánchez."
+    "Les médias de gauche insistent sur la nature historique de la percée de Vox et sur la fin des huit années de pouvoir socialiste.",
+    "Les médias du centre se concentrent sur le déroulement technique du dépouillement, les chiffres de la participation record et les réactions diplomatiques internationales.",
+    "Les médias de droite soulignent la défaite politique de Pedro Sanchez et qualifient la victoire du Parti populaire de retournement historique pour le pays."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 33,
-  "summarizedAt": "2026-11-29T23:01:35.366Z"
+  "summarizedArticleCount": 42,
+  "summarizedAt": "2026-11-30T05:01:35.880Z"
 }
