@@ -14,10 +14,7 @@ import type { ReactNode } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import {
-  HOME_TITLE_BLOCK_HEIGHT,
-  HOME_TITLE_TOP_PADDING,
-} from '@/chrome/HomeHeader';
+import { contentTopClearance } from '@/chrome/metrics';
 import { ScreenHeader } from '@/chrome/ScreenHeader';
 import { useTheme } from '@/theme';
 
@@ -42,11 +39,9 @@ export function StaticPage({
           styles.content,
           {
             // Below the floating pills — the home list's own clearance.
-            paddingTop:
-              insets.top +
-              HOME_TITLE_TOP_PADDING +
-              HOME_TITLE_BLOCK_HEIGHT +
-              12,
+            // The header here is the pills alone (no title block to
+            // outgrow), so the default block is the right measure.
+            paddingTop: contentTopClearance(insets.top),
             paddingBottom: insets.bottom + 32,
           },
         ]}

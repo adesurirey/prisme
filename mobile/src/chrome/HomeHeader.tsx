@@ -16,6 +16,7 @@
 import MaskedViewPkg from '@react-native-masked-view/masked-view';
 import { LinearGradient } from 'expo-linear-gradient';
 import type { ComponentType, ReactElement } from 'react';
+import { useState } from 'react';
 import { Platform, StyleSheet, Text, View, type ViewProps } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -24,6 +25,18 @@ import { useTheme } from '@/theme';
 import { Frosted } from './Frosted';
 import { GlassPill } from './GlassPill';
 import { ModeButton } from './ModeButton';
+import {
+  GUTTER,
+  HEADER_TOP_PADDING,
+  PILL_GAP,
+  PILL_SIZE,
+  pillsRowTop,
+  STAMP_GAP,
+  STAMP_LINE_HEIGHT,
+  TITLE_BLOCK_HEIGHT,
+  TITLE_LINE_HEIGHT,
+  TITLE_MAX_FONT_SCALE,
+} from './metrics';
 
 // The lib declares its class through a NativeMethods mixin that TS 6's
 // JSX element typing rejects (same cast as the segmented control);
@@ -31,13 +44,6 @@ import { ModeButton } from './ModeButton';
 const MaskedView = MaskedViewPkg as ComponentType<
   ViewProps & { maskElement: ReactElement }
 >;
-
-/** The title block's height below its top padding — title, gap, stamp.
- *  Shared with the screens so their content starts below the block. */
-export const HOME_TITLE_BLOCK_HEIGHT = 56;
-
-/** The title block's top padding — where « À la une » starts. */
-export const HOME_TITLE_TOP_PADDING = 6;
 
 // How far the frost keeps melting below the title block — the ramp
 // from full material under the text down to none. Android's solid
@@ -59,19 +65,29 @@ function BurgerIcon() {
 export function HomeHeader({
   stamp,
   onOpenMenu,
+  blockHeight = TITLE_BLOCK_HEIGHT,
+  onBlockHeight,
 }: {
   /** The « Dernier point » line under the title — the rendered
    *  artifact's build instant, formatted by the caller. */
   stamp?: string;
   onOpenMenu?: () => void;
+  /** The title block's measured height (issue #203), owned by the
+   *  screen: at large system text sizes it outgrows the default, and
+   *  the screen's list clears the header by what is measured. */
+  blockHeight?: number;
+  /** Reports the block's measured height back to the screen. */
+  onBlockHeight?: (height: number) => void;
 }) {
   const insets = useSafeAreaInsets();
   const theme = useTheme();
+  // Measured, never assumed: the title line the pills center on grows
+  // with the system text size (the block's height is the screen's).
+  const [titleLine, setTitleLine] = useState(TITLE_LINE_HEIGHT);
 
   // The frost column: screen-top (it continues the status bar's
   // material) through the title block, plus the melt ramp below it.
-  const blockEnd =
-    insets.top + HOME_TITLE_TOP_PADDING + HOME_TITLE_BLOCK_HEIGHT;
+  const blockEnd = insets.top + HEADER_TOP_PADDING + blockHeight;
   const frostHeight = blockEnd + HOME_FROST_FADE;
 
   return (
@@ -99,10 +115,20 @@ export function HomeHeader({
           is gone. Pointer-none: rows under it stay tappable. */}
       <View
         pointerEvents="none"
-        style={{ paddingTop: insets.top + HOME_TITLE_TOP_PADDING }}
+        style={{ paddingTop: insets.top + HEADER_TOP_PADDING }}
       >
-        <View style={styles.titleBlock}>
-          <Text style={[styles.title, { color: theme.ink }]}>À la une</Text>
+        <View
+          testID="title-block"
+          style={styles.titleBlock}
+          onLayout={(event) => onBlockHeight?.(event.nativeEvent.layout.height)}
+        >
+          <Text
+            maxFontSizeMultiplier={TITLE_MAX_FONT_SCALE}
+            onLayout={(event) => setTitleLine(event.nativeEvent.layout.height)}
+            style={[styles.title, { color: theme.ink }]}
+          >
+            À la une
+          </Text>
           {stamp != null && (
             <Text style={[styles.stamp, { color: theme.ink }]}>{stamp}</Text>
           )}
@@ -112,11 +138,12 @@ export function HomeHeader({
       {/* Same row as the title block, right-aligned — the pills center
           on the title exactly where the old bar put them. */}
       <View
+        testID="pills-row"
         pointerEvents="box-none"
-        style={[styles.pillsRow, { top: insets.top + HOME_TITLE_TOP_PADDING }]}
+        style={[styles.pillsRow, { top: pillsRowTop(insets.top, titleLine) }]}
       >
-        <View style={styles.pills}>
-          {/* Same 38pt height as the burger — the Photos pair. */}
+        <View testID="pills" style={styles.pills}>
+          {/* Same height as the burger — the Photos pair. */}
           <ModeButton style={styles.pill} />
           <GlassPill
             accessibilityLabel="Menu"
@@ -147,17 +174,21 @@ const styles = StyleSheet.create({
     right: 0,
   },
   titleBlock: {
-    height: HOME_TITLE_BLOCK_HEIGHT,
-    paddingHorizontal: 20,
+    // A floor, not a height: the block grows with the system text size
+    // and reports what it measured (issue #203).
+    minHeight: TITLE_BLOCK_HEIGHT,
+    paddingHorizontal: GUTTER,
   },
   title: {
     fontSize: 30,
+    lineHeight: TITLE_LINE_HEIGHT,
     fontWeight: '700',
     letterSpacing: -0.5,
   },
   stamp: {
-    marginTop: 2,
+    marginTop: STAMP_GAP,
     fontSize: 16,
+    lineHeight: STAMP_LINE_HEIGHT,
     fontWeight: '600',
   },
   pillsRow: {
@@ -169,18 +200,20 @@ const styles = StyleSheet.create({
   pills: {
     flexDirection: 'row',
     alignItems: 'center',
-    // Centered on the title line only, not the whole title+stamp block —
-    // the Photos pair rides at the title's cap level, not below it.
-    height: 36,
-    paddingRight: 20,
-    gap: 10,
+    // As tall as the pills, so every point of them takes touches on
+    // Android (issue #203); the row's top (pillsRowTop) centers it on
+    // the title line only, not the whole title+stamp block — the Photos
+    // pair rides at the title's cap level, not below it.
+    height: PILL_SIZE,
+    paddingRight: GUTTER,
+    gap: PILL_GAP,
   },
   pill: {
-    height: 44,
+    height: PILL_SIZE,
   },
   burger: {
-    width: 44,
-    height: 44,
+    width: PILL_SIZE,
+    height: PILL_SIZE,
     paddingHorizontal: 0,
   },
   burgerIcon: {

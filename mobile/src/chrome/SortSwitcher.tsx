@@ -29,6 +29,8 @@ import {
 import { SORTS } from '@/sorts';
 import { useTheme } from '@/theme';
 
+import { CHROME_MAX_FONT_SCALE, PILL_SIZE } from './metrics';
+
 // The lib declares its class through a NativeMethods mixin that TS 6's
 // JSX element typing rejects; the runtime value is the real
 // native-wrapped component — only the declaration needs the cast.
@@ -102,6 +104,10 @@ export function SortSwitcher({
           ]}
         >
           <Text
+            // The track's height is fixed: the label grows with the
+            // system text size up to the cap, then stops (issue #203).
+            // The iOS control draws a fixed 17pt font and doesn't scale.
+            maxFontSizeMultiplier={CHROME_MAX_FONT_SCALE}
             style={{
               // Same size as the header pills (GlassPillText), regular
               // weight like Photos' labels.
@@ -129,18 +135,18 @@ const styles = StyleSheet.create({
   material: {
     ...StyleSheet.absoluteFill,
   },
-  // Same height as the header pills (44). The frame is respected
+  // Same height as the header pills. The frame is respected
   // exactly by iOS 26's glass control (measured on the simulator);
   // its selected pill is inset ~2pt inside the track — native
   // behavior, same as Photos.
   control: {
     width: 250,
-    height: 44,
+    height: PILL_SIZE,
   },
   androidRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    height: 44,
+    height: PILL_SIZE,
     gap: 6,
     padding: 4,
     borderRadius: 999,

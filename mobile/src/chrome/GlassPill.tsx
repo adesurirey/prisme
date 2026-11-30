@@ -22,6 +22,8 @@ import {
 
 import { useTheme } from '@/theme';
 
+import { CHROME_MAX_FONT_SCALE } from './metrics';
+
 export function GlassPill({
   onPress,
   onLongPress,
@@ -94,7 +96,14 @@ export function GlassPillText({
 }) {
   const theme = useTheme();
   return (
-    <Text style={[styles.text, { color: theme.ink }, style]}>{children}</Text>
+    // The pill's box is fixed (PILL_SIZE): the label grows with the system
+    // text size up to the cap, then stops (issue #203).
+    <Text
+      maxFontSizeMultiplier={CHROME_MAX_FONT_SCALE}
+      style={[styles.text, { color: theme.ink }, style]}
+    >
+      {children}
+    </Text>
   );
 }
 

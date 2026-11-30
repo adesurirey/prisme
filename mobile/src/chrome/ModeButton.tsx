@@ -42,7 +42,7 @@ import { useTheme } from '@/theme';
 
 import { GlassPill, GlassPillText } from './GlassPill';
 
-/** Extra pill styling from the host bar (the shared 38pt height). */
+/** Extra pill styling from the host bar (the shared pill height). */
 type ModeButtonStyle = Parameters<typeof GlassPill>[0]['style'];
 
 /** What a reading does — parity with the web's modeDescription. */

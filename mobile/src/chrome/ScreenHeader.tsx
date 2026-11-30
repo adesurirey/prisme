@@ -27,8 +27,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '@/theme';
 
 import { GlassPill } from './GlassPill';
-import { HOME_TITLE_TOP_PADDING } from './HomeHeader';
 import { ModeButton } from './ModeButton';
+import { GUTTER, PILL_GAP, PILL_SIZE, pillsRowTop } from './metrics';
 import { shareLink } from './share';
 
 function BackIcon() {
@@ -61,7 +61,7 @@ export function ScreenHeader({
   mode?: boolean;
 }) {
   const insets = useSafeAreaInsets();
-  const top = insets.top + HOME_TITLE_TOP_PADDING;
+  const top = pillsRowTop(insets.top);
 
   const share = () => {
     if (shareUrl != null) shareLink(shareUrl);
@@ -112,21 +112,22 @@ const styles = StyleSheet.create({
     right: 0,
     flexDirection: 'row',
     alignItems: 'center',
-    // Same row the home pills ride — centered on the cap line.
-    height: 36,
+    // The home pills' row: as tall as the pills (issue #203), so
+    // Android delivers touches to all of them.
+    height: PILL_SIZE,
   },
-  leftEdge: { paddingLeft: 20 },
+  leftEdge: { paddingLeft: GUTTER },
   rightEdge: {
     justifyContent: 'flex-end',
-    paddingRight: 20,
-    gap: 10,
+    paddingRight: GUTTER,
+    gap: PILL_GAP,
   },
   pill: {
-    height: 44,
+    height: PILL_SIZE,
   },
   square: {
-    width: 44,
-    height: 44,
+    width: PILL_SIZE,
+    height: PILL_SIZE,
     paddingHorizontal: 0,
   },
 });

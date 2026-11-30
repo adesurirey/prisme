@@ -34,11 +34,13 @@ const AnimatedFlatList = Animated.createAnimatedComponent(
 ) as unknown as typeof FlatList;
 
 import { BurgerTile } from '@/chrome/BurgerTile';
+import { HomeHeader } from '@/chrome/HomeHeader';
 import {
-  HOME_TITLE_BLOCK_HEIGHT,
-  HOME_TITLE_TOP_PADDING,
-  HomeHeader,
-} from '@/chrome/HomeHeader';
+  contentBottomClearance,
+  contentTopClearance,
+  SWITCHER_BOTTOM_OFFSET,
+  TITLE_BLOCK_HEIGHT,
+} from '@/chrome/metrics';
 import { SortSwitcher } from '@/chrome/SortSwitcher';
 import { useEdition } from '@/data/edition';
 import { DEFAULT_SORT_INDEX, SORTS, sortLists } from '@/sorts';
@@ -184,6 +186,9 @@ export function Home() {
   // The tile's open state — controlled, so the burger and every close
   // path (scrim, swipe, Android back) land in the one setState.
   const [menuOpen, setMenuOpen] = useState(false);
+  // The header's measured title block (issue #203) — grows with the
+  // system text size; the lists clear it by what is measured.
+  const [headerBlock, setHeaderBlock] = useState(TITLE_BLOCK_HEIGHT);
 
   // The standalone drawer has no back seam of its own — that lives in
   // the drawer navigator Prisme doesn't use (issue #198): while the
@@ -291,13 +296,9 @@ export function Home() {
               // The fixed header sits here at rest (amending #196/#197);
               // the content starts right below it and scrolls under the
               // frost — the geometry is unchanged.
-              paddingTop:
-                insets.top +
-                HOME_TITLE_TOP_PADDING +
-                HOME_TITLE_BLOCK_HEIGHT +
-                12,
+              paddingTop: contentTopClearance(insets.top, headerBlock),
               // The last row must clear the floating switcher (issue #197).
-              paddingBottom: insets.bottom + 72,
+              paddingBottom: contentBottomClearance(insets.bottom),
             }}
             renderItem={({ item }) => (
               <Pressable
@@ -321,12 +322,17 @@ export function Home() {
       <HomeHeader
         stamp={latestPointStamp(builtAt)}
         onOpenMenu={() => setMenuOpen(true)}
+        blockHeight={headerBlock}
+        onBlockHeight={setHeaderBlock}
       />
       {/* The sort switcher, pinned above the bottom safe area, floating
           over the list with no background of its own (issue #197). */}
       <View
         pointerEvents="box-none"
-        style={[styles.switcher, { bottom: insets.bottom + 12 }]}
+        style={[
+          styles.switcher,
+          { bottom: insets.bottom + SWITCHER_BOTTOM_OFFSET },
+        ]}
       >
         <SortSwitcher index={sortIndex} onSwitch={switchSort} />
       </View>

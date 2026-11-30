@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from '@testing-library/react-native';
-import { Platform, Share } from 'react-native';
+import { Platform, Share, StyleSheet } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ModeProvider } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
@@ -53,7 +53,7 @@ describe('ScreenHeader (issue #199)', () => {
     const onBack = jest.fn();
     await renderHeader({ onBack });
 
-    fireEvent.press(screen.getByTestId('back-button'));
+    await fireEvent.press(screen.getByTestId('back-button'));
     expect(onBack).toHaveBeenCalledTimes(1);
   });
 
@@ -64,7 +64,7 @@ describe('ScreenHeader (issue #199)', () => {
     try {
       await renderHeader();
 
-      fireEvent.press(screen.getByTestId('share-button'));
+      await fireEvent.press(screen.getByTestId('share-button'));
       expect(share).toHaveBeenCalledWith({ url: URL });
     } finally {
       share.mockRestore();
@@ -79,7 +79,7 @@ describe('ScreenHeader (issue #199)', () => {
     try {
       await renderHeader();
 
-      fireEvent.press(screen.getByTestId('share-button'));
+      await fireEvent.press(screen.getByTestId('share-button'));
       expect(share).toHaveBeenCalledWith({ message: URL });
     } finally {
       share.mockRestore();
@@ -96,7 +96,7 @@ describe('ScreenHeader (issue #199)', () => {
 
       const pill = screen.getByTestId('share-button');
       expect(pill.props.accessibilityState?.disabled).toBe(true);
-      fireEvent.press(pill);
+      await fireEvent.press(pill);
       expect(share).not.toHaveBeenCalled();
     } finally {
       share.mockRestore();
@@ -124,13 +124,28 @@ describe('ScreenHeader (issue #199)', () => {
 
       expect(screen.queryByTestId('mode-button')).toBeNull();
 
-      fireEvent.press(screen.getByTestId('back-button'));
+      await fireEvent.press(screen.getByTestId('back-button'));
       expect(onBack).toHaveBeenCalledTimes(1);
 
-      fireEvent.press(screen.getByTestId('share-button'));
+      await fireEvent.press(screen.getByTestId('share-button'));
       expect(share).toHaveBeenCalledWith({ url: URL });
     } finally {
       share.mockRestore();
+    }
+  });
+
+  test('both rows are as tall as the pills, centered on the title line (#203)', async () => {
+    await renderHeader();
+
+    for (const id of ['back-button', 'share-button']) {
+      let node = screen.getByTestId(id);
+      // Climb to the edge row: the first ancestor with a `top`.
+      while (node.parent && StyleSheet.flatten(node.props.style)?.top == null) {
+        node = node.parent as never;
+      }
+      const row = StyleSheet.flatten(node.props.style);
+      expect(row.top).toBe(59 + 2);
+      expect(row.height).toBe(44);
     }
   });
 });

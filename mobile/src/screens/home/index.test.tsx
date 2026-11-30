@@ -6,7 +6,7 @@ import {
   waitFor,
 } from '@testing-library/react-native';
 import { File } from 'expo-file-system';
-import { BackHandler, FlatList } from 'react-native';
+import { BackHandler, FlatList, StyleSheet } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { mockDrawerMethods } from '@/chrome/drawer-layout.mock';
 import { mockPagerMethods } from '@/chrome/pager-view.mock';
@@ -91,6 +91,25 @@ describe('Home', () => {
     expect(
       screen.getByText('Le cyclone Veda approche des Antilles françaises'),
     ).toBeTruthy();
+  });
+
+  it('clears the header by what it measured, not by a constant (#203)', async () => {
+    await renderHome();
+    await screen.findByText('Dernier point à 14h');
+
+    const padding = () =>
+      StyleSheet.flatten(
+        screen.getByTestId('stories-brulant').props.contentContainerStyle,
+      );
+    // Default text size: the old geometry, nothing moves.
+    expect(padding().paddingTop).toBe(59 + 6 + 56 + 12);
+    expect(padding().paddingBottom).toBe(34 + 72);
+
+    // Largest text size: the title block outgrows its default.
+    await fireEvent(screen.getByTestId('title-block'), 'layout', {
+      nativeEvent: { layout: { x: 0, y: 0, width: 393, height: 150 } },
+    });
+    expect(padding().paddingTop).toBe(59 + 6 + 150 + 12);
   });
 
   it('keeps the rendered Edition when pull-to-refresh fails offline', async () => {

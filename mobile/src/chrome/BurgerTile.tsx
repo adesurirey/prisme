@@ -26,16 +26,16 @@ import Reanimated, {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '@/theme';
 import { GlassPill } from './GlassPill';
-import { HOME_TITLE_TOP_PADDING } from './HomeHeader';
+import { PILL_SIZE, pillsRowTop } from './metrics';
 import { PrismeWordmark } from './PrismeWordmark';
 import { shareLink } from './share';
 
 // The wordmark rides the same line as the page's burger pill (issue
-// #198, the ChatGPT model): the header's pills row is 36pt high and
-// centers its 44pt pills, so that center sits at
-// insets.top + HOME_TITLE_TOP_PADDING + 18. The wordmark row is the
-// pill's own 44pt and starts 4pt higher to share the exact center.
-const WORDMARK_ROW_OFFSET = HOME_TITLE_TOP_PADDING - 4;
+// #198, the ChatGPT model): its row is the pill's own height and starts
+// where the header's pills row does at default text size, sharing the
+// exact center; at larger sizes the home pills follow the measured
+// title line and sit a little lower.
+const WORDMARK_ROW_OFFSET = pillsRowTop(0);
 
 // The site the tile shares — the brand's front door, not a route.
 const SITE_URL = 'https://leprisme.info';
@@ -159,17 +159,17 @@ const styles = StyleSheet.create({
     transformOrigin: '0 100% 0',
   },
   wordmarkRow: {
-    // The burger pill's own 44pt row — the wordmark and the share
+    // The burger pill's own row — the wordmark and the share
     // pill center on the burger's exact line (WORDMARK_ROW_OFFSET).
-    height: 44,
+    height: PILL_SIZE,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
     paddingHorizontal: 24,
   },
   sharePill: {
-    width: 44,
-    height: 44,
+    width: PILL_SIZE,
+    height: PILL_SIZE,
     paddingHorizontal: 0,
   },
   rows: {
