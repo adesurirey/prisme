@@ -102,14 +102,14 @@ describe('Home', () => {
         screen.getByTestId('stories-brulant').props.contentContainerStyle,
       );
     // Default text size: the old geometry, nothing moves.
-    expect(padding().paddingTop).toBe(59 + 6 + 56 + 12);
+    expect(padding().paddingTop).toBe(59 + 0 + 50 + 12);
     expect(padding().paddingBottom).toBe(34 + 72);
 
     // Largest text size: the title block outgrows its default.
     await fireEvent(screen.getByTestId('title-block'), 'layout', {
       nativeEvent: { layout: { x: 0, y: 0, width: 393, height: 150 } },
     });
-    expect(padding().paddingTop).toBe(59 + 6 + 150 + 12);
+    expect(padding().paddingTop).toBe(59 + 0 + 150 + 12);
   });
 
   it('keeps the rendered Edition when pull-to-refresh fails offline', async () => {

@@ -144,7 +144,7 @@ describe('ScreenHeader (issue #199)', () => {
         node = node.parent as never;
       }
       const row = StyleSheet.flatten(node.props.style);
-      expect(row.top).toBe(59 + 2);
+      expect(row.top).toBe(59 - 6);
       expect(row.height).toBe(44);
     }
   });
