@@ -292,6 +292,14 @@ export function Home() {
             keyExtractor={(story: Story) => story.id}
             refreshing={refreshing}
             onRefresh={refresh}
+            // iOS draws the scroll indicator from the very top, behind
+            // the fixed header: start it where the content starts. iOS
+            // already adds the safe-area top to the indicator inset
+            // (automaticallyAdjustsScrollIndicatorInsets), so it is
+            // left out here.
+            scrollIndicatorInsets={{
+              top: contentTopClearance(insets.top, headerBlock) - insets.top,
+            }}
             contentContainerStyle={{
               // The fixed header sits here at rest (amending #196/#197);
               // the content starts right below it and scrolls under the
