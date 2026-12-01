@@ -6,10 +6,33 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "7bc3a83c8804",
+      "outletId": "le-figaro",
+      "headline": "Luc Fontaine : « La condamnation en appel de Nicolas Sarkozy est un camouflet pour la Ve République »",
+      "url": "https://www.lefigaro.fr/vox/politique/luc-fontaine-la-condamnation-en-appel-de-nicolas-sarkozy-est-un-camouflet-pour-la-ve-republique-20261201",
+      "publishedAt": "2026-12-01T11:39:47.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/01/29799e3379c0557da3e224946180359a675aa2656637963e8b24725821650b93.jpg",
+      "frontPage": true,
+      "kind": "opinion",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "39e2f97057fe",
       "outletId": "europe-1",
       "headline": "Condamnation de Nicolas Sarkozy : \"Il n'y a pas eu d'argent libyen\" selon son avocat Christophe Ingrain",
       "url": "https://www.europe1.fr/police-justice/condamnation-de-nicolas-sarkozy-il-ny-a-pas-eu-dargent-libyen-selon-son-avocat-christophe-ingrain-1248445?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-01T10:53:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/01/09/untitled_5_1_6b0e875c0b8f9.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "d77bc5ea1367",
+      "outletId": "europe-1",
+      "headline": "Condamnation de Nicolas Sarkozy : «Il n'y a pas eu d'argent libyen», affirme son avocat Christophe Ingrain",
+      "url": "https://www.europe1.fr/police-justice/condamnation-de-nicolas-sarkozy-il-ny-a-pas-eu-dargent-libyen-affirme-son-avocat-christophe-ingrain-1248445?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
       "publishedAt": "2026-12-01T10:53:00.000Z",
       "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/01/09/untitled_5_1_6b0e875c0b8f9.jpg",
       "frontPage": false,
@@ -581,7 +604,7 @@
       "url": "https://www.lefigaro.fr/actualite-france/association-de-malfaiteurs-la-commodite-d-une-accusation-aux-contours-flous-20250925",
       "publishedAt": "2026-11-30T18:04:07.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2025/09/25/53df9da5463aabfa86730fbc11a83804cbd987b11dc416f00ccfd8c7b66213dd.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "opinion",
       "section": "politics",
       "everFrontPage": true
@@ -2115,9 +2138,19 @@
       "counts": {
         "gauche": 1,
         "centre": 1,
+        "droite": 2
+      },
+      "total": 4
+    },
+    {
+      "start": 1796122800000,
+      "end": 1796126400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
         "droite": 1
       },
-      "total": 3
+      "total": 1
     }
   ],
   "summaries": {

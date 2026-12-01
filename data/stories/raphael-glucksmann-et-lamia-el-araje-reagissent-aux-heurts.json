@@ -6,6 +6,16 @@
   "storyDay": "2026-11-30",
   "articles": [
     {
+      "id": "32aef4cd6f36",
+      "outletId": "liberation",
+      "headline": "Contre le Canon français, Glucksmann propose «les couscous de la République, les pots de la liberté, l’apéro de la solidarité»",
+      "url": "https://www.liberation.fr/politique/contre-le-canon-francais-glucksmann-propose-les-couscous-de-la-republique-les-pots-de-la-liberte-lapero-de-la-solidarite-20261201_SWCGA2J43FDBBGYFVJYPVGSUGE/",
+      "publishedAt": "2026-12-01T11:14:16.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "5b9003f00f4f",
       "outletId": "le-parisien",
       "headline": "Présidentielle 2027 : Glucksmann suggère d’organiser des « couscous de la République » plutôt que d’interdire les banquets du Canon français",
@@ -333,11 +343,35 @@
       "start": 1796122800000,
       "end": 1796126400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Libération rapporte que Raphaël Glucksmann propose d'organiser des rassemblements festifs comme «les couscous de la République, les pots de la liberté, l’apéro de la solidarité» en réponse au Canon français.",
+      "CNews précise que le candidat socialiste à la présidentielle 2027 a formulé cette proposition lors d'une intervention sur LCI, estimant que la gauche doit mener la bataille culturelle sur le terrain festif."
+    ],
+    "centre": [
+      "Le Parisien et BFMTV indiquent que Raphaël Glucksmann a suggéré sur le réseau social X de créer des banquets alternatifs baptisés «couscous de la République» plutôt que d'interdire le Canon français.",
+      "BFMTV dénombre sept policiers et cinq participants blessés lors des incidents survenus à Biarritz.",
+      "Lamia El Araje, première adjointe PS au maire de Paris, qualifie le Canon français de «projet séparatiste» sur le plateau de BFMTV, tandis que le cofondateur Pierre-Alexandre de Boisse affirme l'absence de projet politique."
+    ],
+    "droite": [
+      "Europe 1 et CNews relatent les violences survenues samedi 28 novembre en marge du banquet du Canon français à Biarritz, ayant fait douze blessés dont sept policiers.",
+      "Europe 1 souligne la détermination des habitués à maintenir les prochains rassemblements prévus, notamment à Vannes le samedi 5 décembre malgré les tensions, et rapporte les déclarations de l'eurodéputé Les Républicains François-Xavier Bellamy.",
+      "CNews rappelle que ces incidents font suite à des demandes d'interdiction de ces événements formulées par plusieurs élus de gauche qui accusent le rassemblement de propager des idées d'extrême droite."
+    ]
+  },
+  "differences": [
+    "La gauche se focalise exclusivement sur la proposition politique et culturelle de Raphaël Glucksmann en réponse aux tensions.",
+    "Le centre combine le suivi factuel du bilan des blessés, la proposition de Glucksmann et des entretiens avec des personnalités politiques ou organisateurs.",
+    "La droite met en avant le récit des violences subies à Biarritz, la mobilisation des participants et la position des Républicains face à la polémique."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-01T12:01:45.971Z"
 }
