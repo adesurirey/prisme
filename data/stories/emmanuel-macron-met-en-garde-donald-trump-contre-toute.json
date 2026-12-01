@@ -1,10 +1,33 @@
 {
   "id": "d59f62cc1c14",
   "slug": "emmanuel-macron-met-en-garde-donald-trump-contre-toute",
-  "title": "Emmanuel Macron met en garde Donald Trump contre toute ingérence dans la présidentielle française",
+  "title": "Emmanuel Macron appelle Donald Trump à ne pas s'ingérer dans l'élection présidentielle française",
   "createdAt": "2026-12-01T00:01:34.555Z",
   "storyDay": "2026-12-01",
   "articles": [
+    {
+      "id": "3ff09c4d5c8c",
+      "outletId": "20-minutes",
+      "headline": "Présidentielle 2027 : Macron demande à Trump de rester à l’écart de la campagne",
+      "url": "https://www.20minutes.fr/politique/4267007-20261201-presidentielle-2027-macron-demande-trump-rester-ecart-campagne?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-01T00:26:29.000Z",
+      "imageUrl": "https://img.20mn.fr/PURSsVweSr60QurCVV4boSk/1200x768_19-juin-2026-evian-les-bains-haute-savoie-france-le-president-americain-donald-trump-a-gauche-serre-la-main-du-president-francais-emmanuel-macron-a-droite-avant-le-debut-de-leur-reunion-bilaterale-en-marge-du-sommet-du-g7-a-l-hotel-royal-evian-le-15-juin-2026-a-evian-les-bains-en-france-image-de-credit-daniel-torok-maison-blanche-planet-pix-via-zuma-press-wire-20260619-zaa-p138-052-zeus-2606191835",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
+      "id": "f9cf6c745d18",
+      "outletId": "le-monde",
+      "headline": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html",
+      "publishedAt": "2026-12-01T00:14:58.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/26/423/0/5080/2540/644/322/60/0/e5eec28_ftp-1-3t21g51jbg8p-2026-11-26t102128z-514977514-rc2lvoabzihj-rtrmadp-3-eu-summit.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "00264171e137",
       "outletId": "le-parisien",
@@ -40,7 +63,7 @@
     }
   ],
   "topicId": "d59f62cc1c14",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -278,11 +301,33 @@
       "start": 1796083200000,
       "end": 1796086800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Emmanuel Macron a demandé à Donald Trump de ne pas « s'ingérer » dans la campagne pour l'élection présidentielle de 2027.",
+      "Le chef de l'État a rappelé lors d'un entretien avec le média américain Politico qu'il ne s'était lui-même jamais immiscé dans la politique intérieure des États-Unis."
+    ],
+    "centre": [
+      "Le président français a exhorté Donald Trump à rester à l'écart de la course vers l'Élysée lors d'une interview accordée à Politico.",
+      "Emmanuel Macron a mis en garde son homologue américain en estimant qu'« il vaut mieux ne pas s'ingérer dans les élections des autres »."
+    ],
+    "droite": [
+      "Emmanuel Macron a mis en garde Donald Trump contre toute interférence dans le prochain scrutin présidentiel français.",
+      "Le président français a formulé cette demande auprès du média Politico en invoquant le principe du respect mutuel entre les nations."
+    ]
+  },
+  "differences": [
+    "La gauche met en avant la date du scrutin de 2027 et l'argument d'une stricte réciprocité politique avec Washington.",
+    "Le centre privilégie la citation directe de la mise en garde présidentielle en insistant sur la règle du non-interventionnisme.",
+    "La droite insiste sur le fondement diplomatique de la démarche en soulignant la notion de respect mutuel entre nations."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-01T01:01:36.484Z"
 }
