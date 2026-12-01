@@ -6,6 +6,29 @@
   "storyDay": "2026-11-30",
   "articles": [
     {
+      "id": "eab8b4408ff4",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, grève du 1ᵉʳ décembre : suivez les manifestations avec nos envoyés spéciaux à Paris, Lyon, Marseille, Toulouse et Lille",
+      "url": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-suivez-les-manifestations-avec-nos-envoyes-speciaux-a-paris-lyon-marseille-toulouse-et-lille_6816914_3224.html",
+      "publishedAt": "2026-12-01T08:04:37.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/01/209/0/1029/514/644/322/60/0/1a55d4b_upload-1-n9hsshsi7hz9-5h9a2025.jpg",
+      "frontPage": true,
+      "kind": "live",
+      "section": "society",
+      "everFrontPage": true
+    },
+    {
+      "id": "3bc39cce5839",
+      "outletId": "tf1-info",
+      "headline": "Grève du 1ᵉʳ décembre : fonctionnaires et salariés dans la rue, écoles bloquées... à quoi s'attendre ce mardi ?",
+      "url": "https://www.tf1info.fr/societe/greve-mardi-1-decembre-2026-fonctionnaires-et-salaries-dans-la-rue-ecoles-bloquees-transports-a-quoi-s-attendre-aujourd-hui-2479044.html",
+      "publishedAt": "2026-12-01T07:39:10.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/682/greve-publique-nantes-17-novembre-2026-74766e-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "2b1ad77e5989",
       "outletId": "bfmtv",
       "headline": "INFO BFMTV. Grève du 1er décembre: 10.000 à 20.000 manifestants attendus à Paris, peu de débordements anticipés",
@@ -34,7 +57,7 @@
       "url": "https://www.lefigaro.fr/social/en-direct-greve-du-1er-decembre-les-syndicats-descendent-a-nouveau-dans-la-rue-pour-les-salaires-dans-le-public-et-le-prive-20261201",
       "publishedAt": "2026-12-01T06:10:03.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/30/396b8b584675c47ac3501cf4945283dda0a5eef7e35e27d3b0133d428b63bd5a.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "economy",
       "everFrontPage": true
@@ -57,7 +80,7 @@
       "url": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-nouvelle-journee-de-mobilisation-dans-la-fonction-publique-a-l-appel-de-l-intersyndicale_6816914_3224.html",
       "publishedAt": "2026-12-01T04:00:10.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/17/541/0/5646/2823/644/322/60/0/07c73b4_ftp-1-wckvfwnn6kvy-2026-11-17t132429z-1159975372-rc2ppoav2xqg-rtrmadp-3-france-protest.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "politics",
       "everFrontPage": true
@@ -135,26 +158,6 @@
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796022000000,
-      "end": 1796025600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796025600000,
-      "end": 1796029200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796029200000,
       "end": 1796032800000,
@@ -374,6 +377,26 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1796108400000,
+      "end": 1796112000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1796112000000,
+      "end": 1796115600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {

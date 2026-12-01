@@ -6,6 +6,28 @@
   "storyDay": "2026-11-29",
   "articles": [
     {
+      "id": "e5aaa7b97704",
+      "outletId": "franceinfo",
+      "headline": "\"C'est dur pour le pays et pour son image à l'international\", réagit Jean-Noël Barrot après la condamnation de Nicolas Sarkozy",
+      "url": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/c-est-dur-pour-le-pays-et-pour-son-image-a-l-international-reagit-jean-noel-barrot-apres-la-condamnation-de-nicolas-sarkozy_8308224.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-01T08:25:56.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/t9NsNrFctkY5Bspgt51aCRwWSXg/149x0:1124x548/432x243/filters:format(jpg)/2026/12/01/6b0e7f4f1fee8179778987.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "ba1d9acf1f99",
+      "outletId": "atlantico",
+      "headline": "Condamnation de Nicolas Sarkozy dans l'affaire libyenne : un jugement entre ambiguïté et légère mansuétude",
+      "url": "https://atlantico.fr/article/decryptage/condamnation-nicolas-sarkozy-appel-affaire-libyenne-immunite-mansuetude-gregory-levy",
+      "publishedAt": "2026-12-01T08:11:00.000Z",
+      "imageUrl": "https://atlantico.codexcdn.net/assets/asEGlA34SVEn9dI8j.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "55a52108b812",
       "outletId": "le-parisien",
       "headline": "« Nicolas Sarkozy veut voir son innocence reconnue » : après la condamnation dans l’affaire libyenne, ses avocats rapportent la « déception » de l’ex-président",
@@ -433,7 +455,7 @@
       "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/proces-du-financement-libyen-reconnu-coupable-en-appel-nicolas-sarkozy-ira-t-il-en-prison-0e628202-ecda-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-11-30T18:16:14.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjExN2YxYTZiYzYzN2YzYjRjNzA0ZjBmYWI5ZGEyY2JmOWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3ed5890520b3d5c53d12ad6ef22325b192832921fa5ba5301c283b9273abae52",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -2025,11 +2047,11 @@
       "start": 1796112000000,
       "end": 1796115600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
