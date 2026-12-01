@@ -6,13 +6,35 @@
   "storyDay": "2026-11-30",
   "articles": [
     {
+      "id": "f35f53570ba7",
+      "outletId": "le-figaro",
+      "headline": "Tempête en Californie : les rues de Los Angeles transformées en torrents dangereux",
+      "url": "https://www.lefigaro.fr/international/tempete-en-californie-les-rues-de-los-angeles-transformees-en-torrents-dangereux-20261201",
+      "publishedAt": "2026-12-01T22:56:19.000Z",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "6d9960d5f17b",
+      "outletId": "cnews",
+      "headline": "États-Unis : les images impressionnantes des inondations à Los Angeles (vidéo)",
+      "url": "https://www.cnews.fr/monde/2026-12-01/etats-unis-les-images-impressionnantes-des-inondations-los-angeles-video-1964696",
+      "publishedAt": "2026-12-01T22:03:43.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-01t212601z_357141275_rc28zoakbo2k_rtrmadp_3_usa-weather-california-taille1200_6b0f41a0474ea.jpg?h=1375a97a&itok=Q-HITPHF",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "dd3da5e84d64",
       "outletId": "le-monde",
       "headline": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
       "url": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
       "publishedAt": "2026-12-01T16:58:45.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/30/316/0/4800/2400/644/322/60/0/9971f14_ftp-1-7lvwvnf4lke9-afp-d93v6t7.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -86,60 +108,10 @@
     }
   ],
   "topicId": "ab2f3953779e",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796058000000,
-      "end": 1796061600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796061600000,
-      "end": 1796065200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796065200000,
-      "end": 1796068800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796068800000,
-      "end": 1796072400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796072400000,
-      "end": 1796076000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796076000000,
       "end": 1796079600000,
@@ -329,30 +301,90 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796144400000,
+      "end": 1796148000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796148000000,
+      "end": 1796151600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796151600000,
+      "end": 1796155200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796155200000,
+      "end": 1796158800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796158800000,
+      "end": 1796162400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796162400000,
+      "end": 1796166000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 2
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "La ville de Los Angeles est placée en alerte maximale face à des risques d'inondations potentiellement mortelles.",
-      "De grands sites touristiques ferment leurs portes et de nombreuses écoles du sud de la Californie suspendent leurs cours.",
-      "Le service météorologique national qualifie la tempête de très grave et met en garde contre la minimisation des risques sur les réseaux sociaux."
+      "La ville de Los Angeles se prépare à subir un réveil sous des pluies diluviennes et de dangereuses crues.",
+      "Le service météorologique américain a émis une alerte maximale face à des inondations qualifiées de potentiellement mortelles.",
+      "Les intempéries menacent une cité déjà fragilisée par des incendies passés et par le phénomène climatique El Niño."
     ],
     "centre": [
-      "Los Angeles se prépare à subir de violentes intempéries marquées par des pluies diluviennes et des risques de crues.",
-      "La municipalité est déjà fragilisée par le cumul de tempêtes successives, de violents incendies et les répercussions du phénomène climatique El Niño."
+      "Les services de la météo nationale ont activé leur niveau d'alerte le plus élevé en raison d'une violente tempête.",
+      "De grands sites touristiques ainsi que de nombreuses écoles du sud de la Californie ont choisi de garder leurs portes closes."
     ],
     "droite": [
-      "Les autorités ont déclenché le niveau d'alerte maximal en raison de précipitations extrêmes pouvant atteindre dix centimètres en vingt-quatre heures.",
-      "La maire Karen Bass exhorte les habitants à privilégier le télétravail pour faire face aux menaces d'inondations, de chutes d'arbres et de coulées de boue.",
-      "Le centre droit insiste particulièrement sur la vulnérabilité accrue des zones précédemment touchées par les incendies de 2025."
+      "Los Angeles a été placée en état d'alerte maximale en raison de précipitations pouvant atteindre quinze centimètres selon les zones.",
+      "Les services météo exhortent la population à éviter les déplacements et à ignorer les réseaux sociaux minimisant la tempête.",
+      "La maire Karen Bass a demandé aux habitants de télétravailler pour faire face aux risques de coulées de boue et de chutes d'arbres."
     ]
   },
   "differences": [
-    "La gauche privilégie un compte rendu axé sur les mesures préventives concrètes prises par les institutions, comme la fermeture des écoles et des sites touristiques.",
-    "Le centre adopte un angle descriptif axé sur le cumul des crises climatiques successives qui fragilisent le territoire.",
-    "La droite se distingue en détaillant précisément les consignes de la maire Karen Bass et les données chiffrées communiquées par les services météorologiques, tout en intégrant les nuances du centre droit sur les zones incendiées."
+    "La gauche met principalement l'accent sur la vulnérabilité historique de la ville face aux incendies récurrents et au phénomène climatique El Niño.",
+    "Le centre insiste en priorité sur les mesures concrètes de précaution prises localement, telles que la fermeture des écoles et des sites touristiques.",
+    "La droite privilégie la citation des consignes d'alerte absolue formulées par les services météorologiques et l'appel de la municipalité au télétravail."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-01T19:01:34.725Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-01T23:01:30.658Z"
 }

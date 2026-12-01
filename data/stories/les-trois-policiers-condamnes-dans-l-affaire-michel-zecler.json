@@ -1,10 +1,21 @@
 {
   "id": "08a59335a0d6",
   "slug": "les-trois-policiers-condamnes-dans-l-affaire-michel-zecler",
-  "title": "Les trois policiers condamnés dans l'affaire Michel Zecler renoncent à faire appel",
+  "title": "Les trois policiers condamnés dans l'affaire Michel Zecler renoncent à faire appel et sont définitivement condamnés",
   "createdAt": "2026-12-01T22:01:34.834Z",
   "storyDay": "2026-12-01",
   "articles": [
+    {
+      "id": "32d9f974a046",
+      "outletId": "huffpost",
+      "headline": "Il n’y aura pas d’autres procès pour les trois policiers qui ont tabassé Michel Zecler",
+      "url": "https://www.huffingtonpost.fr/france/article/il-n-y-aura-pas-d-autres-proces-pour-les-trois-policiers-qui-ont-tabasse-michel-zecler_368117.html",
+      "publishedAt": "2026-12-01T22:20:09.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/11/10/88/0/3707/2085/0/0/60/0/e83a8f8_upload-1-cpnrecjxbtq5-afp-20261109-d6wg8uk-v2-highres-francepoliceassaulttrial.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "583329a5ad9c",
       "outletId": "le-parisien",
@@ -51,7 +62,7 @@
     }
   ],
   "topicId": "08a59335a0d6",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -289,11 +300,33 @@
       "start": 1796162400000,
       "end": 1796166000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Les trois anciens policiers condamnés pour l'agression de Michel Zecler ont renoncé à faire appel, rendant leur peine définitive.",
+      "Ils écopent de peines d'un à deux ans de prison ferme assorties de la circonstance aggravante de racisme."
+    ],
+    "centre": [
+      "Les trois policiers impliqués dans l'affaire Michel Zecler ont choisi de ne pas faire appel.",
+      "Leurs condamnations prononcées pour avoir passé à tabac le producteur de musique sont désormais définitives."
+    ],
+    "droite": [
+      "Les trois fonctionnaires de police impliqués dans l'affaire Michel Zecler renoncent à tout recours.",
+      "Leurs condamnations prononcées pour les faits de violences commis en 2020 sont actées définitivement."
+    ]
+  },
+  "differences": [
+    "La presse de gauche insiste explicitement sur la qualification pénale de la circonstance aggravante de racisme et le détail de l'incarcération des agents.",
+    "La presse du centre se focalise sobrement sur l'absence de recours et le caractère définitif de la décision judiciaire.",
+    "La presse de droite rappelle le contexte temporel des faits de 2020 et l'ensemble du quantum des peines prononcées contre les mis en cause."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-01T23:01:30.658Z"
 }
