@@ -6,6 +6,17 @@
   "storyDay": "2026-12-01",
   "articles": [
     {
+      "id": "7e83cfaf562c",
+      "outletId": "rfi",
+      "headline": "L'américain Ford arrêtera la production de voitures en Allemagne en 2028",
+      "url": "https://www.rfi.fr/fr/europe/20261201-l-am%C3%A9ricain-ford-arr%C3%AAtera-la-production-de-voitures-en-allemagne-en-2028",
+      "publishedAt": "2026-12-01T21:02:37.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/28088260-edca-11f1-abc8-7f8fe5b7a3f8/w:1024/p:16x9/2026-12-01T095021Z-2910157-RC2MDBAX2E9C-RTRMADP-3-AUTOS-FORD-GERMANY.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "c674a4f0d62a",
       "outletId": "liberation",
       "headline": "Automobile : Ford va arrêter la production de voitures en Allemagne en 2028",
@@ -51,30 +62,10 @@
     }
   ],
   "topicId": "001075cb58ed",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796068800000,
-      "end": 1796072400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796072400000,
-      "end": 1796076000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796076000000,
       "end": 1796079600000,
@@ -294,6 +285,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796155200000,
+      "end": 1796158800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796158800000,
+      "end": 1796162400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le site historique de Cologne arrêtera la production automobile en juin 2028, entraînant la suppression de 2 300 emplois principalement dans le montage et l'administration.",
+      "Le comité d'entreprise fustige la courte vue de la direction face à cette restructuration.",
+      "Le Monde relève que l'usine de Cologne fonctionnait sans coentreprise, contrairement au futur site de Valence qui s'associera avec le groupe chinois Geely."
+    ],
+    "centre": [
+      "Le constructeur américain Ford fermera sa dernière usine allemande à Cologne en 2028, accentuant la crise de l'industrie automobile allemande.",
+      "Cette décision fait suite aux difficultés du secteur face à la concurrence chinoise, aux droits de douane américains et aux coûts de production élevés.",
+      "Le groupe justifie sa décision par l'absence de perspectives pour une production rentable de véhicules sur ce site."
+    ],
+    "droite": [
+      "Ford mettra un terme à la production de voitures en Allemagne en juin 2028, actant la fermeture d'une partie de son usine centenaire de Cologne.",
+      "La direction invoque la nécessité de rendre le groupe plus compétitif et rentable en Europe face aux coûts de l'énergie et à la concurrence asiatique foudroyante.",
+      "Cette fermeture représente un nouveau coup dur pour le secteur automobile du Vieux Continent."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur le volet social avec la suppression des 2 300 emplois et la colère du comité d'entreprise dénonçant le court-termisme, tout en soulignant la singularité de l'usine de Cologne sans coentreprise.",
+    "Le centre contextualise la décision dans la crise globale de l'industrie automobile allemande, frappée par la concurrence chinoise, les droits de douane et les coûts élevés.",
+    "La droite insiste sur les motifs économiques et stratégiques de rentabilité avancés par la direction, tout en qualifiant la fermeture de revers majeur pour l'industrie européenne."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-01T22:01:34.834Z"
 }
