@@ -6,6 +6,17 @@
   "storyDay": "2026-12-01",
   "articles": [
     {
+      "id": "ff41084ecde6",
+      "outletId": "franceinfo",
+      "headline": "Le Sénégal appelle la France à \"ouvrir l'intégralité des archives\" sur le massacre de tirailleurs à Thiaroye en 1944",
+      "url": "https://www.franceinfo.fr/monde/afrique/senegal/le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives-sur-le-massacre-de-tirailleurs-a-thiaroye-en-1944_8310045.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-01T20:35:21.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/PGkWMzCpm1OGOszpCg1GQowt9rU/0x257:4032x2525/432x243/filters:format(jpg)/2026/12/01/6b0f2e8b2ad1a348970710.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "9ea56d930442",
       "outletId": "le-monde",
       "headline": "Massacre de Thiaroye : le Sénégal appelle la France à « ouvrir l’intégralité des archives »",
@@ -40,20 +51,10 @@
     }
   ],
   "topicId": "692a4f47d31d",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796068800000,
-      "end": 1796072400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796072400000,
       "end": 1796076000000,
@@ -283,6 +284,38 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1796155200000,
+      "end": 1796158800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le président sénégalais Bassirou Diomaye Faye exhorte Paris à restituer la totalité des documents sur la tuerie de Thiaroye en 1944.",
+      "Le nombre réel de victimes de ce massacre de tirailleurs sénégalais reste incertain en raison des zones d'ombre persistant sur l'identité des défunts et leurs tombes."
+    ],
+    "centre": [
+      "Le chef de l'État sénégalais Bassirou Diomaye Faye réclame l'accès complet aux dossiers de la tuerie de Thiaroye, 82 ans après les faits.",
+      "Les chercheurs estiment que le bilan officiel de 70 morts est largement sous-évalué par rapport à la réalité du massacre."
+    ],
+    "droite": [
+      "Le président du Sénégal Bassirou Diomaye Faye demande à la France la transparence totale sur les archives du massacre de Thiaroye.",
+      "Cette interpellation intervient dans le prolongement de la reconnaissance par Emmanuel Macron en 2024 du caractère de massacre des événements de Thiaroye."
+    ]
+  },
+  "differences": [
+    "Le camp gauche insiste sur les incertitudes persistantes entourant l'identification des victimes, les lieux d'inhumation et le bilan exact de la répression.",
+    "Le camp centre met l'accent sur l'ancienneté du drame, survenu il y a 82 ans, et sur la sous-évaluation des pertes humaines par les recherches actuelles.",
+    "Le camp droite centre son analyse sur la continuité diplomatique en reliant cette exigence mémorielle à la reconnaissance officielle prononcée par Emmanuel Macron en 2024."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-01T21:01:38.201Z"
 }
