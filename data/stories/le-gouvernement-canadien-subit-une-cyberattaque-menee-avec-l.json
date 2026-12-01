@@ -17,6 +17,28 @@
       "section": "world"
     },
     {
+      "id": "be4760bdfbbb",
+      "outletId": "rfi",
+      "headline": "Le gouvernement canadien ciblé par une cyberattaque menée avec l'aide de l'IA",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-le-gouvernement-canadien-cibl%C3%A9-par-une-cyberattaque-men%C3%A9e-avec-l-aide-de-l-ia",
+      "publishedAt": "2026-12-01T05:58:20.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/29eaac22-7712-11ec-8bf6-005056bf30b7/w:1024/p:16x9/cyberattaque__w1200.png",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "51bc0808b796",
+      "outletId": "franceinfo",
+      "headline": "Le gouvernement canadien a été ciblé par une cyberattaque menée avec l'aide de l'intelligence artificielle",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-gouvernement-canadien-a-ete-cible-par-une-cyberattaque-menee-avec-l-aide-de-l-intelligence-artificielle_8308035.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-01T05:58:13.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/WVG28w0YaXMTZieMs3YkiA0ayWk/0x216:4000x2466/432x243/filters:format(jpg)/2026/12/01/6b0e61c66b707150850434.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "0c5ed79d80ae",
       "outletId": "le-parisien",
       "headline": "« Je prends cet incident très au sérieux » : le gouvernement canadien victime d’une cyberattaque menée avec l’aide de l’IA",
@@ -46,14 +68,14 @@
       "url": "https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201",
       "publishedAt": "2026-12-01T04:03:26.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/01/10c5aacbbe0d25d09c003b3d023625426aec8b675e40b636ec62177f91eafc3e.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
     }
   ],
   "topicId": "60042a5775fb",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -291,11 +313,33 @@
       "start": 1796101200000,
       "end": 1796104800000,
       "counts": {
-        "gauche": 0,
-        "centre": 2,
+        "gauche": 1,
+        "centre": 3,
         "droite": 0
       },
-      "total": 2
+      "total": 4
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le gouvernement du Canada a révélé lundi 30 novembre avoir subi une cyberattaque menée avec l'intelligence artificielle.",
+      "Une faille de cybersécurité a touché un portail fédéral de gestion des licences d'exportations militaires."
+    ],
+    "centre": [
+      "Les autorités canadiennes ont annoncé lundi 30 novembre que leurs réseaux fédéraux ont été la cible d'une cyberattaque assistée par l'intelligence artificielle.",
+      "La ministre des Affaires étrangères a indiqué qu'une faille de cybersécurité a compromis un site de contrôle des licences d'exportations d'armes, un incident pris très au sérieux par Ottawa."
+    ],
+    "droite": [
+      "Ottawa a détecté lundi plusieurs cyberattaques impliquant l'utilisation de l'intelligence artificielle contre ses réseaux fédéraux.",
+      "Ces intrusions ont notamment atteint un site officiel chargé des licences d'exportations militaires."
+    ]
+  },
+  "differences": [
+    "La gauche met en avant la nature précise de la faille affectant les exportations militaires en reprenant l'expression officielle.",
+    "Le centre insiste sur la gravité de l'incident qualifié de menace mondiale et rapporte directement la réaction de l'exécutif canadien.",
+    "La droite insiste sur le caractère multiple des cyberattaques détectées par Ottawa en lien avec l'intelligence artificielle."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-01T07:01:41.682Z"
 }

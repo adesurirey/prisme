@@ -6,6 +6,29 @@
   "storyDay": "2026-12-01",
   "articles": [
     {
+      "id": "c7cee44e9bc1",
+      "outletId": "tf1-info",
+      "headline": "Ukraine : Zelensky évoque des garanties de sécurité \"concrètes\" avec le chef des forces armées américaines en Europe",
+      "url": "https://www.tf1info.fr/international/guerre-en-ukraine-zelensky-evoque-des-garanties-de-securite-concretes-avec-le-chef-des-forces-armees-americaines-en-europe-2479124.html",
+      "publishedAt": "2026-12-01T06:59:44.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/682/zelensky-copenhague-conference-presse-10-nov-2026-6587ae-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "3eb58fab2bb5",
+      "outletId": "20-minutes",
+      "headline": "EN DIRECT Guerre en Ukraine : Zelensky a rencontré le chef des forces américaines en Europe…",
+      "url": "https://www.20minutes.fr/monde/ukraine/4267028-20261201-direct-guerre-ukraine-zelensky-rencontre-chef-forces-americaines-europe?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-01T05:38:49.000Z",
+      "imageUrl": "https://img.20mn.fr/0Xvss79YTGazwqc4IgxYQik/1200x768_le-president-volodymyr-zelenskyj-au-sommet-de-l-ue-a-dublin-le-12-novembre-2026-visite-de-travail-du-president-de-l-ukraine-en-irlande-pour-participer-au-9e-sommet-de-la-communaute-politique-europeenne-service-de-presse-du-president-de-l-ukraine-via-sven-simon-fotoagent-632729674-service-de-presse-du-president-de-l-ukraine-dpa-sipa-2611130930",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "301238ec1eea",
       "outletId": "le-parisien",
       "headline": "« Des options concrètes en matière de garanties de sécurité » : Zelensky content de sa discussion avec le chef des forces américaines en Europe",
@@ -41,30 +64,10 @@
     }
   ],
   "topicId": "84f89ae16031",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796014800000,
-      "end": 1796018400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796018400000,
-      "end": 1796022000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796022000000,
       "end": 1796025600000,
@@ -284,6 +287,48 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796101200000,
+      "end": 1796104800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1796104800000,
+      "end": 1796108400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le président ukrainien Volodymyr Zelensky s'est entretenu ce mardi avec le général Alexus Grynkewich, commandant des forces armées américaines en Europe.",
+      "Cette rencontre s'inscrit dans le cadre du suivi quotidien en direct des opérations militaires et diplomatiques du conflit russo-ukrainien."
+    ],
+    "centre": [
+      "Volodymyr Zelensky a rencontré le général américain Alexus Grynkewich pour discuter de propositions concrètes sur les garanties de sécurité post-conflit.",
+      "Le président ukrainien a fait état d'avancées positives à l'issue de cet entretien avec le commandant suprême des forces alliées en Europe."
+    ],
+    "droite": [
+      "Le président ukrainien s'est entretenu avec le général Alexus Grynkewich au sujet des garanties de sécurité exigées par Kiev en cas d'issue diplomatique.",
+      "TF1 Info rapporte par ailleurs que les négociateurs américains Kushner et Witkoff ont salué des échanges intenses et sérieux lors de ces discussions."
+    ]
+  },
+  "differences": [
+    "La gauche privilégie un suivi en direct et continu des opérations sans mettre en avant de nouvelles annonces diplomatiques spécifiques.",
+    "Le centre insiste sur la nature concrète des propositions de garanties de sécurité discutées avec le commandement militaire américain.",
+    "La droite, enrichie par les précisions du centre droit, met l'accent sur la perspective d'une issue diplomatique et l'implication des négociateurs américains."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-01T07:01:41.682Z"
 }
