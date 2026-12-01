@@ -6,6 +6,17 @@
   "storyDay": "2026-11-30",
   "articles": [
     {
+      "id": "f51bb4db1542",
+      "outletId": "le-figaro",
+      "headline": "Tempête en Californie : Los Angeles en alerte maximale face aux risques d’inondations «potentiellement mortelles»",
+      "url": "https://www.lefigaro.fr/international/tempete-en-californie-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles-20261201",
+      "publishedAt": "2026-12-01T12:45:36.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/01/9f226645865710a562e41ad04edb2ab5e2bd9b5b8fcf1fd4c1260515fd7a2b44.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "93e7c5653078",
       "outletId": "liberation",
       "headline": "Tempête en Californie : des inondations «potentiellement mortelles» redoutées à Los Angeles",
@@ -52,50 +63,10 @@
     }
   ],
   "topicId": "ab2f3953779e",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796029200000,
-      "end": 1796032800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796032800000,
-      "end": 1796036400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796036400000,
-      "end": 1796040000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796040000000,
-      "end": 1796043600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796043600000,
       "end": 1796047200000,
@@ -295,6 +266,68 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796115600000,
+      "end": 1796119200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796119200000,
+      "end": 1796122800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796122800000,
+      "end": 1796126400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796126400000,
+      "end": 1796130000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La maire Karen Bass et le service météorologique national alertent les habitants de Los Angeles face à des crues potentiellement mortelles et des pluies diluviennes attendues ce mardi 1er décembre.",
+      "Le Monde met en garde contre les réseaux sociaux qui minimisent l'événement, tandis que Libération rappelle la vulnérabilité de la ville face à El Niño et aux incendies passés."
+    ],
+    "centre": [
+      "Los Angeles se prépare à subir de violentes intempéries avec des précipitations massives concentrées sur un temps très court.",
+      "Les autorités soulignent la vulnérabilité accrue des zones déjà touchées par les incendies de 2025 et les impacts du phénomène climatique El Niño."
+    ],
+    "droite": [
+      "La maire Karen Bass enjoint les administrés de Los Angeles à privilégier le télétravail pour faire face aux risques majeurs d'inondations et de coulées de boue.",
+      "Le Figaro relaie les consignes d'alerte maximale face aux dangers liés aux vents violents, aux chutes d'arbres et aux crues menaçant des vies humaines."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur le contexte climatique global et la nécessité de contrer la minimisation de la tempête sur les réseaux sociaux.",
+    "Le centre privilégie une approche technique en mettant en avant la vulnérabilité structurelle des secteurs déjà meurtris par les incendies récents.",
+    "La droite centre son analyse sur les consignes pratiques d'urgence et l'appel direct au télétravail lancé par la municipalité."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-01T13:01:43.576Z"
 }
