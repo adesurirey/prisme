@@ -1,10 +1,33 @@
 {
   "id": "a437f139408f",
   "slug": "la-russie-frappe-kiev-en-plein-jour-et-tue-cinq-personnes-alors",
-  "title": "Guerre en Ukraine : la Russie frappe Kiev en plein jour et fait au moins cinq morts",
+  "title": "Guerre en Ukraine : la Russie frappe Kiev en plein jour faisant plusieurs morts",
   "createdAt": "2026-12-02T03:01:28.136Z",
   "storyDay": "2026-12-01",
   "articles": [
+    {
+      "id": "ed433de6d970",
+      "outletId": "le-figaro",
+      "headline": "Guerre en Ukraine : au moins huit morts dans des frappes russes à Kiev, l’ambassade d’Allemagne ciblée par des drones",
+      "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-au-moins-huit-morts-dans-des-frappes-russes-a-kiev-l-ambassade-d-allemagne-ciblee-par-des-drones-20261202",
+      "publishedAt": "2026-12-02T15:52:58.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1200x900_crop/2026/12/02/a0b45aab40bb74b1c3cef6775ef5cf6b4d7f681620437199f6f9d32bc35af002.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "09d9c5ab6d23",
+      "outletId": "bfmtv",
+      "headline": "Guerre en Ukraine: une attaque d'un probable drone russe provoque un incendie dans le centre de Kiev",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-une-attaque-d-un-probable-drone-russe-provoque-un-incendie-dans-le-centre-de-kiev_VN-202612020626.html",
+      "publishedAt": "2026-12-02T15:07:04.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ScrM2uGjjj194XGkl2dSBFugrgM=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-une-attaque-d-un-probable-drone-russe-provoque-un-incendie-dans-le-centre-de-Kiev-2394556.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "18889d9e4c95",
       "outletId": "bfmtv",
@@ -134,19 +157,9 @@
     }
   ],
   "topicId": "e2d3468bc0ed",
-  "titledArticleCount": 9,
+  "titledArticleCount": 13,
   "section": "world",
   "activity": [
-    {
-      "start": 1796137200000,
-      "end": 1796140800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796140800000,
       "end": 1796144400000,
@@ -376,32 +389,44 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796223600000,
+      "end": 1796227200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "everInEdition": true,
   "summaries": {
     "gauche": [
-      "Une frappe russe a tué six personnes sur une gare routière en Ukraine, selon un bilan relayé par 20 Minutes.",
-      "Le secrétaire général de l'OTAN Mark Rutte a déclaré à Bruxelles que l'Alliance atlantique est plus puissante que la Russie.",
-      "Les autorités américaines ont exprimé leur crainte de voir le conflit russo-ukrainien se métastaser."
+      "Le journal Le Monde et le site 20 Minutes rapportent une attaque de drones russes sur Kiev faisant 4 morts et 17 blessés, tandis qu'une frappe distincte sur une gare routière à Kharkiv cause 6 morts et 13 blessés.",
+      "Volodymyr Zelensky réclame des moyens supplémentaires de défense antiaérienne face à ces bombardements.",
+      "Le secrétaire général de l'OTAN, Mark Rutte, déclare depuis Bruxelles que l'Alliance est plus puissante que la Russie et que cette dernière ne peut vaincre ses forces armées.",
+      "Les Américains expriment par ailleurs leur crainte que le conflit ne se métastase."
     ],
     "centre": [
-      "La Russie a mené une rare attaque en plein jour en tirant une quarantaine de missiles et une centaine de drones sur l'Ukraine.",
-      "Les frappes sur Kiev ont fait au moins cinq morts et près de soixantaine de blessés, d'après les bilans de Volodymyr Zelensky et Vitali Klitschko.",
-      "Deux avions de chasse polonais ont intercepté un appareil russe au-dessus de la mer Baltique."
+      "La Russie mène une rare attaque en plein jour en tirant une quarantaine de missiles et une centaine de drones sur l'Ukraine.",
+      "Le bilan des bombardements à Kiev fait état d'au moins cinq civils tués et d'une soixantaine de blessés, d'après les chiffres communiqués par le président Volodymyr Zelensky et le maire Vitali Klitschko.",
+      "La Pologne intercepte un avion militaire russe au-dessus de la mer Baltique au cours de la même période.",
+      "Des dégâts matériels sont également signalés dans le centre de Kiev, notamment des véhicules touchés et l'immeuble de l'Opéra frappé par un drone."
     ],
     "droite": [
-      "Moscou a affirmé avoir abattu 852 drones ukrainiens au cours d'une nuit marquée par des ripostes aériennes.",
-      "Une frappe de drone explosif a causé la mort de trois personnes en Russie.",
-      "TF1 Info fait état de son côté d'au moins six morts dans une frappe russe distincte visant une gare routière ukrainienne."
+      "Le quotidien Le Figaro et le site TF1 Info rapportent que des frappes russes à Kiev ont causé la mort d'au moins huit personnes et fait des dizaines de blessés.",
+      "L'ambassade d'Allemagne à Kiev est particulièrement ciblée par des drones lors de cette série de bombardements.",
+      "Moscou affirme de son côté avoir abattu 852 drones ukrainiens au cours de la nuit et fait état de trois morts après une frappe de drone explosif en territoire russe."
     ]
   },
   "differences": [
-    "Le camp gauche met en avant les déclarations de l'OTAN sur sa puissance et les craintes américaines d'une extension du conflit, tout en signalant le lourd bilan de six morts à la gare routière rapporté par 20 Minutes.",
-    "Le camp centre se focalise sur le bilan humain immédiat à Kiev et le détail technique des armements utilisés lors de l'attaque diurne russe, en intégrant des faits collatéraux comme l'interception en mer Baltique.",
-    "Le camp droite adopte une perspective centrée sur les opérations et les pertes du côté russe, en mentionnant le grand nombre de drones ukrainiens abattus et les trois morts causés par un drone explosif, tout en incluant la nuance du bilan de la gare routière sur TF1 Info."
+    "La gauche met l'accent sur les déclarations de l'OTAN et les craintes américaines d'une extension du conflit tout en documentant les frappes à Kiev et Kharkiv.",
+    "Le centre se focalise sur le bilan précis des victimes de l'attaque diurne à Kiev et l'actualité militaire frontalière incluant l'interception d'un appareil polonais.",
+    "La droite souligne le bilan humain le plus élevé à Kiev et met en avant des faits spécifiques comme l'impact visant l'ambassade d'Allemagne."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 9,
-  "summarizedAt": "2026-12-02T13:01:36.569Z"
+  "summarizedArticleCount": 13,
+  "summarizedAt": "2026-12-02T16:01:53.376Z"
 }
