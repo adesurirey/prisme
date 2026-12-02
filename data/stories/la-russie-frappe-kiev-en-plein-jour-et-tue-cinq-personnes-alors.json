@@ -1,10 +1,21 @@
 {
   "id": "a437f139408f",
   "slug": "la-russie-frappe-kiev-en-plein-jour-et-tue-cinq-personnes-alors",
-  "title": "Guerre en Ukraine : la Russie frappe Kiev en plein jour et tue cinq personnes",
+  "title": "Guerre en Ukraine : la Russie frappe Kiev en plein jour et fait au moins cinq morts",
   "createdAt": "2026-12-02T03:01:28.136Z",
   "storyDay": "2026-12-01",
   "articles": [
+    {
+      "id": "51753a9a3ec8",
+      "outletId": "le-figaro",
+      "headline": "Russie : 852 drones ukrainiens abattus dans la nuit selon Moscou, trois morts après une frappe de drone explosif",
+      "url": "https://www.lefigaro.fr/international/russie-852-drones-ukrainiens-abattus-selon-moscou-trois-morts-dans-une-frappe-de-drone-explosif-20261202",
+      "publishedAt": "2026-12-02T07:54:14.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/02/7a2cd5bc8cd8c8bcabe9208c3cbb2981bd819f75ee41acf5368600184656c5db.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "28786c68aa47",
       "outletId": "bfmtv",
@@ -76,7 +87,7 @@
     }
   ],
   "topicId": "e2d3468bc0ed",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "world",
   "activity": [
     {
@@ -315,29 +326,33 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "everInEdition": true,
   "summaries": {
     "gauche": [
-      "Le Monde et 20 Minutes rapportent qu'une rare attaque en plein jour a visé la capitale ukrainienne.",
-      "Le secrétaire général de l'OTAN Mark Rutte a affirmé à Bruxelles que l'Alliance atlantique est plus puissante que la Russie.",
-      "Les médias de gauche soulignent que Kiev a été durement frappée par une salve de missiles et de drones."
+      "Le chef de l'Otan Mark Rutte a déclaré à Bruxelles que l'Alliance atlantique est plus puissante que la Russie et que le Kremlin ne peut pas vaincre ses forces armées.",
+      "La capitale ukrainienne Kiev a subi des frappes d'une rare intensité en plein jour ce mardi, combinant dizaines de missiles et drones."
     ],
     "centre": [
-      "BFMTV, Ouest-France et France 24 recensent au moins cinq morts et près de soixante blessés à la suite des frappes sur Kiev.",
-      "La Russie a tiré une quarantaine de missiles et lancé une centaine de drones lors de cette offensive diurne selon les bilans locaux.",
-      "Ouest-France signale en outre qu'un avion de chasse polonais a intercepté un appareil russe au-dessus de la mer Baltique."
+      "La Russie a tiré une quarantaine de missiles et une centaine de drones lors d'une attaque en plein jour sur l'Ukraine ce mardi.",
+      "Les bilans communiqués par le président Volodymyr Zelensky et le maire Vitali Klitschko font état d'au moins cinq morts civils et près de soixante blessés à Kiev.",
+      "Deux avions de chasse polonais ont intercepté un appareil russe au-dessus de la mer Baltique selon le point sur la nuit de Ouest-France."
+    ],
+    "droite": [
+      "Moscou a affirmé avoir abattu 852 drones ukrainiens au cours de la nuit.",
+      "Une frappe de drone explosif et une attaque combinée de 40 missiles et d'une centaine de drones ont touché Kiev en plein jour, faisant au moins cinq morts."
     ]
   },
   "differences": [
-    "La gauche met principalement l'accent sur les déclarations de fermeté de l'OTAN face au Kremlin en parallèle des bombardements.",
-    "Le centre se concentre sur le bilan humain précis des frappes et sur le déroulement opérationnel de l'attaque en plein jour."
+    "La gauche met en avant la posture de fermeté de l'Otan face à Moscou en ouvrant sur les déclarations de Mark Rutte depuis Bruxelles.",
+    "Le centre livre un compte rendu factuel et chiffré des frappes massives sur Kiev en s'appuyant sur les bilans des autorités ukrainiennes.",
+    "La droite introduit son traitement en relayant les données officielles russes sur les drones ukrainiens abattus avant de détailler le bilan des frappes sur Kiev."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-02T06:01:27.967Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-02T09:01:47.526Z"
 }
