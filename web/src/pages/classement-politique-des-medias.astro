@@ -16,6 +16,7 @@ import PageToc from '../components/PageToc.astro';
 import PaywallBadge from '../components/PaywallBadge';
 import SiteBadge from '../components/SiteBadge.astro';
 import { withBase } from '../data';
+import { frenchSpacing } from '../french-spacing';
 import Base from '../layouts/Base.astro';
 import { formatParisDate } from '../paris-date';
 
@@ -24,13 +25,13 @@ const perLeaning = (leaning: Leaning): OutletConfig[] =>
 
 const tdmLabel = (tdm: OutletConfig['tdm']): string =>
   tdm.reserved === true
-    ? 'réservation publiée'
+    ? 'opposition déclarée'
     : tdm.reserved === false
-      ? 'aucune réservation'
-      : 'indéterminé';
+      ? 'aucune opposition déclarée'
+      : 'non déterminé';
 
 const description =
-  'Où se situe chaque média français, de gauche à droite ? Le classement politique de la presse, média par média, avec ses sources : Le Figaro, Libération, Le Monde…';
+  'Où se situe chaque média français, de gauche à droite\u00a0? Le classement politique de la presse, avec ses sources pour chaque titre\u00a0: Le Figaro, Libération, Le Monde…';
 
 // Date annotations for the search-engine snippet date (shown under the
 // result, like “10 oct. 2026”):
@@ -53,7 +54,7 @@ const pageUpdatedAt = formatParisDate(new Date(OUTLETS_CHECKED_AT), {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Classement politique des médias français : de gauche à droite',
+  name: 'Classement politique des médias français\u00a0: de gauche à droite',
   description,
   inLanguage: 'fr',
   datePublished: PAGE_PUBLISHED_AT,
@@ -63,7 +64,7 @@ const jsonLd = {
 ---
 
 <Base
-  title="Classement politique des médias français : de gauche à droite"
+  title={'Classement politique des médias français\u00a0: de gauche à droite'}
   description={description}
   ogImage={new URL(
     withBase('/og-classement.png'),
@@ -81,19 +82,20 @@ const jsonLd = {
       <time datetime={OUTLETS_CHECKED_AT}>{pageUpdatedAt}</time>
     </p>
     <p class="mt-4 text-[16px] leading-relaxed text-prose">
-      Prisme regroupe les articles de {outlets.length} médias français. Chaque média est
-      classé à la main sur cinq tendances — {LEANING_LABELS.gauche.toLowerCase()},
+      Prisme suit les articles de {outlets.length} médias français. Chaque média est
+      classé à la main dans l’une de cinq tendances&nbsp;: {LEANING_LABELS.gauche.toLowerCase()},
       {LEANING_LABELS['centre-gauche'].toLowerCase()}, {LEANING_LABELS.centre.toLowerCase()},
-      {LEANING_LABELS['centre-droite'].toLowerCase()} et {LEANING_LABELS.droite.toLowerCase()}.
-      Le site, lui, ne parle qu’en trois camps — gauche, centre, droite : le centre
-      gauche compte avec la gauche, le centre droit avec la droite ; c’est la langue des
-      légendes, des barres de couverture et des synthèses.
+      {LEANING_LABELS['centre-droite'].toLowerCase()} ou {LEANING_LABELS.droite.toLowerCase()}.
+      Sur le site, ces tendances sont regroupées en trois camps (gauche, centre,
+      droite)&nbsp;: le centre gauche est rattaché à la gauche, le centre droit à la
+      droite. C’est ce regroupement qu’utilisent les légendes, les barres de couverture
+      et les synthèses.
     </p>
     <p class="mt-4 text-[16px] leading-relaxed text-prose">
-      Cette page dit d’où vient chaque classement, média par média, avec ses sources et
-      ses désaccords. Pour le reste — la collecte des articles, la formation des sujets,
-      l’écriture des synthèses — voir la page
-      <InlineLink href={withBase('/methode/')}>« Comment fonctionne Prisme »</InlineLink>.
+      Cette page explique, pour chaque média, sur quelles sources repose son classement
+      et où ces sources divergent. La collecte des articles, la formation des sujets et
+      la rédaction des synthèses sont expliquées sur la page
+      <InlineLink href={withBase('/methode/')}>«&nbsp;Comment fonctionne Prisme&nbsp;»</InlineLink>.
     </p>
 
     <ChartTabs />
@@ -101,11 +103,11 @@ const jsonLd = {
     <PageToc
       entries={[
         {
-          label: 'Le bord appartient au média, pas à l’article',
+          label: 'On classe les médias, pas les articles',
           href: '#le-bord-appartient-au-media',
         },
         {
-          label: 'La sélection n’est pas équilibrée — et c’est voulu',
+          label: 'Une sélection qui ne cherche pas l’équilibre',
           href: '#selection-non-equilibree',
         },
         { label: 'Les médias exclus', href: '#les-medias-exclus' },
@@ -128,21 +130,38 @@ const jsonLd = {
       class="mt-10 space-y-4 text-[16px] leading-relaxed text-prose"
     >
       <h2 class="text-[16px] font-semibold text-ink sm:text-[18px]">
-        Le bord appartient au média, pas à l’article
+        On classe les médias, pas les articles
       </h2>
       <p>
-        Un article du <em>Figaro</em> peut défendre une position de gauche : ça n’en fait
-        pas pour autant un article « de droite », ni « de gauche ». Le bord politique
-        appartient au média, jamais à l’article. C’est le média qui a une position, sur
-        la durée : sa ligne éditoriale, ce qu’il met en avant, ce qu’il laisse de côté.
-        Chaque média est donc classé une fois pour toutes, à la main — et aucun modèle
-        ne classe jamais les articles eux-mêmes.
+        Un article du <em>Figaro</em> peut défendre une idée de gauche&nbsp;: il n’est
+        pas classé pour autant. Seul le média l’est, d’après sa ligne éditoriale dans la
+        durée, c’est-à-dire ce qu’il choisit de mettre en avant et ce qu’il laisse de
+        côté. Ce classement est fait à la main&nbsp;; aucun modèle de langage ne classe
+        les médias ni les articles.
       </p>
       <p>
-        Chaque classement s’appuie sur au moins deux sources publiques indépendantes :
-        une échelle idéologique construite à partir de données, et des travaux de
-        référence. Elles sont citées média par média plus bas ; quand elles se
-        contredisent, le désaccord est écrit noir sur blanc.
+        Chaque classement s’appuie sur au moins deux sources publiques et
+        indépendantes&nbsp;: une échelle idéologique fondée sur des données, et des
+        travaux de référence. Ces sources sont citées plus bas pour chaque média.
+        Lorsqu’elles se contredisent, le désaccord est signalé.
+      </p>
+      <p>
+        L’échelle de référence est FrIdéo, publiée en 2026 par le French News Lab.
+        Elle situe 30 médias français les uns par rapport aux autres en croisant
+        jusqu’à neuf familles d’indices (propriétaire, charte éditoriale,
+        vocabulaire, perception du public, etc.). Chaque média y reçoit un score,
+        négatif s’il penche à gauche, positif s’il penche à droite, assorti d’une marge
+        d’incertitude et d’une zone, de l’extrême gauche à l’extrême droite. Le zéro
+        est le milieu de ces 30 médias, pas un centre politique absolu. Quand la marge
+        d’incertitude englobe ce milieu, l’échelle ne tranche pas&nbsp;: la zone
+        indiquée par le score est alors retenue, mais à titre indicatif, et la note du
+        média le précise.
+      </p>
+      <p>
+        Prisme n’a pas de catégorie extrême gauche ni extrême droite&nbsp;: les médias
+        que FrIdéo place dans ces zones sont rattachés à la gauche et à la droite.
+        Pour les médias que FrIdéo ne couvre pas, le classement repose sur les autres
+        sources.
       </p>
     </section>
 
@@ -151,34 +170,34 @@ const jsonLd = {
       class="mt-10 space-y-4 text-[16px] leading-relaxed text-prose"
     >
       <h2 class="text-[16px] font-semibold text-ink sm:text-[18px]">
-        La sélection n’est pas équilibrée — et c’est voulu
+        Une sélection qui ne cherche pas l’équilibre
       </h2>
       <p>
-        Les {outlets.length} médias sont choisis pour leur audience et leur poids
-        éditorial, jamais pour équilibrer les bords. D’où une répartition inégale —
+        Les {outlets.length} médias sont retenus pour leur audience et leur poids
+        éditorial, pas pour équilibrer les camps. La répartition est donc inégale&nbsp;:
         {perLeaning('gauche').length} à gauche, {perLeaning('centre-gauche').length} au
         centre gauche, {perLeaning('centre').length} au centre,
         {perLeaning('centre-droite').length} au centre droit et
-        {perLeaning('droite').length} à droite — qui ressemble à celle de la presse
-        nationale française. Cette répartition est elle-même une information : elle
-        montre ce qui se passe quand un sujet n’est repris que d’un seul bord. La barre
-        de couverture et les mentions « angle mort » le rendent visible sur chaque page
-        de sujet — le mécanisme est détaillé dans
-        <InlineLink href={withBase('/methode/#angle-mort')}>« L’angle mort »</InlineLink>.
+        {perLeaning('droite').length} à droite, à l’image de la presse nationale
+        française. Ce déséquilibre fait partie de ce que Prisme veut montrer&nbsp;:
+        certains sujets ne sont repris que d’un seul côté. Sur chaque page de sujet, la
+        barre de couverture et la mention «&nbsp;angle mort&nbsp;» le font apparaître
+        (voir
+        <InlineLink href={withBase('/methode/#angle-mort')}>«&nbsp;L’angle mort&nbsp;»</InlineLink>).
       </p>
     </section>
 
     <section id="les-medias-exclus" class="mt-10">
       <h2 class="text-[16px] font-semibold text-ink sm:text-[18px]">Les médias exclus</h2>
       <p class="mt-2 text-[16px] leading-relaxed text-prose">
-        Certains médias manquent à l’appel. Pour chacun, la raison de l’exclusion.
+        Certains médias ne figurent pas dans la sélection. Voici pourquoi.
       </p>
       <ul class="mt-4 flex max-w-3xl flex-col gap-6">
         {
           excludedOutlets.map((excluded) => (
             <li>
               <p class="text-[16px] font-medium text-ink">{excluded.name}</p>
-              <p class="mt-1 text-[16px] leading-relaxed text-prose">{excluded.publicReason}</p>
+              <p class="mt-1 text-[16px] leading-relaxed text-prose">{frenchSpacing(excluded.publicReason)}</p>
             </li>
           ))
         }
@@ -201,8 +220,8 @@ const jsonLd = {
               </span>
               <span class="text-muted">
                 {perLeaning(leaning).length} médias
-                {leaning === 'centre-gauche' && ' — compte avec la gauche'}
-                {leaning === 'centre-droite' && ' — compte avec la droite'}
+                {leaning === 'centre-gauche' && ', rattachés à la gauche'}
+                {leaning === 'centre-droite' && ', rattachés à la droite'}
               </span>
             </h3>
             <ul class="mt-5 flex flex-col gap-7">
@@ -216,7 +235,7 @@ const jsonLd = {
                     <PaywallBadge paywall={outlet.paywall} />
                   </h4>
                   <p class="mt-1 text-[16px] leading-relaxed text-prose">
-                    {outlet.leaningNote}
+                    {frenchSpacing(outlet.leaningNote)}
                   </p>
                   <details class="group mt-2">
                     <summary class="inline-flex cursor-pointer list-none items-center gap-1.5 text-[13px] text-muted transition-colors hover:text-muted [&::-webkit-details-marker]:hidden">
@@ -235,7 +254,7 @@ const jsonLd = {
                           <li>
                             <p class="text-[16px] leading-relaxed text-prose">
                               <InlineLink href={source.url}>
-                                {source.title}
+                                {frenchSpacing(source.title)}
                               </InlineLink>
                               <span class="text-muted">
                                 {' '}— {source.author}
@@ -243,23 +262,24 @@ const jsonLd = {
                               </span>
                             </p>
                             <p class="mt-0.5 text-[16px] leading-relaxed text-prose">
-                              {source.takeaway}
+                              {frenchSpacing(source.takeaway)}
                             </p>
                           </li>
                         ))}
                       </ul>
                       <p class="text-[16px] leading-relaxed text-prose">
-                        Audience :{' '}
+                        Audience&nbsp;:{' '}
                         {outlet.readership.url ? (
                           <InlineLink href={outlet.readership.url}>
-                            {outlet.readership.evidence}
+                            {frenchSpacing(outlet.readership.evidence)}
                           </InlineLink>
                         ) : (
-                          outlet.readership.evidence
+                          frenchSpacing(outlet.readership.evidence)
                         )}
                       </p>
                       <p class="text-[16px] leading-relaxed text-prose">
-                        Texte et données (TDM) : {tdmLabel(outlet.tdm)} — vérifié le
+                        Fouille de textes et de données (TDM)&nbsp;:
+                        {tdmLabel(outlet.tdm)}, vérifié le
                         {formatParisDate(new Date(outlet.tdm.checkedAt), {
                           day: 'numeric',
                           month: 'long',
