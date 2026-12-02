@@ -6,6 +6,28 @@
   "storyDay": "2026-12-02",
   "articles": [
     {
+      "id": "4f41a5d779e7",
+      "outletId": "franceinfo",
+      "headline": "Huit géants industriels européens s'engagent sur des projets \"pour gagner la course à l'IA\", annonce Emmanuel Macron",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/huit-geants-industriels-europeens-s-engagent-sur-des-projets-pour-gagner-la-course-a-l-ia-annonce-emmanuel-macron_8311716.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-02T21:06:55.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/eaBQtLROfmQlJo0krA_i3GGzDMY/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/02/6b10876532662646004578.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "5e230e1860c3",
+      "outletId": "tf1-info",
+      "headline": "\"Nous pouvons gagner cette course\" : huit géants industriels européens s'engagent sur des projets liés à l'IA",
+      "url": "https://www.tf1info.fr/high-tech/nous-pouvons-gagner-cette-course-huit-geants-industriels-europeens-s-engagent-sur-des-projets-lies-a-l-ia-2479582.html",
+      "publishedAt": "2026-12-02T20:56:05.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/683/mistral-ai-1-edf40f-1@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "3d7848d4deb0",
       "outletId": "bfmtv",
       "headline": "\"Nous pouvons gagner cette course\": Macron annonce que huit géants industriels européens comme Airbus et Siemens s'engagent ensemble dans des projets d'IA",
@@ -41,30 +63,10 @@
     }
   ],
   "topicId": "5d5d2aeaa2cf",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796155200000,
-      "end": 1796158800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796158800000,
-      "end": 1796162400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796162400000,
       "end": 1796166000000,
@@ -284,6 +286,52 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1796241600000,
+      "end": 1796245200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1796245200000,
+      "end": 1796248800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Huit grands groupes industriels s'associent pour lancer des projets technologiques afin de rattraper le retard européen face à la domination américaine et chinoise.",
+      "Le sommet Tech Creators de Paris a permis de concrétiser cette initiative conjointe soutenue par la présidence française.",
+      "La présidence française estime que ces nouveaux programmes industriels pourraient apporter jusqu'à 150 milliards d'euros de PIB supplémentaire par an d'ici la décennie 2030-2035.",
+      "Le Monde note toutefois que l'exécutif ne détaille pas la méthode mathématique utilisée pour parvenir à cette estimation économique."
+    ],
+    "centre": [
+      "Huit géants industriels européens lancent une alliance commune pour accélérer le développement des technologies d'intelligence artificielle.",
+      "Cette initiative public-privé est officiellement portée conjointement par Emmanuel Macron et le Premier ministre néerlandais Rob Jetten.",
+      "Les projets menés par ces entreprises technologiques sont évalués par l'Elysée à un potentiel de 150 milliards d'euros de PIB européen annuel supplémentaire pour la période 2030-2035."
+    ],
+    "droite": [
+      "Huit grands groupes industriels continentaux se mobilisent au sein d'une alliance stratégique pour remporter la compétition technologique mondiale.",
+      "Cette coalition industrielle inédite regroupe notamment Airbus, Siemens, BMW, SAP, ASML et Mistral AI.",
+      "L'Elysée évalue les retombées économiques de cette coopération industrielle à un gain potentiel de 150 milliards d'euros par an de PIB européen d'ici 2030-2035."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur la dimension géopolitique de reconquête face aux hégémonies sino-américaines tout en pointant l'absence de transparence sur les calculs chiffrés de l'Elysée.",
+    "Le centre adopte un angle strictement factuel et institutionnel en soulignant l'impulsion binationale franco-néerlandaise de ce partenariat.",
+    "La droite privilégie une approche axée sur la performance industrielle et la compétition économique mondiale en listant précisément les participants."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-02T22:02:20.647Z"
 }
