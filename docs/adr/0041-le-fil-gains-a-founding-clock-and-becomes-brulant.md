@@ -73,3 +73,15 @@ measurement graded the founding half-lives:
 - Lexical adjacency between « Nouveau » and the « Faits nouveaux »
   badge (which already means growth) is accepted for this pass;
   revisit after the test.
+
+## Amendment — « Nouveau » becomes « Tout »
+
+« Nouveau » read as "new since my last visit" (the per-reader marker
+ADR-0020 retired), hid what makes the sort distinctive — the only
+uncapped list, where reaching the end means having missed nothing — and
+sat next to the « Faits nouveaux » badge, the adjacency the Consequences
+above accepted "for this pass". The reader-facing label is now
+**Tout** (mobile and web). Unchanged: the `/nouveau/` URL, the `new` /
+`nouveau` sort keys and the Edition artifact's keys. The window is still
+the last 24 hours — « Tout » means everything inside it, which the
+temporal anchor on the page states.

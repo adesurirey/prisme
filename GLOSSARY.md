@@ -88,15 +88,15 @@ The part of the news a Story belongs to: Politique, International, Économie, So
 _Avoid_: Category, rubric, topic
 
 **Edition**:
-A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0041): Nouveau (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page, ADR-0039) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories (ADR-0038); Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock (ADR-0027). Summaries are rationed to the top-ranked Stories, never visibility (ADR-0022).
+A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0041): Tout (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page, ADR-0039) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories (ADR-0038); Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock (ADR-0027). Summaries are rationed to the top-ranked Stories, never visibility (ADR-0022).
 _Avoid_: Issue, digest, daily, run
 
 **À la une**:
-The page the Editions live on — the h1 on every sort page, whatever the select is set to. The sort (Nouveau, Brûlant, Top) is a setting of that one page, never a second page name; back links always say « À la une » (ADR-0028, amended by ADR-0039).
+The page the Editions live on — the h1 on every sort page, whatever the select is set to. The sort (Tout, Brûlant, Top) is a setting of that one page, never a second page name; back links always say « À la une » (ADR-0028, amended by ADR-0039).
 _Avoid_: Home page, dashboard, the window names as page titles
 
-**Nouveau**:
-The chronological sort of À la une: every Story whose founding Article falls within the last 24 hours, newest first, uncapped — the window is the cap, the one list where scrolling to the end means having missed nothing (ADR-0029, widened to 24 h by ADR-0040; renamed by ADR-0041). Successor of « En direct » and of the per-reader « Nouveau » marker (ADR-0020).
+**Tout**:
+The chronological sort of À la une: every Story whose founding Article falls within the last 24 hours, newest first, uncapped — the window is the cap, the one list where scrolling to the end means having missed nothing (ADR-0029, widened to 24 h by ADR-0040; renamed Nouveau by ADR-0041, then Tout by its amendment). Successor of « En direct » and of the per-reader « Nouveau » marker (ADR-0020).
 _Avoid_: Live feed, newsfeed, breaking news
 
 **Brûlant**:

@@ -20,12 +20,12 @@ function renderSwitcher() {
 // The rendered labels, in order — the mock's Text children.
 function renderedLabels(): string[] {
   return screen
-    .getAllByText(/^(Top|Brûlant|Nouveau)$/)
+    .getAllByText(/^(Top|Brûlant|Tout)$/)
     .map((label) => label.props.children);
 }
 
 describe('SortSwitcher (issue #197)', () => {
-  test('renders the sorts in order — Top | Brûlant | Nouveau', async () => {
+  test('renders the sorts in order — Top | Brûlant | Tout', async () => {
     await renderSwitcher();
 
     expect(renderedLabels()).toEqual(SORTS.map((sort) => sort.label));
@@ -62,7 +62,7 @@ describe('SortSwitcher (issue #197)', () => {
 
       // Same labels, same order — the pill on the selected segment is
       // the fallback's selected mark.
-      expect(renderedLabels()).toEqual(['Top', 'Brûlant', 'Nouveau']);
+      expect(renderedLabels()).toEqual(['Top', 'Brûlant', 'Tout']);
       expect(
         screen.getByTestId('sort-segment-1').props.accessibilityState,
       ).toEqual({ selected: true });

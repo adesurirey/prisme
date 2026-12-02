@@ -163,7 +163,7 @@ function optionsOf(html: string): {
 
 function expectPickerOrder(html: string): void {
   expect(optionsOf(html).map((o) => [o.value, o.label])).toEqual([
-    ['/nouveau/', 'Nouveau'],
+    ['/nouveau/', 'Tout'],
     ['/', 'Brûlant'],
     ['/top/', 'Top'],
   ]);
@@ -292,7 +292,7 @@ describe('page head tags', () => {
 });
 
 describe('the sorts picker (ADR-0028, as re-sorted by ADR-0041)', () => {
-  it('reads chronology-first on every page: Nouveau, Brûlant, Top', async () => {
+  it('reads chronology-first on every page: Tout, Brûlant, Top', async () => {
     for (const page of ['index.html', 'nouveau/index.html', 'top/index.html']) {
       expectPickerOrder(await readDist(page));
     }

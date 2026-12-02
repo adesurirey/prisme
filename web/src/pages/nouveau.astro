@@ -29,7 +29,7 @@ import { LOAD_MORE_INITIAL } from '../load-more';
  * the same merged baseline.
  *
  * Header and indexation (ADR-0028 as amended by ADR-0039): the shared
- * sorts header — h1 « À la une », select preselected on « Nouveau »,
+ * sorts header — h1 « À la une », select preselected on « Tout »,
  * first entry of the chronology-first picker — and a meta noindex: the
  * hourly-churning subset must never compete with the home in search
  * (ADR-0028), and it stays out of the sitemap with « Top ».
@@ -51,20 +51,20 @@ const description = `Ce qui vient de se passer dans la presse française : les d
 ---
 
 <Base
-  title="Prisme — Nouveau"
+  title="Prisme — Tout"
   description={description}
   noindex
   jsonLd={{
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: 'Nouveau',
+    name: 'Tout',
     description,
     inLanguage: 'fr',
   }}
 >
   <section class="pt-10 pb-6">
     {/* The sorts header: « À la une » is the h1, the select arrives
-        preselected on « Nouveau ». The temporal anchor names the window
+        preselected on « Tout ». The temporal anchor names the window
         and shows on every screen size — the anchors' small-screen hiding
         is lifted everywhere (ADR-0029). */}
     <EditionHeader edition="new">
@@ -72,7 +72,7 @@ const description = `Ce qui vient de se passer dans la presse française : les d
     </EditionHeader>
   </section>
 
-  <section aria-label="Sujets nouveaux">
+  <section aria-label="Tous les sujets">
     {
       stories.length === 0 ? (
         // Nothing founded inside the window since the last build: the

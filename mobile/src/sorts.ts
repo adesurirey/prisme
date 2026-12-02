@@ -19,7 +19,7 @@ export interface Sort {
 export const SORTS: readonly Sort[] = [
   { key: 'top', label: 'Top' },
   { key: 'brulant', label: 'Brûlant' },
-  { key: 'nouveau', label: 'Nouveau' },
+  { key: 'nouveau', label: 'Tout' },
 ] as const;
 
 /** The default sort — Brûlant, the home reading (ADR-0039); index 1. */
