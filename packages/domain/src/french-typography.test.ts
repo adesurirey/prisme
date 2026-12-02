@@ -27,6 +27,7 @@ describe('frenchTypography', () => {
 
   it('leaves times and URLs alone', () => {
     expect(frenchTypography('Match à 20:45')).toBe('Match à 20:45');
+    expect(frenchTypography('Voir a1%20b')).toBe('Voir a1%20b');
     expect(frenchTypography('Voir https://exemple.fr/a?b=1')).toBe(
       'Voir https://exemple.fr/a?b=1',
     );
