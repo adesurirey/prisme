@@ -1,3 +1,4 @@
+import type { Edition, Outlet, Story } from '@prisme/domain';
 import {
   act,
   fireEvent,
@@ -13,6 +14,7 @@ import { mockPagerMethods } from '@/chrome/pager-view.mock';
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
 import { EditionProvider } from '@/data/edition';
+import type { EditionClient, EditionSnapshot } from '@/data/edition-client';
 import { editionCacheDirectory } from '@/data/runtime';
 import { ModeProvider } from '@/mode/mode';
 import { Home } from './index';
@@ -61,7 +63,7 @@ afterAll(() => {
 
 // The home renders the chrome (issue #196): the mode pill needs the
 // ModeProvider, the bar the safe-area insets.
-function renderHome() {
+function renderHome(client?: EditionClient) {
   return render(
     <ModeProvider>
       <SafeAreaProvider
@@ -70,7 +72,7 @@ function renderHome() {
           frame: { x: 0, y: 0, width: 393, height: 852 },
         }}
       >
-        <EditionProvider>
+        <EditionProvider client={client}>
           <Home />
         </EditionProvider>
       </SafeAreaProvider>
@@ -125,13 +127,13 @@ describe('Home', () => {
     expect(screen.getByText('Dernier point à 14h')).toBeTruthy();
   });
 
-  it('pushes the web path of the story when a Brûlant row is tapped (#195, #204)', async () => {
+  it('pushes the web path of the story when a Brûlant card is tapped (#195, #204)', async () => {
     await renderHome();
 
     fireEvent.press(
-      screen.getByRole('button', {
-        name: "Le budget 2027 arrive en commission à l'Assemblée",
-      }),
+      screen.getAllByRole('button', {
+        name: /^Le budget 2027 arrive en commission à l'Assemblée\./,
+      })[0],
     );
     expect(mockPush).toHaveBeenCalledWith(
       '/2026-11-10/budget-2027-en-commission',
@@ -370,6 +372,88 @@ describe('Home', () => {
       // True: the tile consumes the press, no route pops beneath it.
       expect(handled).toBe(true);
       expect(screen.queryByTestId('drawer-tile')).toBeNull();
+    });
+  });
+
+  describe('the list batches (#211)', () => {
+    // A Nouveau long enough to batch: 60 Stories, each with a
+    // hotlinked image (so each card carries a credit), served by a
+    // client that never touches the disk or the network.
+    const base = fixtureEdition.stories[1] as Story;
+    const many: Story[] = Array.from({ length: 60 }, (_, index) => ({
+      ...base,
+      id: `story-${index}`,
+      slug: `story-${index}`,
+      title: `Sujet numéro ${index}`,
+      articles: base.articles.map((article) => ({
+        ...article,
+        imageUrl: `https://img.example/${index}.jpg`,
+      })),
+    }));
+    const snapshot: EditionSnapshot = {
+      edition: {
+        ...(fixtureEdition as Edition),
+        latestStories: many,
+      },
+      outlets: fixtureOutlets as Outlet[],
+      builtAt: fixtureEdition.builtAt,
+    };
+    const client: EditionClient = {
+      readCache: async () => snapshot,
+      revalidate: async () => ({ kind: 'unchanged', snapshot }),
+      readStoryCache: async () => null,
+      resolveStory: async () => ({ kind: 'unavailable', error: null }),
+    };
+
+    const nouveau = () => screen.getByTestId('stories-nouveau');
+
+    // Render, then land on Nouveau — the pager shows one page at a time.
+    async function openNouveau() {
+      await renderHome(client);
+      await screen.findByText('Dernier point à 14h');
+      await fireEvent.press(screen.getByTestId('sort-segment-2'));
+      await act(async () => {
+        await new Promise((resolve) => setTimeout(resolve, 0));
+      });
+    }
+    it('shows 25 Stories, then 25 more per near-end threshold, up to the end', async () => {
+      await openNouveau();
+      const reachEnd = () =>
+        act(async () => {
+          fireEvent(nouveau(), 'endReached', { distanceFromEnd: 0 });
+        });
+
+      expect(nouveau().props.data).toHaveLength(25);
+      await reachEnd();
+      expect(nouveau().props.data).toHaveLength(50);
+      await reachEnd();
+      expect(nouveau().props.data).toHaveLength(60);
+      // Exhausted: a further threshold adds nothing.
+      await reachEnd();
+      expect(nouveau().props.data).toHaveLength(60);
+    });
+
+    it('closes the exhausted list with no count line', async () => {
+      await openNouveau();
+      for (let batch = 0; batch < 2; batch++) {
+        await act(async () => {
+          fireEvent(nouveau(), 'endReached', { distanceFromEnd: 0 });
+        });
+      }
+
+      expect(screen.queryByText(/sujets — dernier point à/)).toBeNull();
+    });
+
+    it('a scroll folds an open photo credit', async () => {
+      await openNouveau();
+
+      await fireEvent.press(screen.getAllByTestId('image-credit')[0]);
+      expect(screen.getByText('Photo : Le Figaro')).toBeTruthy();
+
+      await act(async () => {
+        fireEvent(nouveau(), 'scrollBeginDrag');
+      });
+      expect(screen.queryByText('Photo : Le Figaro')).toBeNull();
     });
   });
 });

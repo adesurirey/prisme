@@ -20,7 +20,7 @@ import {
   type ViewStyle,
 } from 'react-native';
 
-import { useTheme } from '@/theme';
+import { useRipple, useTheme } from '@/theme';
 
 import { CHROME_MAX_FONT_SCALE } from './metrics';
 
@@ -42,6 +42,7 @@ export function GlassPill({
   children: ReactNode;
 }) {
   const theme = useTheme();
+  const ripple = useRipple();
   const glass = Platform.OS === 'ios' && isLiquidGlassAvailable();
   const pressableProps = {
     accessibilityLabel,
@@ -69,7 +70,7 @@ export function GlassPill({
     <View style={styles.rippleClip}>
       <Pressable
         {...pressableProps}
-        android_ripple={{ color: theme.line }}
+        android_ripple={ripple}
         style={({ pressed }) => [
           styles.pill,
           style,

@@ -114,16 +114,17 @@ export default function StoryCard({
         {/* Painted above the stretched link but click-through (the column
             is pointer-events-none): tapping the thumbnail navigates via
             the stretched link; the credit badge re-enables pointer events
-            so it toggles without following the card link. */}
-        <div className="pointer-events-none relative shrink-0 self-center">
-          {image && imageOutlet && (
-            <StoryImage
-              article={image}
-              outlet={imageOutlet}
-              className="h-18 w-32 rounded-md"
-              sizes="128px"
-            />
-          )}
+            so it toggles without following the card link. Every card has
+            a thumbnail: a Story with no image draws StoryImage's Prisme
+            mark placeholder, so the column never collapses (no credit
+            then — there is no photo to credit). */}
+        <div className="pointer-events-none relative shrink-0 self-start">
+          <StoryImage
+            article={image}
+            outlet={imageOutlet}
+            className="h-18 w-32 rounded-md"
+            sizes="128px"
+          />
           {imageOutlet && <ImageCredit name={imageOutlet.name} compact />}
         </div>
       </div>
