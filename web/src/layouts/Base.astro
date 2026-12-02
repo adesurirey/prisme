@@ -132,7 +132,19 @@ const siteJsonLd = {
     <title>{title}</title>
     <script type="application/ld+json" set:html={JSON.stringify(siteJsonLd)} />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
-    {/* Reading toggle (issue #89): restore the persisted mode before first
+    {/* The index cards' age (« 1h »): the static label is as old as the last
+       build, so the page refreshes it on load. */}
+  <script>
+    import { installStoryAges } from '../story-age-dom';
+
+    const install = () => installStoryAges(document, window);
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', install);
+    } else {
+      install();
+    }
+  </script>
+  {/* Reading toggle (issue #89): restore the persisted mode before first
          paint so a stored Exposition never flashes Couverture widths.
          Absent or unreadable = Couverture (the default, no attribute). */}
     <script is:inline>

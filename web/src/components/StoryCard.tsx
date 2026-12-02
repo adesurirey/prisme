@@ -3,11 +3,11 @@ import {
   blindspots,
   coverageCounts,
   exposureShares,
+  formatStoryAge,
   foundingInstant,
   pickStoryImage,
   reportingOutletIds,
 } from '@prisme/domain';
-import { formatStoryDate } from '../article-date';
 import { withBase } from '../data';
 import { storyUrl } from '../story-url';
 import BlindspotBadge from './BlindspotBadge';
@@ -84,12 +84,13 @@ export default function StoryCard({
           <h2 className="text-[16px] font-semibold sm:text-[18px] leading-snug tracking-[-0.01em] group-hover/card:underline">
             {story.title}
           </h2>
-          {/* The founding time (issue #136, ADR-0029): after the Coverage
-              count, no prefix, desktop only (hidden on small screens where
-              the meta row wraps too tight) — today « 21:11 »,
-              yesterday « hier à 21:11 », older « 7 oct. » — so every
-              list (Nouveau, Brûlant, Top) reads as a timeline. */}
-          {/* Meta on one row, both tiers inline. */}
+          {/* The Story's age (issue #136, ADR-0029): after the Coverage
+              count, no prefix, on every screen size — « 5 min », « 1h »,
+              « 2j », from the founding instant, the same label as the
+              app's. The static HTML carries the age at build time; the
+              page script (story-age-dom.ts) refreshes it on load, since
+              an hourly build can be up to an hour stale. */}
+          {/* Meta on one row. */}
           <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[13px] text-muted sm:gap-x-3">
             <CoverageMeta
               counts={counts}
@@ -98,9 +99,13 @@ export default function StoryCard({
               totalOutlets={outlets.length}
             />
             {founded !== undefined && (
-              <span className="hidden whitespace-nowrap text-faint sm:inline">
-                {formatStoryDate(new Date(founded))}
-              </span>
+              <time
+                data-story-age=""
+                dateTime={new Date(founded).toISOString()}
+                className="whitespace-nowrap text-faint"
+              >
+                {formatStoryAge(founded)}
+              </time>
             )}
           </p>
           {spots.length > 0 && (

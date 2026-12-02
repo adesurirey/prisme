@@ -296,4 +296,6 @@ export * from './ranking.ts';
 // Redirects between Story URLs, written by the manual-merge CLI.
 export * from './redirect.ts';
 export * from './split-per-outlet.ts';
+// A Story's relative age (« 5 min », « 1h »; spelled out for the web hero).
+export * from './story-age.ts';
 export * from './story-file.ts';

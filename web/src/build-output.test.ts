@@ -48,7 +48,6 @@ import path from 'node:path';
 import type { Story } from '@prisme/domain';
 import { foundingInstant, OUTLETS_CHECKED_AT } from '@prisme/domain';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { formatStoryDate } from './article-date';
 import { loadEdition } from './data';
 import { latestEmptyLine } from './latest';
 import { formatParisDate } from './paris-date';
@@ -207,8 +206,8 @@ async function scriptChunkTexts(html: string): Promise<string[]> {
 
 /** The founding time shipped in a built card (issue #136): pick the first
  * Story past the hero — the lead renders in the hero variant, whose
- * caption line carries its own « mis à jour » stamp — with a founding
- * instant, and assert the card carries the formatted time. */
+ * caption line carries its own spelled-out « publié il y a … » — with a
+ * founding instant, and assert the card carries the formatted time. */
 async function expectCardFoundingTime(html: string, stories: Story[]) {
   let picked: { story: Story; instant: number } | undefined;
   for (const story of stories.slice(1)) {
@@ -222,16 +221,18 @@ async function expectCardFoundingTime(html: string, stories: Story[]) {
     throw new Error(
       'no Story with a founding instant beyond the hero — cannot test',
     );
-  const founded = formatStoryDate(new Date(picked.instant));
+  const iso = new Date(picked.instant).toISOString();
   const at = html.indexOf(`data-story-id="${picked.story.id}"`);
   expect(at).toBeGreaterThan(-1);
   const card = html.slice(at, html.indexOf('</article>', at));
-  // One span after the Coverage count — no prefix; desktop-only: hidden
-  // under sm:, where the meta row wraps too tight (user decision on the
-  // #137 review, superseding #136's every-screen version).
-  expect(founded).not.toBe('');
-  expect(card).toContain(
-    `<span class="hidden whitespace-nowrap text-faint sm:inline">${founded}</span>`,
+  // One <time> after the Coverage count — no prefix, on every screen
+  // size (the « taux % bord » gives way to it under sm:); the script
+  // refreshes its text from the datetime.
+  expect(card).toMatch(
+    new RegExp(
+      `<time data-story-age[^>]*datetime="${iso}"[^>]*>(\\d+ min|\\d+h|\\d+j)</time>`,
+      'i',
+    ),
   );
 }
 

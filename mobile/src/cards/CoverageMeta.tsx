@@ -1,15 +1,15 @@
 /**
  * Coverage as a meta line (issue #211, ported from the web's
- * CoverageMeta, its mobile tier): the micro-bar, the dominant group's
- * rate with its initial — « 39 % C » — and the counted Outlets. The
- * initial stays: spelled out, the line measured 215 pt for 209 pt
- * available on a 393 pt screen. The rate and the dominant group follow
- * the app's mode and swap instantly; only the bar animates.
+ * CoverageMeta, its mobile tier): the micro-bar, the counted Outlets
+ * and the Story's age — « 3 médias  1h ». The dominant group's rate
+ * the web prints is dropped on mobile: with its initial it was cryptic,
+ * and it took the room the age needs. The bar still follows the app's
+ * mode and animates between readings; the card's accessibility label
+ * speaks the counts.
  *
- * Hierarchy as on the web: the rate in ink, the count in muted. The
+ * Hierarchy as on the web: the count in muted, the age in faint. The
  * line wraps when Dynamic Type grows it — never truncates — and stops
- * growing at 1.3×. The card's own accessibility label speaks the
- * coverage, replacing this line's text.
+ * growing at 1.3×.
  */
 
 import type { CoverageGroup } from '@prisme/domain';
@@ -34,41 +34,46 @@ export function CoverageMeta({
   counts,
   shares,
   reporting,
+  age,
 }: {
   counts: Record<CoverageGroup, number>;
   shares: Record<CoverageGroup, number>;
   /** Distinct Outlets on the Story, editorials included. */
   reporting: number;
+  /** The Story's relative age (« 1h »); empty renders nothing. */
+  age?: string;
 }) {
   const theme = useTheme();
   const { mode } = useMode();
   const reading = coverageReading(counts, shares, mode);
+  const count = (
+    <Text
+      maxFontSizeMultiplier={META_MAX_FONT_SCALE}
+      style={[styles.text, { color: theme.muted }]}
+    >
+      {mediaCount(reading.covered ? reporting : 0)}
+    </Text>
+  );
   return (
     <View style={styles.line}>
-      {reading.covered ? (
-        <>
-          <CoverageBar segments={reading.segments} width={BAR_WIDTH} />
-          <Text
-            maxFontSizeMultiplier={META_MAX_FONT_SCALE}
-            style={[styles.text, { color: theme.ink }]}
-          >
-            {`${reading.rate}\u202F% ${reading.dominant[0].toUpperCase()}`}
-          </Text>
-          <Text
-            maxFontSizeMultiplier={META_MAX_FONT_SCALE}
-            style={[styles.text, { color: theme.muted }]}
-          >
-            {mediaCount(reporting)}
-          </Text>
-        </>
-      ) : (
-        <Text
-          maxFontSizeMultiplier={META_MAX_FONT_SCALE}
-          style={[styles.text, { color: theme.muted }]}
-        >
-          {mediaCount(0)}
-        </Text>
+      {reading.covered && (
+        <CoverageBar segments={reading.segments} width={BAR_WIDTH} />
       )}
+      {/* The count and the age read as one phrase: a tighter gap than
+          the bar's, so the bar's hard edge does not make the line look
+          uneven. One unwrapped row, so the pair always wraps as a unit. */}
+      <View style={styles.phrase}>
+        {count}
+        {age != null && age !== '' && (
+          <Text
+            testID="story-age"
+            maxFontSizeMultiplier={META_MAX_FONT_SCALE}
+            style={[styles.text, { color: theme.faint }]}
+          >
+            {age}
+          </Text>
+        )}
+      </View>
     </View>
   );
 }
@@ -81,6 +86,12 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     columnGap: 13,
     rowGap: 2,
+  },
+  // Count then age: tighter than the bar's gap.
+  phrase: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    columnGap: 9,
   },
   text: {
     fontSize: 13,

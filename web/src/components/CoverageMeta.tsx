@@ -4,9 +4,10 @@ import type { CSSProperties } from 'react';
 
 /**
  * Coverage as a meta line: one compact tri-color micro-bar followed by the
- * counted Outlets ("42 % centre · 7 médias" on sm: and up; mobile keeps only the
- * "7 médias" count, the bar speaks for itself; the toggle swaps the
- * rate and the dominant group to the Exposition reading). The same element on the Edition index
+ * counted Outlets ("42 % centre · 7 médias" on sm: and up; small screens keep
+ * only the "7 médias" count, the bar speaks for itself — the room goes to
+ * the founding time; the toggle swaps the rate and the dominant group to
+ * the Exposition reading). The same element on the Edition index
  * cards and the Story page header.
  *
  * The bar is ONE element with TWO readings (issue #89, ADR-0016): segment
@@ -27,8 +28,8 @@ export default function CoverageMeta({
   /** Bar width in px — 48 on the cards, wider where the header has room. */
   barWidth = 48,
   /**
-   * Show the full « taux % bord : N médias » on every screen size — the
-   * Story page header has room; the index cards stay two-tiered.
+   * Show the « taux % bord » on every screen size — the Story page
+   * header has room; the index cards hide it under sm:.
    */
   fullText = false,
 }: {
@@ -63,6 +64,10 @@ export default function CoverageMeta({
     shares[l] > shares[best] ? l : best,
   );
   const rateExp = covered ? Math.round(shares[dominantExp] * 100) : 0;
+  // Under sm: the whole text wrapper goes (important: global.css's
+  // unlayered mode rules would otherwise win): an empty wrapper would
+  // still take a flex gap and push the count away from the bar.
+  const narrowHide = fullText ? '' : 'max-sm:hidden!';
   return (
     <span
       className={`inline-flex flex-wrap items-center gap-x-[1em] gap-y-0.5 ${className}`}
@@ -98,17 +103,16 @@ export default function CoverageMeta({
       )}
       {/* One text per reading, swapped by pure CSS off <html data-mode> —
           the same mechanism that flips the bar widths (global.css), no
-          hydration. Two tiers: mobile compresses the bord to its initial
-          (G/C/D) — the bar already colors it — while sm: and up spells the
-          full « taux % bord ». The média count sits in its own span,
+          hydration. The « taux % bord » shows from sm: up (everywhere with
+          fullText); under sm: the bar alone speaks for it. The média count sits in its own span,
           separated by the parent's gap — no separator glyph. Hierarchy as
           in the Story page's décompte legend: the rate reads in the
           default ink, the card title's color; the count in text-muted,
           the dates' color. */}
       {covered ? (
         <>
-          <span className="mode-text-cov whitespace-nowrap">
-            <span className={fullText ? '' : 'hidden sm:inline'}>
+          <span className={`mode-text-cov whitespace-nowrap ${narrowHide}`}>
+            <span>
               <span className="text-ink">
                 {rate}
                 {'\u202F'}%{' '}
@@ -117,16 +121,9 @@ export default function CoverageMeta({
                 {LEANING_LABELS[dominant].toLowerCase()}
               </span>
             </span>
-            <span className={fullText ? 'hidden' : 'sm:hidden'}>
-              <span className="text-ink">
-                {rate}
-                {'\u202F'}%{' '}
-              </span>
-              <span className="text-ink">{dominant[0].toUpperCase()}</span>
-            </span>
           </span>
-          <span className="mode-text-exp whitespace-nowrap">
-            <span className={fullText ? '' : 'hidden sm:inline'}>
+          <span className={`mode-text-exp whitespace-nowrap ${narrowHide}`}>
+            <span>
               <span className="text-ink">
                 {rateExp}
                 {'\u202F'}%{' '}
@@ -134,13 +131,6 @@ export default function CoverageMeta({
               <span className="text-ink">
                 {LEANING_LABELS[dominantExp].toLowerCase()}
               </span>
-            </span>
-            <span className={fullText ? 'hidden' : 'sm:hidden'}>
-              <span className="text-ink">
-                {rateExp}
-                {'\u202F'}%{' '}
-              </span>
-              <span className="text-ink">{dominantExp[0].toUpperCase()}</span>
             </span>
           </span>
           <span className="whitespace-nowrap text-muted">

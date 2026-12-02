@@ -83,3 +83,10 @@ ceiling set for this feature; 8 h holds a median of 12 (p75 17, max 41).
 - Amended by ADR-0036: « Le fil » takes over as the coverage-weighted
   timeline — the reader-visits-several-times-a-day habit En direct never
   fully served — and the picker's order note reads chronology-first.
+- Amended (Tout rename, ADR-0041): the card's founding time (issue #136)
+  becomes the Story's **age** on every sort and screen size — « 5 min »,
+  « 1h », « 2j », counted from the founding instant. The mobile cards
+  drop the dominant group's rate (« 39 % C ») to make room for it; web
+  cards hide the rate under `sm:` and refresh the age on load (an hourly
+  static build goes stale). The web hero's « mis à jour … » stamp
+  becomes « publié il y a … », the same clock spelled out.

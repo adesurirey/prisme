@@ -1,9 +1,10 @@
 /**
  * One Story in a sort's list (issue #211, ported from the web's
  * StoryCard): the title, the coverage meta line, the Blindspot pills
- * and the 16:9 thumbnail on the right. No Section, no founding time —
- * web-mobile parity (the web hides the time on small screens). No
- * separators: the cards' padding spaces the list.
+ * and the 16:9 thumbnail on the right. No Section. The Story's age
+ * (from its founding, the same clock on every sort) rides the meta
+ * line after the media count. No separators: the cards' padding spaces
+ * the list.
  *
  * The native fixes over the web card: the whole card is one button,
  * pushing at once on iOS and rippling on Android (CardPressable); the
@@ -23,6 +24,8 @@ import {
   coverageCounts,
   coverageOrder,
   exposureShares,
+  formatStoryAge,
+  foundingInstant,
   LEANING_LABELS,
   type Outlet,
   pickStoryImage,
@@ -54,6 +57,11 @@ function coverageLabel(
   return `Couverture : ${mediaCount(reporting)} sur ${totalOutlets} — ${breakdown}`;
 }
 
+/** The age read aloud: « il y a 1h ». */
+function spokenAge(age: string): string {
+  return age === '' ? '' : `il y a ${age}`;
+}
+
 export const StoryCard = memo(function StoryCard({
   story,
   outletsById,
@@ -74,11 +82,13 @@ export const StoryCard = memo(function StoryCard({
   const shares = exposureShares(story.articles, outletsById);
   const reporting = reportingOutletIds(story.articles).size;
   const spots = blindspots(counts);
+  const age = formatStoryAge(foundingInstant(story));
   const image = pickStoryImage(story);
   const imageOutlet = image && outletsById.get(image.outletId);
 
   const label = [
     story.title,
+    spokenAge(age),
     coverageLabel(counts, reporting, totalOutlets),
     ...spots.map(blindspotHint),
   ].join('. ');
@@ -93,7 +103,12 @@ export const StoryCard = memo(function StoryCard({
         {badge != null && <View style={styles.badge}>{badge}</View>}
         <Text style={[styles.title, { color: theme.ink }]}>{story.title}</Text>
         <View style={styles.meta}>
-          <CoverageMeta counts={counts} shares={shares} reporting={reporting} />
+          <CoverageMeta
+            counts={counts}
+            shares={shares}
+            reporting={reporting}
+            age={age}
+          />
         </View>
         {spots.length > 0 && (
           <View style={styles.pills}>

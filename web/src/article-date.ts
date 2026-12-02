@@ -8,15 +8,6 @@
  * site is rebuilt hourly (ADR-0002), so a relative label self-corrects on
  * the next build — it can never go more than an hour stale. An empty or
  * unparseable date renders as nothing.
- *
- * formatStoryDate is the Story-level variant (the index cards' founding
- * time, issue #136, ADR-0029): it takes the Story's founding instant — not
- * the newest Article's date — so every list (Nouveau, Brûlant, Top)
- * reads as a timeline. No prefix: the Coverage count precedes it.
- * Today stays a bare clock (« 21:11 »), yesterday keeps its marker (« hier
- * à 21:11 » — the day boundary is worth naming once the page has been live
- * overnight) and an older Story keeps only the short date (« 7 oct. » — no
- * clock, no year). A Story without a founding instant renders nothing.
  */
 const clock = new Intl.DateTimeFormat('fr-FR', {
   hour: '2-digit',
@@ -36,15 +27,6 @@ export function formatArticleDate(publishedAt: string): string {
   if (today) return clock.format(date);
   if (yesterday) return `hier à ${clock.format(date)}`;
   return `${day.format(date)}, ${clock.format(date)}`;
-}
-
-/** The Story date shown on an index card: the founding instant. */
-export function formatStoryDate(foundedAt: Date | undefined): string {
-  if (foundedAt === undefined || Number.isNaN(foundedAt.getTime())) return '';
-  const { today, yesterday } = parisDayPosition(foundedAt);
-  if (today) return clock.format(foundedAt);
-  if (yesterday) return `hier à ${clock.format(foundedAt)}`;
-  return day.format(foundedAt);
 }
 
 /** Today/yesterday, compared by formatted Paris date so a UTC build host

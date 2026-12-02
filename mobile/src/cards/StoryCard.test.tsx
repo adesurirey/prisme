@@ -22,9 +22,6 @@ const outletsById = new Map(outlets.map((outlet) => [outlet.id, outlet]));
 // « budget »: L'Obs and Le Monde (gauche), Le Figaro (droite) — no
 // centre Outlet, so a centre Blindspot.
 const budget = fixtureEdition.stories[0] as Story;
-// « cyclone »: Le Monde (gauche), Le Figaro (droite) — centre absent
-// too (a Blindspot needs no Outlet threshold).
-const cyclone = fixtureEdition.stories[1] as Story;
 
 /** The budget Story with a hotlinked image on Le Figaro's Article. */
 const illustrated: Story = {
@@ -35,10 +32,6 @@ const illustrated: Story = {
       : article,
   ),
 };
-
-// The rate keeps its narrow no-break space: RNTL's default normalizer
-// would fold it into a plain one.
-const exact = { normalizer: (text: string) => text };
 
 function storage(mode: string | null): ModeStorage {
   return {
@@ -76,33 +69,63 @@ async function renderCard(
   return { onPress, dismissal };
 }
 
+// Fake only the clock: the formatter compares against `new Date()`,
+// and the rest of the async rendering must keep real timers.
+const fakeNow = (iso: string) =>
+  jest.useFakeTimers({
+    now: new Date(iso),
+    doNotFake: [
+      'setTimeout',
+      'clearTimeout',
+      'setInterval',
+      'clearInterval',
+      'setImmediate',
+      'clearImmediate',
+      'nextTick',
+      'queueMicrotask',
+      'requestAnimationFrame',
+      'cancelAnimationFrame',
+      'performance',
+    ],
+  });
+
 describe('StoryCard', () => {
-  it('reads like the web card: title, rate with the leaning initial, média count', async () => {
+  afterEach(() => jest.useRealTimers());
+
+  describe('age', () => {
+    it('rides the meta line after the media count, from the founding instant', async () => {
+      fakeNow('2026-11-10T12:20:00Z'); // founded 09:20Z — 3 h earlier
+      await renderCard(budget);
+      expect(screen.getByTestId('story-age')).toHaveTextContent('3h');
+    });
+
+    it('counts days for an older Story', async () => {
+      fakeNow('2026-11-12T12:00:00Z');
+      await renderCard(budget);
+      expect(screen.getByTestId('story-age')).toHaveTextContent('2j');
+    });
+  });
+
+  it('reads like the web card: title, média count, no rate', async () => {
     await renderCard(budget);
 
     expect(
       screen.getByText("Le budget 2027 arrive en commission à l'Assemblée"),
     ).toBeTruthy();
-    expect(screen.getByText('67\u202F% G', exact)).toBeTruthy();
+    expect(screen.queryByText(/%/)).toBeNull();
     expect(screen.getByText('3 médias')).toBeTruthy();
     expect(screen.getAllByText('Angle mort')).toHaveLength(1);
   });
 
-  it('swaps the rate and the dominant leaning to the Exposition reading', async () => {
-    await renderCard(cyclone, { mode: 'exposure' });
-
-    // Le Figaro's Reach outweighs Le Monde's: droite leads, 53 %.
-    expect(screen.getByText('53\u202F% D', exact)).toBeTruthy();
-    expect(screen.getByText('2 médias')).toBeTruthy();
-  });
-
-  it('speaks the title, the coverage and each Blindspot hint as one label', async () => {
+  it('speaks the title, the age, the coverage and each Blindspot hint as one label', async () => {
+    fakeNow('2026-11-10T12:20:00Z');
     await renderCard(budget);
 
     expect(
       screen.getByRole('button', {
         name:
           "Le budget 2027 arrive en commission à l'Assemblée. " +
+          'il y a 3h. ' +
           'Couverture : 3 médias sur 3 — 2 gauche, 0 centre, 1 droite. ' +
           'Aucun média centre ne semble couvrir ce sujet.',
       }),

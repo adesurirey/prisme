@@ -13,13 +13,14 @@ import {
   coverageCounts,
   coverageOrder,
   exposureShares,
+  formatStoryAgeLong,
+  foundingInstant,
   LEANING_LABELS,
   pickStoryImage,
   reportingOutletIds,
   SECTION_LABELS,
 } from '@prisme/domain';
 import { withBase } from '../data';
-import { dayStamp, parisDayKey, parisTime } from '../story-date';
 import { storyUrl } from '../story-url';
 import ImageCredit from './ImageCredit';
 import StoryImage from './StoryImage';
@@ -49,17 +50,11 @@ const expRate = (l: CoverageGroup) => Math.round(shares[l] * 100);
 // one that fits (see the bar below).
 const rateText = (rate: number) => `\u00A0${rate}\u202F%`;
 
-// "mis à jour …" — the Story's newest Article (articles[0], the same one
-// the Story page reads), but as a single compact stamp (no "Publié" half).
-// Today drops the day marker — the bare clock ("mis à jour à 18h45") reads
-// as "this morning" on a page the reader knows is today's edition — and the
-// rest comes from story-date's dayStamp ("hier à …", "le 11 oct. 2026 à …").
-// Lowercase m: the stamp trails "Couvert par …" as one caption line.
-const updated = new Date(story.articles[0]?.publishedAt ?? Date.now());
-const updatedLine =
-  parisDayKey(updated) === parisDayKey(new Date())
-    ? `mis à jour à ${parisTime(updated)}`
-    : `mis à jour ${dayStamp(updated)}`;
+// "publié il y a …" — the Story's age, from its founding instant: the same
+// clock as the cards' compact « 1h » (StoryCard), spelled out because the
+// caption has room. The static HTML carries the age as of the last build;
+// story-age-dom.ts refreshes the <time> on load.
+const founded = foundingInstant(story);
 
 const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} sur ${outlets.length} — ${coverageOrder
   .map((l) => `${counts[l]} ${LEANING_LABELS[l].toLowerCase()}`)
@@ -154,7 +149,17 @@ const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} s
               <span>
                 Couvert par {reporting} média{reporting > 1 ? 's' : ''}
               </span>
-              <span class="text-faint">{updatedLine}</span>
+              {founded !== undefined && (
+                <span class="text-faint">
+                  publié{' '}
+                  <time
+                    data-story-age="long"
+                    datetime={new Date(founded).toISOString()}
+                  >
+                    {formatStoryAgeLong(founded)}
+                  </time>
+                </span>
+              )}
             </p>
           </div>
         </figure>
