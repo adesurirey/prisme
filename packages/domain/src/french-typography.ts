@@ -26,5 +26,8 @@ export function frenchTypography(title: string): string {
       new RegExp(`(?<!\\d)(\\d{1,3})${SPACES}(?=\\d{3}(?!\\d))`, 'gu'),
       `$1${NNBSP}`,
     )
-    .replace(new RegExp(`(\\d)${SPACES}?%`, 'gu'), `$1${NNBSP}%`);
+    .replace(
+      new RegExp(`(\\d)${SPACES}?%(?![\\p{L}\\p{N}])`, 'gu'),
+      `$1${NNBSP}%`,
+    );
 }
