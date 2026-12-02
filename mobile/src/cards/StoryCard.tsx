@@ -150,8 +150,10 @@ const styles = StyleSheet.create({
     gap: 8,
     marginTop: 10,
   },
+  // Top-aligned with the title's first line, as on the web: the
+  // thumbnails hold one steady column whatever each card's height.
   thumbnail: {
-    alignSelf: 'center',
+    alignSelf: 'flex-start',
   },
   // h-18 w-32 rounded-md: 128 × 72, 16:9.
   image: {

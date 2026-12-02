@@ -118,7 +118,7 @@ export default function StoryCard({
             a thumbnail: a Story with no image draws StoryImage's Prisme
             mark placeholder, so the column never collapses (no credit
             then — there is no photo to credit). */}
-        <div className="pointer-events-none relative shrink-0 self-center">
+        <div className="pointer-events-none relative shrink-0 self-start">
           <StoryImage
             article={image}
             outlet={imageOutlet}
