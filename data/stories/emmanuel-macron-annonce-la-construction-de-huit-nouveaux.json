@@ -6,6 +6,28 @@
   "storyDay": "2026-12-02",
   "articles": [
     {
+      "id": "86b2fac69296",
+      "outletId": "tf1-info",
+      "headline": "Nucléaire : Emmanuel Macron doit annoncer huit nouveaux grands réacteurs \"dans quelques jours\"",
+      "url": "https://www.tf1info.fr/economie/nucleaire-emmanuel-macron-doit-annoncer-huit-nouveaux-grands-reacteurs-dans-quelques-jours-2479362.html",
+      "publishedAt": "2026-12-02T07:00:54.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/960/540/reacteurs-nucleaires-3-8ebbd6-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "d22477dd4c45",
+      "outletId": "cnews",
+      "headline": "Nucléaire : Emmanuel Macron va annoncer «dans quelques jours» huit nouveaux réacteurs EPR",
+      "url": "https://www.cnews.fr/france/2026-12-02/nucleaire-emmanuel-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs",
+      "publishedAt": "2026-12-02T06:25:31.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261126_d8qy4f9_v1_highres_belgiumeucouncilsummit-taille1200_6b0fb5ffa3ca9.jpg?h=248b81c5&itok=lyvGios0",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "87d0dc9481c0",
       "outletId": "franceinfo",
       "headline": "Emmanuel Macron va annoncer \"dans quelques jours\" la construction de huit nouveaux réacteurs nucléaires en France",
@@ -52,30 +74,10 @@
     }
   ],
   "topicId": "c5bf2e0f4c58",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796104800000,
-      "end": 1796108400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796108400000,
-      "end": 1796112000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796112000000,
       "end": 1796115600000,
@@ -295,6 +297,54 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796191200000,
+      "end": 1796194800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1796194800000,
+      "end": 1796198400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le chef de l'État s'apprête à officialiser la construction de huit réacteurs nucléaires de type EPR2 supplémentaires.",
+      "Cette décision s'inscrit dans la continuité du projet lancé en 2022 prévoyant six premiers réacteurs.",
+      "Le coût global de ce précédent programme s'élève à plus de 70 milliards d'euros selon franceinfo.",
+      "Les deux premiers réacteurs de la précédente série doivent être mis en service à l'horizon 2038."
+    ],
+    "centre": [
+      "Emmanuel Macron officialisera prochainement la création de huit réacteurs nucléaires d'envergure baptisés EPR.",
+      "Cette initiative fait suite aux six unités déjà commandées en 2022 par l'exécutif.",
+      "L'objectif affiché est d'utiliser l'électricité d'origine nucléaire pour positionner la France dans le secteur de l'intelligence artificielle.",
+      "Le chef de l'État emploie la formule « Et des gros, comme l'EPR » pour qualifier ces nouveaux équipements."
+    ],
+    "droite": [
+      "Le président de la République confirmera sous peu l'édification de huit nouveaux réacteurs nucléaires EPR.",
+      "Cette annonce marque un tournant stratégique après les tergiversations initiales du premier quinquennat et la fermeture de la centrale de Fessenheim.",
+      "La production d'une électricité décarbonée est présentée comme un levier indispensable pour relever le défi de l'intelligence artificielle.",
+      "TF1 Info précise que cette stratégie vise spécifiquement à donner un avantage compétitif à la France dans la course technologique mondiale."
+    ]
+  },
+  "differences": [
+    "À gauche, franceinfo privilégie une approche strictement chiffrée et programmatique, en détaillant les investissements financiers de 70 milliards d'euros et le calendrier de mise en service fixé à 2038.",
+    "Au centre, les médias adoptent un ton neutre et factuel en reprenant les citations directes du chef de l'État sur la taille des équipements et la dimension technologique liée à l'intelligence artificielle.",
+    "À droite, CNews et Le Figaro insistent sur l'évolution idéologique d'Emmanuel Macron, soulignant le revirement stratégique par rapport à la fermeture de Fessenheim pour valoriser l'atout énergétique dans la compétition mondiale."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-02T07:01:37.602Z"
 }
