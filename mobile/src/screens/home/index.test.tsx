@@ -496,7 +496,7 @@ describe('Home', () => {
       expect(screen.getAllByTestId('story-thumbnail')).toHaveLength(1);
     });
 
-    it('runs the list behind the header: nothing clears it above the hero', async () => {
+    it('clears the header above the hero like any list', async () => {
       await renderHome(client);
       await screen.findByText('Dernier point à 14h');
 
@@ -504,7 +504,7 @@ describe('Home', () => {
         StyleSheet.flatten(
           screen.getByTestId('stories-brulant').props.contentContainerStyle,
         ).paddingTop,
-      ).toBe(0);
+      ).toBe(59 + 50 + 12);
     });
 
     it('shows no hero in a sort whose first Story has no image', async () => {

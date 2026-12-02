@@ -68,9 +68,8 @@ import { visibleCount } from './batches';
 // route (#195, #211), loaded in batches of 25 as the list nears its
 // end, with no count line at the bottom; a drag folds
 // any unfolded photo credit. The first Story of a list renders as the
-// hero (issue #212) when it has an image — the list then runs behind
-// the glass header, the hero's image full-bleed under it; without an
-// image it stays a card and the list clears the header as before.
+// hero (issue #212) when it has an image, below the header like any
+// row; without an image it stays a card.
 // The sorts are pages of one pager (issue #197, amended by the challenge
 // comment): a tap on the switcher stays the primary jump, a swipe walks
 // the pages, and the landed page resets to its top only once the pager
@@ -366,10 +365,8 @@ export function Home() {
                 contentContainerStyle={{
                   // The fixed header sits here at rest (amending #196/#197);
                   // the content starts right below it and scrolls under the
-                  // frost — the geometry is unchanged. A hero's image
-                  // runs under the header itself: it brings the
-                  // clearance for its own text and corners.
-                  paddingTop: hasHero ? 0 : headerClearance,
+                  // frost — the geometry is unchanged.
+                  paddingTop: headerClearance,
                   // The last row must clear the floating switcher (issue #197).
                   paddingBottom: contentBottomClearance(insets.bottom),
                 }}
@@ -379,7 +376,6 @@ export function Home() {
                       story={item}
                       outletsById={outletsById}
                       totalOutlets={outlets.length}
-                      topClearance={headerClearance}
                       onPress={openStory}
                     />
                   ) : (

@@ -4,13 +4,14 @@
  * a first-time reader learns the leanings in full words (« Gauche
  * 67 % » on the bar), which is why the list cards can keep the initials.
  *
- * The image runs full-bleed behind the glass header, no top margin, and
- * fades into the canvas; the Section, the title (24 pt bold, wraps,
- * never truncates, scales with Dynamic Type uncapped), the full-width
- * coverage bar and the « Couvert par N médias · publié il y a … » line
- * sit below it. The ⓘ photo credit and the « Faits nouveaux » slot
- * (filled by #210) ride the image's top corners, under the header —
- * `topClearance` is where the header ends.
+ * Like the web's, the photo is the backdrop of the whole card, below the
+ * header, fading into the canvas; the Section, the title (24 pt bold,
+ * wraps, never truncates, scales with Dynamic Type uncapped), the
+ * full-width coverage bar and the « Couvert par N médias · publié il y
+ * a … » line sit on that fade at the bottom, always over the image. The
+ * card is at least HERO_HEIGHT of the screen tall. The ⓘ photo credit and
+ * the « Faits nouveaux » slot (filled by #210) ride the image's top
+ * corners.
  *
  * The whole hero is one button. Its press is an App Store Today-style
  * scale — ~0.97 on press-in, a spring back on release, on the UI thread
@@ -48,7 +49,7 @@ import { CoverageBar } from './CoverageBar';
 import { mediaCount } from './CoverageMeta';
 import { coverageReading } from './coverage-reading';
 import { ImageCredit } from './ImageCredit';
-import { HERO_IMAGE_BAND, META_MAX_FONT_SCALE } from './metrics';
+import { HERO_HEIGHT, META_MAX_FONT_SCALE } from './metrics';
 import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';
 
@@ -56,14 +57,6 @@ import { storyLabel } from './spoken';
  *  spring in and out. */
 const PRESSED_SCALE = 0.97;
 const PRESS_SPRING = { damping: 22, stiffness: 320, mass: 0.6 };
-
-/** How far the image runs on below the text's start, fully faded by
- *  its end — so the Section never sits on a hard photo edge. */
-const FADE_BELOW_BAND = 64;
-
-/** The least the text starts below the header: room for the corner
- *  slots (the credit's 44 pt hit area) and a sliver of photo. */
-const MIN_BAND_BELOW_HEADER = 96;
 
 /** A hero needs an image: a Story without one stays a regular card
  *  (web parity). */
@@ -75,7 +68,6 @@ export function StoryHero({
   story,
   outletsById,
   totalOutlets,
-  topClearance,
   onPress,
   badge,
 }: {
@@ -83,9 +75,6 @@ export function StoryHero({
   outletsById: Map<string, Outlet>;
   /** Outlets in the config — the « sur N » of the spoken coverage. */
   totalOutlets: number;
-  /** Where the fixed header ends: the image runs behind it, the corner
-   *  slots sit below it. */
-  topClearance: number;
   /** Stable across renders: it gets the Story. */
   onPress: (story: Story) => void;
   /** The « Faits nouveaux » slot, top-left of the image — filled by
@@ -112,16 +101,12 @@ export function StoryHero({
   const image = pickStoryImage(story);
   const imageOutlet = image && outletsById.get(image.outletId);
 
-  // The image band: where the text starts, never under the header.
-  const band = Math.max(
-    Math.round(windowHeight * HERO_IMAGE_BAND),
-    topClearance + MIN_BAND_BELOW_HEADER,
-  );
-  const imageHeight = band + FADE_BELOW_BAND;
-  const solid = theme.canvas;
   // The same color at zero alpha: iOS fades through it without the gray
-  // that CSS-style `transparent` (black) would bring.
+  // that CSS-style `transparent` (black) would bring. Canvas at 75 % at
+  // mid-card, opaque under the text — the web's gradient.
+  const solid = theme.canvas;
   const clear = `${solid}00`;
+  const veil = `${solid}BF`;
 
   return (
     <Animated.View style={pressStyle}>
@@ -134,6 +119,7 @@ export function StoryHero({
           totalOutlets,
         })}.`}
         onPress={() => onPress(story)}
+        style={[styles.card, { minHeight: windowHeight * HERO_HEIGHT }]}
         onPressIn={() => {
           if (!reducedMotion) {
             scale.value = withSpring(PRESSED_SCALE, PRESS_SPRING);
@@ -143,20 +129,20 @@ export function StoryHero({
           if (!reducedMotion) scale.value = withSpring(1, PRESS_SPRING);
         }}
       >
-        <View style={[styles.imageLayer, { height: imageHeight }]}>
+        <View style={StyleSheet.absoluteFill}>
           <StoryImage
             uri={image?.imageUrl}
             recyclingKey={story.id}
             style={StyleSheet.absoluteFill}
           />
           <LinearGradient
-            colors={[clear, clear, solid]}
-            locations={[0, 0.45, 1]}
+            colors={[clear, veil, solid]}
+            locations={[0, 0.55, 0.9]}
             style={StyleSheet.absoluteFill}
           />
         </View>
 
-        <View style={[styles.text, { paddingTop: band }]}>
+        <View style={styles.text}>
           {story.section != null && (
             <Text
               maxFontSizeMultiplier={META_MAX_FONT_SCALE}
@@ -191,15 +177,12 @@ export function StoryHero({
           </View>
         </View>
 
-        {/* The image's top corners, below the header. A box-none row: the
-            ⓘ's 44 pt hit area must sit inside a parent that spans the
-            width (Android delivers no touch outside its parent). Nested
-            in the hero's pressable, the credit is the deeper responder:
-            toggling it never opens the Story. */}
-        <View
-          pointerEvents="box-none"
-          style={[styles.corners, { top: topClearance }]}
-        >
+        {/* The image's top corners. A box-none row: the ⓘ's 44 pt hit area
+            must sit inside a parent that spans the width (Android delivers
+            no touch outside its parent). Nested in the hero's pressable,
+            the credit is the deeper responder: toggling it never opens the
+            Story. */}
+        <View pointerEvents="box-none" style={styles.corners}>
           <View testID="hero-badge-slot" style={styles.badge}>
             {badge}
           </View>
@@ -211,11 +194,9 @@ export function StoryHero({
 }
 
 const styles = StyleSheet.create({
-  imageLayer: {
-    position: 'absolute',
-    top: 0,
-    left: 0,
-    right: 0,
+  // The text rides the bottom: a taller card shows more photo above it.
+  card: {
+    justifyContent: 'flex-end',
   },
   text: {
     paddingHorizontal: 20,
@@ -256,6 +237,7 @@ const styles = StyleSheet.create({
   // 44 pt tall: the credit's touch target.
   corners: {
     position: 'absolute',
+    top: 0,
     left: 0,
     right: 0,
     height: 44,

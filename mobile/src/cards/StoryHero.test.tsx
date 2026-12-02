@@ -63,7 +63,6 @@ async function renderHero(
           story={story}
           outletsById={outletsById}
           totalOutlets={outlets.length}
-          topClearance={100}
           onPress={onPress}
           badge={badge}
         />
