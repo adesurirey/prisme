@@ -717,6 +717,32 @@ describe('groupStories', () => {
     expect(s.articles.map((a) => a.id)).toEqual(['a2', 'a1']);
   });
 
+  it('writes a born Story title in French typography; the slug is unaffected', async () => {
+    const outcome = await groupStories(
+      input({
+        articles: [article('a1'), article('a2', { outletId: 'liberation' })],
+        clients: {
+          grouping: fakeGrouping({
+            newStories: [{ key: 'k1' }],
+            assignments: [
+              { articleId: 'a1', newStoryKey: 'k1', confidence: 0.9 },
+              { articleId: 'a2', newStoryKey: 'k1', confidence: 0.9 },
+            ],
+          }),
+          membership: fakeMembership(true),
+          titles: fakeTitlePass({
+            titles: [
+              { key: 'k1', title: 'Bilan: 70 000 policiers mobilisés?' },
+            ],
+          }),
+        },
+      }),
+    );
+    const s = outcome.stories[0]!;
+    expect(s.title).toBe('Bilan\u00A0: 70\u202F000 policiers mobilisés\u202F?');
+    expect(s.slug).toBe('bilan-70-000-policiers-mobilises');
+  });
+
   it('a proposed new Story reduced to its seed alone is dropped and its members orphaned (ADR-0015)', async () => {
     const outcome = await groupStories(
       input({
@@ -1191,6 +1217,29 @@ describe('groupStories', () => {
     const s1 = outcome.stories.find((s) => s.id === 's1')!;
     expect(s1.title).toBe('Meilleur titre');
     expect(s1.slug).toBe('story-un');
+  });
+
+  it('writes retitles in French typography', async () => {
+    const existing = [story({ articles: [article('a0')] })];
+    const outcome = await groupStories(
+      input({
+        articles: [article('a0'), article('a1')],
+        existing,
+        clients: {
+          grouping: fakeGrouping({
+            newStories: [],
+            assignments: [{ articleId: 'a1', storyId: 's1', confidence: 0.9 }],
+          }),
+          membership: fakeMembership(true),
+          titles: fakeTitlePass({
+            titleUpdates: [{ storyId: 's1', title: 'Quelle suite?' }],
+          }),
+        },
+      }),
+    );
+    expect(outcome.stories.find((s) => s.id === 's1')!.title).toBe(
+      'Quelle suite\u202F?',
+    );
   });
 
   it('never re-titles a Story that gained no Articles', async () => {

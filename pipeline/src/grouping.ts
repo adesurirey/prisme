@@ -51,6 +51,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import type { Article, Section, Story, Topic } from '@prisme/domain';
 import {
   foundingInstant,
+  frenchTypography,
   grewAtLeast,
   newestFirst,
   parseInstant,
@@ -1292,7 +1293,7 @@ export async function groupStories(
           throw new Error(
             `Title pass failed: no title for new Story key ${key} — a Story is never written untitled.`,
           );
-        story.title = title;
+        story.title = frenchTypography(title);
         // The retitle watermark (ADR-0027): the pass titled this birth
         // over its whole Article set — later retitles fire only on ≥ 25%
         // further growth from here.
@@ -1308,7 +1309,7 @@ export async function groupStories(
           changedStories.has(story) &&
           !created.includes(story)
         )
-          story.title = update.title;
+          story.title = frenchTypography(update.title);
       }
       // The watermark is stamped for every Story the pass saw — a declined
       // retitle (the model kept the current title) passed over the whole
