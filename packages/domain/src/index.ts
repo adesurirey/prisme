@@ -278,6 +278,8 @@ export * from './cover.ts';
 export * from './coverage.ts';
 // The Exposure rule: Reach-weighted shares per Coverage group (issue #88).
 export * from './exposure.ts';
+// French typography for Story titles: no-break spaces before ; ? ! :.
+export * from './french-typography.ts';
 // The ADR-0027 growth gate: one function, one meaning — the pipeline's AI
 // passes today, the web's « Faits nouveaux » badge from here as it ships
 // (ADR-0029).
