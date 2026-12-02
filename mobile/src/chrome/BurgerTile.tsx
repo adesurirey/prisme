@@ -24,7 +24,7 @@ import Reanimated, {
   useAnimatedStyle,
 } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { useTheme } from '@/theme';
+import { useRipple, useTheme } from '@/theme';
 import { GlassPill } from './GlassPill';
 import { PILL_SIZE, pillsRowTop } from './metrics';
 import { PrismeWordmark } from './PrismeWordmark';
@@ -57,6 +57,7 @@ const TILES = [
 export function BurgerTile({ onClose }: { onClose: () => void }) {
   const router = useRouter();
   const theme = useTheme();
+  const ripple = useRipple();
   const insets = useSafeAreaInsets();
   const progress = useDrawerProgress();
   // Material's connected-dots share on Android; lucide's Share is the
@@ -126,7 +127,7 @@ export function BurgerTile({ onClose }: { onClose: () => void }) {
               accessibilityLabel={tile.label}
               // The rectangular row ripple — the pressed state Android
               // lists speak, same as the story list.
-              android_ripple={{ color: theme.line }}
+              android_ripple={ripple}
               onPress={() => {
                 onClose();
                 router.push(tile.route);

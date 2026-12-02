@@ -27,7 +27,7 @@ import {
 } from 'react-native';
 
 import { SORTS } from '@/sorts';
-import { useTheme } from '@/theme';
+import { useRipple, useTheme } from '@/theme';
 
 import { CHROME_MAX_FONT_SCALE, PILL_SIZE } from './metrics';
 
@@ -45,6 +45,7 @@ export function SortSwitcher({
   onSwitch: (index: number) => void;
 }) {
   const theme = useTheme();
+  const ripple = useRipple();
   const scheme = useColorScheme();
 
   if (Platform.OS === 'ios') {
@@ -94,7 +95,7 @@ export function SortSwitcher({
           accessibilityRole="button"
           accessibilityState={{ selected: segment === index }}
           onPress={() => onSwitch(segment)}
-          android_ripple={{ color: theme.line }}
+          android_ripple={ripple}
           style={[
             styles.androidSegment,
             // The selected pill is filled ink with canvas text — the
