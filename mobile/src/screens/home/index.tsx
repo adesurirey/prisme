@@ -57,7 +57,7 @@ import { useEdition } from '@/data/edition';
 import { DEFAULT_SORT_INDEX, SORTS, type Sort, sortLists } from '@/sorts';
 import { useTheme } from '@/theme';
 
-import { countLine, visibleCount } from './batches';
+import { visibleCount } from './batches';
 
 // The data-layer proof surface (issue #179): the Edition client drives the
 // home — disk cache rendered instantly, revalidated in the background,
@@ -65,7 +65,7 @@ import { countLine, visibleCount } from './batches';
 // now (amending #196): pinned in HomeHeader over a melting frost, and
 // the lists scroll under it. Each Story is a card pushing the story
 // route (#195, #211), loaded in batches of 25 as the list nears its
-// end, the web's count line closing it at exhaustion; a drag folds
+// end, with no count line at the bottom; a drag folds
 // any unfolded photo credit.
 // The sorts are pages of one pager (issue #197, amended by the challenge
 // comment): a tap on the switcher stays the primary jump, a swipe walks
@@ -374,14 +374,6 @@ export function Home() {
                     onPress={openStory}
                   />
                 )}
-                // The web's count line, once every Story is shown.
-                ListFooterComponent={
-                  all.length > 0 && shown >= all.length ? (
-                    <Text style={[styles.countLine, { color: theme.faint }]}>
-                      {countLine(all.length, builtAt)}
-                    </Text>
-                  ) : undefined
-                }
               />
             );
           })}
@@ -479,14 +471,6 @@ const styles = StyleSheet.create({
   },
   gap: {
     gap: 12,
-  },
-  // The web footer: mt-5 text-center text-[12px] text-faint.
-  countLine: {
-    marginTop: 20,
-    paddingHorizontal: 20,
-    fontSize: 12,
-    lineHeight: 16,
-    textAlign: 'center',
   },
   switcher: {
     position: 'absolute',

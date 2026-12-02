@@ -1,4 +1,4 @@
-import { countLine, visibleCount } from './batches';
+import { visibleCount } from './batches';
 
 // The web's load-more batches (load-more.ts), turned infinite scroll
 // (issue #211): 25 Stories, then 25 more per near-end threshold.
@@ -17,14 +17,5 @@ describe('visibleCount', () => {
   it('shows a short list whole', () => {
     expect(visibleCount(12, 0)).toBe(12);
     expect(visibleCount(0, 0)).toBe(0);
-  });
-});
-
-describe('countLine', () => {
-  it('reads like the web footer: count, then the Paris clock with thin spaces', () => {
-    // 13:01 UTC is 14:01 in Paris in November (CET).
-    expect(countLine(60, '2026-11-11T13:01:30.000Z')).toBe(
-      '60 sujets — dernier point à 14\u202Fh\u202F01',
-    );
   });
 });

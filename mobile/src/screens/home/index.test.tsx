@@ -416,39 +416,32 @@ describe('Home', () => {
         await new Promise((resolve) => setTimeout(resolve, 0));
       });
     }
-    const footer = (count: number) =>
-      screen.queryByText(
-        `${count} sujets — dernier point à 14\u202Fh\u202F01`,
-        {
-          normalizer: (text: string) => text,
-        },
-      );
-
-    it('shows 25 Stories, then 25 more per near-end threshold, footer at exhaustion', async () => {
+    it('shows 25 Stories, then 25 more per near-end threshold, up to the end', async () => {
       await openNouveau();
+      const reachEnd = () =>
+        act(async () => {
+          fireEvent(nouveau(), 'endReached', { distanceFromEnd: 0 });
+        });
 
       expect(nouveau().props.data).toHaveLength(25);
-      expect(footer(60)).toBeNull();
-
-      await act(async () => {
-        fireEvent(nouveau(), 'endReached', { distanceFromEnd: 0 });
-      });
+      await reachEnd();
       expect(nouveau().props.data).toHaveLength(50);
-      expect(footer(60)).toBeNull();
-
-      await act(async () => {
-        fireEvent(nouveau(), 'endReached', { distanceFromEnd: 0 });
-      });
+      await reachEnd();
       expect(nouveau().props.data).toHaveLength(60);
-      expect(footer(60)).toBeTruthy();
+      // Exhausted: a further threshold adds nothing.
+      await reachEnd();
+      expect(nouveau().props.data).toHaveLength(60);
     });
 
-    it('a short sort shows whole, its footer at once', async () => {
-      await renderHome(client);
-      await screen.findByText('Dernier point à 14h');
+    it('closes the exhausted list with no count line', async () => {
+      await openNouveau();
+      for (let batch = 0; batch < 2; batch++) {
+        await act(async () => {
+          fireEvent(nouveau(), 'endReached', { distanceFromEnd: 0 });
+        });
+      }
 
-      // Brûlant: the fixture's two Stories, under the first batch.
-      expect(screen.getByText(/^2 sujets — dernier point à/)).toBeTruthy();
+      expect(screen.queryByText(/sujets — dernier point à/)).toBeNull();
     });
 
     it('a scroll folds an open photo credit', async () => {
