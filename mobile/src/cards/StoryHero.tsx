@@ -9,7 +9,8 @@
  * wraps, never truncates, scales with Dynamic Type uncapped), the
  * full-width coverage bar and the « Couvert par N médias · publié il y
  * a … » line sit on that fade at the bottom, always over the image. The
- * card is at least HERO_HEIGHT of the screen tall. The ⓘ photo credit and
+ * card is at least HERO_HEIGHT of the screen tall, and never
+ * less than HERO_MIN_PHOTO of photo above the Section. The ⓘ photo credit and
  * the « Faits nouveaux » slot (filled by #210) ride the image's top
  * corners.
  *
@@ -49,7 +50,7 @@ import { CoverageBar } from './CoverageBar';
 import { mediaCount } from './CoverageMeta';
 import { coverageReading } from './coverage-reading';
 import { ImageCredit } from './ImageCredit';
-import { HERO_HEIGHT, META_MAX_FONT_SCALE } from './metrics';
+import { HERO_HEIGHT, HERO_MIN_PHOTO, META_MAX_FONT_SCALE } from './metrics';
 import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';
 
@@ -199,6 +200,7 @@ const styles = StyleSheet.create({
     justifyContent: 'flex-end',
   },
   text: {
+    paddingTop: HERO_MIN_PHOTO,
     paddingHorizontal: 20,
     paddingBottom: 20,
   },
