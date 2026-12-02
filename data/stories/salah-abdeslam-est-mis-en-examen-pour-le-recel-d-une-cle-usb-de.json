@@ -6,6 +6,29 @@
   "storyDay": "2026-12-02",
   "articles": [
     {
+      "id": "254aa30d99c3",
+      "outletId": "20-minutes",
+      "headline": "Le terroriste djihadiste Salah Abdeslam mis en examen pour avoir eu une clé USB de propagande en détention",
+      "url": "https://www.20minutes.fr/justice/4267457-20261202-terroriste-djihadiste-salah-abdeslam-mis-examen-avoir-cle-usb-propagande-detention?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-02T19:05:31.000Z",
+      "imageUrl": "https://img.20mn.fr/YFQqBncnR0eOkcU_XIlGWyk/1200x768_credit-obligatoire-photo-de-shutterstock-13858702g-l-accuse-salah-abdeslam-photographie-lors-d-une-seance-du-proces-pour-les-attentats-du-22-mars-2016-a-la-cour-d-assises-de-bruxelles-capitale-le-mercredi-05-avril-2023-sur-le-site-de-justitia-a-haren-a-bruxelles-le-22-mars-2016-32-personnes-ont-ete-tuees-et-324-ont-ete-blessees-dans-des-attentats-suicides-a-l-aeroport-national-de-zaventem-et-a-la-station-de-metro-maalbeek-maelbeek-revendiques-par-l-eiil-la-justice-de-bruxelles-siege-les-attaques-terroristes-de-mercredi-bruxelles-belgique-05-avril-2023-shutterstock-editorial-brussels-justice-assizes-terro-13858702g-2304051045",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
+      "id": "1705f5793282",
+      "outletId": "cnews",
+      "headline": "Salah Abdeslam mis en examen pour une clé USB illégale en détention",
+      "url": "https://www.cnews.fr/faits-divers/2026-12-02/salah-abdeslam-mis-en-examen-pour-une-cle-usb-illegale-en-detention-1965258",
+      "publishedAt": "2026-12-02T17:57:53.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20230405_33cn84l_v1_highres_belgiumattacksjusticetrial-taille1200_6b105b46d4795.jpg?h=7881951b&itok=323VX37T",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "15ce3393c021",
       "outletId": "le-monde",
       "headline": "Salah Abdeslam mis en examen pour recel d’une clé USB de propagande djihadiste en prison, selon l’AFP",
@@ -51,30 +74,10 @@
     }
   ],
   "topicId": "dd0dd5aff090",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796148000000,
-      "end": 1796151600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796151600000,
-      "end": 1796155200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796155200000,
       "end": 1796158800000,
@@ -291,9 +294,48 @@
       "counts": {
         "gauche": 3,
         "centre": 0,
-        "droite": 1
+        "droite": 2
       },
-      "total": 4
+      "total": 5
+    },
+    {
+      "start": 1796234400000,
+      "end": 1796238000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796238000000,
+      "end": 1796241600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Salah Abdeslam a été mis en examen pour recel de bien provenant d'un délit après la découverte d'une clé USB de propagande djihadiste en sa possession au parloir de la prison de Vendin-le-Vieil.",
+      "L'objet illégal lui a été remis en détention par son ex-compagne, qui a reconnu l'avoir chargé de contenus djihadistes.",
+      "Le détenu purge actuellement une peine de réclusion criminelle à perpétuité incompressible pour son rôle dans les attentats du 13 novembre 2015."
+    ],
+    "droite": [
+      "Salah Abdeslam a été mis en examen le 18 novembre 2025 pour recel de bien provenant d'un délit après la découverte d'une clé USB illégale en détention.",
+      "Le terroriste est soupçonné d'avoir consulté des contenus djihadistes transmis par son ancienne compagne lors d'un parloir à la prison de Vendin-le-Vieil.",
+      "Le parquet national antiterroriste a également ouvert des investigations pour association de malfaiteurs délictuelle, pour laquelle il a été placé sous le statut de témoin assisté, tandis que ses avocats affirment que la procédure est sans lien avec une entreprise terroriste."
+    ]
+  },
+  "differences": [
+    "Les médias de gauche relatent sobrement la mise en examen du terroriste pour recel en se concentrant sur les faits matériels de la transmission de la clé USB en prison.",
+    "Les médias de droite détaillent précisément le calendrier judiciaire, les chefs d'accusation ainsi que les arguments de la défense niant tout lien avec une nouvelle entreprise terroriste."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-02T20:01:41.619Z"
 }

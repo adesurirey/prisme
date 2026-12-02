@@ -6,6 +6,17 @@
   "storyDay": "2026-12-02",
   "articles": [
     {
+      "id": "d2e2fc882bf3",
+      "outletId": "humanite",
+      "headline": "Salut nazi et propos racistes de douaniers : les syndicats dénoncent un « dysfonctionnement systémique majeur »",
+      "url": "https://www.humanite.fr/social-et-economie/douane/salut-nazi-et-propos-racistes-de-douaniers-les-syndicats-denoncent-un-dysfonctionnement-systemique-majeur",
+      "publishedAt": "2026-12-02T18:23:46.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/douanier.jpg?w=1200",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "6932220db413",
       "outletId": "le-figaro",
       "headline": "Haute-Marne : une enquête ouverte pour des faits de harcèlement au travail et de racisme au sein d’une brigade des douanes",
@@ -52,20 +63,10 @@
     }
   ],
   "topicId": "728539db33f7",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796148000000,
-      "end": 1796151600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796151600000,
       "end": 1796155200000,
@@ -295,29 +296,38 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1796234400000,
+      "end": 1796238000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Monde rappelle que Mediapart a mis en lumière un climat délétère persistant depuis des années au sein de la brigade des douanes de Chaumont.",
-      "Le journal mentionne des faits de harcèlement ciblant plusieurs agents, ainsi que des saluts nazis et des propos à caractère raciste et homophobe."
+      "L'Humanité et Le Monde relatent les révélations de Mediapart concernant un climat de harcèlement, de propos racistes et homophobes ainsi que des saluts nazis au sein de la brigade des douanes de Chaumont.",
+      "La direction administrative a réagi immédiatement aux faits, mais plusieurs syndicats jugent cette réponse insuffisante face à un « dysfonctionnement systémique majeur »."
     ],
     "centre": [
-      "Une enquête préliminaire a été ouverte en Haute-Marne après des signalements de saluts nazis et de harcèlement visant la brigade des douanes.",
-      "Le parquet de Chaumont indique avoir été saisi par un courrier du ministre de l'Action et des Comptes publics, David Amiel."
+      "Une enquête préliminaire a été ouverte par le parquet de Chaumont à la suite des signalements de comportements racistes et de saluts nazis au sein de la brigade des douanes.",
+      "Le parquet indique avoir été saisi par un courrier du ministre de l'Action et des Comptes publics, David Amiel, après la publication des informations de Mediapart."
     ],
     "droite": [
-      "Le parquet de Chaumont a ouvert une enquête pénale pour harcèlement au travail et racisme au sein de la brigade des douanes de la ville.",
-      "L'institution judiciaire précise n'avoir été informée de ces agissements qu'à la suite d'un courrier ministériel et des révélations de la presse d'investigation.",
-      "Europe 1 relève qu'une enquête administrative préalable avait déjà abouti à des sanctions disciplinaires à l'encontre de l'un des principaux mis en cause."
+      "Le parquet de Chaumont a ouvert une enquête pénale pour des faits de harcèlement au travail et de racisme visant la brigade des douanes de la ville.",
+      "Une enquête administrative menée en amont avait déjà abouti à des sanctions disciplinaires visant l'un des principaux agents mis en cause."
     ]
   },
   "differences": [
-    "Le camp gauche, représenté par Le Monde, centre son article sur la description détaillée des violences morales et idéologiques révélées par Mediapart au sein de la brigade.",
-    "Le camp centre privilégie l'énoncé factuel de l'ouverture de l'enquête préliminaire et des infractions reprochées, sans insister sur les antécédents administratifs.",
-    "Le camp droite met en avant les contradictions institutionnelles, soulignant l'intervention tardive du parquet par rapport aux sanctions administratives déjà prononcées et aux révélations de Mediapart."
+    "La gauche insiste sur la gravité des infractions et relaie l'appel des syndicats dénonçant un dysfonctionnement systémique.",
+    "Le centre se focalise sur les aspects procéduraux de l'enquête préliminaire ouverte par le parquet.",
+    "La droite met en avant l'ouverture de l'enquête pénale tout en rappelant qu'une procédure administrative avait déjà sanctionné l'un des mis en cause."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-02T19:01:35.530Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-02T20:01:41.619Z"
 }
