@@ -44,6 +44,7 @@ import {
   createCreditDismissal,
 } from '@/cards/credit-dismissal';
 import { StoryCard } from '@/cards/StoryCard';
+import { hasHeroImage, StoryHero } from '@/cards/StoryHero';
 import { BurgerTile } from '@/chrome/BurgerTile';
 import { HomeHeader } from '@/chrome/HomeHeader';
 import {
@@ -66,7 +67,10 @@ import { visibleCount } from './batches';
 // the lists scroll under it. Each Story is a card pushing the story
 // route (#195, #211), loaded in batches of 25 as the list nears its
 // end, with no count line at the bottom; a drag folds
-// any unfolded photo credit.
+// any unfolded photo credit. The first Story of a list renders as the
+// hero (issue #212) when it has an image — the list then runs behind
+// the glass header, the hero's image full-bleed under it; without an
+// image it stays a card and the list clears the header as before.
 // The sorts are pages of one pager (issue #197, amended by the challenge
 // comment): a tap on the switcher stays the primary jump, a swipe walks
 // the pages, and the landed page resets to its top only once the pager
@@ -320,6 +324,11 @@ export function Home() {
           {SORTS.map((sort, index) => {
             const all = lists[sort.key];
             const shown = visibleCount(all.length, batches[sort.key]);
+            const heroed = all.length > 0 && hasHeroImage(all[0]);
+            const headerClearance = contentTopClearance(
+              insets.top,
+              headerBlock,
+            );
             return (
               <AnimatedFlatList
                 key={sort.key}
@@ -345,35 +354,43 @@ export function Home() {
                 onScrollBeginDrag={creditDismissal.dismiss}
                 // Android's spinner starts at the screen top, behind the
                 // fixed header: drop it to where the content starts.
-                progressViewOffset={contentTopClearance(
-                  insets.top,
-                  headerBlock,
-                )}
+                progressViewOffset={headerClearance}
                 // iOS draws the scroll indicator from the very top, behind
                 // the fixed header: start it where the content starts. iOS
                 // already adds the safe-area top to the indicator inset
                 // (automaticallyAdjustsScrollIndicatorInsets), so it is
                 // left out here.
                 scrollIndicatorInsets={{
-                  top:
-                    contentTopClearance(insets.top, headerBlock) - insets.top,
+                  top: headerClearance - insets.top,
                 }}
                 contentContainerStyle={{
                   // The fixed header sits here at rest (amending #196/#197);
                   // the content starts right below it and scrolls under the
-                  // frost — the geometry is unchanged.
-                  paddingTop: contentTopClearance(insets.top, headerBlock),
+                  // frost — the geometry is unchanged. A hero's image
+                  // runs under the header itself: it brings the
+                  // clearance for its own text and corners.
+                  paddingTop: heroed ? 0 : headerClearance,
                   // The last row must clear the floating switcher (issue #197).
                   paddingBottom: contentBottomClearance(insets.bottom),
                 }}
-                renderItem={({ item }) => (
-                  <StoryCard
-                    story={item}
-                    outletsById={outletsById}
-                    totalOutlets={outlets.length}
-                    onPress={openStory}
-                  />
-                )}
+                renderItem={({ item, index }) =>
+                  heroed && index === 0 ? (
+                    <StoryHero
+                      story={item}
+                      outletsById={outletsById}
+                      totalOutlets={outlets.length}
+                      topClearance={headerClearance}
+                      onPress={openStory}
+                    />
+                  ) : (
+                    <StoryCard
+                      story={item}
+                      outletsById={outletsById}
+                      totalOutlets={outlets.length}
+                      onPress={openStory}
+                    />
+                  )
+                }
               />
             );
           })}

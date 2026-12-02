@@ -20,13 +20,10 @@
 
 import {
   blindspots,
-  type CoverageGroup,
   coverageCounts,
-  coverageOrder,
   exposureShares,
   formatStoryAge,
   foundingInstant,
-  LEANING_LABELS,
   type Outlet,
   pickStoryImage,
   reportingOutletIds,
@@ -37,30 +34,12 @@ import { StyleSheet, Text, View } from 'react-native';
 
 import { useTheme } from '@/theme';
 
-import { BlindspotPill, blindspotHint } from './BlindspotPill';
+import { BlindspotPill } from './BlindspotPill';
 import { CardPressable } from './CardPressable';
-import { CoverageMeta, mediaCount } from './CoverageMeta';
+import { CoverageMeta } from './CoverageMeta';
 import { ImageCredit } from './ImageCredit';
 import { StoryImage } from './StoryImage';
-
-/** The spoken coverage — the web meta's aria-label, its breakdown
- *  comma-separated for speech. The Couverture always: the default
- *  meaning never silently changes with the mode. */
-function coverageLabel(
-  counts: Record<CoverageGroup, number>,
-  reporting: number,
-  totalOutlets: number,
-): string {
-  const breakdown = coverageOrder
-    .map((group) => `${counts[group]} ${LEANING_LABELS[group].toLowerCase()}`)
-    .join(', ');
-  return `Couverture : ${mediaCount(reporting)} sur ${totalOutlets} — ${breakdown}`;
-}
-
-/** The age read aloud: « il y a 1h ». */
-function spokenAge(age: string): string {
-  return age === '' ? '' : `il y a ${age}`;
-}
+import { spokenAge, storyLabel } from './spoken';
 
 export const StoryCard = memo(function StoryCard({
   story,
@@ -86,12 +65,13 @@ export const StoryCard = memo(function StoryCard({
   const image = pickStoryImage(story);
   const imageOutlet = image && outletsById.get(image.outletId);
 
-  const label = [
-    story.title,
-    spokenAge(age),
-    coverageLabel(counts, reporting, totalOutlets),
-    ...spots.map(blindspotHint),
-  ].join('. ');
+  const label = storyLabel({
+    title: story.title,
+    age: spokenAge(age),
+    counts,
+    reporting,
+    totalOutlets,
+  });
 
   return (
     <CardPressable

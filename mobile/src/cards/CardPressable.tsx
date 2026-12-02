@@ -10,7 +10,8 @@
  * This deviates from #211's « surface-token highlight »: `surface` is
  * one step off `canvas` (`#ffffff` on `#fcfcfc` in light), invisible
  * under a finger. Used by the list card. The hero (#212) uses a
- * different press: a quick App Store-style scale.
+ * different press: a quick App Store-style scale, driven by the
+ * press-in and press-out this pressable reports.
  */
 
 import type { ReactNode } from 'react';
@@ -21,11 +22,15 @@ import { useRipple } from '@/theme';
 export function CardPressable({
   accessibilityLabel,
   onPress,
+  onPressIn,
+  onPressOut,
   style,
   children,
 }: {
   accessibilityLabel: string;
   onPress: () => void;
+  onPressIn?: () => void;
+  onPressOut?: () => void;
   style?: StyleProp<ViewStyle>;
   children: ReactNode;
 }) {
@@ -35,6 +40,8 @@ export function CardPressable({
       accessibilityRole="button"
       accessibilityLabel={accessibilityLabel}
       onPress={onPress}
+      onPressIn={onPressIn}
+      onPressOut={onPressOut}
       // Ignored on iOS: no press effect there.
       android_ripple={ripple}
       style={style}

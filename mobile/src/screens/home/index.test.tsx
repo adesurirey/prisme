@@ -456,4 +456,83 @@ describe('Home', () => {
       expect(screen.queryByText('Photo : Le Figaro')).toBeNull();
     });
   });
+
+  describe('the hero (#212)', () => {
+    // The budget Story with a hotlinked image; the cyclone has none.
+    const budget = fixtureEdition.stories[0] as Story;
+    const cyclone = fixtureEdition.stories[1] as Story;
+    const illustrated: Story = {
+      ...budget,
+      articles: budget.articles.map((article) => ({
+        ...article,
+        imageUrl: 'https://img.example/budget.jpg',
+      })),
+    };
+    const snapshot: EditionSnapshot = {
+      edition: {
+        ...(fixtureEdition as Edition),
+        // Top and Brûlant lead with the illustrated budget; Nouveau
+        // leads with the cyclone, which has no image.
+        stories: [illustrated, cyclone],
+        feedStories: [illustrated, cyclone],
+        latestStories: [cyclone, illustrated],
+      },
+      outlets: fixtureOutlets as Outlet[],
+      builtAt: fixtureEdition.builtAt,
+    };
+    const client: EditionClient = {
+      readCache: async () => snapshot,
+      revalidate: async () => ({ kind: 'unchanged', snapshot }),
+      readStoryCache: async () => null,
+      resolveStory: async () => ({ kind: 'unavailable', error: null }),
+    };
+
+    it('renders the first Story as the hero when it has an image, the rest as cards', async () => {
+      await renderHome(client);
+      await screen.findByText('Dernier point à 14h');
+
+      expect(screen.getAllByTestId('hero-badge-slot')).toHaveLength(1);
+      // The cyclone stays a card: one thumbnail, the hero has none.
+      expect(screen.getAllByTestId('story-thumbnail')).toHaveLength(1);
+    });
+
+    it('runs the list behind the header: nothing clears it above the hero', async () => {
+      await renderHome(client);
+      await screen.findByText('Dernier point à 14h');
+
+      expect(
+        StyleSheet.flatten(
+          screen.getByTestId('stories-brulant').props.contentContainerStyle,
+        ).paddingTop,
+      ).toBe(0);
+    });
+
+    it('shows no hero in a sort whose first Story has no image', async () => {
+      await renderHome(client);
+      await screen.findByText('Dernier point à 14h');
+
+      await fireEvent.press(screen.getByTestId('sort-segment-2'));
+
+      expect(screen.queryByTestId('hero-badge-slot')).toBeNull();
+      expect(
+        StyleSheet.flatten(
+          screen.getByTestId('stories-nouveau').props.contentContainerStyle,
+        ).paddingTop,
+      ).toBe(59 + 50 + 12);
+    });
+
+    it('a tap on the hero pushes the story route', async () => {
+      mockPush.mockClear();
+      await renderHome(client);
+      await screen.findByText('Dernier point à 14h');
+
+      fireEvent.press(
+        screen.getAllByRole('button', { name: /^Le budget 2027/ })[0],
+      );
+
+      expect(mockPush).toHaveBeenCalledWith(
+        '/2026-11-10/budget-2027-en-commission',
+      );
+    });
+  });
 });

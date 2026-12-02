@@ -7,11 +7,13 @@
  * which cannot load in Jest.
  */
 
-import type { ReactNode } from 'react';
+import { createElement, type ReactNode } from 'react';
+import { View, type ViewProps } from 'react-native';
 
-/** A passthrough animated view: renders children, ignores animation. */
-function PassthroughView({ children }: { children?: ReactNode }) {
-  return children ?? null;
+/** An animated view without the animation: a plain View, so tests can
+ *  reach its props (testID, onLayout); the animated style is dropped. */
+function PassthroughView(props: ViewProps & { children?: ReactNode }) {
+  return createElement(View, props);
 }
 
 type SharedValue<T> = { value: T };
@@ -30,6 +32,7 @@ export const reanimatedMock = {
 
   useSharedValue: <T>(initial: T): SharedValue<T> => ({ value: initial }),
   useAnimatedStyle: () => ({}),
+  useReducedMotion: () => false,
 
   // The interpolation the drawer's page-card style uses (issue #198):
   // piecewise-linear with clamping at the input ends.
