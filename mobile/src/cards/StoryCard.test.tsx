@@ -140,9 +140,10 @@ describe('StoryCard', () => {
     expect(screen.queryByText('Photo : Le Figaro')).toBeNull();
   });
 
-  it('carries no credit when the Story has no image', async () => {
+  it('keeps the thumbnail with the placeholder, and no credit, when the Story has no image', async () => {
     await renderCard(budget);
 
+    expect(screen.getByTestId('story-thumbnail')).toBeTruthy();
     expect(screen.queryByTestId('image-credit')).toBeNull();
   });
 });

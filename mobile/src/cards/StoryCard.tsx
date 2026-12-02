@@ -103,18 +103,17 @@ export const StoryCard = memo(function StoryCard({
           </View>
         )}
       </View>
-      {/* The web's card draws no thumbnail without an image; the mark
-          fallback covers a hotlink that is loading or broken. */}
-      {image != null && imageOutlet != null && (
-        <View style={styles.thumbnail}>
-          <StoryImage
-            uri={image.imageUrl}
-            recyclingKey={story.id}
-            style={styles.image}
-          />
-          <ImageCredit name={imageOutlet.name} compact />
-        </View>
-      )}
+      {/* Every card has a thumbnail, as on the web: a Story with no
+          image draws StoryImage's Prisme mark placeholder, and no
+          credit — there is no photo to credit. */}
+      <View testID="story-thumbnail" style={styles.thumbnail}>
+        <StoryImage
+          uri={image?.imageUrl}
+          recyclingKey={story.id}
+          style={styles.image}
+        />
+        {imageOutlet != null && <ImageCredit name={imageOutlet.name} compact />}
+      </View>
     </CardPressable>
   );
 });
