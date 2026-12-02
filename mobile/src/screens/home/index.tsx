@@ -1,12 +1,18 @@
 import type { Story } from '@prisme/domain';
 import { useRouter } from 'expo-router';
-import { type ReactNode, useEffect, useRef, useState } from 'react';
+import {
+  type ReactNode,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
 import {
   ActivityIndicator,
   Animated,
   BackHandler,
   FlatList,
-  Pressable,
   RefreshControl,
   ScrollView,
   StyleSheet,
@@ -33,6 +39,11 @@ const AnimatedFlatList = Animated.createAnimatedComponent(
   FlatList,
 ) as unknown as typeof FlatList;
 
+import {
+  CreditDismissalContext,
+  createCreditDismissal,
+} from '@/cards/credit-dismissal';
+import { StoryCard } from '@/cards/StoryCard';
 import { BurgerTile } from '@/chrome/BurgerTile';
 import { HomeHeader } from '@/chrome/HomeHeader';
 import {
@@ -43,15 +54,19 @@ import {
 } from '@/chrome/metrics';
 import { SortSwitcher } from '@/chrome/SortSwitcher';
 import { useEdition } from '@/data/edition';
-import { DEFAULT_SORT_INDEX, SORTS, sortLists } from '@/sorts';
+import { DEFAULT_SORT_INDEX, SORTS, type Sort, sortLists } from '@/sorts';
 import { useTheme } from '@/theme';
+
+import { countLine, visibleCount } from './batches';
 
 // The data-layer proof surface (issue #179): the Edition client drives the
 // home — disk cache rendered instantly, revalidated in the background,
 // pull-to-refresh forcing a round. The title and stamp are fixed chrome
 // now (amending #196): pinned in HomeHeader over a melting frost, and
-// the lists scroll under it. Rows are raw title buttons pushing
-// the story route (#195); cards land in #181.
+// the lists scroll under it. Each Story is a card pushing the story
+// route (#195, #211), loaded in batches of 25 as the list nears its
+// end, the web's count line closing it at exhaustion; a drag folds
+// any unfolded photo credit.
 // The sorts are pages of one pager (issue #197, amended by the challenge
 // comment): a tap on the switcher stays the primary jump, a swipe walks
 // the pages, and the landed page resets to its top only once the pager
@@ -189,6 +204,26 @@ export function Home() {
   // The header's measured title block (issue #203) — grows with the
   // system text size; the lists clear it by what is measured.
   const [headerBlock, setHeaderBlock] = useState(TITLE_BLOCK_HEIGHT);
+  // Batches loaded per sort beyond the first (issue #211) — each list
+  // grows on its own, kept across sort switches.
+  const [batches, setBatches] = useState<Record<Sort['key'], number>>({
+    top: 0,
+    brulant: 0,
+    nouveau: 0,
+  });
+  // One dismissal for every list: a drag folds the open credits.
+  const [creditDismissal] = useState(createCreditDismissal);
+  const snapshotOutlets =
+    phase.status === 'ready' ? phase.snapshot.outlets : null;
+  const outletsById = useMemo(
+    () => new Map((snapshotOutlets ?? []).map((o) => [o.id, o])),
+    [snapshotOutlets],
+  );
+  // Stable, so the memoised cards skip re-rendering on every batch.
+  const openStory = useCallback(
+    (story: Story) => router.push(`/${story.storyDay}/${story.slug}`),
+    [router],
+  );
 
   // The standalone drawer has no back seam of its own — that lives in
   // the drawer navigator Prisme doesn't use (issue #198): while the
@@ -268,65 +303,90 @@ export function Home() {
     );
   }
 
-  const { edition, builtAt } = phase.snapshot;
+  const { edition, outlets, builtAt } = phase.snapshot;
   const lists = sortLists(edition);
   // The home — extracted so the drawer wraps it whole, chrome
   // included: the pills ride the page as it slides aside (issue #198).
   const home = (
     <View style={styles.container}>
-      <PagerView
-        ref={pagerRef}
-        style={styles.pager}
-        initialPage={DEFAULT_SORT_INDEX}
-        onPageSelected={handlePageSelected}
-        onPageScrollStateChanged={handleScrollStateChanged}
-      >
-        {SORTS.map((sort, index) => (
-          <AnimatedFlatList
-            key={sort.key}
-            ref={(ref) => {
-              listRefs.current[index] = ref;
-            }}
-            testID={`stories-${sort.key}`}
-            data={lists[sort.key]}
-            keyExtractor={(story: Story) => story.id}
-            refreshing={refreshing}
-            onRefresh={refresh}
-            // Android's spinner starts at the screen top, behind the
-            // fixed header: drop it to where the content starts.
-            progressViewOffset={contentTopClearance(insets.top, headerBlock)}
-            // iOS draws the scroll indicator from the very top, behind
-            // the fixed header: start it where the content starts. iOS
-            // already adds the safe-area top to the indicator inset
-            // (automaticallyAdjustsScrollIndicatorInsets), so it is
-            // left out here.
-            scrollIndicatorInsets={{
-              top: contentTopClearance(insets.top, headerBlock) - insets.top,
-            }}
-            contentContainerStyle={{
-              // The fixed header sits here at rest (amending #196/#197);
-              // the content starts right below it and scrolls under the
-              // frost — the geometry is unchanged.
-              paddingTop: contentTopClearance(insets.top, headerBlock),
-              // The last row must clear the floating switcher (issue #197).
-              paddingBottom: contentBottomClearance(insets.bottom),
-            }}
-            renderItem={({ item }) => (
-              <Pressable
-                accessibilityRole="button"
-                // Material's touch feedback: the rectangular row ripple
-                // is the pressed state Android lists speak.
-                android_ripple={{ color: theme.line }}
-                onPress={() => router.push(`/${item.storyDay}/${item.slug}`)}
-              >
-                <Text style={[styles.story, { color: theme.ink }]}>
-                  {item.title}
-                </Text>
-              </Pressable>
-            )}
-          />
-        ))}
-      </PagerView>
+      <CreditDismissalContext.Provider value={creditDismissal}>
+        <PagerView
+          ref={pagerRef}
+          style={styles.pager}
+          initialPage={DEFAULT_SORT_INDEX}
+          onPageSelected={handlePageSelected}
+          onPageScrollStateChanged={handleScrollStateChanged}
+        >
+          {SORTS.map((sort, index) => {
+            const all = lists[sort.key];
+            const shown = visibleCount(all.length, batches[sort.key]);
+            return (
+              <AnimatedFlatList
+                key={sort.key}
+                ref={(ref) => {
+                  listRefs.current[index] = ref;
+                }}
+                testID={`stories-${sort.key}`}
+                data={all.slice(0, shown)}
+                keyExtractor={(story: Story) => story.id}
+                refreshing={refreshing}
+                onRefresh={refresh}
+                // Infinite scroll (issue #211): the next batch lands
+                // half a screen before the end.
+                onEndReachedThreshold={0.5}
+                onEndReached={() => {
+                  if (shown < all.length) {
+                    setBatches((current) => ({
+                      ...current,
+                      [sort.key]: current[sort.key] + 1,
+                    }));
+                  }
+                }}
+                onScrollBeginDrag={creditDismissal.dismiss}
+                // Android's spinner starts at the screen top, behind the
+                // fixed header: drop it to where the content starts.
+                progressViewOffset={contentTopClearance(
+                  insets.top,
+                  headerBlock,
+                )}
+                // iOS draws the scroll indicator from the very top, behind
+                // the fixed header: start it where the content starts. iOS
+                // already adds the safe-area top to the indicator inset
+                // (automaticallyAdjustsScrollIndicatorInsets), so it is
+                // left out here.
+                scrollIndicatorInsets={{
+                  top:
+                    contentTopClearance(insets.top, headerBlock) - insets.top,
+                }}
+                contentContainerStyle={{
+                  // The fixed header sits here at rest (amending #196/#197);
+                  // the content starts right below it and scrolls under the
+                  // frost — the geometry is unchanged.
+                  paddingTop: contentTopClearance(insets.top, headerBlock),
+                  // The last row must clear the floating switcher (issue #197).
+                  paddingBottom: contentBottomClearance(insets.bottom),
+                }}
+                renderItem={({ item }) => (
+                  <StoryCard
+                    story={item}
+                    outletsById={outletsById}
+                    totalOutlets={outlets.length}
+                    onPress={openStory}
+                  />
+                )}
+                // The web's count line, once every Story is shown.
+                ListFooterComponent={
+                  all.length > 0 && shown >= all.length ? (
+                    <Text style={[styles.countLine, { color: theme.faint }]}>
+                      {countLine(all.length, builtAt)}
+                    </Text>
+                  ) : undefined
+                }
+              />
+            );
+          })}
+        </PagerView>
+      </CreditDismissalContext.Provider>
       {/* The fixed header (amending #196/#197): title, stamp and pills
           pinned over the frost that melts below the title block — the
           lists scroll under it, and its text stays legible over theirs. */}
@@ -420,10 +480,13 @@ const styles = StyleSheet.create({
   gap: {
     gap: 12,
   },
-  story: {
+  // The web footer: mt-5 text-center text-[12px] text-faint.
+  countLine: {
+    marginTop: 20,
     paddingHorizontal: 20,
-    paddingVertical: 14,
-    fontSize: 17,
+    fontSize: 12,
+    lineHeight: 16,
+    textAlign: 'center',
   },
   switcher: {
     position: 'absolute',

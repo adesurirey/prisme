@@ -47,6 +47,10 @@ export const reanimatedMock = {
   },
   Extrapolation: { CLAMP: 'clamp', EXTEND: 'extend', IDENTITY: 'identity' },
 
+  // The coverage bar's flip timing (issue #211): accepted, dropped.
+  Easing: { bezier: () => (t: number) => t },
+  ReduceMotion: { System: 'system', Always: 'always', Never: 'never' },
+
   withSequence: (...steps: unknown[]) => steps.at(-1),
   withSpring: (toValue: number) => toValue,
   withTiming: (toValue: number) => toValue,
