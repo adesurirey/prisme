@@ -6,13 +6,35 @@
   "storyDay": "2026-12-01",
   "articles": [
     {
+      "id": "b186ce9968c5",
+      "outletId": "la-croix",
+      "headline": "Guerre en Ukraine : huit morts dans une frappe à Kiev, l’ambassade d’Allemagne endommagée",
+      "url": "https://www.la-croix.com/international/ukraine-russie-jour-1743-point-conflit-ukrainien-poutine-aujourdhui-20261202",
+      "publishedAt": "2026-12-02T17:00:32.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/02/2603264-des-vehicules-touches-par-une-frappe-russe-dans-un.jpg",
+      "frontPage": false,
+      "kind": "live",
+      "section": "world"
+    },
+    {
+      "id": "630126e576e7",
+      "outletId": "franceinfo",
+      "headline": "Huit morts dans des frappes russes à Kiev et sa région, l'ambassade d'Allemagne endommagée",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-02T16:51:00.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/VivRvrZSeRteEGgLwHq_kwj-j6E/0x358:4160x2698/432x243/filters:format(jpg)/2026/12/02/6b10499d154cf283360749.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "ed433de6d970",
       "outletId": "le-figaro",
       "headline": "Guerre en Ukraine : au moins huit morts dans des frappes russes à Kiev, l’ambassade d’Allemagne ciblée par des drones",
       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-au-moins-huit-morts-dans-des-frappes-russes-a-kiev-l-ambassade-d-allemagne-ciblee-par-des-drones-20261202",
       "publishedAt": "2026-12-02T15:52:58.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1200x900_crop/2026/12/02/a0b45aab40bb74b1c3cef6775ef5cf6b4d7f681620437199f6f9d32bc35af002.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -160,26 +182,6 @@
   "titledArticleCount": 13,
   "section": "world",
   "activity": [
-    {
-      "start": 1796140800000,
-      "end": 1796144400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796144400000,
-      "end": 1796148000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796148000000,
       "end": 1796151600000,
@@ -399,6 +401,26 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1796227200000,
+      "end": 1796230800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1796230800000,
+      "end": 1796234400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "everInEdition": true,

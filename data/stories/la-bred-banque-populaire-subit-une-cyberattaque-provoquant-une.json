@@ -6,6 +6,17 @@
   "storyDay": "2026-12-02",
   "articles": [
     {
+      "id": "3a5e15061a47",
+      "outletId": "tf1-info",
+      "headline": "Cyberattaque : victime d'une fuite de données, la BRED Banque Populaire contrainte de suspendre temporairement son site internet et son application",
+      "url": "https://www.tf1info.fr/societe/fuite-de-donnees-cyberattaque-la-bred-banque-populaire-contrainte-de-suspendre-temporairement-son-site-internet-et-son-application-2479533.html",
+      "publishedAt": "2026-12-02T16:55:01.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/720/480/bred-banque-populaire-2024-892019-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "e0ab1586183d",
       "outletId": "le-parisien",
       "headline": "La Bred Banque populaire ciblée par une cyberattaque et « une fuite de données », les accès au site et à l’application suspendus",
@@ -27,6 +38,17 @@
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
+    },
+    {
+      "id": "f1a3a18aae1f",
+      "outletId": "cnews",
+      "headline": "Vol de données : la Bred Banque Populaire suspend l'accès à son site internet et à son application",
+      "url": "https://www.cnews.fr/france/2026-12-02/vol-de-donnees-la-bred-banque-populaire-suspend-lacces-son-site-internet-et-son",
+      "publishedAt": "2026-12-02T15:53:00.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20260911_c7zx4nr_v1_highres_franceeconomybanking-taille1200_6b103e61deb4e.jpg?itok=r6KUnJPc",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
     },
     {
       "id": "5113a06230fb",
@@ -74,7 +96,7 @@
     }
   ],
   "topicId": "66bb4324326b",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -304,9 +326,9 @@
       "counts": {
         "gauche": 2,
         "centre": 0,
-        "droite": 1
+        "droite": 2
       },
-      "total": 3
+      "total": 4
     },
     {
       "start": 1796227200000,
@@ -314,34 +336,34 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "La Bred Banque populaire a subi une cyberattaque le 1er décembre ayant entraîné la compromission de données.",
-      "L'accès au portail de banque en ligne et à l'application mobile a été suspendu pour les clients dès le mercredi après-midi.",
-      "L'établissement bancaire affirme qu'aucune opération frauduleuse n'a été identifiée à ce stade de l'enquête."
+      "La BRED Banque populaire a subi une cyberattaque le 1er décembre ayant provoqué une fuite de données.",
+      "L'accès au site internet et à l'application mobile a été suspendu par mesure de précaution.",
+      "L'établissement bancaire assure qu'aucun impact financier ni aucune opération frauduleuse n'a été identifié à ce stade."
     ],
     "centre": [
-      "La Bred Banque populaire a été la cible d'une attaque informatique provoquant une fuite de données et la suspension des accès aux services en ligne.",
-      "La banque assure qu'aucun impact financier ni aucune opération frauduleuse n'ont été identifiés suite à cet incident.",
+      "La BRED Banque populaire a été ciblée par une cyberattaque entraînant la compromission de certaines données et la suspension des services en ligne.",
+      "L'accès au portail et à l'application a été interrompu le temps de l'enquête.",
       "Le Monde précise qu'il n'y a aucune comparaison à faire avec la cyberattaque ayant touché la banque Arkea au début du mois de novembre."
     ],
     "droite": [
-      "La Bred Banque populaire a suspendu l'accès à son site internet et à son application après avoir été touchée par une cyberattaque.",
-      "La banque indique qu'aucun impact financier ni aucune opération frauduleuse n'ont été identifiés à ce stade de l'incident.",
-      "Le vol de données consécutif à l'attaque concerne moins de 3% des clients de l'établissement."
+      "La BRED Banque populaire a subi une intrusion informatique le 1er décembre ayant entraîné une fuite de données touchant moins de 3 % de ses clients.",
+      "Les accès au site internet et à l'application mobile ont été temporairement suspendus pour prévenir tout risque de fraude.",
+      "L'établissement du groupe BPCE indique qu'aucun impact financier ni aucune transaction frauduleuse n'a été identifié à ce stade."
     ]
   },
   "differences": [
-    "Le camp de gauche met l'accent sur la chronologie exacte de l'attaque survenue le 1er décembre et la mise hors ligne immédiate des services.",
-    "Le camp du centre adopte une approche informative globale tout en incluant des précisions rassurantes sur l'absence de lien avec d'autres attaques bancaires récentes.",
-    "Le camp de droite insiste sur l'ampleur précise du préjudice en mentionnant le pourcentage exact de clients touchés par le vol de données."
+    "La gauche se concentre strictement sur l'officialisation du piratage et l'interruption des services en ligne en reprenant les garanties de la banque sur l'absence de fraude.",
+    "Le centre adopte un traitement factuel centré sur la compromission des données et mentionne des éléments de contexte ou de comparaison avec d'autres banques.",
+    "La droite insiste particulièrement sur l'ampleur précise de la fuite concernant moins de 3 % des clients et détaille les mesures techniques prises pour contrer les risques de fraude."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-02T16:01:53.376Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-02T17:01:38.812Z"
 }
