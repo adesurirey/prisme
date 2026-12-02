@@ -1,10 +1,21 @@
 {
   "id": "a437f139408f",
   "slug": "la-russie-frappe-kiev-en-plein-jour-et-tue-cinq-personnes-alors",
-  "title": "Guerre en Ukraine : la Russie frappe Kiev en plein jour et tue cinq personnes, l'Otan réaffirme sa puissance",
+  "title": "Guerre en Ukraine : la Russie frappe Kiev en plein jour et tue cinq personnes",
   "createdAt": "2026-12-02T03:01:28.136Z",
   "storyDay": "2026-12-01",
   "articles": [
+    {
+      "id": "2ebb39b474ce",
+      "outletId": "bfmtv",
+      "headline": "Guerre en Ukraine: la Russie frappe Kiev en plein jour et fait au moins cinq morts",
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-guerre-en-ukraine-la-russie-frappe-kiev-en-plein-jour-et-fait-au-moins-cinq-morts_VN-202612020147.html",
+      "publishedAt": "2026-12-02T05:50:55.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZXds6bIAKrKDsz1rg_PsssBFybs=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-la-Russie-frappe-Kiev-en-plein-jour-et-fait-au-moins-cinq-morts-2394192.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "1321d341529c",
       "outletId": "ouest-france",
@@ -12,7 +23,7 @@
       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-avion-russe-intercepte-par-la-pologne-au-dessus-de-la-mer-baltique-au-moins-cinq-morts-a-kiev-le-point-sur-la-nuit-26f6c258-edcd-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-02T03:58:38.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTMyMmU2Njk5NDgwZmNjYWI5ZmM2NWJiMjlhODc4N2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6356bac5be43a91f350d0bfcd5cd84b526e29e316682d9faca2a6c34107df754",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -54,29 +65,9 @@
     }
   ],
   "topicId": "e2d3468bc0ed",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "activity": [
-    {
-      "start": 1796097600000,
-      "end": 1796101200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796101200000,
-      "end": 1796104800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796104800000,
       "end": 1796108400000,
@@ -296,7 +287,46 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796184000000,
+      "end": 1796187600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796187600000,
+      "end": 1796191200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
-  "everInEdition": true
+  "everInEdition": true,
+  "summaries": {
+    "gauche": [
+      "Le Monde et 20 Minutes rapportent qu'une rare attaque en plein jour a visé la capitale ukrainienne.",
+      "Le secrétaire général de l'OTAN Mark Rutte a affirmé à Bruxelles que l'Alliance atlantique est plus puissante que la Russie.",
+      "Les médias de gauche soulignent que Kiev a été durement frappée par une salve de missiles et de drones."
+    ],
+    "centre": [
+      "BFMTV, Ouest-France et France 24 recensent au moins cinq morts et près de soixante blessés à la suite des frappes sur Kiev.",
+      "La Russie a tiré une quarantaine de missiles et lancé une centaine de drones lors de cette offensive diurne selon les bilans locaux.",
+      "Ouest-France signale en outre qu'un avion de chasse polonais a intercepté un appareil russe au-dessus de la mer Baltique."
+    ]
+  },
+  "differences": [
+    "La gauche met principalement l'accent sur les déclarations de fermeté de l'OTAN face au Kremlin en parallèle des bombardements.",
+    "Le centre se concentre sur le bilan humain précis des frappes et sur le déroulement opérationnel de l'attaque en plein jour."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-02T06:01:27.967Z"
 }
