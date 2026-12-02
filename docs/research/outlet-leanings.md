@@ -17,9 +17,12 @@ rester identiques (les tests du module font respecter les règles de preuve).
   User-Agent de navigateur normal (tous les médias, issues #10, #11, #72, #73, #80 et
   #166). Chiffres ACPM : millésime **2025/2026** pour la presse
   (diffusion France payée certifiée), **août 2026** pour les sites (visites mensuelles).
-- Conformément à l'ADR-0001, le Leaning appartient au média, jamais à un article. Les
-  notes et citations de ce document sont écrites pour être **publiables telles quelles**
-  sur `/pourquoi-ce-classement`.
+- Conformément à l'ADR-0001, le Leaning appartient au média, jamais à un article. Ce
+  document est le dossier de recherche : son vocabulaire (bandes, intervalles, familles
+  de preuves, règle de placement) reste technique. Les textes lus par le public
+  (`leaningNote`, `takeaway`, `readership.evidence` dans
+  `packages/domain/src/outlets.ts`) en sont la version réécrite pour un lecteur, sur
+  la page `/classement-politique-des-medias/` — mêmes faits, même verdict.
 
 ---
 

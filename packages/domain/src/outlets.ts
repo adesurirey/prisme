@@ -150,7 +150,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/le-nouvel-obs',
         takeaway:
-          'Score −0,89 dans la bande « gauche » (intervalle −1,54…−0,24) : le classement à gauche est soutenu par les données, 5 familles de preuves sur 9.',
+          'Score de −0,89 (marge de −1,54 à −0,24), dans la zone « gauche » : le classement à gauche est net. 5 familles d’indices sur 9.',
       },
       {
         title: 'Le Nouvel Obs (article encyclopédique)',
@@ -162,10 +162,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      'Placé à gauche : la bande « gauche » de FrIdéo correspond à notre case Gauche, et le magazine revendique lui-même une ligne de gauche progressiste. Aucun désaccord notable entre les sources.',
+      'Classé à gauche. FrIdéo le place nettement dans la zone « gauche », et le magazine revendique lui-même une ligne « de gauche progressiste ». Les sources concordent.',
     readership: {
       evidence:
-        'ACPM presse magazine 2025/2026 : 38e rang, 162 242 exemplaires France payée ; Nouvelobs.com : 46e rang des sites, 10,5 M de visites (août 2026).',
+        'ACPM, presse magazine 2025-2026 : 38e rang, 162 242 exemplaires payés en France ; Nouvelobs.com : 46e rang des sites, 10,5 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/pmag',
     },
     reach: {
@@ -208,7 +208,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/le-huffpost',
         takeaway:
-          "Score −1,00 dans la bande « gauche » (intervalle −1,81…−0,18) : intervalle large, le média n'est couvert que par 4 familles de preuves.",
+          'Score de −1,00 (marge de −1,81 à −0,18), dans la zone « gauche ». Marge large : seules 4 familles d’indices sur 9 couvrent ce média.',
       },
       {
         title: 'Le HuffPost (article encyclopédique)',
@@ -216,14 +216,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://fr.wikipedia.org/wiki/Le_HuffPost',
         takeaway:
-          "La ligne éditoriale du HuffPost est « généralement classée à gauche » — l'article renvoie surtout à l'édition américaine et à ses contributeurs (2011-2012).",
+          'La ligne éditoriale du HuffPost est « généralement classée à gauche », mais l’article renvoie surtout à l’édition américaine et à ses contributeurs (2011-2012).',
       },
     ],
     leaningNote:
-      "Placé à gauche : les deux sources pointent à gauche, avec deux réserves écrites ici — FrIdéo ne dispose que de 4 familles de preuves (intervalle large), et la référence de Wikipédia porte sur l'édition américaine du HuffPost.",
+      'Classé à gauche. Les deux sources vont dans ce sens, avec deux réserves : FrIdéo ne dispose que de 4 familles d’indices sur 9, d’où une marge d’incertitude large, et l’article de Wikipédia parle surtout de l’édition américaine du HuffPost.',
     readership: {
       evidence:
-        'ACPM sites web grand public : 33e rang, 17,9 M de visites en août 2026 (Huffingtonpost.fr).',
+        'ACPM, sites web grand public : 33e rang, 17,9 millions de visites en août 2026 (Huffingtonpost.fr).',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -268,7 +268,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/liberation',
         takeaway:
-          'Score −1,08 dans la bande « gauche » (intervalle −1,60…−0,56) : le classement à gauche est soutenu par les données, 7 familles de preuves sur 9, rang 4 sur 30.',
+          'Score de −1,08 (marge de −1,60 à −0,56), dans la zone « gauche », 4e sur 30 en partant de la gauche : le classement à gauche est net. 7 familles d’indices sur 9.',
       },
       {
         title: 'Libération, journal (article encyclopédique)',
@@ -276,7 +276,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://fr.wikipedia.org/wiki/Lib%C3%A9ration_(journal)',
         takeaway:
-          '« On est le journal de toutes les gauches. Avec un clivage au sein de la rédaction : les plus jeunes sont plutôt LFI, les anciens sont sociaux-démocrates » (Alexandra Schwartzbrod, directrice adjointe de la rédaction, 2023) ; Serge July : « Sa sensibilité est de gauche » (2019).',
+          '« On est le journal de toutes les gauches. Avec un clivage au sein de la rédaction : les plus jeunes sont plutôt LFI, les anciens sont sociaux-démocrates » (Alexandra Schwartzbrod, directrice adjointe de la rédaction, 2023). Serge July : « Sa sensibilité est de gauche » (2019).',
       },
       {
         title: 'Libération (Paris) – Bias and Credibility',
@@ -284,7 +284,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://mediabiasfactcheck.com/liberation-paris-bias/',
         takeaway:
-          'Noté « Left-Center » sur la base de la sélection de sujets et de positions éditoriales favorisant modérément la gauche ; fiabilité factuelle notée « High ».',
+          'Classé « Left-Center » (centre gauche), d’après le choix des sujets et des positions éditoriales qui penchent modérément à gauche. Fiabilité factuelle jugée « High » (élevée).',
       },
       {
         title: 'Libération : orientation politique, propriétaire et fiabilité',
@@ -292,14 +292,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://lucideinfo.fr/medias/liberation',
         takeaway:
-          'Repère éditorial « Centre-gauche », à partir de la ligne éditoriale observée : le seul désaccord de placement de notre dossier.',
+          'Repère éditorial « Centre-gauche », fondé sur la ligne éditoriale observée. Avec Media Bias/Fact Check, l’une des deux sources qui le placent au centre gauche plutôt qu’à gauche.',
       },
     ],
     leaningNote:
-      "Placé à gauche : la bande « gauche » de FrIdéo correspond à notre case Gauche, et la rédaction se définit elle-même comme « le journal de toutes les gauches ». Désaccord documenté : Media Bias/Fact Check le note « Left-Center » et Lucide « Centre-gauche » ; FrIdéo, qui fusionne neuf familles de preuves dont ces notations, le place en bande « gauche » avec un intervalle qui exclut zéro. Les critiques d'Acrimed (« quotidien de Rothschild », célébration du néolibéralisme) contestent la ligne depuis la gauche, ce qui conforte le placement et non l'inverse.",
+      'Classé à gauche. FrIdéo le place nettement dans la zone « gauche », et la rédaction se présente elle-même comme « le journal de toutes les gauches ». Deux sources le situent plutôt au centre gauche : Media Bias/Fact Check (« Left-Center ») et Lucide. FrIdéo, qui intègre ces notations parmi d’autres indices, le maintient à gauche. Quant à Acrimed, il critique le journal depuis la gauche (« quotidien de Rothschild », célébration du néolibéralisme), ce qui ne remet pas en cause ce classement.',
     readership: {
       evidence:
-        'ACPM presse quotidienne nationale 2025/2026 : 5e rang, 119 943 exemplaires France payée ; Liberation.fr : 35e rang des sites, 15,9 M de visites (août 2026).',
+        'ACPM, presse quotidienne nationale 2025-2026 : 5e rang, 119 943 exemplaires payés en France ; Liberation.fr : 35e rang des sites, 15,9 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/pqn',
     },
     reach: {
@@ -342,7 +342,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/mediapart',
         takeaway:
-          "Score −1,63 dans la bande « extrême gauche » (intervalle −2,19…−1,08), 7 familles de preuves : l'un des deux médias les plus à gauche du panel.",
+          'Score de −1,63 (marge de −2,19 à −1,08), dans la zone « extrême gauche », sur 7 familles d’indices : l’un des médias les plus à gauche du panel.',
       },
       {
         title: 'Mediapart (article encyclopédique)',
@@ -354,10 +354,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      "Placé à gauche : notre échelle n'a pas de case « extrême gauche » (hors périmètre, voir la PRD), la bande « far-left » de FrIdéo est donc rattachée à Gauche.",
+      'Classé à gauche. FrIdéo le place dans la zone « extrême gauche » ; Prisme n’ayant pas de catégorie extrême gauche, il est rattaché à la gauche. Wikipédia décrit lui aussi une ligne « orientée à gauche ».',
     readership: {
       evidence:
-        "257 383 abonnés individuels et collectifs au 31 décembre 2025 (+10 % en un an) — pas de diffusion papier certifiée ACPM : l'audience est celle d'un pure player abonné.",
+        '257 383 abonnés individuels et collectifs au 31 décembre 2025 (+10 % en un an). Pas de diffusion papier certifiée par l’ACPM : Mediapart est un journal uniquement en ligne, financé par ses abonnés.',
       url: 'https://infographics.mediapart.fr/custom-pages/assets/documents/rapport-activite-2025/Mediapart_2025_en_chiffres.pdf',
     },
     reach: {
@@ -400,7 +400,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/blast',
         takeaway:
-          'Score −1,65 dans la bande « extrême gauche », au rang 2 sur 30 (intervalle −2,39…−0,91) ; 4 des 9 familles de preuves le couvrent directement, ce qui est peu : une part appréciable du score provient de l’a priori de tradition fondatrice.',
+          'Score de −1,65 (marge de −2,39 à −0,91), dans la zone « extrême gauche », 2e sur 30 en partant de la gauche. Seules 4 familles d’indices sur 9 le couvrent directement : une part importante du score vient de la tradition fondatrice du média plutôt que de mesures directes.',
       },
       {
         title: 'Blast (média) (article encyclopédique)',
@@ -408,14 +408,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://fr.wikipedia.org/wiki/Blast_(m%C3%A9dia)',
         takeaway:
-          '« Classé à gauche, il combine une plateforme d’information généraliste et une web TV » ; « une ligne éditoriale qui se veut orientée à gauche » — en juin 2024, le média appelle à faire « front commun » contre l’extrême droite.',
+          '« Classé à gauche, il combine une plateforme d’information généraliste et une web TV » ; « une ligne éditoriale qui se veut orientée à gauche ». En juin 2024, le média appelle à faire « front commun » contre l’extrême droite.',
       },
     ],
     leaningNote:
-      'Placé à gauche : notre échelle n’a pas de case « extrême gauche » (hors périmètre, voir la PRD), la bande « far-left » de FrIdéo est donc rattachée à Gauche. Réserves écrites : FrIdéo ne couvre Blast qu’avec 4 familles de preuves sur 9 — le voisin immédiat est Mediapart, avec des intervalles qui se recouvrent — et Wikipédia le classe simplement « à gauche ».',
+      'Classé à gauche. FrIdéo le place dans la zone « extrême gauche », rattachée à la gauche chez Prisme, et Wikipédia le dit simplement « classé à gauche ». Réserve : FrIdéo ne dispose que de 4 familles d’indices sur 9 pour Blast, et sa marge d’incertitude recouvre celle de Mediapart, son plus proche voisin sur l’échelle.',
     readership: {
       evidence:
-        'Pas de certification ACPM : 33 625 abonnés payants, plus de 7 000 sociétaires, ~4 M€ de chiffre d’affaires et plus de 40 ETP, déclarés sous serment par Denis Robert devant le Sénat (14 avril 2026) ; ~360 000 visites/mois (Semrush, août 2026). Chiffres auto-déclarés, quoiqu’assermentés — aucune donnée certifiée par un tiers.',
+        'Pas de certification ACPM. 33 625 abonnés payants, plus de 7 000 sociétaires, environ 4 M€ de chiffre d’affaires et plus de 40 salariés à temps plein, selon les chiffres déclarés sous serment par Denis Robert devant le Sénat (14 avril 2026). Environ 360 000 visites par mois selon Semrush (août 2026). Chiffres déclarés par le média lui-même : aucun n’est certifié par un tiers.',
       url: 'https://www.senat.fr/compte-rendu-commissions/20260413/cult.html',
     },
     reach: {
@@ -459,7 +459,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/l-humanite',
         takeaway:
-          'Score −2,41, le plus à gauche des 30 médias du panel (intervalle −3,06…−1,76), sur 5 familles de preuves.',
+          'Score de −2,41 (marge de −3,06 à −1,76) : le plus à gauche des 30 médias du panel, sur 5 familles d’indices.',
       },
       {
         title: "L'Humanité (article encyclopédique)",
@@ -471,10 +471,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      "Placé à gauche : rattachement historique au PCF assumé, et position la plus à gauche de l'échelle FrIdéo. La bande « far-left » est rattachée à Gauche, notre échelle n'ayant pas de case extrême gauche.",
+      'Classé à gauche. Le journal assume son lien historique avec le PCF, et FrIdéo le place à l’extrémité gauche de son échelle, dans la zone « extrême gauche », rattachée à la gauche chez Prisme.',
     readership: {
       evidence:
-        'ACPM quotidien nationaux 2025/2026 : 7e rang, 40 996 exemplaires France payée ; Humanite.fr : 91e rang des sites, 3,3 M de visites (août 2026). Retenu pour sa signification éditoriale (quotidien historique de la gauche communiste) plus que pour son audience.',
+        'ACPM, quotidiens nationaux 2025-2026 : 7e rang, 40 996 exemplaires payés en France ; Humanite.fr : 91e rang des sites, 3,3 millions de visites (août 2026). Retenu pour sa place dans l’histoire de la presse (quotidien historique de la gauche communiste) plus que pour son audience.',
       url: 'https://www.acpm.fr/classements/pqn',
     },
     reach: {
@@ -524,7 +524,7 @@ export const outlets: OutletConfig[] = [
         date: '2025',
         url: 'https://mediabiasfactcheck.com/le-monde-diplomatique-bias/',
         takeaway:
-          '« We rate Le Monde Diplomatique Left Biased based on story selection and editorial perspective that favors the progressive left. We also rate them High for factual reporting » ; « strongly left-leaning bias », critique des politiques néolibérales.',
+          'Classé « Left Biased » (à gauche), d’après le choix des sujets et une perspective éditoriale favorable à la gauche progressiste ; « strongly left-leaning bias » (nettement à gauche), critique des politiques néolibérales. Fiabilité factuelle jugée « High » (élevée).',
       },
       {
         title:
@@ -533,7 +533,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://lucideinfo.fr/medias/le-monde-diplomatique',
         takeaway:
-          "Repère éditorial : « Centre-gauche » ; propriété : Fonds pour l'indépendance de la presse → groupe Le Monde. Le seul désaccord de placement de notre dossier.",
+          'Repère éditorial « Centre-gauche » ; propriété : Fonds pour l’indépendance de la presse, groupe Le Monde. Seule source à le placer au centre gauche plutôt qu’à gauche.',
       },
       {
         title: '« Le Monde diplomatique », un journal non aligné',
@@ -541,14 +541,14 @@ export const outlets: OutletConfig[] = [
         date: '2023',
         url: 'https://www.monde-diplomatique.fr/2023/11/BREVILLE/66269',
         takeaway:
-          "La direction revendique le non-alignement : « Le Monde diplomatique fut fondé contre ce genre d'apartheid éditorial ». Auto-déclaration, consignée comme telle.",
+          'La direction revendique le non-alignement : « Le Monde diplomatique fut fondé contre ce genre d’apartheid éditorial ». Une description du journal par lui-même, citée comme telle.',
       },
     ],
     leaningNote:
-      "Placé à gauche : hors panel FrIdéo (v1.0, 2026-08-10, les 30 médias du panel ne couvrent pas le mensuel), le placement repose sur les autres sources, qui convergent — « clairement marquée à gauche » (Wikipédia), « Left » (Media Bias/Fact Check) — avec un désaccord documenté : Lucide écrit « Centre-gauche », comme pour Libération. Ni la case de Mediapart ni celle de Blast : le mensuel n'a pas d'attache partisane, il assume un engagement « au confluent du journalisme, de l'université et du militantisme » (Nicolas Harvey), engagé mais pas radical. Nous retenons Gauche.",
+      'Classé à gauche. FrIdéo ne couvre pas ce mensuel : le classement repose sur les autres sources, qui vont dans le même sens. Wikipédia le dit « clairement marqué à gauche », Media Bias/Fact Check le classe « Left » (à gauche). Lucide, seule voix discordante, le place au centre gauche, comme Libération. Engagé mais sans attache partisane, le journal se situe « au confluent du journalisme, de l’université et du militantisme » (Nicolas Harvey) : rien ne justifie de le rapprocher de l’extrême gauche, où FrIdéo place Mediapart et Blast.',
     readership: {
       evidence:
-        'ACPM presse magazine 2025/2026 : 137 541 exemplaires France payée (DSH, 161 064 exemplaires de diffusion totale) ; site web unifié certifié ACPM (monde-diplomatique.fr, mondediplo.com, mondediplo.net) : 478 865 visites et 1 004 965 pages vues (septembre 2026).',
+        'ACPM, presse magazine 2025-2026 : 137 541 exemplaires payés en France (161 064 en diffusion totale) ; site web certifié par l’ACPM (monde-diplomatique.fr, mondediplo.com, mondediplo.net) : 478 865 visites et 1 004 965 pages vues (septembre 2026).',
       url: 'https://www.acpm.fr/les-membres/support/1922688432-1-1/le-monde-diplomatique',
     },
     reach: {
@@ -596,7 +596,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/le-monde',
         takeaway:
-          "Score −0,71 dans la bande « centre gauche » (intervalle −1,23…−0,18), 7 familles de preuves : le seul point de l'échelle qui le place nettement à gauche du centre du panel.",
+          'Score de −0,71 (marge de −1,23 à −0,18), dans la zone « centre gauche », sur 7 familles d’indices. Toute la marge reste à gauche du milieu de l’échelle.',
       },
       {
         title: 'Le Monde – Bias and Credibility',
@@ -604,7 +604,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://mediabiasfactcheck.com/le-monde/',
         takeaway:
-          'Noté « LEFT-CENTER BIAS » (centre gauche) par Media Bias/Fact Check.',
+          'Classé « Left-Center Bias » (centre gauche) par Media Bias/Fact Check.',
       },
       {
         title:
@@ -621,14 +621,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://lucideinfo.fr/medias/le-monde',
         takeaway:
-          "Repère éditorial : « Centre-gauche » ; propriété : Niel / Pigasse / Křetínský / Fonds pour l'indépendance de la presse.",
+          'Repère éditorial « Centre-gauche » ; propriétaires : Niel, Pigasse, Křetínský et le Fonds pour l’indépendance de la presse.',
       },
     ],
     leaningNote:
-      'Placé à Centre gauche : FrIdéo le range dans « centre gauche » (intervalle excluant zéro) et Media Bias/Fact Check le note « LEFT-CENTER », tandis que le journal se définit comme indépendant et que plusieurs descriptions le tiennent pour centriste.',
+      'Classé au centre gauche. FrIdéo le place nettement dans cette zone et Media Bias/Fact Check le classe « Left-Center ». Le journal, lui, se dit indépendant des partis, et plusieurs descriptions le tiennent pour centriste.',
     readership: {
       evidence:
-        '1er quotidien national : ACPM 2025/2026, 564 586 exemplaires France payée ; LeMonde.fr : 7e rang des sites, 95,5 M de visites (août 2026).',
+        'Premier quotidien national : 564 586 exemplaires payés en France (ACPM 2025-2026) ; LeMonde.fr : 7e rang des sites, 95,5 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/pqn',
     },
     reach: {
@@ -679,7 +679,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/slate-fr',
         takeaway:
-          "Score −0,53 dans la bande « centre gauche » (intervalle −1,27…+0,21), sur l'échelle FrIdéo version 1.0, 2026-08-10, relative au panel de 30 médias : l'intervalle contient zéro et 4 familles de preuves seulement couvrent le média ; le score lexical sensible à la distanciation vaut −1,02.",
+          'Score de −0,53 (marge de −1,27 à +0,21), dans la zone « centre gauche ». La marge englobe le milieu de l’échelle et seules 4 familles d’indices sur 9 couvrent ce média. L’analyse du vocabulaire donne −1,02.',
       },
       {
         title: 'Slate (article encyclopédique, édition française)',
@@ -687,7 +687,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://fr.wikipedia.org/wiki/Slate.fr',
         takeaway:
-          "« Le magazine, de centre-gauche » : Slate.fr, lancé en 2009 par Colombani, Leser, Hufnagel, Le Boucher et Attali, reprend le concept, la gratuité et l'habillage de la version américaine.",
+          '« Le magazine, de centre-gauche » : lancé en 2009 par Colombani, Leser, Hufnagel, Le Boucher et Attali, Slate.fr reprend le concept, la gratuité et la présentation de l’édition américaine.',
       },
       {
         title: 'Slate.fr : jeune site, vieilles rengaines',
@@ -695,14 +695,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://www.acrimed.org/Slate-fr-jeune-site-vieilles-rengaines',
         takeaway:
-          "« Il se présente comme un site non partisan d'information. Or il est parfaitement partisan » : pour l'observatoire, le commentaire prime sur l'enquête, l'opinion sur le fait.",
+          '« Il se présente comme un site non partisan d’information. Or il est parfaitement partisan » : selon Acrimed, le commentaire y prime sur l’enquête, et l’opinion sur les faits.',
       },
     ],
     leaningNote:
-      "Placé à Centre gauche d'après la bande FrIdéo, intervalle contenant zéro et couverture de preuves faible (4 familles sur 9) : la bande est une convention de lecture, pas un départage. Désaccord écrit : Wikipédia décrit un magazine « de centre-gauche », quand Acrimed tient Slate.fr pour « parfaitement partisan » malgré sa revendication de non-partisanat ; le score lexical « sensible à la distanciation » de FrIdéo (−1,02), famille la plus directe ici, va dans le sens d'une écriture positionnée mais pas militante.",
+      'Classé au centre gauche d’après FrIdéo, sans certitude : sa marge d’incertitude englobe le milieu de l’échelle, et seules 4 familles d’indices sur 9 le couvrent. Les autres sources divergent : Wikipédia le décrit comme un magazine « de centre-gauche », Acrimed le juge « parfaitement partisan » malgré son affichage non partisan. L’analyse de son vocabulaire (−1,02), l’indice le plus direct ici, suggère une écriture marquée mais pas militante.',
     readership: {
       evidence:
-        "Pas de certification ACPM « sites » trouvée pour slate.fr ; l'audience certifiée est celle des podcasts : Groupe Slate, 1er rang des groupes podcasts ACPM (2 395 428 téléchargements France, septembre 2026). La décision d'inclusion (issue #73) retient ce signal d'audience en l'absence de certification site.",
+        'Pas de certification ACPM trouvée pour le site slate.fr. L’audience certifiée est celle de ses podcasts : le groupe Slate est le 1er groupe de podcasts classé par l’ACPM (2 395 428 téléchargements en France, septembre 2026). Faute de chiffres certifiés pour le site, c’est cette audience qui justifie sa présence.',
       url: 'https://www.acpm.fr/classements/podcast-groups',
     },
     reach: {
@@ -746,7 +746,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/franceinfo',
         takeaway:
-          "Score −0,41, bande « centre gauche » mais intervalle −0,93…+0,11 contenant zéro : le média le mieux couvert du panel (8 familles) n'en est pas moins non résolu.",
+          'Score de −0,41 (marge de −0,93 à +0,11), dans la zone « centre gauche ». C’est le média le mieux couvert du panel (8 familles d’indices sur 9), mais la marge englobe le milieu de l’échelle : les données ne tranchent pas.',
       },
       {
         title: 'France Info (offre globale) (article encyclopédique)',
@@ -758,10 +758,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      "Placé à Centre gauche : média de service public, dont la mission est l'information pluraliste ; FrIdéo le situe dans « centre gauche » (l'intervalle contient zéro), bande retenue conformément à la règle de placement.",
+      'Classé au centre gauche, sans certitude. Ce média de service public a pour mission une information pluraliste. FrIdéo le place au centre gauche, mais sa marge d’incertitude englobe le milieu de l’échelle : la zone n’est qu’indicative.',
     readership: {
       evidence:
-        '3e rang des sites web ACPM (grand public), 136,5 M de visites en août 2026 (Franceinfo.fr).',
+        'ACPM, sites web grand public : 3e rang, 136,5 millions de visites en août 2026 (Franceinfo.fr).',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -803,7 +803,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/20-minutes',
         takeaway:
-          'Score −0,31, bande « centre gauche » mais intervalle −0,82…+0,19 contenant zéro : non résolu.',
+          'Score de −0,31 (marge de −0,82 à +0,19), dans la zone « centre gauche ». La marge englobe le milieu de l’échelle : les données ne tranchent pas.',
       },
       {
         title: 'La charte de « 20 Minutes »',
@@ -819,14 +819,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://mediabiasfactcheck.com/20-minutes/',
         takeaway:
-          'Noté « LEFT-CENTER BIAS » (centre gauche) par Media Bias/Fact Check.',
+          'Classé « Left-Center Bias » (centre gauche) par Media Bias/Fact Check.',
       },
     ],
     leaningNote:
-      'Placé à Centre gauche : la charte revendique la neutralité, Media Bias/Fact Check note « LEFT-CENTER », FrIdéo « centre gauche » sans départage (intervalle contenant zéro). La bande est retenue conformément à la règle de placement.',
+      'Classé au centre gauche, sans certitude. Sa charte revendique la neutralité ; Media Bias/Fact Check le classe « Left-Center », et FrIdéo le place au centre gauche avec une marge d’incertitude qui englobe le milieu de l’échelle.',
     readership: {
       evidence:
-        '8e rang des sites web ACPM (grand public), 90,3 M de visites en août 2026 (20minutes.fr). Presse gratuite : pas de diffusion payée certifiée ACPM.',
+        'ACPM, sites web grand public : 8e rang, 90,3 millions de visites en août 2026 (20minutes.fr). Journal gratuit : pas de diffusion payée certifiée.',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -874,7 +874,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/ouest-france',
         takeaway:
-          'Score −0,16, bande « centre » (intervalle −0,81…+0,49) : au milieu du panel, sans orientation résolue.',
+          'Score de −0,16 (marge de −0,81 à +0,49), dans la zone « centre » : au milieu du panel, sans orientation nette.',
       },
       {
         title: 'Ouest-France (article encyclopédique)',
@@ -882,14 +882,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://fr.wikipedia.org/wiki/Ouest-France',
         takeaway:
-          "Positionnement politique indiqué dans l'article : « Centre-droit, Démocratie chrétienne » ; premier quotidien payant français en diffusion depuis 1975.",
+          'Positionnement politique indiqué par l’article : « Centre-droit, Démocratie chrétienne ». Premier quotidien payant de France par sa diffusion depuis 1975.',
       },
     ],
     leaningNote:
-      'Placé à Centre, avec désaccord documenté : Wikipédia le décrit « centre-droit, démocratie chrétienne », là où FrIdéo ne le départage pas du centre. La démocratie chrétienne se lit des deux côtés du centre ; nous retenons Centre.',
+      'Classé au centre. Wikipédia le décrit comme « centre-droit, démocratie chrétienne », mais FrIdéo le place au milieu de son échelle, sans orientation nette. La démocratie chrétienne se situe de part et d’autre du centre : le centre est retenu.',
     readership: {
       evidence:
-        '1er quotidien français toute catégorie : ACPM presse quotidienne régionale 2025/2026, 580 981 exemplaires France payée (rang 1) ; ouest-france.fr : 1er rang des sites, 185,5 M de visites (août 2026).',
+        'Premier quotidien français, toutes catégories : 580 981 exemplaires payés en France (ACPM, presse quotidienne régionale 2025-2026) ; ouest-france.fr : 1er rang des sites, 185,5 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/pqr',
     },
     reach: {
@@ -941,7 +941,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/bfmtv',
         takeaway:
-          'Score +0,07, bande « centre » (intervalle −0,55…+0,69) : strictement au milieu du panel, sans orientation résolue.',
+          'Score de +0,07 (marge de −0,55 à +0,69), dans la zone « centre » : exactement au milieu du panel, sans orientation nette.',
       },
       {
         title: 'Les 50 engagements de BFMTV (charte de déontologie)',
@@ -957,14 +957,14 @@ export const outlets: OutletConfig[] = [
         date: '2020',
         url: 'https://www.acrimed.org/+-BFM-TV-+',
         takeaway:
-          'Acrimed décrit au contraire une chaîne qui « met la barre (très) à droite » sur certains choix éditoriaux (« Après Conflans, toujours moins de pluralisme sur BFM-TV », déc. 2020).',
+          'Acrimed décrit au contraire une chaîne qui « met la barre (très) à droite » dans certains choix éditoriaux (« Après Conflans, toujours moins de pluralisme sur BFM-TV », décembre 2020).',
       },
     ],
     leaningNote:
-      'Placé à Centre, avec désaccord documenté : la charte de la chaîne revendique impartialité et neutralité, Acrimed documente des biais à droite, FrIdéo situe BFMTV au milieu du panel (avec des signaux contradictoires selon les familles de preuves). Nous retenons Centre, qui est aussi la position la plus fréquemment attribuée au média.',
+      'Classé au centre. Les sources divergent : la charte de la chaîne revendique l’impartialité, Acrimed relève des choix éditoriaux qui penchent à droite, et FrIdéo la place au milieu de son échelle, avec des indices contradictoires. Le centre est aussi la position qu’on lui attribue le plus souvent.',
     readership: {
       evidence:
-        "5e rang des sites web ACPM (grand public), 118,7 M de visites en août 2026 (Bfmtv.com) ; première chaîne d'information en continu française par son audience web.",
+        'ACPM, sites web grand public : 5e rang, 118,7 millions de visites en août 2026 (Bfmtv.com). Première chaîne d’information en continu française par son audience en ligne.',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -1006,7 +1006,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/le-parisien',
         takeaway:
-          "Score +0,10, bande « centre » (intervalle −0,40…+0,61) : non résolu ; FrIdéo précise que Le Parisien et BFMTV ne sont pas départagés par l'échelle.",
+          'Score de +0,10 (marge de −0,40 à +0,61), dans la zone « centre », sans orientation nette. FrIdéo précise que son échelle ne permet pas de départager Le Parisien et BFMTV.',
       },
       {
         title: 'Le Parisien – Bias and Credibility',
@@ -1014,7 +1014,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://mediabiasfactcheck.com/le-parisien/',
         takeaway:
-          'Noté « RIGHT-CENTER BIAS » (centre droit) par Media Bias/Fact Check.',
+          'Classé « Right-Center Bias » (centre droit) par Media Bias/Fact Check.',
       },
       {
         title: 'Le Parisien (article encyclopédique)',
@@ -1026,10 +1026,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      'Placé à Centre, avec désaccord documenté : Media Bias/Fact Check le note « centre droit » quand FrIdéo ne le départage pas du centre et que le journal se définit comme généraliste. À surveiller : Wikipédia mentionne des tractations entre Bernard Arnault et Vincent Bolloré fin 2025 pour la vente du titre.',
+      'Classé au centre. Media Bias/Fact Check le place au centre droit, mais FrIdéo ne le distingue pas du centre, et le journal se veut généraliste. À suivre : selon Wikipédia, Bernard Arnault et Vincent Bolloré ont négocié fin 2025 une possible vente du titre.',
     readership: {
       evidence:
-        "ACPM 2025/2026 : 196 365 exemplaires France payée (2e rang presse quotidienne régionale ; 261 437 avec le couplage « Le Parisien + Aujourd'hui en France ») ; LeParisien.fr : 12e rang des sites, 61,9 M de visites (août 2026).",
+        'ACPM 2025-2026 : 196 365 exemplaires payés en France (2e rang de la presse quotidienne régionale ; 261 437 en comptant Aujourd’hui en France, son édition nationale) ; LeParisien.fr : 12e rang des sites, 61,9 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/pqr',
     },
     reach: {
@@ -1072,7 +1072,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/rfi',
         takeaway:
-          'Score −0,11, bande « centre » (intervalle −0,61…+0,40) : au milieu du panel, sans orientation résolue.',
+          'Score de −0,11 (marge de −0,61 à +0,40), dans la zone « centre » : au milieu du panel, sans orientation nette.',
       },
       {
         title: 'Nos engagements — Déontologie',
@@ -1092,10 +1092,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      "Placé à Centre : média public international, tenu par sa charte à l'équilibre et au pluralisme ; FrIdéo ne le départage pas du centre.",
+      'Classé au centre. Média public international, RFI est tenu par sa charte à l’équilibre et au pluralisme, et FrIdéo le place au milieu de son échelle.',
     readership: {
       evidence:
-        '38e rang des sites web ACPM, 13,6 M de visites en août 2026 (Rfi.fr) ; audience mondiale (132 relais FM/DAB+, 1 950 radios partenaires selon France Médias Monde).',
+        'ACPM : 38e rang des sites web, 13,6 millions de visites en août 2026 (Rfi.fr). Audience mondiale : 132 relais FM et DAB+, 1 950 radios partenaires selon France Médias Monde.',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -1137,7 +1137,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/france-24',
         takeaway:
-          'Score −0,03, bande « centre » (intervalle −0,53…+0,48) : le média le plus proche du centre du panel.',
+          'Score de −0,03 (marge de −0,53 à +0,48), dans la zone « centre » : le média le plus proche du milieu du panel.',
       },
       {
         title: 'Nos engagements — Déontologie',
@@ -1153,14 +1153,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://fr.wikipedia.org/wiki/France_24',
         takeaway:
-          "Quatre chaînes d'information continue du service public audiovisuel extérieur français (France Médias Monde), diffusées dans 577 millions de foyers.",
+          'Quatre chaînes d’information en continu de l’audiovisuel public extérieur français (France Médias Monde), diffusées dans 577 millions de foyers.',
       },
     ],
     leaningNote:
-      'Placé à Centre : média public international, tenu par la charte de France Médias Monde ; FrIdéo le situe au centre exact du panel.',
+      'Classé au centre. Média public international, France 24 est tenu par la charte de France Médias Monde, et FrIdéo le place au milieu exact de son échelle.',
     readership: {
       evidence:
-        '48e rang des sites web ACPM, 9,5 M de visites en août 2026 (France24.com) ; diffusion mondiale dans 577 millions de foyers (France Médias Monde).',
+        'ACPM : 48e rang des sites web, 9,5 millions de visites en août 2026 (France24.com). Diffusé dans 577 millions de foyers dans le monde (France Médias Monde).',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -1209,7 +1209,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://www.eurotopics.net/fr/148466/courrier-international',
         takeaway:
-          'Orientation politique indiquée : « libéral » ; diffusion 159 000 exemplaires (2022), modèle « articles en partie payants ».',
+          'Orientation politique indiquée : « libéral » ; diffusion de 159 000 exemplaires (2022), articles en partie payants.',
       },
       {
         title:
@@ -1218,14 +1218,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://lucideinfo.fr/medias/courrier-international',
         takeaway:
-          "Repère éditorial : « Centre-gauche » ; propriété : Fonds pour l'indépendance de la presse → groupe Le Monde.",
+          'Repère éditorial « Centre-gauche » ; propriété : Fonds pour l’indépendance de la presse, groupe Le Monde.',
       },
     ],
     leaningNote:
-      "Placé à Centre, avec désaccord documenté : « social-démocrate » (Wikipédia), « libéral » (eurotopics), « centre-gauche » (Lucide). Courrier international n'est pas couvert par FrIdéo ; aucune de ces descriptions ne le place dans la moitié « gauche » de notre échelle à trois cases, et le titre se définit par son ouverture internationale plutôt que par un positionnement partisan. Nous retenons Centre.",
+      'Classé au centre. FrIdéo ne couvre pas ce titre, et les autres sources divergent : « social-démocrate » pour Wikipédia, « libéral » pour eurotopics, « centre-gauche » pour Lucide. Faute de convergence, et parce que l’hebdomadaire se définit par son ouverture internationale plutôt que par une position partisane, le centre est retenu.',
     readership: {
       evidence:
-        'ACPM presse magazine 2025/2026 : 39e rang, 162 073 exemplaires France payée ; CourrierInternational.com : 56e rang des sites, 7,9 M de visites (août 2026).',
+        'ACPM, presse magazine 2025-2026 : 39e rang, 162 073 exemplaires payés en France ; CourrierInternational.com : 56e rang des sites, 7,9 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/pmag',
     },
     reach: {
@@ -1267,7 +1267,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/l-express',
         takeaway:
-          'Score +0,18, bande « centre » (intervalle −0,43…+0,78) : non résolu, 6 familles de preuves.',
+          'Score de +0,18 (marge de −0,43 à +0,78), dans la zone « centre », sans orientation nette. 6 familles d’indices sur 9.',
       },
       {
         title:
@@ -1276,14 +1276,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://fr.wikipedia.org/wiki/L%27Express',
         takeaway:
-          'Hebdomadaire fondé en 1953, historiquement classé du centre gauche (mendésiste, social-libéral) au centre droit selon les époques et les directions.',
+          'Hebdomadaire fondé en 1953, classé selon les époques et les directions du centre gauche (mendésiste, social-libéral) au centre droit.',
       },
     ],
     leaningNote:
-      "Placé à Centre, avec désaccord documenté : les descriptions historiques vont du « centre gauche » mendésiste des origines au « centre droit » libéral des dernières décennies. FrIdéo ne le départage pas du centre aujourd'hui. Nous retenons Centre, en signalant que c'est l'un des médias les plus discutés de ce classement.",
+      'Classé au centre. Son positionnement a varié selon les époques, du centre gauche mendésiste de ses débuts au centre droit libéral des dernières décennies, et FrIdéo ne le distingue pas du centre aujourd’hui. C’est l’un des classements les plus discutables de cette liste.',
     readership: {
       evidence:
-        'ACPM presse magazine 2025/2026 : 54e rang, 118 937 exemplaires France payée ; Lexpress.fr : 62e rang des sites, 6,7 M de visites (août 2026).',
+        'ACPM, presse magazine 2025-2026 : 54e rang, 118 937 exemplaires payés en France ; Lexpress.fr : 62e rang des sites, 6,7 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/pmag',
     },
     reach: {
@@ -1326,7 +1326,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/la-croix',
         takeaway:
-          'Score +0,13, bande « centre » (intervalle −0,52…+0,77) : non résolu ; FrIdéo note que la « tradition catholique » du titre le range au centre droit pour les sources de tradition, au centre pour les preuves directes.',
+          'Score de +0,13 (marge de −0,52 à +0,77), dans la zone « centre », sans orientation nette. FrIdéo note que la tradition catholique du titre le tire vers le centre droit, alors que les mesures directes le placent au centre.',
       },
       {
         title: 'La Croix : orientation politique, propriétaire et fiabilité',
@@ -1334,7 +1334,7 @@ export const outlets: OutletConfig[] = [
         date: '2026-08-12',
         url: 'https://lucideinfo.fr/medias/la-croix',
         takeaway:
-          'Repère éditorial : « Centre-droit » ; propriété : groupe Bayard (association des Assomptionnistes), qui publie aussi sa charte éditoriale.',
+          'Repère éditorial « Centre-droit » ; propriété : groupe Bayard (association des Assomptionnistes), qui publie aussi sa charte éditoriale.',
       },
       {
         title: 'La Croix (article encyclopédique)',
@@ -1346,10 +1346,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      "Placé à Centre, avec désaccord documenté : Lucide le dit « centre-droit », FrIdéo non résolu, et l'héritage chrétien-démocrate peut se lire de part et d'autre du centre. Nous retenons Centre, en cohérence avec la bande « centre » de FrIdéo.",
+      'Classé au centre. Lucide le place au centre droit, mais FrIdéo le situe au centre, sans orientation nette, et l’héritage démocrate-chrétien du journal se situe de part et d’autre du centre. Le classement suit FrIdéo.',
     readership: {
       evidence:
-        'ACPM quotidien nationaux 2025/2026 : 6e rang, 73 595 exemplaires France payée ; La-croix.com : 86e rang des sites, 3,5 M de visites (août 2026).',
+        'ACPM, quotidiens nationaux 2025-2026 : 6e rang, 73 595 exemplaires payés en France ; La-croix.com : 86e rang des sites, 3,5 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/pqn',
     },
     reach: {
@@ -1392,7 +1392,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/challenges',
         takeaway:
-          "Score −0,10 dans la bande « centre » (intervalle −0,84…+0,63) : l'intervalle contient zéro, 4 familles de preuves sur 9 seulement ; l'étiquette est une indication, pas un verdict.",
+          'Score de −0,10 (marge de −0,84 à +0,63), dans la zone « centre ». La marge englobe le milieu de l’échelle et seules 4 familles d’indices sur 9 couvrent le média : la zone n’est qu’indicative.',
       },
       {
         title: 'Challenges (article encyclopédique)',
@@ -1400,7 +1400,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://fr.wikipedia.org/wiki/Challenges',
         takeaway:
-          'Magazine économique fondé en 1982, devenu newsmag généraliste en 2021 ; détenu à 100 % par LVMH depuis décembre 2025 ; en 2017, des journalistes déploraient que leur journal « roule pour Macron », et en 2022 une une anti-Mélenchon imposée par Claude Perdriel a créé des remous au sein de la rédaction.',
+          'Magazine économique fondé en 1982, devenu un hebdomadaire d’information générale en 2021, détenu à 100 % par LVMH depuis décembre 2025. En 2017, des journalistes déploraient que leur journal « roule pour Macron » ; en 2022, une couverture hostile à Jean-Luc Mélenchon, imposée par Claude Perdriel, a provoqué des remous dans la rédaction.',
       },
       {
         title:
@@ -1409,14 +1409,14 @@ export const outlets: OutletConfig[] = [
         date: '2017-03-31',
         url: 'https://www.acrimed.org/La-presidentielle-a-Challenges-les-observations',
         takeaway:
-          'La SDJ dénonce le parti-pris du site en faveur d’Emmanuel Macron et les interventions du directeur de la publication auprès de l’équipe web après un article critique à l’égard de Macron.',
+          'La société des journalistes dénonce le parti pris du site en faveur d’Emmanuel Macron, et les interventions du directeur de la publication auprès de l’équipe web après un article critique envers lui.',
       },
     ],
     leaningNote:
-      'Placé à Centre : FrIdéo le situe en bande « centre » mais son intervalle contient zéro et seules 4 familles de preuves le couvrent directement. Les épisodes éditoriaux documentés vont dans les deux sens (une anti-Le Pen et une anti-Mélenchon imposées en 2022, « parti-pris Macron » contesté par la SDJ en 2017) : aucune source ne le place hors du centre. La bande est retenue conformément à la règle de placement.',
+      'Classé au centre, sans certitude : FrIdéo le place dans cette zone, mais seules 4 familles d’indices sur 9 le couvrent. Les épisodes connus vont dans les deux sens : des couvertures hostiles à Marine Le Pen et à Jean-Luc Mélenchon imposées par la direction en 2022, un parti pris pro-Macron dénoncé par la société des journalistes en 2017. Aucune source ne le place ailleurs qu’au centre.',
     readership: {
       evidence:
-        'ACPM presse magazine 2025/2026 : DSH 232 050 exemplaires ; Challenges.fr : 77e rang des sites web ACPM (grand public), 4 186 317 visites en septembre 2026.',
+        'ACPM, presse magazine 2025-2026 : 232 050 exemplaires diffusés ; Challenges.fr : 77e rang des sites web grand public, 4 186 317 visites en septembre 2026.',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -1461,7 +1461,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/tf1-info',
         takeaway:
-          'Score +0,36, bande « centre droit » mais intervalle −0,31…+1,03 contenant zéro : non résolu, alors que la famille « orientation perçue en enquêtes » le place nettement à droite (+1,30).',
+          'Score de +0,36 (marge de −0,31 à +1,03), dans la zone « centre droit ». La marge englobe le milieu de l’échelle, alors que la perception du public, mesurée par enquête, le place nettement à droite (+1,30).',
       },
       {
         title: 'LCI / TF1 Info (article encyclopédique)',
@@ -1469,14 +1469,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://fr.wikipedia.org/wiki/LCI',
         takeaway:
-          "Chaîne d'information du Groupe TF1 (privé, groupe Bouygues), devenue la marque d'information « TF1 Info » ; aucune ligne partisane n'y est revendiquée.",
+          'Chaîne d’information du groupe TF1 (privé, groupe Bouygues), devenue la marque d’information « TF1 Info » ; elle ne revendique aucune ligne partisane.',
       },
     ],
     leaningNote:
-      "Placé à Centre droit : les enquêtes d'audience perçoivent TF1 Info à droite (+1,30 sur cette famille FrIdéo), les autres familles de preuves le placent au centre, et la bande agrégée est « centre droit » (intervalle contenant zéro) ; la bande est retenue conformément à la règle de placement.",
+      'Classé au centre droit, sans certitude. Interrogé par enquête, le public perçoit TF1 Info à droite (+1,30 sur cet indice FrIdéo), mais les autres indices le placent au centre. Le score d’ensemble tombe dans la zone « centre droit », avec une marge d’incertitude qui englobe le milieu de l’échelle.',
     readership: {
       evidence:
-        "Absente du classement ACPM des sites ; retenue comme marque d'information de la première chaîne de télévision privée française (Groupe TF1), audience mesurée par Médiamétrie plutôt que par l'ACPM.",
+        'Absent du classement des sites de l’ACPM : son audience est mesurée par Médiamétrie. Retenu comme marque d’information de TF1, première chaîne de télévision privée française.',
     },
     reach: {
       value: 11960000,
@@ -1521,7 +1521,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/le-point',
         takeaway:
-          'Score +0,56, bande « centre droit » (intervalle −0,09…+1,22) qui contient zéro : placement non résolu par les données seules ; 5 familles de preuves sur 9, propriétaire final François Pinault (Artémis).',
+          'Score de +0,56 (marge de −0,09 à +1,22), dans la zone « centre droit ». La marge englobe de justesse le milieu de l’échelle : les données seules ne tranchent pas. 5 familles d’indices sur 9 ; propriétaire : François Pinault (Artémis).',
       },
       {
         title: 'Le Point – Bias and Credibility',
@@ -1529,7 +1529,7 @@ export const outlets: OutletConfig[] = [
         date: '2024-11-09',
         url: 'https://mediabiasfactcheck.com/le-point-bias/',
         takeaway:
-          'Noté "Right-Center" sur la base de la sélection de sujets et de positions éditoriales favorisant modérément la droite, tout en présentant des points de vue divers ; fiabilité factuelle notée "High".',
+          'Classé « Right-Center » (centre droit), d’après le choix des sujets et des positions éditoriales qui penchent modérément à droite, avec des points de vue variés. Fiabilité factuelle jugée « High » (élevée).',
       },
       {
         title: 'Le Point : orientation politique, propriétaire et fiabilité',
@@ -1537,14 +1537,14 @@ export const outlets: OutletConfig[] = [
         date: '2026-08-13',
         url: 'https://lucideinfo.fr/medias/le-point',
         takeaway:
-          'Repère éditorial « Centre-droit » ; ligne libérale-conservatrice ; propriété : François-Henri Pinault (Kering, luxe).',
+          'Repère éditorial « Centre-droit » ; ligne libérale-conservatrice ; propriétaire : François-Henri Pinault (Kering, luxe).',
       },
     ],
     leaningNote:
-      "Placé à Centre droit, en cohérence avec la bande « centre droit » de FrIdéo, dont l'intervalle contient zéro. Les notations tierces concordent sur l'ancrage centre-droit (Media Bias/Fact Check « Right-Center », Lucide « Centre-droit ») et aucune source consultée ne le place à gauche ; l'héritage libéral-conservateur du titre (fondé en 1972 par des journalistes de L'Express) borne le placement sans le pousser à Droite, où FrIdéo le distingue nettement de Le Figaro (+0,56 contre +1,02).",
+      'Classé au centre droit. FrIdéo le place dans cette zone, avec une marge d’incertitude qui englobe de justesse le milieu de l’échelle, et les autres sources concordent : « Right-Center » pour Media Bias/Fact Check, « Centre-droit » pour Lucide. Aucune ne le place à gauche. Sa tradition libérale-conservatrice (il a été fondé en 1972 par des journalistes de L’Express) ne suffit pas à le classer à droite : FrIdéo le distingue nettement du Figaro (+0,56 contre +1,02).',
     readership: {
       evidence:
-        'ACPM presse magazine 2025/2026 : 20e rang, 263 528 exemplaires France payée (hebdomadaire, DSH) ; LePoint.fr : 51e rang des sites web ACPM (grand public), 8 589 980 visites en septembre 2026.',
+        'ACPM, presse magazine 2025-2026 : 20e rang, 263 528 exemplaires payés en France (hebdomadaire) ; LePoint.fr : 51e rang des sites web grand public, 8 589 980 visites en septembre 2026.',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -1587,7 +1587,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/l-opinion',
         takeaway:
-          "Score +0,60 dans la bande « centre droit » (intervalle −0,05…+1,25) : l'intervalle contient zéro, 5 familles de preuves sur 9 ; toutes les familles couvertes pointent à droite du centre (propriété +0,42, charte +0,77, lexical +0,64).",
+          'Score de +0,60 (marge de −0,05 à +1,25), dans la zone « centre droit ». La marge englobe de justesse le milieu de l’échelle ; 5 familles d’indices sur 9, qui penchent toutes à droite (propriétaire +0,42, charte +0,77, vocabulaire +0,64).',
       },
       {
         title: "L'Opinion (quotidien français) (article encyclopédique)",
@@ -1608,10 +1608,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      'Placé à Centre droit : le journal revendique un libéralisme « pas de droite » (Beytout) quand Marianne décrit une ligne « néolibérale » ; FrIdéo le place en bande « centre droit » (+0,60) avec un intervalle contenant zéro, toutes les familles couvertes pointant à droite du centre, et le voisinage FrIdéo (entre Le Point et le JDD) conforte la bande. La bande est retenue conformément à la règle de placement, le désaccord fondateur étant publié.',
+      'Classé au centre droit, sans certitude. Son fondateur, Nicolas Beytout, revendique un libéralisme « pas de droite », quand Marianne lui prête une ligne « néolibérale ». FrIdéo le place dans la zone « centre droit » (+0,60), entre Le Point et le JDD : sa marge d’incertitude englobe de justesse le milieu de l’échelle, mais tous ses indices penchent à droite.',
     readership: {
       evidence:
-        'Membre ACPM ; audience LDP de 633 000 au premier semestre 2026 (S1 2026) ; Lopinion.fr : 125e rang des sites web ACPM (grand public), 1 251 374 visites en septembre 2026. Pas de diffusion France payée certifiée dans les classements utilisés ici.',
+        'Membre de l’ACPM : 633 000 lecteurs au premier semestre 2026 ; Lopinion.fr : 125e rang des sites web grand public, 1 251 374 visites en septembre 2026. Pas de diffusion payée certifiée dans les classements utilisés ici.',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -1659,7 +1659,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/le-figaro',
         takeaway:
-          'Score +1,02 dans la bande « droite » (intervalle +0,50…+1,55), 7 familles de preuves : le classement à droite est soutenu par les données.',
+          'Score de +1,02 (marge de +0,50 à +1,55), dans la zone « droite », sur 7 familles d’indices : le classement à droite est net.',
       },
       {
         title:
@@ -1677,7 +1677,7 @@ export const outlets: OutletConfig[] = [
         date: '2024-07-02',
         url: 'https://www.ouest-france.fr/medias/la-redaction-du-figaro-demande-a-sa-direction-de-clarifier-le-positionnement-politique-52ca739e-f75e-4e50-874c-da12028d7ab4',
         takeaway:
-          'Une centaine de journalistes du Figaro ont écrit à leur direction après un éditorial jugé favorable au RN, pour demander des clarifications sur le positionnement du journal (juillet 2024).',
+          'Une centaine de journalistes du Figaro ont écrit à leur direction après un éditorial jugé favorable au RN, pour lui demander de clarifier la position politique du journal (juillet 2024).',
       },
       {
         title: 'Le Figaro – Bias and Credibility',
@@ -1685,14 +1685,14 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://mediabiasfactcheck.com/le-figaro/',
         takeaway:
-          'Noté « RIGHT-CENTER BIAS » (centre droit) par Media Bias/Fact Check, quand FrIdéo le range dans la bande « droite ».',
+          'Classé « Right-Center Bias » (centre droit) par Media Bias/Fact Check, alors que FrIdéo le place dans la zone « droite ».',
       },
     ],
     leaningNote:
-      "Placé à Droite : le journal se définit « de droite et de centre droit » et FrIdéo le range dans la bande « droite » (intervalle excluant zéro). Désaccord documenté : Media Bias/Fact Check le note « RIGHT-CENTER » (centre droit) et des articles documentent un rapprochement avec l'extrême droite sous la direction d'Alexis Brézet (Wikipédia, 2021-2024).",
+      'Classé à droite. Le journal se définit lui-même « de droite et de centre droit », et FrIdéo le place nettement dans la zone « droite ». Les sources divergent sur la nuance : Media Bias/Fact Check le classe au centre droit, tandis que plusieurs articles relèvent un rapprochement avec l’extrême droite sous la direction d’Alexis Brézet (Wikipédia, 2021-2024).',
     readership: {
       evidence:
-        'ACPM quotidien nationaux 2025/2026 : 2e rang, 397 194 exemplaires France payée ; LeFigaro.fr : 4e rang des sites, 125,9 M de visites (août 2026).',
+        'ACPM, quotidiens nationaux 2025-2026 : 2e rang, 397 194 exemplaires payés en France ; LeFigaro.fr : 4e rang des sites, 125,9 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/pqn',
     },
     reach: {
@@ -1744,7 +1744,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/cnews',
         takeaway:
-          'Score +0,96 dans la bande « droite » (intervalle +0,28…+1,64) : statistiquement indistinguable du Figaro sur cette échelle.',
+          'Score de +0,96 (marge de +0,28 à +1,64), dans la zone « droite » : statistiquement impossible à distinguer du Figaro sur cette échelle.',
       },
       {
         title:
@@ -1766,10 +1766,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      "Placé à Droite : FrIdéo bande « droite » (intervalle excluant zéro), mise en demeure de l'Arcom pour défaut de pluralisme, description encyclopédique d'une ligne conservatrice. Désaccord documenté : une partie des sources parle d'« extrême droite » quand l'Arcom refuse cette qualification ; notre échelle n'a pas de case extrême droite (hors périmètre, voir la PRD), nous retenons donc Droite.",
+      'Classé à droite. FrIdéo le place nettement dans la zone « droite », l’Arcom l’a mis en demeure pour manque de pluralisme, et Wikipédia décrit une ligne conservatrice. Certaines sources parlent d’extrême droite, une qualification que l’Arcom écarte ; Prisme n’ayant pas de catégorie extrême droite, il serait de toute façon classé à droite.',
     readership: {
       evidence:
-        "22e rang des sites web ACPM, 30,2 M de visites en août 2026 (Cnews.fr) ; chaîne d'information en continu du groupe Canal+ (Vincent Bolloré).",
+        'ACPM : 22e rang des sites web, 30,2 millions de visites en août 2026 (Cnews.fr). Chaîne d’information en continu du groupe Canal+ (Vincent Bolloré).',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -1810,7 +1810,7 @@ export const outlets: OutletConfig[] = [
         date: '2021-07-28',
         url: 'https://www.lemonde.fr/actualite-medias/article/2021/07/28/europe-1-des-yeyes-a-la-droite-conservatrice_6089737_3236.html',
         takeaway:
-          "Après le rachat de Lagardère par Vincent Bolloré, Le Monde décrit le virage d'Europe 1 vers une droite conservatrice, marquée par les éditorialistes et les rendez-vous partagés avec CNews.",
+          'Après le rachat de Lagardère par Vincent Bolloré, Le Monde décrit le virage d’Europe 1 vers une droite conservatrice, porté par ses éditorialistes et par des émissions communes avec CNews.',
       },
       {
         title:
@@ -1837,14 +1837,14 @@ export const outlets: OutletConfig[] = [
         date: '2025',
         url: 'https://www.ozap.com/actu/pas-de-volonte-ideologique-arnaud-lagardere-se-defend-du-changement-de-ligne-editoriale-d-europe-1/649742',
         takeaway:
-          "La direction conteste toute « volonté idéologique » et défend la ligne par ses audiences (2,65 millions d'auditeurs par jour) : c'est le point de vue opposé à celui de la presse spécialisée.",
+          'La direction conteste toute « volonté idéologique » et défend sa ligne par les audiences (2,65 millions d’auditeurs par jour). C’est le point de vue opposé à celui de la presse spécialisée.',
       },
     ],
     leaningNote:
-      "Placé à Droite pour la station actuelle (post-2021), avec désaccord documenté : Arnaud Lagardère dément toute « volonté idéologique » et la station défend son virage par ses audiences (Puremédias, 2025) ; la presse spécialisée et Wikipédia documentent ce virage. Europe 1 n'est pas couvert par FrIdéo. Avant 2021, la station était classée au centre : le classement vaut pour la ligne actuelle.",
+      'Classé à droite, pour sa ligne actuelle. Avant 2021, la station était classée au centre ; la presse spécialisée et Wikipédia décrivent depuis un virage à droite. La direction le conteste : Arnaud Lagardère dément toute « volonté idéologique » et justifie l’évolution par les audiences (Puremédias, 2025). FrIdéo ne couvre pas Europe 1.',
     readership: {
       evidence:
-        "75e rang des sites web ACPM, 4,7 M de visites en août 2026 (Europe1.fr) ; radio généraliste écoutée par 2,65 millions d'auditeurs par jour (vague Médiamétrie citée par Puremédias).",
+        'ACPM : 75e rang des sites web, 4,7 millions de visites en août 2026 (Europe1.fr). Radio généraliste écoutée par 2,65 millions de personnes chaque jour (vague Médiamétrie citée par Puremédias).',
       url: 'https://www.acpm.fr/classements/united-web-sites-gp',
     },
     reach: {
@@ -1889,7 +1889,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/jdd',
         takeaway:
-          "Score +0,95 dans la bande « droite » (intervalle +0,31…+1,60). L'article documente le changement : −0,16 avant juin 2023, +0,30 juste après, +0,57 un an plus tard.",
+          'Score de +0,95 (marge de +0,31 à +1,60), dans la zone « droite ». FrIdéo mesure le changement de ligne : −0,16 avant juin 2023, +0,30 juste après, +0,57 un an plus tard.',
       },
       {
         title:
@@ -1907,14 +1907,14 @@ export const outlets: OutletConfig[] = [
         date: '2023-08-01',
         url: 'https://www.lemonde.fr/economie/article/2023/08/01/la-fin-de-la-greve-au-journal-du-dimanche-laisse-un-gout-amer_6184121_3234.html',
         takeaway:
-          'Le Monde confirme la fin du conflit et le contexte de reprise en main éditoriale du hebdomadaire (groupe Lagardère, Vincent Bolloré).',
+          'Le Monde confirme la fin du conflit et décrit la reprise en main éditoriale de l’hebdomadaire (groupe Lagardère, Vincent Bolloré).',
       },
     ],
     leaningNote:
-      "Placé à Droite pour la rédaction actuelle, avec désaccord documenté : avant juin 2023, le JDD se situait au centre (FrIdéo mesure −0,16 sur janvier 2022 – juin 2023). Le classement Droite reflète le journal depuis l'arrivée de Geoffroy Lejeune (2023) ; le changement est daté et mesuré, pas anachronique.",
+      'Classé à droite, pour sa rédaction actuelle. Avant juin 2023, le JDD se situait au centre (FrIdéo mesure −0,16 de janvier 2022 à juin 2023). Le classement vaut pour le journal depuis l’arrivée de Geoffroy Lejeune à sa tête, en 2023 : le changement est daté et mesuré.',
     readership: {
       evidence:
-        'ACPM presse du 7e jour 2025/2026 : 9e rang, 118 153 exemplaires France payée ; LeJDD.fr : 88e rang des sites, 3,4 M de visites (août 2026).',
+        'ACPM, presse du 7e jour 2025-2026 : 9e rang, 118 153 exemplaires payés en France ; LeJDD.fr : 88e rang des sites, 3,4 millions de visites (août 2026).',
       url: 'https://www.acpm.fr/classements/p7j',
     },
     reach: {
@@ -1967,7 +1967,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/valeurs-actuelles',
         takeaway:
-          'Score +1,87, le plus à droite des 30 médias du panel (intervalle +1,28…+2,46), sur 6 familles de preuves.',
+          'Score de +1,87 (marge de +1,28 à +2,46) : le plus à droite des 30 médias du panel, sur 6 familles d’indices.',
       },
       {
         title:
@@ -1980,10 +1980,10 @@ export const outlets: OutletConfig[] = [
       },
     ],
     leaningNote:
-      "Placé à Droite, avec désaccord documenté sur la nuance : les sources parlent d'« extrême droite » (Le Figaro, en citation) ou de « clairement à droite ». Notre échelle n'a pas de case extrême droite (hors périmètre, voir la PRD) ; la bande « far-right » de FrIdéo est donc rattachée à Droite, ce qui correspond aussi à la description « conservatrice » du Monde.",
+      'Classé à droite. FrIdéo le place à l’extrémité droite de son échelle, dans la zone « extrême droite » ; Prisme n’ayant pas de catégorie extrême droite, il est rattaché à la droite. Les sources divergent sur la nuance : une ligne « conservatrice, plus à droite que celle du Figaro » pour Le Monde ; « tantôt décrit comme classé à l’extrême droite », « réputé clairement à droite » pour Le Figaro.',
     readership: {
       evidence:
-        'ACPM presse magazine 2025/2026 : 89e rang, 61 124 exemplaires France payée ; absente du classement unifié des sites web ACPM (vérifié le 2026-10-12) — visites web estimées par Semrush (miroir Hypestat, snapshot ~janvier 2026, stale). Réserve écrite : estimation non certifiée et ancienne.',
+        'ACPM, presse magazine 2025-2026 : 89e rang, 61 124 exemplaires payés en France. Absent du classement des sites web de l’ACPM (vérifié le 12 octobre 2026) ; visites estimées par Semrush, relevé de janvier 2026 environ. Estimation non certifiée et ancienne.',
       url: 'https://hypestat.com/info/valeursactuelles.com',
     },
     reach: {
@@ -2027,7 +2027,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/atlantico',
         takeaway:
-          "Score +1,08 dans la bande « droite », rang 27 sur 30 (intervalle +0,29…+1,87) ; 4 des 9 familles de preuves le couvrent directement, ce qui est peu : une part appréciable du score provient de l'a priori de tradition fondatrice.",
+          'Score de +1,08 (marge de +0,29 à +1,87), dans la zone « droite », 27e sur 30 en partant de la gauche. Seules 4 familles d’indices sur 9 le couvrent directement : une part importante du score vient de la tradition fondatrice du média plutôt que de mesures directes.',
       },
       {
         title: 'Atlantico (article encyclopédique, section « Positionnement »)',
@@ -2044,14 +2044,14 @@ export const outlets: OutletConfig[] = [
         date: '2011-02-28',
         url: 'https://www.nouvelobs.com/rue89/rue89-medias/20110228.RUE1103/le-site-atlantico-une-sensibilite-de-droite-mais-pas-militant.html',
         takeaway:
-          "« Une sensibilité de droite, mais pas militant », là où le site se défend d'être « de droite ».",
+          '« Une sensibilité de droite, mais pas militant », alors que le site se défend d’être « de droite ».',
       },
     ],
     leaningNote:
-      "Placé à Droite d'après la bande « droite » de FrIdéo (intervalle excluant zéro), cohérente avec Wikipédia (« à droite ou droite dure »), Le Monde (« libéral et classé à droite ») et Rue89 (« sensibilité de droite, mais pas militant »). L'écart entre « droite » et « droite dure » est écrit dans le dossier plutôt que lissé.",
+      'Classé à droite. FrIdéo le place nettement dans la zone « droite », ce que confirment Wikipédia (« à droite ou droite dure »), Le Monde (« libéral et classé à droite ») et Rue89 (« une sensibilité de droite, mais pas militant »). Les sources ne divergent que sur l’intensité : droite ou droite dure.',
     readership: {
       evidence:
-        'Aucune certification ACPM « sites » ; ~360 000 visites/mois estimées par Semrush (août 2026), du même ordre que Blast. Réserve écrite : estimation non certifiée.',
+        'Pas de certification ACPM pour le site. Environ 360 000 visites par mois selon Semrush (août 2026), du même ordre que Blast. Estimation non certifiée.',
       url: 'https://fr.semrush.com/website/atlantico.fr/overview/',
     },
     reach: {
@@ -2095,7 +2095,7 @@ export const outlets: OutletConfig[] = [
         date: '2026',
         url: 'https://frenchnewslab.org/fr/medias/causeur',
         takeaway:
-          'Score +1,53 dans la bande « extrême droite », rang 28 sur 30 (intervalle +0,87…+2,19) ; 5 des 9 familles de preuves le couvrent directement ; propriétaire final « founder-controlled » (contrôle documenté par sa fondatrice).',
+          'Score de +1,53 (marge de +0,87 à +2,19), dans la zone « extrême droite », 28e sur 30 en partant de la gauche. 5 familles d’indices sur 9 le couvrent directement ; le magazine est contrôlé par sa fondatrice.',
       },
       {
         title: 'Causeur (article encyclopédique, section « Ligne éditoriale »)',
@@ -2111,14 +2111,14 @@ export const outlets: OutletConfig[] = [
         date: '',
         url: 'https://mediabiasfactcheck.com/causeur-talker-bias/',
         takeaway:
-          "Noté « Far-Right Biased and questionable » : notation tierce cohérente avec la bande FrIdéo (la fiabilité factuelle n'est pas notre objet).",
+          'Classé « Far-Right Biased » (extrême droite) et « questionable » (peu fiable) par Media Bias/Fact Check : un classement cohérent avec FrIdéo. La fiabilité des médias n’entre pas dans le classement de Prisme.',
       },
     ],
     leaningNote:
-      "Placé à Droite : la bande « extrême droite » de FrIdéo est rattachée à Droite comme pour Valeurs actuelles (notre échelle n'a pas de case extrême droite, hors périmètre de la PRD). Le glissement « droite réactionnaire » → « extrême droite » depuis 2019 est écrit dans le dossier, pas lissé.",
+      'Classé à droite. FrIdéo le place dans la zone « extrême droite », rattachée à la droite chez Prisme, comme pour Valeurs actuelles. Les sources décrivent une évolution : d’abord rangé dans la « droite réactionnaire », le magazine est le plus souvent classé à l’extrême droite depuis 2019.',
     readership: {
       evidence:
-        'Aucune certification ACPM ; ~242 000 visites/mois estimées par Semrush (février 2026) ; côté papier, chiffres déclarés (2018) : 7 800 abonnés, 6 500–9 000 exemplaires en kiosque. Réserve écrite : aucune donnée certifiée.',
+        'Pas de certification ACPM. Environ 242 000 visites par mois selon Semrush (février 2026). Pour le papier, chiffres déclarés par le magazine en 2018 : 7 800 abonnés, 6 500 à 9 000 exemplaires vendus en kiosque. Aucune donnée certifiée.',
       url: 'https://fr.semrush.com/website/causeur.fr/overview/',
     },
     reach: {
@@ -2156,7 +2156,7 @@ export const excludedOutlets: ExcludedOutlet[] = [
     reason:
       "L'arête AWS WAF de marianne.net répond 405 (captcha) aux IP des runners GitHub et 403 aux IP datacenter en général, quel que soit le User-Agent : échec dans 144/144 exécutions CI depuis la première (2026-10-06), zéro contribution (sonde du 2026-10-16, ADR-0021). Un miroir Google News a été examiné puis rejeté : ses descriptions ne répètent que le titre — classification headline-only pour un média politique, pas d'images, résumés appauvris. Réintégrer avec le flux direct https://www.marianne.net/rss.xml (200 confirmé depuis une IP résidentielle : 20 articles, ~32 h, images toutes) dès que le WAF laisse passer les IP CI, et re-sourcer le Leaning.",
     publicReason:
-      'Le site de Marianne refuse automatiquement les visites de nos programmes de collecte, malgré de nombreuses tentatives. Nous l’ajouterons dès que ce blocage sera levé.',
+      'Le site de Marianne bloque automatiquement nos programmes de collecte, malgré de nombreuses tentatives. Nous l’ajouterons dès que ce blocage sera levé.',
     checkedAt: '2026-10-16',
   },
   {
@@ -2165,7 +2165,7 @@ export const excludedOutlets: ExcludedOutlet[] = [
     reason:
       'Flux RSS bloqués : lesechos.fr/rss/* répond 403 (une, actualités, rubriques), vérifié le 2026-10-10.',
     publicReason:
-      'Les Échos refuse l’accès à la liste de ses articles à nos programmes de collecte. Nous l’ajouterons dès que ce blocage sera levé.',
+      'Les Échos bloque l’accès de nos programmes de collecte à la liste de ses articles. Nous l’ajouterons dès que ce blocage sera levé.',
     checkedAt: OUTLETS_CHECKED_AT,
   },
   {

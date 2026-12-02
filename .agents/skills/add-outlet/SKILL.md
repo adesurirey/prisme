@@ -35,9 +35,10 @@ written down, not averaged away.
 Append a section to `docs/research/outlet-leanings.md`, in the existing
 format and position (grouped by Leaning): `### <Name> — <Leaning>`, then
 **Placement / Désaccords entre sources / Sources / Audience / Flux vérifiés /
-Paywall / TDM**. Headings and section text are French and publishable as-is
-on `/pourquoi-ce-classement`; quotes stay citation-length (ADR-0003: the site
-never republishes Outlet text).
+Paywall / TDM**. The dossier is the research record and may use the
+method's technical vocabulary (bands, intervals, evidence families, placement
+rule); the reader-facing wording is written in step 3. Quotes stay
+citation-length (ADR-0003: the site never republishes Outlet text).
 
 Mandatory details per the method: cite FrIdéo with its version (v1.0,
 2026-08-10) and the panel-relativity caveat; state the confidence interval,
@@ -55,13 +56,34 @@ the heading count and the config agree.
 ## 3. Add the typed entry
 
 Add an `OutletConfig` to `packages/domain/src/outlets.ts`, in the Leaning
-group matching the dossier, carrying the same evidence: `leaningSources`
-(each takeaway = the French quote from the dossier), `leaningNote`,
-`readership`, `feedChecks`, `tdm`, `paywall` (`none` / `partial` / `full` —
+group matching the dossier, carrying the same evidence: `leaningSources`,
+`leaningNote`, `readership`, `feedChecks`, `tdm`, `paywall` (`none` / `partial` / `full` —
 keep the dossier's own wording, e.g. « en grande partie payant » maps to
 `partial` with the nuance kept in the table). Use the single `CHECKED`
 constant for every `checkedAt` — all Outlets are re-verified the same day.
 Code stays English except the publishable French values.
+
+`leaningNote`, each `takeaway` and `readership.evidence` are shown as-is on
+`/classement-politique-des-medias/`: rewrite the dossier's facts for a
+general reader, in native French, matching the neighbouring entries (see
+`docs/brand.md`, Voice and tone):
+
+- `leaningNote` opens with the verdict (« Classé au centre droit. », add
+  « sans certitude » when FrIdéo's interval contains zero), then what the
+  sources say, then the caveat. Two to four plain sentences.
+- FrIdéo takeaways follow one pattern: « Score de +0,56 (marge de −0,09 à
+  +1,22), dans la zone « centre droit ». … 5 familles d'indices sur 9. »
+  The page explains FrIdéo, the margin and the far-left/far-right rule once;
+  notes don't repeat it.
+- Never in reader copy: internal references (PRD, issue numbers, « règle de
+  placement », « notre case », « dossier »), statistician's jargon
+  (« intervalle contenant zéro », « bande », « non résolu », « a priori »),
+  English (stale, snapshot, pure player), ACPM acronyms (« France payée » →
+  « exemplaires payés en France »; DSH, LDP, ETP spelled out). English
+  labels quoted from a source get a French gloss: « Right-Center » (centre
+  droit).
+- Curly apostrophes (’); plain spaces before `: ; ? !` and inside « » —
+  the page applies no-break spaces at render time (`frenchSpacing`).
 
 **Done when**: dossier and config are strictly consistent — same names, same
 paywall wording, same TDM facts, same feed URLs.
