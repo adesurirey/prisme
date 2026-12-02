@@ -26,6 +26,11 @@
  * ship byte-identical, and the rest of data/ must never land in dist.
  * The fixture carries decoy classifications.json and topics.json in the
  * real files' shapes so a copy-everything regression fails here.
+ *
+ * The Story files ship too, one per Story page (ADR-0044, issue #208):
+ * /<storyDay>/<slug>.json out of `astro build` itself, from the page's own
+ * path set — asserted as the Story file unchanged, and as the only JSON
+ * under the day paths.
  */
 import { execSync } from 'node:child_process';
 import {
@@ -701,5 +706,69 @@ describe('the app data artifact (ADR-0043, issue #176)', () => {
       name.endsWith('.json'),
     );
     expect(rootJson.sort()).toEqual(['edition.json', 'outlets.json']);
+  });
+});
+
+describe('the per-Story artifact (ADR-0044, issue #208)', () => {
+  const storyFiles = async (): Promise<Story[]> =>
+    Promise.all(
+      (await readdir(path.join(FIXTURE_DIR, 'stories')))
+        .filter((name) => name.endsWith('.json'))
+        .map(
+          async (name) =>
+            JSON.parse(
+              await readFile(path.join(FIXTURE_DIR, 'stories', name), 'utf8'),
+            ) as Story,
+        ),
+    );
+
+  it('ships every Story file at its page path, unchanged', async () => {
+    const stories = await storyFiles();
+    expect(stories.length).toBeGreaterThan(0);
+    for (const story of stories) {
+      const shipped = JSON.parse(
+        await readDist(`${story.storyDay}/${story.slug}.json`),
+      );
+      expect(shipped).toEqual(story);
+    }
+  });
+
+  it('ships the Stories the Edition does not carry — a frozen one and the cut tail', async () => {
+    // The off-Edition case the app opens by path (issue #208): in no
+    // ranked list, still published like its page.
+    const carried = new Set(
+      [
+        ...edition.stories,
+        ...edition.feedStories,
+        ...edition.latestStories,
+      ].map((s) => s.id),
+    );
+    const offEdition = (await storyFiles()).filter((s) => !carried.has(s.id));
+    expect(offEdition.length).toBeGreaterThan(0);
+    for (const story of offEdition) {
+      expect(
+        JSON.parse(await readDist(`${story.storyDay}/${story.slug}.json`)).id,
+      ).toBe(story.id);
+    }
+  });
+
+  it('publishes a JSON exactly where it publishes a page — and nothing else under the day paths', async () => {
+    // One publication rule (issue #75's deletion, merges): the JSON and
+    // the HTML page share one path set. And ADR-0003: nothing but Story
+    // files — no classifications, topics or teaser text — ships there.
+    const stories = await storyFiles();
+    const expected = stories.map((s) => `${s.storyDay}/${s.slug}.json`).sort();
+    const shipped: string[] = [];
+    for (const dir of await readdir(fixtureDist)) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(dir)) continue;
+      for (const name of await readdir(path.join(fixtureDist, dir))) {
+        if (name.endsWith('.json')) shipped.push(`${dir}/${name}`);
+      }
+    }
+    expect(shipped.sort()).toEqual(expected);
+    for (const relative of expected) {
+      const page = relative.replace(/\.json$/, '/index.html');
+      expect((await stat(path.join(fixtureDist, page))).isFile()).toBe(true);
+    }
   });
 });

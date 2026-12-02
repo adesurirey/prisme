@@ -1,10 +1,13 @@
+import type { Edition, Story } from '@prisme/domain';
 import fixtureEdition from './__fixtures__/edition.json';
 import fixtureOutlets from './__fixtures__/outlets.json';
 import {
   type ArtifactCache,
   createEditionClient,
+  type EditionSnapshot,
   type FetchResponse,
   type FetchText,
+  type StoryCache,
 } from './edition-client';
 
 /** In-memory stand-in for the disk cache: the seam the client is tested at. */
@@ -17,6 +20,33 @@ class MemoryCache implements ArtifactCache {
 
   async write(artifact: { etag: string | null; body: string }): Promise<void> {
     this.stored = { ...artifact };
+  }
+}
+
+/** In-memory stand-in for the Story disk cache. */
+class MemoryStoryCache implements StoryCache {
+  entries = new Map<string, { etag: string | null; body: string }>();
+  order: string[] = [];
+
+  async read(key: string) {
+    const entry = this.entries.get(key);
+    return entry == null ? null : { ...entry };
+  }
+
+  async write(key: string, artifact: { etag: string | null; body: string }) {
+    this.entries.set(key, { ...artifact });
+  }
+
+  async remove(key: string) {
+    this.entries.delete(key);
+  }
+
+  async readOrder() {
+    return [...this.order];
+  }
+
+  async writeOrder(keys: string[]) {
+    this.order = [...keys];
   }
 }
 
@@ -36,15 +66,18 @@ function outletsBody(): string {
   return JSON.stringify(fixtureOutlets);
 }
 
-function setup() {
+function setup(options: { storyCacheLimit?: number } = {}) {
   const caches = { edition: new MemoryCache(), outlets: new MemoryCache() };
+  const storyCache = new MemoryStoryCache();
   const fetchText = jest.fn();
   const client = createEditionClient({
     baseUrl: 'https://example.test',
     fetchText,
     caches,
+    storyCache,
+    ...options,
   });
-  return { caches, client, fetchText };
+  return { caches, storyCache, client, fetchText };
 }
 
 describe('EditionClient.readCache', () => {
@@ -309,5 +342,260 @@ describe('EditionClient.revalidate', () => {
       etag: '"o1"',
       body: outletsBody(),
     });
+  });
+});
+
+// --- Stories by path (issue #208, ADR-0044) --------------------------------
+
+const DAY = '2026-11-09';
+const SLUG = 'vieux-sujet';
+const URL_JSON = `https://example.test/${DAY}/${SLUG}.json`;
+
+function aStory(slug = SLUG, extra: Partial<Story> = {}): Story {
+  return {
+    id: `id-${slug}`,
+    slug,
+    title: `Titre ${slug}`,
+    createdAt: '2026-11-09T05:00:00.000Z',
+    storyDay: DAY,
+    articles: [],
+    ...extra,
+  };
+}
+
+function snapshotOf(edition: Edition): EditionSnapshot {
+  return { edition, outlets: [], builtAt: edition.builtAt };
+}
+
+const editionFixture = fixtureEdition as unknown as Edition;
+
+describe('EditionClient.resolveStory', () => {
+  it('an Edition hit makes no request and touches no cache', async () => {
+    const { storyCache, client, fetchText } = setup();
+
+    const result = await client.resolveStory(
+      '2026-11-10',
+      'budget-2027-en-commission',
+      snapshotOf(editionFixture),
+    );
+
+    expect(result.kind).toBe('found');
+    if (result.kind !== 'found') return;
+    expect(result.story.id).toBe('b0a1d2e3f4a5');
+    expect(fetchText).not.toHaveBeenCalled();
+    expect(storyCache.entries.size).toBe(0);
+  });
+
+  it('an off-Edition path with no cache fetches that Story alone and caches it', async () => {
+    const { storyCache, client, fetchText } = setup();
+    fetchText.mockResolvedValue(ok(JSON.stringify(aStory()), '"s1"'));
+
+    const result = await client.resolveStory(
+      DAY,
+      SLUG,
+      snapshotOf(editionFixture),
+    );
+
+    expect(result).toEqual({ kind: 'found', story: aStory() });
+    // One request, to the page's path plus .json, unconditional.
+    expect(fetchText).toHaveBeenCalledTimes(1);
+    expect(fetchText).toHaveBeenCalledWith(URL_JSON, null);
+    expect(storyCache.entries.get(`${DAY}/${SLUG}`)).toEqual({
+      etag: '"s1"',
+      body: JSON.stringify(aStory()),
+    });
+  });
+
+  it('works with no Edition snapshot at all — the path alone addresses the Story', async () => {
+    const { client, fetchText } = setup();
+    fetchText.mockResolvedValue(ok(JSON.stringify(aStory()), '"s1"'));
+
+    expect((await client.resolveStory(DAY, SLUG, null)).kind).toBe('found');
+  });
+
+  it('a cached Story reads without the network, then a 304 keeps it', async () => {
+    const { storyCache, client, fetchText } = setup();
+    storyCache.entries.set(`${DAY}/${SLUG}`, {
+      etag: '"s1"',
+      body: JSON.stringify(aStory()),
+    });
+
+    expect(await client.readStoryCache(DAY, SLUG)).toEqual(aStory());
+    expect(fetchText).not.toHaveBeenCalled();
+
+    fetchText.mockResolvedValue(notModified());
+    const result = await client.resolveStory(DAY, SLUG, null);
+
+    expect(result).toEqual({ kind: 'found', story: aStory() });
+    // Revalidated with the cached ETag.
+    expect(fetchText).toHaveBeenCalledWith(URL_JSON, '"s1"');
+  });
+
+  it('readStoryCache is null when nothing is cached or the cached body is malformed', async () => {
+    const { storyCache, client } = setup();
+    expect(await client.readStoryCache(DAY, SLUG)).toBeNull();
+
+    storyCache.entries.set(`${DAY}/${SLUG}`, { etag: null, body: '{nope' });
+    expect(await client.readStoryCache(DAY, SLUG)).toBeNull();
+  });
+
+  it('a 200 replaces the cached Story', async () => {
+    const { storyCache, client, fetchText } = setup();
+    storyCache.entries.set(`${DAY}/${SLUG}`, {
+      etag: '"s1"',
+      body: JSON.stringify(aStory()),
+    });
+    const grown = aStory(SLUG, { title: 'Titre mis à jour' });
+    fetchText.mockResolvedValue(ok(JSON.stringify(grown), '"s2"'));
+
+    const result = await client.resolveStory(DAY, SLUG, null);
+
+    expect(result).toEqual({ kind: 'found', story: grown });
+    expect(storyCache.entries.get(`${DAY}/${SLUG}`)).toEqual({
+      etag: '"s2"',
+      body: JSON.stringify(grown),
+    });
+  });
+
+  it('a 404 is gone, and the cache entry is dropped', async () => {
+    const { storyCache, client, fetchText } = setup();
+    storyCache.entries.set(`${DAY}/${SLUG}`, {
+      etag: '"s1"',
+      body: JSON.stringify(aStory()),
+    });
+    storyCache.order = [`${DAY}/${SLUG}`];
+    fetchText.mockResolvedValue({ status: 404, etag: null, body: null });
+
+    const result = await client.resolveStory(DAY, SLUG, null);
+
+    expect(result).toEqual({ kind: 'gone' });
+    expect(storyCache.entries.size).toBe(0);
+    expect(storyCache.order).toEqual([]);
+    expect(await client.readStoryCache(DAY, SLUG)).toBeNull();
+  });
+
+  it('a network failure keeps the cached Story', async () => {
+    const { storyCache, client, fetchText } = setup();
+    storyCache.entries.set(`${DAY}/${SLUG}`, {
+      etag: '"s1"',
+      body: JSON.stringify(aStory()),
+    });
+    fetchText.mockRejectedValue(new Error('offline'));
+
+    const result = await client.resolveStory(DAY, SLUG, null);
+
+    expect(result).toEqual({ kind: 'found', story: aStory() });
+    expect(storyCache.entries.size).toBe(1);
+  });
+
+  it('a server error keeps the cached Story', async () => {
+    const { storyCache, client, fetchText } = setup();
+    storyCache.entries.set(`${DAY}/${SLUG}`, {
+      etag: '"s1"',
+      body: JSON.stringify(aStory()),
+    });
+    fetchText.mockResolvedValue({ status: 500, etag: null, body: null });
+
+    expect((await client.resolveStory(DAY, SLUG, null)).kind).toBe('found');
+  });
+
+  it('a failure with nothing cached is unavailable — not gone', async () => {
+    const { client, fetchText } = setup();
+    fetchText.mockRejectedValue(new Error('offline'));
+    expect((await client.resolveStory(DAY, SLUG, null)).kind).toBe(
+      'unavailable',
+    );
+
+    fetchText.mockResolvedValue({ status: 500, etag: null, body: null });
+    expect((await client.resolveStory(DAY, SLUG, null)).kind).toBe(
+      'unavailable',
+    );
+  });
+
+  it('a malformed body is never rendered nor cached', async () => {
+    const { storyCache, client, fetchText } = setup();
+    fetchText.mockResolvedValue(ok('{not json', '"s1"'));
+    expect((await client.resolveStory(DAY, SLUG, null)).kind).toBe(
+      'unavailable',
+    );
+
+    // Valid JSON that is not a Story, or a Story of another path.
+    fetchText.mockResolvedValue(ok('{"hello":1}', '"s1"'));
+    expect((await client.resolveStory(DAY, SLUG, null)).kind).toBe(
+      'unavailable',
+    );
+    fetchText.mockResolvedValue(ok(JSON.stringify(aStory('autre')), '"s1"'));
+    expect((await client.resolveStory(DAY, SLUG, null)).kind).toBe(
+      'unavailable',
+    );
+    expect(storyCache.entries.size).toBe(0);
+  });
+
+  it('a malformed body keeps the cached Story', async () => {
+    const { storyCache, client, fetchText } = setup();
+    storyCache.entries.set(`${DAY}/${SLUG}`, {
+      etag: '"s1"',
+      body: JSON.stringify(aStory()),
+    });
+    fetchText.mockResolvedValue(ok('{not json', '"s2"'));
+
+    expect(await client.resolveStory(DAY, SLUG, null)).toEqual({
+      kind: 'found',
+      story: aStory(),
+    });
+    expect(storyCache.entries.get(`${DAY}/${SLUG}`)?.etag).toBe('"s1"');
+  });
+
+  it('passes the activity bins through untouched — and their absence too', async () => {
+    const { client, fetchText } = setup();
+    const withBins = editionFixture.stories[0]!;
+    const withoutBins = editionFixture.stories[1]!;
+    expect(withBins.activity).toBeDefined();
+    expect(withoutBins.activity).toBeUndefined();
+
+    for (const story of [withBins, withoutBins]) {
+      fetchText.mockResolvedValue(ok(JSON.stringify(story), '"x"'));
+      const result = await client.resolveStory(
+        story.storyDay,
+        story.slug,
+        null,
+      );
+      expect(result.kind).toBe('found');
+      if (result.kind !== 'found') return;
+      expect(result.story).toEqual(story);
+      expect('activity' in result.story).toBe('activity' in story);
+    }
+  });
+
+  it('never requests a path that is not a plain day and slug', async () => {
+    const { client, fetchText } = setup();
+
+    expect((await client.resolveStory('..', 'etc/passwd', null)).kind).toBe(
+      'gone',
+    );
+    expect((await client.resolveStory(DAY, '../edition', null)).kind).toBe(
+      'gone',
+    );
+    expect(fetchText).not.toHaveBeenCalled();
+  });
+
+  it('evicts the least recently opened Story past the cap', async () => {
+    const { storyCache, client, fetchText } = setup({ storyCacheLimit: 2 });
+    const open = async (slug: string) => {
+      fetchText.mockResolvedValue(ok(JSON.stringify(aStory(slug)), '"e"'));
+      await client.resolveStory(DAY, slug, null);
+    };
+
+    await open('un');
+    await open('deux');
+    // Re-opening « un » makes « deux » the least recently opened.
+    await open('un');
+    await open('trois');
+
+    expect([...storyCache.entries.keys()].sort()).toEqual([
+      `${DAY}/trois`,
+      `${DAY}/un`,
+    ]);
+    expect(storyCache.order).toEqual([`${DAY}/un`, `${DAY}/trois`]);
   });
 });

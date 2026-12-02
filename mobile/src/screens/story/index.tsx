@@ -1,25 +1,32 @@
 /**
- * The story screen (issues #199, #204): the chrome — back, mode, share —
- * over the placeholder body (the body is #182). The Story is addressed by
- * its web path, `/<storyDay>/<slug>`, and resolves through the same
- * `useEdition` door every screen reads (issue #179).
+ * The story screen (issues #199, #204, #208): the chrome — back, mode,
+ * share — over the placeholder body (the body is #182). The Story is
+ * addressed by its web path, `/<storyDay>/<slug>`, and resolves through
+ * the same `useEdition` door every screen reads (issue #179): the Edition
+ * snapshot first, then the Story's own artifact (any Story the site
+ * publishes opens, not only the Edition's ~70).
  *
- * Pinned on open: the first Story the Edition resolves for this path is
- * kept for the screen's lifetime, so an hourly refresh that drops it from
- * the Edition never empties the page someone is reading. A path the
- * Edition does not carry (an old shared link, a Story that sank) shows
- * the « plus à la une » state once the Edition (cached or fresh) is
- * known — no flash while nothing has loaded, never an automatic jump to
- * the browser. A stale cache missing the Story shows that state until the
- * revalidation lands, then the page heals itself.
+ * Pinned on open: the first Story resolved for this path is kept for the
+ * screen's lifetime, so an hourly refresh that drops it from the Edition
+ * never empties the page someone is reading — and a Story displayed from
+ * its own artifact is never swapped for the Edition's copy when the
+ * Edition later carries it. The one quiet exception is a Story fetched
+ * from the site itself: its cached copy shows at once and the revalidated
+ * one replaces it (new Articles joining a Live Story).
+ *
+ * States: nothing is said while the Edition or the Story is still being
+ * looked up (no not-found flash); `gone` (the site answered 404 — deleted
+ * or absorbed by a merge) and `unavailable` (no network, nothing cached; a
+ * failed cold open too) both keep « Lire sur leprisme.info », never a dead
+ * end, and never an automatic jump to the browser.
  *
  * The share pill carries the public URL from the path itself, so it works
- * from the first frame and on the not-found state alike.
+ * from the first frame and on the dead-end states alike.
  */
 
 import type { Story as StoryModel } from '@prisme/domain';
 import { useRouter } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { ScreenHeader } from '@/chrome/ScreenHeader';
@@ -27,8 +34,27 @@ import { useEdition } from '@/data/edition';
 import { findStory, storyWebUrl } from '@/data/story';
 import { useTheme } from '@/theme';
 
+/** What the Story's own artifact said, for a path the Edition lacks. */
+type Remote =
+  | { kind: 'pending' }
+  | { kind: 'found'; story: StoryModel }
+  | { kind: 'gone' }
+  | { kind: 'unavailable' };
+
+const DEAD_ENDS = {
+  gone: {
+    testID: 'story-gone',
+    message: 'Ce sujet n’est plus publié sur leprisme.info.',
+  },
+  unavailable: {
+    testID: 'story-unavailable',
+    message:
+      'Impossible de charger ce sujet. Vérifiez votre connexion et réessayez.',
+  },
+} as const;
+
 export function Story({ day, slug }: { day: string; slug: string }) {
-  const { phase } = useEdition();
+  const { phase, readStoryCache, resolveStory } = useEdition();
   const router = useRouter();
   const theme = useTheme();
 
@@ -36,21 +62,61 @@ export function Story({ day, slug }: { day: string; slug: string }) {
     phase.status === 'ready'
       ? findStory(day, slug, phase.snapshot.edition)
       : null;
-  // Set once, during render: React re-renders at once, before paint.
+  const [remote, setRemote] = useState<Remote>({ kind: 'pending' });
+  // Set once, during render: React re-renders at once, before paint. Once
+  // the site's own copy is on screen the Edition never takes over.
   const [pinned, setPinned] = useState<StoryModel | null>(null);
-  if (pinned == null && live != null) setPinned(live);
+  if (pinned == null && live != null && remote.kind !== 'found') {
+    setPinned(live);
+  }
+
+  // The Edition (cached or fresh) does not carry the path: ask the site
+  // for the Story itself — cached copy first, then the revalidated one.
+  // An Edition hit never gets here: no extra request on the common path.
+  const liveRef = useRef(live);
+  liveRef.current = live;
+  const editionStatus = phase.status;
+  useEffect(() => {
+    if (editionStatus === 'loading' || liveRef.current != null) return;
+    // No Edition snapshot at all: nothing to render a Story against.
+    if (editionStatus === 'error') return;
+    let active = true;
+    (async () => {
+      const cached = await readStoryCache(day, slug);
+      if (active && cached != null) setRemote({ kind: 'found', story: cached });
+      const result = await resolveStory(day, slug);
+      if (!active) return;
+      setRemote(
+        result.kind === 'found'
+          ? { kind: 'found', story: result.story }
+          : { kind: result.kind },
+      );
+    })().catch(() => {
+      if (active) setRemote({ kind: 'unavailable' });
+    });
+    return () => {
+      active = false;
+    };
+  }, [day, slug, editionStatus, readStoryCache, resolveStory]);
+
+  const shown = pinned ?? (remote.kind === 'found' ? remote.story : null);
+  const deadEnd =
+    shown != null
+      ? null
+      : phase.status === 'error'
+        ? DEAD_ENDS.unavailable
+        : remote.kind === 'gone' || remote.kind === 'unavailable'
+          ? DEAD_ENDS[remote.kind]
+          : null;
 
   const webUrl = storyWebUrl({ storyDay: day, slug });
-  // Anything but loading with nothing to show lands here — a failed cold
-  // open too: the web button is the way out, never a dead end.
-  const notFound = pinned == null && live == null && phase.status !== 'loading';
 
   return (
     <View style={[styles.container, { backgroundColor: theme.canvas }]}>
-      {notFound ? (
-        <View style={styles.body} testID="story-not-found">
+      {deadEnd != null ? (
+        <View style={styles.body} testID={deadEnd.testID}>
           <Text style={[styles.message, { color: theme.ink }]}>
-            Ce sujet n’est plus à la une.
+            {deadEnd.message}
           </Text>
           <Pressable
             accessibilityRole="button"
@@ -69,7 +135,7 @@ export function Story({ day, slug }: { day: string; slug: string }) {
             Le récit s'écrira ici — le corps de page arrive avec #182.
           </Text>
           <Text style={[styles.caption, { color: theme.prose }]}>
-            {pinned != null ? pinned.title : `${day}/${slug}`}
+            {shown != null ? shown.title : `${day}/${slug}`}
           </Text>
         </View>
       )}

@@ -7,9 +7,10 @@
  *
  * The publish list is an allowlist on purpose. data/ also holds
  * classifications.json (internal cache), topics.json (no UI reads it,
- * ADR-0024), redirects.json (no deep links in the app's v1) and
- * stories/*.json (superseded by the lists embedded in edition.json) —
- * none of it ships. The build-output tests (build-output.test.ts) run
+ * ADR-0024), redirects.json (no deep links in the app's v1) and the raw
+ * stories/ directory — none of it ships. (The Story files themselves are
+ * published one by one by `astro build`, as /<storyDay>/<slug>.json next
+ * to each Story page — ADR-0044; not by this script.) The build-output tests (build-output.test.ts) run
  * this same script against the fixture build; web/test-data carries
  * decoy classifications.json and topics.json in the real files' shapes
  * so a copy-everything regression fails there.

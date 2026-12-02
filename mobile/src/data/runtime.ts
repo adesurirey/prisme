@@ -13,6 +13,7 @@ import {
   createEditionClient,
   type FetchResponse,
   type FetchText,
+  type StoryCache,
 } from './edition-client';
 
 /** Where the last-good artifacts live. Documents, not cache: the OS may
@@ -58,6 +59,75 @@ export function createDiskArtifactCache(
   };
 }
 
+/** Where Stories opened by path are kept (issue #208): a directory of
+ *  their own, so the bounded Story cache never touches the Edition pair. */
+export const STORY_CACHE_DIR = 'prisme-stories';
+
+/** The Story cache directory, as one `Directory`. */
+export function storyCacheDirectory(): Directory {
+  return new Directory(Paths.document, STORY_CACHE_DIR);
+}
+
+const ORDER_FILE = 'order.json';
+
+/** A `<storyDay>/<slug>` key as a flat file name (the client only ever
+ *  hands over plain days and slugs — letters, digits, dashes). */
+const storyFileName = (key: string) => `${key.replace('/', '--')}.json`;
+
+/**
+ * Stories on disk: one body file per key with an ETag sidecar, plus the
+ * recency order in `order.json`. Eviction policy lives in the client; this
+ * is storage only.
+ */
+export function createDiskStoryCache(directory: Directory): StoryCache {
+  const ensure = () =>
+    directory.create({ intermediates: true, idempotent: true });
+
+  return {
+    async read(key) {
+      const body = new File(directory, storyFileName(key));
+      if (!body.exists) return null;
+      const etag = new File(directory, `${storyFileName(key)}.etag`);
+      return {
+        body: await body.text(),
+        etag: etag.exists ? await etag.text() : null,
+      };
+    },
+
+    async write(key, artifact) {
+      ensure();
+      await new File(directory, storyFileName(key)).write(artifact.body);
+      const etag = new File(directory, `${storyFileName(key)}.etag`);
+      if (artifact.etag == null) {
+        if (etag.exists) etag.delete();
+        return;
+      }
+      await etag.write(artifact.etag);
+    },
+
+    async remove(key) {
+      for (const name of [storyFileName(key), `${storyFileName(key)}.etag`]) {
+        const file = new File(directory, name);
+        if (file.exists) file.delete();
+      }
+    },
+
+    async readOrder() {
+      const file = new File(directory, ORDER_FILE);
+      if (!file.exists) return [];
+      const order: unknown = JSON.parse(await file.text());
+      return Array.isArray(order)
+        ? order.filter((key): key is string => typeof key === 'string')
+        : [];
+    },
+
+    async writeOrder(keys) {
+      ensure();
+      await new File(directory, ORDER_FILE).write(JSON.stringify(keys));
+    },
+  };
+}
+
 /** The conditional-GET port over React Native's `fetch`. */
 export const rnFetchText: FetchText = async (url, etag) => {
   const response = await fetch(url, {
@@ -79,4 +149,5 @@ export const editionClient = createEditionClient({
     edition: createDiskArtifactCache(editionCacheDirectory(), 'edition'),
     outlets: createDiskArtifactCache(editionCacheDirectory(), 'outlets'),
   },
+  storyCache: createDiskStoryCache(storyCacheDirectory()),
 });
