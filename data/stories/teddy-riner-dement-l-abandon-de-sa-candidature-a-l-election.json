@@ -17,13 +17,24 @@
       "section": "politics"
     },
     {
+      "id": "cac212e3ba30",
+      "outletId": "cnews",
+      "headline": "«J’irai jusqu’au bout» : Teddy Riner met fin aux rumeurs sur un retrait de sa candidature",
+      "url": "https://www.cnews.fr/france/2026-12-02/jirai-jusquau-bout-teddy-riner-met-fin-aux-rumeurs-sur-un-retrait-de-sa",
+      "publishedAt": "2026-12-02T21:52:34.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261117_hl_bvodant_3389529_v1_highres_france2027politicselectionsparismade-taille1200_6b108e6117db2.jpg?h=f692311e&itok=Yy7Ajg5O",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "91d8ff9a02a2",
       "outletId": "le-figaro",
       "headline": "«Je n’ai jamais renoncé à un combat» : Teddy Riner balaie les rumeurs de retrait de sa candidature à la présidentielle",
       "url": "https://www.lefigaro.fr/elections/presidentielles/je-n-ai-jamais-renonce-a-un-combat-teddy-riner-balaie-les-rumeurs-de-retrait-de-sa-candidature-a-la-presidentielle-20261202",
       "publishedAt": "2026-12-02T21:29:24.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/02/905526ef3594b53b1eace5fb2cc86b03c9df5be4a05ebd17688a6a04f3ec68e9.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -50,7 +61,7 @@
     }
   ],
   "topicId": "a7c1f976d6d1",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -280,9 +291,9 @@
       "counts": {
         "gauche": 1,
         "centre": 0,
-        "droite": 1
+        "droite": 2
       },
-      "total": 2
+      "total": 3
     },
     {
       "start": 1796248800000,
@@ -294,5 +305,29 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Teddy Riner a réaffirmé ce mercredi 2 décembre qu'il poursuivait sa campagne présidentielle pour l'élection de 2027.",
+      "Le judoka a officialisé la nomination d'un nouveau directeur de campagne pour structurer son équipe.",
+      "Cette annonce intervient sur fond de difficultés internes, marquées par des polémiques et des départs en série."
+    ],
+    "centre": [
+      "Teddy Riner a balayé les rumeurs annonçant un éventuel abandon de sa course à la présidence pour 2027.",
+      "Le candidat a affirmé qu'il irait « jusqu'au bout » de son engagement politique malgré les spéculations."
+    ],
+    "droite": [
+      "Teddy Riner a démenti sur ses réseaux sociaux toute intention de retirer sa candidature à l'élection présidentielle de 2027.",
+      "Le candidat, qui se positionne « ni de gauche, ni de droite », fait face à une baisse dans les sondages.",
+      "La campagne du quintuple champion olympique traverse des turbulences caractérisées par des départs, des polémiques et des difficultés internes."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur les difficultés internes de l'équipe et la nomination d'un directeur de campagne pour tenter de stabiliser la situation.",
+    "Le centre se focalise strictement sur le démenti factuel du candidat et sa volonté affichée d'aller au terme de sa démarche.",
+    "La droite dramatise les difficultés de la campagne en évoquant une dynamique qui « prend l'eau » et des sondages qualifiés de « au ras des pâquerettes »."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-02T23:01:31.079Z"
 }
