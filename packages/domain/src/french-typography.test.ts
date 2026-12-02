@@ -21,6 +21,15 @@ describe('frenchTypography', () => {
     );
   });
 
+  it('binds a whole sentence of high punctuation and guillemets', () => {
+    expect(frenchTypography('Classé à gauche : net ; sûr ? oui !')).toBe(
+      'Classé à gauche\u00A0: net\u202F; sûr\u202F? oui\u202F!',
+    );
+    expect(frenchTypography('la zone « gauche »')).toBe(
+      'la zone «\u00A0gauche\u00A0»',
+    );
+  });
+
   it('spaces only the first mark of a cluster', () => {
     expect(frenchTypography('Quoi?!')).toBe('Quoi\u202F?!');
   });

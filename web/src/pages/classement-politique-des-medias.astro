@@ -2,6 +2,7 @@
 import {
   coverageGroup,
   excludedOutlets,
+  frenchTypography,
   LEANING_LABELS,
   type Leaning,
   leaningOrder,
@@ -16,7 +17,6 @@ import PageToc from '../components/PageToc.astro';
 import PaywallBadge from '../components/PaywallBadge';
 import SiteBadge from '../components/SiteBadge.astro';
 import { withBase } from '../data';
-import { frenchSpacing } from '../french-spacing';
 import Base from '../layouts/Base.astro';
 import { formatParisDate } from '../paris-date';
 
@@ -197,7 +197,7 @@ const jsonLd = {
           excludedOutlets.map((excluded) => (
             <li>
               <p class="text-[16px] font-medium text-ink">{excluded.name}</p>
-              <p class="mt-1 text-[16px] leading-relaxed text-prose">{frenchSpacing(excluded.publicReason)}</p>
+              <p class="mt-1 text-[16px] leading-relaxed text-prose">{frenchTypography(excluded.publicReason)}</p>
             </li>
           ))
         }
@@ -235,7 +235,7 @@ const jsonLd = {
                     <PaywallBadge paywall={outlet.paywall} />
                   </h4>
                   <p class="mt-1 text-[16px] leading-relaxed text-prose">
-                    {frenchSpacing(outlet.leaningNote)}
+                    {frenchTypography(outlet.leaningNote)}
                   </p>
                   <details class="group mt-2">
                     <summary class="inline-flex cursor-pointer list-none items-center gap-1.5 text-[13px] text-muted transition-colors hover:text-muted [&::-webkit-details-marker]:hidden">
@@ -254,7 +254,7 @@ const jsonLd = {
                           <li>
                             <p class="text-[16px] leading-relaxed text-prose">
                               <InlineLink href={source.url}>
-                                {frenchSpacing(source.title)}
+                                {frenchTypography(source.title)}
                               </InlineLink>
                               <span class="text-muted">
                                 {' '}— {source.author}
@@ -262,7 +262,7 @@ const jsonLd = {
                               </span>
                             </p>
                             <p class="mt-0.5 text-[16px] leading-relaxed text-prose">
-                              {frenchSpacing(source.takeaway)}
+                              {frenchTypography(source.takeaway)}
                             </p>
                           </li>
                         ))}
@@ -271,10 +271,10 @@ const jsonLd = {
                         Audience&nbsp;:{' '}
                         {outlet.readership.url ? (
                           <InlineLink href={outlet.readership.url}>
-                            {frenchSpacing(outlet.readership.evidence)}
+                            {frenchTypography(outlet.readership.evidence)}
                           </InlineLink>
                         ) : (
-                          frenchSpacing(outlet.readership.evidence)
+                          frenchTypography(outlet.readership.evidence)
                         )}
                       </p>
                       <p class="text-[16px] leading-relaxed text-prose">
