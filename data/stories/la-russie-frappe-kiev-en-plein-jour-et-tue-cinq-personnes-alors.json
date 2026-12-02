@@ -51,6 +51,18 @@
       "section": "world"
     },
     {
+      "id": "63aaffee046a",
+      "outletId": "20-minutes",
+      "headline": "EN DIRECT Guerre en Ukraine : Six morts dans une frappe russe sur une gare routière, les Américains redoutent que le conflit se « métastase »…",
+      "url": "https://www.20minutes.fr/monde/russie/4267221-20261202-direct-guerre-ukraine-etats-unis-inquietent-propagation-conflit-otan-reunit?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-02T05:08:05.000Z",
+      "imageUrl": "https://img.20mn.fr/z4624hBXSquCaygOOS7PJCk/1200x768_le-secretaire-d-etat-americain-marco-rubio-fait-un-geste-lors-d-une-conference-de-presse-conjointe-avec-le-ministre-grec-des-affaires-etrangeres-a-la-suite-de-leur-rencontre-au-ministere-des-affaires-etrangeres-a-athenes-le-7-octobre-2026-photo-d-angelos-tzortzinis-afp",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "1321d341529c",
       "outletId": "ouest-france",
       "headline": "Guerre en Ukraine : avion russe intercepté par la Pologne au-dessus de la mer Baltique, au moins cinq morts à Kiev... Le point sur la nuit",
@@ -99,7 +111,7 @@
     }
   ],
   "topicId": "e2d3468bc0ed",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "world",
   "activity": [
     {
@@ -276,11 +288,11 @@
       "start": 1796187600000,
       "end": 1796191200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     },
     {
       "start": 1796191200000,
@@ -346,25 +358,27 @@
   "everInEdition": true,
   "summaries": {
     "gauche": [
-      "Le chef de l'Otan Mark Rutte a déclaré à Bruxelles que l'Alliance atlantique est plus puissante que la Russie et que le Kremlin ne peut pas vaincre ses forces armées.",
-      "La capitale ukrainienne Kiev a subi des frappes d'une rare intensité en plein jour ce mardi, combinant dizaines de missiles et drones."
+      "Une frappe russe a tué six personnes sur une gare routière en Ukraine, selon un bilan relayé par 20 Minutes.",
+      "Le secrétaire général de l'OTAN Mark Rutte a déclaré à Bruxelles que l'Alliance atlantique est plus puissante que la Russie.",
+      "Les autorités américaines ont exprimé leur crainte de voir le conflit russo-ukrainien se métastaser."
     ],
     "centre": [
-      "La Russie a tiré une quarantaine de missiles et une centaine de drones lors d'une attaque en plein jour sur l'Ukraine ce mardi.",
-      "Les bilans communiqués par le président Volodymyr Zelensky et le maire Vitali Klitschko font état d'au moins cinq morts civils et près de soixante blessés à Kiev.",
-      "Deux avions de chasse polonais ont intercepté un appareil russe au-dessus de la mer Baltique selon le point sur la nuit de Ouest-France."
+      "La Russie a mené une rare attaque en plein jour en tirant une quarantaine de missiles et une centaine de drones sur l'Ukraine.",
+      "Les frappes sur Kiev ont fait au moins cinq morts et près de soixantaine de blessés, d'après les bilans de Volodymyr Zelensky et Vitali Klitschko.",
+      "Deux avions de chasse polonais ont intercepté un appareil russe au-dessus de la mer Baltique."
     ],
     "droite": [
-      "Moscou a affirmé avoir abattu 852 drones ukrainiens au cours de la nuit.",
-      "Une frappe de drone explosif et une attaque combinée de 40 missiles et d'une centaine de drones ont touché Kiev en plein jour, faisant au moins cinq morts."
+      "Moscou a affirmé avoir abattu 852 drones ukrainiens au cours d'une nuit marquée par des ripostes aériennes.",
+      "Une frappe de drone explosif a causé la mort de trois personnes en Russie.",
+      "TF1 Info fait état de son côté d'au moins six morts dans une frappe russe distincte visant une gare routière ukrainienne."
     ]
   },
   "differences": [
-    "La gauche met en avant la posture de fermeté de l'Otan face à Moscou en ouvrant sur les déclarations de Mark Rutte depuis Bruxelles.",
-    "Le centre livre un compte rendu factuel et chiffré des frappes massives sur Kiev en s'appuyant sur les bilans des autorités ukrainiennes.",
-    "La droite introduit son traitement en relayant les données officielles russes sur les drones ukrainiens abattus avant de détailler le bilan des frappes sur Kiev."
+    "Le camp gauche met en avant les déclarations de l'OTAN sur sa puissance et les craintes américaines d'une extension du conflit, tout en signalant le lourd bilan de six morts à la gare routière rapporté par 20 Minutes.",
+    "Le camp centre se focalise sur le bilan humain immédiat à Kiev et le détail technique des armements utilisés lors de l'attaque diurne russe, en intégrant des faits collatéraux comme l'interception en mer Baltique.",
+    "Le camp droite adopte une perspective centrée sur les opérations et les pertes du côté russe, en mentionnant le grand nombre de drones ukrainiens abattus et les trois morts causés par un drone explosif, tout en incluant la nuance du bilan de la gare routière sur TF1 Info."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-02T09:01:47.526Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-02T13:01:36.569Z"
 }
