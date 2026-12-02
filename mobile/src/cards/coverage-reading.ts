@@ -33,10 +33,12 @@ export function coverageReading(
   shares: Record<CoverageGroup, number>,
   mode: ReadingMode,
 ): CoverageReading {
+  // Covered is the counts' call in both modes, as on the web.
+  const covered = coverageOrder.some((group) => counts[group] > 0);
   const scale = mode === 'coverage' ? counts : shares;
   const total = coverageOrder.reduce((sum, group) => sum + scale[group], 0);
-  const covered = total > 0 && coverageOrder.some((group) => counts[group] > 0);
-  const weight = (group: CoverageGroup) => (covered ? scale[group] / total : 0);
+  const weight = (group: CoverageGroup) =>
+    total > 0 ? scale[group] / total : 0;
   const dominant = coverageOrder.reduce((best, group) =>
     scale[group] > scale[best] ? group : best,
   );

@@ -51,6 +51,18 @@ describe('coverageReading', () => {
     expect(reading([0, 2, 2])).toMatchObject({ dominant: 'centre', rate: 50 });
   });
 
+  it('keeps a counted Story covered when its Exposition shares are all zero', () => {
+    // The web decides « covered » off the counts alone: the media
+    // count never reads « 0 média » for a reported Story.
+    expect(
+      coverageReading(
+        { gauche: 1, centre: 0, droite: 0 },
+        { gauche: 0, centre: 0, droite: 0 },
+        'exposure',
+      ),
+    ).toMatchObject({ covered: true, rate: 0 });
+  });
+
   it('reads an uncovered Story as no bar and a zero rate, in both modes', () => {
     const none = { gauche: 0, centre: 0, droite: 0 };
     for (const mode of ['coverage', 'exposure'] as const) {

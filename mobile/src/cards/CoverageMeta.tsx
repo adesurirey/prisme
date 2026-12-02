@@ -22,7 +22,10 @@ import { CoverageBar } from './CoverageBar';
 import { coverageReading } from './coverage-reading';
 import { META_MAX_FONT_SCALE } from './metrics';
 
-/** « 1 média », « 7 médias ». */
+/** The card's micro-bar, as on the web. */
+const BAR_WIDTH = 48;
+
+/** « 0 média », « 1 média », « 7 médias ». */
 export function mediaCount(count: number): string {
   return `${count} média${count > 1 ? 's' : ''}`;
 }
@@ -31,13 +34,11 @@ export function CoverageMeta({
   counts,
   shares,
   reporting,
-  barWidth = 48,
 }: {
   counts: Record<CoverageGroup, number>;
   shares: Record<CoverageGroup, number>;
   /** Distinct Outlets on the Story, editorials included. */
   reporting: number;
-  barWidth?: number;
 }) {
   const theme = useTheme();
   const { mode } = useMode();
@@ -46,7 +47,7 @@ export function CoverageMeta({
     <View style={styles.line}>
       {reading.covered ? (
         <>
-          <CoverageBar segments={reading.segments} width={barWidth} />
+          <CoverageBar segments={reading.segments} width={BAR_WIDTH} />
           <Text
             maxFontSizeMultiplier={META_MAX_FONT_SCALE}
             style={[styles.text, { color: theme.ink }]}
@@ -65,7 +66,7 @@ export function CoverageMeta({
           maxFontSizeMultiplier={META_MAX_FONT_SCALE}
           style={[styles.text, { color: theme.muted }]}
         >
-          0 média
+          {mediaCount(0)}
         </Text>
       )}
     </View>
