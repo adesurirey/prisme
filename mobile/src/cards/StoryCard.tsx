@@ -5,13 +5,13 @@
  * web-mobile parity (the web hides the time on small screens). No
  * separators: the cards' padding spaces the list.
  *
- * The native fixes over the web card: the whole card is one button
- * with a surface press highlight (CardPressable); the photo credit is
- * a tap-to-unfold ⓘ that never opens the Story (ImageCredit); the
- * Blindspot sentence — a hover tooltip on the web — is spoken in the
- * card's accessibility label. Titles scale with Dynamic Type uncapped,
- * the meta line and pills stop at 1.3×; everything wraps, nothing
- * truncates.
+ * The native fixes over the web card: the whole card is one button,
+ * pushing at once on iOS and rippling on Android (CardPressable); the
+ * photo credit is a tap-to-unfold ⓘ that never opens the Story
+ * (ImageCredit); the Blindspot sentence — a hover tooltip on the web —
+ * is spoken in the card's accessibility label. Titles scale with
+ * Dynamic Type uncapped, the meta line and pills stop at 1.3×;
+ * everything wraps, nothing truncates.
  *
  * `badge` is the « Faits nouveaux » slot above the title, filled by
  * #210 — empty, it takes no room.

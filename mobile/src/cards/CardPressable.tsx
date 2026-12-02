@@ -1,8 +1,15 @@
 /**
- * The cards' press (issue #211): the whole card is one button, its
- * pressed state the `surface` token washing in behind it — no scale, no
- * haptics, the web card's hover surface turned into a touch highlight.
- * Shared by the list card and the hero (#212).
+ * The cards' press (issue #211, amended on the simulator): the whole
+ * card is one button. iOS draws nothing: a tap pushes the Story at
+ * once, and the push is the feedback, as on the App Store's list items.
+ * A highlight would only flash for a frame before the push covers it.
+ * Android draws the Material ripple in the `lineStrong` token, in the
+ * foreground so it washes over the thumbnail too. No scale, no haptics.
+ *
+ * This deviates from #211's « surface-token highlight »: `surface` is
+ * one step off `canvas` (`#ffffff` on `#fcfcfc` in light), invisible
+ * under a finger. Used by the list card. The hero (#212) uses a
+ * different press: a quick App Store-style scale.
  */
 
 import type { ReactNode } from 'react';
@@ -27,10 +34,9 @@ export function CardPressable({
       accessibilityRole="button"
       accessibilityLabel={accessibilityLabel}
       onPress={onPress}
-      style={({ pressed }) => [
-        style,
-        pressed && { backgroundColor: theme.surface },
-      ]}
+      // Ignored on iOS: no press effect there.
+      android_ripple={{ color: theme.lineStrong, foreground: true }}
+      style={style}
     >
       {children}
     </Pressable>
