@@ -1,4 +1,4 @@
-import type { Edition, Outlet } from '@prisme/domain';
+import type { Edition, Outlet, Story as StoryModel } from '@prisme/domain';
 import {
   act,
   fireEvent,
@@ -12,7 +12,11 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
 import { EditionProvider } from '@/data/edition';
-import type { EditionClient, EditionSnapshot } from '@/data/edition-client';
+import type {
+  EditionClient,
+  EditionSnapshot,
+  StoryResolution,
+} from '@/data/edition-client';
 import { editionCacheDirectory } from '@/data/runtime';
 import { ModeProvider } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
@@ -132,13 +136,18 @@ describe('the story screen (issues #199, #204)', () => {
     }
   });
 
-  test('a path the Edition does not carry shows the no-longer-à-la-une state', async () => {
+  test('a path the Edition does not carry, offline with nothing cached, shows the offline state', async () => {
+    // The default fetch is down: the Story is looked up and unreachable.
     await render(storyTree(DAY, 'sujet-disparu'));
 
     await waitFor(() =>
-      expect(screen.getByTestId('story-not-found')).toBeTruthy(),
+      expect(screen.getByTestId('story-unavailable')).toBeTruthy(),
     );
-    expect(screen.getByText('Ce sujet n’est plus à la une.')).toBeTruthy();
+    expect(
+      screen.getByText(
+        'Impossible de charger ce sujet. Vérifiez votre connexion et réessayez.',
+      ),
+    ).toBeTruthy();
     expect(screen.queryByTestId('story-body')).toBeNull();
   });
 
@@ -149,7 +158,7 @@ describe('the story screen (issues #199, #204)', () => {
       .mockResolvedValue({ action: 'sharedAction', activityType: undefined });
     try {
       await render(storyTree(DAY, 'sujet-disparu'));
-      await waitFor(() => screen.getByTestId('story-not-found'));
+      await waitFor(() => screen.getByTestId('story-unavailable'));
 
       await fireEvent.press(
         screen.getByRole('button', { name: 'Lire sur leprisme.info' }),
@@ -174,11 +183,15 @@ describe('the story screen (issues #199, #204)', () => {
       revalidate: jest
         .fn()
         .mockResolvedValue({ kind: 'unavailable', error: new Error('off') }),
+      readStoryCache: jest.fn(),
+      resolveStory: jest.fn(),
     } as unknown as EditionClient;
 
     await render(storyTree(DAY, SLUG, client));
 
-    await waitFor(() => screen.getByTestId('story-not-found'));
+    // No Edition at all: nothing to resolve against, nothing requested.
+    await waitFor(() => screen.getByTestId('story-unavailable'));
+    expect(client.resolveStory).not.toHaveBeenCalled();
   });
 
   test('no not-found flash while the Edition is still loading', async () => {
@@ -189,7 +202,8 @@ describe('the story screen (issues #199, #204)', () => {
 
     await render(storyTree(DAY, SLUG, client));
 
-    expect(screen.queryByTestId('story-not-found')).toBeNull();
+    expect(screen.queryByTestId('story-gone')).toBeNull();
+    expect(screen.queryByTestId('story-unavailable')).toBeNull();
   });
 
   test('the story stays pinned when a refresh drops it from the Edition', async () => {
@@ -234,7 +248,7 @@ describe('the story screen (issues #199, #204)', () => {
       // The Edition no longer carries the Story; the page is unchanged.
       expect(screen.getByTestId('story-body')).toBeTruthy();
       expect(screen.getByText(/budget 2027/i)).toBeTruthy();
-      expect(screen.queryByTestId('story-not-found')).toBeNull();
+      expect(screen.queryByTestId('story-gone')).toBeNull();
     } finally {
       AppState.addEventListener = original;
     }
@@ -250,5 +264,220 @@ describe('the story screen (issues #199, #204)', () => {
     expect(markers.indexOf('back-button')).toBeGreaterThan(
       markers.indexOf('story-body'),
     );
+  });
+});
+
+// --- Any published Story, not only the Edition's (issue #208) -----------
+
+const OFF_DAY = '2026-11-09';
+const OFF_SLUG = 'vieux-sujet';
+
+function offStory(title: string): StoryModel {
+  return {
+    id: 'vieux',
+    slug: OFF_SLUG,
+    title,
+    createdAt: '2026-11-09T05:00:00.000Z',
+    storyDay: OFF_DAY,
+    articles: [],
+  };
+}
+
+const cachedSnapshot: EditionSnapshot = {
+  edition: fixtureEdition as unknown as Edition,
+  outlets: fixtureOutlets as unknown as Outlet[],
+  builtAt: fixtureEdition.builtAt,
+};
+
+/** A client over the fixture Edition with the per-Story door injected. */
+function storyClient(story: {
+  cached?: StoryModel | null;
+  resolve: () => Promise<StoryResolution>;
+}) {
+  return {
+    readCache: jest.fn().mockResolvedValue(cachedSnapshot),
+    revalidate: jest
+      .fn()
+      .mockResolvedValue({ kind: 'unchanged', snapshot: cachedSnapshot }),
+    readStoryCache: jest.fn().mockResolvedValue(story.cached ?? null),
+    resolveStory: jest.fn(story.resolve),
+  } as unknown as EditionClient & {
+    revalidate: jest.Mock;
+    readStoryCache: jest.Mock;
+    resolveStory: jest.Mock;
+  };
+}
+
+describe('opening a Story the Edition does not carry (issue #208)', () => {
+  test('renders the Story fetched by its path', async () => {
+    const client = storyClient({
+      resolve: async () => ({
+        kind: 'found',
+        story: offStory('Le vieux sujet'),
+      }),
+    });
+
+    await render(storyTree(OFF_DAY, OFF_SLUG, client));
+
+    await waitFor(() => screen.getByText('Le vieux sujet'));
+    expect(screen.getByTestId('story-body')).toBeTruthy();
+    expect(client.resolveStory).toHaveBeenCalledWith(
+      OFF_DAY,
+      OFF_SLUG,
+      expect.objectContaining({ builtAt: fixtureEdition.builtAt }),
+    );
+  });
+
+  test('shows the cached copy at once, then the refreshed one quietly', async () => {
+    let land: (r: StoryResolution) => void = () => undefined;
+    const client = storyClient({
+      cached: offStory('Titre en cache'),
+      resolve: () =>
+        new Promise<StoryResolution>((resolve) => {
+          land = resolve;
+        }),
+    });
+
+    await render(storyTree(OFF_DAY, OFF_SLUG, client));
+
+    await waitFor(() => screen.getByText('Titre en cache'));
+    await act(async () => {
+      land({ kind: 'found', story: offStory('Titre rafraîchi') });
+    });
+    await waitFor(() => screen.getByText('Titre rafraîchi'));
+    expect(screen.queryByText('Titre en cache')).toBeNull();
+  });
+
+  test('says nothing of not-found while the Story is still being fetched', async () => {
+    const client = storyClient({ resolve: () => new Promise(() => undefined) });
+
+    await render(storyTree(OFF_DAY, OFF_SLUG, client));
+    await waitFor(() => expect(client.resolveStory).toHaveBeenCalled());
+
+    expect(screen.queryByTestId('story-gone')).toBeNull();
+    expect(screen.queryByTestId('story-unavailable')).toBeNull();
+  });
+
+  test('a Story the site no longer publishes says so — with the web way out and the share pill', async () => {
+    const open = jest.spyOn(Linking, 'openURL').mockResolvedValue();
+    const share = jest
+      .spyOn(Share, 'share')
+      .mockResolvedValue({ action: 'sharedAction', activityType: undefined });
+    try {
+      const client = storyClient({ resolve: async () => ({ kind: 'gone' }) });
+
+      await render(storyTree(OFF_DAY, OFF_SLUG, client));
+
+      await waitFor(() => screen.getByTestId('story-gone'));
+      expect(
+        screen.getByText('Ce sujet n’est plus publié sur leprisme.info.'),
+      ).toBeTruthy();
+      expect(screen.queryByTestId('story-body')).toBeNull();
+
+      await fireEvent.press(
+        screen.getByRole('button', { name: 'Lire sur leprisme.info' }),
+      );
+      expect(open).toHaveBeenCalledWith(
+        'https://leprisme.info/2026-11-09/vieux-sujet/',
+      );
+      await fireEvent.press(screen.getByTestId('share-button'));
+      expect(share).toHaveBeenCalledWith({
+        url: 'https://leprisme.info/2026-11-09/vieux-sujet/',
+      });
+    } finally {
+      open.mockRestore();
+      share.mockRestore();
+    }
+  });
+
+  test('a cached Story the site then 404s gives way to the gone state', async () => {
+    const client = storyClient({
+      cached: offStory('Titre en cache'),
+      resolve: async () => ({ kind: 'gone' }),
+    });
+
+    await render(storyTree(OFF_DAY, OFF_SLUG, client));
+
+    await waitFor(() => screen.getByTestId('story-gone'));
+    expect(screen.queryByText('Titre en cache')).toBeNull();
+  });
+
+  test('an unreachable site with nothing cached shows the offline state, with the web way out and the share pill', async () => {
+    const open = jest.spyOn(Linking, 'openURL').mockResolvedValue();
+    const share = jest
+      .spyOn(Share, 'share')
+      .mockResolvedValue({ action: 'sharedAction', activityType: undefined });
+    try {
+      const client = storyClient({
+        resolve: async () => ({ kind: 'unavailable', error: new Error('off') }),
+      });
+
+      await render(storyTree(OFF_DAY, OFF_SLUG, client));
+
+      await waitFor(() => screen.getByTestId('story-unavailable'));
+      expect(screen.queryByTestId('story-gone')).toBeNull();
+
+      await fireEvent.press(
+        screen.getByRole('button', { name: 'Lire sur leprisme.info' }),
+      );
+      expect(open).toHaveBeenCalledWith(
+        'https://leprisme.info/2026-11-09/vieux-sujet/',
+      );
+      await fireEvent.press(screen.getByTestId('share-button'));
+      expect(share).toHaveBeenCalledTimes(1);
+    } finally {
+      open.mockRestore();
+      share.mockRestore();
+    }
+  });
+
+  test('stays pinned to the fetched Story when the Edition later carries the path', async () => {
+    const client = storyClient({
+      resolve: async () => ({
+        kind: 'found',
+        story: offStory('Copie du site'),
+      }),
+    });
+    const carrying: EditionSnapshot = {
+      ...cachedSnapshot,
+      edition: {
+        ...cachedSnapshot.edition,
+        stories: [offStory('Copie de la une')],
+      },
+    };
+    client.revalidate
+      .mockResolvedValueOnce({ kind: 'unchanged', snapshot: cachedSnapshot })
+      .mockResolvedValue({ kind: 'fresh', snapshot: carrying });
+
+    let wake: ((state: AppStateStatus) => void) | undefined;
+    const original = AppState.addEventListener;
+    AppState.addEventListener = ((_type: string, listener: typeof wake) => {
+      wake = listener;
+      return { remove: jest.fn() };
+    }) as typeof AppState.addEventListener;
+    try {
+      await render(storyTree(OFF_DAY, OFF_SLUG, client));
+      await waitFor(() => screen.getByText('Copie du site'));
+
+      await act(async () => {
+        wake?.('active');
+      });
+      await waitFor(() => expect(client.revalidate).toHaveBeenCalledTimes(2));
+
+      expect(screen.getByText('Copie du site')).toBeTruthy();
+      expect(screen.queryByText('Copie de la une')).toBeNull();
+    } finally {
+      AppState.addEventListener = original;
+    }
+  });
+
+  test('an Edition hit opens with no per-Story lookup at all', async () => {
+    const client = storyClient({ resolve: async () => ({ kind: 'gone' }) });
+
+    await render(storyTree(DAY, SLUG, client));
+
+    await waitFor(() => screen.getByText(/budget 2027/i));
+    expect(client.readStoryCache).not.toHaveBeenCalled();
+    expect(client.resolveStory).not.toHaveBeenCalled();
   });
 });

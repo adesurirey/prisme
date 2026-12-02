@@ -7,6 +7,7 @@
  * the honesty stamp.
  */
 
+import type { Story } from '@prisme/domain';
 import {
   createContext,
   type ReactNode,
@@ -23,6 +24,7 @@ import type {
   EditionClient,
   EditionSnapshot,
   Revalidation,
+  StoryResolution,
 } from './edition-client';
 import { editionClient } from './runtime';
 
@@ -43,6 +45,12 @@ export interface EditionStore {
   refreshing: boolean;
   /** Pull-to-refresh: force a revalidation round now. */
   refresh: () => Promise<void>;
+  /** A Story's disk copy, instantly (issue #208) — null when none. */
+  readStoryCache: (storyDay: string, slug: string) => Promise<Story | null>;
+  /** Open any published Story by its web path (issue #208): the Edition's
+   *  copy when the current snapshot carries it, else the Story's own
+   *  artifact. Screens reach Story data through this one door. */
+  resolveStory: (storyDay: string, slug: string) => Promise<StoryResolution>;
 }
 
 const EditionContext = createContext<EditionStore | null>(null);
@@ -130,9 +138,32 @@ export function EditionProvider({
     }
   }, [client, apply]);
 
+  // The Story door resolves against the snapshot current at call time,
+  // through a ref: its identity never changes, so a screen's effect is
+  // not re-run by every Edition refresh.
+  const snapshotRef = useRef<EditionSnapshot | null>(null);
+  snapshotRef.current = phase.status === 'ready' ? phase.snapshot : null;
+
+  const readStoryCache = useCallback(
+    (storyDay: string, slug: string) => client.readStoryCache(storyDay, slug),
+    [client],
+  );
+  const resolveStory = useCallback(
+    (storyDay: string, slug: string) =>
+      client.resolveStory(storyDay, slug, snapshotRef.current),
+    [client],
+  );
+
   const value = useMemo<EditionStore>(
-    () => ({ phase, cacheReady, refreshing, refresh }),
-    [phase, cacheReady, refreshing, refresh],
+    () => ({
+      phase,
+      cacheReady,
+      refreshing,
+      refresh,
+      readStoryCache,
+      resolveStory,
+    }),
+    [phase, cacheReady, refreshing, refresh, readStoryCache, resolveStory],
   );
 
   return (

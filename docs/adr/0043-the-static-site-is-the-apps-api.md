@@ -1,6 +1,7 @@
 # The static site is the app's API
 
-Decided 2026-11-09 (issue #171).
+Decided 2026-11-09 (issue #171). Amended by ADR-0044: Story files are
+now published, one per Story page.
 
 ## Context
 
@@ -32,7 +33,8 @@ committed JSON never disagree.
 - **Never published**: `classifications.json` (internal cache),
   `topics.json` (no UI reads it, ADR-0024), `redirects.json` (no deep
   links in the app's v1), `data/stories/*.json` (superseded by the
-  embedded lists).
+  embedded lists — amended by ADR-0044: Story files now ship, one per
+  Story page).
 - **The app fetches with `If-None-Match` and disk-caches the last
   good artifact** — render instantly, revalidate in the background,
   keep the old artifact on failure; `builtAt` is the honesty stamp.

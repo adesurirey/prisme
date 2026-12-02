@@ -3,7 +3,9 @@ import { Directory, File, Paths } from 'expo-file-system';
 import {
   ARTIFACT_CACHE_DIR,
   createDiskArtifactCache,
+  createDiskStoryCache,
   rnFetchText,
+  STORY_CACHE_DIR,
 } from './runtime';
 
 function cacheDir(name: string): Directory {
@@ -45,6 +47,55 @@ describe('createDiskArtifactCache', () => {
     await cache.write({ etag: '"v2"', body: 'new' });
 
     expect(await cache.read()).toEqual({ etag: '"v2"', body: 'new' });
+  });
+});
+
+describe('createDiskStoryCache (issue #208)', () => {
+  it('round-trips a Story and its etag by path key', async () => {
+    const cache = createDiskStoryCache(cacheDir('stories-roundtrip'));
+
+    await cache.write('2026-11-09/vieux-sujet', {
+      etag: '"s1"',
+      body: '{"slug":"vieux-sujet"}',
+    });
+
+    expect(await cache.read('2026-11-09/vieux-sujet')).toEqual({
+      etag: '"s1"',
+      body: '{"slug":"vieux-sujet"}',
+    });
+    expect(await cache.read('2026-11-09/autre')).toBeNull();
+  });
+
+  it('removes one entry without touching the others', async () => {
+    const cache = createDiskStoryCache(cacheDir('stories-remove'));
+    await cache.write('2026-11-09/un', { etag: '"1"', body: 'un' });
+    await cache.write('2026-11-09/deux', { etag: null, body: 'deux' });
+
+    await cache.remove('2026-11-09/un');
+
+    expect(await cache.read('2026-11-09/un')).toBeNull();
+    expect(await cache.read('2026-11-09/deux')).toEqual({
+      etag: null,
+      body: 'deux',
+    });
+    // Removing what is not there is not an error.
+    await cache.remove('2026-11-09/un');
+  });
+
+  it('keeps the recency order, empty on a fresh cache', async () => {
+    const cache = createDiskStoryCache(cacheDir('stories-order'));
+    expect(await cache.readOrder()).toEqual([]);
+
+    await cache.writeOrder(['2026-11-09/un', '2026-11-09/deux']);
+
+    expect(await cache.readOrder()).toEqual([
+      '2026-11-09/un',
+      '2026-11-09/deux',
+    ]);
+  });
+
+  it('lives beside the Edition cache, never inside it', () => {
+    expect(STORY_CACHE_DIR).not.toBe(ARTIFACT_CACHE_DIR);
   });
 });
 

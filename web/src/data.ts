@@ -93,6 +93,25 @@ export async function loadAllStoryFiles(): Promise<Story[]> {
 }
 
 /**
+ * The one publication rule for Story files (issue #208, ADR-0044): every
+ * Story file yields a page at /<storyDay>/<slug>/ and a sibling
+ * /<storyDay>/<slug>.json. Both routes build their static paths from this
+ * single list, so the page and the JSON appear and disappear together — the
+ * never-in-Edition deletion (issue #75) and merges prune both.
+ *
+ * The URL is the Story's own day (fixed at creation, ADR-0017), never the
+ * day the reader is browsing; a backfill Story shown on the home today
+ * links under its own day.
+ */
+export async function storyStaticPaths() {
+  const stories = await loadAllStoryFiles();
+  return stories.map((story) => ({
+    params: { date: story.storyDay, slug: story.slug },
+    props: { story },
+  }));
+}
+
+/**
  * The Outlet config is a typed module both the pipeline and the site import
  * (issue #2), so the site does not depend on the data/ snapshot for it.
  */

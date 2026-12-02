@@ -18,10 +18,16 @@
  * `useEdition`.
  */
 
-import type { Edition, Outlet } from '@prisme/domain';
+import type { Edition, Outlet, Story } from '@prisme/domain';
 
-/** The site root every artifact URL hangs off (ADR-0043). */
-export const ARTIFACT_BASE_URL = 'https://leprisme.info';
+import { ARTIFACT_BASE_URL } from './site';
+import { findStory, storyDataUrl } from './story';
+
+export { ARTIFACT_BASE_URL };
+
+/** How many Stories the disk keeps, beyond the Edition pair: the
+ *  least recently opened are evicted (issue #208). Median Story ≈ 8 KB. */
+export const STORY_CACHE_LIMIT = 50;
 
 /** One cached artifact: the last good body plus the ETag it arrived with. */
 export interface CachedArtifact {
@@ -33,6 +39,20 @@ export interface CachedArtifact {
 export interface ArtifactCache {
   read(): Promise<CachedArtifact | null>;
   write(artifact: CachedArtifact): Promise<void>;
+}
+
+/**
+ * The disk-cache port for Stories opened by path (issue #208): one
+ * last-good artifact per `<storyDay>/<slug>` key, beside — never inside —
+ * the Edition pair. The recency order (least recently opened first) is
+ * kept through the port too, so the eviction policy stays in the client.
+ */
+export interface StoryCache {
+  read(key: string): Promise<CachedArtifact | null>;
+  write(key: string, artifact: CachedArtifact): Promise<void>;
+  remove(key: string): Promise<void>;
+  readOrder(): Promise<string[]>;
+  writeOrder(keys: string[]): Promise<void>;
 }
 
 /** What one conditional GET concluded. */
@@ -73,6 +93,15 @@ export type Revalidation =
    *  did land is cached, so the next round recovers from it. */
   | { kind: 'unavailable'; error: unknown };
 
+/** What opening a Story by its path concluded (issue #208). */
+export type StoryResolution =
+  /** The Story: the Edition's copy, the cache's, or a fresh fetch. */
+  | { kind: 'found'; story: Story }
+  /** The site answered `404`: it no longer publishes this path. */
+  | { kind: 'gone' }
+  /** A network or server failure with nothing cached to show. */
+  | { kind: 'unavailable'; error: unknown };
+
 export interface EditionClient {
   /** The disk cache rendered instantly on open, before any network. */
   readCache(): Promise<EditionSnapshot | null>;
@@ -82,6 +111,20 @@ export interface EditionClient {
    * fresh one regardless.
    */
   revalidate(options?: { force?: boolean }): Promise<Revalidation>;
+  /** The Story's disk copy, instantly — no network, no recency change. */
+  readStoryCache(storyDay: string, slug: string): Promise<Story | null>;
+  /**
+   * Open a Story by its web path. The Edition's copy when `snapshot`
+   * carries it — no request. Otherwise the Story's own artifact, fetched
+   * conditionally on the cached ETag: `304` keeps the cache, `200`
+   * replaces it, `404` drops it (`gone`), a failure keeps the last good
+   * copy or reports `unavailable`.
+   */
+  resolveStory(
+    storyDay: string,
+    slug: string,
+    snapshot: EditionSnapshot | null,
+  ): Promise<StoryResolution>;
 }
 
 /** What one artifact's round produced: its current body, or nothing. */
@@ -103,13 +146,41 @@ function buildSnapshot(
   return { edition, outlets, builtAt: edition.builtAt };
 }
 
+/** A path segment safe to put in a URL and a file name — a day or a slug. */
+const PATH_SEGMENT = /^[A-Za-z0-9-]+$/;
+
+/** Parse a Story body for the path it was fetched at; null when it is
+ *  not a Story of that path — a malformed body is never rendered. */
+function parseStory(body: string, storyDay: string, slug: string) {
+  try {
+    const raw: unknown = JSON.parse(body);
+    if (typeof raw !== 'object' || raw == null) return null;
+    const story = raw as Partial<Story>;
+    if (
+      story.storyDay !== storyDay ||
+      story.slug !== slug ||
+      typeof story.id !== 'string' ||
+      typeof story.title !== 'string' ||
+      !Array.isArray(story.articles)
+    ) {
+      return null;
+    }
+    return story as Story;
+  } catch {
+    return null;
+  }
+}
+
 export function createEditionClient(ports: {
   baseUrl?: string;
   fetchText: FetchText;
   caches: { edition: ArtifactCache; outlets: ArtifactCache };
+  storyCache: StoryCache;
+  storyCacheLimit?: number;
 }): EditionClient {
   const baseUrl = ports.baseUrl ?? ARTIFACT_BASE_URL;
-  const { caches } = ports;
+  const { caches, storyCache } = ports;
+  const storyLimit = ports.storyCacheLimit ?? STORY_CACHE_LIMIT;
 
   async function safeRead(
     cache: ArtifactCache,
@@ -191,8 +262,122 @@ export function createEditionClient(ports: {
     }
   }
 
+  // The recency order is one read-modify-write: serialise it so two
+  // Stories opened at once never lose each other's entry.
+  let orderQueue: Promise<unknown> = Promise.resolve();
+  function updateOrder(change: (order: string[]) => string[]): Promise<void> {
+    const next = orderQueue.then(async () => {
+      let order: string[] = [];
+      try {
+        order = await storyCache.readOrder();
+      } catch {
+        // An unreadable index starts afresh.
+      }
+      const updated = change(order);
+      const evicted = updated.slice(
+        0,
+        Math.max(0, updated.length - storyLimit),
+      );
+      await Promise.all(evicted.map((key) => storyCache.remove(key)));
+      await storyCache.writeOrder(updated.slice(evicted.length));
+    });
+    orderQueue = next.catch(() => undefined);
+    return next.catch(() => undefined); // bookkeeping never fails an open
+  }
+
+  /** Mark a Story as just opened; evict past the cap. */
+  const touchStory = (key: string) =>
+    updateOrder((order) => [...order.filter((k) => k !== key), key]);
+
+  async function readStoryCache(
+    storyDay: string,
+    slug: string,
+  ): Promise<Story | null> {
+    if (!PATH_SEGMENT.test(storyDay) || !PATH_SEGMENT.test(slug)) return null;
+    try {
+      const cached = await storyCache.read(`${storyDay}/${slug}`);
+      return cached == null ? null : parseStory(cached.body, storyDay, slug);
+    } catch {
+      return null;
+    }
+  }
+
+  async function resolveStory(
+    storyDay: string,
+    slug: string,
+    snapshot: EditionSnapshot | null,
+  ): Promise<StoryResolution> {
+    if (snapshot != null) {
+      const story = findStory(storyDay, slug, snapshot.edition);
+      if (story != null) return { kind: 'found', story };
+    }
+    // Nothing that is not a plain day and slug is ever requested or
+    // written to disk: such a path cannot be a published Story.
+    if (!PATH_SEGMENT.test(storyDay) || !PATH_SEGMENT.test(slug)) {
+      return { kind: 'gone' };
+    }
+    const key = `${storyDay}/${slug}`;
+    let cached: CachedArtifact | null = null;
+    try {
+      cached = await storyCache.read(key);
+    } catch {
+      // An unreadable cache is an empty one.
+    }
+    const cachedStory =
+      cached == null ? null : parseStory(cached.body, storyDay, slug);
+    const lastGood = async (error: unknown): Promise<StoryResolution> => {
+      if (cachedStory == null) return { kind: 'unavailable', error };
+      await touchStory(key);
+      return { kind: 'found', story: cachedStory };
+    };
+
+    let response: FetchResponse;
+    try {
+      response = await ports.fetchText(
+        storyDataUrl({ storyDay, slug }, baseUrl),
+        cachedStory != null ? (cached?.etag ?? null) : null,
+      );
+    } catch (error) {
+      return lastGood(error);
+    }
+
+    if (response.status === 304 && cachedStory != null) {
+      await touchStory(key);
+      return { kind: 'found', story: cachedStory };
+    }
+    if (response.status === 200 && response.body != null) {
+      const story = parseStory(response.body, storyDay, slug);
+      if (story == null) return lastGood(new Error(`malformed ${key}.json`));
+      try {
+        await storyCache.write(key, {
+          etag: response.etag,
+          body: response.body,
+        });
+      } catch {
+        // Not cached this time: the Story still renders.
+      }
+      await touchStory(key);
+      return { kind: 'found', story };
+    }
+    if (response.status === 404) {
+      // The site is the source of truth for what is published.
+      try {
+        await storyCache.remove(key);
+      } catch {
+        // Dropped from the index below regardless.
+      }
+      await updateOrder((order) => order.filter((k) => k !== key));
+      return { kind: 'gone' };
+    }
+    return lastGood(
+      new Error(`unexpected ${key}.json status ${response.status}`),
+    );
+  }
+
   return {
     readCache: tryReadCache,
+    readStoryCache,
+    resolveStory,
 
     revalidate(options?: { force?: boolean }): Promise<Revalidation> {
       if (inflight != null && options?.force !== true) return inflight;
