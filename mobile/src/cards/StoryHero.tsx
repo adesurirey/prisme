@@ -61,6 +61,10 @@ const PRESS_SPRING = { damping: 22, stiffness: 320, mass: 0.6 };
  *  its end — so the Section never sits on a hard photo edge. */
 const FADE_BELOW_BAND = 64;
 
+/** The least the text starts below the header: room for the corner
+ *  slots (the credit's 44 pt hit area) and a sliver of photo. */
+const MIN_BAND_BELOW_HEADER = 96;
+
 /** A hero needs an image: a Story without one stays a regular card
  *  (web parity). */
 export function hasHeroImage(story: Story): boolean {
@@ -111,7 +115,7 @@ export function StoryHero({
   // The image band: where the text starts, never under the header.
   const band = Math.max(
     Math.round(windowHeight * HERO_IMAGE_BAND),
-    topClearance + 96,
+    topClearance + MIN_BAND_BELOW_HEADER,
   );
   const imageHeight = band + FADE_BELOW_BAND;
   const solid = theme.canvas;

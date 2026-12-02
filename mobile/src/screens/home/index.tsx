@@ -324,7 +324,7 @@ export function Home() {
           {SORTS.map((sort, index) => {
             const all = lists[sort.key];
             const shown = visibleCount(all.length, batches[sort.key]);
-            const heroed = all.length > 0 && hasHeroImage(all[0]);
+            const hasHero = all.length > 0 && hasHeroImage(all[0]);
             const headerClearance = contentTopClearance(
               insets.top,
               headerBlock,
@@ -369,12 +369,12 @@ export function Home() {
                   // frost — the geometry is unchanged. A hero's image
                   // runs under the header itself: it brings the
                   // clearance for its own text and corners.
-                  paddingTop: heroed ? 0 : headerClearance,
+                  paddingTop: hasHero ? 0 : headerClearance,
                   // The last row must clear the floating switcher (issue #197).
                   paddingBottom: contentBottomClearance(insets.bottom),
                 }}
-                renderItem={({ item, index }) =>
-                  heroed && index === 0 ? (
+                renderItem={({ item, index: position }) =>
+                  hasHero && position === 0 ? (
                     <StoryHero
                       story={item}
                       outletsById={outletsById}
