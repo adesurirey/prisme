@@ -6,6 +6,17 @@
   "storyDay": "2026-12-01",
   "articles": [
     {
+      "id": "8585360ffabc",
+      "outletId": "franceinfo",
+      "headline": "Guerre en Ukraine : Berlin convoque l'ambassadeur de Russie en Allemagne après une attaque de drones sur son ambassade à Kiev",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-berlin-convoque-l-ambassadeur-de-russie-en-allemagne-apres-une-attaque-de-drones-sur-son-ambassade-a-kiev_8312427.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-03T09:50:33.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/_ym3gtQVbvB1iBsFpvqXppYLDv4/0x311:5977x3673/432x243/filters:format(jpg)/2026/12/03/6b113b05b74eb085942925.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "d54acafca7fd",
       "outletId": "le-figaro",
       "headline": "Guerre en Ukraine : Berlin convoque l'ambassadeur de Russie en Allemagne après une attaque de drones sur son ambassade à Kiev",
@@ -35,7 +46,7 @@
       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-riposte-a-l-attaque-sanglante-de-moscou-des-centaines-de-drones-lances-vers-la-russie-20261203",
       "publishedAt": "2026-12-03T07:43:50.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2045_crop/2026/12/03/d46dba0c50341b09bf5e9de59663c569a81e18a855935b7ab59b4b68b541ab8f.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -743,6 +754,16 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1796288400000,
+      "end": 1796292000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "everInEdition": true,
