@@ -125,7 +125,11 @@ const jsonLd = {
   jsonLd={jsonLd}
   noindex={story.everInEdition !== true}
 >
-  <article class="pt-10">
+  <article
+    class="pt-10"
+    data-story-id={story.id}
+    data-summarized-at={story.summarizedAt ?? ""}
+  >
     <BackToIndex backLink />
     {
       image && imageOutlet ? (
@@ -279,4 +283,12 @@ const jsonLd = {
   import { installBackLink } from "../../back-link";
 
   installBackLink(document, window);
+</script>
+{/* « Faits nouveaux » (ADR-0045): opening the Story page, however the
+   reader arrived, records the read — with the summarizedAt of the Story
+   as rendered. List pages only read the baseline. */}
+<script>
+  import { recordStoryRead } from "../../trending";
+
+  recordStoryRead();
 </script>

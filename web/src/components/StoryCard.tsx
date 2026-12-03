@@ -25,8 +25,8 @@ import StoryImage from './StoryImage';
  *
  * The root carries data-story-id/data-summarized-at for the client-side
  * per-visitor badge (trending.ts): "Faits nouveaux" when the pipeline's
- * Summaries pass rewrote the Story after the reader's last sight of it
- * (ADR-0029 as amended by ADR-0031). The prerendered HTML has no
+ * Summaries pass rewrote the Story after the version the reader opened
+ * (ADR-0029 as amended by ADR-0031 and ADR-0045). The prerendered HTML has no
  * idea who is reading, so the per-visitor signal is decided in the
  * browser.
  *

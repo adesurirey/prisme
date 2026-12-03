@@ -23,10 +23,10 @@ import { LOAD_MORE_INITIAL } from '../load-more';
  * line — but the one sort whose question is "when", not "how much", so
  * the ranking is the domain's latest-first key, never Coverage.
  *
- * Per-reader signal (ADR-0029): the trending script runs here through the
- * same code path as every sort page (trending-page.ts) — the badge means
- * "grew since your last visit", and a visit to any of the three feeds
- * the same merged baseline.
+ * Per-reader signal (ADR-0029, as amended by ADR-0045): the trending
+ * script runs here through the same code path as every sort page
+ * (trending-page.ts) — the badge means "the résumé you read was rewritten
+ * since"; lists only read the baseline, the Story page writes it.
  *
  * Header and indexation (ADR-0028 as amended by ADR-0039): the shared
  * sorts header — h1 « À la une », select preselected on « Tout »,
