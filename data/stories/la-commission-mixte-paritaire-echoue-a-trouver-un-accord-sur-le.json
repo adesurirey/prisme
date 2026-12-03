@@ -17,11 +17,44 @@
       "section": "politics"
     },
     {
+      "id": "7cea39a5a67f",
+      "outletId": "franceinfo",
+      "headline": "Le maire du Porge déplore le désaccord parlementaire sur le texte visant à faciliter la reconstruction après les incendies de l'été",
+      "url": "https://www.franceinfo.fr/economie/le-maire-du-porge-deplore-le-desaccord-parlementaire-sur-le-texte-visant-a-faciliter-la-reconstruction-apres-les-incendies-de-l-ete_8312619.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-03T12:12:18.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/5YE8QOuhBoEZ4I08EViVWFi6P-A/0x273:5256x3230/432x243/filters:format(jpg)/2026/12/03/6b115c1ba9a87446406994.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "b52680a46dc5",
       "outletId": "liberation",
       "headline": "«Il y a eu des postures, des égoïsmes, des jusqu’au-boutismes» : le projet de loi logement échoue en commission mixte paritaire",
       "url": "https://www.liberation.fr/societe/logement/il-y-a-eu-des-postures-des-egoismes-des-jusquau-boutismes-le-projet-de-loi-logement-echoue-en-commission-mixte-paritaire-20261203_HQDW6J3WPJAH3CVO2CTXPTJZSA/",
       "publishedAt": "2026-12-03T11:41:48.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "3ae6ff762da8",
+      "outletId": "lopinion",
+      "headline": "Pourquoi le vote du projet de loi sur le logement a échoué",
+      "url": "https://www.lopinion.fr/politique/pourquoi-le-vote-du-projet-de-loi-sur-le-logement-a-echoue",
+      "publishedAt": "2026-12-03T10:05:39.000Z",
+      "imageUrl": "https://beymedias.brightspotcdn.com/1c/23/56a35af0456dba1bd6e5572d9a28/sipa-01277469-000007.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "ad7a9c84121a",
+      "outletId": "lopinion",
+      "headline": "« Le texte n'est pas mort » : quel avenir pour le projet de loi sur le logement ?",
+      "url": "https://www.lopinion.fr/economie/le-texte-nest-pas-mort-quel-avenir-pour-le-projet-de-loi-sur-le-logement",
+      "publishedAt": "2026-12-03T10:02:29.000Z",
+      "imageUrl": "https://beymedias.brightspotcdn.com/be/2a/61a35014407986e4f45b9aa34bba/sipa-01317995-000036.jpg",
       "frontPage": false,
       "kind": "news",
       "section": "politics"
@@ -61,7 +94,7 @@
     }
   ],
   "topicId": "13d119e1a6d2",
-  "titledArticleCount": 5,
+  "titledArticleCount": 8,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -281,9 +314,9 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 0
+        "droite": 2
       },
-      "total": 0
+      "total": 2
     },
     {
       "start": 1796295600000,
@@ -299,11 +332,37 @@
       "start": 1796299200000,
       "end": 1796302800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 0,
         "droite": 1
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Les députés et sénateurs réunis en commission mixte paritaire n'ont pas réussi à s'accorder sur le texte porté par le ministre Vincent Jeanbrun.",
+      "Les débats ont achoppé en raison de désaccords profonds sur les pouvoirs confiés aux maires concernant l'attribution des logements sociaux.",
+      "Le maire du Porge a regretté l'échec de ce texte qui devait notamment faciliter la reconstruction après les incendies estivaux."
+    ],
+    "centre": [
+      "La commission mixte paritaire chargée du projet de loi sur le logement s'est soldée par un échec après des discussions infructueuses entre députés et sénateurs.",
+      "Le Premier ministre Sébastien Lecornu a annoncé que le texte serait soumis à une nouvelle lecture à l'Assemblée nationale et au Sénat avant les fêtes de fin d'année.",
+      "Le ministre du Logement Vincent Jeanbrun a qualifié ce blocage d'échec collectif et s'est déclaré très écœuré par l'absence de compromis."
+    ],
+    "droite": [
+      "L'échec de la commission mixte paritaire compromet l'adoption définitive avant la présidentielle de 2027 de ce texte jugé crucial pour le gouvernement.",
+      "Le Premier ministre Sébastien Lecornu a indiqué que le projet de loi sera examiné en nouvelle lecture dès la fin des discussions budgétaires.",
+      "L'exécutif prévient que ce nouveau calendrier parlementaire aura des répercussions sur l'examen des autres textes en cours.",
+      "L'Opinion relève que sept heures de négociations ont volé en éclats en raison des vetos et passes d'armes entre la gauche et l'extrême droite."
+    ]
+  },
+  "differences": [
+    "La gauche cible principalement les tensions autour des attributions de logements sociaux et des désaccords sur les prérogatives des maires.",
+    "Le centre met en avant le calendrier du gouvernement, les déclarations de Sébastien Lecornu et la déception du ministre Vincent Jeanbrun face au blocage.",
+    "La droite insiste sur les répercussions politiques de cet échec pour le calendrier législatif et pointe la responsabilité de l'opposition de gauche et de l'extrême droite."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-03T15:01:33.984Z"
 }
