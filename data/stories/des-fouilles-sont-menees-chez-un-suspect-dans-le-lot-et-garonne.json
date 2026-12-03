@@ -6,6 +6,28 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "44979d3258c4",
+      "outletId": "europe-1",
+      "headline": "Disparition de Marion Wagon : fin des fouilles entamées lundi près d'Agen",
+      "url": "https://www.europe1.fr/police-justice/disparition-de-marion-wagon-fin-des-fouilles-entamees-lundi-pres-dagen-1250630?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-03T18:24:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Justice/damien_meyer_afp_6a299a5c9fb77.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "c2514df0361a",
+      "outletId": "cnews",
+      "headline": "Disparition de Marion Wagon : les fouilles ont pris fin ce jeudi, deux voitures et une camionnette saisies",
+      "url": "https://www.cnews.fr/faits-divers/2026-12-03/disparition-de-marion-wagon-les-fouilles-ont-pris-fin-ce-jeudi-deux",
+      "publishedAt": "2026-12-03T18:12:58.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/marion_1_6b11ae0d89115.jpg?h=920929c4&itok=lfLs2KXO",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "eab05517621d",
       "outletId": "franceinfo",
       "headline": "Disparition de Marion Wagon en 1996 : les enquêteurs ont mis fin aux fouilles entamées lundi",
@@ -83,20 +105,10 @@
     }
   ],
   "topicId": "d1ea53cc6cb7",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796234400000,
-      "end": 1796238000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796238000000,
       "end": 1796241600000,
@@ -326,27 +338,35 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796320800000,
+      "end": 1796324400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 2
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Les gendarmes ont mené des fouilles pendant plusieurs jours sur la propriété d'un septuagénaire dans le cadre de la disparition de Marion Wagon en 1996.",
-      "Le propriétaire des terres explorées avait déjà été auditionné sept ans plus tôt pour une autre disparition non élucidée.",
-      "L'Humanité précise que le suspect est également mis en cause pour des agressions sexuelles sur mineurs commises dans les années 1980.",
-      "L'enquête sur cet enlèvement est désormais transférée au pôle cold case rattaché au parquet de Nanterre."
+      "Les gendarmes ont fouillé pendant quatre jours la propriété d'un arboriculteur de 76 ans dans le Lot-et-Garonne dans le cadre de l'enquête sur la disparition de Marion Wagon.",
+      "Le nom de cet homme est également cité dans un autre cold case, celui de la disparition d'Hélène Loubradou survenue en 1989.",
+      "L'Humanité précise que le suspect est mis en cause pour des agressions sexuelles sur mineurs commises dans les années 1980 mais jamais inquiété."
     ],
     "droite": [
-      "Des fouilles d'envergure ont été conduites sur les terres d'un arboriculteur de 76 ans à Sérignac-sur-Garonne dans le Lot-et-Garonne.",
-      "Le passé judiciaire du suspect relance les soupçons sur son implication potentielle dans d'autres affaires non élucidées, dont la disparition d'Hélène Loubradou en 1989.",
-      "Causeur évoque l'hypothèse d'une piste menant à un tueur en série, tout en rappelant qu'aucun lien criminel n'est formellement établi à ce stade.",
-      "TF1 Info et CNews soulignent que le profil de l'agriculteur et ses auditions passées mobilisent l'attention des enquêteurs du pôle cold case."
+      "Les recherches menées depuis lundi par une trentaine de gendarmes près d'Agen dans l'affaire Marion Wagon ont pris fin jeudi.",
+      "Les enquêteurs ont saisi deux voitures et une camionnette en mauvais état, ainsi qu'une sandale de taille 39 découverte sur les lieux.",
+      "CNews et Causeur soulignent que le profil de l'agriculteur et son passé judiciaire le relient à un autre cold case, la disparition d'Hélène Loubradou en 1989, sans lien criminel établi à ce stade."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le profil inquiétant du suspect et ses antécédents d'agressions sur mineurs, tout en soulignant le transfert du dossier au pôle cold case.",
-    "La droite envisage l'hypothèse criminelle d'un tueur en série en insistant sur le parcours judiciaire du suspect et les liens potentiels avec l'affaire Hélène Loubradou."
+    "La gauche met en avant le profil sulfureux de l'agriculteur et ses antécédents d'agressions sexuelles, en insistant sur l'implication du pôle cold case de Nanterre.",
+    "La droite se concentre principalement sur le déroulement concret des fouilles et les scellés saisis par les gendarmes, tout en évoquant la piste potentielle d'un tueur en série."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-03T18:01:32.588Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-03T19:01:32.712Z"
 }

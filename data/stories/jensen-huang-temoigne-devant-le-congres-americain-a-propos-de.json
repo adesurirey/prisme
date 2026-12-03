@@ -1,10 +1,21 @@
 {
   "id": "4923c25569bb",
   "slug": "jensen-huang-temoigne-devant-le-congres-americain-a-propos-de",
-  "title": "Nvidia : Jensen Huang témoigne devant le Congrès américain à propos de ses relations avec la Chine",
+  "title": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l'objet d'une contrebande vers l'étranger",
   "createdAt": "2026-12-03T01:01:26.426Z",
   "storyDay": "2026-12-02",
   "articles": [
+    {
+      "id": "10266b79dedb",
+      "outletId": "tf1-info",
+      "headline": "Audition de Jensen Huang devant le Sénat : le patron de Nvidia reconnaît que des puces font l’objet d’une contrebande vers l’étranger",
+      "url": "https://www.tf1info.fr/international/videos/video-audition-de-jensen-huang-devant-le-senat-le-patron-de-nvidia-reconnait-que-des-puces-font-l-objet-d-une-contrebande-vers-l-etranger-99657-2479774.html",
+      "publishedAt": "2026-12-03T18:40:07.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/audition-de-jensen-huang-devant-le-senat-le-patron-de-nvidia-reconnait-que-des-puces-font-l-objet-d-une-contrebande-vers-l-etranger-d7fade-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
     {
       "id": "146a66b1c88b",
       "outletId": "rfi",
@@ -186,7 +197,7 @@
     }
   ],
   "topicId": "7903e946343e",
-  "titledArticleCount": 13,
+  "titledArticleCount": 17,
   "section": "economy",
   "activity": [
     {
@@ -538,30 +549,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796320800000,
+      "end": 1796324400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "everInEdition": true,
   "summaries": {
     "gauche": [
-      "Le ministre du commerce américain Howard Lutnick a accepté de témoigner sous serment le 17 décembre devant le Sénat concernant l'acquisition de puces Nvidia par la Chine."
+      "Le PDG de Nvidia, Jensen Huang, a témoigné devant une commission du Sénat américain au sujet de la contrebande de puces.",
+      "Le dirigeant a affirmé que l'entreprise Megaspeed n'était pas impliquée dans ces flux illégaux vers l'étranger."
     ],
     "centre": [
-      "Le PDG de Nvidia Jensen Huang a témoigné devant le Congrès américain pour s'expliquer sur des soupçons d'espionnage et de détournement de puces vers la Chine.",
-      "Il a reconnu lors d'une audition publique que des puces de son entreprise faisaient l'objet d'une contrebande vers l'étranger, tout en niant avoir divulgué des informations secrètes.",
-      "Plusieurs médias soulignent le scepticisme et la frustration des élus face aux réponses évasives du dirigeant, qui a souvent éludé les questions par un « je ne sais pas »."
+      "Jensen Huang a admis sous serment au Congrès que des puces Nvidia faisaient l'objet d'une contrebande vers l'étranger.",
+      "Ces auditions publiques et à huis clos abordent également les soupçons d'espionnage et les relations du PDG avec une femme d'affaires chinoise.",
+      "Le ministre du commerce américain, Howard Lutnick, doit également être auditionné par le Sénat le 17 décembre dans cette affaire."
     ],
     "droite": [
-      "Jensen Huang a reconnu à son grand regret lors de son audition au Congrès que des puces Nvidia font l'objet d'une contrebande, tout en écartant la responsabilité de l'entreprise Megaspeed.",
-      "Le patron de Nvidia a admis avoir fait preuve de naïveté et sous-estimé les enjeux géopolitiques et ses relations avec une femme d'affaires soupçonnée d'espionnage.",
-      "Le Figaro insiste sur le fait qu'après douze heures d'audition à huis clos, les élus américains restent sceptiques face à sa défense."
+      "Le patron de Nvidia a reconnu à son grand regret, lors d'une audition parlementaire, que des puces avaient été acheminées clandestinement à l'étranger.",
+      "Il a précisé que la société Megaspeed n'avait pas exporté illégalement de matériel vers la Chine.",
+      "Les élus américains ont exprimé leur scepticisme et leur frustration face aux réponses évasives de Jensen Huang lors de ces auditions."
     ]
   },
   "differences": [
-    "Le camp gauche se focalise exclusivement sur les suites politiques et institutionnelles de l'affaire, notamment la convocation du ministre du commerce Howard Lutnick au Sénat.",
-    "Le camp centre adopte un suivi en direct centré sur les déclarations factuelles de Jensen Huang, ses auditions successives et les tensions vives avec les parlementaires américains.",
-    "Le camp droite met en scène la confrontation directe entre le patron de Nvidia et les élus, soulignant sa « naïveté », ses regrets et le fiasco de son audition face aux soupçons d'espionnage."
+    "La gauche se concentre strictement sur les déclarations techniques faites par Jensen Huang devant le Sénat concernant l'implication de Megaspeed.",
+    "Le centre dresse un panorama global des auditions en y imbriquant les volets géopolitiques, les soupçons d'espionnage et les convocations ministérielles.",
+    "La droite met en avant le regret affiché du dirigeant, l'échec de sa défense face à des élus sceptiques et l'ampleur des accusations de naïveté géopolitique."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 13,
-  "summarizedAt": "2026-12-03T16:01:29.813Z"
+  "summarizedArticleCount": 17,
+  "summarizedAt": "2026-12-03T19:01:32.712Z"
 }

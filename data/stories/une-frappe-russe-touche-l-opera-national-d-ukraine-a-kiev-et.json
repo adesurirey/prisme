@@ -307,5 +307,27 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'Opéra national d'Ukraine a suspendu toutes ses représentations à venir après une frappe de missiles russes sur Kiev.",
+      "L'attaque s'est produite en pleine répétition de ballet dans le bâtiment historique de l'institution culturelle fondée au XIXe siècle."
+    ],
+    "centre": [
+      "Une frappe russe a atteint l'Opéra national d'Ukraine à Kiev en pleine répétition de ballet, provoquant des dégâts matériels.",
+      "Oleksandr Melnyk, un contrebassiste âgé de 80 ans, a perdu la vie lors de cet bombardement qui a mis l'institution à l'arrêt."
+    ],
+    "droite": [
+      "L'Opéra de Kiev a cessé ses activités à la suite d'une attaque russe ayant endommagé le bâtiment en pleine répétition.",
+      "Un contrebassiste octogénaire a été tué et plusieurs autres membres du personnel artistique ont été blessés."
+    ]
+  },
+  "differences": [
+    "Le camp gauche privilégie les conséquences institutionnelles immédiates en soulignant l'arrêt des représentations et l'histoire du bâtiment visé.",
+    "Le camp centre livre un compte-rendu factuel et précis incluant l'identité complète et l'âge de la victime décédée.",
+    "Le camp droite met en valeur l'aspect humain et opérationnel du drame en insistant à la fois sur le décès du musicien et sur les blessures subies par ses collègues."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-03T19:01:32.712Z"
 }
