@@ -15,8 +15,10 @@
  * Dynamic Type uncapped, the meta line and pills stop at 1.3×;
  * everything wraps, nothing truncates.
  *
- * `badge` is the « Faits nouveaux » slot above the title, filled by
- * #210 — empty, it takes no room.
+ * `trending` fills the slot above the title with the « Faits nouveaux »
+ * badge (issue #210) — off, the slot takes no room — and speaks it: the
+ * label starts with « Faits nouveaux, », the badge's explanation is the
+ * accessibility hint.
  */
 
 import {
@@ -30,7 +32,7 @@ import {
   reportingOutletIds,
   type Story,
 } from '@prisme/domain';
-import { memo, type ReactNode } from 'react';
+import { memo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
 import { useTheme } from '@/theme';
@@ -42,13 +44,14 @@ import { ImageCredit } from './ImageCredit';
 import { THUMBNAIL_RADIUS } from './metrics';
 import { StoryImage } from './StoryImage';
 import { spokenAge, storyLabel } from './spoken';
+import { TRENDING_HINT, TrendingBadge, trendingLabel } from './TrendingBadge';
 
 export const StoryCard = memo(function StoryCard({
   story,
   outletsById,
   totalOutlets,
   onPress,
-  badge,
+  trending = false,
 }: {
   story: Story;
   outletsById: Map<string, Outlet>;
@@ -56,7 +59,8 @@ export const StoryCard = memo(function StoryCard({
   totalOutlets: number;
   /** Stable across renders (the card is memoised): it gets the Story. */
   onPress: (story: Story) => void;
-  badge?: ReactNode;
+  /** Badge « Faits nouveaux » (issue #210). */
+  trending?: boolean;
 }) {
   const theme = useTheme();
   const counts = coverageCounts(story.articles, outletsById);
@@ -77,12 +81,17 @@ export const StoryCard = memo(function StoryCard({
 
   return (
     <CardPressable
-      accessibilityLabel={`${label}.`}
+      accessibilityLabel={`${trending ? trendingLabel(label) : label}.`}
+      accessibilityHint={trending ? TRENDING_HINT : undefined}
       onPress={() => onPress(story)}
       style={styles.card}
     >
       <View style={styles.text}>
-        {badge != null && <View style={styles.badge}>{badge}</View>}
+        {trending && (
+          <View style={styles.badge}>
+            <TrendingBadge />
+          </View>
+        )}
         <Text style={[styles.title, { color: theme.ink }]}>{story.title}</Text>
         <View style={styles.meta}>
           <CoverageMeta

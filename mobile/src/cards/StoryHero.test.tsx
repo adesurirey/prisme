@@ -1,6 +1,6 @@
 import type { Outlet, Story } from '@prisme/domain';
 import { act, fireEvent, render, screen } from '@testing-library/react-native';
-import { Dimensions, StyleSheet, Text } from 'react-native';
+import { Dimensions, StyleSheet } from 'react-native';
 
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
@@ -48,12 +48,12 @@ async function renderHero(
     mode = null,
     onPress = jest.fn(),
     dismissal = createCreditDismissal(),
-    badge,
+    trending,
   }: {
     mode?: string | null;
     onPress?: () => void;
     dismissal?: ReturnType<typeof createCreditDismissal>;
-    badge?: React.ReactNode;
+    trending?: boolean;
   } = {},
 ) {
   await render(
@@ -64,7 +64,7 @@ async function renderHero(
           outletsById={outletsById}
           totalOutlets={outlets.length}
           onPress={onPress}
-          badge={badge}
+          trending={trending}
         />
       </CreditDismissalContext.Provider>
     </ModeProvider>,
@@ -201,16 +201,39 @@ describe('StoryHero', () => {
     expect(screen.queryByText('Photo : Le Figaro')).toBeNull();
   });
 
-  it('holds the « Faits nouveaux » slot over the image, empty until #210 fills it', async () => {
+  it('holds the « Faits nouveaux » slot over the image, empty when the Story is not trending', async () => {
     await renderHero();
     expect(screen.getByTestId('hero-badge-slot')).toBeTruthy();
     expect(screen.queryByText('Faits nouveaux')).toBeNull();
+    expect(
+      screen.getByRole('button', { name: /Couverture/ }).props
+        .accessibilityHint,
+    ).toBeUndefined();
   });
 
-  it('shows the badge it is given in that slot', async () => {
-    await renderHero(illustrated, { badge: <Text>Faits nouveaux</Text> });
+  describe('trending (issue #210)', () => {
+    it('shows « Faits nouveaux » in the slot', async () => {
+      await renderHero(illustrated, { trending: true });
 
-    expect(screen.getByText('Faits nouveaux')).toBeTruthy();
+      expect(screen.getByText('Faits nouveaux')).toBeTruthy();
+    });
+
+    it('is spoken first, with the explanation as the hint', async () => {
+      await renderHero(illustrated, { trending: true });
+
+      const hero = screen.getByRole('button', { name: /^Faits nouveaux, / });
+      expect(hero.props.accessibilityHint).toBe(
+        'Résumé mis à jour depuis votre lecture',
+      );
+    });
+
+    it('scales with Dynamic Type up to 1.3×', async () => {
+      await renderHero(illustrated, { trending: true });
+
+      expect(
+        screen.getByText('Faits nouveaux').props.maxFontSizeMultiplier,
+      ).toBe(1.3);
+    });
   });
 
   describe('height', () => {

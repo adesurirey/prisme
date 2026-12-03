@@ -57,6 +57,7 @@ import { SortSwitcher } from '@/chrome/SortSwitcher';
 import { useEdition } from '@/data/edition';
 import { DEFAULT_SORT_INDEX, SORTS, type Sort, sortLists } from '@/sorts';
 import { useTheme } from '@/theme';
+import { trendingStory, useReadBaseline } from '@/trending/read-baseline';
 
 import { visibleCount } from './batches';
 
@@ -70,6 +71,9 @@ import { visibleCount } from './batches';
 // any unfolded photo credit. The first Story of a list renders as the
 // hero (issue #212) when it has an image, below the header like any
 // row; without an image it stays a card.
+// « Faits nouveaux » (issue #210): a card or the hero carries the badge
+// when the reader opened the Story and its résumé was rewritten since
+// (trendingIds); the Story screen records the reads, lists only read.
 // The sorts are pages of one pager (issue #197, amended by the challenge
 // comment): a tap on the switcher stays the primary jump, a swipe walks
 // the pages, and the landed page resets to its top only once the pager
@@ -221,6 +225,26 @@ export function Home() {
   const outletsById = useMemo(
     () => new Map((snapshotOutlets ?? []).map((o) => [o.id, o])),
     [snapshotOutlets],
+  );
+  // « Faits nouveaux » (issue #210, ADR-0045): a pure function of the
+  // current Edition and the read baseline, recomputed whenever either
+  // changes — empty until the baseline has loaded. All three sorts' pools
+  // are checked at once: uncapped, no visit concept.
+  const { trending } = useReadBaseline();
+  const snapshotEdition =
+    phase.status === 'ready' ? phase.snapshot.edition : null;
+  const trendingIds = useMemo(
+    () =>
+      snapshotEdition == null
+        ? new Set<string>()
+        : trending(
+            [
+              ...snapshotEdition.stories,
+              ...snapshotEdition.feedStories,
+              ...snapshotEdition.latestStories,
+            ].map(trendingStory),
+          ),
+    [snapshotEdition, trending],
   );
   // Stable, so the memoised cards skip re-rendering on every batch.
   const openStory = useCallback(
@@ -377,6 +401,7 @@ export function Home() {
                       outletsById={outletsById}
                       totalOutlets={outlets.length}
                       onPress={openStory}
+                      trending={trendingIds.has(item.id)}
                     />
                   ) : (
                     <StoryCard
@@ -384,9 +409,13 @@ export function Home() {
                       outletsById={outletsById}
                       totalOutlets={outlets.length}
                       onPress={openStory}
+                      trending={trendingIds.has(item.id)}
                     />
                   )
                 }
+                // The badges are not in `data`: tell the list to re-render
+                // its rows when they change.
+                extraData={trendingIds}
               />
             );
           })}

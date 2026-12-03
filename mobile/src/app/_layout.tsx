@@ -5,6 +5,7 @@ import { useColorScheme } from 'react-native';
 import { SplashGate } from '@/boot/splash-gate';
 import { EditionProvider } from '@/data/edition';
 import { ModeProvider } from '@/mode/mode';
+import { ReadBaselineProvider } from '@/trending/read-baseline';
 
 export default function RootLayout() {
   const colorScheme = useColorScheme();
@@ -21,21 +22,23 @@ export default function RootLayout() {
 
   return (
     <ModeProvider>
-      <EditionProvider>
-        <SplashGate />
-        <ThemeProvider value={theme}>
-          <StatusBar style="auto" />
-          {/* Burger-only navigation (issue #195): the root Stack owns every
+      <ReadBaselineProvider>
+        <EditionProvider>
+          <SplashGate />
+          <ThemeProvider value={theme}>
+            <StatusBar style="auto" />
+            {/* Burger-only navigation (issue #195): the root Stack owns every
               route — no tab bar anywhere, and the native header stays
               hidden behind the custom chrome. */}
-          <Stack screenOptions={{ headerShown: false }}>
-            <Stack.Screen name="index" />
-            <Stack.Screen name="classement" />
-            <Stack.Screen name="methode" />
-            <Stack.Screen name="[day]/[slug]" />
-          </Stack>
-        </ThemeProvider>
-      </EditionProvider>
+            <Stack screenOptions={{ headerShown: false }}>
+              <Stack.Screen name="index" />
+              <Stack.Screen name="classement" />
+              <Stack.Screen name="methode" />
+              <Stack.Screen name="[day]/[slug]" />
+            </Stack>
+          </ThemeProvider>
+        </EditionProvider>
+      </ReadBaselineProvider>
     </ModeProvider>
   );
 }
