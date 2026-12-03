@@ -92,8 +92,8 @@ export function StoryHero({
   const age = formatStoryAgeLong(foundingInstant(story));
   const image = pickStoryImage(story);
 
-  // The web's gradient (from-canvas/20 via-canvas/75 to-canvas): the
-  // canvas at 20 % on top, 75 % at mid-card, opaque at the bottom.
+  // The web's gradient (from-canvas/0 via-canvas/75 to-canvas): the
+  // canvas clear on top, 75 % at mid-card, opaque at the bottom.
   const label = `${storyLabel({
     title: story.title,
     age,
@@ -102,7 +102,7 @@ export function StoryHero({
     totalOutlets,
   })}.`;
   const solid = theme.canvas;
-  const top = `${solid}33`;
+  const top = `${solid}00`;
   const veil = `${solid}BF`;
 
   return (
