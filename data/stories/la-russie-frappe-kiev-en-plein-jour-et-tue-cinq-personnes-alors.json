@@ -6,6 +6,18 @@
   "storyDay": "2026-12-01",
   "articles": [
     {
+      "id": "17e0dc65a167",
+      "outletId": "le-figaro",
+      "headline": "Au moins 28 morts, l’Opéra national et l’ambassade allemande touchés : les images de Kiev dévastée après les frappes sanglantes russes",
+      "url": "https://www.lefigaro.fr/international/au-moins-28-morts-l-opera-national-et-l-ambassade-allemande-touches-les-images-de-kiev-devastee-apres-les-frappes-sanglantes-russes-20261203",
+      "publishedAt": "2026-12-03T10:49:21.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/03/2b680a7844080edc7c00bae4de70976feaeb0e45fcd2b32ae857adc330c0a497.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "8585360ffabc",
       "outletId": "franceinfo",
       "headline": "Guerre en Ukraine : Berlin convoque l'ambassadeur de Russie en Allemagne après une attaque de drones sur son ambassade à Kiev",
@@ -23,7 +35,7 @@
       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-berlin-convoque-l-ambassadeur-de-russie-en-allemagne-apres-une-attaque-de-drones-sur-son-ambassade-a-kiev-20261203",
       "publishedAt": "2026-12-03T08:58:48.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/03/aed4ea9ba1bc3192e7ebb82dbecbb624ba6dae14d518f7ca4d6469f12290d1ad.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -46,7 +58,7 @@
       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-riposte-a-l-attaque-sanglante-de-moscou-des-centaines-de-drones-lances-vers-la-russie-20261203",
       "publishedAt": "2026-12-03T07:43:50.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2045_crop/2026/12/03/d46dba0c50341b09bf5e9de59663c569a81e18a855935b7ab59b4b68b541ab8f.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -170,7 +182,7 @@
       "url": "https://www.20minutes.fr/monde/ukraine/4267354-20261202-guerre-ukraine-tres-lourd-bilan-humain-gare-routiere-visee-ambassade-allemagne-endommagee?at_medium=display&at_campaign=149",
       "publishedAt": "2026-12-02T18:45:26.000Z",
       "imageUrl": "https://img.20mn.fr/MQhJ2dSHQjOccEhR_klQeyk/1200x768_2-decembre-2026-kharkiv-ukraine-kharkiv-ukraine-2-decembre-2026-une-frappe-de-missile-frappe-une-gare-routiere-pres-du-centre-de-kharkiv-tuant-six-personnes-et-en-blessant-au-moins-12-autres-l-attaque-detruit-un-petit-batiment-et-endommage-plusieurs-bus-et-un-chauffeur-de-bus-figure-parmi-les-blesses-les-equipes-de-secours-se-mettent-temporairement-a-l-abri-alors-qu-elles-sont-prevenues-d-une-eventuelle-deuxieme-attaque-pendant-les-operations-de-retablissement-image-de-credit-andrew-cling-jna-via-zuma-press-wire-20261202-zna-q101-173-zeus-2612021911",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -762,6 +774,16 @@
         "gauche": 1,
         "centre": 0,
         "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1796292000000,
+      "end": 1796295600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
       },
       "total": 1
     }

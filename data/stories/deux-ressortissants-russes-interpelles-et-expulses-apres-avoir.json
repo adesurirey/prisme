@@ -6,6 +6,27 @@
   "storyDay": "2026-12-02",
   "articles": [
     {
+      "id": "f425c63ce55a",
+      "outletId": "huffpost",
+      "headline": "À Paris, ce que l’on sait des deux Russes interpellés avec un drone au-dessus des Invalides",
+      "url": "https://www.huffingtonpost.fr/international/article/a-paris-ce-que-l-on-sait-des-deux-russes-interpelles-avec-un-drone-au-dessus-des-invalides_368651.html",
+      "publishedAt": "2026-12-03T09:42:01.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/03/625/0/6000/3375/0/0/60/0/55bc0aa_upload-1-wje11cta1ixs-afp-20260617-b7g23zg-v1-highres-franceparisfeature.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "764b985ea3d5",
+      "outletId": "liberation",
+      "headline": "Comment un drone piloté par des Russes a survolé les Invalides",
+      "url": "https://www.liberation.fr/international/europe/comment-un-drone-pilote-par-des-russes-a-survole-les-invalides-20261203_3M33QW67GJA67HUQXU2S2ULAFU/",
+      "publishedAt": "2026-12-03T09:40:27.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "755ecb58ac07",
       "outletId": "bfmtv",
       "headline": "Deux Russes interpellés et expulsés après avoir fait voler un drone au dessus des Invalides, à Paris",
@@ -52,7 +73,7 @@
     }
   ],
   "topicId": "cb85f3f6c777",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -290,11 +311,36 @@
       "start": 1796288400000,
       "end": 1796292000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Deux ressortissants russes ont été interpellés à Paris après avoir piloté un drone au-dessus de l'hôtel des Invalides.",
+      "L'appareil espion a intercepté fin novembre au-dessus de sites ultrasensibles pour la sécurité nationale française.",
+      "L'incident met en lumière la vulnérabilité de ce site abritant notamment la tombe de Napoléon 1er et des services stratégiques."
+    ],
+    "centre": [
+      "Deux citoyens russes ont fait voler un drone au-dessus des Invalides à Paris avant d'être interpellés et expulsés.",
+      "L'appareil a survolé un secteur abritant la tombe de Napoléon 1er ainsi que des infrastructures clés de l'appareil sécuritaire français.",
+      "La préfecture de police a rapidement repéré, intercepté et confisqué le drone de renseignement."
+    ],
+    "droite": [
+      "Deux touristes de nationalité russe ont été interpellés et expulsés de France après avoir survolé les Invalides avec un drone.",
+      "Le drone a été rapidement détecté par le dispositif de la préfecture de police avant d'être confisqué.",
+      "Les deux hommes ont écopé d'une amende en plus de leur expulsion, selon une information confirmée de source policière."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur la nature ultrasensible des sites visés par le survol et qualifie l'appareil de drone de renseignement.",
+    "Le centre livre un récit factuel et concis centré sur le déroulement de l'interpellation et l'expulsion rapide des deux ressortissants russes.",
+    "La droite précise le profil de touristes des mis en cause, mentionne l'amende infligée et relève que ce type d'incident est loin d'être rare."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-03T11:02:33.576Z"
 }

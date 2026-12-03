@@ -6,6 +6,29 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "4bfd6dab6254",
+      "outletId": "cnews",
+      "headline": "Marathon de Paris : voici le parcours complet de l’édition 2027",
+      "url": "https://www.cnews.fr/sport/2026-12-03/marathon-de-paris-voici-le-parcours-complet-de-ledition-2027-1965609",
+      "publishedAt": "2026-12-03T10:47:25.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/iconsport_364143_0316-taille1200_6b1141327dd27.jpg?h=df2a1ca5&itok=2rW1ubvW",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
+      "id": "c6db524dadcd",
+      "outletId": "20-minutes",
+      "headline": "Le Marathon de Paris 2027 passera 4 fois la Seine, visitera 15 arrondissements et zappe le bois de Vincennes",
+      "url": "https://www.20minutes.fr/sport/marathon_de_paris/4267513-20261203-marathon-paris-2027-passera-4-fois-seine-visitera-15-arrondissements-zappe-bois-vincennes?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-03T10:08:28.000Z",
+      "imageUrl": "https://img.20mn.fr/IPhP90GpRJGBWjev2UT_pSk/1200x768_des-coureurs-sur-les-champs-elysees-lors-du-49e-marathon-de-paris-le-12-avril-2026",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
       "id": "42507f7959bf",
       "outletId": "le-parisien",
       "headline": "Marathon de Paris 2027 : des Champs-Élysées à l’Étoile, découvrez la carte du nouveau parcours",
@@ -17,20 +40,31 @@
       "section": "sport"
     },
     {
+      "id": "5b8914a9ca19",
+      "outletId": "tf1-info",
+      "headline": "Découvrez le parcours du marathon de Paris, pour sa 50ᵉ édition",
+      "url": "https://www.tf1info.fr/sport/decouvrez-le-parcours-du-marathon-de-paris-pour-sa-50-edition-2479660.html",
+      "publishedAt": "2026-12-03T09:59:15.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/768/marathon-de-paris-2056-08c71c-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "4be685cc8918",
       "outletId": "le-figaro",
       "headline": "Notre-Dame, retour de la rive gauche, 15 arrondissements... Le marathon de Paris dévoile son nouveau parcours pour 2027",
       "url": "https://www.lefigaro.fr/sports/athletisme/notre-dame-retour-de-la-rive-gauche-15-arrondissements-le-marathon-de-paris-devoile-son-nouveau-parcours-pour-2027-20261203",
       "publishedAt": "2026-12-03T09:58:17.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/03/4d2f06caae67decb461451a0fa2bdef69ec0ee4acc5b3a1461861ec1576345ed.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
     }
   ],
   "topicId": "a0944ab1f66d",
-  "titledArticleCount": 2,
+  "titledArticleCount": 5,
   "section": "sport",
   "everInEdition": true,
   "activity": [
@@ -260,19 +294,19 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 1
+        "droite": 2
       },
-      "total": 1
+      "total": 2
     },
     {
       "start": 1796292000000,
       "end": 1796295600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
   ]
 }
