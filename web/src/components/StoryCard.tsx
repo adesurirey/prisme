@@ -127,7 +127,7 @@ export default function StoryCard({
           <StoryImage
             article={image}
             outlet={imageOutlet}
-            className="h-18 w-32 rounded-md"
+            className="h-18 w-32 rounded-xl [corner-shape:squircle]"
             sizes="128px"
           />
           {imageOutlet && <ImageCredit name={imageOutlet.name} compact />}

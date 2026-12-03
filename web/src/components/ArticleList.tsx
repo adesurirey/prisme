@@ -150,7 +150,7 @@ function Row({
           <StoryImage
             article={article}
             outlet={outlet}
-            className="h-18 w-32 rounded-md"
+            className="h-18 w-32 rounded-xl [corner-shape:squircle]"
             sizes="128px"
           />
           {outlet && <PaywallBadge paywall={outlet.paywall} variant="chip" />}

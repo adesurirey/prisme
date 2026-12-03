@@ -36,7 +36,7 @@ export default function ImageCredit({
 }) {
   return (
     <details
-      className="group pointer-events-auto absolute top-2 right-2 z-10 data-[compact]:top-1 data-[compact]:right-1"
+      className="group pointer-events-auto absolute top-2 right-2 z-10 data-[compact]:top-1.5 data-[compact]:right-1.5"
       data-compact={compact ? '' : undefined}
     >
       <summary
