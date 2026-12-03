@@ -32,7 +32,6 @@ export const reanimatedMock = {
 
   useSharedValue: <T>(initial: T): SharedValue<T> => ({ value: initial }),
   useAnimatedStyle: () => ({}),
-  useReducedMotion: () => false,
 
   // The interpolation the drawer's page-card style uses (issue #198):
   // piecewise-linear with clamping at the input ends.

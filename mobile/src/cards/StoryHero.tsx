@@ -16,11 +16,10 @@
  * The ⓘ photo credit and the « Faits nouveaux » slot (filled by #210)
  * ride the image's top corners.
  *
- * The whole hero is one button. Its press is an App Store Today-style
- * scale — ~0.97 on press-in, a spring back on release, on the UI thread
- * — off under Reduce Motion. No haptics, no background highlight (it
- * could not show over the image); Android also draws the cards' ripple
- * over the image (CardPressable).
+ * The whole hero is one button. No press animation, no haptics, no
+ * background highlight (it could not show over the image): iOS pushes
+ * the Story at once, and Android draws the cards' ripple over the image
+ * (CardPressable).
  */
 
 import {
@@ -37,12 +36,6 @@ import {
 import { LinearGradient } from 'expo-linear-gradient';
 import type { ReactNode } from 'react';
 import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
-import Animated, {
-  useAnimatedStyle,
-  useReducedMotion,
-  useSharedValue,
-  withSpring,
-} from 'react-native-reanimated';
 
 import { FROST_CLEARANCE } from '@/chrome/metrics';
 import { useMode } from '@/mode/mode';
@@ -61,11 +54,6 @@ import {
 } from './metrics';
 import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';
-
-/** The hero's press: the scale it settles at under a finger, and the
- *  spring in and out. */
-const PRESSED_SCALE = 0.97;
-const PRESS_SPRING = { damping: 22, stiffness: 320, mass: 0.6 };
 
 /** A hero needs an image: a Story without one stays a regular card
  *  (web parity). */
@@ -93,11 +81,6 @@ export function StoryHero({
   const theme = useTheme();
   const { mode } = useMode();
   const { height: windowHeight } = useWindowDimensions();
-  const reducedMotion = useReducedMotion();
-  const scale = useSharedValue(1);
-  const pressStyle = useAnimatedStyle(() => ({
-    transform: [{ scale: scale.value }],
-  }));
 
   const counts = coverageCounts(story.articles, outletsById);
   const reading = coverageReading(
@@ -117,100 +100,86 @@ export function StoryHero({
   const veil = `${solid}BF`;
 
   return (
-    <Animated.View style={[styles.frame, pressStyle]}>
-      <CardPressable
-        accessibilityLabel={`${storyLabel({
-          title: story.title,
-          age,
-          counts,
-          reporting,
-          totalOutlets,
-        })}.`}
-        onPress={() => onPress(story)}
-        style={[
-          styles.card,
-          { minHeight: Math.max(windowHeight * HERO_HEIGHT, HERO_MIN_HEIGHT) },
-        ]}
-        onPressIn={() => {
-          if (!reducedMotion) {
-            scale.value = withSpring(PRESSED_SCALE, PRESS_SPRING);
-          }
-        }}
-        onPressOut={() => {
-          if (!reducedMotion) scale.value = withSpring(1, PRESS_SPRING);
-        }}
-      >
-        <View style={StyleSheet.absoluteFill}>
-          <StoryImage
-            uri={image?.imageUrl}
-            recyclingKey={story.id}
-            style={StyleSheet.absoluteFill}
-          />
-          <LinearGradient
-            colors={[top, veil, solid]}
-            locations={[0, 0.5, 1]}
-            style={StyleSheet.absoluteFill}
-          />
-        </View>
+    <CardPressable
+      accessibilityLabel={`${storyLabel({
+        title: story.title,
+        age,
+        counts,
+        reporting,
+        totalOutlets,
+      })}.`}
+      onPress={() => onPress(story)}
+      style={[
+        styles.card,
+        { minHeight: Math.max(windowHeight * HERO_HEIGHT, HERO_MIN_HEIGHT) },
+      ]}
+    >
+      <View style={StyleSheet.absoluteFill}>
+        <StoryImage
+          uri={image?.imageUrl}
+          recyclingKey={story.id}
+          style={StyleSheet.absoluteFill}
+        />
+        <LinearGradient
+          colors={[top, veil, solid]}
+          locations={[0, 0.5, 1]}
+          style={StyleSheet.absoluteFill}
+        />
+      </View>
 
-        <View style={styles.text}>
-          {story.section != null && (
-            <Text
-              maxFontSizeMultiplier={META_MAX_FONT_SCALE}
-              style={[styles.section, { color: theme.muted }]}
-            >
-              {SECTION_LABELS[story.section]}
-            </Text>
-          )}
-          <Text style={[styles.title, { color: theme.ink }]}>
-            {story.title}
+      <View style={styles.text}>
+        {story.section != null && (
+          <Text
+            maxFontSizeMultiplier={META_MAX_FONT_SCALE}
+            style={[styles.section, { color: theme.muted }]}
+          >
+            {SECTION_LABELS[story.section]}
           </Text>
-          {reading.covered && (
-            <View style={styles.bar}>
-              <CoverageBar segments={reading.segments} labeled />
-            </View>
-          )}
-          <View style={styles.meta}>
+        )}
+        <Text style={[styles.title, { color: theme.ink }]}>{story.title}</Text>
+        {reading.covered && (
+          <View style={styles.bar}>
+            <CoverageBar segments={reading.segments} labeled />
+          </View>
+        )}
+        <View style={styles.meta}>
+          <Text
+            maxFontSizeMultiplier={META_MAX_FONT_SCALE}
+            style={[styles.metaText, { color: theme.muted }]}
+          >
+            Couvert par {mediaCount(reporting)}
+          </Text>
+          {age !== '' && (
             <Text
               maxFontSizeMultiplier={META_MAX_FONT_SCALE}
-              style={[styles.metaText, { color: theme.muted }]}
+              style={[styles.metaText, { color: theme.faint }]}
             >
-              Couvert par {mediaCount(reporting)}
+              publié {age}
             </Text>
-            {age !== '' && (
-              <Text
-                maxFontSizeMultiplier={META_MAX_FONT_SCALE}
-                style={[styles.metaText, { color: theme.faint }]}
-              >
-                publié {age}
-              </Text>
-            )}
-          </View>
+          )}
         </View>
+      </View>
 
-        {/* The image's top corners. A box-none row: the ⓘ's 44 pt hit area
+      {/* The image's top corners. A box-none row: the ⓘ's 44 pt hit area
             must sit inside a parent that spans the width (Android delivers
             no touch outside its parent). Nested in the hero's pressable,
             the credit is the deeper responder: toggling it never opens the
             Story. */}
-        <View pointerEvents="box-none" style={styles.corners}>
-          <View testID="hero-badge-slot" style={styles.badge}>
-            {badge}
-          </View>
-          {imageOutlet != null && <ImageCredit name={imageOutlet.name} />}
+      <View pointerEvents="box-none" style={styles.corners}>
+        <View testID="hero-badge-slot" style={styles.badge}>
+          {badge}
         </View>
-      </CardPressable>
-    </Animated.View>
+        {imageOutlet != null && <ImageCredit name={imageOutlet.name} />}
+      </View>
+    </CardPressable>
   );
 }
 
 const styles = StyleSheet.create({
-  // Full width, square, and under the header's melt.
-  frame: {
-    marginTop: FROST_CLEARANCE,
-  },
-  // The text rides the bottom: a taller card shows more photo above it.
+  // Full width, square, under the header's melt; the text rides the
+  // bottom: a taller card shows more photo above it.
   card: {
+    marginTop: FROST_CLEARANCE,
     justifyContent: 'flex-end',
   },
   text: {
