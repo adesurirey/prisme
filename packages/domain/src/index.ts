@@ -299,3 +299,6 @@ export * from './split-per-outlet.ts';
 // A Story's relative age (« 5 min », « 1h »; spelled out for the web hero).
 export * from './story-age.ts';
 export * from './story-file.ts';
+// « Faits nouveaux » (ADR-0045): the read baseline, write rule, eligibility
+// and retention — shared by the web and the app.
+export * from './trending.ts';
