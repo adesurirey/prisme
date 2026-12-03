@@ -6,13 +6,46 @@
   "storyDay": "2026-12-02",
   "articles": [
     {
+      "id": "146a66b1c88b",
+      "outletId": "rfi",
+      "headline": "Les puces Nvidia font l'objet d'une contrebande vers l'étranger, reconnaît Jensen Huang lors de son audition au Sénat",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261203-les-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-%C3%A9tranger-reconna%C3%AEt-jensen-huang-lors-de-son-audition-au-s%C3%A9nat",
+      "publishedAt": "2026-12-03T17:48:59.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/bb620924-ef3b-11f1-8830-bb901a9e300d/w:1024/p:16x9/AP26337552927634.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "c4fea15bfe2f",
+      "outletId": "liberation",
+      "headline": "Nvidia : Jensen Huang reconnaît que des puces font l’objet d’une contrebande vers l’étranger",
+      "url": "https://www.liberation.fr/lifestyle/hightech/jensen-huang-reconnait-que-des-puces-nvidia-font-lobjet-dune-contrebande-vers-letranger-20261203_OJW37HLMMFEGVNQNVXIPTO43SE/",
+      "publishedAt": "2026-12-03T16:30:12.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "a927e0fb17b4",
+      "outletId": "le-monde",
+      "headline": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet de contrebande vers l’étranger",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html",
+      "publishedAt": "2026-12-03T16:18:48.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/03/1227/0/8192/4096/644/322/60/0/638dca5_ftp-1-304n0h2h2o39-2026-12-03t151621z-1080895273-rc2f0pax5uwe-rtrmadp-3-nvidia-ceo-congress.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "economy",
+      "everFrontPage": true
+    },
+    {
       "id": "c52fa998d427",
       "outletId": "le-figaro",
       "headline": "Affaire Nvidia : Jensen Huang reconnaît à son «grand regret» que des puces font l'objet d'une contrebande vers l'étranger",
       "url": "https://www.lefigaro.fr/conjoncture/affaire-nvidia-jensen-huang-reconnait-a-son-grand-regret-que-des-puces-font-l-objet-d-une-contrebande-vers-l-etranger-20261203",
       "publishedAt": "2026-12-03T15:56:18.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2004_crop/2026/12/03/6efb7dbcf5281c8a66d59433b12ac78fa8710bcedc56da145f67cd1d193f9338.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
@@ -485,6 +518,26 @@
         "droite": 1
       },
       "total": 5
+    },
+    {
+      "start": 1796313600000,
+      "end": 1796317200000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1796317200000,
+      "end": 1796320800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "everInEdition": true,

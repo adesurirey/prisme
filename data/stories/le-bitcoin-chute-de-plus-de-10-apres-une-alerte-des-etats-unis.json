@@ -6,6 +6,28 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "fb7bfde82c74",
+      "outletId": "franceinfo",
+      "headline": "Le bitcoin plonge à son plus bas niveau depuis août 2024, sur fond de craintes liées à des attaques informatiques par IA",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/le-bitcoin-plonge-a-son-plus-bas-niveau-depuis-aout-2024-sur-fond-de-craintes-liees-a-des-attaques-informatiques-par-ia_8312949.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-03T16:15:20.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/gW413irpqaBHmTWKu-c1zVapnDM/0x117:4416x2601/432x243/filters:format(jpg)/2026/12/03/6b1195661bb69407348361.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "be3b4f77f9d5",
+      "outletId": "courrier-international",
+      "headline": "L’IA menace la sécurité des cryptomonnaies et fait vaciller le bitcoin",
+      "url": "https://www.courrierinternational.com/article/cybersecurite-l-ia-menace-la-securite-des-cryptomonnaies-et-fait-vaciller-le-bitcoin_292436",
+      "publishedAt": "2026-12-03T16:06:57.000Z",
+      "imageUrl": "https://focus.courrierinternational.com/2026/11/21/0/0/3500/2209/644/0/60/0/8efea2a_ftp-1-lyn2ojrnfe6y-2026-11-21t053119z-1717565450-rc25soazhhjd-rtrmadp-3-fintech-cryptocurrencies-bitcoin.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "0941d30bfa6e",
       "outletId": "le-parisien",
       "headline": "Alerte américaine sur le chiffrement : le bitcoin perd plus de 10 % de sa valeur, au plus bas depuis mai 2024",
@@ -51,50 +73,10 @@
     }
   ],
   "topicId": "89a0d86464d7",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796216400000,
-      "end": 1796220000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796220000000,
-      "end": 1796223600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796223600000,
-      "end": 1796227200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796227200000,
-      "end": 1796230800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796230800000,
       "end": 1796234400000,
@@ -294,6 +276,70 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796302800000,
+      "end": 1796306400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796306400000,
+      "end": 1796310000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796310000000,
+      "end": 1796313600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796313600000,
+      "end": 1796317200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le bitcoin a atteint son plus bas niveau depuis août 2024 à la suite d'une alerte des autorités américaines.",
+      "Les institutions exigent une mise a niveau urgente des protocoles de chiffrement pour contrer de potentiels piratages par intelligence artificielle."
+    ],
+    "centre": [
+      "Les autorités américaines et la NSA ont mis en garde contre la vulnérabilité des protocoles de chiffrement face aux progrès de l'intelligence artificielle.",
+      "Le bitcoin a chuté de plus de 10 pour cent pour atteindre son niveau le plus bas depuis mai 2024.",
+      "Huit entreprises technologiques soutiennent l'initiative de modernisation des infrastructures de sécurité."
+    ],
+    "droite": [
+      "Le bitcoin a chuté de plus de 10 pour cent après un avertissement des autorités américaines concernant la sécurité des cryptomonnaies.",
+      "Huit géants du secteur technologique, incluant les créateurs de Claude et ChatGPT, s'associent pour demander la mise a niveau rapide des systèmes de chiffrement.",
+      "L'émergence des technologies d'intelligence artificielle ravive les craintes relatives a la sécurité future des actifs numériques, éclipsant les précédentes inquiétudes liées aux ordinateurs quantiques."
+    ]
+  },
+  "differences": [
+    "Les médias de gauche ciblent principalement l'impact sur le cours du bitcoin en contextualisant la baisse par rapport au mois d'août 2024.",
+    "Les médias du centre adoptent une approche synthétique en combinant l'alerte de la NSA, la perte de valeur du bitcoin et le soutien des géants technologiques.",
+    "Les médias de droite insistent particulièrement sur l'implication des créateurs de Claude et ChatGPT ainsi que sur la transition des menaces quantiques vers l'intelligence artificielle."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-03T18:01:32.588Z"
 }

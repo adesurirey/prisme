@@ -6,12 +6,34 @@
   "storyDay": "2026-12-01",
   "articles": [
     {
+      "id": "d8ba25f2ee93",
+      "outletId": "la-croix",
+      "headline": "Guerre en Ukraine : après l’attaque de son ambassade à Kiev, Berlin dénonce une action « irresponsable »",
+      "url": "https://www.la-croix.com/international/guerre-en-ukraine-apres-l-attaque-de-son-ambassade-a-kiev-berlin-denonce-une-action-irresponsable-20261203",
+      "publishedAt": "2026-12-03T17:51:12.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/03/2604716-des-ukrainiens-inspectant-les-dommages-causes-apre.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "8d19c70fefb7",
       "outletId": "humanite",
       "headline": "Guerre en Ukraine : « Moscou veut nous plonger dans le noir et le froid cet hiver », Kiev, la cible constante",
       "url": "https://www.humanite.fr/monde/europe/guerre-en-ukraine-moscou-veut-nous-plonger-dans-le-noir-et-le-froid-cet-hiver-kiev-la-cible-constante",
       "publishedAt": "2026-12-03T14:55:52.000Z",
       "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/p15-ukraine_VEN.jpg?w=1200",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "aafc83d63756",
+      "outletId": "franceinfo",
+      "headline": "L’ambassade d’Allemagne à Kiev était-elle intentionnellement visée par un drone russe ?",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ambassade-d-allemagne-a-kiev-etait-elle-intentionnellement-visee-par-un-drone-russe_8312760.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-03T14:17:50.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/3nnIJL8aeKgCEoxkK2u8DEjNlfg/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/03/6b117489c7479760878926.jpg",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -417,7 +439,7 @@
     }
   ],
   "topicId": "e2d3468bc0ed",
-  "titledArticleCount": 29,
+  "titledArticleCount": 38,
   "section": "world",
   "activity": [
     {
@@ -854,8 +876,38 @@
       "start": 1796306400000,
       "end": 1796310000000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 0,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1796310000000,
+      "end": 1796313600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796313600000,
+      "end": 1796317200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796317200000,
+      "end": 1796320800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
         "droite": 0
       },
       "total": 1

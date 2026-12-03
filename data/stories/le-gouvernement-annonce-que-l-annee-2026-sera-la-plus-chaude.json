@@ -6,6 +6,29 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "abb4d0eea49f",
+      "outletId": "mediapart",
+      "headline": "Climat: l’année 2026 sera la plus chaude jamais enregistrée en France",
+      "url": "https://www.mediapart.fr/journal/ecologie/031226/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france",
+      "publishedAt": "2026-12-03T16:52:31.000Z",
+      "imageUrl": "https://static.mediapart.fr/etmagine/default/files/2026/12/03/261201-img-chaleur-france-record.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "68f6865488c0",
+      "outletId": "le-monde",
+      "headline": "Réchauffement climatique : 2026, l’année la plus chaude enregistrée en France, « préfigure l’avenir »",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/03/rechauffement-climatique-2026-l-annee-la-plus-chaude-enregistree-en-france-prefigure-l-avenir_6817918_3244.html",
+      "publishedAt": "2026-12-03T16:34:22.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/03/672/0/8064/4032/644/322/60/0/91c35f6_upload-1-gsjgzct0p22w-afp-20260709-b9ql9ht-v2-highres-franceenvironmentheatwavedrought.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
+    },
+    {
       "id": "2afd7e7a75d2",
       "outletId": "humanite",
       "headline": "L’année 2026 est la plus chaude jamais enregistrée en France",
@@ -164,20 +187,10 @@
     }
   ],
   "topicId": "8cb082b7fbda",
-  "titledArticleCount": 12,
+  "titledArticleCount": 16,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796227200000,
-      "end": 1796230800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796230800000,
       "end": 1796234400000,
@@ -407,29 +420,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796313600000,
+      "end": 1796317200000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "La ministre de l’Écologie Monique Barbut a présenté le bilan climatique annuel confirmant que 2026 s'impose comme l'année la plus chaude enregistrée.",
-      "Le panorama climatique publié ce jeudi met en lumière une succession de canicules à répétition sur l'ensemble du territoire."
+      "La ministre de l’Écologie Monique Barbut a présenté le bilan climatique annuel confirmant que l’année 2026 sera la plus chaude jamais enregistrée en France, avec une température moyenne estimée à 15 °C.",
+      "Météo-France évalue l’anomalie thermique à + 3,3 °C par rapport à la période préindustrielle, illustrant l’intensification de la crise climatique au cours de la dernière décennie.",
+      "Le bilan met en lumière une multitude d’événements extrêmes, incluant des sécheresses historiques, des vagues de chaleur et des incendies généralisés imputables aux activités humaines."
     ],
     "centre": [
-      "Le gouvernement a officialisé que 2026 sera l'année la plus chaude jamais mesurée en France, avec une température moyenne estimée à 15 °C.",
-      "L'été 2026 a battu des records historiques de chaleur et a été marqué par de multiples épisodes caniculaires selon les données communiquées par les autorités."
+      "Le gouvernement a dévoilé jeudi 3 décembre le bilan climatique dressé par Météo-France et l’Office national des forêts, qualifiant l’année 2026 de « plus chaude jamais enregistrée en France ».",
+      "La température moyenne s'établit à 15 °C, illustrant une tendance aux aléas extrêmes qui préfigure l'avenir selon les autorités.",
+      "La ministre de la Transition écologique a souligné la récurrence des canicules et des impacts majeurs observés tout au long de l'année."
     ],
     "droite": [
-      "La ministre de la Transition écologique Monique Barbut a annoncé lors d'une conférence de presse que 2026 atteindra une température moyenne de 15 °C.",
-      "Le bilan climatique fait état d'un triste record historique avec 100 000 hectares partis en fumée au cours de l'été.",
-      "Une anomalie de +3,3 °C est relevée par rapport à l'ère pré-industrielle, dont 1,9 °C sont directement attribués au changement climatique par Météo-France."
+      "La ministre de la Transition écologique Monique Barbut a annoncé lors d'une conférence de presse que 2026 atteindra une température moyenne de 15 °C, soit une anomalie de +3,3 °C par rapport à l'ère préindustrielle.",
+      "Le bilan officiel fait état d’un triste record historique avec 100.000 hectares partis en fumée durant l'été, équivalant à 140.000 terrains de football.",
+      "Météo-France attribue environ 1,9 °C de cette hausse directement au changement climatique lié aux émissions de charbon, de pétrole et de gaz fossile."
     ]
   },
   "differences": [
-    "Les médias de gauche privilégient un rappel factuel des annonces de la ministre de l'Écologie Monique Barbut en insistant sur la récurrence des épisodes caniculaires.",
-    "Les médias du centre adoptent une approche institutionnelle sobre en reprenant les données officielles du ministère et les constats de Météo-France.",
-    "Les médias de droite accordent une place centrale aux détails chiffrés du bilan, en particulier l'anomalie thermique de +3,3 °C et le bilan des incendies estivaux."
+    "La gauche insiste lourdement sur l'intensification du chaos climatique global et l'urgence de l'action à travers le prisme des crises écologiques successives.",
+    "Le centre adopte un ton institutionnel en reprenant les annonces gouvernementales tout en soulignant la dimension prospective du réchauffement.",
+    "La droite accorde une place centrale aux chiffres précis des dégâts matériels, notamment l'ampleur des surfaces brûlées cet été et la part imputée aux énergies fossiles par Météo-France."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 12,
-  "summarizedAt": "2026-12-03T11:02:33.576Z"
+  "summarizedArticleCount": 16,
+  "summarizedAt": "2026-12-03T18:01:32.588Z"
 }

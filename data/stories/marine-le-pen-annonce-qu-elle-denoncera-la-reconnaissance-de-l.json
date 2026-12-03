@@ -6,6 +6,16 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "ea87e08e420a",
+      "outletId": "causeur",
+      "headline": "Marine Le Pen veut revenir sur la reconnaissance de la Palestine: la rupture avec Macron est consommée",
+      "url": "https://www.causeur.fr/marine-le-pen-reconnaissance-palestine-rupture-macron-338565",
+      "publishedAt": "2026-12-03T16:48:33.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "4e945ee7f474",
       "outletId": "le-jdd",
       "headline": "Présidentielle : Marine Le Pen dénoncera la reconnaissance de l’État palestinien en cas de victoire",
@@ -88,16 +98,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796227200000,
-      "end": 1796230800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796230800000,
       "end": 1796234400000,
@@ -327,31 +327,38 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1796313600000,
+      "end": 1796317200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La candidate du Rassemblement national a déclaré devant l'Association de la presse diplomatique qu'elle reviendrait sur la décision prise par Emmanuel Macron en septembre 2025.",
-      "Elle a qualifié la reconnaissance de la Palestine d'« état Hamas » et a affirmé que cette mesure revenait à conforter l'organisation islamiste.",
-      "La presse de gauche a souligné que cette position s'inscrivait dans la ligne politique traditionnelle du parti d'extrême droite vis-à-vis d'Israël."
+      "La candidate du Rassemblement national a annoncé devant l'Association de la presse diplomatique qu'elle reviendrait sur la reconnaissance de la Palestine si elle accédait à la présidence.",
+      "Elle a qualifié cette décision prise par Emmanuel Macron en septembre 2025 d'acte renforçant le Hamas et a parlé d'un « État terroriste à la main du Hamas »."
     ],
     "centre": [
-      "Marine Le Pen a officialisé son intention d'annuler la reconnaissance de l'État de Palestine si elle accède à la présidence en 2027.",
-      "La décision initiale avait été formalisée par Emmanuel Macron à la tribune de l'Assemblée générale des Nations unies le 22 septembre 2025.",
-      "La dirigeante nationaliste a estimé que le calendrier choisi par l'exécutif français avait eu pour effet de renforcer le Hamas."
+      "Marine Le Pen a officialisé son intention de dénoncer la reconnaissance de l'État de Palestine par la France en cas de victoire à l'élection présidentielle de 2027.",
+      "Cette prise de position marque sa volonté de rompre avec la diplomatie menée par Emmanuel Macron depuis l'officialisation de cette reconnaissance à l'ONU en septembre 2025."
     ],
     "droite": [
-      "La candidate à la présidentielle de 2027 a annoncé son opposition formelle au choix diplomatique opéré par la France en septembre 2025.",
-      "Devant des journalistes, elle a justifié son refus en affirmant qu'elle ne souhaitait pas accorder de légitimité à un « état terroriste ».",
-      "Tout en promettant d'abroger la mesure en cas de victoire, elle a réitéré son attachement de principe à la solution à deux États."
+      "La candidate frontiste a déclaré qu'elle dénoncerait la reconnaissance de l'État palestinien formalisée par Emmanuel Macron à l'ONU en septembre 2025 si elle remportait le scrutin présidentiel.",
+      "L'Opinion précise qu'elle rejette l'idée d'un « état Hamas » tout en affirmant soutenir une solution à deux États, tandis que les autres titres soulignent la rupture diplomatique totale avec l'exécutif."
     ]
   },
   "differences": [
-    "La gauche axe son traitement sur la dénonciation des prises de position de la candidate du Rassemblement national, qualifiant ses arguments de rhétorique alignée sur les thèses israéliennes.",
-    "Le centre adopte un angle factuel et institutionnel en se concentrant sur les déclarations de Marine Le Pen concernant la décision diplomatique prise par Emmanuel Macron en 2025.",
-    "La droite privilégie une couverture axée sur les enjeux de l'élection présidentielle de 2027, tout en détaillant les nuances apportées par la candidate sur la solution à deux États."
+    "La gauche relaye l'annonce en insistant sur la reprise d'une rhétorique hostile et qualifie sévèrement les termes employés par la candidate à l'égard de la Palestine.",
+    "Le centre se focalise sur l'annonce pure et simple de cette mesure présidentielle et sur la rupture programmée de la ligne diplomatique française.",
+    "La droite analyse l'annonce comme un tournant majeur pour la diplomatie de 2027, le centre droit apportant la nuance des justifications de la candidate sur sa vision d'un « état Hamas »."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-03T15:01:33.984Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-03T18:01:32.588Z"
 }

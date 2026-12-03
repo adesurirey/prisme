@@ -1,10 +1,31 @@
 {
   "id": "e962787c9362",
   "slug": "des-fouilles-sont-menees-chez-un-suspect-dans-le-lot-et-garonne",
-  "title": "Des fouilles sont menées chez un suspect dans le Lot-et-Garonne dans le cadre de la disparition de Marion Wagon",
+  "title": "Disparition de Marion Wagon : les enquêteurs mènent des fouilles chez un suspect lié à un autre cold case",
   "createdAt": "2026-12-03T17:01:35.102Z",
   "storyDay": "2026-12-03",
   "articles": [
+    {
+      "id": "eab05517621d",
+      "outletId": "franceinfo",
+      "headline": "Disparition de Marion Wagon en 1996 : les enquêteurs ont mis fin aux fouilles entamées lundi",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-en-1996-les-enqueteurs-ont-mis-fin-aux-fouilles-entamees-lundi_8313147.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-03T17:52:37.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/0pIAFLpBrWqrb1D1WndsNZZwINI/0x189:2900x1820/432x243/filters:format(jpg)/2026/12/03/6b11a7db20b70267724121.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "1b1f472654e3",
+      "outletId": "liberation",
+      "headline": "Disparition de Marion Wagon : le nom de l’agriculteur chez qui ont eu lieu des fouilles cité dans un autre cold case",
+      "url": "https://www.liberation.fr/societe/police-justice/disparition-de-marion-wagon-le-nom-de-lagriculteur-chez-qui-ont-lieu-des-fouilles-cite-dans-un-autre-cold-case-20261203_FSKJSJBT4JB7HDO7L35Y6ALY4Q/",
+      "publishedAt": "2026-12-03T17:41:41.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "7a9b8c62df81",
       "outletId": "20-minutes",
@@ -62,20 +83,10 @@
     }
   ],
   "topicId": "d1ea53cc6cb7",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796230800000,
-      "end": 1796234400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796234400000,
       "end": 1796238000000,
@@ -305,6 +316,37 @@
         "droite": 2
       },
       "total": 3
+    },
+    {
+      "start": 1796317200000,
+      "end": 1796320800000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Les gendarmes ont mené des fouilles pendant plusieurs jours sur la propriété d'un septuagénaire dans le cadre de la disparition de Marion Wagon en 1996.",
+      "Le propriétaire des terres explorées avait déjà été auditionné sept ans plus tôt pour une autre disparition non élucidée.",
+      "L'Humanité précise que le suspect est également mis en cause pour des agressions sexuelles sur mineurs commises dans les années 1980.",
+      "L'enquête sur cet enlèvement est désormais transférée au pôle cold case rattaché au parquet de Nanterre."
+    ],
+    "droite": [
+      "Des fouilles d'envergure ont été conduites sur les terres d'un arboriculteur de 76 ans à Sérignac-sur-Garonne dans le Lot-et-Garonne.",
+      "Le passé judiciaire du suspect relance les soupçons sur son implication potentielle dans d'autres affaires non élucidées, dont la disparition d'Hélène Loubradou en 1989.",
+      "Causeur évoque l'hypothèse d'une piste menant à un tueur en série, tout en rappelant qu'aucun lien criminel n'est formellement établi à ce stade.",
+      "TF1 Info et CNews soulignent que le profil de l'agriculteur et ses auditions passées mobilisent l'attention des enquêteurs du pôle cold case."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur le profil inquiétant du suspect et ses antécédents d'agressions sur mineurs, tout en soulignant le transfert du dossier au pôle cold case.",
+    "La droite envisage l'hypothèse criminelle d'un tueur en série en insistant sur le parcours judiciaire du suspect et les liens potentiels avec l'affaire Hélène Loubradou."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-03T18:01:32.588Z"
 }
