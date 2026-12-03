@@ -6,6 +6,39 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "e909b5b29af5",
+      "outletId": "europe-1",
+      "headline": "Inondations dans l'Himalaya : le bilan officiel au Népal passe à 5.366 morts",
+      "url": "https://www.europe1.fr/international/inondations-dans-lhimalaya-le-bilan-officiel-au-nepal-passe-a-5366-morts-1249958?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-03T05:46:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/03/06/afp_20261202_shrestha-100dayso261202_nptuo_v1_highres_100daysoftibetnepalfloods_2_6b11018b81bc6.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "a7bcd2715318",
+      "outletId": "bfmtv",
+      "headline": "Inondations au Népal: les autorités déclarent mortes 3.915 personnes portées disparues après des semaines de recherches infructueuses",
+      "url": "https://www.bfmtv.com/international/asie/inondations-au-nepal-les-autorites-declarent-mortes-3-915-persones-portees-disparues-apres-des-semaines-de-recherches_AD-202612030125.html",
+      "publishedAt": "2026-12-03T05:33:59.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5F9h2bk0ZqAl_XffnCfFCI0-ujw=/0x106:2048x1258/800x0/images/Nepal-2339676.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "a1c2c16997e5",
+      "outletId": "franceinfo",
+      "headline": "Le bilan de l'inondation catastrophique du 26 août au Népal passe à 5 366 morts, après la décision de déclarer mortes 3 915 personnes portées disparues",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/crues-meurtrieres-au-nepal-et-au-tibet/le-bilan-officiel-de-l-inondation-catastrophique-du-26-aout-au-nepal-passe-a-5-366-morts-apres-la-decision-de-declarer-mortes-3-915-personnes-portees-disparues_8312052.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-03T05:12:44.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/xBpfknjKqJhnXbJceEmOxSe4Awc/0x285:5472x3363/432x243/filters:format(jpg)/2026/12/03/6b10f9ff141d2820112514.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "bc6676d43220",
       "outletId": "le-parisien",
       "headline": "Après trois mois de recherches, les 3900 disparus dans les inondations au Népal déclarés morts, le bilan monte à 5366 décès",
@@ -29,7 +62,7 @@
     }
   ],
   "topicId": "bf284b308cdf",
-  "titledArticleCount": 2,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -267,11 +300,36 @@
       "start": 1796274000000,
       "end": 1796277600000,
       "counts": {
-        "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "gauche": 1,
+        "centre": 2,
+        "droite": 1
       },
-      "total": 1
+      "total": 4
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le bilan des inondations survenues le 26 août au Népal s'établit désormais à 5.366 morts côté népalais.",
+      "Cette mise à jour résulte de la décision administrative de comptabiliser parmi les décès 3.915 personnes jusqu'alors portées disparues.",
+      "Les médias d'État chinois avaient fait état en septembre de 43 morts et 519 disparus au Tibet, sans actualisation depuis."
+    ],
+    "centre": [
+      "Les autorités népalaises ont acté le décès de 3.915 personnes disparues après des semaines de recherches restées infructueuses.",
+      "Cette décision administrative, prise plus de trois mois après la catastrophe, porte le bilan global à 5.366 morts.",
+      "Le dernier bilan provisoire combiné intègre à la fois les corps retrouvés et les disparus désormais considérés comme décédés."
+    ],
+    "droite": [
+      "Le bilan des inondations du 26 août dans l'Himalaya a bondi à 5.366 morts du côté népalais.",
+      "Le chef de l'autorité en charge des situations d'urgence a confirmé que 3.915 disparus ont été déclarés morts avec l'aval du gouvernement.",
+      "Les autorités ont évité une simple addition des chiffres pour écarter les éventuels doublons avec les corps et fragments de corps déjà récupérés."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur les données géographiques globales en intégrant les derniers chiffres connus du côté tibétain.",
+    "Le centre met en avant la durée des recherches infructueuses pour expliquer le changement de statut des personnes disparues.",
+    "La droite insiste sur les précisions méthodologiques fournies par l'autorité de gestion des urgences concernant l'évitement des doublons."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-03T06:01:36.063Z"
 }
