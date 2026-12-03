@@ -1,6 +1,11 @@
 import { BASELINE_VERSION, READ_RETENTION_MS } from '@prisme/domain';
-import { act, renderHook, waitFor } from '@testing-library/react-native';
-import type { ReactNode } from 'react';
+import {
+  act,
+  render,
+  renderHook,
+  waitFor,
+} from '@testing-library/react-native';
+import { type ReactNode, useEffect } from 'react';
 
 import {
   READ_BASELINE_STORAGE_KEY,
@@ -137,6 +142,29 @@ describe('useReadBaseline (issue #210, ADR-0045)', () => {
     await waitFor(() =>
       expect(Object.keys(storage.stored().stories).sort()).toEqual([
         'fresh',
+        'old',
+      ]),
+    );
+  });
+
+  test('a read recorded by a child as the provider mounts lands on top of the stored baseline', async () => {
+    const storage = memoryStorage({
+      [READ_BASELINE_STORAGE_KEY]: blob({ old: [1, Date.now()] }),
+    });
+    function RecordOnMount() {
+      const { recordRead } = useReadBaseline();
+      useEffect(() => recordRead('first', 3), [recordRead]);
+      return null;
+    }
+    await render(
+      <ReadBaselineProvider storage={storage}>
+        <RecordOnMount />
+      </ReadBaselineProvider>,
+    );
+
+    await waitFor(() =>
+      expect(Object.keys(storage.stored().stories).sort()).toEqual([
+        'first',
         'old',
       ]),
     );

@@ -101,22 +101,30 @@ export function ReadBaselineProvider({
   const queue = useRef<Promise<void> | null>(null);
   const active = useRef(true);
 
-  useEffect(() => {
-    active.current = true;
-    queue.current = readBaseline(storage).then((stored) => {
+  // The load starts once, from whichever comes first: the provider's own
+  // effect or a child's read (children's effects run before the parent's,
+  // so a Story screen mounting with the provider can record first).
+  const load = useCallback(() => {
+    queue.current ??= readBaseline(storage).then((stored) => {
       latest.current = stored;
       if (!active.current) return;
       setBaseline(stored);
       setReady(true);
     });
+    return queue.current;
+  }, [storage]);
+
+  useEffect(() => {
+    active.current = true;
+    load();
     return () => {
       active.current = false;
     };
-  }, [storage]);
+  }, [load]);
 
   const recordRead = useCallback(
     (id: string, summarizedAt: number | null) => {
-      queue.current = (queue.current ?? Promise.resolve()).then(() => {
+      queue.current = load().then(() => {
         const next = recordReadInto(
           latest.current,
           id,
@@ -131,7 +139,7 @@ export function ReadBaselineProvider({
           .catch(() => undefined);
       });
     },
-    [storage],
+    [load, storage],
   );
 
   const value = useMemo<ReadBaselineValue>(
