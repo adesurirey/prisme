@@ -6,13 +6,36 @@
   "storyDay": "2026-12-01",
   "articles": [
     {
+      "id": "d54acafca7fd",
+      "outletId": "le-figaro",
+      "headline": "Guerre en Ukraine : Berlin convoque l'ambassadeur de Russie en Allemagne après une attaque de drones sur son ambassade à Kiev",
+      "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-berlin-convoque-l-ambassadeur-de-russie-en-allemagne-apres-une-attaque-de-drones-sur-son-ambassade-a-kiev-20261203",
+      "publishedAt": "2026-12-03T08:58:48.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/03/aed4ea9ba1bc3192e7ebb82dbecbb624ba6dae14d518f7ca4d6469f12290d1ad.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "3b90c1ef77a9",
+      "outletId": "la-croix",
+      "headline": "Guerre en Ukraine : frappe meurtrière à Kiev ; Berlin convoque l’ambassadeur de Russie",
+      "url": "https://www.la-croix.com/international/ukraine-russie-jour-1744-point-conflit-ukrainien-poutine-aujourdhui-20261203",
+      "publishedAt": "2026-12-03T08:38:12.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/03/2604154-les-secouristes-ukrainiens-tentent-d-eteindre-un-i.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "3cf503919a5c",
       "outletId": "le-figaro",
       "headline": "Guerre en Ukraine : Kiev riposte à l’attaque sanglante de Moscou, des centaines de drones lancés vers la Russie",
       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-riposte-a-l-attaque-sanglante-de-moscou-des-centaines-de-drones-lances-vers-la-russie-20261203",
       "publishedAt": "2026-12-03T07:43:50.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2045_crop/2026/12/03/d46dba0c50341b09bf5e9de59663c569a81e18a855935b7ab59b4b68b541ab8f.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -710,6 +733,16 @@
         "droite": 1
       },
       "total": 4
+    },
+    {
+      "start": 1796284800000,
+      "end": 1796288400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "everInEdition": true,
