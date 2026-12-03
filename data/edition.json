@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-03T02:01:30.550Z",
+  "builtAt": "2026-12-03T03:01:30.904Z",
   "latestStories": [
     {
       "id": "ad0240e66f3a",
@@ -8,6 +8,17 @@
       "createdAt": "2026-12-03T02:01:30.550Z",
       "storyDay": "2026-12-03",
       "articles": [
+        {
+          "id": "279298416c9b",
+          "outletId": "le-monde",
+          "headline": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher révèle un député démocrate",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+          "publishedAt": "2026-12-03T02:59:45.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/11/26/297/0/3570/1785/644/322/60/0/4b07115_ftp-1-odcq7i375bnk-2026-11-26t033544z-1982193230-rc2138aaf62x-rtrmadp-3-nvidia-ceo-usa-intelligence.JPG",
+          "frontPage": false,
+          "kind": "news",
+          "section": "economy"
+        },
         {
           "id": "3fad72c713aa",
           "outletId": "le-parisien",
@@ -38,13 +49,14 @@
           "url": "https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-alice-huang-avait-demande-a-jensen-huang-de-l-embaucher-20261203",
           "publishedAt": "2026-12-03T01:34:59.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/1879x1326_crop/2026/12/03/19f583cd8221f6116b2bfce3e6fa71dbbe30312fa8f88e1e1e9708d71e9558a1.jpg",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "economy"
+          "section": "economy",
+          "everFrontPage": true
         }
       ],
       "topicId": "7903e946343e",
-      "titledArticleCount": 3,
+      "titledArticleCount": 4,
       "section": "economy",
       "everInEdition": true,
       "activity": [
@@ -282,11 +294,11 @@
           "start": 1796263200000,
           "end": 1796266800000,
           "counts": {
-            "gauche": 0,
+            "gauche": 1,
             "centre": 1,
             "droite": 0
           },
-          "total": 1
+          "total": 2
         }
       ]
     },
@@ -315,9 +327,10 @@
           "url": "https://www.lefigaro.fr/sports/football/football-l-ancien-international-bresilien-palhinha-meurt-a-58-ans-dans-un-accident-de-voiture-20261203",
           "publishedAt": "2026-12-03T01:08:05.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/1080x607_crop/2026/12/03/11988a94704f53239a644199e9da342e333a797af425142c817317e1200f5062.jpg",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "sport"
+          "section": "sport",
+          "everFrontPage": true
         }
       ],
       "topicId": "e24d3c3bcf9b",
@@ -1476,6 +1489,282 @@
             "droite": 0
           },
           "total": 1
+        }
+      ]
+    },
+    {
+      "id": "15d35874c786",
+      "slug": "le-ministre-americain-des-transports-pointe-un-prestataire",
+      "title": "Le ministre américain des Transports pointe un prestataire après le trafic aérien paralysé aux États-Unis",
+      "createdAt": "2026-12-03T03:01:30.904Z",
+      "storyDay": "2026-12-02",
+      "articles": [
+        {
+          "id": "8c9ba3339804",
+          "outletId": "le-figaro",
+          "headline": "Trafic aérien paralysé aux États-Unis : le ministre américain des Transports pointe un prestataire",
+          "url": "https://www.lefigaro.fr/international/trafic-aerien-paralyse-aux-etats-unis-le-ministre-americain-des-transports-pointe-un-prestataire-20261202",
+          "publishedAt": "2026-12-02T21:47:14.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/02/36c0bdf4e2e56fa97f6304778481af36b0adc03ea166f369b538735fa7ceaf60.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "d38587686e4f",
+          "outletId": "europe-1",
+          "headline": "Annulation des vols aux États-Unis : le ministre américain des transports pointe un prestataire",
+          "url": "https://www.europe1.fr/international/annulation-des-vols-aux-etats-unis-le-ministre-americain-des-transports-pointe-un-prestataire-1249847?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-02T21:43:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Drapeaux/etats_unis_credits_matthias_balk_dpa_dpa_picture-alliance_via_afp_69b2fce2cdebe.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "15d35874c786",
+      "titledArticleCount": 2,
+      "section": "world",
+      "activity": [
+        {
+          "start": 1796162400000,
+          "end": 1796166000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796166000000,
+          "end": 1796169600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796169600000,
+          "end": 1796173200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796173200000,
+          "end": 1796176800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796176800000,
+          "end": 1796180400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796180400000,
+          "end": 1796184000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796184000000,
+          "end": 1796187600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796187600000,
+          "end": 1796191200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796191200000,
+          "end": 1796194800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796194800000,
+          "end": 1796198400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796198400000,
+          "end": 1796202000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796202000000,
+          "end": 1796205600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796205600000,
+          "end": 1796209200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796209200000,
+          "end": 1796212800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796212800000,
+          "end": 1796216400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796216400000,
+          "end": 1796220000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796220000000,
+          "end": 1796223600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796223600000,
+          "end": 1796227200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796227200000,
+          "end": 1796230800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796230800000,
+          "end": 1796234400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796234400000,
+          "end": 1796238000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796238000000,
+          "end": 1796241600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796241600000,
+          "end": 1796245200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796245200000,
+          "end": 1796248800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 2
+          },
+          "total": 2
         }
       ]
     },
@@ -10399,6 +10688,282 @@
       "summarizedAt": "2026-12-02T20:01:41.619Z"
     },
     {
+      "id": "db2560bbaab4",
+      "slug": "la-justice-relaxe-les-ex-dirigeants-de-frichti-dans-le-proces",
+      "title": "La justice relaxe les ex-dirigeants de Frichti dans le procès pour travail dissimulé",
+      "createdAt": "2026-12-03T03:01:30.904Z",
+      "storyDay": "2026-12-02",
+      "articles": [
+        {
+          "id": "b69cbbf1629f",
+          "outletId": "humanite",
+          "headline": "Les ex-dirigeants de Frichti relaxés par la justice après des accusations de travail dissimulé, les parties civiles annoncent faire appel",
+          "url": "https://www.humanite.fr/social-et-economie/justice/les-ex-dirigeants-de-frichti-relaxes-par-la-justice-apres-des-accusations-de-travail-dissimule-les-parties-civiles-annoncent-faire-appel",
+          "publishedAt": "2026-12-02T16:20:25.000Z",
+          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/p13-Frichti-_JEU.jpg?w=1200",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "8b7fb1226779",
+          "outletId": "challenges",
+          "headline": "« Il est possible que cette décision ne soit pas comprise » : les fondateurs de la start-up de livraison de repas Frichti relaxés dans le procès pour travail dissimulé",
+          "url": " https://www.challenges.fr/entreprise/il-est-possible-que-cette-decision-ne-soit-pas-comprise-les-fondateurs-de-la-start-up-de-livraison-de-repas-frichti-relaxes-dans-le-proces-pour-travail-dissimule_647342 ",
+          "publishedAt": "2026-12-02T13:30:00.000Z",
+          "imageUrl": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F65778.HR_0.jpg%3FVersionId%3DvmkWDEumVq9ziG2WGK7o4P_QAECOeTUa",
+          "frontPage": false,
+          "kind": "news",
+          "section": "economy"
+        }
+      ],
+      "topicId": "db2560bbaab4",
+      "titledArticleCount": 2,
+      "section": "economy",
+      "activity": [
+        {
+          "start": 1796144400000,
+          "end": 1796148000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796148000000,
+          "end": 1796151600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796151600000,
+          "end": 1796155200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796155200000,
+          "end": 1796158800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796158800000,
+          "end": 1796162400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796162400000,
+          "end": 1796166000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796166000000,
+          "end": 1796169600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796169600000,
+          "end": 1796173200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796173200000,
+          "end": 1796176800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796176800000,
+          "end": 1796180400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796180400000,
+          "end": 1796184000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796184000000,
+          "end": 1796187600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796187600000,
+          "end": 1796191200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796191200000,
+          "end": 1796194800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796194800000,
+          "end": 1796198400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796198400000,
+          "end": 1796202000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796202000000,
+          "end": 1796205600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796205600000,
+          "end": 1796209200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796209200000,
+          "end": 1796212800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796212800000,
+          "end": 1796216400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796216400000,
+          "end": 1796220000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796220000000,
+          "end": 1796223600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796223600000,
+          "end": 1796227200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796227200000,
+          "end": 1796230800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
       "id": "88ba5da0c684",
       "slug": "la-planete-depasse-le-seuil-de-2-c-de-rechauffement-en-novembre",
       "title": "La planète dépasse le seuil de 2 °C de réchauffement en novembre, une première",
@@ -15243,6 +15808,307 @@
       "summarizedAt": "2026-12-02T20:01:41.619Z"
     },
     {
+      "id": "ad0240e66f3a",
+      "slug": "alice-huang-a-demande-a-jensen-huang-de-l-embaucher-chez-nvidia",
+      "title": "Alice Huang a demandé à Jensen Huang de l’embaucher chez Nvidia",
+      "createdAt": "2026-12-03T02:01:30.550Z",
+      "storyDay": "2026-12-03",
+      "articles": [
+        {
+          "id": "279298416c9b",
+          "outletId": "le-monde",
+          "headline": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher révèle un député démocrate",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+          "publishedAt": "2026-12-03T02:59:45.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/11/26/297/0/3570/1785/644/322/60/0/4b07115_ftp-1-odcq7i375bnk-2026-11-26t033544z-1982193230-rc2138aaf62x-rtrmadp-3-nvidia-ceo-usa-intelligence.JPG",
+          "frontPage": false,
+          "kind": "news",
+          "section": "economy"
+        },
+        {
+          "id": "3fad72c713aa",
+          "outletId": "le-parisien",
+          "headline": "Scandale Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher, avant que le directeur juridique ne le déconseille",
+          "url": "https://www.leparisien.fr/international/etats-unis/scandale-nvidia-alice-huang-a-demande-a-jensen-huang-de-lembaucher-avant-que-le-directeur-juridique-ne-le-deconseille-03-12-2026-ZDM34WFIA5E6VI5BLJNMHVU2HA.php",
+          "publishedAt": "2026-12-03T02:01:30.550Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "economy"
+        },
+        {
+          "id": "75142e4615fe",
+          "outletId": "ouest-france",
+          "headline": "Affaire Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher",
+          "url": "https://www.ouest-france.fr/monde/chine/affaire-nvidia-alice-huang-a-demande-a-jensen-huang-de-lembaucher-f0e425de-eeb7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-03T01:44:30.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTg2MDQ3YTVjZjMzMTVlZGE2MzJhNDg5NTY4MDAzODE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d5e8a680134c32b6964ed4905d8079eea2aa604c9bf65f29db87f8db6baf1d6d",
+          "frontPage": true,
+          "kind": "news",
+          "section": "economy",
+          "everFrontPage": true
+        },
+        {
+          "id": "2439c440c22b",
+          "outletId": "le-figaro",
+          "headline": "Affaire Nvidia : Alice Huang avait demandé à Jensen Huang de l’embaucher",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-alice-huang-avait-demande-a-jensen-huang-de-l-embaucher-20261203",
+          "publishedAt": "2026-12-03T01:34:59.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1879x1326_crop/2026/12/03/19f583cd8221f6116b2bfce3e6fa71dbbe30312fa8f88e1e1e9708d71e9558a1.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "economy",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "7903e946343e",
+      "titledArticleCount": 4,
+      "section": "economy",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796180400000,
+          "end": 1796184000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796184000000,
+          "end": 1796187600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796187600000,
+          "end": 1796191200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796191200000,
+          "end": 1796194800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796194800000,
+          "end": 1796198400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796198400000,
+          "end": 1796202000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796202000000,
+          "end": 1796205600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796205600000,
+          "end": 1796209200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796209200000,
+          "end": 1796212800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796212800000,
+          "end": 1796216400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796216400000,
+          "end": 1796220000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796220000000,
+          "end": 1796223600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796223600000,
+          "end": 1796227200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796227200000,
+          "end": 1796230800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796230800000,
+          "end": 1796234400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796234400000,
+          "end": 1796238000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796238000000,
+          "end": 1796241600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796241600000,
+          "end": 1796245200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796245200000,
+          "end": 1796248800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796248800000,
+          "end": 1796252400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796252400000,
+          "end": 1796256000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796256000000,
+          "end": 1796259600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796259600000,
+          "end": 1796263200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1796263200000,
+          "end": 1796266800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
       "id": "852dbbdd6026",
       "slug": "une-cour-d-appel-americaine-autorise-l-execution-de-l-auteur-de",
       "title": "Une cour d'appel américaine autorise l'exécution de Nidal Hasan, auteur de la tuerie de Fort Hood",
@@ -17967,295 +18833,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 16,
       "summarizedAt": "2026-12-02T20:01:41.619Z"
-    },
-    {
-      "id": "ad0240e66f3a",
-      "slug": "alice-huang-a-demande-a-jensen-huang-de-l-embaucher-chez-nvidia",
-      "title": "Alice Huang a demandé à Jensen Huang de l’embaucher chez Nvidia",
-      "createdAt": "2026-12-03T02:01:30.550Z",
-      "storyDay": "2026-12-03",
-      "articles": [
-        {
-          "id": "3fad72c713aa",
-          "outletId": "le-parisien",
-          "headline": "Scandale Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher, avant que le directeur juridique ne le déconseille",
-          "url": "https://www.leparisien.fr/international/etats-unis/scandale-nvidia-alice-huang-a-demande-a-jensen-huang-de-lembaucher-avant-que-le-directeur-juridique-ne-le-deconseille-03-12-2026-ZDM34WFIA5E6VI5BLJNMHVU2HA.php",
-          "publishedAt": "2026-12-03T02:01:30.550Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "75142e4615fe",
-          "outletId": "ouest-france",
-          "headline": "Affaire Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher",
-          "url": "https://www.ouest-france.fr/monde/chine/affaire-nvidia-alice-huang-a-demande-a-jensen-huang-de-lembaucher-f0e425de-eeb7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-03T01:44:30.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTg2MDQ3YTVjZjMzMTVlZGE2MzJhNDg5NTY4MDAzODE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d5e8a680134c32b6964ed4905d8079eea2aa604c9bf65f29db87f8db6baf1d6d",
-          "frontPage": true,
-          "kind": "news",
-          "section": "economy",
-          "everFrontPage": true
-        },
-        {
-          "id": "2439c440c22b",
-          "outletId": "le-figaro",
-          "headline": "Affaire Nvidia : Alice Huang avait demandé à Jensen Huang de l’embaucher",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-alice-huang-avait-demande-a-jensen-huang-de-l-embaucher-20261203",
-          "publishedAt": "2026-12-03T01:34:59.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/1879x1326_crop/2026/12/03/19f583cd8221f6116b2bfce3e6fa71dbbe30312fa8f88e1e1e9708d71e9558a1.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        }
-      ],
-      "topicId": "7903e946343e",
-      "titledArticleCount": 3,
-      "section": "economy",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796180400000,
-          "end": 1796184000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796184000000,
-          "end": 1796187600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796187600000,
-          "end": 1796191200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796191200000,
-          "end": 1796194800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796194800000,
-          "end": 1796198400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796198400000,
-          "end": 1796202000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796202000000,
-          "end": 1796205600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796205600000,
-          "end": 1796209200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796209200000,
-          "end": 1796212800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796212800000,
-          "end": 1796216400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796216400000,
-          "end": 1796220000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796220000000,
-          "end": 1796223600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796223600000,
-          "end": 1796227200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796227200000,
-          "end": 1796230800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796230800000,
-          "end": 1796234400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796234400000,
-          "end": 1796238000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796238000000,
-          "end": 1796241600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796241600000,
-          "end": 1796245200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796245200000,
-          "end": 1796248800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796248800000,
-          "end": 1796252400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796252400000,
-          "end": 1796256000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796256000000,
-          "end": 1796259600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796259600000,
-          "end": 1796263200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1796263200000,
-          "end": 1796266800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ]
     },
     {
       "id": "4b19c69a40d9",
@@ -21593,407 +22170,6 @@
       "summarizedAt": "2026-12-02T20:01:41.619Z"
     },
     {
-      "id": "1723c0c3424a",
-      "slug": "les-deputes-americains-adoptent-une-loi-pour-imposer-la",
-      "title": "Les députés américains adoptent une loi pour imposer la publication de tous les documents de l'affaire Epstein",
-      "createdAt": "2026-12-02T02:01:44.665Z",
-      "storyDay": "2026-12-02",
-      "articles": [
-        {
-          "id": "0dae97254dca",
-          "outletId": "la-croix",
-          "headline": "Affaire Epstein : le Congrès américain adopte une loi pour forcer la publication de documents",
-          "url": "https://www.la-croix.com/affaire-epstein-le-congres-americain-adopte-une-nouvelle-loi-pour-forcer-la-publication-de-documents-20261202",
-          "publishedAt": "2026-12-02T21:30:00.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/02/2603817-le-dome-du-capitole-de-washington-siege-du-congres.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "142823950ded",
-          "outletId": "bfmtv",
-          "headline": "Affaire Epstein: le Congrès américain veut forcer le ministère de la Justice à rendre publics davantage de documents",
-          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/affaire-epstein-le-congres-americain-veut-forcer-le-ministere-de-la-justice-a-rendre-publics-davantage-de-documents_AD-202612020897.html",
-          "publishedAt": "2026-12-02T20:26:51.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JE8rPF0aTg--qmAYZe_vkji1Tpk=/0x0:1920x1080/800x0/images/Le-pedocriminelle-americain-Jeffrey-Epstein-2236417.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "fc86324645b0",
-          "outletId": "franceinfo",
-          "headline": "Le Congrès américain adopte une nouvelle loi pour forcer la publication de documents sur l'affaire Epstein",
-          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-adopte-une-nouvelle-loi-pour-forcer-la-publication-de-documents-sur-l-affaire-epstein_8311596.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-02T19:28:16.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/p1qsqoAfPl0lUH__artWFKQIWpk/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/02/6b1067b0785ae525900321.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "653e7097f6f9",
-          "outletId": "huffpost",
-          "headline": "Les parlementaires américains veulent forcer l’administration Trump à publier des documents sur Jeffrey Epstein",
-          "url": "https://www.huffingtonpost.fr/international/article/les-parlementaires-americains-veulent-forcer-l-administration-trump-a-publier-des-documents-sur-jeffrey-epstein_368362.html",
-          "publishedAt": "2026-12-02T18:44:31.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2026/03/05/430/0/8256/4644/0/0/60/0/75d7830_upload-1-hal8fomorczf-afp-20260219-raa-epsteind260219-npjee-v1-highres-epsteindocumentsarrestexprince.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "3f771a564504",
-          "outletId": "liberation",
-          "headline": "Affaire Epstein : le Congrès vote une loi pour forcer la publication de nouveaux documents, Trump sous pression",
-          "url": "https://www.liberation.fr/international/amerique/affaire-epstein-le-congres-vote-une-loi-pour-forcer-la-publication-de-nouveaux-documents-trump-sous-pression-20261202_3YGC4LOFVBAG7BXYEUZRXHMT2I/",
-          "publishedAt": "2026-12-02T17:21:06.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "2049c3427209",
-          "outletId": "france-24",
-          "headline": "États-Unis : le Congrès adopte une nouvelle loi pour forcer la transparence sur le dossier Epstein",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261202-affaire-epstein",
-          "publishedAt": "2026-12-02T17:11:31.000Z",
-          "imageUrl": "https://s.france24.com/media/display/6ab58276-ee73-11f1-b8f6-7347ce762d59/w:1024/p:16x9/71a47dcc70e8117bc8948cc59f18c192251588b9.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "ff3b9cc48103",
-          "outletId": "le-figaro",
-          "headline": "Affaire Epstein : le Congrès américain vote un nouveau texte pour imposer au ministère de la Justice la divulgation de documents supplémentaires",
-          "url": "https://www.lefigaro.fr/international/affaire-epstein-le-congres-americain-vote-un-nouveau-texte-pour-imposer-au-ministere-de-la-justice-la-divulgation-de-documents-supplementaires-20261202",
-          "publishedAt": "2026-12-02T17:07:22.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/02/337e7b17ca8ef881faa0b83623cb7a815076cae4f34033ff69bf269ebc672c9c.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "a1ceb005de70",
-          "outletId": "ouest-france",
-          "headline": "Le dossier Epstein sera-t-il enfin publié en intégralité ? Cinq questions sur le vote sans appel des députés américains",
-          "url": "https://www.ouest-france.fr/monde/etats-unis/jeffrey-epstein/etats-unis-le-dossier-epstein-sera-t-il-enfin-publie-en-integralite-cinq-questions-sur-le-vote-sans-appel-des-deputes-americains-da70dda4-ee37-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-02T12:50:15.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmJjYzg5ZmZmMDg3Mzc4N2Q3ODRkNTNlN2E4YTM2NTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6b957de07ee06d7d1b5ab2d67d134a8abf13c1f942e9175c39979f649c301581",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "dd1d23e6862c",
-          "outletId": "ouest-france",
-          "headline": "États-Unis : la Chambre des représentants approuve un texte obligeant la publication de documents liés à Jeffrey Epstein",
-          "url": "https://www.ouest-france.fr/monde/etats-unis/jeffrey-epstein/etats-unis-la-chambre-des-representants-approuve-un-texte-obligeant-la-publication-de-documents-lies-a-jeffrey-epstein-2266ce50-edfe-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-02T03:26:41.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDgxMjkyNDgwMDNjZTA3ZTVhNWQwNmU3OTJjZTViY2U?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e93deb7ab7837d6d11388e56149ed93b72a2f4c72551e4a20a87227cfb4f1400",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "88552f82511f",
-          "outletId": "le-parisien",
-          "headline": "Les députés américains adoptent une loi forçant l’administration Trump à diffuser tous les documents de l’affaire Epstein",
-          "url": "https://www.leparisien.fr/international/etats-unis/les-deputes-americains-adoptent-une-loi-forcant-ladministration-trump-a-diffuser-tous-les-documents-de-laffaire-epstein-02-12-2026-R5SE2RH3FFGY7PQXDBW3SRS4JI.php",
-          "publishedAt": "2026-12-02T02:01:44.665Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "31f8f7368f6a",
-          "outletId": "le-figaro",
-          "headline": "Affaire Epstein : les députés américains adoptent une loi pour forcer la diffusion de tous les documents",
-          "url": "https://www.lefigaro.fr/international/affaire-epstein-les-deputes-americains-adoptent-une-loi-pour-forcer-la-diffusion-de-tous-les-documents-20261202",
-          "publishedAt": "2026-12-02T01:34:02.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/02/6730db7a281a27e381bdd799dd69a91507ae6107089266ac836217ab7474b7e9.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "1723c0c3424a",
-      "titledArticleCount": 10,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796162400000,
-          "end": 1796166000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796166000000,
-          "end": 1796169600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796169600000,
-          "end": 1796173200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796173200000,
-          "end": 1796176800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1796176800000,
-          "end": 1796180400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796180400000,
-          "end": 1796184000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796184000000,
-          "end": 1796187600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796187600000,
-          "end": 1796191200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796191200000,
-          "end": 1796194800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796194800000,
-          "end": 1796198400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796198400000,
-          "end": 1796202000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796202000000,
-          "end": 1796205600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796205600000,
-          "end": 1796209200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796209200000,
-          "end": 1796212800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796212800000,
-          "end": 1796216400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796216400000,
-          "end": 1796220000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796220000000,
-          "end": 1796223600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796223600000,
-          "end": 1796227200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796227200000,
-          "end": 1796230800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796230800000,
-          "end": 1796234400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 3
-        },
-        {
-          "start": 1796234400000,
-          "end": 1796238000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796238000000,
-          "end": 1796241600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796241600000,
-          "end": 1796245200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796245200000,
-          "end": 1796248800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le Congrès américain a adopté à la quasi-unanimité un projet de loi contraignant l'administration de Donald Trump à publier les documents restants de l'affaire Jeffrey Epstein.",
-          "Le texte voté par la Chambre des représentants vise à lever le voile sur l'intégralité des dossiers concernant le pédocriminel mort en prison en 2019.",
-          "La question des liens passés entre Donald Trump et Jeffrey Epstein est relancée, plaçant le président américain sous pression pour promulguer ou non ce texte."
-        ],
-        "centre": [
-          "Les députés américains ont voté une nouvelle loi pour obliger le ministère de la Justice à diffuser en totalité les documents liés au dossier de Jeffrey Epstein.",
-          "Cette décision fait suite à une première publication partielle jugée insuffisante et accentue la pression sur l'administration de Donald Trump.",
-          "Le texte a recueilli un large consensus au Congrès, notamment une adoption à l'unanimité au Sénat, et permettrait aux victimes de poursuivre le ministère en cas d'entrave."
-        ],
-        "droite": [
-          "Les parlementaires américains ont voté un texte contraignant le ministère de la Justice à divulguer des pièces supplémentaires concernant le financier Jeffrey Epstein.",
-          "Cette initiative intervient un an après une première série de publications et accentue la pression politique sur l'administration de Donald Trump."
-        ]
-      },
-      "differences": [
-        "La gauche insiste lourdement sur la pression politique directe exercée sur Donald Trump et rappelle explicitement ses liens passés avec le pédocriminel.",
-        "Le centre privilégie une approche institutionnelle et factuelle en détaillant les rouages juridiques du texte et les recours possibles pour les victimes contre le ministère de la Justice.",
-        "La droite adopte un ton plus neutre et factuel en se concentrant sur la chronologie du dossier et la pression institutionnelle exercée sur l'administration Trump sans insister sur les accusations personnelles."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 10,
-      "summarizedAt": "2026-12-02T21:01:35.731Z"
-    },
-    {
       "id": "9b2a3bc626dc",
       "slug": "un-pretre-est-mis-en-examen-pour-viol-et-agression-sexuelle-en",
       "title": "Un prêtre est mis en examen pour viol et agression sexuelle en Saône-et-Loire",
@@ -22848,9 +23024,10 @@
           "url": "https://www.lefigaro.fr/sports/football/football-l-ancien-international-bresilien-palhinha-meurt-a-58-ans-dans-un-accident-de-voiture-20261203",
           "publishedAt": "2026-12-03T01:08:05.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/1080x607_crop/2026/12/03/11988a94704f53239a644199e9da342e333a797af425142c817317e1200f5062.jpg",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "sport"
+          "section": "sport",
+          "everFrontPage": true
         }
       ],
       "topicId": "e24d3c3bcf9b",
@@ -23698,6 +23875,407 @@
           "total": 2
         }
       ]
+    },
+    {
+      "id": "1723c0c3424a",
+      "slug": "les-deputes-americains-adoptent-une-loi-pour-imposer-la",
+      "title": "Les députés américains adoptent une loi pour imposer la publication de tous les documents de l'affaire Epstein",
+      "createdAt": "2026-12-02T02:01:44.665Z",
+      "storyDay": "2026-12-02",
+      "articles": [
+        {
+          "id": "0dae97254dca",
+          "outletId": "la-croix",
+          "headline": "Affaire Epstein : le Congrès américain adopte une loi pour forcer la publication de documents",
+          "url": "https://www.la-croix.com/affaire-epstein-le-congres-americain-adopte-une-nouvelle-loi-pour-forcer-la-publication-de-documents-20261202",
+          "publishedAt": "2026-12-02T21:30:00.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2026/12/02/2603817-le-dome-du-capitole-de-washington-siege-du-congres.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "142823950ded",
+          "outletId": "bfmtv",
+          "headline": "Affaire Epstein: le Congrès américain veut forcer le ministère de la Justice à rendre publics davantage de documents",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/affaire-epstein-le-congres-americain-veut-forcer-le-ministere-de-la-justice-a-rendre-publics-davantage-de-documents_AD-202612020897.html",
+          "publishedAt": "2026-12-02T20:26:51.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JE8rPF0aTg--qmAYZe_vkji1Tpk=/0x0:1920x1080/800x0/images/Le-pedocriminelle-americain-Jeffrey-Epstein-2236417.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "fc86324645b0",
+          "outletId": "franceinfo",
+          "headline": "Le Congrès américain adopte une nouvelle loi pour forcer la publication de documents sur l'affaire Epstein",
+          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-adopte-une-nouvelle-loi-pour-forcer-la-publication-de-documents-sur-l-affaire-epstein_8311596.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-02T19:28:16.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/p1qsqoAfPl0lUH__artWFKQIWpk/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/02/6b1067b0785ae525900321.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "653e7097f6f9",
+          "outletId": "huffpost",
+          "headline": "Les parlementaires américains veulent forcer l’administration Trump à publier des documents sur Jeffrey Epstein",
+          "url": "https://www.huffingtonpost.fr/international/article/les-parlementaires-americains-veulent-forcer-l-administration-trump-a-publier-des-documents-sur-jeffrey-epstein_368362.html",
+          "publishedAt": "2026-12-02T18:44:31.000Z",
+          "imageUrl": "https://focus.huffingtonpost.fr/2026/03/05/430/0/8256/4644/0/0/60/0/75d7830_upload-1-hal8fomorczf-afp-20260219-raa-epsteind260219-npjee-v1-highres-epsteindocumentsarrestexprince.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "3f771a564504",
+          "outletId": "liberation",
+          "headline": "Affaire Epstein : le Congrès vote une loi pour forcer la publication de nouveaux documents, Trump sous pression",
+          "url": "https://www.liberation.fr/international/amerique/affaire-epstein-le-congres-vote-une-loi-pour-forcer-la-publication-de-nouveaux-documents-trump-sous-pression-20261202_3YGC4LOFVBAG7BXYEUZRXHMT2I/",
+          "publishedAt": "2026-12-02T17:21:06.000Z",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "2049c3427209",
+          "outletId": "france-24",
+          "headline": "États-Unis : le Congrès adopte une nouvelle loi pour forcer la transparence sur le dossier Epstein",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261202-affaire-epstein",
+          "publishedAt": "2026-12-02T17:11:31.000Z",
+          "imageUrl": "https://s.france24.com/media/display/6ab58276-ee73-11f1-b8f6-7347ce762d59/w:1024/p:16x9/71a47dcc70e8117bc8948cc59f18c192251588b9.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "ff3b9cc48103",
+          "outletId": "le-figaro",
+          "headline": "Affaire Epstein : le Congrès américain vote un nouveau texte pour imposer au ministère de la Justice la divulgation de documents supplémentaires",
+          "url": "https://www.lefigaro.fr/international/affaire-epstein-le-congres-americain-vote-un-nouveau-texte-pour-imposer-au-ministere-de-la-justice-la-divulgation-de-documents-supplementaires-20261202",
+          "publishedAt": "2026-12-02T17:07:22.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/02/337e7b17ca8ef881faa0b83623cb7a815076cae4f34033ff69bf269ebc672c9c.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "a1ceb005de70",
+          "outletId": "ouest-france",
+          "headline": "Le dossier Epstein sera-t-il enfin publié en intégralité ? Cinq questions sur le vote sans appel des députés américains",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/jeffrey-epstein/etats-unis-le-dossier-epstein-sera-t-il-enfin-publie-en-integralite-cinq-questions-sur-le-vote-sans-appel-des-deputes-americains-da70dda4-ee37-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-02T12:50:15.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmJjYzg5ZmZmMDg3Mzc4N2Q3ODRkNTNlN2E4YTM2NTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6b957de07ee06d7d1b5ab2d67d134a8abf13c1f942e9175c39979f649c301581",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "dd1d23e6862c",
+          "outletId": "ouest-france",
+          "headline": "États-Unis : la Chambre des représentants approuve un texte obligeant la publication de documents liés à Jeffrey Epstein",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/jeffrey-epstein/etats-unis-la-chambre-des-representants-approuve-un-texte-obligeant-la-publication-de-documents-lies-a-jeffrey-epstein-2266ce50-edfe-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-02T03:26:41.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDgxMjkyNDgwMDNjZTA3ZTVhNWQwNmU3OTJjZTViY2U?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e93deb7ab7837d6d11388e56149ed93b72a2f4c72551e4a20a87227cfb4f1400",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "88552f82511f",
+          "outletId": "le-parisien",
+          "headline": "Les députés américains adoptent une loi forçant l’administration Trump à diffuser tous les documents de l’affaire Epstein",
+          "url": "https://www.leparisien.fr/international/etats-unis/les-deputes-americains-adoptent-une-loi-forcant-ladministration-trump-a-diffuser-tous-les-documents-de-laffaire-epstein-02-12-2026-R5SE2RH3FFGY7PQXDBW3SRS4JI.php",
+          "publishedAt": "2026-12-02T02:01:44.665Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "31f8f7368f6a",
+          "outletId": "le-figaro",
+          "headline": "Affaire Epstein : les députés américains adoptent une loi pour forcer la diffusion de tous les documents",
+          "url": "https://www.lefigaro.fr/international/affaire-epstein-les-deputes-americains-adoptent-une-loi-pour-forcer-la-diffusion-de-tous-les-documents-20261202",
+          "publishedAt": "2026-12-02T01:34:02.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/02/6730db7a281a27e381bdd799dd69a91507ae6107089266ac836217ab7474b7e9.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "1723c0c3424a",
+      "titledArticleCount": 10,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796162400000,
+          "end": 1796166000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796166000000,
+          "end": 1796169600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796169600000,
+          "end": 1796173200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796173200000,
+          "end": 1796176800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1796176800000,
+          "end": 1796180400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796180400000,
+          "end": 1796184000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796184000000,
+          "end": 1796187600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796187600000,
+          "end": 1796191200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796191200000,
+          "end": 1796194800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796194800000,
+          "end": 1796198400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796198400000,
+          "end": 1796202000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796202000000,
+          "end": 1796205600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796205600000,
+          "end": 1796209200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796209200000,
+          "end": 1796212800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796212800000,
+          "end": 1796216400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796216400000,
+          "end": 1796220000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796220000000,
+          "end": 1796223600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796223600000,
+          "end": 1796227200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796227200000,
+          "end": 1796230800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796230800000,
+          "end": 1796234400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 3
+        },
+        {
+          "start": 1796234400000,
+          "end": 1796238000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796238000000,
+          "end": 1796241600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796241600000,
+          "end": 1796245200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796245200000,
+          "end": 1796248800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le Congrès américain a adopté à la quasi-unanimité un projet de loi contraignant l'administration de Donald Trump à publier les documents restants de l'affaire Jeffrey Epstein.",
+          "Le texte voté par la Chambre des représentants vise à lever le voile sur l'intégralité des dossiers concernant le pédocriminel mort en prison en 2019.",
+          "La question des liens passés entre Donald Trump et Jeffrey Epstein est relancée, plaçant le président américain sous pression pour promulguer ou non ce texte."
+        ],
+        "centre": [
+          "Les députés américains ont voté une nouvelle loi pour obliger le ministère de la Justice à diffuser en totalité les documents liés au dossier de Jeffrey Epstein.",
+          "Cette décision fait suite à une première publication partielle jugée insuffisante et accentue la pression sur l'administration de Donald Trump.",
+          "Le texte a recueilli un large consensus au Congrès, notamment une adoption à l'unanimité au Sénat, et permettrait aux victimes de poursuivre le ministère en cas d'entrave."
+        ],
+        "droite": [
+          "Les parlementaires américains ont voté un texte contraignant le ministère de la Justice à divulguer des pièces supplémentaires concernant le financier Jeffrey Epstein.",
+          "Cette initiative intervient un an après une première série de publications et accentue la pression politique sur l'administration de Donald Trump."
+        ]
+      },
+      "differences": [
+        "La gauche insiste lourdement sur la pression politique directe exercée sur Donald Trump et rappelle explicitement ses liens passés avec le pédocriminel.",
+        "Le centre privilégie une approche institutionnelle et factuelle en détaillant les rouages juridiques du texte et les recours possibles pour les victimes contre le ministère de la Justice.",
+        "La droite adopte un ton plus neutre et factuel en se concentrant sur la chronologie du dossier et la pression institutionnelle exercée sur l'administration Trump sans insister sur les accusations personnelles."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 10,
+      "summarizedAt": "2026-12-02T21:01:35.731Z"
     },
     {
       "id": "66bb4324326b",
@@ -28960,6 +29538,396 @@
       "summarizedAt": "2026-12-02T20:01:41.619Z"
     },
     {
+      "id": "0640e385394e",
+      "slug": "la-chine-a-teste-une-nouvelle-arme-dans-l-espace-selon-le",
+      "title": "La Chine a testé une nouvelle arme dans l'espace selon le Pentagone",
+      "createdAt": "2026-12-02T12:01:44.003Z",
+      "storyDay": "2026-12-02",
+      "articles": [
+        {
+          "id": "a26ff0f37c0d",
+          "outletId": "le-monde",
+          "headline": "Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html",
+          "publishedAt": "2026-12-02T18:30:08.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/11/20/0/0/4908/2454/644/322/60/0/ae24652_ftp-1-2ktdlbk19pbv-877c57030a97433884b508781ca5d6b8-0-dacff4c05e8d4395a11e47734d9ae2ba.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "22b80425167c",
+          "outletId": "ouest-france",
+          "headline": "La Chine a testé une nouvelle arme dans l’espace susceptible de « menacer la sécurité nationale des États-Unis », selon le Pentagone",
+          "url": "https://www.ouest-france.fr/sciences/espace/la-chine-a-teste-une-nouvelle-arme-dans-lespace-susceptible-de-menacer-la-securite-nationale-des-etats-unis-selon-le-pentagone-67a801b0-ee3e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-02T11:47:31.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzYxMjE0ZDM2NGE2N2QyM2NjNWVlNjE2Mzg4ODY0YTU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2b704fe0999069ed4c842afe51c42325c71944651780df173552941cbe04c0de",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "b7dcda4280bf",
+          "outletId": "tf1-info",
+          "headline": "La Chine a récemment testé une nouvelle arme dans l'espace, selon le Pentagone",
+          "url": "https://www.tf1info.fr/international/la-chine-a-recemment-teste-une-nouvelle-arme-dans-l-espace-selon-le-pentagone-2479447.html",
+          "publishedAt": "2026-12-02T11:39:42.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/683/drapeau-chine-chinois-a2514a-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "27ad59f9c6fd",
+          "outletId": "rfi",
+          "headline": "La Chine «a testé une nouvelle arme dans l'espace», selon un responsable du Pentagone",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261202-la-chine-a-test%C3%A9-une-nouvelle-arme-dans-l-espace-selon-un-responsable-du-pentagone",
+          "publishedAt": "2026-12-02T11:26:30.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/90dbb9c4-ee42-11f1-9a82-1991d4929b54/w:1024/p:16x9/AP070312040481.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "4a2480c41d58",
+          "outletId": "rfi",
+          "headline": "La Chine «a testé une nouvelle arme dans l'espace», selon un responsable du Pentagone",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261202-la-chine-a-test%C3%A9-une-nouvelle-arme-dans-l-espace-selon-un-responsable-du-pentagone",
+          "publishedAt": "2026-12-02T11:26:30.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/90dbb9c4-ee42-11f1-9a82-1991d4929b54/w:1024/p:16x9/AP070312040481.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "b56fc55f6504",
+          "outletId": "la-croix",
+          "headline": "La Chine a testé une nouvelle arme dans l’espace, selon le Pentagone",
+          "url": "https://www.la-croix.com/international/la-chine-a-teste-une-nouvelle-arme-dans-l-espace-selon-le-pentagone-20261202",
+          "publishedAt": "2026-12-02T11:24:04.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2026/12/02/2603398-sans-fournir-de-details-le-pentagone-a-confirme-me.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "6b92cd4cf984",
+          "outletId": "20-minutes",
+          "headline": "La Chine a testé une nouvelle arme dans l’espace, selon le Pentagone",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4267320-20261202-chine-teste-nouvelle-arme-espace-selon-pentagone?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-02T11:12:17.000Z",
+          "imageUrl": "https://img.20mn.fr/YN2yZ-VYQJC3jBBk-tDkoyk/1200x768_la-chine-a-developpe-des-capacites-d-armement-dans-l-espace-a-confirme-le",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "e0f793539a36",
+          "outletId": "france-24",
+          "headline": "Le Pentagone affirme que la Chine a testé une nouvelle arme dans l'espace",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261202-le-pentagone-affirme-que-la-chine-a-test%C3%A9-une-nouvelle-arme-dans-l-espace",
+          "publishedAt": "2026-12-02T11:04:32.000Z",
+          "imageUrl": "https://s.france24.com/media/display/29627092-ee3a-11f1-be16-2196f73d5710/w:1024/p:16x9/AP26332627323085.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "e4734182c40b",
+          "outletId": "le-figaro",
+          "headline": "La Chine a récemment testé une nouvelle arme dans l’espace, selon le Pentagone",
+          "url": "https://www.lefigaro.fr/international/la-chine-a-recemment-teste-une-nouvelle-arme-dans-l-espace-selon-le-pentagone-20261202",
+          "publishedAt": "2026-12-02T10:53:08.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/02/4d0aaa9dea0b7b5541c339235e333af8fd94e33df377b35fc40b22d414702502.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "e6d237111d2c",
+          "outletId": "cnews",
+          "headline": "La Chine a testé une nouvelle arme dans l’espace qui pourrait «menacer la sécurité» des Etats-Unis selon le Pentagone",
+          "url": "https://www.cnews.fr/monde/2026-12-02/la-chine-teste-une-nouvelle-arme-dans-lespace-qui-pourrait-menacer-la-securite-des",
+          "publishedAt": "2026-12-02T10:35:50.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/whatsapp_image_2026-12-02_at_11.34.30_6b0ff4bf211f3.jpeg?h=d6cae04b&itok=f3vaGxo9",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "0640e385394e",
+      "titledArticleCount": 10,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796151600000,
+          "end": 1796155200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796155200000,
+          "end": 1796158800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796158800000,
+          "end": 1796162400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796162400000,
+          "end": 1796166000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796166000000,
+          "end": 1796169600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796169600000,
+          "end": 1796173200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796173200000,
+          "end": 1796176800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796176800000,
+          "end": 1796180400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796180400000,
+          "end": 1796184000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796184000000,
+          "end": 1796187600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796187600000,
+          "end": 1796191200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796191200000,
+          "end": 1796194800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796194800000,
+          "end": 1796198400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796198400000,
+          "end": 1796202000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796202000000,
+          "end": 1796205600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796205600000,
+          "end": 1796209200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 2
+          },
+          "total": 2
+        },
+        {
+          "start": 1796209200000,
+          "end": 1796212800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 5,
+            "droite": 1
+          },
+          "total": 7
+        },
+        {
+          "start": 1796212800000,
+          "end": 1796216400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796216400000,
+          "end": 1796220000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796220000000,
+          "end": 1796223600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796223600000,
+          "end": 1796227200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796227200000,
+          "end": 1796230800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796230800000,
+          "end": 1796234400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796234400000,
+          "end": 1796238000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le Pentagone accuse la Chine d'un test d'arme spatiale survenu fin octobre.",
+          "L'annonce coïncide avec un débat budgétaire sur l'US Space Force et la reconnaissance récente par Washington d'armes orbitales similaires."
+        ],
+        "centre": [
+          "Le Pentagone confirme qu'un essai d'arme spatiale chinoise a eu lieu en orbite terrestre basse fin octobre.",
+          "Les autorités américaines qualifient cette technologie de menace potentielle pour la sécurité nationale, tandis que Donald Trump relativise en évoquant les propres tests américains."
+        ],
+        "droite": [
+          "Un responsable du Pentagone confirme un test d'arme spatiale par la Chine, illustrant la militarisation croissante de l'espace.",
+          "CNews précise que l'essai implique un système cinétique capable d'attaquer des satellites à l'aide de missiles ou de projectiles."
+        ]
+      },
+      "differences": [
+        "La gauche contextualise l'annonce par les débats budgétaires de l'US Space Force et le parallèle avec les propres capacités orbitales américaines.",
+        "Le centre rapporte factuellement les déclarations du Pentagone sur la menace nationale tout en incluant la réaction de Donald Trump qui banalise les essais.",
+        "La droite accentue la dimension conflictuelle en décrivant l'espace comme un nouveau champ de bataille, CNews détaillant précisément la nature cinétique des armes."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 10,
+      "summarizedAt": "2026-12-02T20:01:41.619Z"
+    },
+    {
       "id": "1723c0c3424a",
       "slug": "les-deputes-americains-adoptent-une-loi-pour-imposer-la",
       "title": "Les députés américains adoptent une loi pour imposer la publication de tous les documents de l'affaire Epstein",
@@ -29359,396 +30327,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 10,
       "summarizedAt": "2026-12-02T21:01:35.731Z"
-    },
-    {
-      "id": "0640e385394e",
-      "slug": "la-chine-a-teste-une-nouvelle-arme-dans-l-espace-selon-le",
-      "title": "La Chine a testé une nouvelle arme dans l'espace selon le Pentagone",
-      "createdAt": "2026-12-02T12:01:44.003Z",
-      "storyDay": "2026-12-02",
-      "articles": [
-        {
-          "id": "a26ff0f37c0d",
-          "outletId": "le-monde",
-          "headline": "Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force",
-          "url": "https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html",
-          "publishedAt": "2026-12-02T18:30:08.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/11/20/0/0/4908/2454/644/322/60/0/ae24652_ftp-1-2ktdlbk19pbv-877c57030a97433884b508781ca5d6b8-0-dacff4c05e8d4395a11e47734d9ae2ba.jpg",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "22b80425167c",
-          "outletId": "ouest-france",
-          "headline": "La Chine a testé une nouvelle arme dans l’espace susceptible de « menacer la sécurité nationale des États-Unis », selon le Pentagone",
-          "url": "https://www.ouest-france.fr/sciences/espace/la-chine-a-teste-une-nouvelle-arme-dans-lespace-susceptible-de-menacer-la-securite-nationale-des-etats-unis-selon-le-pentagone-67a801b0-ee3e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-02T11:47:31.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzYxMjE0ZDM2NGE2N2QyM2NjNWVlNjE2Mzg4ODY0YTU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2b704fe0999069ed4c842afe51c42325c71944651780df173552941cbe04c0de",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "b7dcda4280bf",
-          "outletId": "tf1-info",
-          "headline": "La Chine a récemment testé une nouvelle arme dans l'espace, selon le Pentagone",
-          "url": "https://www.tf1info.fr/international/la-chine-a-recemment-teste-une-nouvelle-arme-dans-l-espace-selon-le-pentagone-2479447.html",
-          "publishedAt": "2026-12-02T11:39:42.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/683/drapeau-chine-chinois-a2514a-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "27ad59f9c6fd",
-          "outletId": "rfi",
-          "headline": "La Chine «a testé une nouvelle arme dans l'espace», selon un responsable du Pentagone",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261202-la-chine-a-test%C3%A9-une-nouvelle-arme-dans-l-espace-selon-un-responsable-du-pentagone",
-          "publishedAt": "2026-12-02T11:26:30.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/90dbb9c4-ee42-11f1-9a82-1991d4929b54/w:1024/p:16x9/AP070312040481.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "4a2480c41d58",
-          "outletId": "rfi",
-          "headline": "La Chine «a testé une nouvelle arme dans l'espace», selon un responsable du Pentagone",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261202-la-chine-a-test%C3%A9-une-nouvelle-arme-dans-l-espace-selon-un-responsable-du-pentagone",
-          "publishedAt": "2026-12-02T11:26:30.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/90dbb9c4-ee42-11f1-9a82-1991d4929b54/w:1024/p:16x9/AP070312040481.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "b56fc55f6504",
-          "outletId": "la-croix",
-          "headline": "La Chine a testé une nouvelle arme dans l’espace, selon le Pentagone",
-          "url": "https://www.la-croix.com/international/la-chine-a-teste-une-nouvelle-arme-dans-l-espace-selon-le-pentagone-20261202",
-          "publishedAt": "2026-12-02T11:24:04.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/02/2603398-sans-fournir-de-details-le-pentagone-a-confirme-me.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "6b92cd4cf984",
-          "outletId": "20-minutes",
-          "headline": "La Chine a testé une nouvelle arme dans l’espace, selon le Pentagone",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4267320-20261202-chine-teste-nouvelle-arme-espace-selon-pentagone?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-02T11:12:17.000Z",
-          "imageUrl": "https://img.20mn.fr/YN2yZ-VYQJC3jBBk-tDkoyk/1200x768_la-chine-a-developpe-des-capacites-d-armement-dans-l-espace-a-confirme-le",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "e0f793539a36",
-          "outletId": "france-24",
-          "headline": "Le Pentagone affirme que la Chine a testé une nouvelle arme dans l'espace",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261202-le-pentagone-affirme-que-la-chine-a-test%C3%A9-une-nouvelle-arme-dans-l-espace",
-          "publishedAt": "2026-12-02T11:04:32.000Z",
-          "imageUrl": "https://s.france24.com/media/display/29627092-ee3a-11f1-be16-2196f73d5710/w:1024/p:16x9/AP26332627323085.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "e4734182c40b",
-          "outletId": "le-figaro",
-          "headline": "La Chine a récemment testé une nouvelle arme dans l’espace, selon le Pentagone",
-          "url": "https://www.lefigaro.fr/international/la-chine-a-recemment-teste-une-nouvelle-arme-dans-l-espace-selon-le-pentagone-20261202",
-          "publishedAt": "2026-12-02T10:53:08.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/02/4d0aaa9dea0b7b5541c339235e333af8fd94e33df377b35fc40b22d414702502.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "e6d237111d2c",
-          "outletId": "cnews",
-          "headline": "La Chine a testé une nouvelle arme dans l’espace qui pourrait «menacer la sécurité» des Etats-Unis selon le Pentagone",
-          "url": "https://www.cnews.fr/monde/2026-12-02/la-chine-teste-une-nouvelle-arme-dans-lespace-qui-pourrait-menacer-la-securite-des",
-          "publishedAt": "2026-12-02T10:35:50.000Z",
-          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/whatsapp_image_2026-12-02_at_11.34.30_6b0ff4bf211f3.jpeg?h=d6cae04b&itok=f3vaGxo9",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "0640e385394e",
-      "titledArticleCount": 10,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796151600000,
-          "end": 1796155200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796155200000,
-          "end": 1796158800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796158800000,
-          "end": 1796162400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796162400000,
-          "end": 1796166000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796166000000,
-          "end": 1796169600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796169600000,
-          "end": 1796173200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796173200000,
-          "end": 1796176800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796176800000,
-          "end": 1796180400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796180400000,
-          "end": 1796184000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796184000000,
-          "end": 1796187600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796187600000,
-          "end": 1796191200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796191200000,
-          "end": 1796194800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796194800000,
-          "end": 1796198400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796198400000,
-          "end": 1796202000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796202000000,
-          "end": 1796205600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796205600000,
-          "end": 1796209200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 2
-          },
-          "total": 2
-        },
-        {
-          "start": 1796209200000,
-          "end": 1796212800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 5,
-            "droite": 1
-          },
-          "total": 7
-        },
-        {
-          "start": 1796212800000,
-          "end": 1796216400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796216400000,
-          "end": 1796220000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796220000000,
-          "end": 1796223600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796223600000,
-          "end": 1796227200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796227200000,
-          "end": 1796230800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796230800000,
-          "end": 1796234400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796234400000,
-          "end": 1796238000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le Pentagone accuse la Chine d'un test d'arme spatiale survenu fin octobre.",
-          "L'annonce coïncide avec un débat budgétaire sur l'US Space Force et la reconnaissance récente par Washington d'armes orbitales similaires."
-        ],
-        "centre": [
-          "Le Pentagone confirme qu'un essai d'arme spatiale chinoise a eu lieu en orbite terrestre basse fin octobre.",
-          "Les autorités américaines qualifient cette technologie de menace potentielle pour la sécurité nationale, tandis que Donald Trump relativise en évoquant les propres tests américains."
-        ],
-        "droite": [
-          "Un responsable du Pentagone confirme un test d'arme spatiale par la Chine, illustrant la militarisation croissante de l'espace.",
-          "CNews précise que l'essai implique un système cinétique capable d'attaquer des satellites à l'aide de missiles ou de projectiles."
-        ]
-      },
-      "differences": [
-        "La gauche contextualise l'annonce par les débats budgétaires de l'US Space Force et le parallèle avec les propres capacités orbitales américaines.",
-        "Le centre rapporte factuellement les déclarations du Pentagone sur la menace nationale tout en incluant la réaction de Donald Trump qui banalise les essais.",
-        "La droite accentue la dimension conflictuelle en décrivant l'espace comme un nouveau champ de bataille, CNews détaillant précisément la nature cinétique des armes."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 10,
-      "summarizedAt": "2026-12-02T20:01:41.619Z"
     },
     {
       "id": "92812d4a587c",
@@ -34243,410 +34821,6 @@
       "summarizedAt": "2026-12-02T21:01:35.731Z"
     },
     {
-      "id": "181187467067",
-      "slug": "emmanuel-macron-n-exclut-pas-une-candidature-a-l-election",
-      "title": "Emmanuel Macron n'exclut pas une candidature à l'élection présidentielle en 2032 et évoque ses chances face à Marine Le Pen",
-      "createdAt": "2026-12-02T02:01:44.665Z",
-      "storyDay": "2026-12-01",
-      "articles": [
-        {
-          "id": "68496f683b53",
-          "outletId": "franceinfo",
-          "headline": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-02T19:05:49.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/JW1AL4ZokdZH8osyqoekrgs141o/0x0:7425x4176/432x243/filters:format(jpg)/2026/12/02/6b103d7fdef9f231322643.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "3dfc637e7399",
-          "outletId": "lopinion",
-          "headline": "« Sans aucun doute » : Emmanuel Macron juge qu'il pourrait à nouveau battre Marine Le Pen s'il se représentait",
-          "url": "https://www.lopinion.fr/politique/sans-aucun-doute-emmanuel-macron-juge-quil-pourrait-a-nouveau-battre-marine-le-pen-sil-se-representait",
-          "publishedAt": "2026-12-02T16:05:04.000Z",
-          "imageUrl": "https://beymedias.brightspotcdn.com/cd/c4/6a118df44431b2ca2d707cb57d8b/sipa-01319369-000004.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "b2296e9048c0",
-          "outletId": "atlantico",
-          "headline": "Présidentielle 2027 : Emmanuel Macron estime qu’il serait en mesure de battre Marine Le Pen une troisième fois s’il pouvait se représenter",
-          "url": "https://atlantico.fr/article/decryptage/presidentielle-2027-emmanuel-macron-estime-quil-serait-en-mesure-de-battre-marine-le-pen-une-troisieme-fois-sil-pouvait-se-representer",
-          "publishedAt": "2026-12-02T15:59:00.000Z",
-          "imageUrl": "https://atlantico.codexcdn.net/assets/asJXNH6oOoOl4026x.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "4bf8f2c03980",
-          "outletId": "lexpress",
-          "headline": "Emmanuel Macron candidat en 2032 ? Toutes ces fois où le président a ouvert la porte à un retour",
-          "url": "https://www.lexpress.fr/politique/emmanuel-macron-candidat-en-2032-toutes-ces-fois-ou-le-president-a-ouvert-la-porte-a-un-retour-B4C5PV5N2NG4VFDJP6EPRWNGBA/",
-          "publishedAt": "2026-12-02T12:40:00.000Z",
-          "imageUrl": "https://www.lexpress.fr/resizer/v2/UPDTLEGI6BEJREU5O5TEAVAOVU.JPG?auth=cdba3d9af74941b21d9cb07a50bf7f3fa7eed51fee5f0f1c98f99cb054acfe68&smart=true&width=4070&height=2713",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "d404f8babc7a",
-          "outletId": "lopinion",
-          "headline": "« Trop tôt pour le savoir » : Emmanuel Macron n’écarte pas l’idée d’un retour en 2032",
-          "url": "https://www.lopinion.fr/politique/trop-tot-pour-le-savoir-emmanuel-macron-necarte-pas-lidee-dun-retour-en-2032",
-          "publishedAt": "2026-12-02T10:05:27.000Z",
-          "imageUrl": "https://beymedias.brightspotcdn.com/59/e6/6d46cfdf40ddbf3811ee15128adc/sipa-01321926-000038.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "23d9b9efded1",
-          "outletId": "le-monde",
-          "headline": "Face au risque de son effacement, Emmanuel Macron multiplie les interventions dans le débat politique et n’exclut pas de se représenter en 2032",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
-          "publishedAt": "2026-12-02T05:00:12.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/01/111/0/6000/3000/644/322/60/0/34b5ab4_ftp-1-lehoaw3bfoyz-2026-12-01t113945z-794266731-rc2zyoaexn1i-rtrmadp-3-france-politics-macron.JPG",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "35b6c1039189",
-          "outletId": "le-parisien",
-          "headline": "« C’est trop tôt, je ne sais pas encore » : Emmanuel Macron ne ferme pas la porte à un troisième mandat… en 2032",
-          "url": "https://www.leparisien.fr/elections/presidentielle/cest-trop-tot-je-ne-sais-pas-encore-emmanuel-macron-ne-ferme-pas-la-porte-a-un-troisieme-mandat-en-2032-02-12-2026-QVUXESBSRVBFRIJKCUHYGLZSJ4.php",
-          "publishedAt": "2026-12-02T02:01:44.665Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "ab52df5dcc2e",
-          "outletId": "le-monde",
-          "headline": "Emmanuel Macron n’écarte pas l’idée de se représenter à partir de 2032",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/02/emmanuel-macron-n-ecarte-pas-l-idee-de-se-representer-en-2032_6817342_823448.html",
-          "publishedAt": "2026-12-02T00:57:50.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/11/25/0/0/5088/2544/644/322/60/0/d74b192_ftp-1-pyg3b1dlx1ux-2026-11-25t155123z-14444477-rc23voax7vyf-rtrmadp-3-france-politics-farmers.JPG",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "b5619f063403",
-          "outletId": "ouest-france",
-          "headline": "Présidentielle : Emmanuel Macron ne dit pas non à un troisième mandat dans le futur s’il est « la bonne personne au bon moment »",
-          "url": "https://www.ouest-france.fr/politique/emmanuel-macron/presidentielle-emmanuel-macron-ne-dit-pas-non-a-un-troisieme-mandat-dans-le-futur-sil-est-la-bonne-personne-au-bon-moment-fe1db7dc-ede6-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-02T00:36:46.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNmQ3ZjM4OTVmZGNiMjUwNDVlZDIxNmQ0YzYyNDI1NDI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8051f00c944b3f56ea06ee2b5f88f1fb2589075d5fff97b74f9d6f61f90a4e99",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "72312270796f",
-          "outletId": "bfmtv",
-          "headline": "Macron : retour en 2032 ? \"Je ne sais pas encore\" - 01/12",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-macron-retour-en-2032-je-ne-sais-pas-encore-01-12_VN-202612010989.html",
-          "publishedAt": "2026-12-01T23:15:31.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/WYLTCvVcPvUtiPUcELBSJLBR9gA=/0x0:1280x720/800x0/images/Macron-retour-en-2032-Je-ne-sais-pas-encore-01-12-2394145.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "78b5591a2fb4",
-          "outletId": "le-figaro",
-          "headline": "«Je ne sais pas encore» : Emmanuel Macron ne ferme pas la porte à une candidature en 2032",
-          "url": "https://www.lefigaro.fr/politique/je-ne-sais-pas-encore-emmanuel-macron-ne-ferme-pas-la-porte-a-une-candidature-en-2032-20261201",
-          "publishedAt": "2026-12-01T22:37:29.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2004_crop/2026/12/01/6c2b19e9ef45b3fadd0eea09a700412976c6a53cb9a696e7d9a405ac692bd599.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "181187467067",
-      "titledArticleCount": 11,
-      "section": "politics",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796155200000,
-          "end": 1796158800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796158800000,
-          "end": 1796162400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796162400000,
-          "end": 1796166000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1796166000000,
-          "end": 1796169600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796169600000,
-          "end": 1796173200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1796173200000,
-          "end": 1796176800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796176800000,
-          "end": 1796180400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796180400000,
-          "end": 1796184000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796184000000,
-          "end": 1796187600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796187600000,
-          "end": 1796191200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796191200000,
-          "end": 1796194800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796194800000,
-          "end": 1796198400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796198400000,
-          "end": 1796202000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796202000000,
-          "end": 1796205600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796205600000,
-          "end": 1796209200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1796209200000,
-          "end": 1796212800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796212800000,
-          "end": 1796216400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796216400000,
-          "end": 1796220000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796220000000,
-          "end": 1796223600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796223600000,
-          "end": 1796227200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1796227200000,
-          "end": 1796230800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1796230800000,
-          "end": 1796234400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796234400000,
-          "end": 1796238000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796238000000,
-          "end": 1796241600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Emmanuel Macron a affirmé au magazine Time qu'il l'emporterait probablement face à Marine Le Pen s'il pouvait se représenter immédiatement.",
-          "Le chef de l'État multiplie les interventions médiatiques dans le débat politique pour contrer le risque d'un effacement de sa fonction.",
-          "Il n'exclut pas l'éventualité de briguer de nouveau l'Élysée à partir de 2032, tout en déclarant à Politico ignorer s'il sera la personne idoine."
-        ],
-        "centre": [
-          "Interrogé par le Time et Politico, Emmanuel Macron a ouvert la porte à une candidature potentielle pour un troisième mandat en 2032.",
-          "Le président de la République estime qu'il aurait battu Marine Le Pen sans hésitation si les règles constitutionnelles lui avaient permis de concourir en 2027.",
-          "Il a indiqué qu'il était encore trop prématuré pour déterminer s'il incarnerait la bonne personne au bon moment dans six ans."
-        ],
-        "droite": [
-          "Emmanuel Macron a estimé auprès du magazine Time qu'il battrait Marine Le Pen pour la troisième fois s'il pouvait se représenter.",
-          "Il a laissé entrevoir la perspective d'un retour politique à l'Élysée à l'horizon 2032 malgré les limitations constitutionnelles.",
-          "Le président a subordonné sa future candidature aux attentes des Français en matière de projet et de choix de la personne."
-        ]
-      },
-      "differences": [
-        "La gauche analyse ces déclarations à travers le prisme d'une stratégie de survie politique, insistant sur la volonté présidentielle d'éviter l'effacement de sa fin de mandat.",
-        "Le centre adopte un angle chronologique et descriptif, listant les différentes interventions où le président a entrouvert la porte à un retour futur sans trancher.",
-        "La droite se focalise sur la dimension tactique et conflictuelle du retour potentiel, soulignant l'assurance affichée par Emmanuel Macron face à Marine Le Pen."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 11,
-      "summarizedAt": "2026-12-02T23:01:31.079Z"
-    },
-    {
       "id": "91b0d4355388",
       "slug": "christelle-morancais-met-la-pression-sur-edouard-philippe-pour",
       "title": "Christelle Morançais met la pression sur Édouard Philippe pour la présidentielle",
@@ -36284,6 +36458,339 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 5,
       "summarizedAt": "2026-12-03T01:01:26.426Z"
+    },
+    {
+      "id": "d63ab5afb76f",
+      "slug": "teddy-riner-dement-l-abandon-de-sa-candidature-a-l-election",
+      "title": "Teddy Riner dément l'abandon de sa candidature à l'élection présidentielle de 2027 et nomme un directeur de campagne",
+      "createdAt": "2026-12-02T22:02:20.647Z",
+      "storyDay": "2026-12-02",
+      "articles": [
+        {
+          "id": "ebffc4c823ff",
+          "outletId": "le-parisien",
+          "headline": "« J’irai au bout » : Teddy Riner balaie les rumeurs qui évoquent l’abandon de sa candidature à la présidentielle 2027",
+          "url": "https://www.leparisien.fr/elections/presidentielle/jirai-au-bout-teddy-riner-balaie-les-rumeurs-qui-evoquent-labandon-de-sa-candidature-a-la-presidentielle-2027-02-12-2026-NQ7ELMJNDJDKHKHJBNY4HVAPHQ.php",
+          "publishedAt": "2026-12-02T22:02:20.647Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "cac212e3ba30",
+          "outletId": "cnews",
+          "headline": "«J’irai jusqu’au bout» : Teddy Riner met fin aux rumeurs sur un retrait de sa candidature",
+          "url": "https://www.cnews.fr/france/2026-12-02/jirai-jusquau-bout-teddy-riner-met-fin-aux-rumeurs-sur-un-retrait-de-sa",
+          "publishedAt": "2026-12-02T21:52:34.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261117_hl_bvodant_3389529_v1_highres_france2027politicselectionsparismade-taille1200_6b108e6117db2.jpg?h=f692311e&itok=Yy7Ajg5O",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "91d8ff9a02a2",
+          "outletId": "le-figaro",
+          "headline": "«Je n’ai jamais renoncé à un combat» : Teddy Riner balaie les rumeurs de retrait de sa candidature à la présidentielle",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/je-n-ai-jamais-renonce-a-un-combat-teddy-riner-balaie-les-rumeurs-de-retrait-de-sa-candidature-a-la-presidentielle-20261202",
+          "publishedAt": "2026-12-02T21:29:24.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/02/905526ef3594b53b1eace5fb2cc86b03c9df5be4a05ebd17688a6a04f3ec68e9.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
+        {
+          "id": "b5e59b1e8edd",
+          "outletId": "liberation",
+          "headline": "Présidentielle : Teddy Riner dément à nouveau les rumeurs sur son retrait et nomme un directeur de campagne",
+          "url": "https://www.liberation.fr/politique/elections/presidentielle-teddy-riner-dement-a-nouveau-les-rumeurs-sur-son-retrait-et-nomme-un-nouveau-directeur-de-campagne-20261202_VJSCAFWSPZCTBA7UEYH6GXV6KQ/",
+          "publishedAt": "2026-12-02T21:25:50.000Z",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "02683aa90fb0",
+          "outletId": "causeur",
+          "headline": "Présidentielle 2027 : Teddy Riner va-t-il déclarer forfait ?",
+          "url": "https://www.causeur.fr/presidentielle-2027-teddy-riner-va-t-il-declarer-forfait-338485",
+          "publishedAt": "2026-12-02T17:12:21.000Z",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        }
+      ],
+      "topicId": "a7c1f976d6d1",
+      "titledArticleCount": 5,
+      "section": "politics",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796166000000,
+          "end": 1796169600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796169600000,
+          "end": 1796173200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796173200000,
+          "end": 1796176800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796176800000,
+          "end": 1796180400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796180400000,
+          "end": 1796184000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796184000000,
+          "end": 1796187600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796187600000,
+          "end": 1796191200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796191200000,
+          "end": 1796194800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796194800000,
+          "end": 1796198400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796198400000,
+          "end": 1796202000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796202000000,
+          "end": 1796205600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796205600000,
+          "end": 1796209200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796209200000,
+          "end": 1796212800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796212800000,
+          "end": 1796216400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796216400000,
+          "end": 1796220000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796220000000,
+          "end": 1796223600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796223600000,
+          "end": 1796227200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796227200000,
+          "end": 1796230800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796230800000,
+          "end": 1796234400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1796234400000,
+          "end": 1796238000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796238000000,
+          "end": 1796241600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796241600000,
+          "end": 1796245200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796245200000,
+          "end": 1796248800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 2
+          },
+          "total": 3
+        },
+        {
+          "start": 1796248800000,
+          "end": 1796252400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Teddy Riner a réaffirmé ce mercredi 2 décembre qu'il poursuivait sa campagne présidentielle pour l'élection de 2027.",
+          "Le judoka a officialisé la nomination d'un nouveau directeur de campagne pour structurer son équipe.",
+          "Cette annonce intervient sur fond de difficultés internes, marquées par des polémiques et des départs en série."
+        ],
+        "centre": [
+          "Teddy Riner a balayé les rumeurs annonçant un éventuel abandon de sa course à la présidence pour 2027.",
+          "Le candidat a affirmé qu'il irait « jusqu'au bout » de son engagement politique malgré les spéculations."
+        ],
+        "droite": [
+          "Teddy Riner a démenti sur ses réseaux sociaux toute intention de retirer sa candidature à l'élection présidentielle de 2027.",
+          "Le candidat, qui se positionne « ni de gauche, ni de droite », fait face à une baisse dans les sondages.",
+          "La campagne du quintuple champion olympique traverse des turbulences caractérisées par des départs, des polémiques et des difficultés internes."
+        ]
+      },
+      "differences": [
+        "La gauche insiste sur les difficultés internes de l'équipe et la nomination d'un directeur de campagne pour tenter de stabiliser la situation.",
+        "Le centre se focalise strictement sur le démenti factuel du candidat et sa volonté affichée d'aller au terme de sa démarche.",
+        "La droite dramatise les difficultés de la campagne en évoquant une dynamique qui « prend l'eau » et des sondages qualifiés de « au ras des pâquerettes »."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2026-12-02T23:01:31.079Z"
     }
   ]
 }

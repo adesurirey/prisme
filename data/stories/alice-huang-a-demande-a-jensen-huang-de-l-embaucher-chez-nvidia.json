@@ -6,6 +6,17 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "279298416c9b",
+      "outletId": "le-monde",
+      "headline": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher révèle un député démocrate",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+      "publishedAt": "2026-12-03T02:59:45.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/26/297/0/3570/1785/644/322/60/0/4b07115_ftp-1-odcq7i375bnk-2026-11-26t033544z-1982193230-rc2138aaf62x-rtrmadp-3-nvidia-ceo-usa-intelligence.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "3fad72c713aa",
       "outletId": "le-parisien",
       "headline": "Scandale Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher, avant que le directeur juridique ne le déconseille",
@@ -35,13 +46,14 @@
       "url": "https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-alice-huang-avait-demande-a-jensen-huang-de-l-embaucher-20261203",
       "publishedAt": "2026-12-03T01:34:59.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1879x1326_crop/2026/12/03/19f583cd8221f6116b2bfce3e6fa71dbbe30312fa8f88e1e1e9708d71e9558a1.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "economy"
+      "section": "economy",
+      "everFrontPage": true
     }
   ],
   "topicId": "7903e946343e",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -279,11 +291,11 @@
       "start": 1796263200000,
       "end": 1796266800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ]
 }
