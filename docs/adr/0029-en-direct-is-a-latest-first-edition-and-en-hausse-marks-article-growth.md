@@ -90,3 +90,6 @@ ceiling set for this feature; 8 h holds a median of 12 (p75 17, max 41).
   cards hide the rate under `sm:` and refresh the age on load (an hourly
   static build goes stale). The web hero's « mis à jour … » stamp
   becomes « publié il y a … », the same clock spelled out.
+- Amended by ADR-0045: the baseline no longer merges list visits — only
+  opening a Story records a sighting, and only Stories the reader opened
+  can badge.

@@ -50,3 +50,7 @@ should see.
 - The 15-min session window is untouched: click-throughs and reloads
   inside one visit show the same badges without recompute.
 - GLOSSARY's Trending Story entry is updated by this ADR.
+- Amended by ADR-0045: a sighting is opening the Story page, not
+  seeing it in a list; the baseline records the version read
+  (`readSummarizedAt`) rather than the clock, and the 15-min session
+  window is gone.
