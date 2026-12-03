@@ -37,6 +37,14 @@ jobs:
       # data/ is committed (ADR-0002), so the site builds without the pipeline.
       - run: pnpm --filter @prisme/web build
 
+      # The app's API is the static site (ADR-0043, issue #176): this
+      # deploy replaces the whole site, so it must carry the app's JSON
+      # too — same step as the Edition workflow. Without it every push
+      # 404s edition.json until the next hourly run, and the app cannot
+      # refresh.
+      - name: Publish app data artifact
+        run: node web/scripts/publish-app-artifact.mjs web/dist
+
       - uses: actions/configure-pages@v5
         with:
           enablement: true
