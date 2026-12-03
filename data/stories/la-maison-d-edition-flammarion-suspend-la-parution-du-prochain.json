@@ -6,6 +6,17 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "f2420e30c591",
+      "outletId": "tf1-info",
+      "headline": "Flammarion suspend la parution du prochain livre de Houellebecq accusé d'agressions sexuelles et de complicité de viol en réunion",
+      "url": "https://www.tf1info.fr/culture/flammarion-suspend-la-parution-du-prochain-livre-de-houellebecq-accuse-d-agressions-sexuelles-et-de-complicite-de-viol-en-reunion-2479686.html",
+      "publishedAt": "2026-12-03T11:34:12.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/572/michel-houellebecq-1748-8ef2a1-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "8ed5c4e9327b",
       "outletId": "bfmtv",
       "headline": "La parution du prochain livre de Michel Houellebecq suspendue par sa maison d'édition",
@@ -35,7 +46,7 @@
       "url": "https://www.ouest-france.fr/culture/livres/lecrivain-est-vise-par-une-plainte-pour-violences-sexuelles-flammarion-suspend-la-parution-du-prochain-roman-de-michel-houellebecq-f074b1b0-eef6-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-03T10:33:27.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOGQ2NDU2MTQ5ZDk1Nzc1NTcwNWQ4NDgwZThhYmM2ZDI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=afaf579611885f465fc6e4a44f8019d07f95b18141f901a3405ef1937999a1f2",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "culture",
       "everFrontPage": true
@@ -67,16 +78,6 @@
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796209200000,
-      "end": 1796212800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796212800000,
       "end": 1796216400000,
@@ -306,6 +307,42 @@
         "droite": 0
       },
       "total": 4
+    },
+    {
+      "start": 1796295600000,
+      "end": 1796299200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La maison d'édition Flammarion a suspendu la publication du prochain roman de Michel Houellebecq.",
+      "L'écrivain fait l'objet d'une plainte pour agressions sexuelles et complicité de viol en réunion.",
+      "Les faits reprochés se seraient déroulés sur le tournage du film \"Thalasso\" aux côtés de Gérard Depardieu.",
+      "Cette décision éditoriale fait suite à des révélations publiées par Mediapart et France Inter."
+    ],
+    "centre": [
+      "Flammarion suspend la parution du prochain livre de Michel Houellebecq, initialement prévue pour 2027.",
+      "L'auteur est visé par une enquête judiciaire et une plainte pour viol en réunion et agressions sexuelles.",
+      "Ces procédures judiciaires visent également le comédien Gérard Depardieu."
+    ],
+    "droite": [
+      "La maison d'édition Flammarion a suspendu la sortie du prochain roman de Michel Houellebecq.",
+      "Une enquête judiciaire a été ouverte il y a deux semaines contre l'écrivain et Gérard Depardieu.",
+      "Michel Houellebecq est mis en cause pour des faits d'agressions sexuelles et de complicité de viol en réunion sur le tournage du film \"Thalasso\"."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur l'origine des révélations en citant explicitement les médias d'investigation à l'origine de l'affaire.",
+    "Le centre adopte un angle factuel et synthétique centré sur la décision de l'éditeur et l'existence de l'enquête.",
+    "La droite met en avant la chronologie de la procédure judiciaire ouverte contre l'écrivain."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-03T12:01:34.329Z"
 }
