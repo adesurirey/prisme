@@ -1,6 +1,6 @@
 import type { Outlet, Story } from '@prisme/domain';
 import { act, fireEvent, render, screen } from '@testing-library/react-native';
-import { Text } from 'react-native';
+import { Dimensions, StyleSheet, Text } from 'react-native';
 
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
@@ -211,5 +211,48 @@ describe('StoryHero', () => {
     await renderHero(illustrated, { badge: <Text>Faits nouveaux</Text> });
 
     expect(screen.getByText('Faits nouveaux')).toBeTruthy();
+  });
+
+  describe('height', () => {
+    const heroHeight = () =>
+      StyleSheet.flatten(
+        screen.getByRole('button', { name: /Couverture/ }).props.style,
+      ).minHeight;
+    const longTitle = `${budget.title} ${budget.title} ${budget.title}`;
+
+    // The hero reads the window; pin a Pro Max-ish one.
+    beforeEach(() => {
+      jest.spyOn(Dimensions, 'get').mockReturnValue({
+        width: 430,
+        height: 932,
+        scale: 3,
+        fontScale: 1,
+      });
+    });
+    afterEach(() => jest.restoreAllMocks());
+
+    it('is the same whatever the title, so swiping between sorts never shifts it', async () => {
+      await renderHero(illustrated);
+      const short = heroHeight();
+      await screen.unmount();
+
+      await renderHero({ ...illustrated, title: longTitle });
+
+      expect(heroHeight()).toBe(short);
+      // 40 % of the 932 pt window.
+      expect(short).toBeCloseTo(372.8);
+    });
+
+    it('never drops under 300 pt on a small screen', async () => {
+      jest.spyOn(Dimensions, 'get').mockReturnValue({
+        width: 375,
+        height: 667,
+        scale: 2,
+        fontScale: 1,
+      });
+      await renderHero(illustrated);
+
+      expect(heroHeight()).toBe(300);
+    });
   });
 });

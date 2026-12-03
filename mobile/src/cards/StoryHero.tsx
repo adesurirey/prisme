@@ -10,10 +10,11 @@
  * bold, wraps, never truncates, scales with Dynamic Type uncapped), the
  * full-width coverage bar and the « Couvert par N médias · publié il y
  * a … » line sit on that fade at the bottom, always over the image, in
- * the list's text gutter. The card is at least HERO_HEIGHT of the
- * screen tall, and never less than HERO_MIN_PHOTO of photo above the
- * Section. The ⓘ photo credit and the « Faits nouveaux » slot (filled
- * by #210) ride the image's top corners.
+ * the list's text gutter. The card is the same height on every sort
+ * (HERO_HEIGHT of the screen, at least HERO_MIN_HEIGHT), so a swipe
+ * never shifts it; an extreme title grows it rather than truncate.
+ * The ⓘ photo credit and the « Faits nouveaux » slot (filled by #210)
+ * ride the image's top corners.
  *
  * The whole hero is one button. Its press is an App Store Today-style
  * scale — ~0.97 on press-in, a spring back on release, on the UI thread
@@ -52,7 +53,12 @@ import { CoverageBar } from './CoverageBar';
 import { mediaCount } from './CoverageMeta';
 import { coverageReading } from './coverage-reading';
 import { ImageCredit } from './ImageCredit';
-import { HERO_HEIGHT, HERO_MIN_PHOTO, META_MAX_FONT_SCALE } from './metrics';
+import {
+  HERO_HEIGHT,
+  HERO_MIN_HEIGHT,
+  HERO_MIN_PHOTO,
+  META_MAX_FONT_SCALE,
+} from './metrics';
 import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';
 
@@ -121,7 +127,10 @@ export function StoryHero({
           totalOutlets,
         })}.`}
         onPress={() => onPress(story)}
-        style={[styles.card, { minHeight: windowHeight * HERO_HEIGHT }]}
+        style={[
+          styles.card,
+          { minHeight: Math.max(windowHeight * HERO_HEIGHT, HERO_MIN_HEIGHT) },
+        ]}
         onPressIn={() => {
           if (!reducedMotion) {
             scale.value = withSpring(PRESSED_SCALE, PRESS_SPRING);
