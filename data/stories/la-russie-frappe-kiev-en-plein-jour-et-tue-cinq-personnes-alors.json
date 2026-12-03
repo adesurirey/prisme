@@ -1,10 +1,22 @@
 {
   "id": "a437f139408f",
   "slug": "la-russie-frappe-kiev-en-plein-jour-et-tue-cinq-personnes-alors",
-  "title": "La Russie frappe Kiev en plein jour et fait plusieurs morts, endommageant l'ambassade d'Allemagne",
+  "title": "La Russie frappe Kiev en plein jour et fait des dizaines de morts, endommageant l'ambassade d'Allemagne",
   "createdAt": "2026-12-02T03:01:28.136Z",
   "storyDay": "2026-12-01",
   "articles": [
+    {
+      "id": "2daabb9194b1",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes ; la France dénonce le « choix de l’escalade » de Moscou",
+      "url": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html",
+      "publishedAt": "2026-12-02T23:33:43.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/02/202/0/1350/675/644/322/60/0/5e0ed47_upload-1-1qlxitdtamgk-image6.jpeg",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "e8c48ba3fa9c",
       "outletId": "tf1-info",
@@ -57,7 +69,7 @@
       "url": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-l-ambassade-d-allemagne-a-kiev-endommagee-apres-une-attaque-de-drones-russes-au-moins-neuf-personnes-tuees-dans-la-capitale-ukrainienne_6816226_3210.html",
       "publishedAt": "2026-12-02T17:52:38.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/02/202/0/1350/675/644/322/60/0/4cc4769_upload-1-ckqahth1vw7n-image10.jpeg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "world",
       "everFrontPage": true
@@ -247,7 +259,7 @@
     }
   ],
   "topicId": "e2d3468bc0ed",
-  "titledArticleCount": 17,
+  "titledArticleCount": 22,
   "section": "world",
   "activity": [
     {
@@ -509,35 +521,62 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1796245200000,
+      "end": 1796248800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796248800000,
+      "end": 1796252400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796252400000,
+      "end": 1796256000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "everInEdition": true,
   "summaries": {
     "gauche": [
-      "Plusieurs vagues de bombardements en plein jour ont touché la capitale ukrainienne et la région de Kharkiv, faisant plusieurs victimes et blessés.",
-      "L'ambassade d'Allemagne à Kiev a subi des dommages matériels importants, notamment des vitres brisées par les impacts de drones.",
-      "Le bilan humain s'alourdit avec des rapports faisant état de plusieurs morts et dizaines de blessés pris en charge par les autorités locales.",
-      "Le président Volodymyr Zelensky réclame publiquement un renforcement urgent des moyens de défense antiaérienne auprès de ses partenaires."
+      "Plusieurs attaques diurnes russes ont frappé Kiev et d'autres régions, provoquant la mort de dizaines de personnes et d'importants dégâts matériels.",
+      "Le centre historique de la capitale a été touché, entraînant notamment des dégâts matériels sur l'ambassade d'Allemagne et une gare routière à Kharkiv.",
+      "La France a condamné l'escalade moscovite tandis que l'Ukraine réclame un renforcement des équipements de défense antiaérienne."
     ],
     "centre": [
-      "Une série de frappes aériennes massives menées par la Russie en journée a atteint des zones civiles à Kiev et Kharkiv.",
-      "L'ambassade allemande située dans la capitale ukrainienne a été touchée, subissant des dégâts matériels confirmés par les journalistes sur place.",
-      "Les bilans communiqués font état de plus d'une dizaine de morts au total et de nombreux blessés à la suite de cette rare offensive diurne.",
-      "Le secrétaire général de l'Otan Mark Rutte a commenté l'unité de l'Alliance face à Moscou tout en constatant l'absence de consensus pour intercepter des missiles."
+      "Des frappes massives en plein jour ont touché Kiev et Kharkiv, faisant au moins dix-sept morts et de nombreux blessés selon les bilans.",
+      "L'ambassade d'Allemagne à Kiev a été endommagée par des impacts de drones, brisant des vitres et touchant un pan de mur berlinois.",
+      "L'OTAN et ses responsables affirment la puissance de l'Alliance face à Moscou, malgré l'absence de consensus pour intercepter les missiles."
     ],
     "droite": [
-      "La capitale ukrainienne a été la cible d'une série de bombardements diurnes provoquant des victimes civiles et des dégâts matériels.",
-      "L'ambassade d'Allemagne à Kiev a été directement ciblée et endommagée par des tirs de drones russes.",
-      "Le président ukrainien Volodymyr Zelensky a officialisé un premier bilan faisant état de plusieurs morts et de dizaines de blessés.",
-      "Du côté russe, Moscou affirme avoir intercepté des centaines de drones ukrainiens sur son propre territoire au cours de la même période."
+      "Une série de bombardements russes diurnes à Kiev a fait au moins huit morts et des dizaines de blessés parmi les civils.",
+      "Les frappes ont directement ciblé le quartier historique et diplomatique, endommageant notamment l'ambassade d'Allemagne.",
+      "Moscou revendique de son côté l'interception de plus de 850 drones ukrainiens sur son territoire au cours des dernières vingt-quatre heures."
     ]
   },
   "differences": [
-    "Le camp gauche privilégie un suivi en direct minutieux axé sur le cumul progressif des bilans humains et matériels ainsi que sur les appels ukrainiens à l'aide internationale.",
-    "Le camp centre adopte une approche globale combinant le bilan des victimes en Ukraine, les dégâts diplomatiques et les déclarations des dirigeants internationaux sur la défense.",
-    "Le camp droite met en balance les frappes subies par Kiev et les déclarations de Moscou concernant ses propres interceptions de drones sur le territoire russe."
+    "La gauche insiste lourdement sur le lourd bilan humain général et les destructions patrimoniales à Kiev comme à Kharkiv.",
+    "Le centre adopte une couverture large axée sur les bilans chiffrés immédiats, les dommages diplomatiques et les déclarations géopolitiques de l'OTAN.",
+    "La droite met en avant l'aspect stratégique des frappes sur Kiev tout en relayant les communiqués de Moscou sur ses défenses anti-drones."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 17,
-  "summarizedAt": "2026-12-02T18:01:36.861Z"
+  "summarizedArticleCount": 22,
+  "summarizedAt": "2026-12-03T00:01:42.782Z"
 }
