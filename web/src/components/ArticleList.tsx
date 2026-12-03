@@ -143,14 +143,14 @@ function Row({
         href={article.url}
         rel="noopener noreferrer"
         target="_blank"
-        className="group/article flex items-center gap-3 rounded-xl px-5 py-5"
+        className="group/article flex items-center gap-3 rounded-2xl px-5 py-5"
       >
         <ArticleRow article={article} headline={headline} outlet={outlet} />
         <div className="relative shrink-0 self-center">
           <StoryImage
             article={article}
             outlet={outlet}
-            className="h-18 w-32 rounded-xl [corner-shape:squircle]"
+            className="h-18 w-32 rounded-2xl [corner-shape:squircle]"
             sizes="128px"
           />
           {outlet && <PaywallBadge paywall={outlet.paywall} variant="chip" />}

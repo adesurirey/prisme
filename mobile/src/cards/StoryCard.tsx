@@ -86,39 +86,48 @@ export const StoryCard = memo(function StoryCard({
       onPress={() => onPress(story)}
       style={styles.card}
     >
-      <View style={styles.text}>
-        {trending && (
-          <View style={styles.badge}>
-            <TrendingBadge />
-          </View>
-        )}
-        <Text style={[styles.title, { color: theme.ink }]}>{story.title}</Text>
-        <View style={styles.meta}>
-          <CoverageMeta
-            counts={counts}
-            shares={shares}
-            reporting={reporting}
-            age={age}
-          />
+      {/* The badge sits on top of the card, not in the text column: the
+          thumbnail stays top-aligned with the title, never with the
+          badge. */}
+      {trending && (
+        <View style={styles.badge}>
+          <TrendingBadge />
         </View>
-        {spots.length > 0 && (
-          <View style={styles.pills}>
-            {spots.map((leaning) => (
-              <BlindspotPill key={leaning} leaning={leaning} />
-            ))}
+      )}
+      <View style={styles.row}>
+        <View style={styles.text}>
+          <Text style={[styles.title, { color: theme.ink }]}>
+            {story.title}
+          </Text>
+          <View style={styles.meta}>
+            <CoverageMeta
+              counts={counts}
+              shares={shares}
+              reporting={reporting}
+              age={age}
+            />
           </View>
-        )}
-      </View>
-      {/* Every card has a thumbnail, as on the web: a Story with no
+          {spots.length > 0 && (
+            <View style={styles.pills}>
+              {spots.map((leaning) => (
+                <BlindspotPill key={leaning} leaning={leaning} />
+              ))}
+            </View>
+          )}
+        </View>
+        {/* Every card has a thumbnail, as on the web: a Story with no
           image draws StoryImage's Prisme mark placeholder, and no
           credit — there is no photo to credit. */}
-      <View testID="story-thumbnail" style={styles.thumbnail}>
-        <StoryImage
-          uri={image?.imageUrl}
-          recyclingKey={story.id}
-          style={styles.image}
-        />
-        {imageOutlet != null && <ImageCredit name={imageOutlet.name} compact />}
+        <View testID="story-thumbnail" style={styles.thumbnail}>
+          <StoryImage
+            uri={image?.imageUrl}
+            recyclingKey={story.id}
+            style={styles.image}
+          />
+          {imageOutlet != null && (
+            <ImageCredit name={imageOutlet.name} compact />
+          )}
+        </View>
       </View>
     </CardPressable>
   );
@@ -127,18 +136,20 @@ export const StoryCard = memo(function StoryCard({
 const styles = StyleSheet.create({
   // The web card: px-5 py-5, gap-4 between the text and the image.
   card: {
+    paddingHorizontal: 20,
+    paddingVertical: 20,
+  },
+  row: {
     flexDirection: 'row',
     alignItems: 'flex-start',
     gap: 16,
-    paddingHorizontal: 20,
-    paddingVertical: 20,
   },
   text: {
     flex: 1,
     minWidth: 0,
   },
   badge: {
-    marginBottom: 4,
+    marginBottom: 8,
   },
   // text-[16px] font-semibold leading-snug tracking-[-0.01em].
   title: {

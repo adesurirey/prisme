@@ -12,12 +12,13 @@
  * opens the Story. Shared by the list card and the hero (#212):
  * `compact` is the thumbnail's smaller pill.
  *
- * The web frosts the pill with a backdrop blur; here a denser
- * translucent fill carries it — a blur per list cell costs more than
- * a 20 pt pill earns.
+ * The web frosts the pill with a backdrop blur. Here the hero's pill
+ * does too (FrostedPill — one hero per sort page); the thumbnails' stay
+ * a denser translucent fill, because a blur per list cell costs more
+ * than a 20 pt pill earns.
  */
 
-import { useContext, useEffect, useState } from 'react';
+import { type ReactNode, useContext, useEffect, useState } from 'react';
 import {
   Pressable,
   StyleSheet,
@@ -30,6 +31,7 @@ import Svg, { Circle, Path } from 'react-native-svg';
 import { useTheme } from '@/theme';
 
 import { CreditDismissalContext } from './credit-dismissal';
+import { FrostedPill, pillFill } from './FrostedPill';
 import { META_MAX_FONT_SCALE } from './metrics';
 
 /** The HIG's minimum touch target. */
@@ -67,15 +69,11 @@ export function ImageCredit({
       onPress={() => setOpen((current) => !current)}
       style={[styles.hit, { padding: size.inset }]}
     >
-      <View
-        style={[
-          styles.pill,
-          {
-            backgroundColor: dark
-              ? 'rgba(0, 0, 0, 0.5)'
-              : 'rgba(255, 255, 255, 0.75)',
-          },
-        ]}
+      <Pill
+        // The hero's pill is frosted (a blur on iOS); the thumbnails', one
+        // per list card, stay a plain fill — see FrostedPill.
+        frosted={!compact}
+        fill={pillFill(dark)}
       >
         <View style={[styles.icon, { width: size.pill, height: size.pill }]}>
           <Svg
@@ -104,7 +102,7 @@ export function ImageCredit({
             Photo : {name}
           </Text>
         )}
-      </View>
+      </Pill>
     </Pressable>
   );
 }
@@ -112,6 +110,22 @@ export function ImageCredit({
 // The web's two sizes: a 24 pt pill on heroes, 20 pt on thumbnails.
 const REGULAR = { pill: 24, glyph: 15, text: 13, textPad: 12, inset: 8 };
 const COMPACT = { pill: 20, glyph: 12, text: 11, textPad: 8, inset: 6 };
+
+/** The pill's surface: frosted, or the plain translucent fill. */
+function Pill({
+  frosted,
+  fill,
+  children,
+}: {
+  frosted: boolean;
+  fill: string;
+  children: ReactNode;
+}) {
+  if (frosted) return <FrostedPill style={styles.pill}>{children}</FrostedPill>;
+  return (
+    <View style={[styles.pill, { backgroundColor: fill }]}>{children}</View>
+  );
+}
 
 const styles = StyleSheet.create({
   hit: {

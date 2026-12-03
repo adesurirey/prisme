@@ -64,8 +64,8 @@ const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} s
 {
   image && imageOutlet ? (
     <article class="relative -mx-5" data-story-id={story.id} data-summarized-at={story.summarizedAt ?? ''}>
-      <a href={withBase(storyUrl(story))} class="group/card block sm:rounded-xl">
-        <figure class="relative overflow-hidden sm:rounded-xl">
+      <a href={withBase(storyUrl(story))} class="group/card block sm:rounded-2xl">
+        <figure class="relative overflow-hidden sm:rounded-2xl">
           {/* Per-visitor badge slot pinned to the image's top-left corner
               (StoryCard keeps its own in the meta line): trending.ts
               appends the plain teal badge here. Invisible (empty:hidden)

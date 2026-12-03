@@ -124,7 +124,7 @@ export function renderTrending(
   const trending = new Set(trendingIds(stories, readBaseline(storage)));
   for (const el of cards) {
     if (!trending.has(el.dataset.storyId!)) continue;
-    // The badge lands in the slot at the end of the Coverage meta line
+    // The badge lands in the slot on top of the card
     // (StoryCard's data-trending-slot); fall back to the card root.
     (el.querySelector('[data-trending-slot]') ?? el).append(trendingBadge(doc));
   }

@@ -4,20 +4,20 @@
  * opened it. A leading dot in the `trending` token (sarcelle, ADR-0014)
  * and the label, capped at 1.3× Dynamic Type like the meta line.
  *
- * Two looks, one content: bare text above a list card's title, and a
- * pill over the hero's photo — there a denser translucent fill carries
- * it, the photo-credit pill's own (ImageCredit), since bare text would
- * not read on an image.
+ * Two looks, one content: bare text on top of a list card, and a pill
+ * over the hero's photo — frosted there (FrostedPill), since bare text
+ * would not read on an image.
  *
  * The web's hover tooltip never shows on touch: its sentence is the
  * card's `accessibilityHint` (`TRENDING_HINT`), and the label starts
  * with « Faits nouveaux, » (`trendingLabel`).
  */
 
-import { StyleSheet, Text, useColorScheme, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
 import { useTheme } from '@/theme';
 
+import { FrostedPill } from './FrostedPill';
 import { META_MAX_FONT_SCALE } from './metrics';
 
 export const TRENDING_LABEL = 'Faits nouveaux';
@@ -32,21 +32,8 @@ export function trendingLabel(label: string): string {
 
 export function TrendingBadge({ onImage = false }: { onImage?: boolean }) {
   const theme = useTheme();
-  const dark = useColorScheme() === 'dark';
-  return (
-    <View
-      style={[
-        styles.row,
-        onImage && [
-          styles.pill,
-          {
-            backgroundColor: dark
-              ? 'rgba(0, 0, 0, 0.5)'
-              : 'rgba(255, 255, 255, 0.75)',
-          },
-        ],
-      ]}
-    >
+  const content = (
+    <>
       <View
         accessibilityElementsHidden
         importantForAccessibility="no"
@@ -58,8 +45,10 @@ export function TrendingBadge({ onImage = false }: { onImage?: boolean }) {
       >
         {TRENDING_LABEL}
       </Text>
-    </View>
+    </>
   );
+  if (!onImage) return <View style={styles.row}>{content}</View>;
+  return <FrostedPill style={[styles.row, styles.pill]}>{content}</FrostedPill>;
 }
 
 const styles = StyleSheet.create({
@@ -71,7 +60,6 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   pill: {
-    borderRadius: 999,
     paddingHorizontal: 10,
     paddingVertical: 3,
   },
