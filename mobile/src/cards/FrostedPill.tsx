@@ -1,11 +1,10 @@
 /**
  * A pill over a photo (issue #210): a real blur on iOS, the
- * translucent fill elsewhere. The hero's two pills — « Faits nouveaux »
- * and the ⓘ credit — are the only blur views in the lists: one hero per
- * sort page, so the cost is bounded. A blur per list card is not (each
- * one is a GPU pass over whatever scrolls beneath it), so the cards'
- * thumbnails keep the plain fill (ImageCredit `compact`). Android takes
- * the fill too — BlurView is unreliable there (see Frosted).
+ * translucent fill elsewhere. The list hero's « Faits nouveaux » badge
+ * and the story page's ⓘ credit (ImageCredit) are the only ones: one
+ * hero per sort page, so the cost is bounded. A blur per list card is
+ * not (each one is a GPU pass over whatever scrolls beneath it).
+ * Android takes the fill — BlurView is unreliable there (see Frosted).
  */
 
 import { BlurView } from 'expo-blur';

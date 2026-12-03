@@ -13,10 +13,10 @@
  * the list's text gutter. The card is the same height on every sort
  * (HERO_HEIGHT of the screen, at least HERO_MIN_HEIGHT), so a swipe
  * never shifts it; an extreme title grows it rather than truncate.
- * The ⓘ photo credit and the « Faits nouveaux » badge (issue #210, a
- * pill) ride the image's top corners; the label then starts with
- * « Faits nouveaux, » and the badge's explanation is the accessibility
- * hint.
+ * The « Faits nouveaux » badge (issue #210, a pill) rides the image's
+ * top corner; the label then starts with « Faits nouveaux, » and the
+ * badge's explanation is the accessibility hint. No photo credit on the
+ * lists: the ⓘ (ImageCredit) belongs to the story page's hero.
  *
  * The whole hero is one button. No press animation, no haptics, no
  * background highlight (it could not show over the image): iOS pushes
@@ -46,7 +46,6 @@ import { CardPressable } from './CardPressable';
 import { CoverageBar } from './CoverageBar';
 import { mediaCount } from './CoverageMeta';
 import { coverageReading } from './coverage-reading';
-import { ImageCredit } from './ImageCredit';
 import {
   HERO_HEIGHT,
   HERO_MIN_HEIGHT,
@@ -92,7 +91,6 @@ export function StoryHero({
   const reporting = reportingOutletIds(story.articles).size;
   const age = formatStoryAgeLong(foundingInstant(story));
   const image = pickStoryImage(story);
-  const imageOutlet = image && outletsById.get(image.outletId);
 
   // The web's gradient (from-canvas/20 via-canvas/75 to-canvas): the
   // canvas at 20 % on top, 75 % at mid-card, opaque at the bottom.
@@ -163,16 +161,11 @@ export function StoryHero({
         </View>
       </View>
 
-      {/* The image's top corners. A box-none row: the ⓘ's 44 pt hit area
-            must sit inside a parent that spans the width (Android delivers
-            no touch outside its parent). Nested in the hero's pressable,
-            the credit is the deeper responder: toggling it never opens the
-            Story. */}
+      {/* The image's top corner. */}
       <View pointerEvents="box-none" style={styles.corners}>
         <View testID="hero-badge-slot" style={styles.badge}>
           {trending && <TrendingBadge onImage />}
         </View>
-        {imageOutlet != null && <ImageCredit name={imageOutlet.name} />}
       </View>
     </CardPressable>
   );

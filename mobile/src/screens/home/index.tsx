@@ -39,10 +39,6 @@ const AnimatedFlatList = Animated.createAnimatedComponent(
   FlatList,
 ) as unknown as typeof FlatList;
 
-import {
-  CreditDismissalContext,
-  createCreditDismissal,
-} from '@/cards/credit-dismissal';
 import { StoryCard } from '@/cards/StoryCard';
 import { hasHeroImage, StoryHero } from '@/cards/StoryHero';
 import { BurgerTile } from '@/chrome/BurgerTile';
@@ -67,8 +63,7 @@ import { visibleCount } from './batches';
 // now (amending #196): pinned in HomeHeader over a melting frost, and
 // the lists scroll under it. Each Story is a card pushing the story
 // route (#195, #211), loaded in batches of 25 as the list nears its
-// end, with no count line at the bottom; a drag folds
-// any unfolded photo credit. The first Story of a list renders as the
+// end, with no count line at the bottom. The first Story of a list renders as the
 // hero (issue #212) when it has an image, below the header like any
 // row; without an image it stays a card.
 // « Faits nouveaux » (issue #210): a card or the hero carries the badge
@@ -218,8 +213,6 @@ export function Home() {
     brulant: 0,
     nouveau: 0,
   });
-  // One dismissal for every list: a drag folds the open credits.
-  const [creditDismissal] = useState(createCreditDismissal);
   const snapshotOutlets =
     phase.status === 'ready' ? phase.snapshot.outlets : null;
   const outletsById = useMemo(
@@ -336,91 +329,85 @@ export function Home() {
   // included: the pills ride the page as it slides aside (issue #198).
   const home = (
     <View style={styles.container}>
-      <CreditDismissalContext.Provider value={creditDismissal}>
-        <PagerView
-          ref={pagerRef}
-          style={styles.pager}
-          initialPage={DEFAULT_SORT_INDEX}
-          onPageSelected={handlePageSelected}
-          onPageScrollStateChanged={handleScrollStateChanged}
-        >
-          {SORTS.map((sort, index) => {
-            const all = lists[sort.key];
-            const shown = visibleCount(all.length, batches[sort.key]);
-            const hasHero = all.length > 0 && hasHeroImage(all[0]);
-            const headerClearance = contentTopClearance(
-              insets.top,
-              headerBlock,
-            );
-            return (
-              <AnimatedFlatList
-                key={sort.key}
-                ref={(ref) => {
-                  listRefs.current[index] = ref;
-                }}
-                testID={`stories-${sort.key}`}
-                data={all.slice(0, shown)}
-                keyExtractor={(story: Story) => story.id}
-                refreshing={refreshing}
-                onRefresh={refresh}
-                // Infinite scroll (issue #211): the next batch lands
-                // half a screen before the end.
-                onEndReachedThreshold={0.5}
-                onEndReached={() => {
-                  if (shown < all.length) {
-                    setBatches((current) => ({
-                      ...current,
-                      [sort.key]: current[sort.key] + 1,
-                    }));
-                  }
-                }}
-                onScrollBeginDrag={creditDismissal.dismiss}
-                // Android's spinner starts at the screen top, behind the
-                // fixed header: drop it to where the content starts.
-                progressViewOffset={headerClearance}
-                // iOS draws the scroll indicator from the very top, behind
-                // the fixed header: start it where the content starts. iOS
-                // already adds the safe-area top to the indicator inset
-                // (automaticallyAdjustsScrollIndicatorInsets), so it is
-                // left out here.
-                scrollIndicatorInsets={{
-                  top: headerClearance - insets.top,
-                }}
-                contentContainerStyle={{
-                  // The fixed header sits here at rest (amending #196/#197);
-                  // the content starts right below it and scrolls under the
-                  // frost — the geometry is unchanged.
-                  paddingTop: headerClearance,
-                  // The last row must clear the floating switcher (issue #197).
-                  paddingBottom: contentBottomClearance(insets.bottom),
-                }}
-                renderItem={({ item, index: position }) =>
-                  hasHero && position === 0 ? (
-                    <StoryHero
-                      story={item}
-                      outletsById={outletsById}
-                      totalOutlets={outlets.length}
-                      onPress={openStory}
-                      trending={trendingIds.has(item.id)}
-                    />
-                  ) : (
-                    <StoryCard
-                      story={item}
-                      outletsById={outletsById}
-                      totalOutlets={outlets.length}
-                      onPress={openStory}
-                      trending={trendingIds.has(item.id)}
-                    />
-                  )
+      <PagerView
+        ref={pagerRef}
+        style={styles.pager}
+        initialPage={DEFAULT_SORT_INDEX}
+        onPageSelected={handlePageSelected}
+        onPageScrollStateChanged={handleScrollStateChanged}
+      >
+        {SORTS.map((sort, index) => {
+          const all = lists[sort.key];
+          const shown = visibleCount(all.length, batches[sort.key]);
+          const hasHero = all.length > 0 && hasHeroImage(all[0]);
+          const headerClearance = contentTopClearance(insets.top, headerBlock);
+          return (
+            <AnimatedFlatList
+              key={sort.key}
+              ref={(ref) => {
+                listRefs.current[index] = ref;
+              }}
+              testID={`stories-${sort.key}`}
+              data={all.slice(0, shown)}
+              keyExtractor={(story: Story) => story.id}
+              refreshing={refreshing}
+              onRefresh={refresh}
+              // Infinite scroll (issue #211): the next batch lands
+              // half a screen before the end.
+              onEndReachedThreshold={0.5}
+              onEndReached={() => {
+                if (shown < all.length) {
+                  setBatches((current) => ({
+                    ...current,
+                    [sort.key]: current[sort.key] + 1,
+                  }));
                 }
-                // The badges are not in `data`: tell the list to re-render
-                // its rows when they change.
-                extraData={trendingIds}
-              />
-            );
-          })}
-        </PagerView>
-      </CreditDismissalContext.Provider>
+              }}
+              // Android's spinner starts at the screen top, behind the
+              // fixed header: drop it to where the content starts.
+              progressViewOffset={headerClearance}
+              // iOS draws the scroll indicator from the very top, behind
+              // the fixed header: start it where the content starts. iOS
+              // already adds the safe-area top to the indicator inset
+              // (automaticallyAdjustsScrollIndicatorInsets), so it is
+              // left out here.
+              scrollIndicatorInsets={{
+                top: headerClearance - insets.top,
+              }}
+              contentContainerStyle={{
+                // The fixed header sits here at rest (amending #196/#197);
+                // the content starts right below it and scrolls under the
+                // frost — the geometry is unchanged.
+                paddingTop: headerClearance,
+                // The last row must clear the floating switcher (issue #197).
+                paddingBottom: contentBottomClearance(insets.bottom),
+              }}
+              renderItem={({ item, index: position }) =>
+                hasHero && position === 0 ? (
+                  <StoryHero
+                    story={item}
+                    outletsById={outletsById}
+                    totalOutlets={outlets.length}
+                    onPress={openStory}
+                    trending={trendingIds.has(item.id)}
+                  />
+                ) : (
+                  <StoryCard
+                    story={item}
+                    outletsById={outletsById}
+                    totalOutlets={outlets.length}
+                    onPress={openStory}
+                    trending={trendingIds.has(item.id)}
+                  />
+                )
+              }
+              // The badges are not in `data`: tell the list to re-render
+              // its rows when they change.
+              extraData={trendingIds}
+            />
+          );
+        })}
+      </PagerView>
       {/* The fixed header (amending #196/#197): title, stamp and pills
           pinned over the frost that melts below the title block — the
           lists scroll under it, and its text stays legible over theirs. */}

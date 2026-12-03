@@ -386,8 +386,8 @@ describe('Home', () => {
 
   describe('the list batches (#211)', () => {
     // A Nouveau long enough to batch: 60 Stories, each with a
-    // hotlinked image (so each card carries a credit), served by a
-    // client that never touches the disk or the network.
+    // hotlinked image, served by a client that never touches the disk or
+    // the network.
     const base = fixtureEdition.stories[1] as Story;
     const many: Story[] = Array.from({ length: 60 }, (_, index) => ({
       ...base,
@@ -451,18 +451,6 @@ describe('Home', () => {
       }
 
       expect(screen.queryByText(/sujets — dernier point à/)).toBeNull();
-    });
-
-    it('a scroll folds an open photo credit', async () => {
-      await openNouveau();
-
-      await fireEvent.press(screen.getAllByTestId('image-credit')[0]);
-      expect(screen.getByText('Photo : Le Figaro')).toBeTruthy();
-
-      await act(async () => {
-        fireEvent(nouveau(), 'scrollBeginDrag');
-      });
-      expect(screen.queryByText('Photo : Le Figaro')).toBeNull();
     });
   });
 

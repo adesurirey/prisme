@@ -9,16 +9,16 @@
  * bounds — Android doesn't deliver touches outside a parent — with
  * the visible pill pinned in its corner. Nested in the card's
  * pressable, the credit is the deeper responder: toggling it never
- * opens the Story. Shared by the list card and the hero (#212):
- * `compact` is the thumbnail's smaller pill.
+ * opens the Story. For the story page's hero only: the lists — cards
+ * and hero — carry no credit (a 20 pt pill on a thumbnail earns little,
+ * and a blur per list card was never measured on a device's GPU). Not
+ * rendered anywhere until that hero lands (#182).
  *
- * The web frosts the pill with a backdrop blur. Here the hero's pill
- * does too (FrostedPill — one hero per sort page); the thumbnails' stay
- * a denser translucent fill, because a blur per list cell costs more
- * than a 20 pt pill earns.
+ * The web frosts the pill with a backdrop blur; so does this one
+ * (FrostedPill — a real blur on iOS, the translucent fill on Android).
  */
 
-import { type ReactNode, useContext, useEffect, useState } from 'react';
+import { useContext, useEffect, useState } from 'react';
 import {
   Pressable,
   StyleSheet,
@@ -31,7 +31,7 @@ import Svg, { Circle, Path } from 'react-native-svg';
 import { useTheme } from '@/theme';
 
 import { CreditDismissalContext } from './credit-dismissal';
-import { FrostedPill, pillFill } from './FrostedPill';
+import { FrostedPill } from './FrostedPill';
 import { META_MAX_FONT_SCALE } from './metrics';
 
 /** The HIG's minimum touch target. */
@@ -39,12 +39,9 @@ const HIT_SIZE = 44;
 
 export function ImageCredit({
   name,
-  compact = false,
 }: {
   /** Outlet name, e.g. « Le Figaro ». */
   name: string;
-  /** Thumbnail variant: the smaller pill, tucked closer to the corner. */
-  compact?: boolean;
 }) {
   const theme = useTheme();
   const dark = useColorScheme() === 'dark';
@@ -59,7 +56,6 @@ export function ImageCredit({
   }, [open, dismissal]);
 
   const ink = dark ? '#ffffff' : theme.ink;
-  const size = compact ? COMPACT : REGULAR;
   return (
     <Pressable
       testID="image-credit"
@@ -67,18 +63,13 @@ export function ImageCredit({
       accessibilityLabel={`Crédit photo : ${name}`}
       accessibilityState={{ expanded: open }}
       onPress={() => setOpen((current) => !current)}
-      style={[styles.hit, { padding: size.inset }]}
+      style={[styles.hit, { padding: SIZE.inset }]}
     >
-      <Pill
-        // The hero's pill is frosted (a blur on iOS); the thumbnails', one
-        // per list card, stay a plain fill — see FrostedPill.
-        frosted={!compact}
-        fill={pillFill(dark)}
-      >
-        <View style={[styles.icon, { width: size.pill, height: size.pill }]}>
+      <FrostedPill style={styles.pill}>
+        <View style={[styles.icon, { width: SIZE.pill, height: SIZE.pill }]}>
           <Svg
-            width={size.glyph}
-            height={size.glyph}
+            width={SIZE.glyph}
+            height={SIZE.glyph}
             viewBox="0 0 24 24"
             fill="none"
             stroke={ink}
@@ -95,37 +86,20 @@ export function ImageCredit({
             maxFontSizeMultiplier={META_MAX_FONT_SCALE}
             style={{
               color: ink,
-              fontSize: size.text,
-              paddingRight: size.textPad,
+              fontSize: SIZE.text,
+              paddingRight: SIZE.textPad,
             }}
           >
             Photo : {name}
           </Text>
         )}
-      </Pill>
+      </FrostedPill>
     </Pressable>
   );
 }
 
-// The web's two sizes: a 24 pt pill on heroes, 20 pt on thumbnails.
-const REGULAR = { pill: 24, glyph: 15, text: 13, textPad: 12, inset: 8 };
-const COMPACT = { pill: 20, glyph: 12, text: 11, textPad: 8, inset: 6 };
-
-/** The pill's surface: frosted, or the plain translucent fill. */
-function Pill({
-  frosted,
-  fill,
-  children,
-}: {
-  frosted: boolean;
-  fill: string;
-  children: ReactNode;
-}) {
-  if (frosted) return <FrostedPill style={styles.pill}>{children}</FrostedPill>;
-  return (
-    <View style={[styles.pill, { backgroundColor: fill }]}>{children}</View>
-  );
-}
+// The web's hero size: a 24 pt pill.
+const SIZE = { pill: 24, glyph: 15, text: 13, textPad: 12, inset: 8 };
 
 const styles = StyleSheet.create({
   hit: {

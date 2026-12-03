@@ -12,7 +12,6 @@ import { withBase } from '../data';
 import { storyUrl } from '../story-url';
 import BlindspotBadge from './BlindspotBadge';
 import CoverageMeta from './CoverageMeta';
-import ImageCredit from './ImageCredit';
 import StoryImage from './StoryImage';
 
 /**
@@ -31,9 +30,9 @@ import StoryImage from './StoryImage';
  * browser.
  *
  * Link structure: a stretched link (<a> absolute inset-0) makes the
- * whole card navigate while the image column — positioned, painted
- * above the link — carries the photo credit badge (ImageCredit, a
- * native <details>): toggling the badge never triggers navigation.
+ * whole card navigate, the image column included (click-through). No
+ * photo credit on the thumbnail: the badge lives on the Story page's
+ * hero only (ImageCredit).
  */
 export default function StoryCard({
   story,
@@ -123,11 +122,9 @@ export default function StoryCard({
         </div>
         {/* Painted above the stretched link but click-through (the column
             is pointer-events-none): tapping the thumbnail navigates via
-            the stretched link; the credit badge re-enables pointer events
-            so it toggles without following the card link. Every card has
-            a thumbnail: a Story with no image draws StoryImage's Prisme
-            mark placeholder, so the column never collapses (no credit
-            then — there is no photo to credit). */}
+            the stretched link. Every card has a thumbnail: a Story with no
+            image draws StoryImage's Prisme mark placeholder, so the column
+            never collapses. */}
         <div className="pointer-events-none relative shrink-0 self-start">
           <StoryImage
             article={image}
@@ -135,7 +132,6 @@ export default function StoryCard({
             className="h-18 w-32 rounded-2xl [corner-shape:squircle]"
             sizes="128px"
           />
-          {imageOutlet && <ImageCredit name={imageOutlet.name} compact />}
         </div>
       </div>
     </article>

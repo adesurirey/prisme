@@ -8,8 +8,8 @@
  *
  * The native fixes over the web card: the whole card is one button,
  * pushing at once on iOS and rippling on Android (CardPressable); the
- * photo credit is a tap-to-unfold ⓘ that never opens the Story
- * (ImageCredit); the Blindspot sentence — a hover tooltip on the web —
+ * thumbnail carries no photo credit — the ⓘ lives on the hero only,
+ * where a blur under it is affordable (issue #211); the Blindspot sentence — a hover tooltip on the web —
  * is spoken in the card's accessibility label. The thumbnail's corners
  * are the web's rounded-xl (12), continuous on iOS. Titles scale with
  * Dynamic Type uncapped, the meta line and pills stop at 1.3×;
@@ -40,7 +40,6 @@ import { useTheme } from '@/theme';
 import { BlindspotPill } from './BlindspotPill';
 import { CardPressable } from './CardPressable';
 import { CoverageMeta } from './CoverageMeta';
-import { ImageCredit } from './ImageCredit';
 import { THUMBNAIL_RADIUS } from './metrics';
 import { StoryImage } from './StoryImage';
 import { spokenAge, storyLabel } from './spoken';
@@ -69,7 +68,6 @@ export const StoryCard = memo(function StoryCard({
   const spots = blindspots(counts);
   const age = formatStoryAge(foundingInstant(story));
   const image = pickStoryImage(story);
-  const imageOutlet = image && outletsById.get(image.outletId);
 
   const label = storyLabel({
     title: story.title,
@@ -116,17 +114,13 @@ export const StoryCard = memo(function StoryCard({
           )}
         </View>
         {/* Every card has a thumbnail, as on the web: a Story with no
-          image draws StoryImage's Prisme mark placeholder, and no
-          credit — there is no photo to credit. */}
+          image draws StoryImage's Prisme mark placeholder. */}
         <View testID="story-thumbnail" style={styles.thumbnail}>
           <StoryImage
             uri={image?.imageUrl}
             recyclingKey={story.id}
             style={styles.image}
           />
-          {imageOutlet != null && (
-            <ImageCredit name={imageOutlet.name} compact />
-          )}
         </View>
       </View>
     </CardPressable>

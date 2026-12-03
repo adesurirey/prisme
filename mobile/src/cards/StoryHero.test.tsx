@@ -6,10 +6,6 @@ import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
 import { ModeProvider, type ModeStorage } from '@/mode/mode';
 
-import {
-  CreditDismissalContext,
-  createCreditDismissal,
-} from './credit-dismissal';
 import { StoryHero } from './StoryHero';
 
 // The coverage bar and the press animate on Reanimated; Jest gets its mock.
@@ -47,31 +43,27 @@ async function renderHero(
   {
     mode = null,
     onPress = jest.fn(),
-    dismissal = createCreditDismissal(),
     trending,
   }: {
     mode?: string | null;
     onPress?: () => void;
-    dismissal?: ReturnType<typeof createCreditDismissal>;
     trending?: boolean;
   } = {},
 ) {
   await render(
     <ModeProvider storage={storage(mode)}>
-      <CreditDismissalContext.Provider value={dismissal}>
-        <StoryHero
-          story={story}
-          outletsById={outletsById}
-          totalOutlets={outlets.length}
-          onPress={onPress}
-          trending={trending}
-        />
-      </CreditDismissalContext.Provider>
+      <StoryHero
+        story={story}
+        outletsById={outletsById}
+        totalOutlets={outlets.length}
+        onPress={onPress}
+        trending={trending}
+      />
     </ModeProvider>,
   );
   // The ModeProvider's stored mode lands a tick after mount.
   await act(async () => undefined);
-  return { onPress, dismissal };
+  return { onPress };
 }
 
 // Fake only the clock: the formatter compares against `new Date()`.
@@ -180,25 +172,10 @@ describe('StoryHero', () => {
     expect(onPress).toHaveBeenCalledWith(illustrated);
   });
 
-  it('a tap on ⓘ unfolds the photo credit and never opens the Story', async () => {
-    const { onPress } = await renderHero();
-    expect(screen.queryByText('Photo : Le Figaro')).toBeNull();
+  it('draws no photo credit on the list hero', async () => {
+    await renderHero();
 
-    await fireEvent.press(screen.getByTestId('image-credit'));
-    expect(screen.getByText('Photo : Le Figaro')).toBeTruthy();
-
-    await fireEvent.press(screen.getByTestId('image-credit'));
-    expect(screen.queryByText('Photo : Le Figaro')).toBeNull();
-    expect(onPress).not.toHaveBeenCalled();
-  });
-
-  it('a scroll folds an open credit', async () => {
-    const { dismissal } = await renderHero();
-    await fireEvent.press(screen.getByTestId('image-credit'));
-
-    await act(async () => dismissal.dismiss());
-
-    expect(screen.queryByText('Photo : Le Figaro')).toBeNull();
+    expect(screen.queryByTestId('image-credit')).toBeNull();
   });
 
   it('holds the « Faits nouveaux » slot over the image, empty when the Story is not trending', async () => {

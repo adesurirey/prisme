@@ -22,7 +22,6 @@ import {
 } from '@prisme/domain';
 import { withBase } from '../data';
 import { storyUrl } from '../story-url';
-import ImageCredit from './ImageCredit';
 import StoryImage from './StoryImage';
 
 interface Props {
@@ -69,9 +68,8 @@ const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} s
           {/* Per-visitor badge slot pinned to the image's top-left corner
               (StoryCard keeps its own in the meta line): trending.ts
               appends the plain teal badge here. Invisible (empty:hidden)
-              until then. Pill matches ImageCredit's frosted credit pill:
-              same 24px height, 13px label, insets and white/black frost
-              for dark mode, so the two image overlays read as a pair. */}
+              until then. Frosted pill: 24px height, 13px label, white/black
+              frost for dark mode. */}
           <span
             data-trending-slot
             class="empty:hidden absolute top-2 left-2 z-10 flex h-6 items-center rounded-full bg-white/55 px-3 text-[13px] font-normal tracking-normal text-[var(--ink)] backdrop-blur-sm dark:bg-black/35 dark:text-white"
@@ -164,10 +162,6 @@ const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} s
           </div>
         </figure>
       </a>
-      {/* Photo credit: positioned sibling of the card link (painted above
-          it), not a descendant — toggling the native <details> badge must
-          never trigger the whole-card navigation. */}
-      {imageOutlet && <ImageCredit name={imageOutlet.name} />}
     </article>
   ) : null
 }

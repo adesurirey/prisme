@@ -38,15 +38,32 @@ const imageless = {
   })),
 } as unknown as Story;
 
+/** The same Story with a hotlinked image on its first Article. */
+const illustrated = {
+  ...imageless,
+  articles: imageless.articles.map((article, index) =>
+    index === 0
+      ? { ...article, imageUrl: 'https://img.example/a.jpg' }
+      : article,
+  ),
+} as unknown as Story;
+
 describe('StoryCard', () => {
   it('draws the Prisme mark placeholder when the Story has no image', () => {
     const { container } = render(
       <StoryCard story={imageless} outlets={outlets} />,
     );
 
-    // The thumbnail keeps its place: the mark is the card's only svg
-    // (no image, so no credit badge either).
+    // The thumbnail keeps its place: the mark is the card's only svg.
     expect(container.querySelector('svg')).not.toBeNull();
+  });
+
+  it('draws no photo credit on the thumbnail, even with an image', () => {
+    const { container } = render(
+      <StoryCard story={illustrated} outlets={outlets} />,
+    );
+
+    expect(container.querySelector('img')).not.toBeNull();
     expect(screen.queryByLabelText(/Crédit photo/)).toBeNull();
   });
 });

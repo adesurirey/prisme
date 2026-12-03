@@ -43,8 +43,8 @@
  * between pages with and without a vertical scrollbar. */
 html {
   scrollbar-gutter: stable;
-  /* The -mx-5 full-bleed cards plus the image-credit touch targets
-   * (padded summaries with matching negative margins, ImageCredit.tsx)
+  /* The -mx-5 full-bleed cards plus the Story page's image-credit touch
+   * target (padded summary with matching negative margins, ImageCredit.tsx)
    * can overhang the viewport edge by a pixel or two on narrow screens.
    * Any horizontal overflow makes iOS Safari pan the page sideways and
    * wobble vertical scrolls. `clip` (not `hidden`) kills the overflow
