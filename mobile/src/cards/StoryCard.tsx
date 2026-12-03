@@ -10,7 +10,8 @@
  * pushing at once on iOS and rippling on Android (CardPressable); the
  * photo credit is a tap-to-unfold ⓘ that never opens the Story
  * (ImageCredit); the Blindspot sentence — a hover tooltip on the web —
- * is spoken in the card's accessibility label. Titles scale with
+ * is spoken in the card's accessibility label. The thumbnail's corners
+ * are the web's rounded-xl (12), continuous on iOS. Titles scale with
  * Dynamic Type uncapped, the meta line and pills stop at 1.3×;
  * everything wraps, nothing truncates.
  *
@@ -38,6 +39,7 @@ import { BlindspotPill } from './BlindspotPill';
 import { CardPressable } from './CardPressable';
 import { CoverageMeta } from './CoverageMeta';
 import { ImageCredit } from './ImageCredit';
+import { THUMBNAIL_RADIUS } from './metrics';
 import { StoryImage } from './StoryImage';
 import { spokenAge, storyLabel } from './spoken';
 
@@ -150,10 +152,12 @@ const styles = StyleSheet.create({
   thumbnail: {
     alignSelf: 'flex-start',
   },
-  // h-18 w-32 rounded-md: 128 × 72, 16:9.
+  // h-18 w-32: 128 × 72, 16:9. Rounder than the web's rounded-md (6),
+  // continuous on iOS: the hero card's family (HERO_RADIUS).
   image: {
     width: 128,
     height: 72,
-    borderRadius: 6,
+    borderRadius: THUMBNAIL_RADIUS,
+    borderCurve: 'continuous',
   },
 });

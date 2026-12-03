@@ -26,3 +26,6 @@ export const HERO_HEIGHT = 0.35;
  * screen's card would be all text, the photo covered end to end.
  */
 export const HERO_MIN_PHOTO = 120;
+
+/** The list thumbnails' corner radius: the web's rounded-xl. */
+export const THUMBNAIL_RADIUS = 12;

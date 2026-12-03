@@ -10,6 +10,8 @@
  * title line.
  */
 
+import { Platform } from 'react-native';
+
 /** The pills' square, and the sort switcher's height. */
 export const PILL_SIZE = 44;
 
@@ -39,6 +41,23 @@ export const TITLE_BLOCK_HEIGHT =
 
 /** Breathing room between the header and the first content line. */
 const CONTENT_TOP_GAP = 12;
+
+/**
+ * How far the home header's frost keeps melting below the title block —
+ * the ramp from full material under the text down to none. Android's
+ * solid canvas needs a softer ramp than the material's 24pt, but it
+ * must end where the content starts (the 12pt content gap) — any
+ * further and the fade washes out the first story.
+ */
+export const HOME_FROST_FADE = Platform.OS === 'android' ? 36 : 24;
+
+/**
+ * What a photo-topped row (the hero, issue #212) adds under the content
+ * gap to start below the melt: a photo's top edge inside it reads as a
+ * blurred smear. Plain rows start inside the melt, which is fine for
+ * text.
+ */
+export const FROST_CLEARANCE = HOME_FROST_FADE - CONTENT_TOP_GAP;
 
 /** The switcher floats this far above the bottom safe area. */
 export const SWITCHER_BOTTOM_OFFSET = 12;

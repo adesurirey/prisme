@@ -4,15 +4,16 @@
  * a first-time reader learns the leanings in full words (« Gauche
  * 67 % » on the bar), which is why the list cards can keep the initials.
  *
- * Like the web's, the photo is the backdrop of the whole card, below the
- * header, fading into the canvas; the Section, the title (24 pt bold,
- * wraps, never truncates, scales with Dynamic Type uncapped), the
+ * Like the web's, the photo is the backdrop of the whole card, full
+ * width, fading into the canvas. It starts below the header's melt (a
+ * photo edge inside it reads as a blur). The Section, the title (24 pt
+ * bold, wraps, never truncates, scales with Dynamic Type uncapped), the
  * full-width coverage bar and the « Couvert par N médias · publié il y
- * a … » line sit on that fade at the bottom, always over the image. The
- * card is at least HERO_HEIGHT of the screen tall, and never
- * less than HERO_MIN_PHOTO of photo above the Section. The ⓘ photo credit and
- * the « Faits nouveaux » slot (filled by #210) ride the image's top
- * corners.
+ * a … » line sit on that fade at the bottom, always over the image, in
+ * the list's text gutter. The card is at least HERO_HEIGHT of the
+ * screen tall, and never less than HERO_MIN_PHOTO of photo above the
+ * Section. The ⓘ photo credit and the « Faits nouveaux » slot (filled
+ * by #210) ride the image's top corners.
  *
  * The whole hero is one button. Its press is an App Store Today-style
  * scale — ~0.97 on press-in, a spring back on release, on the UI thread
@@ -42,6 +43,7 @@ import Animated, {
   withSpring,
 } from 'react-native-reanimated';
 
+import { FROST_CLEARANCE } from '@/chrome/metrics';
 import { useMode } from '@/mode/mode';
 import { useTheme } from '@/theme';
 
@@ -102,15 +104,14 @@ export function StoryHero({
   const image = pickStoryImage(story);
   const imageOutlet = image && outletsById.get(image.outletId);
 
-  // The same color at zero alpha: iOS fades through it without the gray
-  // that CSS-style `transparent` (black) would bring. Canvas at 75 % at
-  // mid-card, opaque under the text — the web's gradient.
+  // The web's gradient (from-canvas/20 via-canvas/75 to-canvas): the
+  // canvas at 20 % on top, 75 % at mid-card, opaque at the bottom.
   const solid = theme.canvas;
-  const clear = `${solid}00`;
+  const top = `${solid}33`;
   const veil = `${solid}BF`;
 
   return (
-    <Animated.View style={pressStyle}>
+    <Animated.View style={[styles.frame, pressStyle]}>
       <CardPressable
         accessibilityLabel={`${storyLabel({
           title: story.title,
@@ -137,8 +138,8 @@ export function StoryHero({
             style={StyleSheet.absoluteFill}
           />
           <LinearGradient
-            colors={[clear, veil, solid]}
-            locations={[0, 0.55, 0.9]}
+            colors={[top, veil, solid]}
+            locations={[0, 0.5, 1]}
             style={StyleSheet.absoluteFill}
           />
         </View>
@@ -195,6 +196,10 @@ export function StoryHero({
 }
 
 const styles = StyleSheet.create({
+  // Full width, square, and under the header's melt.
+  frame: {
+    marginTop: FROST_CLEARANCE,
+  },
   // The text rides the bottom: a taller card shows more photo above it.
   card: {
     justifyContent: 'flex-end',

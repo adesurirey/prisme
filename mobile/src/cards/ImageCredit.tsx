@@ -111,7 +111,7 @@ export function ImageCredit({
 
 // The web's two sizes: a 24 pt pill on heroes, 20 pt on thumbnails.
 const REGULAR = { pill: 24, glyph: 15, text: 13, textPad: 12, inset: 8 };
-const COMPACT = { pill: 20, glyph: 12, text: 11, textPad: 8, inset: 4 };
+const COMPACT = { pill: 20, glyph: 12, text: 11, textPad: 8, inset: 6 };
 
 const styles = StyleSheet.create({
   hit: {

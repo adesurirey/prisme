@@ -17,7 +17,7 @@ import MaskedViewPkg from '@react-native-masked-view/masked-view';
 import { LinearGradient } from 'expo-linear-gradient';
 import type { ComponentType, ReactElement } from 'react';
 import { useState } from 'react';
-import { Platform, StyleSheet, Text, View, type ViewProps } from 'react-native';
+import { StyleSheet, Text, View, type ViewProps } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useTheme } from '@/theme';
@@ -28,6 +28,7 @@ import { ModeButton } from './ModeButton';
 import {
   GUTTER,
   HEADER_TOP_PADDING,
+  HOME_FROST_FADE,
   PILL_GAP,
   PILL_SIZE,
   pillsRowTop,
@@ -44,13 +45,6 @@ import {
 const MaskedView = MaskedViewPkg as ComponentType<
   ViewProps & { maskElement: ReactElement }
 >;
-
-// How far the frost keeps melting below the title block — the ramp
-// from full material under the text down to none. Android's solid
-// canvas needs a softer ramp than the material's 24pt, but it must
-// end where the content starts (the 12pt content gap) — any further
-// and the fade washes out the first story.
-const HOME_FROST_FADE = Platform.OS === 'android' ? 36 : 24;
 
 function BurgerIcon() {
   const theme = useTheme();
