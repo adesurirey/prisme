@@ -20,11 +20,13 @@ import { useRipple } from '@/theme';
 
 export function CardPressable({
   accessibilityLabel,
+  accessibilityHint,
   onPress,
   style,
   children,
 }: {
   accessibilityLabel: string;
+  accessibilityHint?: string;
   onPress: () => void;
   style?: StyleProp<ViewStyle>;
   children: ReactNode;
@@ -34,6 +36,7 @@ export function CardPressable({
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={accessibilityLabel}
+      accessibilityHint={accessibilityHint}
       onPress={onPress}
       // Ignored on iOS: no press effect there.
       android_ripple={ripple}

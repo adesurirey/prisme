@@ -5,6 +5,7 @@ import {
   render,
   screen,
   waitFor,
+  within,
 } from '@testing-library/react-native';
 import { File } from 'expo-file-system';
 import { BackHandler, FlatList, StyleSheet } from 'react-native';
@@ -17,6 +18,12 @@ import { EditionProvider } from '@/data/edition';
 import type { EditionClient, EditionSnapshot } from '@/data/edition-client';
 import { editionCacheDirectory } from '@/data/runtime';
 import { ModeProvider } from '@/mode/mode';
+import {
+  READ_BASELINE_STORAGE_KEY,
+  ReadBaselineProvider,
+  type ReadBaselineStorage,
+  useReadBaseline,
+} from '@/trending/read-baseline';
 import { Home } from './index';
 
 // The offline proof (issue #179): the disk cache seeded with the fixture,
@@ -63,19 +70,21 @@ afterAll(() => {
 
 // The home renders the chrome (issue #196): the mode pill needs the
 // ModeProvider, the bar the safe-area insets.
-function renderHome(client?: EditionClient) {
+function renderHome(client?: EditionClient, baseline?: ReadBaselineStorage) {
   return render(
     <ModeProvider>
-      <SafeAreaProvider
-        initialMetrics={{
-          insets: { top: 59, bottom: 34, left: 0, right: 0 },
-          frame: { x: 0, y: 0, width: 393, height: 852 },
-        }}
-      >
-        <EditionProvider client={client}>
-          <Home />
-        </EditionProvider>
-      </SafeAreaProvider>
+      <ReadBaselineProvider {...(baseline != null && { storage: baseline })}>
+        <SafeAreaProvider
+          initialMetrics={{
+            insets: { top: 59, bottom: 34, left: 0, right: 0 },
+            frame: { x: 0, y: 0, width: 393, height: 852 },
+          }}
+        >
+          <EditionProvider client={client}>
+            <Home />
+          </EditionProvider>
+        </SafeAreaProvider>
+      </ReadBaselineProvider>
     </ModeProvider>,
   );
 }
@@ -534,5 +543,186 @@ describe('Home', () => {
         '/2026-11-10/budget-2027-en-commission',
       );
     });
+  });
+});
+
+describe('« Faits nouveaux » badges (issue #210, ADR-0045)', () => {
+  const budget = fixtureEdition.stories[0] as Story;
+  const cyclone = fixtureEdition.stories[1] as Story;
+  const summarizedAt = Date.parse(budget.summarizedAt as string);
+  const illustrated: Story = {
+    ...budget,
+    articles: budget.articles.map((article) => ({
+      ...article,
+      imageUrl: 'https://img.example/budget.jpg',
+    })),
+  };
+
+  function baselineOf(
+    stories: Record<string, number | null>,
+    gate?: Promise<void>,
+  ): ReadBaselineStorage {
+    const blob = JSON.stringify({
+      version: 4,
+      stories: Object.fromEntries(
+        Object.entries(stories).map(([id, readSummarizedAt]) => [
+          id,
+          { readSummarizedAt, readAt: Date.now() },
+        ]),
+      ),
+    });
+    return {
+      getItem: async (key) => {
+        await gate;
+        return key === READ_BASELINE_STORAGE_KEY ? blob : null;
+      },
+      setItem: async () => undefined,
+    };
+  }
+
+  function clientOver(snapshots: EditionSnapshot[]): EditionClient {
+    const [first, ...later] = snapshots;
+    return {
+      readCache: async () => first,
+      revalidate: jest
+        .fn()
+        .mockResolvedValueOnce({ kind: 'unchanged', snapshot: first })
+        .mockImplementation(async () => ({
+          kind: later.length > 0 ? 'fresh' : 'unchanged',
+          snapshot: later.shift() ?? first,
+        })),
+      readStoryCache: async () => null,
+      resolveStory: async () => ({ kind: 'unavailable', error: null }),
+    } as unknown as EditionClient;
+  }
+
+  const snapshotOf = (stories: Story[]): EditionSnapshot => ({
+    edition: {
+      ...(fixtureEdition as Edition),
+      stories,
+      feedStories: stories,
+      latestStories: stories,
+    },
+    outlets: fixtureOutlets as Outlet[],
+    builtAt: fixtureEdition.builtAt,
+  });
+
+  const READ_OLD = summarizedAt - 60_000;
+
+  it('badges a Story that was opened and rewritten since, in every sort', async () => {
+    const client = clientOver([snapshotOf([cyclone, budget])]);
+    await renderHome(client, baselineOf({ [budget.id]: READ_OLD }));
+    await screen.findByText('Dernier point à 14h');
+
+    // The pager shows one page at a time: walk Brûlant, Top, Tout.
+    for (const segment of [null, 'sort-segment-0', 'sort-segment-2']) {
+      if (segment != null) await fireEvent.press(screen.getByTestId(segment));
+      await waitFor(() =>
+        expect(
+          screen.getByRole('button', {
+            name: /^Faits nouveaux, Le budget 2027/,
+          }),
+        ).toBeTruthy(),
+      );
+      expect(screen.getAllByText('Faits nouveaux')).toHaveLength(1);
+    }
+  });
+
+  it('badges the hero too, in its slot', async () => {
+    const client = clientOver([snapshotOf([illustrated, cyclone])]);
+    await renderHome(client, baselineOf({ [budget.id]: READ_OLD }));
+    await screen.findByText('Dernier point à 14h');
+
+    await waitFor(() =>
+      expect(
+        within(screen.getAllByTestId('hero-badge-slot')[0]).getByText(
+          'Faits nouveaux',
+        ),
+      ).toBeTruthy(),
+    );
+  });
+
+  it('never badges a Story that is only listed', async () => {
+    const client = clientOver([snapshotOf([cyclone, budget])]);
+    await renderHome(client, baselineOf({}));
+    await screen.findByText('Dernier point à 14h');
+    await act(async () => undefined);
+
+    expect(screen.queryByText('Faits nouveaux')).toBeNull();
+  });
+
+  it('shows no badge before the baseline has loaded', async () => {
+    let release!: () => void;
+    const gate = new Promise<void>((resolve) => {
+      release = resolve;
+    });
+    const client = clientOver([snapshotOf([cyclone, budget])]);
+    await renderHome(client, baselineOf({ [budget.id]: READ_OLD }, gate));
+    await screen.findByText('Dernier point à 14h');
+
+    expect(screen.queryByText('Faits nouveaux')).toBeNull();
+
+    await act(async () => release());
+    await waitFor(() =>
+      expect(screen.getAllByText('Faits nouveaux').length).toBeGreaterThan(0),
+    );
+  });
+
+  it('drops the badge at once when the Story is read again', async () => {
+    let record!: (id: string, at: number | null) => void;
+    function Probe() {
+      record = useReadBaseline().recordRead;
+      return null;
+    }
+    const client = clientOver([snapshotOf([cyclone, budget])]);
+    const baseline = baselineOf({ [budget.id]: READ_OLD });
+    await render(
+      <ModeProvider>
+        <ReadBaselineProvider storage={baseline}>
+          <SafeAreaProvider
+            initialMetrics={{
+              insets: { top: 59, bottom: 34, left: 0, right: 0 },
+              frame: { x: 0, y: 0, width: 393, height: 852 },
+            }}
+          >
+            <EditionProvider client={client}>
+              <Probe />
+              <Home />
+            </EditionProvider>
+          </SafeAreaProvider>
+        </ReadBaselineProvider>
+      </ModeProvider>,
+    );
+    await waitFor(() =>
+      expect(screen.getAllByText('Faits nouveaux').length).toBeGreaterThan(0),
+    );
+
+    await act(async () => record(budget.id, summarizedAt));
+
+    expect(screen.queryByText('Faits nouveaux')).toBeNull();
+  });
+
+  it('adds the badge when a fresher Edition brings a newer rewrite, without leaving', async () => {
+    const rewritten: Story = {
+      ...budget,
+      summarizedAt: new Date(summarizedAt + 3_600_000).toISOString(),
+    };
+    const client = clientOver([
+      snapshotOf([cyclone, budget]),
+      snapshotOf([cyclone, rewritten]),
+    ]);
+    // Read at the cached version: nothing to flag yet.
+    await renderHome(client, baselineOf({ [budget.id]: summarizedAt }));
+    await screen.findByText('Dernier point à 14h');
+    await act(async () => undefined);
+    expect(screen.queryByText('Faits nouveaux')).toBeNull();
+
+    await act(async () => {
+      fireEvent(screen.getByTestId('stories-brulant'), 'refresh');
+    });
+
+    await waitFor(() =>
+      expect(screen.getAllByText('Faits nouveaux').length).toBeGreaterThan(0),
+    );
   });
 });

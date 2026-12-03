@@ -46,10 +46,12 @@ async function renderCard(
     mode = null,
     onPress = jest.fn(),
     dismissal = createCreditDismissal(),
+    trending,
   }: {
     mode?: string | null;
     onPress?: () => void;
     dismissal?: ReturnType<typeof createCreditDismissal>;
+    trending?: boolean;
   } = {},
 ) {
   await render(
@@ -60,6 +62,7 @@ async function renderCard(
           outletsById={outletsById}
           totalOutlets={outlets.length}
           onPress={onPress}
+          trending={trending}
         />
       </CreditDismissalContext.Provider>
     </ModeProvider>,
@@ -91,6 +94,41 @@ const fakeNow = (iso: string) =>
 
 describe('StoryCard', () => {
   afterEach(() => jest.useRealTimers());
+
+  describe('trending (issue #210)', () => {
+    it('shows no badge when the Story is not trending', async () => {
+      await renderCard(budget);
+
+      expect(screen.queryByText('Faits nouveaux')).toBeNull();
+      expect(
+        screen.getByRole('button', { name: /Couverture/ }).props
+          .accessibilityHint,
+      ).toBeUndefined();
+    });
+
+    it('shows « Faits nouveaux » above the title', async () => {
+      await renderCard(budget, { trending: true });
+
+      expect(screen.getByText('Faits nouveaux')).toBeTruthy();
+    });
+
+    it('is spoken first, with the explanation as the hint', async () => {
+      await renderCard(budget, { trending: true });
+
+      const card = screen.getByRole('button', { name: /^Faits nouveaux, / });
+      expect(card.props.accessibilityHint).toBe(
+        'Résumé mis à jour depuis votre lecture',
+      );
+    });
+
+    it('scales with Dynamic Type up to 1.3×', async () => {
+      await renderCard(budget, { trending: true });
+
+      expect(
+        screen.getByText('Faits nouveaux').props.maxFontSizeMultiplier,
+      ).toBe(1.3);
+    });
+  });
 
   describe('age', () => {
     it('rides the meta line after the media count, from the founding instant', async () => {

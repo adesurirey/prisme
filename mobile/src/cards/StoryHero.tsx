@@ -13,8 +13,10 @@
  * the list's text gutter. The card is the same height on every sort
  * (HERO_HEIGHT of the screen, at least HERO_MIN_HEIGHT), so a swipe
  * never shifts it; an extreme title grows it rather than truncate.
- * The ⓘ photo credit and the « Faits nouveaux » slot (filled by #210)
- * ride the image's top corners.
+ * The ⓘ photo credit and the « Faits nouveaux » badge (issue #210, a
+ * pill) ride the image's top corners; the label then starts with
+ * « Faits nouveaux, » and the badge's explanation is the accessibility
+ * hint.
  *
  * The whole hero is one button. No press animation, no haptics, no
  * background highlight (it could not show over the image): iOS pushes
@@ -34,7 +36,6 @@ import {
   type Story,
 } from '@prisme/domain';
 import { LinearGradient } from 'expo-linear-gradient';
-import type { ReactNode } from 'react';
 import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
 import { FROST_CLEARANCE } from '@/chrome/metrics';
@@ -54,6 +55,7 @@ import {
 } from './metrics';
 import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';
+import { TRENDING_HINT, TrendingBadge, trendingLabel } from './TrendingBadge';
 
 /** A hero needs an image: a Story without one stays a regular card
  *  (web parity). */
@@ -66,7 +68,7 @@ export function StoryHero({
   outletsById,
   totalOutlets,
   onPress,
-  badge,
+  trending = false,
 }: {
   story: Story;
   outletsById: Map<string, Outlet>;
@@ -74,9 +76,8 @@ export function StoryHero({
   totalOutlets: number;
   /** Stable across renders: it gets the Story. */
   onPress: (story: Story) => void;
-  /** The « Faits nouveaux » slot, top-left of the image — filled by
-   *  #210; empty, it takes no room. */
-  badge?: ReactNode;
+  /** Badge « Faits nouveaux » (issue #210), top-left of the image. */
+  trending?: boolean;
 }) {
   const theme = useTheme();
   const { mode } = useMode();
@@ -95,19 +96,21 @@ export function StoryHero({
 
   // The web's gradient (from-canvas/20 via-canvas/75 to-canvas): the
   // canvas at 20 % on top, 75 % at mid-card, opaque at the bottom.
+  const label = `${storyLabel({
+    title: story.title,
+    age,
+    counts,
+    reporting,
+    totalOutlets,
+  })}.`;
   const solid = theme.canvas;
   const top = `${solid}33`;
   const veil = `${solid}BF`;
 
   return (
     <CardPressable
-      accessibilityLabel={`${storyLabel({
-        title: story.title,
-        age,
-        counts,
-        reporting,
-        totalOutlets,
-      })}.`}
+      accessibilityLabel={trending ? trendingLabel(label) : label}
+      accessibilityHint={trending ? TRENDING_HINT : undefined}
       onPress={() => onPress(story)}
       style={[
         styles.card,
@@ -167,7 +170,7 @@ export function StoryHero({
             Story. */}
       <View pointerEvents="box-none" style={styles.corners}>
         <View testID="hero-badge-slot" style={styles.badge}>
-          {badge}
+          {trending && <TrendingBadge onImage />}
         </View>
         {imageOutlet != null && <ImageCredit name={imageOutlet.name} />}
       </View>

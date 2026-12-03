@@ -71,16 +71,21 @@ export default function StoryCard({
       <a
         href={withBase(storyUrl(story))}
         aria-label={story.title}
-        className="absolute inset-0 rounded-xl"
+        className="absolute inset-0 rounded-2xl"
+      />
+      {/* The per-visitor badge slot ("Faits nouveaux", trending.ts) sits
+          on top of the card, above the row — a per-visitor highlight
+          deserves the first read, and the thumbnail stays top-aligned
+          with the title, never with the badge. The negative margin pulls
+          the row up so the title does not drop by a whole card padding.
+          Invisible (empty:hidden) until trending.ts appends the
+          client-side badge. */}
+      <p
+        data-trending-slot
+        className="empty:hidden px-5 pt-5 -mb-2.5 text-[13px]"
       />
       <div className="flex items-start gap-4 px-5 py-5">
         <div className="min-w-0 flex-1">
-          {/* The per-visitor badge slot ("Faits nouveaux",
-              trending.ts) sits above the title — a per-visitor highlight
-              deserves the first read, not the bottom of the meta pile.
-              Invisible (empty:hidden) until trending.ts appends the
-              client-side badge. */}
-          <p data-trending-slot className="empty:hidden mb-1 text-[13px]" />
           <h2 className="text-[16px] font-semibold sm:text-[18px] leading-snug tracking-[-0.01em] group-hover/card:underline">
             {story.title}
           </h2>
@@ -127,7 +132,7 @@ export default function StoryCard({
           <StoryImage
             article={image}
             outlet={imageOutlet}
-            className="h-18 w-32 rounded-xl [corner-shape:squircle]"
+            className="h-18 w-32 rounded-2xl [corner-shape:squircle]"
             sizes="128px"
           />
           {imageOutlet && <ImageCredit name={imageOutlet.name} compact />}

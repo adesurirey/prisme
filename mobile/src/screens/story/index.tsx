@@ -20,6 +20,10 @@
  * failed cold open too) both keep « Lire sur leprisme.info », never a dead
  * end, and never an automatic jump to the browser.
  *
+ * Every version the screen renders counts as a read (issue #210,
+ * ADR-0045): the disk copy shows instantly and records, the fresh copy
+ * follows and records — the baseline's max rule keeps the newest.
+ *
  * The share pill carries the public URL from the path itself, so it works
  * from the first frame and on the dead-end states alike.
  */
@@ -33,6 +37,7 @@ import { ScreenHeader } from '@/chrome/ScreenHeader';
 import { useEdition } from '@/data/edition';
 import { findStory, storyWebUrl } from '@/data/story';
 import { useTheme } from '@/theme';
+import { parseSummarizedAt, useReadBaseline } from '@/trending/read-baseline';
 
 /** What the Story's own artifact said, for a path the Edition lacks. */
 type Remote =
@@ -108,6 +113,16 @@ export function Story({ day, slug }: { day: string; slug: string }) {
         : remote.kind === 'gone' || remote.kind === 'unavailable'
           ? DEAD_ENDS[remote.kind]
           : null;
+
+  // « Faits nouveaux » (issue #210): opening the Story is a read, of
+  // each version rendered. Lists never write; the arrival does.
+  const { recordRead } = useReadBaseline();
+  const shownId = shown?.id;
+  const shownSummarizedAt = shown?.summarizedAt;
+  useEffect(() => {
+    if (shownId == null) return;
+    recordRead(shownId, parseSummarizedAt(shownSummarizedAt));
+  }, [shownId, shownSummarizedAt, recordRead]);
 
   const webUrl = storyWebUrl({ storyDay: day, slug });
 

@@ -20,6 +20,11 @@ import type {
 import { editionCacheDirectory } from '@/data/runtime';
 import { ModeProvider } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
+import {
+  READ_BASELINE_STORAGE_KEY,
+  ReadBaselineProvider,
+  type ReadBaselineStorage,
+} from '@/trending/read-baseline';
 import { Story } from './index';
 
 // The offline proof (issue #179): the disk cache seeded with the fixture,
@@ -68,19 +73,28 @@ const DAY = '2026-11-10';
 const SLUG = 'budget-2027-en-commission';
 
 // The route's day and slug become props at the route (issue #204's seam).
-function storyTree(day: string, slug: string, client?: EditionClient) {
+function storyTree(
+  day: string,
+  slug: string,
+  client?: EditionClient,
+  baselineStorage?: ReadBaselineStorage,
+) {
   return (
     <ModeProvider>
-      <SafeAreaProvider
-        initialMetrics={{
-          insets: { top: 59, bottom: 34, left: 0, right: 0 },
-          frame: { x: 0, y: 0, width: 393, height: 852 },
-        }}
+      <ReadBaselineProvider
+        {...(baselineStorage != null && { storage: baselineStorage })}
       >
-        <EditionProvider {...(client != null && { client })}>
-          <Story key={`${day}/${slug}`} day={day} slug={slug} />
-        </EditionProvider>
-      </SafeAreaProvider>
+        <SafeAreaProvider
+          initialMetrics={{
+            insets: { top: 59, bottom: 34, left: 0, right: 0 },
+            frame: { x: 0, y: 0, width: 393, height: 852 },
+          }}
+        >
+          <EditionProvider {...(client != null && { client })}>
+            <Story key={`${day}/${slug}`} day={day} slug={slug} />
+          </EditionProvider>
+        </SafeAreaProvider>
+      </ReadBaselineProvider>
     </ModeProvider>
   );
 }
@@ -479,5 +493,105 @@ describe('opening a Story the Edition does not carry (issue #208)', () => {
     await waitFor(() => screen.getByText(/budget 2027/i));
     expect(client.readStoryCache).not.toHaveBeenCalled();
     expect(client.resolveStory).not.toHaveBeenCalled();
+  });
+});
+
+// --- « Faits nouveaux »: opening a Story records a read (issue #210) ------
+
+function baselineStorage() {
+  const store = new Map<string, string>();
+  return {
+    getItem: (key: string) => Promise.resolve(store.get(key) ?? null),
+    setItem: (key: string, value: string) => {
+      store.set(key, value);
+      return Promise.resolve();
+    },
+    stories: (): Record<
+      string,
+      { readSummarizedAt: number | null; readAt: number }
+    > => {
+      const raw = store.get(READ_BASELINE_STORAGE_KEY);
+      return raw == null ? {} : JSON.parse(raw).stories;
+    },
+  };
+}
+
+describe('opening a Story records a read (issue #210, ADR-0045)', () => {
+  test('an Edition Story records its id and the summarizedAt it renders', async () => {
+    const budget = fixtureEdition.stories[0];
+    const storage = baselineStorage();
+
+    await render(storyTree(DAY, SLUG, undefined, storage));
+
+    await waitFor(() =>
+      expect(storage.stories()[budget.id]?.readSummarizedAt).toBe(
+        Date.parse(budget.summarizedAt as string),
+      ),
+    );
+  });
+
+  test('the cached copy counts offline; the fresh copy then raises it', async () => {
+    const storage = baselineStorage();
+    let finishFresh!: (resolution: StoryResolution) => void;
+    const client = storyClient({
+      cached: {
+        ...offStory('Le vieux sujet'),
+        summarizedAt: '2026-11-09T08:00:00.000Z',
+      },
+      resolve: () =>
+        new Promise<StoryResolution>((resolve) => {
+          finishFresh = resolve;
+        }),
+    });
+
+    await render(storyTree(OFF_DAY, OFF_SLUG, client, storage));
+    await waitFor(() =>
+      expect(storage.stories().vieux?.readSummarizedAt).toBe(
+        Date.parse('2026-11-09T08:00:00.000Z'),
+      ),
+    );
+
+    await act(async () =>
+      finishFresh({
+        kind: 'found',
+        story: {
+          ...offStory('Le vieux sujet'),
+          summarizedAt: '2026-11-09T11:00:00.000Z',
+        },
+      }),
+    );
+    await waitFor(() =>
+      expect(storage.stories().vieux?.readSummarizedAt).toBe(
+        Date.parse('2026-11-09T11:00:00.000Z'),
+      ),
+    );
+  });
+
+  test('a Story without summarizedAt is recorded as read with no version', async () => {
+    const storage = baselineStorage();
+    const client = storyClient({
+      resolve: async () => ({
+        kind: 'found',
+        story: offStory('Le vieux sujet'),
+      }),
+    });
+
+    await render(storyTree(OFF_DAY, OFF_SLUG, client, storage));
+
+    await waitFor(() =>
+      expect(storage.stories().vieux).toEqual({
+        readSummarizedAt: null,
+        readAt: expect.any(Number),
+      }),
+    );
+  });
+
+  test('a dead end records nothing', async () => {
+    const storage = baselineStorage();
+
+    await render(storyTree(DAY, 'sujet-disparu', undefined, storage));
+    await waitFor(() => screen.getByTestId('story-unavailable'));
+
+    expect(storage.stories()).toEqual({});
   });
 });
