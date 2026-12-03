@@ -6,15 +6,27 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "f278406b48e5",
+      "outletId": "france-24",
+      "headline": "Fusillade de Fort Hood en 2009 : le sursis accordé au tireur rejeté en appel",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261203-fusillade-fort-hood-2009-execution-nidal-hassan-sursis-accorde-tireur-rejete-appel",
+      "publishedAt": "2026-12-03T01:41:23.000Z",
+      "imageUrl": "https://s.france24.com/media/display/9fb0bf4a-ed15-11f1-a262-f9cf020caef6/w:1024/p:16x9/AP26328678871562.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "b4569941e386",
       "outletId": "le-monde",
       "headline": "Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009",
       "url": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
       "publishedAt": "2026-12-03T00:46:40.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/24/0/0/4286/2143/644/322/60/0/da7fb0b_ftp-1-7gcavbgejgtp-e3b8671e53f44281b0eb589732564238-0-28e0831b285b40a1b626d8470225b909.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "47f139149b98",
@@ -52,20 +64,10 @@
     }
   ],
   "topicId": "16b878f6006a",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796173200000,
-      "end": 1796176800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796176800000,
       "end": 1796180400000,
@@ -295,6 +297,40 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1796259600000,
+      "end": 1796263200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Une cour d'appel américaine a validé l'exécution de Nidal Hasan, condamné à mort pour la fusillade de Fort Hood en 2009.",
+      "La juridiction d'appel a estimé que le juge de première instance avait commis une « erreur juridique » en suspendant la mise à mort.",
+      "L'attaque perpétrée sur cette base militaire au Texas avait entraîné la mort de treize personnes."
+    ],
+    "centre": [
+      "Une cour d'appel aux États-Unis a annulé la décision de première instance qui suspendait l'exécution de Nidal Hasan, auteur de la tuerie de Fort Hood en 2009.",
+      "La juridiction a jugé que le tribunal inférieur avait commis une erreur en bloquant cette application de la peine capitale.",
+      "Le doute subsiste quant à la date exacte de l'exécution du condamné par un peloton de l'armée."
+    ],
+    "droite": [
+      "La justice américaine a autorisé l'exécution de Nidal Hasan, auteur de la tuerie de Fort Hood en 2009 sur une base militaire.",
+      "Une cour d'appel est revenue mercredi sur la suspension prononcée en première instance contre ce condamné à mort."
+    ]
+  },
+  "differences": [
+    "La presse de gauche met l'accent sur le bilan humain de l'attaque et qualifie l'action de la cour d'appel comme une correction d'une erreur juridique de première instance.",
+    "La presse du centre adopte un angle factuel centré sur l'annulation du sursis et relève les incertitudes concernant le calendrier de la mise à mort par peloton.",
+    "La presse de droite se focalise principalement sur la levée de la suspension judiciaire, validant ainsi l'exécution du condamné pour la fusillade militaire de 2009."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-03T02:01:30.550Z"
 }
