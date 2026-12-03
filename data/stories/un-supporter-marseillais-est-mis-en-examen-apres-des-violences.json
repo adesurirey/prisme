@@ -6,6 +6,18 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "787a87222e38",
+      "outletId": "20-minutes",
+      "headline": "Violences lors du match OM-Sofia : Un supporteur marseillais, qui a admis avoir donné des coups, mis en examen",
+      "url": "https://www.20minutes.fr/sport/football/ligue_europa/4267748-20261203-violences-lors-match-om-sofia-supporteur-marseillais-admis-avoir-donne-coups-mis-examen?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-03T20:05:47.000Z",
+      "imageUrl": "https://img.20mn.fr/xPMzLGWvTNuv6dp-VFgFxCk/1200x768_marseille-france-le-26-novembre-2026-des-affrontements-ont-eclate-entre-supporters-dans-les-tribunes-du-stade-velodrome-orange-velodrome-egalement-connu-sous-le-nom-de-velodrome-cepac-lors-du-match-de-football-entre-l-olympique-de-marseille-et-levski-sofia-l-incident-a-implique-des-affrontements-entre-supporters-a-l-interieur-du-stade-neirdaprod-sipa-10204-credit-adrien-pittore-neirdaprod-sipa-2611271028",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "eb1ab8464049",
       "outletId": "le-parisien",
       "headline": "Affrontements au Vélodrome : un supporter de l’Olympique de Marseille mis en examen après avoir reconnu des violences",
@@ -15,6 +27,17 @@
       "datedAtCollection": true,
       "kind": "news",
       "section": "sport"
+    },
+    {
+      "id": "727813701177",
+      "outletId": "cnews",
+      "headline": "OM-Levski Sofia : un homme de 27 ans mis en examen après les graves incidents survenus au Vélodrome",
+      "url": "https://www.cnews.fr/faits-divers/2026-12-03/om-levski-sofia-un-homme-de-27-ans-mis-en-examen-apres-les-graves-incidents",
+      "publishedAt": "2026-12-03T19:48:18.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-11-26t181002z_789386644_up1embq1ee05k_rtrmadp_3_soccer-europa-om-lev-taille1200_6b091f4a89d11_6b11bf64aebf0.jpg?h=ab409816&itok=3dJJM3X9",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
     },
     {
       "id": "9580e5a0b6bf",
@@ -34,7 +57,7 @@
       "url": "https://www.ouest-france.fr/sport/football/olympique-de-marseille/violences-au-match-om-levski-sofia-un-supporter-marseillais-mis-en-examen-b076c02c-ef4a-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-03T19:18:26.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTNiNDNhODY4MGZjOTBjNmI2MTEwN2Y2YjQ2NjdhZmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2421e7ecd0a5fca24f62a678798e5f7265bce5297f42e8dc2696c59e89a7a0d8",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -46,14 +69,14 @@
       "url": "https://www.lefigaro.fr/sports/football/ligue-europa/violences-lors-de-om-levski-sofia-un-supporter-marseillais-mis-en-examen-20261203",
       "publishedAt": "2026-12-03T19:17:51.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/03/dff5ab3c915cb66949dc2dd19b859f5658a4825faa0ecbf76f757c417f5e7ad3.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
     }
   ],
   "topicId": "dc9480cfbebc",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "sport",
   "everInEdition": true,
   "activity": [
@@ -283,19 +306,41 @@
       "counts": {
         "gauche": 0,
         "centre": 2,
-        "droite": 1
+        "droite": 2
       },
-      "total": 3
+      "total": 4
     },
     {
       "start": 1796328000000,
       "end": 1796331600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un supporter marseillais de 27 ans a été mis en examen après avoir reconnu des violences lors de la rencontre OM-Sofia au stade Vélodrome.",
+      "L'individu a admis avoir frappé des supporters bulgares avec une ceinture et un bâton en réaction à des saluts nazis observés en tribune."
+    ],
+    "centre": [
+      "Le parquet de Marseille a annoncé la mise en examen d'un supporter de l'Olympique de Marseille pour violence aggravée suite aux incidents du match de Ligue Europa contre le Levski Sofia.",
+      "Le suspect, interpellé le 1er décembre et placé en garde à vue, a reconnu sa participation aux affrontements survenus fin novembre dans l'enceinte du stade Vélodrome."
+    ],
+    "droite": [
+      "Un homme de 27 ans, se présentant comme membre des South Winners, a été mis en examen pour les violences survenues lors du match opposant l'OM au Levski Sofia.",
+      "Le procureur de la République Nicolas Bessone a précisé que le mis en cause présente un casier judiciaire portant 16 mentions, principalement pour des faits de violences."
+    ]
+  },
+  "differences": [
+    "La gauche met en avant le motif invoqué par le mis en cause, qui justifie ses coups à l'encontre des supporters bulgares par la vue de saluts nazis.",
+    "Le centre livre un compte rendu institutionnel centré sur les annonces du parquet de Marseille et la qualification juridique de violence aggravée.",
+    "La droite insiste sur le profil judiciaire lourd du suspect et son appartenance revendiquée au groupe ultra des South Winners."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-03T21:01:45.863Z"
 }

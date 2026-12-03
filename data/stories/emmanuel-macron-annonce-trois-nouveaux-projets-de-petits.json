@@ -6,6 +6,17 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "438e701437f6",
+      "outletId": "europe-1",
+      "headline": "France 2030 : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants",
+      "url": "https://www.europe1.fr/politique/france-2030-emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants-1250756?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-03T20:51:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/03/21/afp_20261203_d9ex6td_v1_highres_franceeconomyfinance_1_6b11d12897454.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "5ff820077f02",
       "outletId": "la-croix",
       "headline": "Nucléaire : Macron annonce trois nouveaux projets de petits réacteurs innovants",
@@ -15,6 +26,18 @@
       "frontPage": false,
       "kind": "news",
       "section": "science"
+    },
+    {
+      "id": "4190b0f14d72",
+      "outletId": "le-figaro",
+      "headline": "France 2030 : Macron annonce le lancement de trois projets de petits réacteurs nucléaires modulaires",
+      "url": "https://www.lefigaro.fr/conjoncture/macron-annonce-le-lancement-de-trois-projets-de-petits-reacteurs-nucleaires-modulaires-20261203",
+      "publishedAt": "2026-12-03T19:41:16.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/03/bc8b27f7caddbf9b9763e34f698a088fca3da44499beedee98d05fc221afbda3.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
     },
     {
       "id": "7f95015650ad",
@@ -61,20 +84,10 @@
     }
   ],
   "topicId": "d2374154e5e8",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796241600000,
-      "end": 1796245200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796245200000,
       "end": 1796248800000,
@@ -301,9 +314,41 @@
       "counts": {
         "gauche": 1,
         "centre": 2,
+        "droite": 2
+      },
+      "total": 5
+    },
+    {
+      "start": 1796328000000,
+      "end": 1796331600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
         "droite": 1
       },
-      "total": 4
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Emmanuel Macron a officialisé trois nouveaux projets de petits réacteurs nucléaires modulaires dans le cadre du plan France 2030.",
+      "Ces structures viennent compléter les deux initiatives déjà validées par le gouvernement."
+    ],
+    "centre": [
+      "Le chef de l'État a présenté trois nouveaux projets de petits réacteurs nucléaires modulaires, baptisés Otrera, Blue Capsule et NUWARD.",
+      "Ces développements s'intègrent dans le plan d'investissement public France 2030 et s'ajoutent à deux autres dossiers retenus précédemment."
+    ],
+    "droite": [
+      "Emmanuel Macron a dévoilé trois nouveaux projets de petits réacteurs nucléaires innovants lors du cinquième anniversaire du plan France 2030.",
+      "Les projets Otrera, Blue Capsule et NUWARD rejoignent Calogena et Jimmy parmi les initiatives validées par l'exécutif."
+    ]
+  },
+  "differences": [
+    "La gauche livre un compte-rendu laconique et strictement centré sur l'annonce institutionnelle des structures sans s'attarder sur les appellations techniques.",
+    "Le centre détaille précisément l'identité des trois nouveaux projets sélectionnés tout en replaçant l'initiative dans le calendrier anniversaire du plan France 2030.",
+    "La droite insiste largement sur la dimension stratégique et innovante de l'investissement technologique en nommant explicitement l'ensemble des réacteurs concernés."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-03T21:01:45.863Z"
 }
