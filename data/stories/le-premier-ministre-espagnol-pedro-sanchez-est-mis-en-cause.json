@@ -6,6 +6,18 @@
   "storyDay": "2026-12-02",
   "articles": [
     {
+      "id": "6454e731b150",
+      "outletId": "le-monde",
+      "headline": "En Espagne, Pedro Sanchez rattrapé par une enquête visant le Parti socialiste",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html",
+      "publishedAt": "2026-12-02T23:19:38.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/30/260/0/3122/1561/644/322/60/0/0e16b7c_ftp-1-dj4ewp8ge3br-169fad07a08f40f19c72c1786f73cf1e-0-e4d796905b704ab788d691556dc9de6e.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "f46c1f787cba",
       "outletId": "rfi",
       "headline": "Espagne: Pedro Sanchez rattrapé par une enquête sur le Parti socialiste",
@@ -28,6 +40,17 @@
       "section": "world"
     },
     {
+      "id": "8de4365fd540",
+      "outletId": "huffpost",
+      "headline": "Cette affaire judiciaire qui plane au-dessus de la tête de Pedro Sanchez, après sa défaite aux législatives",
+      "url": "https://www.huffingtonpost.fr/international/article/cette-affaire-judiciaire-qui-plane-au-dessus-de-la-tete-de-pedro-sanchez-apres-sa-defaite-aux-legislatives_368372.html",
+      "publishedAt": "2026-12-02T21:13:45.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/07/31/0/0/4433/2493/0/0/60/0/5d2943c_upload-1-ejvrx1sgj0hn-2026-07-31t113504z-1-lynxmpem6u14j-rtroptp-4-migration-europe-spain-ceuta.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "6a89174935db",
       "outletId": "franceinfo",
       "headline": "Le Premier ministre espagnol sortant, Pedro Sanchez, nommément mis en cause dans une enquête sur le Parti socialiste",
@@ -40,30 +63,10 @@
     }
   ],
   "topicId": "1441655c2672",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796162400000,
-      "end": 1796166000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796166000000,
-      "end": 1796169600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796169600000,
       "end": 1796173200000,
@@ -278,11 +281,56 @@
       "start": 1796245200000,
       "end": 1796248800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 1
       },
-      "total": 2
+      "total": 3
+    },
+    {
+      "start": 1796248800000,
+      "end": 1796252400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796252400000,
+      "end": 1796256000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La garde civile espagnole demande l'ouverture d'une enquête sur le rôle de Pedro Sanchez dans une présumée officine du Parti socialiste.",
+      "Le chef du gouvernement sortant, battu aux législatives, rejette ces accusations qu'il qualifie d'absolument fausses.",
+      "Les investigations ciblent l'implication présumée du dirigeant dans des interférences avec des dossiers judiciaires visant ses proches."
+    ],
+    "centre": [
+      "Pedro Sanchez est nommément mis en cause par un rapport de la police espagnole trois jours après sa défaite électorale.",
+      "Le Premier ministre sortant dénonce un dossier infondé concernant son rôle supposé dans une officine interférant dans des enquêtes judiciaires.",
+      "Le rapport pointe des soupçons d'interférences visant des magistrats et des enquêteurs instruisant des affaires sur des proches du Parti socialiste."
+    ],
+    "droite": [
+      "La garde civile réclame une investigation sur le rôle pertinent de Pedro Sanchez dans une structure occulte du Parti socialiste.",
+      "Le Premier ministre sortant affirme être très serein et ne s'être jamais réuni avec les personnes mentionnées dans le rapport.",
+      "Le dossier met en cause une ancienne militante socialiste suspectée d'avoir cherché des informations sur les magistrats enquêtant sur le parti."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur la chronologie post-électorale et la défense immédiate du Premier ministre face aux accusations de la police.",
+    "Le centre adopte un angle purement institutionnel en décrivant le contenu du rapport de la garde civile et la réaction de Pedro Sanchez.",
+    "La droite détaille les aspects factuels de l'affaire en citant nommément les protagonistes et en soulignant l'ampleur du scandale qui fragilise le dirigeant sortant."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-03T01:01:26.426Z"
 }
