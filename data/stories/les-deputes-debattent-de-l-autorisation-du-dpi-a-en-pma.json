@@ -1,10 +1,31 @@
 {
   "id": "4b80ea23da95",
   "slug": "les-deputes-debattent-de-l-autorisation-du-dpi-a-en-pma",
-  "title": "Les députés adoptent l'autorisation de tests génétiques sur les embryons en PMA pour limiter les risques de fausse couche",
+  "title": "PMA : l'Assemblée autorise sous conditions des tests génétiques sur les embryons pour limiter les risques de fausse couche",
   "createdAt": "2026-12-02T09:01:47.526Z",
   "storyDay": "2026-12-02",
   "articles": [
+    {
+      "id": "90ff73ba1fa4",
+      "outletId": "le-parisien",
+      "headline": "« Une cause majeure d’échec » : pour éviter des fausses couches lors des PMA, l’Assemblée autorise des tests sur les embryons",
+      "url": "https://www.leparisien.fr/societe/une-cause-majeure-dechec-pour-eviter-des-fausses-couches-lors-des-pma-lassemblee-autorise-des-tests-sur-les-embryons-03-12-2026-KEDPAPZWPNC6LIYBEH53NKXJOQ.php",
+      "publishedAt": "2026-12-03T07:01:32.608Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "5d600a849056",
+      "outletId": "liberation",
+      "headline": "PMA : les députés autorisent sous conditions le diagnostic pré-implantatoire des embryons",
+      "url": "https://www.liberation.fr/societe/sante/pma-les-deputes-autorisent-sous-conditions-du-diagnostic-pre-implantatoire-des-embryons-20261203_ITYOGZQRXZDH7A3LHG7ENV4YRY/",
+      "publishedAt": "2026-12-03T06:19:27.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "adc5148301b9",
       "outletId": "la-croix",
@@ -85,7 +106,7 @@
     }
   ],
   "topicId": "4b80ea23da95",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -328,31 +349,50 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796277600000,
+      "end": 1796281200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1796281200000,
+      "end": 1796284800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Les députés ont adopté en première lecture une proposition de loi transpartisane relative au diagnostic préimplantatoire des aneuploïdies le 2 décembre.",
-      "Cet examen génétique consiste à vérifier l'absence d'anomalie chromosomique sur les embryons avant leur implantation dans le cadre d'un parcours de PMA.",
-      "Le texte vise à réduire les fausses couches évitables, à diminuer la souffrance psychologique des femmes et à favoriser le taux de succès des grossesses."
+      "L'Assemblée nationale a adopté une proposition de loi transpartisane pour légaliser le diagnostic préimplantatoire des aneuploïdies dans le cadre des parcours de PMA.",
+      "Cet examen génétique consiste à vérifier qu'un embryon possède le nombre adéquat de chromosomes avant son transfert utérin afin d'accroître les chances de succès.",
+      "Le texte est présenté comme un moyen de réduire la souffrance psychologique et d'éviter les fausses couches évitables pour les couples concernés."
     ],
     "centre": [
-      "L'Assemblée nationale a adopté le 2 décembre une proposition de loi autorisant sous conditions des tests génétiques sur les embryons en PMA.",
-      "Porté par Constance de Pélichy, ce texte vise à dépister les anomalies chromosomiques pour limiter les risques de fausse couche.",
-      "Le texte adopté en première lecture doit désormais être examiné par le Sénat."
+      "Les députés ont voté en première lecture une proposition de loi visant à autoriser sous conditions les tests génétiques sur les embryons en PMA.",
+      "Porté par la députée Constance de Pélichy, le texte cherche à limiter le risque de fausses couches évitables lors des fécondations in vitro.",
+      "La proposition de loi adoptée le mercredi 2 décembre doit désormais être examinée par le Sénat."
     ],
     "droite": [
-      "Les députés ont adopté le mercredi 2 décembre en première lecture une proposition de loi autorisant le dépistage des anomalies chromosomiques des embryons.",
-      "Cet examen génétique est encadré par certaines conditions avant l'implantation des embryons dans le cadre d'une PMA.",
-      "L'objectif affiché de cette mesure législative est d'éviter des fausses couches."
+      "L'Assemblée nationale a adopté en première lecture une proposition de loi autorisant sous certaines conditions le dépistage des anomalies chromosomiques embryonnaires.",
+      "L'objectif affiché de ce texte est d'éviter les fausses couches au cours des procédures de PMA."
     ]
   },
   "differences": [
-    "Les médias du centre gauche choisissent une approche humaine et incarnée en donnant la parole à des femmes pour illustrer la réduction des souffrances psychologiques.",
-    "Les médias du centre privilégient un traitement institutionnel et factuel en détaillant le parcours législatif du texte de l'Assemblée au Sénat.",
-    "Les médias de droite adoptent un format concis axé strictement sur le contenu technique et l'objectif de santé publique de la mesure."
+    "La gauche met fortement l'accent sur la dimension humaine, psychologique et le combat des femmes pour faire accepter le DPI-A.",
+    "Le centre privilégie un compte-rendu factuel du parcours législatif, du calendrier parlementaire et des aspects techniques de la mesure.",
+    "La droite adopte un angle factuel concis sur l'adoption du texte par les députés et ses finalités médicales directes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-03T06:01:36.063Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-03T07:01:32.608Z"
 }
