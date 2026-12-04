@@ -6,6 +6,38 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "55f9d71ba722",
+      "outletId": "la-croix",
+      "headline": "Affaire des statuettes : l’enquête visant Dominique de Villepin classée sans suite",
+      "url": "https://www.la-croix.com/affaire-des-statuettes-l-enquete-visant-dominique-de-villepin-classee-sans-suite-20261204",
+      "publishedAt": "2026-12-04T11:36:05.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/04/2605310-le-candidat-de-la-france-humaniste-a-la-presidenti.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "6b07121c0eb7",
+      "outletId": "tf1-info",
+      "headline": "Affaire des statuettes : l'enquête visant Dominique de Villepin classée sans suite",
+      "url": "https://www.tf1info.fr/justice-faits-divers/affaire-des-statuettes-l-enquete-visant-dominique-de-villepin-classee-sans-suite-2479900.html",
+      "publishedAt": "2026-12-04T11:33:08.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/683/dominique-de-villepin-12-mai-2026-strasbourg-95223f-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "f944f449a792",
+      "outletId": "liberation",
+      "headline": "Affaire des statuettes : l’enquête ciblant Dominique de Villepin classée sans suite",
+      "url": "https://www.liberation.fr/politique/affaire-des-statuettes-lenquete-ciblant-dominique-de-villepin-classee-sans-suite-20261204_HI7LFN2D7NHLNDGTYBDT2LSQW4/",
+      "publishedAt": "2026-12-04T11:21:05.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "e31cfa09c87b",
       "outletId": "le-parisien",
       "headline": "Affaire des statuettes de Napoléon : l’enquête visant Dominique de Villepin classée sans suite",
@@ -52,7 +84,7 @@
     }
   ],
   "topicId": "651b98a0bf5d",
-  "titledArticleCount": 4,
+  "titledArticleCount": 7,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -290,11 +322,35 @@
       "start": 1796382000000,
       "end": 1796385600000,
       "counts": {
-        "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "gauche": 1,
+        "centre": 2,
+        "droite": 1
       },
-      "total": 1
+      "total": 4
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le Parquet national financier a classé sans suite l'enquête ouverte en mai concernant des statuettes de Napoléon offertes à Dominique de Villepin.",
+      "Le Monde rappelle que les investigations portaient sur un recel de détournement de fonds publics au détriment d'un Etat étranger et de l'Etat français.",
+      "L'ancien ministre avait admis une erreur en acceptant ces cadeaux au Quai d'Orsay et a affirmé les avoir restitués.",
+      "Franceinfo précise que le parquet a invoqué l'absence d'infractions suffisamment caractérisées et l'application de la prescription."
+    ],
+    "centre": [
+      "L'enquête visant Dominique de Villepin pour des statuettes reçues lorsqu'il dirigeait le ministère des Affaires étrangères a été classée sans suite par le Parquet national financier.",
+      "BFMTV souligne que le candidat à la présidentielle avait reconnu une erreur en acceptant ces objets entre 2002 et 2004."
+    ],
+    "droite": [
+      "Le parquet financier a classé sans suite l'enquête ouverte contre Dominique de Villepin.",
+      "TF1 Info précise que cette procédure judiciaire avait été lancée sous la qualification de recel de détournement de fonds publics."
+    ]
+  },
+  "differences": [
+    "La gauche détaille précisément la double qualification des faits enquêtés ainsi que les motifs juridiques du parquet, là où le centre et la droite se contentent d'annoncer sobrement la décision sans entrer dans les subtilités de la procédure.",
+    "Le centre met en avant le profil politique actuel de Dominique de Villepin et ses déclarations passées où il reconnaissait une erreur, tout en restant centré sur l'annonce du classement sans suite.",
+    "La droite adopte une formulation plus laconique et factuelle, se limitant strictement au communiqué du parquet financier et à la nature initiale des investigations sans y ajouter de contexte biographique."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-04T12:01:28.521Z"
 }
