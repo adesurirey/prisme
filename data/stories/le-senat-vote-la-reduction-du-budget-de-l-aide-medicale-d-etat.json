@@ -6,13 +6,24 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "fd1cb554d55b",
+      "outletId": "bfmtv",
+      "headline": "Contre l'avis du gouvernement, le Sénat réduit les crédits pour l'aide médicale d'État aux étrangers (elle était déjà \"sous budgétisée\" selon la Sécu)",
+      "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/contre-l-avis-du-gouvernement-le-senat-reduit-les-credits-pour-l-aide-medicale-d-etat-aux-etrangers-elle-etait-deja-sous-budgetisee-selon-la-secu_AD-202612040123.html",
+      "publishedAt": "2026-12-04T05:31:36.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/p5bHXUc9ViYvBUlxFOQOyCQp-DU=/0x106:2048x1258/800x0/images/Le-Senat-francais-le-19-novembre-2026-2392737.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "38533f511f77",
       "outletId": "le-monde",
       "headline": "Le Sénat réduit de 400 millions d’euros l’aide médicale d’Etat pour les sans papiers",
       "url": "https://www.lemonde.fr/politique/article/2026/12/04/le-senat-reduit-de-400-millions-d-euros-l-aide-medicale-d-etat-pour-les-sans-papiers_6818068_823448.html",
       "publishedAt": "2026-12-04T01:52:13.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/04/405/0/5904/2952/644/322/60/0/32be26a_upload-1-ynu3iwooiz4r-afp-20261001-c9xf34g-v1-highres-francepoliticssenatevote.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -54,50 +65,10 @@
     }
   ],
   "topicId": "d8aeaa9cb333",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796263200000,
-      "end": 1796266800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796266800000,
-      "end": 1796270400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796270400000,
-      "end": 1796274000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796274000000,
-      "end": 1796277600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796277600000,
       "end": 1796281200000,
@@ -297,6 +268,71 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796349600000,
+      "end": 1796353200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796353200000,
+      "end": 1796356800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796356800000,
+      "end": 1796360400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796360400000,
+      "end": 1796364000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le Sénat a ramené les crédits de l'aide médicale d'État à 800 millions d'euros.",
+      "Les sénateurs ont durci les règles d'attribution et souhaitent réformer le panier de soins.",
+      "Le Monde rapporte que la gauche et le gouvernement se sont opposés aux mesures portées par Bruno Retailleau."
+    ],
+    "centre": [
+      "Le Sénat a voté la réduction de 400 millions d'euros du budget de l'aide médicale d'État pour les sans-papiers.",
+      "Cette décision a été prise contre l'avis du gouvernement.",
+      "Le Parisien indique que la mesure a été portée par Les Républicains et appuyée par le Rassemblement national."
+    ],
+    "droite": [
+      "Les sénateurs ont réduit de 400 millions d'euros le budget de l'aide médicale d'État pour les sans-papiers.",
+      "Le gouvernement s'est opposé à cette mesure.",
+      "Le Figaro souligne que le maintien de cette disposition dans le budget définitif reste incertain."
+    ]
+  },
+  "differences": [
+    "Le Monde insiste particulièrement sur la volonté de durcir les règles et de réformer le panier de soins tout en soulignant l'opposition menée par la gauche.",
+    "BFMTV, Ouest-France et Le Parisien mettent en avant le montant de la coupe budgétaire de 400 millions d'euros et les équilibres politiques avec le soutien du Rassemblement national.",
+    "Le Figaro centre son traitement sur la décision budgétaire des sénateurs et sur l'incertitude quant au maintien de la mesure dans le texte final face à l'opposition gouvernementale."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-04T06:01:31.868Z"
 }
