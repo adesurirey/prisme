@@ -6,6 +6,18 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "a4992af4a9ae",
+      "outletId": "le-monde",
+      "headline": "A Cuba, un avion lâche des tracts à La Havane appelant à l’« indépendance du peuple cubain »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/04/a-cuba-un-avion-lache-des-tracts-a-la-havane-appelant-a-l-independance-du-peuple-cubain_6818297_3210.html",
+      "publishedAt": "2026-12-04T18:50:38.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/04/491/0/1178/589/644/322/60/0/b7c0033_ftp-1-tekbfy1zjbcu-afp-d9j998x.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "ff0911f5d484",
       "outletId": "le-parisien",
       "headline": "Cuba : un avion lance sur La Havane des tracts appelant à « l’indépendance du peuple », le président dénonce une « provocation »",
@@ -13,6 +25,17 @@
       "publishedAt": "2026-12-04T18:01:36.111Z",
       "frontPage": false,
       "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "8d456353c1d4",
+      "outletId": "france-24",
+      "headline": "Cuba : un avion lance sur La Havane des tracts appelant à des \"élections\"",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-%C3%A0-des-%C3%A9lections",
+      "publishedAt": "2026-12-04T17:55:29.000Z",
+      "imageUrl": "https://s.france24.com/media/display/e429ce66-f00b-11f1-9b63-bb901a9e300d/w:1024/p:16x9/1bc8329d223559592e252054c27d1189e4bd2d92.jpg",
+      "frontPage": false,
       "kind": "news",
       "section": "world"
     },
@@ -29,7 +52,7 @@
     }
   ],
   "topicId": "786769bdeed1",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -258,20 +281,20 @@
       "end": 1796407200000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1796407200000,
       "end": 1796410800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ]
 }

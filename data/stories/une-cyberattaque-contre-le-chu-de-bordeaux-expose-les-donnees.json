@@ -6,6 +6,29 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "0ef390121b70",
+      "outletId": "cnews",
+      "headline": "Cyberattaque au CHU de Bordeaux : ce que l'on sait de la fuite de données concernant quatre millions de personnes",
+      "url": "https://www.cnews.fr/france/2026-12-04/cyberattaque-au-chu-de-bordeaux-ce-que-lon-sait-de-la-fuite-de-donnees-concernant",
+      "publishedAt": "2026-12-04T18:24:11.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20220204_9y66ql_v1_highres_francehealthhospitallabourdemo_6b1301113ec6c.jpg?h=543e6cfb&itok=IJg8ruLl",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
+      "id": "fc151ff477b5",
+      "outletId": "20-minutes",
+      "headline": "Cyberattaque au CHU de Bordeaux : Les données de près de quatre millions de patients sur le dark web",
+      "url": "https://www.20minutes.fr/faits_divers/4267895-20261204-cyberattaque-chu-bordeaux-donnees-pres-quatre-millions-patients-dark-web?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-04T13:34:37.000Z",
+      "imageUrl": "https://img.20mn.fr/VGRxhjIVR5uLub8Y-jmxTyk/1200x768_bordeaux-gironde-nouvelle-aquitaine-15-03-2024-entree-du-trepied-du-chu-pellegrin-de-bordeaux-bordeaux-gironde-nouvelle-aquitaine-le-15-03-2024-entree-du-tripode-du-chu-de-pellegrin-a-bordeaux-duprat-stephane-s3978-credit-stephane-duprat-sipa-2403151527",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
+    },
+    {
       "id": "0bb05cc47cca",
       "outletId": "le-monde",
       "headline": "Le CHU de Bordeaux visé par une cyberattaque, les données personnelles de 4 millions de patients exposées",
@@ -51,60 +74,10 @@
     }
   ],
   "topicId": "f0f2e68d388b",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796306400000,
-      "end": 1796310000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796310000000,
-      "end": 1796313600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796313600000,
-      "end": 1796317200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796317200000,
-      "end": 1796320800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796320800000,
-      "end": 1796324400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796324400000,
       "end": 1796328000000,
@@ -289,32 +262,79 @@
       "start": 1796389200000,
       "end": 1796392800000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 0,
         "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1796392800000,
+      "end": 1796396400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796396400000,
+      "end": 1796400000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796400000000,
+      "end": 1796403600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796403600000,
+      "end": 1796407200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796407200000,
+      "end": 1796410800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
       },
       "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le CHU de Bordeaux a subit une intrusion malveillante fin novembre dans son système d'information.",
-      "La direction de l'établissement girondin a officialisé l'incident ce vendredi, confirmant une fuite concernant près de quatre millions de personnes.",
-      "Le centre gauche précise que FrenchBreaches fait état de volumes massifs incluant quatre millions de fiches d'identité et des dizaines de millions de prescriptions et dossiers médicaux.",
-      "Malgré la compromission des données, l'activité de soin de l'hôpital se poursuit normalement."
+      "Le CHU de Bordeaux a subi une intrusion malveillante dans son système informatique fin novembre, exposant les données de près de quatre millions de personnes.",
+      "L'activité de soin de l'établissement hospitalier se poursuit normalement malgré la fuite de dossiers patients, de prescriptions et de résultats d'analyses."
     ],
     "droite": [
-      "Une cyberattaque visant le CHU de Bordeaux a entraîné la publication de données d'identité et de santé sur le dark web pour près de quatre millions de patients.",
-      "L'intrusion informatique, constatée le 23 novembre, a fait l'objet d'un dépôt de plainte de la part de l'établissement de santé.",
-      "Le parquet de Bordeaux s'est dessaisi de l'enquête au profit d'une section spécialisée du parquet de Paris.",
-      "Selon Ziwit, plus d'un téraoctet de données ont été dérobées, les estimations initiales de la direction ayant été largement revues à la hausse."
+      "Près de quatre millions de personnes sont concernées par la fuite de données issue de la cyberattaque subie par le CHU de Bordeaux le 23 novembre.",
+      "Les informations dérobées, dont le volume atteindrait plus d'un téraoctet selon la société Ziwit, ont été publiées sur le dark web.",
+      "Le parquet de Bordeaux s'est dessaisi de l'enquête au profit d'une section spécialisée du parquet de Paris."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la chronologie institutionnelle de la révélation par la direction et sur le maintien de la continuité des soins malgré l'intrusion malveillante.",
-    "La droite insiste sur l'aggravation des volumes dérobés selon les experts en cybersécurité, la diffusion des informations sur le dark web et l'intervention du parquet spécialisé de Paris."
+    "La gauche met en avant la continuité des soins et l'ampleur technique des volumes de données exposés selon les sources spécialisées.",
+    "La droite insiste sur la gravité de la publication des données sur le dark web et sur le dépaysement de l'enquête vers une section spécialisée du parquet de Paris."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-04T14:01:32.118Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-04T21:01:28.386Z"
 }
