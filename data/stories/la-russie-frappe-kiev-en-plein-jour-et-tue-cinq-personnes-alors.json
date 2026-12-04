@@ -6,13 +6,25 @@
   "storyDay": "2026-12-01",
   "articles": [
     {
+      "id": "930a27b7a746",
+      "outletId": "ouest-france",
+      "headline": "Guerre en Ukraine : huit morts à Kiev, Berlin va fournir de nouveaux systèmes de défense aérienne à l’Ukraine… le point sur la nuit",
+      "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-huit-morts-a-kiev-berlin-va-fournir-de-nouveaux-systemes-de-defense-aerienne-a-lukraine-le-point-sur-la-nuit-198673e8-ef5d-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-04T04:28:19.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWFhN2UzNWRmZDY2ZTI3ZDE0YTVlM2ZmN2M4YzY1MWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=12c8332aaef2316473624082b693da43e8ff6fbeba1274895c34f0d1ca4a2e13",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "cc3173708c7c",
       "outletId": "le-figaro",
       "headline": "Guerre en Ukraine : de nouvelles frappes russes en plein jour font huit morts",
       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-de-nouvelles-frappes-russes-en-plein-jour-font-huit-morts-20261204",
       "publishedAt": "2026-12-04T01:27:00.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/04/a829b7ca6f549a6688c2c5fc1f19959a636d14cd24d0de72e0c18d8ecf9c24a6.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -489,10 +501,10 @@
       "end": 1796425200000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "everInEdition": true,
