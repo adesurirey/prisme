@@ -6,6 +6,17 @@
   "storyDay": "2026-12-02",
   "articles": [
     {
+      "id": "8a40f3a115f5",
+      "outletId": "lexpress",
+      "headline": "\"Pensez-vous qu'Elvis est encore en vie ?\" : Jensen Huang passé au gril par les sénateurs américains",
+      "url": "https://www.lexpress.fr/economie/high-tech/pensez-vous-quelvis-est-encore-en-vie-jensen-huang-passe-au-gril-par-les-senateurs-americains-JBZQIK5RIRAODF3VDTHOF5JTX4/",
+      "publishedAt": "2026-12-04T07:10:53.000Z",
+      "imageUrl": "https://www.lexpress.fr/resizer/v2/LQLVFEN77JHEVM7T5LWQTJ77ZI.JPG?auth=b8fa467326513afc8e864931c162258822b25d14ef3fb9dfe14ae7dcfbec946a&smart=true&width=3600&height=2400",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "aa6f9fa51bd1",
       "outletId": "courrier-international",
       "headline": "Le patron de Nvidia passe un “sale quart d’heure” devant les sénateurs américains",
@@ -331,7 +342,7 @@
     }
   ],
   "topicId": "7903e946343e",
-  "titledArticleCount": 24,
+  "titledArticleCount": 30,
   "section": "economy",
   "activity": [
     {
@@ -803,32 +814,49 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1796364000000,
+      "end": 1796367600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796367600000,
+      "end": 1796371200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "everInEdition": true,
   "summaries": {
     "gauche": [
-      "Le PDG de Nvidia, Jensen Huang, a participé à une audition publique devant le Sénat américain le 3 décembre 2026.",
-      "Il a admis que des puces informatiques de l'entreprise ont fait l'objet d'une contrebande vers l'étranger.",
-      "Le dirigeant a toutefois affirmé que la société Megaspeed n'était impliquée dans aucun trafic illégal."
+      "Le PDG de Nvidia a admis lors de son audition au Sénat que des puces informatiques ont fait l'objet d'un trafic vers la Chine.",
+      "Il a affirmé que l'entreprise Megaspeed n'était pas impliquée dans ces transferts clandestins."
     ],
     "centre": [
-      "Jensen Huang a témoigné devant le Congrès américain à propos de soupçons de contrebande et de relations personnelles.",
-      "Il a reconnu que des processeurs de pointe de Nvidia ont été acheminés clandestinement hors des frontières.",
-      "Les élus des deux partis se sont montrés sceptiques face aux réponses évasives du PDG lors de ces auditions."
+      "Jensen Huang a été interrogé par les sénateurs américains sur la sécurité nationale et la contrebande de puces.",
+      "Le dirigeant a reconnu que des composants de son entreprise ont contourné les restrictions d'exportation vers l'étranger."
     ],
     "droite": [
-      "Le patron de Nvidia a été accusé de mensonge et de naïveté par des sénateurs lors de sa première audition publique.",
-      "Jensen Huang a reconnu à regret que des composants de l'entreprise ont alimenté des réseaux de contrebande.",
-      "L'audition a également mis en cause la gestion des exportations et des liens présumés avec de l'espionnage."
+      "Le patron de Nvidia a concédé que des puces à haute performance ont alimenté un réseau de contrebande.",
+      "Il a dû s'expliquer devant le Congrès sur des soupçons de mensonge et sur sa gestion des fuites de distribution."
     ]
   },
   "differences": [
-    "La gauche se focalise strictement sur les aveux techniques de contrebande formulés par le PDG et l'exclusion de l'entreprise Megaspeed.",
-    "Le centre dresse le portrait global des auditions en insistant sur la confrontation entre les élus et un dirigeant jugé évasif.",
-    "La droite accentue la sévérité des sénateurs face aux mensonges présumés, à la naïveté géopolitique et aux risques pour la sécurité nationale."
+    "La gauche met l'accent sur les aveux du PDG concernant le trafic de puces tout en minorant l'implication de l'entreprise Megaspeed.",
+    "Le centre dresse le portrait d'une audition particulièrement hostile face aux sénateurs, en insistant sur les risques pour la sécurité nationale.",
+    "La droite insiste particulièrement sur les accusations de mensonge pesant sur le dirigeant et sur la sévérité des questions posées par les parlementaires."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 24,
-  "summarizedAt": "2026-12-03T21:01:45.863Z"
+  "summarizedArticleCount": 30,
+  "summarizedAt": "2026-12-04T08:01:31.559Z"
 }
