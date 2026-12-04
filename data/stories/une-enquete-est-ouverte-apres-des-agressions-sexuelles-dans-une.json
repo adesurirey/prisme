@@ -6,6 +6,29 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "c046beebaffd",
+      "outletId": "ouest-france",
+      "headline": "Un enfant de 7 ans suspecté de violences sexuelles sur plusieurs camarades dans une école maternelle du Haut-Rhin",
+      "url": "https://www.ouest-france.fr/societe/faits-divers/un-enfant-de-7-ans-suspecte-de-violences-sexuelles-sur-plusieurs-camarades-dans-une-ecole-maternelle-du-haut-rhin-a5958ae8-f018-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-04T19:42:19.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjFkNGZjMmFiNDcwNWYxOGI1ODk1YzNhY2EzYzBhZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c1682802aa480630090ecad1ea8a09c4349d21cbbe039d37fa65357f3a228655",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
+      "id": "837b600dfe47",
+      "outletId": "le-figaro",
+      "headline": "Haut-Rhin : un enfant suspecté de violences sexuelles dans une maternelle",
+      "url": "https://www.lefigaro.fr/faits-divers/haut-rhin-un-enfant-suspecte-de-violences-sexuelles-dans-une-maternelle-20261204",
+      "publishedAt": "2026-12-04T19:24:46.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/04/2b6b1810114c98c75a0a882991709813c397f6c8afbfeedccdb98e2b191c4907.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "6550b60dd63f",
       "outletId": "le-parisien",
       "headline": "Haut-Rhin : un enfant de 7 ans soupçonné d’agressions sexuelles sur plusieurs camarades de maternelle",
@@ -39,7 +62,7 @@
     }
   ],
   "topicId": "855893b8871e",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -278,10 +301,35 @@
       "end": 1796414400000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "centre": 2,
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Une enquête est ouverte dans le Haut-Rhin suite à des accusations de violences sexuelles visant un élève actuellement âgé de 7 ans.",
+      "Les faits se seraient déroulés à l'école maternelle alors que le garçon mis en cause était âgé de 4 ans.",
+      "L'enfant ne fait l'objet d'aucune poursuite judiciaire en raison de son jeune âge et a changé d'établissement scolaire pour la rentrée en cours."
+    ],
+    "centre": [
+      "Une procédure judiciaire est en cours dans le Haut-Rhin pour faire la lumière sur des agressions sexuelles signalées dans une école maternelle.",
+      "Cinq victimes potentielles ont été entendues par les gendarmes à la suite de plaintes déposées par des familles contre un garçon de 7 ans.",
+      "L'âge du mis en cause exclut toute possibilité de sanction pénale, mais des mesures d'assistance éducative sont à l'étude."
+    ],
+    "droite": [
+      "Plusieurs familles ont saisi la justice après des agressions sexuelles survenues dans une école maternelle du secteur de Mulhouse.",
+      "Cinq enfants ont été auditionnés par la gendarmerie pour témoigner des faits reprochés à un ancien camarade aujourd'hui âgé de 7 ans.",
+      "La législation empêche toute poursuite pénale du garçon, mais l'affaire entraîne l'examen de mesures de protection de l'enfance."
+    ]
+  },
+  "differences": [
+    "La gauche contextualise la chronologie précise en soulignant l'âge du garçon au moment des faits et son changement d'établissement scolaire.",
+    "Le centre insiste sur l'enquête en cours et le nombre d'auditions menées par les gendarmes auprès des jeunes victimes.",
+    "La droite met en avant les plaintes déposées par les familles et l'impossibilité légale d'engager des poursuites pénales contre le mis en cause."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-04T20:01:26.388Z"
 }
