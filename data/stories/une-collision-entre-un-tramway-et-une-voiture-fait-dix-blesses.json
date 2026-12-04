@@ -6,6 +6,29 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "e3c604d1a5d6",
+      "outletId": "franceinfo",
+      "headline": "Un tramway et une voiture entrent en collision près de Lyon, dix blessés dont un grave",
+      "url": "https://www.franceinfo.fr/faits-divers/accident/un-tramway-et-une-voiture-entrent-en-collision-pres-de-lyon-dix-blesses-dont-un-grave_8315457.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-04T22:32:35.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/g9kepFRQM495iOccZufGhMhe9m4/0x80:1024x656/432x243/filters:format(jpg)/2026/12/04/6b133df65204d649663876.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "fbfe6ad3ceb0",
+      "outletId": "le-figaro",
+      "headline": "Un tramway et une voiture entrent en collision près de Lyon, dix blessés dont un grave",
+      "url": "https://www.lefigaro.fr/faits-divers/un-tramway-et-une-voiture-entrent-en-collision-pres-de-lyon-dix-blesses-dont-un-grave-20261204",
+      "publishedAt": "2026-12-04T22:08:35.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/2400x1600_crop/2026/12/04/46ff3e8dacaa059132a9e5eaffdad8264955664f0cb4e9b9ed97724aae8dc297.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "35ac3616c5e0",
       "outletId": "ouest-france",
       "headline": "Un tramway heurte une voiture à Vénissieux : dix personnes blessées, dont une en urgence absolue",
@@ -30,19 +53,9 @@
     }
   ],
   "topicId": "04058c492ef0",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "misc",
   "activity": [
-    {
-      "start": 1796335200000,
-      "end": 1796338800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796338800000,
       "end": 1796342400000,
@@ -272,6 +285,17 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796421600000,
+      "end": 1796425200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
-  ]
+  ],
+  "everInEdition": true
 }

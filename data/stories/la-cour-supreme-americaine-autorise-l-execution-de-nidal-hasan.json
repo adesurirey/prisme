@@ -6,6 +6,18 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "fe8a99f28bdf",
+      "outletId": "le-figaro",
+      "headline": "États-Unis : la justice autorise l’exécution par l’armée de l’auteur d’un attentat contre des soldats",
+      "url": "https://www.lefigaro.fr/international/la-cour-supreme-americaine-autorise-l-execution-par-l-armee-de-l-auteur-d-un-attentat-contre-des-soldats-20261204",
+      "publishedAt": "2026-12-04T22:48:11.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2002_crop/2026/12/04/c60080355f59079846cee8d17ed923705deb136328d97f358aec4321b1326d3a.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "32f95c30d888",
       "outletId": "le-parisien",
       "headline": "Un ultime recours rejeté par la Cour suprême américaine : Nidal Hassan sera mis à mort par un peloton d’exécution",
@@ -51,7 +63,7 @@
     }
   ],
   "topicId": "16b878f6006a",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -291,9 +303,9 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ]
 }
