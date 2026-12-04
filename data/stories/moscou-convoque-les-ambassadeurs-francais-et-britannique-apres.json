@@ -1,10 +1,56 @@
 {
   "id": "083123ada058",
   "slug": "moscou-convoque-les-ambassadeurs-francais-et-britannique-apres",
-  "title": "La France et le Royaume-Uni convoquent les diplomates russes après la diffusion d'un faux document",
+  "title": "La France et le Royaume-Uni convoquent des diplomates russes après la diffusion d'un faux document",
   "createdAt": "2026-12-03T20:01:36.614Z",
   "storyDay": "2026-12-03",
   "articles": [
+    {
+      "id": "6ff3df176f2e",
+      "outletId": "le-figaro",
+      "headline": "Ambassadeurs convoqués en Russie : Paris et Londres dénoncent une «manœuvre» de Moscou",
+      "url": "https://www.lefigaro.fr/international/ambassadeurs-convoques-en-russie-paris-et-londres-denoncent-une-manoeuvre-de-moscou-20261204",
+      "publishedAt": "2026-12-04T16:58:12.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/04/38589c7dc0be553d79be1c6914543f2caf1e0d15b30642a1c534778f910ee1dc.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "ed7e09711c61",
+      "outletId": "courrier-international",
+      "headline": "En Russie, le curieux emballement autour d’une fausse discussion entre Macron et Burnham",
+      "url": "https://www.courrierinternational.com/article/medias-en-russie-le-curieux-emballement-autour-d-une-fausse-discussion-entre-macron-et-burnham_292628",
+      "publishedAt": "2026-12-04T16:45:09.000Z",
+      "imageUrl": "https://focus.courrierinternational.com/2026/12/04/0/0/7475/4984/644/0/60/0/8c7ea20_ftp-1-adkhk9ipkjun-afp-d9h68va.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "4aa3b5bec4db",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, guerre en Ukraine : Paris et Londres appellent Moscou à mettre fin à ses « manœuvres dilatoires flagrantes » et à s’engager dans des discussions",
+      "url": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-paris-et-londres-appellent-moscou-a-mettre-fin-a-ses-man-uvres-dilatoires-flagrantes-et-a-s-engager-dans-des-discussions_6816226_3210.html",
+      "publishedAt": "2026-12-04T16:30:52.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/04/682/0/8184/4092/644/322/60/0/8abe2c8_ftp-1-mymzvum4inh1-afp-d9g32x2.jpg",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "ec50304638e7",
+      "outletId": "huffpost",
+      "headline": "On vous résume l’affaire du faux compte rendu entre Macron et Burnham qui crispe les relations avec Moscou",
+      "url": "https://www.huffingtonpost.fr/international/article/on-vous-resume-l-affaire-du-faux-compte-rendu-entre-macron-et-burnham-qui-crispe-les-relations-avec-moscou_369141.html",
+      "publishedAt": "2026-12-04T16:29:57.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2025/10/02/0/0/1200/675/0/0/60/0/3f7aaf4_upload-1-x3gtsp0bkfaq-afp-20251002-77jm2fp-v1-midres-russiapoliticsputin.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "a908595c81ca",
       "outletId": "lexpress",
@@ -67,7 +113,7 @@
       "url": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-globalement-l-effet-drapeau-continue-a-operer-et-les-ukrainiens-restent-soudes-notre-reporter-de-retour-d-ukraine-repond-a-vos-questions_6816226_3210.html",
       "publishedAt": "2026-12-04T13:19:38.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/04/682/0/8184/4092/644/322/60/0/8abe2c8_ftp-1-mymzvum4inh1-afp-d9g32x2.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "world",
       "everFrontPage": true
@@ -283,7 +329,7 @@
       "url": "https://www.lefigaro.fr/international/un-faux-grossier-selon-l-elysee-la-conversation-entre-macron-et-burnham-qui-preparerait-une-guerre-contre-la-russie-20261203",
       "publishedAt": "2026-12-03T21:58:52.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/03/6ff05a63abb460d4d8911412f95e5e8d5d383c704e7c972e4ce62c2ea9d4dac5.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -411,7 +457,7 @@
     }
   ],
   "topicId": "083123ada058",
-  "titledArticleCount": 31,
+  "titledArticleCount": 40,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -651,6 +697,16 @@
       "counts": {
         "gauche": 1,
         "centre": 2,
+        "droite": 1
+      },
+      "total": 4
+    },
+    {
+      "start": 1796400000000,
+      "end": 1796403600000,
+      "counts": {
+        "gauche": 2,
+        "centre": 1,
         "droite": 1
       },
       "total": 4

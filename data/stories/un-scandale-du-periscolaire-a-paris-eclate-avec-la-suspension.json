@@ -12,7 +12,7 @@
       "url": "https://www.ouest-france.fr/faits-divers/violence-sexuelle/scandale-du-periscolaire-a-paris-281-animateurs-suspendus-depuis-le-debut-de-lannee-dont-108-pour-suspicions-de-violences-sexuelles-43fb43e4-eff6-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-04T15:55:05.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGEwNGU2OTE3M2E2YmQ2ZGE4MTFjZjYxN2FhOTI1NzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=19485374247c6a7ef98b2b6f6bc0e3231de5f145c5d5f902f79c0472a4ee8422",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "society",
       "everFrontPage": true
@@ -46,9 +46,10 @@
       "url": "https://www.lemonde.fr/societe/article/2026/12/04/violences-dans-le-periscolaire-parisien-281-agents-suspendus-en-2026-dont-108-pour-violences-sexuelles-supposees-sur-des-enfants_6818265_3224.html",
       "publishedAt": "2026-12-04T15:46:06.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/27/412/0/4949/2474/644/322/60/0/3e3b680_ftp-1-lhsgads392wz-afp-d8un79e.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "society"
+      "section": "society",
+      "everFrontPage": true
     },
     {
       "id": "65e1c701a061",
@@ -328,5 +329,30 @@
       },
       "total": 7
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le maire Emmanuel Grégoire a dressé un nouveau bilan des procédures en cours dans le cadre du plan de refondation du secteur.",
+      "Le nombre d'agents écartés atteint 281 depuis le mois de janvier, contre 195 relevés à la fin de la période estivale.",
+      "La part des mesures prises pour des soupçons d'actes sexuels commis sur des enfants s'élève à 108 cas."
+    ],
+    "centre": [
+      "Le maire Emmanuel Grégoire a annoncé la mise à pied de 281 agents du périscolaire dans la capitale depuis le début de l'année.",
+      "Parmi ces mesures conservatoires, 108 concernent des soupçons de violences sexuelles commises sur des mineurs.",
+      "BFMTV précise que la ligne de signalement ouverte en avril 2016 a enregistré 279 saisines et que la mairie qualifie la situation de systémique."
+    ],
+    "droite": [
+      "La mairie de Paris a prononcé la suspension de 281 intervenants du périscolaire depuis le mois de janvier.",
+      "Un total de 108 agents ont été écartés pour des faits qualifiés de violences sexuelles supposées sur des enfants.",
+      "L'annonce a été officialisée par le maire Emmanuel Grégoire lors d'une prise de parole publique."
+    ]
+  },
+  "differences": [
+    "La gauche contextualise les chiffres en rappelant l'évolution des signalements depuis le précédent bilan de la fin août et insiste sur la mise en œuvre d'un plan de refondation.",
+    "Le centre adopte une approche purement factuelle tout en intégrant des précisions sur le dispositif d'alerte téléphonique et la qualification du problème.",
+    "La droite se focalise strictement sur l'énoncé brut des données chiffrées communiquées par la municipalité sans ajouter d'éléments contextuels ou d'analyse politique."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-04T17:01:38.564Z"
 }
