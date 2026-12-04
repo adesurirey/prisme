@@ -6,6 +6,18 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "ac24cf3a0739",
+      "outletId": "ouest-france",
+      "headline": "Aide médicale d’état : les sénateurs réduisent à nouveau le budget de l’AME pour les sans-papiers",
+      "url": "https://www.ouest-france.fr/societe/immigration/sans-papiers/les-senateurs-reduisent-a-nouveau-le-budget-de-laide-medicale-detat-pour-les-sans-papiers-295ed0a4-ef75-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-04T00:25:50.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjcwMTE3YjA3ZGExNGZhY2NlMmU5NzU3YWJkNjU3MzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=fde0dec86bf104e29ee5137885dffe019c715f3d7f7f485c1bba05a9b80b78de",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "5d63fa4d3fa0",
       "outletId": "le-parisien",
       "headline": "Porté par LR et appuyé par le RN, le Sénat vote la réduction du budget de l’AME, l’aide médicale d’État pour les sans-papiers",
@@ -23,13 +35,14 @@
       "url": "https://www.lefigaro.fr/flash-eco/les-senateurs-reduisent-de-400-millions-d-euros-le-budget-de-l-aide-medicale-d-etat-pour-les-sans-papiers-20261204",
       "publishedAt": "2026-12-03T23:43:37.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1709_crop/2026/12/04/a9c6adee3141e187c87b5710cf0c52b2f9ccbb83ad0121577b0c93525826b303.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "politics"
+      "section": "politics",
+      "everFrontPage": true
     }
   ],
   "topicId": "d8aeaa9cb333",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -268,10 +281,10 @@
       "end": 1796346000000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ]
 }
