@@ -1,6 +1,8 @@
 import { dark, light } from '@prisme/tokens';
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
+import * as SystemUI from 'expo-system-ui';
+import { useEffect } from 'react';
 import { useColorScheme } from 'react-native';
 import { SplashGate } from '@/boot/splash-gate';
 import { EditionProvider } from '@/data/edition';
@@ -19,6 +21,13 @@ export default function RootLayout() {
     ...base,
     colors: { ...base.colors, background: palette.canvas },
   };
+  // The native root view (Android decor view, iOS root view controller)
+  // shows wherever no scene covers it — behind sheets, during
+  // transitions. Paint it the canvas too, and repaint on a scheme flip:
+  // expo-system-ui only sets a static black/white at launch.
+  useEffect(() => {
+    SystemUI.setBackgroundColorAsync(palette.canvas).catch(() => undefined);
+  }, [palette.canvas]);
 
   return (
     <ModeProvider>
