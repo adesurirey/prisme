@@ -6,6 +6,50 @@
   "storyDay": "2026-12-03",
   "articles": [
     {
+      "id": "a908595c81ca",
+      "outletId": "lexpress",
+      "headline": "Prétendu appel entre Emmanuel Macron et Andy Burnham : ce que cache l’opération de désinformation russe",
+      "url": "https://www.lexpress.fr/monde/europe/pretendu-appel-entre-emmanuel-macron-et-andy-burnham-ce-que-cache-loperation-de-desinformation-russe-7I64XPRZC5AJDC6LSEO7NZS5MI/",
+      "publishedAt": "2026-12-04T15:55:20.000Z",
+      "imageUrl": "https://www.lexpress.fr/resizer/v2/2E5OQZ4GVVCKPEQ3AC7WKHYI7A.jpg?auth=277417d4f4817d3e541236037e117f57a52d7114da5f070f094f9bcca3484ed0&smart=true&width=4300&height=2867",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "01915050bf40",
+      "outletId": "franceinfo",
+      "headline": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-04T15:50:03.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/JhiqJwKTNf7ftdIpuauRcwzM2E4/0x0:1200x675/432x243/filters:format(jpg)/2026/12/04/6b12e11128da5177645284.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "8f4f350b6cc6",
+      "outletId": "bfmtv",
+      "headline": "Ukraine: \"Aucun des différents paramètres de cette crise ne peut se régler sans la participation des Européens\", affirme l’ambassadeur de France en Russie à l'issue de sa convocation par Moscou",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-ukraine-aucun-des-differents-parametres-de-cette-crise-ne-peut-se-regler-sans-la-participation-des-europeens-affirme-l-ambassadeur-de-france-en-russie-a-l-issue-de-sa-convocation-par-moscou_VN-202612040625.html",
+      "publishedAt": "2026-12-04T15:40:47.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qsV6UL722di5DiUicix1RWnpM7Y=/0x0:1280x720/800x0/images/Ukraine-Aucun-des-differents-parametres-de-cette-crise-ne-peut-se-regler-sans-la-participation-des-Europeens-affirme-l-ambassadeur-de-France-en-Russie-a-l-issue-de-sa-convocation-par-Moscou-2395920.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "6305484fce79",
+      "outletId": "le-figaro",
+      "headline": "Guerre en Ukraine : «Il est temps que les Européens participent» aux pourparlers, affirme l'ambassadeur français convoqué par Moscou",
+      "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-il-est-temps-que-les-europeens-participent-aux-pourparlers-affirme-l-ambassadeur-francais-convoque-par-moscou-20261204",
+      "publishedAt": "2026-12-04T15:13:44.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/04/965769e714abb766bb9c18d0ee5bc173b7086cb95c44ada2a02d575ce0db3561.JPG",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "f7f94af5c573",
       "outletId": "rfi",
       "headline": "Ukraine: Moscou invoque le prétendu échange Macron-Burnham pour remettre en cause la participation des Européens aux négociations",
@@ -15,6 +59,18 @@
       "frontPage": false,
       "kind": "news",
       "section": "world"
+    },
+    {
+      "id": "6589f428eae9",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, guerre en Ukraine : les réactions diplomatiques à la diffusion d’un échange entre Emmanuel Macron et Andy Burnham, qualifié de « faux grossier » par Paris et Londres",
+      "url": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-globalement-l-effet-drapeau-continue-a-operer-et-les-ukrainiens-restent-soudes-notre-reporter-de-retour-d-ukraine-repond-a-vos-questions_6816226_3210.html",
+      "publishedAt": "2026-12-04T13:19:38.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/04/682/0/8184/4092/644/322/60/0/8abe2c8_ftp-1-mymzvum4inh1-afp-d9g32x2.jpg",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "0224411576c5",
@@ -227,7 +283,7 @@
       "url": "https://www.lefigaro.fr/international/un-faux-grossier-selon-l-elysee-la-conversation-entre-macron-et-burnham-qui-preparerait-une-guerre-contre-la-russie-20261203",
       "publishedAt": "2026-12-03T21:58:52.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/03/6ff05a63abb460d4d8911412f95e5e8d5d383c704e7c972e4ce62c2ea9d4dac5.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -359,26 +415,6 @@
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796306400000,
-      "end": 1796310000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796310000000,
-      "end": 1796313600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796313600000,
       "end": 1796317200000,
@@ -593,11 +629,31 @@
       "start": 1796389200000,
       "end": 1796392800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
+    },
+    {
+      "start": 1796392800000,
+      "end": 1796396400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796396400000,
+      "end": 1796400000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 2,
+        "droite": 1
+      },
+      "total": 4
     }
   ],
   "summaries": {
