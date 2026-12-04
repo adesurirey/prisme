@@ -154,7 +154,7 @@ const jsonLd = {
             />
             <ImageCredit name={imageOutlet.name} />
           </div>
-          <div class="px-5 pt-4 pb-4 sm:px-0 sm:pb-5">
+          <div class="px-5 pt-4 sm:px-0">
             {story.section && (
               <p class="mb-1 text-[11px] uppercase tracking-[0.08em] text-muted sm:text-[13px]">
                 {SECTION_LABELS[story.section]}
@@ -180,7 +180,7 @@ const jsonLd = {
                 ))}
               </div>
             )}
-            <p class="mt-3 text-[13px] text-faint">{publishedLine}</p>
+            <p class="mt-2 text-[13px] text-faint">{publishedLine}</p>
           </div>
           <figcaption class="sr-only">Photo : {imageOutlet.name}</figcaption>
         </figure>
@@ -211,7 +211,7 @@ const jsonLd = {
               ))}
             </div>
           )}
-          <p class="mt-4 text-[13px] text-muted">{publishedLine}</p>
+          <p class="mt-2 text-[13px] text-muted">{publishedLine}</p>
         </>
       )
     }
