@@ -4,15 +4,14 @@
  * a first-time reader learns the leanings in full words (« Gauche
  * 67 % » on the bar), which is why the list cards can keep the initials.
  *
- * Like the web's, the photo is the backdrop of the whole card, full
- * width, fading into the canvas. It starts below the header's melt (a
- * photo edge inside it reads as a blur). The Section, the title (24 pt
+ * Like the web's narrow layout, the photo is full-bleed (no frame, no
+ * radius): a 16:9 band with nothing written on it, the first-class
+ * citizen of the card. Then, in the list's text gutter, the title (24 pt
  * bold, wraps, never truncates, scales with Dynamic Type uncapped), the
- * full-width coverage bar and the « Couvert par N médias · publié il y
- * a … » line sit on that fade at the bottom, always over the image, in
- * the list's text gutter. The card is the same height on every sort
- * (HERO_HEIGHT of the screen, at least HERO_MIN_HEIGHT), so a swipe
- * never shifts it; an extreme title grows it rather than truncate.
+ * full-width coverage
+ * bar and the « Couvert par N médias · publié il y a … » line follow
+ * below it, on the canvas. The card is as tall as its text: an extreme
+ * title grows it rather than truncate.
  * The « Faits nouveaux » badge (issue #210, a pill) rides the image's
  * top corner; the label then starts with « Faits nouveaux, » and the
  * badge's explanation is the accessibility hint. No photo credit on the
@@ -32,11 +31,9 @@ import {
   type Outlet,
   pickStoryImage,
   reportingOutletIds,
-  SECTION_LABELS,
   type Story,
 } from '@prisme/domain';
-import { LinearGradient } from 'expo-linear-gradient';
-import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
 import { FROST_CLEARANCE } from '@/chrome/metrics';
 import { useMode } from '@/mode/mode';
@@ -46,12 +43,7 @@ import { CardPressable } from './CardPressable';
 import { CoverageBar } from './CoverageBar';
 import { mediaCount } from './CoverageMeta';
 import { coverageReading } from './coverage-reading';
-import {
-  HERO_HEIGHT,
-  HERO_MIN_HEIGHT,
-  HERO_MIN_PHOTO,
-  META_MAX_FONT_SCALE,
-} from './metrics';
+import { HERO_PHOTO_RATIO, META_MAX_FONT_SCALE } from './metrics';
 import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';
 import { TRENDING_HINT, TrendingBadge, trendingLabel } from './TrendingBadge';
@@ -80,7 +72,6 @@ export function StoryHero({
 }) {
   const theme = useTheme();
   const { mode } = useMode();
-  const { height: windowHeight } = useWindowDimensions();
 
   const counts = coverageCounts(story.articles, outletsById);
   const reading = coverageReading(
@@ -92,8 +83,6 @@ export function StoryHero({
   const age = formatStoryAgeLong(foundingInstant(story));
   const image = pickStoryImage(story);
 
-  // The web's gradient (from-canvas/0 via-canvas/75 to-canvas): the
-  // canvas clear on top, 75 % at mid-card, opaque at the bottom.
   const label = `${storyLabel({
     title: story.title,
     age,
@@ -101,42 +90,29 @@ export function StoryHero({
     reporting,
     totalOutlets,
   })}.`;
-  const solid = theme.canvas;
-  const top = `${solid}00`;
-  const veil = `${solid}BF`;
 
   return (
     <CardPressable
       accessibilityLabel={trending ? trendingLabel(label) : label}
       accessibilityHint={trending ? TRENDING_HINT : undefined}
       onPress={() => onPress(story)}
-      style={[
-        styles.card,
-        { minHeight: Math.max(windowHeight * HERO_HEIGHT, HERO_MIN_HEIGHT) },
-      ]}
+      style={styles.card}
     >
-      <View style={StyleSheet.absoluteFill}>
+      <View testID="hero-photo" style={styles.photo}>
         <StoryImage
           uri={image?.imageUrl}
           recyclingKey={story.id}
           style={StyleSheet.absoluteFill}
         />
-        <LinearGradient
-          colors={[top, veil, solid]}
-          locations={[0, 0.5, 1]}
-          style={StyleSheet.absoluteFill}
-        />
+        {/* The image's top corner. */}
+        <View pointerEvents="box-none" style={styles.corners}>
+          <View testID="hero-badge-slot" style={styles.badge}>
+            {trending && <TrendingBadge onImage />}
+          </View>
+        </View>
       </View>
 
       <View style={styles.text}>
-        {story.section != null && (
-          <Text
-            maxFontSizeMultiplier={META_MAX_FONT_SCALE}
-            style={[styles.section, { color: theme.muted }]}
-          >
-            {SECTION_LABELS[story.section]}
-          </Text>
-        )}
         <Text style={[styles.title, { color: theme.ink }]}>{story.title}</Text>
         {reading.covered && (
           <View style={styles.bar}>
@@ -160,36 +136,23 @@ export function StoryHero({
           )}
         </View>
       </View>
-
-      {/* The image's top corner. */}
-      <View pointerEvents="box-none" style={styles.corners}>
-        <View testID="hero-badge-slot" style={styles.badge}>
-          {trending && <TrendingBadge onImage />}
-        </View>
-      </View>
     </CardPressable>
   );
 }
 
 const styles = StyleSheet.create({
-  // Full width, square, under the header's melt; the text rides the
-  // bottom: a taller card shows more photo above it.
+  // Under the header's melt: the photo full-bleed (no frame, no radius),
+  // then the text in the list's gutter.
   card: {
     marginTop: FROST_CLEARANCE,
-    justifyContent: 'flex-end',
+  },
+  photo: {
+    aspectRatio: HERO_PHOTO_RATIO,
   },
   text: {
-    paddingTop: HERO_MIN_PHOTO,
+    paddingTop: 16,
     paddingHorizontal: 20,
     paddingBottom: 20,
-  },
-  // text-[11px] uppercase tracking-[0.08em].
-  section: {
-    marginBottom: 8,
-    fontSize: 11,
-    lineHeight: 14,
-    letterSpacing: 0.88,
-    textTransform: 'uppercase',
   },
   // text-[24px] font-bold leading-tight tracking-[-0.02em].
   title: {
@@ -198,18 +161,18 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     letterSpacing: -0.48,
   },
-  // mt-4.
+  // mt-3.
   bar: {
-    marginTop: 16,
+    marginTop: 12,
   },
-  // gap-x-3 gap-y-2 text-[13px], mt-3.5.
+  // gap-x-3 gap-y-2 text-[13px], mt-3.
   meta: {
     flexDirection: 'row',
     flexWrap: 'wrap',
     alignItems: 'center',
     columnGap: 12,
     rowGap: 8,
-    marginTop: 14,
+    marginTop: 12,
   },
   metaText: {
     fontSize: 13,

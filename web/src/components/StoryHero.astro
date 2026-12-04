@@ -1,9 +1,9 @@
 ---
 /**
  * Hero variant of the Story card (Story page header style, [slug].astro)
- * used for the Edition's first Story on the index: the image as the
- * backdrop of the whole card, Section, title — and the Coverage bar at
- * full card width, each segment carrying its own legend
+ * used for the Edition's first Story on the index: the image first, as
+ * a band of its own with nothing written on it, then the title — and the
+ * Coverage bar at full width, each segment carrying its own legend
  * (« Gauche 42 % »), the same element and readings (Couverture default,
  * Exposition via <html data-mode>) as CoverageMeta's compact bar
  * (issue #89, ADR-0016). Whole card is one link to the Story page.
@@ -18,7 +18,6 @@ import {
   LEANING_LABELS,
   pickStoryImage,
   reportingOutletIds,
-  SECTION_LABELS,
 } from '@prisme/domain';
 import { withBase } from '../data';
 import { storyUrl } from '../story-url';
@@ -62,42 +61,37 @@ const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} s
 
 {
   image && imageOutlet ? (
-    <article class="relative -mx-5" data-story-id={story.id} data-summarized-at={story.summarizedAt ?? ''}>
-      <a href={withBase(storyUrl(story))} class="group/card block sm:rounded-2xl">
-        <figure class="relative overflow-hidden sm:rounded-2xl">
-          {/* Per-visitor badge slot pinned to the image's top-left corner
-              (StoryCard keeps its own in the meta line): trending.ts
-              appends the plain teal badge here. Invisible (empty:hidden)
-              until then. Frosted pill: 24px height, 13px label, white/black
-              frost for dark mode. */}
-          <span
-            data-trending-slot
-            class="empty:hidden absolute top-2 left-2 z-10 flex h-6 items-center rounded-full bg-white/55 px-3 text-[13px] font-normal tracking-normal text-[var(--ink)] backdrop-blur-sm dark:bg-black/35 dark:text-white"
-          />
-          <div class="absolute inset-0">
-            {/* h−1px + mb-px: keep the photo 1px above the figure's bottom
-                edge — see the same lift in [slug].astro (fractional-height
-                heroes otherwise bleed a gray hairline at the edge). */}
+    <article class="relative" data-story-id={story.id} data-summarized-at={story.summarizedAt ?? ''}>
+      <a href={withBase(storyUrl(story))} class="group/card block">
+        <figure class="relative -mx-5 sm:mx-0">
+          {/* The photo is the first-class citizen — nothing is written on
+              it. Phones: full-bleed, no radius (-mx-5; the text below returns
+              to the gutter with px-5), like the mobile app. From sm up: the
+              photo stays in the text column (sm:mx-0, no overhang — a wide
+              band reads too panoramic), softly rounded. Same as the Story
+              page hero ([slug].astro). */}
+          {/* From sm up the band follows the viewport height, so the title,
+              meta and the top of the next story stay on screen (520px =
+              header, list title and the hero's text block): 260–440px. */}
+          <div class="relative aspect-video sm:aspect-auto sm:h-[clamp(260px,calc(100svh_-_520px),440px)] sm:overflow-hidden sm:rounded-2xl">
+            {/* Per-visitor badge slot pinned to the image's top-left corner
+                (StoryCard keeps its own in the meta line): trending.ts
+                appends the plain teal badge here. Invisible (empty:hidden)
+                until then. Frosted pill: 24px height, 13px label, white/black
+                frost for dark mode. */}
+            <span
+              data-trending-slot
+              class="empty:hidden absolute top-2 left-2 z-10 flex h-6 items-center rounded-full bg-white/55 px-3 text-[13px] font-normal tracking-normal text-[var(--ink)] backdrop-blur-sm dark:bg-black/35 dark:text-white"
+            />
             <StoryImage
               article={image}
               outlet={imageOutlet}
-              className="mb-px h-[calc(100%-1px)] w-full"
+              className="h-full w-full"
               sizes="(max-width: 896px) 100vw, 896px"
               eager
             />
-            <div
-              aria-hidden="true"
-              class="absolute inset-0 bg-gradient-to-b from-canvas/0 via-canvas/75 to-canvas"
-            />
           </div>
-          {/* Same image band as the Story page hero ([slug].astro): fixed
-              heights, one shared proportion. */}
-          <div class="relative px-5 pt-36 pb-5 sm:pt-[240px] sm:pb-6">
-            {story.section && (
-              <p class="mb-2 text-[11px] uppercase tracking-[0.08em] text-muted sm:text-[13px]">
-                {SECTION_LABELS[story.section]}
-              </p>
-            )}
+          <div class="px-5 pt-4 pb-5 sm:px-0 sm:pb-6">
             <h2 class="text-[24px] font-bold leading-tight tracking-[-0.02em] text-ink group-hover/card:underline sm:text-[36px] sm:leading-snug">
               {story.title}
             </h2>
@@ -114,7 +108,7 @@ const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} s
               <span
                 role="img"
                 aria-label={ariaLabel}
-                class="coverage-bar mt-4 flex h-6 w-full gap-px overflow-hidden rounded-full bg-line"
+                class="coverage-bar mt-3 flex h-5 w-full gap-px overflow-hidden rounded-full bg-line"
               >
                 {coverageOrder.map((l) =>
                   counts[l] > 0 ? (
@@ -143,7 +137,7 @@ const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} s
                 ("Faits nouveaux"): trending.ts
                 appends the plain teal badge here. Invisible (empty:hidden)
                 until then. */}
-            <p class="mt-3.5 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-muted">
+            <p class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-muted">
               <span>
                 Couvert par {reporting} média{reporting > 1 ? 's' : ''}
               </span>

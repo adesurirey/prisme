@@ -133,41 +133,28 @@ const jsonLd = {
     <BackToIndex backLink />
     {
       image && imageOutlet ? (
-        // Hero header (idea 1): the image is the backdrop of the header block,
-        // fading into the canvas — no cut rectangle between header and tabs.
+        // Hero header: the photo is the first-class citizen, no text on it.
+        // Phones: full-bleed, no radius (-mx-5; the text below returns to
+        // the gutter with px-5), like the mobile app. From sm up: the photo
+        // stays in the text column (sm:mx-0), softly rounded.
         // Credit: the unfolding "i" badge (ImageCredit) for click and
         // touch, plus a visually-hidden figcaption so the attribution
         // stays in the DOM (screen readers, view-source) regardless of
         // interaction.
-        // Full-bleed at every width, like the Edition's hero card: the
-        // image band overhangs the container by 20px on each side
-        // (-mx-5), and the inner px-5 brings the title back level with
-        // the content below — same alignment trick, one proportion.
-        // The radius returns from sm up, where the canvas shows on the
-        // sides again.
-        <figure class="relative -mx-5 mt-6 overflow-hidden sm:rounded-2xl">
-          <div class="absolute inset-0">
-            {/* h−1px + mb-px: the photo must not reach the figure's bottom
-              edge. Its height lands on fractional pixels (line-height sums),
-              and when the edge falls mid-pixel the photo's anti-aliased last
-              row bleeds through as a gray hairline — even under the opaque
-              end of the fade, whose own edge snaps differently. Lifting the
-              image 1px keeps its edge inside the fully-opaque zone of the
-              gradient (mb-px fills the freed strip back to the edge). */}
+        <figure class="relative -mx-5 mt-6 sm:mx-0">
+          {/* From sm up the band follows the viewport height, so the title,
+              meta and the start of the content stay on screen: 260–440px. */}
+          <div class="relative aspect-video sm:aspect-auto sm:h-[clamp(260px,calc(100svh_-_520px),440px)] sm:overflow-hidden sm:rounded-2xl">
             <StoryImage
               article={image}
               outlet={imageOutlet}
-              className="mb-px h-[calc(100%-1px)] w-full"
+              className="h-full w-full"
               sizes="(max-width: 896px) 100vw, 896px"
               eager
             />
-            <div
-              aria-hidden="true"
-              class="absolute inset-0 bg-gradient-to-b from-canvas/0 via-canvas/75 to-canvas"
-            />
             <ImageCredit name={imageOutlet.name} />
           </div>
-          <div class="relative px-5 pt-36 pb-4 sm:pt-[240px] sm:pb-5">
+          <div class="px-5 pt-4 pb-4 sm:px-0 sm:pb-5">
             {story.section && (
               <p class="mb-1 text-[11px] uppercase tracking-[0.08em] text-muted sm:text-[13px]">
                 {SECTION_LABELS[story.section]}

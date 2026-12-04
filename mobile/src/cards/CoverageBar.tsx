@@ -131,7 +131,7 @@ const styles = StyleSheet.create({
   },
   // h-6 on the hero.
   labeledBar: {
-    height: 24,
+    height: 20,
   },
   fill: {
     alignSelf: 'stretch',

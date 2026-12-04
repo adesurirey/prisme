@@ -10,24 +10,10 @@
 export const META_MAX_FONT_SCALE = 1.3;
 
 /**
- * The hero's height (issue #212): the same card on every sort, so a swipe
- * between them never shifts it — a share of the screen's height, never
- * under HERO_MIN_HEIGHT. Sized so a title of up to four lines fits with
- * some photo above it; a longer one, or a large Dynamic Type, grows the
- * card rather than truncate — the one case the height is not fixed.
- * Tuned on the simulator against the « title, bar and Couvert par line
- * visible at launch, the second card peeking » bar, on iPhone SE and
- * Pro Max.
+ * The hero's photo band (the web's aspect-video), a fixed ratio so a swipe
+ * between sorts never shifts it.
  */
-export const HERO_HEIGHT = 0.4;
-export const HERO_MIN_HEIGHT = 300;
-
-/**
- * The photo that always shows above the Section, however long the
- * title: the web's pt-36 band, much shorter. Without it a long title's
- * card would be all text, the photo covered end to end.
- */
-export const HERO_MIN_PHOTO = 48;
+export const HERO_PHOTO_RATIO = 16 / 9;
 
 /** The list thumbnails' corner radius: the web's rounded-xl. */
 export const THUMBNAIL_RADIUS = 12;

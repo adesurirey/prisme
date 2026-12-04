@@ -1,6 +1,6 @@
 import type { Outlet, Story } from '@prisme/domain';
 import { act, fireEvent, render, screen } from '@testing-library/react-native';
-import { Dimensions, StyleSheet } from 'react-native';
+import { StyleSheet } from 'react-native';
 
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
@@ -88,11 +88,12 @@ const fakeNow = (iso: string) =>
 describe('StoryHero', () => {
   afterEach(() => jest.useRealTimers());
 
-  it('reads like the web hero: Section, title, « Couvert par N médias », « publié il y a … »', async () => {
+  it('reads like the web hero: title, « Couvert par N médias », « publié il y a … »', async () => {
     fakeNow('2026-11-10T12:20:00Z'); // founded 09:20Z — 3 h earlier
     await renderHero();
 
-    expect(screen.getByText('Politique')).toBeTruthy();
+    // No Section label: the list cards do not show it either.
+    expect(screen.queryByText('Politique')).toBeNull();
     expect(
       screen.getByText("Le budget 2027 arrive en commission à l'Assemblée"),
     ).toBeTruthy();
@@ -213,46 +214,21 @@ describe('StoryHero', () => {
     });
   });
 
-  describe('height', () => {
-    const heroHeight = () =>
-      StyleSheet.flatten(
-        screen.getByRole('button', { name: /Couverture/ }).props.style,
-      ).minHeight;
+  describe('photo', () => {
+    const photoHeight = () =>
+      StyleSheet.flatten(screen.getByTestId('hero-photo').props.style)
+        .aspectRatio;
     const longTitle = `${budget.title} ${budget.title} ${budget.title}`;
 
-    // The hero reads the window; pin a Pro Max-ish one.
-    beforeEach(() => {
-      jest.spyOn(Dimensions, 'get').mockReturnValue({
-        width: 430,
-        height: 932,
-        scale: 3,
-        fontScale: 1,
-      });
-    });
-    afterEach(() => jest.restoreAllMocks());
-
-    it('is the same whatever the title, so swiping between sorts never shifts it', async () => {
+    it('is a fixed-ratio band, whatever the title, so swiping between sorts never shifts it', async () => {
       await renderHero(illustrated);
-      const short = heroHeight();
+      const short = photoHeight();
       await screen.unmount();
 
       await renderHero({ ...illustrated, title: longTitle });
 
-      expect(heroHeight()).toBe(short);
-      // 40 % of the 932 pt window.
-      expect(short).toBeCloseTo(372.8);
-    });
-
-    it('never drops under 300 pt on a small screen', async () => {
-      jest.spyOn(Dimensions, 'get').mockReturnValue({
-        width: 375,
-        height: 667,
-        scale: 2,
-        fontScale: 1,
-      });
-      await renderHero(illustrated);
-
-      expect(heroHeight()).toBe(300);
+      expect(photoHeight()).toBe(short);
+      expect(short).toBeCloseTo(16 / 9);
     });
   });
 });
