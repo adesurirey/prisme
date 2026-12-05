@@ -17,7 +17,6 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { contentTopClearance } from '@/chrome/metrics';
 import { ScreenHeader } from '@/chrome/ScreenHeader';
 import { useTheme } from '@/theme';
-import { titleTracking } from '@/typography';
 
 export function StaticPage({
   title,
@@ -51,9 +50,7 @@ export function StaticPage({
           },
         ]}
       >
-        <Text style={[styles.title, titleTracking(-0.3), { color: theme.ink }]}>
-          {title}
-        </Text>
+        <Text style={[styles.title, { color: theme.ink }]}>{title}</Text>
         {children}
       </ScrollView>
       <ScreenHeader onBack={onBack} shareUrl={shareUrl} scrolled={scrolled} />

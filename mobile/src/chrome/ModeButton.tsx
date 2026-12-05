@@ -49,7 +49,6 @@ import {
   useMode,
 } from '@/mode/mode';
 import { useRipple, useTheme } from '@/theme';
-import { titleTracking } from '@/typography';
 
 import { GlassPill, GlassPillText } from './GlassPill';
 
@@ -228,9 +227,7 @@ export function ModeButton({ style }: { style?: ModeButtonStyle }) {
         backgroundColor={android ? theme.surface : undefined}
       >
         <View style={styles.sheet}>
-          <Text
-            style={[styles.title, titleTracking(-0.3), { color: theme.ink }]}
-          >
+          <Text style={[styles.title, { color: theme.ink }]}>
             Lecture des barres
           </Text>
           {MODES.map(({ mode: candidate, label }) => (

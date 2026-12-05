@@ -38,7 +38,6 @@ import { Platform, StyleSheet, Text, View } from 'react-native';
 import { FROST_CLEARANCE } from '@/chrome/metrics';
 import { useMode } from '@/mode/mode';
 import { useTheme } from '@/theme';
-import { titleTracking } from '@/typography';
 
 import { CardPressable } from './CardPressable';
 import { CoverageBar } from './CoverageBar';
@@ -115,11 +114,7 @@ export function StoryHero({
       </View>
 
       <View style={styles.text}>
-        <Text
-          style={[styles.title, titleTracking(-0.48), { color: theme.ink }]}
-        >
-          {story.title}
-        </Text>
+        <Text style={[styles.title, { color: theme.ink }]}>{story.title}</Text>
         {reading.covered && (
           <View style={styles.bar}>
             <CoverageBar segments={reading.segments} labeled />
@@ -160,8 +155,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingBottom: 20,
   },
-  // text-[24px] font-bold leading-tight tracking-[-0.02em] (the
-  // tracking on iOS only: titleTracking).
+  // text-[24px] font-bold leading-tight — the web's tracking-tight
+  // left out: the native fonts keep their own spacing, more readable.
   title: {
     fontSize: 24,
     lineHeight: 30,

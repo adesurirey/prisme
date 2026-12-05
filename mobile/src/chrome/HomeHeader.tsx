@@ -36,7 +36,6 @@ import Reanimated, {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useTheme } from '@/theme';
-import { titleTracking } from '@/typography';
 
 import { Frosted } from './Frosted';
 import { IconButton } from './IconButton';
@@ -194,7 +193,7 @@ export function HomeHeader({
           <Text
             maxFontSizeMultiplier={TITLE_MAX_FONT_SCALE}
             onLayout={(event) => setTitleLine(event.nativeEvent.layout.height)}
-            style={[styles.title, titleTracking(-0.5), { color: theme.ink }]}
+            style={[styles.title, { color: theme.ink }]}
           >
             À la une
           </Text>
