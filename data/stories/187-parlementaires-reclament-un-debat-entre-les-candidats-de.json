@@ -6,6 +6,17 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "41df3bf77c9d",
+      "outletId": "bfmtv",
+      "headline": "Présidentielle: 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_AD-202612050451.html",
+      "publishedAt": "2026-12-05T22:09:18.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/aq6Hx83a7qFyBIdzN7qsoxlhUlg=/0x0:1920x1080/800x0/images/Gabriel-Attal-Edouard-Philippe-David-Lisnard-et-Bruno-Retailleau-2378624.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "ea518e3801d8",
       "outletId": "ouest-france",
       "headline": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
@@ -31,20 +42,10 @@
     }
   ],
   "topicId": "84339d0cec45",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796421600000,
-      "end": 1796425200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796425200000,
       "end": 1796428800000,
@@ -274,6 +275,16 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1796508000000,
+      "end": 1796511600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ]
 }

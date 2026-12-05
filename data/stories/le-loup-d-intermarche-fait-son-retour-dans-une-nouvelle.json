@@ -6,13 +6,24 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "e5a061a67d0c",
+      "outletId": "tf1-info",
+      "headline": "Le célèbre loup \"mal aimé\" d'Intermarché de retour dans une nouvelle pub",
+      "url": "https://www.tf1info.fr/culture/le-celebre-loup-mal-aime-d-intermarche-de-retour-dans-une-nouvelle-pub-2480154.html",
+      "publishedAt": "2026-12-05T22:18:36.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/360/480/intermarche-loup-fetes-valence-2025-c471e2-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "2998f89fa45f",
       "outletId": "ouest-france",
       "headline": "« Toi et moi contre le monde entier » : le loup d’Intermarché revient avec un autre tube de Claude François et des convives inattendus",
       "url": "https://programmetv.ouest-france.fr/actualites/toi-et-moi-contre-le-monde-entier-le-loup-dintermarche-revient-avec-un-autre-tube-de-claude-francois-et-des-convives-inattendus-7709c35a-f0eb-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-05T21:21:53.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTQxZmE1MzhmZmFmNDcxNTgxYTMwMGY4YTMxM2MyOGQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=59a489fb611e59b2d7293e7be1b6f7403965c4c9fa78b45b033bb77253bcec1e",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "culture",
       "everFrontPage": true
@@ -108,20 +119,10 @@
     }
   ],
   "topicId": "2e1e40d87034",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796421600000,
-      "end": 1796425200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796425200000,
       "end": 1796428800000,
@@ -351,28 +352,41 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796508000000,
+      "end": 1796511600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le loup de la campagne publicitaire d'Intermarché fait son retour à l'écran dans une suite diffusée le 5 décembre sur France 2, mettant en scène le canidé prenant soin d'un louveteau.",
-      "L'enseigne de grande distribution décline désormais ce personnage en produits dérivés, bien que la commercialisation de la peluche officielle se fasse encore attendre selon Le HuffPost."
+      "Le loup d'Intermarché fait son retour dans un deuxième film publicitaire diffusé le samedi 5 décembre 2025.",
+      "Le personnage principal n'est plus seul et prend sous son aile un louveteau sur un titre de Claude François.",
+      "La presse de gauche note le succès commercial de ce nouveau volet et l'attente persistante autour des produits dérivés comme les peluches."
     ],
     "centre": [
-      "Intermarché a lancé un deuxième volet publicitaire de Noël le 5 décembre sur France Télévisions, un an après le succès mondial du premier film mettant en scène son loup végétarien.",
-      "Cette nouvelle création publicitaire, rythmée par une chanson de Claude François, montre le héros canidé devenant père aux côtés d'un louveteau tout en générant d'importantes retombées commerciales."
+      "Intermarché diffuse le nouveau volet des aventures de son loup, un an après le succès mondial du premier film publicitaire.",
+      "Le spot publicitaire de 2 minutes 30 met en scène un louveteau aux côtés du loup devenu papa.",
+      "La campagne est diffusée à la télévision et sur les réseaux sociaux, portée par une autre chanson de Claude François."
     ],
     "droite": [
-      "La mascotte d'Intermarché, un loup végétarien qui avait cumulé plus d'un milliard de vues l'année précédente, revient à la télévision pour les fêtes de fin d'année.",
-      "Réalisé par Illogic Studios, ce deuxième film de deux minutes et demie intitulé \"Le Mal-Aimé 2\" est diffusé depuis le 5 décembre et met en scène le retour du loup accompagné d'un louveteau sur le titre \"Toi et moi contre le monde entier\"."
+      "La mascotte de la campagne de publicité d'Intermarché revient à l'écran pour les fêtes de fin d'année.",
+      "Ce deuxième film d'animation, réalisé par Illogic Studios, est intitulé « Le Mal-Aimé 2 ».",
+      "L'enseigne cherche à prolonger le succès mondial de sa précédente campagne publicitaire végétarienne qui avait dépassé le milliard de vues."
     ]
   },
   "differences": [
-    "La gauche insiste sur la dimension affective et familiale de l'animal tout en pointant l'attente persistante autour des produits dérivés.",
-    "Le centre met en avant la dimension commerciale et le succès planétaire de la campagne de l'enseigne de grande distribution.",
-    "La droite insiste sur le parcours technique et créatif de la mascotte ainsi que sur les détails artistiques du film d'animation."
+    "La gauche insiste particulièrement sur la dimension affective de l'intrigue et sur les retombées commerciales ainsi que l'attente des produits dérivés.",
+    "Le centre privilégie un récit grand public factuel axé sur le dispositif de diffusion et la suite musicale choisie pour l'événement.",
+    "La droite met en avant la dimension artistique de la production en citant le studio de réalisation et replace le retour de la mascotte dans une perspective de stratégie commerciale mondiale."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-05T21:01:21.829Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-05T23:01:26.859Z"
 }
