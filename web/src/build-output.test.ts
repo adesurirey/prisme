@@ -47,10 +47,10 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import type { Story } from '@prisme/domain';
 import { foundingInstant, OUTLETS_CHECKED_AT } from '@prisme/domain';
+import { formatParisDate } from '@prisme/format';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { loadEdition } from './data';
 import { latestEmptyLine } from './latest';
-import { formatParisDate } from './paris-date';
 
 const WEB_DIR = path.resolve(import.meta.dirname, '..');
 const FIXTURE_DIR = path.join(WEB_DIR, 'test-data');

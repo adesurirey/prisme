@@ -8,7 +8,7 @@
  * bare clock already says "just now"), the Story page's two-half sentence
  * keeps it so both timestamps carry their day.
  */
-import { formatParisDate } from './paris-date';
+import { formatParisDate } from './paris-date.ts';
 
 export const parisDayKey = (date: Date) =>
   formatParisDate(date, { day: 'numeric', month: 'short', year: 'numeric' });

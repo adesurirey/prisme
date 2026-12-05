@@ -1,11 +1,11 @@
-import type { ActivityBin, CoverageGroup } from '@prisme/domain';
-import { coverageOrder } from '@prisme/domain';
 import {
   activityAriaLabel,
   activitySpanLabel,
   binStamp,
   binTitle,
-} from '../story-activity';
+} from '@prisme/charts';
+import type { ActivityBin, CoverageGroup } from '@prisme/domain';
+import { coverageOrder } from '@prisme/domain';
 
 /**
  * The Story page's coverage chronology (« chronologie de couverture » on the page): Articles per bin as one

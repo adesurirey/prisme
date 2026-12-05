@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it } from 'vitest';
-import { initChartTabs, selectChartTab } from './chart-tabs';
+import { initChartTabs, selectChartTab } from './chart-tabs.ts';
 
 /** The markup contract ChartTabs.astro implements, shrunk to the fields
  *  the logic reads. */

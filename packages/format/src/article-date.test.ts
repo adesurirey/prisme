@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import { formatArticleDate } from './article-date';
+import { formatArticleDate } from './article-date.ts';
 
 describe('formatArticleDate', () => {
   afterEach(() => vi.useRealTimers());

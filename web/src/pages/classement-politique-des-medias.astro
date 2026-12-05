@@ -10,6 +10,7 @@ import {
   type OutletConfig,
   outlets,
 } from '@prisme/domain';
+import { formatParisDate } from '@prisme/format';
 import BackToIndex from '../components/BackToIndex.astro';
 import ChartTabs from '../components/ChartTabs.astro';
 import InlineLink from '../components/InlineLink.astro';
@@ -18,7 +19,6 @@ import PaywallBadge from '../components/PaywallBadge';
 import SiteBadge from '../components/SiteBadge.astro';
 import { withBase } from '../data';
 import Base from '../layouts/Base.astro';
-import { formatParisDate } from '../paris-date';
 
 const perLeaning = (leaning: Leaning): OutletConfig[] =>
   outlets.filter((o) => o.leaning === leaning);

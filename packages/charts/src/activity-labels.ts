@@ -3,8 +3,7 @@
  * de couverture », ADR-0032): reader-clock stamps, hover titles and aria
  * lines drawn over the bins the pipeline embeds on the Story (issue #186,
  * ADR-0043 — pipeline/src/story-activity.ts holds the binning math; the
- * web page and the app render `Story.activity`, never re-derive it). The
- * labels' eventual home is `@prisme/charts` (issues #182/#183).
+ * web page and the app render `Story.activity`, never re-derive it).
  *
  * Day-scale naming follows the bins' Paris-midnight rule (never the build
  * host's timezone — same rule as paris-date.ts): « 22 oct. » for a day
@@ -13,7 +12,7 @@
 
 import type { ActivityBin, CoverageGroup } from '@prisme/domain';
 import { DAY_SCALE_MS } from '@prisme/domain';
-import { formatParisDate } from './paris-date';
+import { formatParisDate } from '@prisme/format';
 
 const PARIS_TZ = 'Europe/Paris';
 

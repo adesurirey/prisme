@@ -4,7 +4,7 @@ import {
   activityAriaLabel,
   activitySpanLabel,
   binTitle,
-} from './story-activity';
+} from './activity-labels.ts';
 
 /**
  * The render-side labels of the Story's coverage chronology: reader-clock

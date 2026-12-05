@@ -10,7 +10,7 @@ import {
   reachLabel,
   reachTicks,
   reachY,
-} from './quadrant-chart';
+} from './quadrant-chart.ts';
 
 /** The exact spacing the dodge guarantees between plate centers: plates
  *  overlap at most PLATE_HEIGHT - PLATE_STEP (a deck-of-cards peek). */

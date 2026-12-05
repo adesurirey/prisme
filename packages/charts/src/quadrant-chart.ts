@@ -1,5 +1,5 @@
 import { type Leaning, leaningOrder, type Outlet } from '@prisme/domain';
-import { outletsByLeaning } from './leaning-chart';
+import { outletsByLeaning } from './leaning-chart.ts';
 
 /**
  * The classement page's quadrant variant: the five Leaning bands on the

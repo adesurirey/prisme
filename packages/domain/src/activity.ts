@@ -7,7 +7,7 @@ import type { CoverageGroup } from './index.ts';
  * (the web page today, the app next) renders the chart from the artifact
  * and never re-derives the binning math.
  *
- * The binning and its labels (web/src/story-activity.ts) must agree on
+ * The binning and its labels (labels: packages/charts/src/activity-labels.ts; binning: pipeline/src/story-activity.ts) must agree on
  * what counts as a day bin, so the threshold lives here with the type:
  * day bins are 23–25 h wide (Paris DST), hour bins 1 h. */
 export const DAY_SCALE_MS = 86_400_000 / 2;

@@ -142,7 +142,35 @@ importers:
         specifier: ~6.0.3
         version: 6.0.3
 
+  packages/charts:
+    dependencies:
+      '@prisme/domain':
+        specifier: workspace:*
+        version: link:../domain
+      '@prisme/format':
+        specifier: workspace:*
+        version: link:../format
+    devDependencies:
+      jsdom:
+        specifier: ^30.1.2
+        version: 30.1.2
+      typescript:
+        specifier: ^5.9.2
+        version: 5.9.3
+      vitest:
+        specifier: ^3.2.4
+        version: 3.2.7(@types/debug@4.1.13)(@types/node@24.19.1)(jiti@2.7.0)(jsdom@30.1.2)(lightningcss@1.32.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+
   packages/domain:
+    devDependencies:
+      typescript:
+        specifier: ^5.9.2
+        version: 5.9.3
+      vitest:
+        specifier: ^3.2.4
+        version: 3.2.7(@types/debug@4.1.13)(@types/node@24.19.1)(jiti@2.7.0)(jsdom@30.1.2)(lightningcss@1.32.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+
+  packages/format:
     devDependencies:
       typescript:
         specifier: ^5.9.2
@@ -194,9 +222,15 @@ importers:
       '@astrojs/react':
         specifier: ^4.4.0
         version: 4.4.2(@types/node@24.19.1)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      '@prisme/charts':
+        specifier: workspace:*
+        version: link:../packages/charts
       '@prisme/domain':
         specifier: workspace:*
         version: link:../packages/domain
+      '@prisme/format':
+        specifier: workspace:*
+        version: link:../packages/format
       '@prisme/tokens':
         specifier: workspace:*
         version: link:../packages/tokens

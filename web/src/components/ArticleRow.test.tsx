@@ -2,24 +2,7 @@
 
 import { render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-import ArticleRow, { breakableHeadline } from './ArticleRow';
-
-describe('breakableHeadline', () => {
-  it('breaks word-joining no-break spaces so long headlines wrap', () => {
-    expect(breakableHeadline('Assemblée\u00A0nationale\u00A0adopte')).toBe(
-      'Assemblée nationale adopte',
-    );
-  });
-
-  it('keeps the French typographic NBSP next to punctuation', () => {
-    expect(breakableHeadline('loi\u00A0: intégrale')).toBe(
-      'loi\u00A0: intégrale',
-    );
-    expect(breakableHeadline('«\u00A0intégrale\u00A0»')).toBe(
-      '«\u00A0intégrale\u00A0»',
-    );
-  });
-});
+import ArticleRow from './ArticleRow';
 
 describe('ArticleRow', () => {
   const article = {

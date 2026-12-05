@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { formatParisDate } from './paris-date';
+import { formatParisDate } from './paris-date.ts';
 
 describe('formatParisDate', () => {
   // 2026-10-07 16:50 UTC is 18:50 in Paris and 12:50 in a UTC-4 host;

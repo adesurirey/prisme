@@ -1,5 +1,5 @@
+import { activityAriaLabel } from '@prisme/charts';
 import type { ActivityBin } from '@prisme/domain';
-import { activityAriaLabel } from '../story-activity';
 
 /**
  * The card's tiny sparkline of Story activity. Currently benched: the

@@ -1,0 +1,25 @@
+{
+  "name": "@prisme/charts",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./chart-tabs": "./src/chart-tabs.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@prisme/domain": "workspace:*",
+    "@prisme/format": "workspace:*"
+  },
+  "devDependencies": {
+    "jsdom": "^30.1.2",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dayStamp, parisDayKey, parisTime } from './story-date';
+import { dayStamp, parisDayKey, parisTime } from './story-date.ts';
 
 describe('parisTime', () => {
   it('formats the clock as "18h45" on the Paris clock', () => {
