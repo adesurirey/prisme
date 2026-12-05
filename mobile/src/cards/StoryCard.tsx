@@ -36,6 +36,7 @@ import { memo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
 import { useTheme } from '@/theme';
+import { titleTracking } from '@/typography';
 
 import { BlindspotPill } from './BlindspotPill';
 import { CardPressable } from './CardPressable';
@@ -94,7 +95,9 @@ export const StoryCard = memo(function StoryCard({
       )}
       <View style={styles.row}>
         <View style={styles.text}>
-          <Text style={[styles.title, { color: theme.ink }]}>
+          <Text
+            style={[styles.title, titleTracking(-0.16), { color: theme.ink }]}
+          >
             {story.title}
           </Text>
           <View style={styles.meta}>
@@ -150,7 +153,6 @@ const styles = StyleSheet.create({
     fontSize: 16,
     lineHeight: 22,
     fontWeight: '600',
-    letterSpacing: -0.16,
   },
   meta: {
     marginTop: 8,

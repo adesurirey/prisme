@@ -11,25 +11,45 @@
  * stay pinned top-right, centered on the title line exactly where the
  * original overlay put them; the burger opens the drawer tile (issue
  * #198).
+ *
+ * Android swaps the frost for Material's top app bar (TopBar): solid,
+ * straight-edged, a hairline on its edge once the list has scrolled —
+ * and the burger
+ * is a bare icon button (IconButton), the bar being the chrome. Once
+ * scrolled, the bar also collapses to its title line: the stamp fades
+ * out and the bar shrinks under the title (Material's subtitle
+ * collapse), giving the list back the room and the title its breath.
+ * Android's sorts live in the bar too: Material tabs under the title
+ * (SortTabs), sliding up under the title line on the collapse.
  */
 
 import MaskedViewPkg from '@react-native-masked-view/masked-view';
 import { LinearGradient } from 'expo-linear-gradient';
 import type { ComponentType, ReactElement } from 'react';
 import { useState } from 'react';
-import { StyleSheet, Text, View, type ViewProps } from 'react-native';
+import { Platform, StyleSheet, Text, View, type ViewProps } from 'react-native';
+import Reanimated, {
+  type SharedValue,
+  useAnimatedStyle,
+  withTiming,
+} from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useTheme } from '@/theme';
+import { titleTracking } from '@/typography';
 
 import { Frosted } from './Frosted';
-import { GlassPill } from './GlassPill';
+import { IconButton } from './IconButton';
 import { ModeButton } from './ModeButton';
 import {
+  collapsedHomeBarBottom,
   GUTTER,
+  HEADER_BUTTON_GAP,
+  HEADER_EDGE,
+  HEADER_ROW_HEIGHT,
   HEADER_TOP_PADDING,
   HOME_FROST_FADE,
-  PILL_GAP,
+  homeBarBottom,
   PILL_SIZE,
   pillsRowTop,
   STAMP_GAP,
@@ -38,6 +58,16 @@ import {
   TITLE_LINE_HEIGHT,
   TITLE_MAX_FONT_SCALE,
 } from './metrics';
+import { SortTabs } from './SortTabs';
+import { TopBar } from './TopBar';
+
+/** The stamp's fade on Android's collapse — quicker than the bar's
+ *  200ms shrink, so the bar never runs over a visible stamp. */
+const STAMP_FADE = 120;
+
+/** The tabs' slide up under the title on the collapse — the bar's own
+ *  200ms shrink. */
+const TABS_SHIFT = 200;
 
 // The lib declares its class through a NativeMethods mixin that TS 6's
 // JSX element typing rejects (same cast as the segmented control);
@@ -62,6 +92,8 @@ export function HomeHeader({
   onOpenMenu,
   blockHeight = TITLE_BLOCK_HEIGHT,
   onBlockHeight,
+  scrolled = false,
+  sort,
 }: {
   /** The « Dernier point » line under the title — the rendered
    *  artifact's build instant, formatted by the caller. */
@@ -73,6 +105,16 @@ export function HomeHeader({
   blockHeight?: number;
   /** Reports the block's measured height back to the screen. */
   onBlockHeight?: (height: number) => void;
+  /** The list beneath has left its top — Android's bar collapses to
+   *  the title line and shows its hairline. */
+  scrolled?: boolean;
+  /** Android's sort tabs under the title (iOS floats its switcher
+   *  instead): the landed sort, the pager's live position, the tap. */
+  sort?: {
+    index: number;
+    position: SharedValue<number>;
+    onSelect: (index: number) => void;
+  };
 }) {
   const insets = useSafeAreaInsets();
   const theme = useTheme();
@@ -85,25 +127,57 @@ export function HomeHeader({
   const blockEnd = insets.top + HEADER_TOP_PADDING + blockHeight;
   const frostHeight = blockEnd + HOME_FROST_FADE;
 
+  // Android's collapse: the stamp leaves ahead of the shrinking bar,
+  // which would otherwise pass over it.
+  const collapsed = Platform.OS === 'android' && scrolled;
+  const stampFade = useAnimatedStyle(() => ({
+    opacity: withTiming(collapsed ? 0 : 1, { duration: STAMP_FADE }),
+  }));
+  // The tabs follow the collapse up by the stamp's room, to sit right
+  // under the title line.
+  const tabsShift = useAnimatedStyle(() => ({
+    transform: [
+      {
+        translateY: withTiming(collapsed ? titleLine - blockHeight : 0, {
+          duration: TABS_SHIFT,
+        }),
+      },
+    ],
+  }));
+
   return (
     <View pointerEvents="box-none" style={styles.overlay}>
-      {/* The status-bar frost continued down past the title, melting
-          out over the ramp. The gradient mask holds the material fully
-          opaque through the title block and fades it to nothing; the
-          whole layer is pointer-none — the list beneath stays live. */}
-      <MaskedView
-        pointerEvents="none"
-        style={[styles.frost, { height: frostHeight }]}
-        maskElement={
-          <LinearGradient
-            colors={['black', 'black', 'transparent']}
-            locations={[0, blockEnd / frostHeight, 1]}
-            style={StyleSheet.absoluteFill}
-          />
-        }
-      >
-        <Frosted />
-      </MaskedView>
+      {Platform.OS === 'android' ? (
+        // The bar ends under the sort tabs. Scrolled, it collapses to
+        // the title line and the tabs, the stamp gone, and its hairline
+        // shows.
+        <TopBar
+          height={
+            collapsed
+              ? collapsedHomeBarBottom(insets.top, titleLine)
+              : homeBarBottom(insets.top, blockHeight)
+          }
+          scrolled={scrolled}
+        />
+      ) : (
+        // The status-bar frost continued down past the title, melting
+        // out over the ramp. The gradient mask holds the material fully
+        // opaque through the title block and fades it to nothing; the
+        // whole layer is pointer-none — the list beneath stays live.
+        <MaskedView
+          pointerEvents="none"
+          style={[styles.frost, { height: frostHeight }]}
+          maskElement={
+            <LinearGradient
+              colors={['black', 'black', 'transparent']}
+              locations={[0, blockEnd / frostHeight, 1]}
+              style={StyleSheet.absoluteFill}
+            />
+          }
+        >
+          <Frosted />
+        </MaskedView>
+      )}
 
       {/* The title block, fixed — the same spot it occupied at rest
           when it was list content (issue #196); only the scroll-away
@@ -120,15 +194,47 @@ export function HomeHeader({
           <Text
             maxFontSizeMultiplier={TITLE_MAX_FONT_SCALE}
             onLayout={(event) => setTitleLine(event.nativeEvent.layout.height)}
-            style={[styles.title, { color: theme.ink }]}
+            style={[styles.title, titleTracking(-0.5), { color: theme.ink }]}
           >
             À la une
           </Text>
           {stamp != null && (
-            <Text style={[styles.stamp, { color: theme.ink }]}>{stamp}</Text>
+            // Collapsed, the stamp is gone for TalkBack too.
+            <Reanimated.View
+              testID="stamp"
+              style={stampFade}
+              importantForAccessibility={
+                collapsed ? 'no-hide-descendants' : 'auto'
+              }
+            >
+              <Text
+                style={[
+                  styles.stamp,
+                  Platform.OS === 'android'
+                    ? // Metadata, like the cards' « Couvert par … »:
+                      // muted and regular, under the tabs' voice.
+                      [styles.stampQuiet, { color: theme.muted }]
+                    : { color: theme.ink },
+                ]}
+              >
+                {stamp}
+              </Text>
+            </Reanimated.View>
           )}
         </View>
       </View>
+
+      {/* Android's sort tabs, in flow under the title block — inside
+          the overlay's bounds, so every tab takes touches (#203). */}
+      {Platform.OS === 'android' && sort != null && (
+        <Reanimated.View style={tabsShift}>
+          <SortTabs
+            index={sort.index}
+            position={sort.position}
+            onSelect={sort.onSelect}
+          />
+        </Reanimated.View>
+      )}
 
       {/* Same row as the title block, right-aligned — the pills center
           on the title exactly where the old bar put them. */}
@@ -140,15 +246,14 @@ export function HomeHeader({
         <View testID="pills" style={styles.pills}>
           {/* Same height as the burger — the Photos pair. */}
           <ModeButton style={styles.pill} />
-          <GlassPill
+          <IconButton
             accessibilityLabel="Menu"
             testID="burger-button"
             disabled={!onOpenMenu}
             onPress={() => onOpenMenu?.()}
-            style={styles.burger}
           >
             <BurgerIcon />
-          </GlassPill>
+          </IconButton>
         </View>
       </View>
     </View>
@@ -178,13 +283,15 @@ const styles = StyleSheet.create({
     fontSize: 26,
     lineHeight: TITLE_LINE_HEIGHT,
     fontWeight: '700',
-    letterSpacing: -0.5,
   },
   stamp: {
     marginTop: STAMP_GAP,
     fontSize: 14,
     lineHeight: STAMP_LINE_HEIGHT,
     fontWeight: '600',
+  },
+  stampQuiet: {
+    fontWeight: '400',
   },
   pillsRow: {
     position: 'absolute',
@@ -199,17 +306,12 @@ const styles = StyleSheet.create({
     // Android (issue #203); the row's top (pillsRowTop) centers it on
     // the title line only, not the whole title+stamp block — the Photos
     // pair rides at the title's cap level, not below it.
-    height: PILL_SIZE,
-    paddingRight: GUTTER,
-    gap: PILL_GAP,
+    height: HEADER_ROW_HEIGHT,
+    paddingRight: HEADER_EDGE,
+    gap: HEADER_BUTTON_GAP,
   },
   pill: {
     height: PILL_SIZE,
-  },
-  burger: {
-    width: PILL_SIZE,
-    height: PILL_SIZE,
-    paddingHorizontal: 0,
   },
   burgerIcon: {
     gap: 6,

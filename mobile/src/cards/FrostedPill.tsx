@@ -4,7 +4,8 @@
  * and the story page's ⓘ credit (ImageCredit) are the only ones: one
  * hero per sort page, so the cost is bounded. A blur per list card is
  * not (each one is a GPU pass over whatever scrolls beneath it).
- * Android takes the fill — BlurView is unreliable there (see Frosted).
+ * Android takes the fill — BlurView is unreliable there (it rendered
+ * nothing inside the old header's melt mask).
  */
 
 import { BlurView } from 'expo-blur';

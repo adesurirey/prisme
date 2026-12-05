@@ -1,8 +1,16 @@
+import { Platform } from 'react-native';
+
 import {
+  collapsedHomeBarBottom,
   contentBottomClearance,
   contentTopClearance,
-  PILL_SIZE,
+  HEADER_ROW_HEIGHT,
+  homeBarBottom,
+  homeContentBottom,
+  homeContentTop,
   pillsRowTop,
+  SORT_TABS_HEIGHT,
+  screenBarBottom,
   TITLE_BLOCK_HEIGHT,
   TITLE_LINE_HEIGHT,
 } from './metrics';
@@ -11,12 +19,12 @@ describe('chrome metrics (issue #203)', () => {
   test('at default text the pills center on the title line', () => {
     const top = pillsRowTop(59);
     expect(top).toBe(59 - 6);
-    expect(top + PILL_SIZE / 2).toBe(59 + 0 + TITLE_LINE_HEIGHT / 2);
+    expect(top + HEADER_ROW_HEIGHT / 2).toBe(59 + 0 + TITLE_LINE_HEIGHT / 2);
   });
 
   test('the pills row follows a taller title line', () => {
     const top = pillsRowTop(59, 54);
-    expect(top + PILL_SIZE / 2).toBe(59 + 0 + 54 / 2);
+    expect(top + HEADER_ROW_HEIGHT / 2).toBe(59 + 0 + 54 / 2);
   });
 
   test('top clearance clears the default block', () => {
@@ -30,5 +38,34 @@ describe('chrome metrics (issue #203)', () => {
 
   test('bottom clearance clears the floating switcher', () => {
     expect(contentBottomClearance(34)).toBe(34 + 72);
+  });
+
+  test("the screen bar ends a little below its buttons (Android's bar)", () => {
+    expect(screenBarBottom(59)).toBe(pillsRowTop(59) + HEADER_ROW_HEIGHT + 8);
+  });
+
+  test("Android's home bar ends at the sort tabs — rest and collapsed", () => {
+    expect(homeBarBottom(59)).toBe(59 + 0 + 50 + SORT_TABS_HEIGHT);
+    expect(homeBarBottom(59, 120)).toBe(59 + 0 + 120 + SORT_TABS_HEIGHT);
+    // Collapsed: the stamp gone, the tabs right under the title line.
+    expect(collapsedHomeBarBottom(59)).toBe(
+      59 + 0 + TITLE_LINE_HEIGHT + SORT_TABS_HEIGHT,
+    );
+    expect(collapsedHomeBarBottom(59, 54)).toBe(59 + 0 + 54 + SORT_TABS_HEIGHT);
+  });
+
+  test('the home lists clear the header: iOS its block, Android its bar and tabs', () => {
+    expect(homeContentTop(59)).toBe(contentTopClearance(59));
+    expect(homeContentBottom(34)).toBe(contentBottomClearance(34));
+
+    const os = jest.replaceProperty(Platform, 'OS', 'android');
+    try {
+      // Right at the tabs' divider — no gap.
+      expect(homeContentTop(59, 120)).toBe(homeBarBottom(59, 120));
+      // No floating switcher to clear — the breathing gap only.
+      expect(homeContentBottom(34)).toBe(34 + 16);
+    } finally {
+      os.restore();
+    }
   });
 });

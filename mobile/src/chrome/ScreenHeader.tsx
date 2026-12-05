@@ -13,6 +13,11 @@
  * platforms share (user decision on #199): typed per-icon components,
  * tinted `theme.ink` like every other surface — no SF Symbols, no
  * fallback glyphs.
+ *
+ * Android: Material's top app bar — a solid bar (TopBar), a hairline on
+ * its edge once the page has scrolled, with bare icon buttons
+ * (IconButton) on it,
+ * 24dp glyphs.
  */
 
 import {
@@ -26,33 +31,47 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useTheme } from '@/theme';
 
-import { GlassPill } from './GlassPill';
+import { IconButton } from './IconButton';
 import { ModeButton } from './ModeButton';
-import { GUTTER, PILL_GAP, PILL_SIZE, pillsRowTop } from './metrics';
+import {
+  HEADER_BUTTON_GAP,
+  HEADER_EDGE,
+  HEADER_ROW_HEIGHT,
+  ICON_SIZE,
+  PILL_SIZE,
+  pillsRowTop,
+  screenBarBottom,
+} from './metrics';
 import { shareLink } from './share';
+import { TopBar } from './TopBar';
 
 function BackIcon() {
   const theme = useTheme();
   // Material's arrow back on Android — the chevron is iOS's idiom;
   // lucide's shared stroke language on both (issue #199).
-  const Glyph = Platform.OS === 'android' ? ArrowLeft : ChevronLeft;
+  if (Platform.OS === 'android') {
+    return <ArrowLeft size={ICON_SIZE} strokeWidth={2} color={theme.ink} />;
+  }
   // The chevron's path fills only 6×12 of lucide's 24 box, so it needs a
   // bigger size than the share glyph (16×20) to read as the same weight.
-  return <Glyph size={28} strokeWidth={2} color={theme.ink} />;
+  return <ChevronLeft size={28} strokeWidth={2} color={theme.ink} />;
 }
 
 function ShareIcon() {
   const theme = useTheme();
   // Material's connected-dots share on Android; lucide's Share is the
   // iOS sheet glyph.
-  const Glyph = Platform.OS === 'android' ? Share2 : LucideShare;
-  return <Glyph size={20} strokeWidth={2} color={theme.ink} />;
+  if (Platform.OS === 'android') {
+    return <Share2 size={ICON_SIZE} strokeWidth={2} color={theme.ink} />;
+  }
+  return <LucideShare size={20} strokeWidth={2} color={theme.ink} />;
 }
 
 export function ScreenHeader({
   onBack,
   shareUrl,
   mode = false,
+  scrolled = false,
 }: {
   onBack: () => void;
   /** The page's public URL; null while nothing resolves — the pill is
@@ -61,6 +80,9 @@ export function ScreenHeader({
   /** The reading-mode pill — the story screen only (issue #199): on
    *  the static pages nothing on screen reads the mode. */
   mode?: boolean;
+  /** The page beneath has left its top — Android's bar shows its
+   *  hairline. */
+  scrolled?: boolean;
 }) {
   const insets = useSafeAreaInsets();
   const top = pillsRowTop(insets.top);
@@ -71,18 +93,20 @@ export function ScreenHeader({
 
   return (
     <>
+      {Platform.OS === 'android' && (
+        <TopBar height={screenBarBottom(insets.top)} scrolled={scrolled} />
+      )}
       <View
         pointerEvents="box-none"
         style={[styles.edge, styles.leftEdge, { top }]}
       >
-        <GlassPill
+        <IconButton
           accessibilityLabel="Retour"
           testID="back-button"
           onPress={onBack}
-          style={styles.square}
         >
           <BackIcon />
-        </GlassPill>
+        </IconButton>
       </View>
       <View
         pointerEvents="box-none"
@@ -93,15 +117,14 @@ export function ScreenHeader({
             circle (simulator feedback, issue #199). The story screen
             alone opts in. */}
         {mode && <ModeButton style={styles.pill} />}
-        <GlassPill
+        <IconButton
           accessibilityLabel="Partager"
           testID="share-button"
           disabled={shareUrl == null}
           onPress={share}
-          style={styles.square}
         >
           <ShareIcon />
-        </GlassPill>
+        </IconButton>
       </View>
     </>
   );
@@ -116,20 +139,15 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     // The home pills' row: as tall as the pills (issue #203), so
     // Android delivers touches to all of them.
-    height: PILL_SIZE,
+    height: HEADER_ROW_HEIGHT,
   },
-  leftEdge: { paddingLeft: GUTTER },
+  leftEdge: { paddingLeft: HEADER_EDGE },
   rightEdge: {
     justifyContent: 'flex-end',
-    paddingRight: GUTTER,
-    gap: PILL_GAP,
+    paddingRight: HEADER_EDGE,
+    gap: HEADER_BUTTON_GAP,
   },
   pill: {
     height: PILL_SIZE,
-  },
-  square: {
-    width: PILL_SIZE,
-    height: PILL_SIZE,
-    paddingHorizontal: 0,
   },
 });

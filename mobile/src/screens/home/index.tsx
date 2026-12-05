@@ -13,6 +13,7 @@ import {
   Animated,
   BackHandler,
   FlatList,
+  Platform,
   RefreshControl,
   ScrollView,
   StyleSheet,
@@ -29,6 +30,7 @@ import Reanimated, {
   Extrapolation,
   interpolate,
   useAnimatedStyle,
+  useSharedValue,
 } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -44,8 +46,8 @@ import { hasHeroImage, StoryHero } from '@/cards/StoryHero';
 import { BurgerTile } from '@/chrome/BurgerTile';
 import { HomeHeader } from '@/chrome/HomeHeader';
 import {
-  contentBottomClearance,
-  contentTopClearance,
+  homeContentBottom,
+  homeContentTop,
   SWITCHER_BOTTOM_OFFSET,
   TITLE_BLOCK_HEIGHT,
 } from '@/chrome/metrics';
@@ -75,14 +77,20 @@ import { visibleCount } from './batches';
 // settles idle — the spike #192 landmine (scroll-to-top mid-settle
 // yanks the page under the finger).
 // The burger tile is the drawer (issue #198): the loaded home wraps in
-// the standalone right-hand drawer, back type — the page slides aside
-// over the dimmed tile. Only the home: story and static pushes stay
-// untouched above it.
+// the standalone right-hand drawer. iOS: back type — the page slides
+// aside over the tile. Android: Material's modal drawer — the tile
+// slides in over the page and its scrim. Only the home: story and
+// static pushes stay untouched above it.
 
 // The corner radius the sliding page rounds to while the tile is
 // open — the card edge of the ChatGPT model (issue #198), measured
 // off the reference: the arc eats a third of the visible strip.
 const PAGE_CARD_RADIUS = 62;
+
+// Android's modal drawer: Material's scrim over the page, and the
+// rounding of the drawer's open edge.
+const ANDROID_SCRIM = 'rgba(0, 0, 0, 0.32)';
+const ANDROID_DRAWER_RADIUS = 16;
 
 // How far the light-reflection wash goes at full open (issue #198):
 // the content never disappears, it recedes into the paper.
@@ -121,24 +129,18 @@ export function latestPointStamp(builtAt: string): string {
  * alpha-composites its native subtree into square artifacts (the
  * second). So the outer carries the opaque canvas background, the
  * static radius and the shadow; the inner mask clips the content to
- * the same rounding. Android's half of the same story is `elevation`:
- * also committed only as a static style, and only while the drawer is
- * open — an always-on elevation shadowed the fullscreen card's
- * rounded corners against the window even at rest. Reads the drawer's
+ * the same rounding. iOS only: Android's drawer slides over the page
+ * and its scrim (Material), the page staying put. Reads the drawer's
  * progress context, so it mounts strictly inside <Drawer> — the
  * home's own body sits above that provider.
  */
 function PageCard({
   background,
   wash,
-  elevated,
   children,
 }: {
   background: string;
   wash: string;
-  /** The drawer's open state — the elevation flips with it (Android
-   *  casts the sliding card onto the tile; at rest nothing casts). */
-  elevated: boolean;
   children: ReactNode;
 }) {
   const progress = useDrawerProgress();
@@ -178,16 +180,16 @@ function PageCard({
         styles.container,
         styles.pageCardShadow,
         shadow,
-        { backgroundColor: background, elevation: elevated ? 16 : 0 },
+        { backgroundColor: background },
       ]}
     >
-      <Reanimated.View style={[styles.container, styles.pageCardMask]}>
+      <View style={[styles.container, styles.pageCardMask]}>
         {children}
         <Reanimated.View
           pointerEvents="none"
           style={[styles.pageCardWash, { backgroundColor: wash }, washStyle]}
         />
-      </Reanimated.View>
+      </View>
     </Reanimated.View>
   );
 }
@@ -200,12 +202,19 @@ export function Home() {
   // The active sort — Brûlant at launch (issue #197); taps and swipes
   // both land here, through the pager's pageSelected echo.
   const [sortIndex, setSortIndex] = useState(DEFAULT_SORT_INDEX);
+  // The pager's live position, page plus swipe offset — Android's tab
+  // indicator rides it on the UI thread.
+  const pagePosition = useSharedValue(DEFAULT_SORT_INDEX);
   // The tile's open state — controlled, so the burger and every close
   // path (scrim, swipe, Android back) land in the one setState.
   const [menuOpen, setMenuOpen] = useState(false);
   // The header's measured title block (issue #203) — grows with the
   // system text size; the lists clear it by what is measured.
   const [headerBlock, setHeaderBlock] = useState(TITLE_BLOCK_HEIGHT);
+  // The landed page's list has left its top — Android's top bar
+  // collapses and shows its hairline. Each landing resets the page to
+  // its top.
+  const [scrolled, setScrolled] = useState(false);
   // Batches loaded per sort beyond the first (issue #211) — each list
   // grows on its own, kept across sort switches.
   const [batches, setBatches] = useState<Record<Sort['key'], number>>({
@@ -278,13 +287,21 @@ export function Home() {
 
   // Tap stays the primary switcher: drive the pager; its pageSelected
   // echo lands the state and the reset — one path for taps and swipes.
+  // Android's tabs animate the pager there — the platform's tabs-and-
+  // pages idiom, the indicator riding the scroll; iOS's segmented
+  // control jumps.
   const switchSort = (index: number) => {
+    if (Platform.OS === 'android') {
+      pagerRef.current?.setPage(index);
+      return;
+    }
     pagerRef.current?.setPageWithoutAnimation(index);
   };
 
   const handlePageSelected = (event: PagerViewOnPageSelectedEvent) => {
     const index = event.nativeEvent.position;
     setSortIndex(index);
+    setScrolled(false);
     resetToTop(index);
   };
 
@@ -335,12 +352,17 @@ export function Home() {
         initialPage={DEFAULT_SORT_INDEX}
         onPageSelected={handlePageSelected}
         onPageScrollStateChanged={handleScrollStateChanged}
+        // The live page position — Android's tab indicator follows it.
+        onPageScroll={(event) => {
+          pagePosition.value =
+            event.nativeEvent.position + event.nativeEvent.offset;
+        }}
       >
         {SORTS.map((sort, index) => {
           const all = lists[sort.key];
           const shown = visibleCount(all.length, batches[sort.key]);
           const hasHero = all.length > 0 && hasHeroImage(all[0]);
-          const headerClearance = contentTopClearance(insets.top, headerBlock);
+          const headerClearance = homeContentTop(insets.top, headerBlock);
           return (
             <AnimatedFlatList
               key={sort.key}
@@ -352,6 +374,14 @@ export function Home() {
               keyExtractor={(story: Story) => story.id}
               refreshing={refreshing}
               onRefresh={refresh}
+              // Only the landed page collapses the bar and shows its
+              // hairline; a neighbour settling off-screen never does.
+              onScroll={(event) => {
+                if (index === sortIndex) {
+                  setScrolled(event.nativeEvent.contentOffset.y > 0);
+                }
+              }}
+              scrollEventThrottle={16}
               // Infinite scroll (issue #211): the next batch lands
               // half a screen before the end.
               onEndReachedThreshold={0.5}
@@ -379,8 +409,9 @@ export function Home() {
                 // the content starts right below it and scrolls under the
                 // frost — the geometry is unchanged.
                 paddingTop: headerClearance,
-                // The last row must clear the floating switcher (issue #197).
-                paddingBottom: contentBottomClearance(insets.bottom),
+                // The last row must clear the floating switcher (issue
+                // #197) — iOS's; Android's sorts are tabs up top.
+                paddingBottom: homeContentBottom(insets.bottom),
               }}
               renderItem={({ item, index: position }) =>
                 hasHero && position === 0 ? (
@@ -416,52 +447,84 @@ export function Home() {
         onOpenMenu={() => setMenuOpen(true)}
         blockHeight={headerBlock}
         onBlockHeight={setHeaderBlock}
+        scrolled={scrolled}
+        sort={{
+          index: sortIndex,
+          position: pagePosition,
+          onSelect: switchSort,
+        }}
       />
       {/* The sort switcher, pinned above the bottom safe area, floating
-          over the list with no background of its own (issue #197). */}
-      <View
-        pointerEvents="box-none"
-        style={[
-          styles.switcher,
-          { bottom: insets.bottom + SWITCHER_BOTTOM_OFFSET },
-        ]}
-      >
-        <SortSwitcher index={sortIndex} onSwitch={switchSort} />
-      </View>
+          over the list with no background of its own (issue #197) —
+          iOS's: Android's sorts are the header's tabs. */}
+      {Platform.OS !== 'android' && (
+        <View
+          pointerEvents="box-none"
+          style={[
+            styles.switcher,
+            { bottom: insets.bottom + SWITCHER_BOTTOM_OFFSET },
+          ]}
+        >
+          <SortSwitcher index={sortIndex} onSwitch={switchSort} />
+        </View>
+      )}
     </View>
   );
+  const android = Platform.OS === 'android';
   return (
     <Drawer
       open={menuOpen}
       onOpen={() => setMenuOpen(true)}
       onClose={() => setMenuOpen(false)}
-      // The ChatGPT feel (issue #198): the tile always sits behind the
-      // page on the same canvas — the page slides aside to reveal it,
-      // washing lighter over it so the tile reads darker behind. The
-      // scrim stays tappable but invisible on both platforms — in this
-      // back-type drawer it renders OVER the page card, so a real dim
-      // reads as a shadow laid on the card (and drowns the card's
-      // elevation shadow). The separation is the wash plus the cast
-      // shadow: Android's elevation is what was missing.
+      // iOS, the ChatGPT feel (issue #198): the tile always sits behind
+      // the page on the same canvas — the page slides aside to reveal
+      // it, washing lighter over it so the tile reads darker behind.
+      // The scrim stays tappable but invisible — in this back-type
+      // drawer it renders OVER the page card, so a real dim reads as a
+      // shadow laid on the card. The separation is the wash plus the
+      // cast shadow.
+      // Android, Material's modal drawer: the tile slides in over the
+      // page, which stays put under the scrim; the tile is the raised
+      // surface, rounded on its open edge.
       drawerPosition="right"
-      drawerType="back"
-      overlayStyle={{ backgroundColor: 'transparent' }}
-      drawerStyle={{ width: '78%' }}
+      drawerType={android ? 'front' : 'back'}
+      overlayStyle={{
+        backgroundColor: android ? ANDROID_SCRIM : 'transparent',
+      }}
+      // iOS: the library paints the drawer container white; the canvas
+      // replaces it, or its fractional left edge (22 % of the width)
+      // anti-aliases into a light seam down the screen — showing where
+      // the open page card's corners curve away from it.
+      drawerStyle={
+        android
+          ? {
+              width: '78%',
+              backgroundColor: theme.surface,
+              borderTopLeftRadius: ANDROID_DRAWER_RADIUS,
+              borderBottomLeftRadius: ANDROID_DRAWER_RADIUS,
+              overflow: 'hidden',
+            }
+          : { width: '78%', backgroundColor: theme.canvas }
+      }
       // Edge-open only: a swipe from the right edge opens the tile;
       // once open, the pan owns the whole width (swipe-to-close) and
       // the pager is unreachable beneath the scrim.
       swipeEdgeWidth={40}
+      // Android: the edge swipe is the system back gesture, so the
+      // closed home claims no swipe — the burger alone opens the tile;
+      // open, the pan still swipes it closed.
+      swipeEnabled={!android || menuOpen}
       renderDrawerContent={() => (
         <BurgerTile onClose={() => setMenuOpen(false)} />
       )}
     >
-      <PageCard
-        background={theme.canvas}
-        wash={theme.surface}
-        elevated={menuOpen}
-      >
-        {home}
-      </PageCard>
+      {android ? (
+        home
+      ) : (
+        <PageCard background={theme.canvas} wash={theme.surface}>
+          {home}
+        </PageCard>
+      )}
     </Drawer>
   );
 }

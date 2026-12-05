@@ -6,12 +6,15 @@
  * per-icon components, tinted `theme.ink`, no SF Symbols and no
  * fallback glyphs.
  *
- * The tile appears with the drawer's own progress: it zooms in from
- * 98% and rises 6pt as it fades in, one step behind the page sliding
- * away — the model's sense of depth. The scale lives on an inner
+ * iOS: the tile appears with the drawer's own progress: it zooms in
+ * from 98% and rises 6pt as it fades in, one step behind the page
+ * sliding away — the model's sense of depth. Android's tile is
+ * Material's modal drawer: it slides in over the page as one sheet,
+ * painted the raised surface, no zoom. The scale lives on an inner
  * wrapper, never on the root that paints the canvas: the library's
- * drawer container is hardcoded white, and a scaled root would flash
- * a white frame around it.
+ * drawer container defaults to white (the home overrides it with the
+ * canvas), and a scaled root would pull its edges in off the
+ * container.
  */
 
 import { useRouter } from 'expo-router';
@@ -25,8 +28,8 @@ import Reanimated, {
 } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRipple, useTheme } from '@/theme';
-import { GlassPill } from './GlassPill';
-import { PILL_SIZE, pillsRowTop } from './metrics';
+import { IconButton } from './IconButton';
+import { HEADER_ROW_HEIGHT, ICON_SIZE, pillsRowTop } from './metrics';
 import { PrismeWordmark } from './PrismeWordmark';
 import { shareLink } from './share';
 
@@ -62,40 +65,50 @@ export function BurgerTile({ onClose }: { onClose: () => void }) {
   const progress = useDrawerProgress();
   // Material's connected-dots share on Android; lucide's Share is the
   // iOS sheet glyph — same stroke language, platform-picked (#199).
-  const ShareGlyph = Platform.OS === 'android' ? Share2 : Share;
-  const appear = useAnimatedStyle(() => ({
-    // Short travel on purpose: the content settles into place from just
-    // past its own edge — a long fade/rise reads as arriving from
-    // nowhere (issue #198).
-    opacity: interpolate(progress.value, [0, 1], [0.7, 1], Extrapolation.CLAMP),
-    transform: [
-      {
-        scale: interpolate(
-          progress.value,
-          [0, 1],
-          [0.98, 1],
-          Extrapolation.CLAMP,
-        ),
-      },
-      // The rise: the zoom pivots on the tile's bottom-left corner, so
-      // the content reads as growing out of it, upward (issue #198).
-      {
-        translateY: interpolate(
-          progress.value,
-          [0, 1],
-          [2, 0],
-          Extrapolation.CLAMP,
-        ),
-      },
-    ],
-  }));
+  const android = Platform.OS === 'android';
+  const ShareGlyph = android ? Share2 : Share;
+  const appear = useAnimatedStyle(() => {
+    if (android) return {};
+    return {
+      // Short travel on purpose: the content settles into place from just
+      // past its own edge — a long fade/rise reads as arriving from
+      // nowhere (issue #198).
+      opacity: interpolate(
+        progress.value,
+        [0, 1],
+        [0.7, 1],
+        Extrapolation.CLAMP,
+      ),
+      transform: [
+        {
+          scale: interpolate(
+            progress.value,
+            [0, 1],
+            [0.98, 1],
+            Extrapolation.CLAMP,
+          ),
+        },
+        // The rise: the zoom pivots on the tile's bottom-left corner, so
+        // the content reads as growing out of it, upward (issue #198).
+        {
+          translateY: interpolate(
+            progress.value,
+            [0, 1],
+            [2, 0],
+            Extrapolation.CLAMP,
+          ),
+        },
+      ],
+    };
+  });
 
   return (
     <View
       style={[
         styles.tile,
         {
-          backgroundColor: theme.canvas,
+          // Android: the drawer's raised surface shows through.
+          backgroundColor: android ? theme.surface : theme.canvas,
           paddingTop: insets.top + WORDMARK_ROW_OFFSET,
           paddingBottom: insets.bottom + 24,
         },
@@ -107,16 +120,19 @@ export function BurgerTile({ onClose }: { onClose: () => void }) {
               title (issue #198): 140pt dialed back 15% on simulator
               feedback. */}
           <PrismeWordmark color={theme.ink} width={119} />
-          {/* The share pill rides the wordmark's line, top right —
-              the same glass square as the screens' header pills. */}
-          <GlassPill
+          {/* The share button rides the wordmark's line, top right —
+              the same icon button as the screens' headers. */}
+          <IconButton
             accessibilityLabel="Partager leprisme.info"
             testID="share-site-button"
             onPress={() => shareLink(SITE_URL)}
-            style={styles.sharePill}
           >
-            <ShareGlyph size={20} strokeWidth={2} color={theme.ink} />
-          </GlassPill>
+            <ShareGlyph
+              size={Platform.OS === 'android' ? ICON_SIZE : 20}
+              strokeWidth={2}
+              color={theme.ink}
+            />
+          </IconButton>
         </View>
         <View style={styles.rows}>
           {TILES.map((tile) => (
@@ -162,16 +178,14 @@ const styles = StyleSheet.create({
   wordmarkRow: {
     // The burger pill's own row — the wordmark and the share
     // pill center on the burger's exact line (WORDMARK_ROW_OFFSET).
-    height: PILL_SIZE,
+    height: HEADER_ROW_HEIGHT,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 24,
-  },
-  sharePill: {
-    width: PILL_SIZE,
-    height: PILL_SIZE,
-    paddingHorizontal: 0,
+    paddingLeft: 24,
+    // Android's bare button spills 12dp past its glyph: the glyph, not
+    // the touch target, lines up with the rows' 24pt edge.
+    paddingRight: Platform.OS === 'android' ? 12 : 24,
   },
   rows: {
     marginTop: 36,

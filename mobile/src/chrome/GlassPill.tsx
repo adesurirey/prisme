@@ -66,6 +66,9 @@ export function GlassPill({
   // The clip wrapper: RN's ripple drawable ignores the view's own
   // rounded outline — its square corners overflow the pill. The
   // capsule wrapper's overflow hidden clips the ripple to the shape.
+  // On Android the ripple is the whole press feedback — the state
+  // layer never dims the control too; pre-26 iOS has no ripple and
+  // keeps the dim.
   return (
     <View style={styles.rippleClip}>
       <Pressable
@@ -78,7 +81,7 @@ export function GlassPill({
             backgroundColor: theme.surface,
             borderWidth: 1,
             borderColor: theme.line,
-            opacity: pressed ? 0.7 : 1,
+            opacity: pressed && Platform.OS !== 'android' ? 0.7 : 1,
           },
         ]}
       >

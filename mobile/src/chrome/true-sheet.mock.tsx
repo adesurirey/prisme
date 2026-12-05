@@ -24,6 +24,14 @@ export const mockTrueSheetMethods: TrueSheetMethods = {
 export const MockTrueSheet = forwardRef<TrueSheetMethods, TrueSheetProps>(
   function MockTrueSheet(props, ref) {
     useImperativeHandle(ref, () => mockTrueSheetMethods);
-    return <View testID="true-sheet">{props.children}</View>;
+    // The background color rides the mock's View, so tests can read it.
+    return (
+      <View
+        testID="true-sheet"
+        style={{ backgroundColor: props.backgroundColor }}
+      >
+        {props.children}
+      </View>
+    );
   },
 );

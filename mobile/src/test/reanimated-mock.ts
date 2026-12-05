@@ -11,7 +11,7 @@ import { createElement, type ReactNode } from 'react';
 import { View, type ViewProps } from 'react-native';
 
 /** An animated view without the animation: a plain View, so tests can
- *  reach its props (testID, onLayout); the animated style is dropped. */
+ *  reach its props (testID, onLayout) and its settled style. */
 function PassthroughView(props: ViewProps & { children?: ReactNode }) {
   return createElement(View, props);
 }
@@ -31,7 +31,10 @@ export const reanimatedMock = {
   FadeOutUp: { duration: () => ({}) },
 
   useSharedValue: <T>(initial: T): SharedValue<T> => ({ value: initial }),
-  useAnimatedStyle: () => ({}),
+  // The style at rest: the updater runs once, its animations already
+  // at their targets (withTiming/withSpring return the target), so
+  // tests read the style the chrome settles on.
+  useAnimatedStyle: <T>(updater: () => T): T => updater(),
 
   // The interpolation the drawer's page-card style uses (issue #198):
   // piecewise-linear with clamping at the input ends.

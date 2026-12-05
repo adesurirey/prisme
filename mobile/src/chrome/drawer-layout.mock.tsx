@@ -3,7 +3,8 @@
  * real Drawer is a controlled component — the tile shows exactly when
  * the `open` prop is true, above the always-mounted main — so the mock
  * renders the same contract in a plain View and records the latest
- * props, where tests assert the pinned shape (right, back, 78 %, dim).
+ * props, where tests assert the pinned shape (right, back or front,
+ * 78 %, scrim).
  * The native pan, the scrim press and the dim live natively; they are
  * device-verified, not unit-tested. `useDrawerProgress` rests at 0 —
  * the page-card rounding the home derives from it collapses to zero.
@@ -20,6 +21,7 @@ export type MockDrawerProps = {
   drawerType?: string;
   drawerStyle?: unknown;
   overlayStyle?: unknown;
+  swipeEnabled?: boolean;
   renderDrawerContent?: () => ReactNode;
   children?: ReactNode;
 };

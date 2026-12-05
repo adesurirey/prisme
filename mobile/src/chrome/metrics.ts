@@ -21,8 +21,38 @@ export const GUTTER = 20;
 /** The gap between neighbouring pills. */
 export const PILL_GAP = 10;
 
-/** Where « À la une » starts, below the top safe-area inset. */
-export const HEADER_TOP_PADDING = 0;
+/** Android's icon button: Material's 48dp touch target. */
+export const ICON_BUTTON_SIZE = 48;
+
+/** Android's icon glyph: Material's 24dp icon. */
+export const ICON_SIZE = 24;
+
+const ANDROID = Platform.OS === 'android';
+
+/** The header's button row: the 44pt glass pills on iOS, Material's
+ *  48dp icon buttons on Android. */
+export const HEADER_ROW_HEIGHT = ANDROID ? ICON_BUTTON_SIZE : PILL_SIZE;
+
+/** The header's side padding. iOS: the gutter, the pill's edge on it.
+ *  Android: a bare icon button's touch target spills past its glyph,
+ *  so the edge pulls in by that spill — the glyph lines up with the
+ *  gutter the content text sits on. */
+export const HEADER_EDGE = ANDROID
+  ? GUTTER - (ICON_BUTTON_SIZE - ICON_SIZE) / 2
+  : GUTTER;
+
+/** The gap between header buttons. Android's bare buttons already
+ *  carry their spill as spacing. */
+export const HEADER_BUTTON_GAP = ANDROID ? 0 : PILL_GAP;
+
+/** Where « À la une » starts, below the top safe-area inset. Android:
+ *  the 48dp buttons centered on the title line start right at the
+ *  inset instead of reaching into the status bar. */
+export const HEADER_TOP_PADDING = ANDROID ? 8 : 0;
+
+/** Android's screen bar (back, share) ends this far below its
+ *  buttons. */
+const SCREEN_BAR_BOTTOM_PADDING = 8;
 
 /** The title's line at default text size — what the pills center on
  *  until the real line is measured. */
@@ -43,19 +73,18 @@ export const TITLE_BLOCK_HEIGHT =
 const CONTENT_TOP_GAP = 12;
 
 /**
- * How far the home header's frost keeps melting below the title block —
- * the ramp from full material under the text down to none. Android's
- * solid canvas needs a softer ramp than the material's 24pt, but it
- * must end where the content starts (the 12pt content gap) — any
- * further and the fade washes out the first story.
+ * How far the iOS home header's frost keeps melting below the title
+ * block — the ramp from full material under the text down to none.
+ * Android has no melt: its top bar is solid with a straight edge.
  */
-export const HOME_FROST_FADE = Platform.OS === 'android' ? 36 : 24;
+export const HOME_FROST_FADE = 24;
 
 /**
  * What a photo-topped row (the hero, issue #212) adds under the content
  * gap to start below the melt: a photo's top edge inside it reads as a
  * blurred smear. Plain rows start inside the melt, which is fine for
- * text.
+ * text. iOS only: Android's solid bar has no melt, its photo meets
+ * the bar.
  */
 export const FROST_CLEARANCE = HOME_FROST_FADE - CONTENT_TOP_GAP;
 
@@ -84,7 +113,56 @@ export function pillsRowTop(
   insetTop: number,
   titleLine: number = TITLE_LINE_HEIGHT,
 ): number {
-  return insetTop + HEADER_TOP_PADDING + (titleLine - PILL_SIZE) / 2;
+  return insetTop + HEADER_TOP_PADDING + (titleLine - HEADER_ROW_HEIGHT) / 2;
+}
+
+/** Android's sort tabs under the home title: Material's 48dp tab row. */
+export const SORT_TABS_HEIGHT = 48;
+
+/** Bottom of Android's home bar at rest: the title block, then the
+ *  sort tabs — the bar's edge is the tabs' divider. */
+export function homeBarBottom(
+  insetTop: number,
+  blockHeight: number = TITLE_BLOCK_HEIGHT,
+): number {
+  return insetTop + HEADER_TOP_PADDING + blockHeight + SORT_TABS_HEIGHT;
+}
+
+/** Bottom of Android's home bar once the list has scrolled: the stamp
+ *  is gone and the tabs ride right under the title line (Material's
+ *  subtitle collapse). Follows the measured title line. */
+export function collapsedHomeBarBottom(
+  insetTop: number,
+  titleLine: number = TITLE_LINE_HEIGHT,
+): number {
+  return insetTop + HEADER_TOP_PADDING + titleLine + SORT_TABS_HEIGHT;
+}
+
+/** Where the home lists start: below the header block plus the
+ *  breathing gap (iOS), or right at the tabs' divider (Android) — the
+ *  hero's photo meets the bar edge to edge, plain rows breathe in
+ *  their own padding. */
+export function homeContentTop(
+  insetTop: number,
+  blockHeight: number = TITLE_BLOCK_HEIGHT,
+): number {
+  return Platform.OS === 'android'
+    ? homeBarBottom(insetTop, blockHeight)
+    : contentTopClearance(insetTop, blockHeight);
+}
+
+/** Where the home lists end: above the floating switcher (iOS);
+ *  Android's sorts are tabs up top, so only the breathing gap. */
+export function homeContentBottom(insetBottom: number): number {
+  return Platform.OS === 'android'
+    ? insetBottom + SWITCHER_GAP
+    : contentBottomClearance(insetBottom);
+}
+
+/** Bottom of Android's screen bar (back, share): its buttons plus a
+ *  little room — the bar has no title block to clear. */
+export function screenBarBottom(insetTop: number): number {
+  return pillsRowTop(insetTop) + HEADER_ROW_HEIGHT + SCREEN_BAR_BOTTOM_PADDING;
 }
 
 /** Where content starts: below the title block (measured, at large

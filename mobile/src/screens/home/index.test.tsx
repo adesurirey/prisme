@@ -8,7 +8,7 @@ import {
   within,
 } from '@testing-library/react-native';
 import { File } from 'expo-file-system';
-import { BackHandler, FlatList, StyleSheet } from 'react-native';
+import { BackHandler, FlatList, Platform, StyleSheet } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { mockDrawerMethods } from '@/chrome/drawer-layout.mock';
 import { mockPagerMethods } from '@/chrome/pager-view.mock';
@@ -242,6 +242,60 @@ describe('Home', () => {
     ).toEqual({ selected: false });
   });
 
+  describe('Android: the sorts are tabs in the header', () => {
+    let os: jest.ReplaceProperty<typeof Platform.OS>;
+    beforeEach(() => {
+      os = jest.replaceProperty(Platform, 'OS', 'android');
+    });
+    afterEach(() => os.restore());
+
+    it('no floating switcher — the tabs carry Brûlant at launch', async () => {
+      await renderHome();
+      await screen.findByText('Dernier point à 14h');
+
+      expect(screen.queryByTestId('sort-switcher')).toBeNull();
+      expect(screen.queryByTestId('sort-segment-1')).toBeNull();
+      expect(screen.getByTestId('sort-tab-1').props.accessibilityState).toEqual(
+        { selected: true },
+      );
+    });
+
+    it('a tab tap animates the pager to that sort', async () => {
+      await renderHome();
+      await screen.findByText('Dernier point à 14h');
+      mockPagerMethods.setPage.mockClear();
+      mockPagerMethods.setPageWithoutAnimation.mockClear();
+
+      await fireEvent.press(screen.getByTestId('sort-tab-2'));
+      await act(async () => {
+        await new Promise((resolve) => setTimeout(resolve, 0));
+      });
+
+      expect(mockPagerMethods.setPage).toHaveBeenCalledWith(2);
+      expect(mockPagerMethods.setPageWithoutAnimation).not.toHaveBeenCalled();
+      expect(rowOrder()).toEqual(['cyclone', 'budget']);
+      expect(screen.getByTestId('sort-tab-2').props.accessibilityState).toEqual(
+        { selected: true },
+      );
+    });
+
+    it('a landing swipe selects its tab', async () => {
+      await renderHome();
+      await screen.findByText('Dernier point à 14h');
+
+      await act(async () => {
+        mockPagerMethods.emitPageSelected?.({ nativeEvent: { position: 0 } });
+      });
+
+      expect(screen.getByTestId('sort-tab-0').props.accessibilityState).toEqual(
+        { selected: true },
+      );
+      expect(screen.getByTestId('sort-tab-1').props.accessibilityState).toEqual(
+        { selected: false },
+      );
+    });
+  });
+
   it('the landed page resets only once the pager settles idle (#197)', async () => {
     const scrollToOffset = jest.spyOn(FlatList.prototype, 'scrollToOffset');
     await renderHome();
@@ -301,11 +355,12 @@ describe('Home', () => {
         open: true,
         drawerPosition: 'right',
         drawerType: 'back',
-        drawerStyle: { width: '78%' },
-        // The scrim stays tappable but invisible on both platforms —
-        // in this back-type drawer a dim renders OVER the page card.
-        // The separation is the page's wash plus the cast shadow over
-        // the shared canvas (Android's elevation carries the shadow).
+        // The canvas over the library's white container — no light
+        // seam at the drawer's edge.
+        drawerStyle: { width: '78%', backgroundColor: '#fcfcfc' },
+        // The scrim stays tappable but invisible — in this back-type
+        // drawer a dim renders OVER the page card. The separation is
+        // the page's wash plus the cast shadow over the shared canvas.
         overlayStyle: { backgroundColor: 'transparent' },
       });
       // The wordmark and the two static-route rows ride in the tile.
@@ -318,6 +373,30 @@ describe('Home', () => {
       expect(
         screen.getByRole('button', { name: 'Comment ça marche' }),
       ).toBeTruthy();
+    });
+
+    it("Android: Material's modal drawer — over the page, a scrim, a rounded open edge", async () => {
+      const os = jest.replaceProperty(Platform, 'OS', 'android');
+      try {
+        await openTile();
+
+        expect(mockDrawerMethods.props).toMatchObject({
+          open: true,
+          drawerPosition: 'right',
+          drawerType: 'front',
+          // The raised surface, rounded where it meets the page.
+          drawerStyle: {
+            width: '78%',
+            backgroundColor: '#ffffff',
+            borderTopLeftRadius: 16,
+            borderBottomLeftRadius: 16,
+          },
+          // Material's scrim: the page stays put, dimmed beneath.
+          overlayStyle: { backgroundColor: 'rgba(0, 0, 0, 0.32)' },
+        });
+      } finally {
+        os.restore();
+      }
     });
 
     it('a tile row pushes its route and closes the tile', async () => {
@@ -360,6 +439,35 @@ describe('Home', () => {
         screen.getByTestId('sort-segment-2').props.accessibilityState,
       ).toEqual({ selected: true });
       expect(rowOrder()).toEqual(['cyclone', 'budget']);
+    });
+
+    it('iOS opens the tile with the edge swipe too', async () => {
+      await renderHome();
+      await screen.findByText('Dernier point à 14h');
+
+      expect(mockDrawerMethods.props?.swipeEnabled).toBe(true);
+    });
+
+    it('Android leaves the edge swipe to system back — the burger opens the tile', async () => {
+      const os = jest.replaceProperty(Platform, 'OS', 'android');
+      try {
+        await renderHome();
+        await screen.findByText('Dernier point à 14h');
+
+        // Closed: no swipe claimed, the edge is Android's back gesture.
+        expect(mockDrawerMethods.props?.swipeEnabled).toBe(false);
+
+        // Open: the pan swipes the tile closed.
+        await act(async () => {
+          fireEvent.press(screen.getByTestId('burger-button'));
+        });
+        expect(mockDrawerMethods.props).toMatchObject({
+          open: true,
+          swipeEnabled: true,
+        });
+      } finally {
+        os.restore();
+      }
     });
 
     it('Android back closes the tile, and only the open tile owns the back press', async () => {

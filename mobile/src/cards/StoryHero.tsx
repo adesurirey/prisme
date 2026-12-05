@@ -33,11 +33,12 @@ import {
   reportingOutletIds,
   type Story,
 } from '@prisme/domain';
-import { StyleSheet, Text, View } from 'react-native';
+import { Platform, StyleSheet, Text, View } from 'react-native';
 
 import { FROST_CLEARANCE } from '@/chrome/metrics';
 import { useMode } from '@/mode/mode';
 import { useTheme } from '@/theme';
+import { titleTracking } from '@/typography';
 
 import { CardPressable } from './CardPressable';
 import { CoverageBar } from './CoverageBar';
@@ -96,7 +97,8 @@ export function StoryHero({
       accessibilityLabel={trending ? trendingLabel(label) : label}
       accessibilityHint={trending ? TRENDING_HINT : undefined}
       onPress={() => onPress(story)}
-      style={styles.card}
+      // iOS clears the header's melt; Android's photo meets the bar.
+      style={Platform.OS === 'ios' ? styles.clearance : undefined}
     >
       <View testID="hero-photo" style={styles.photo}>
         <StoryImage
@@ -113,7 +115,11 @@ export function StoryHero({
       </View>
 
       <View style={styles.text}>
-        <Text style={[styles.title, { color: theme.ink }]}>{story.title}</Text>
+        <Text
+          style={[styles.title, titleTracking(-0.48), { color: theme.ink }]}
+        >
+          {story.title}
+        </Text>
         {reading.covered && (
           <View style={styles.bar}>
             <CoverageBar segments={reading.segments} labeled />
@@ -141,9 +147,9 @@ export function StoryHero({
 }
 
 const styles = StyleSheet.create({
-  // Under the header's melt: the photo full-bleed (no frame, no radius),
-  // then the text in the list's gutter.
-  card: {
+  // Under iOS's header melt: the photo full-bleed (no frame, no
+  // radius), then the text in the list's gutter.
+  clearance: {
     marginTop: FROST_CLEARANCE,
   },
   photo: {
@@ -154,12 +160,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingBottom: 20,
   },
-  // text-[24px] font-bold leading-tight tracking-[-0.02em].
+  // text-[24px] font-bold leading-tight tracking-[-0.02em] (the
+  // tracking on iOS only: titleTracking).
   title: {
     fontSize: 24,
     lineHeight: 30,
     fontWeight: '700',
-    letterSpacing: -0.48,
   },
   // mt-3.
   bar: {

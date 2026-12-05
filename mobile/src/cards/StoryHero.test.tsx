@@ -1,7 +1,8 @@
 import type { Outlet, Story } from '@prisme/domain';
 import { act, fireEvent, render, screen } from '@testing-library/react-native';
-import { StyleSheet } from 'react-native';
+import { Platform, StyleSheet } from 'react-native';
 
+import { FROST_CLEARANCE } from '@/chrome/metrics';
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
 import { ModeProvider, type ModeStorage } from '@/mode/mode';
@@ -229,6 +230,30 @@ describe('StoryHero', () => {
 
       expect(photoHeight()).toBe(short);
       expect(short).toBeCloseTo(16 / 9);
+    });
+  });
+
+  describe('top edge', () => {
+    // The card is the photo's parent.
+    const cardTop = () =>
+      StyleSheet.flatten(screen.getByTestId('hero-photo').parent?.props.style)
+        ?.marginTop;
+
+    test('iOS clears the header melt above the photo', async () => {
+      await renderHero();
+
+      expect(cardTop()).toBe(FROST_CLEARANCE);
+    });
+
+    test("Android's photo meets the bar, no gap", async () => {
+      const os = jest.replaceProperty(Platform, 'OS', 'android');
+      try {
+        await renderHero();
+
+        expect(cardTop()).toBeUndefined();
+      } finally {
+        os.restore();
+      }
     });
   });
 });

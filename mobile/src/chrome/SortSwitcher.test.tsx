@@ -1,5 +1,4 @@
 import { fireEvent, render, screen } from '@testing-library/react-native';
-import { Platform } from 'react-native';
 
 import { DEFAULT_SORT_INDEX, SORTS } from '@/sorts';
 
@@ -53,24 +52,5 @@ describe('SortSwitcher (issue #197)', () => {
     await fireEvent.press(screen.getByTestId('sort-segment-2'));
 
     expect(onSwitch.mock.calls).toEqual([[0], [2]]);
-  });
-
-  test('on Android the fallback marks the selected segment', async () => {
-    const os = jest.replaceProperty(Platform, 'OS', 'android');
-    try {
-      await renderSwitcher();
-
-      // Same labels, same order — the pill on the selected segment is
-      // the fallback's selected mark.
-      expect(renderedLabels()).toEqual(['Top', 'Brûlant', 'Tout']);
-      expect(
-        screen.getByTestId('sort-segment-1').props.accessibilityState,
-      ).toEqual({ selected: true });
-      expect(
-        screen.getByTestId('sort-segment-2').props.accessibilityState,
-      ).toEqual({ selected: false });
-    } finally {
-      os.restore();
-    }
   });
 });

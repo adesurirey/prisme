@@ -4,6 +4,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ModeProvider } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
 
+import { HEADER_ROW_HEIGHT, pillsRowTop } from './metrics';
 import { ScreenHeader } from './ScreenHeader';
 
 // The mode pill pulls the native sheet and haptics (issue #196).
@@ -146,6 +147,26 @@ describe('ScreenHeader (issue #199)', () => {
       const row = StyleSheet.flatten(node.props.style);
       expect(row.top).toBe(59 - 6);
       expect(row.height).toBe(44);
+    }
+  });
+
+  test('iOS has no bar behind the pills', async () => {
+    await renderHeader();
+
+    expect(screen.queryByTestId('top-bar')).toBeNull();
+  });
+
+  test('Android: a solid top bar under the buttons', async () => {
+    const os = jest.replaceProperty(Platform, 'OS', 'android');
+    try {
+      await renderHeader();
+
+      // The bar wraps the button row with a little room below it.
+      const bar = StyleSheet.flatten(screen.getByTestId('top-bar').props.style);
+      expect(bar.height).toBe(pillsRowTop(59) + HEADER_ROW_HEIGHT + 8);
+      expect(bar.backgroundColor).toBe('#fcfcfc');
+    } finally {
+      os.restore();
     }
   });
 });
