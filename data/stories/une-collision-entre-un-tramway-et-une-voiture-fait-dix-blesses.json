@@ -6,6 +6,17 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "ec7db2790427",
+      "outletId": "franceinfo",
+      "headline": "Un tramway percute une voiture à Vénissieux, faisant 10 blessés",
+      "url": "https://www.franceinfo.fr/faits-divers/un-tramway-percute-une-voiture-a-venissieux-faisant-10-blesses_8316141.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-05T11:41:22.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/bsyI9tiSTubswXXYz5l9CpTxGI0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b13f824716e3843477466.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "6a0914eed14f",
       "outletId": "cnews",
       "headline": "Lyon : une collission entre un tramway et une voiture fait dix blessés à Vénissieux (Vidéo)",
@@ -87,19 +98,9 @@
     }
   ],
   "topicId": "04058c492ef0",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "misc",
   "activity": [
-    {
-      "start": 1796382000000,
-      "end": 1796385600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796385600000,
       "end": 1796389200000,
@@ -329,32 +330,42 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1796468400000,
+      "end": 1796472000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "everInEdition": true,
   "summaries": {
     "gauche": [
-      "Un accident entre une automobile et une rame de tramway a provoqué dix blessés vendredi soir dans la commune de Vénissieux.",
-      "L'un des passagers se trouve en urgence absolue tandis que neuf autres victimes ont été soignées en urgence relative.",
-      "Les secours ont mobilisé trente-six sapeurs-pompiers et sept usagers du réseau de transport ont dû être transportés vers un établissement hospitalier."
+      "Un tramway est entré en collision avec une voiture à Vénissieux, provoquant un déraillage.",
+      "Le bilan fait état de dix blessés, dont un pronostic vital engagé en urgence absolue.",
+      "Sept passagers du tramway ont été transportés à l'hôpital en urgence relative, pris en charge par 36 sapeurs-pompiers."
     ],
     "centre": [
-      "Une collision s'est produite en fin d'après-midi vendredi à Vénissieux entre une voiture et un tramway.",
-      "Le bilan fait état de dix personnes blessées, dont un occupant du véhicule pris en charge en urgence absolue.",
-      "Trois individus étaient à bord de l'automobile et sept autres blessés sont des usagers du tramway selon les précisions rapportées."
+      "Une voiture et un tramway se sont percutés vendredi 4 décembre à Vénissieux, près de Lyon.",
+      "L'accident a causé dix blessés, parmi lesquels une personne en urgence absolue.",
+      "Trois occupants de la voiture et sept usagers du tramway figurent parmi les victimes."
     ],
     "droite": [
-      "Une collision violente est intervenue à Vénissieux entre une automobile et une rame de tramway au cours de la soirée.",
-      "La préfecture du Rhône fait état d'un bilan global de dix blessés, dont une victime dont le pronostic est plus sévère.",
-      "Les causes exactes de cet événement demeurent pour l'instant indéterminées et font l'objet d'investigations par les autorités compétentes."
+      "Une collision violente entre un tramway de la ligne T4 et une voiture s'est produite aux Minguettes à Vénissieux.",
+      "Le choc a éjecté le tramway de ses rails, qui a ensuite percuté un poteau métallique avec une voiture à l'avant entièrement détruite.",
+      "CNews relaie des images spectaculaires de la scène publiées sur les réseaux sociaux tandis que Le Figaro précise que les circonstances restent à déterminer selon la préfecture du Rhône."
     ]
   },
   "differences": [
-    "La gauche détaille précisément l'intervention des trente-six sapeurs-pompiers et la répartition des blessés légers parmi les usagers des transports.",
-    "Le centre met en avant le déroulement chronologique de l'événement en fin d'après-midi et détaille la répartition exacte des victimes entre la voiture et la rame.",
-    "La droite insiste sur le caractère encore indéterminé des circonstances de la collision selon les autorités préfectorales."
+    "La gauche livre un compte-rendu strictement factuel et institutionnel centré sur le bilan des secours, sans s'attarder sur les aspects visuels de l'accident.",
+    "Le centre livre une synthèse neutre et directe de l'accident en insistant sur la répartition des victimes entre les deux véhicules impliqués.",
+    "La droite adopte un traitement visuel et spectaculaire en relayant des vidéos amateurs des réseaux sociaux et en décrivant en détail les dégâts matériels aux Minguettes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-05T00:01:35.892Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-05T12:01:25.082Z"
 }

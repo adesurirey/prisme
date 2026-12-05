@@ -17,6 +17,28 @@
       "section": "misc"
     },
     {
+      "id": "1e6bc635a6a7",
+      "outletId": "tf1-info",
+      "headline": "États-Unis - Une mise à m0rt... par peloton d'exécution",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-etats-unis-une-mise-a-m0rt-par-peloton-d-execution-90054-2480050.html",
+      "publishedAt": "2026-12-05T10:30:09.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/etats-unis-une-mise-a-m0rt-par-peloton-d-execution-3030dc-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "a6e569560d21",
+      "outletId": "la-croix",
+      "headline": "« Une première depuis 1945 » : l’armée américaine renoue avec le peloton d’exécution",
+      "url": "https://www.la-croix.com/international/une-premiere-depuis-1945-l-armee-americaine-renoue-avec-le-peloton-dexecution-20261205",
+      "publishedAt": "2026-12-05T09:08:19.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/05/2606098-un-militaire-americain-monte-la-garde-au-moment-du.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "087c6912c22a",
       "outletId": "ouest-france",
       "headline": "Nidal Hasan, auteur d’un attentat contre des soldats américains, va être fusillé par un peloton d’exécution, une première depuis 1945",
@@ -86,7 +108,7 @@
     }
   ],
   "topicId": "16b878f6006a",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -315,10 +337,10 @@
       "end": 1796464800000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1796464800000,
@@ -326,28 +348,30 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "centre": [
-      "La Cour suprême américaine a rejeté l'ultime recours de Nidal Hasan, validant son exécution imminente par l'armée.",
-      "Le condamné doit être fusillé par un peloton d'exécution sur la base de Fort Hood, au Texas, où il a perpétré l'attentat de 2009.",
-      "Cette mise à mort constitue une première pour l'armée américaine depuis 1961, et la première par peloton depuis 1945."
+      "La Cour suprême américaine a rejeté le dernier recours de Nidal Hasan, confirmant son exécution par l'armée.",
+      "Le condamné doit être fusillé par un peloton d'exécution sur la base militaire de Fort Hood, au Texas.",
+      "Cette mise à mort fait suite à l'attentat commis en 2009 qui avait coûté la vie à 13 personnes.",
+      "Il s'agit de la première exécution menée par l'armée américaine depuis 1961, et par peloton depuis 1945."
     ],
     "droite": [
-      "La justice américaine a autorisé l'exécution de Nidal Hasan après le rejet de son dernier recours par la Cour suprême.",
-      "L'attentat de Fort Hood en 2009, inspiré par Al-Qaïda, avait fait 13 morts et plus de 30 blessés.",
-      "La sentence doit être appliquée par un peloton d'exécution sur la base texane, une première militaire depuis 1961."
+      "La justice américaine a validé l'exécution par l'armée de Nidal Hasan, auteur de l'attentat de Fort Hood en 2009.",
+      "L'exécution est programmée sur la base texane où il avait tué 13 personnes et blessé plus de 30 autres.",
+      "Le recours suprême ayant été rejeté, la sentence doit être exécutée par peloton samedi.",
+      "C'est la première exécution militaire depuis 1961 et la première par fusillade depuis 1945."
     ]
   },
   "differences": [
-    "Les médias du centre mettent l'accent sur le rejet procédural de l'ultime recours par la Cour suprême et rappellent la dimension historique de la méthode d'exécution.",
-    "Les médias de droite insistent sur la gravité de l'attentat islamiste de Fort Hood et le profil des victimes militaires avant de mentionner les détails de la procédure."
+    "Les médias du centre adoptent un ton strictement informatif en insistant sur le rejet de l'ultime recours juridique par la Cour suprême et la dimension historique de la procédure.",
+    "Les médias de droite mettent en avant le profil du condamné et la gravité de l'attentat jihadiste de Fort Hood tout en soulignant la rareté de la sentence par peloton."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-05T11:01:29.569Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-05T12:01:25.082Z"
 }
