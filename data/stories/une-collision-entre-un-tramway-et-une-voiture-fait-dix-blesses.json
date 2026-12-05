@@ -6,6 +6,29 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "3a3d2bd57b92",
+      "outletId": "20-minutes",
+      "headline": "Lyon : Une collision entre un tramway et une voiture fait au moins dix blessés",
+      "url": "https://www.20minutes.fr/faits_divers/faits-divers-lyon/4267996-20261205-lyon-collision-entre-tramway-voiture-fait-moins-dix-blesses?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-04T23:18:51.000Z",
+      "imageUrl": "https://img.20mn.fr/YEZ9eJ5JTvy4shoywVukOCk/1200x768_un-tramway-a-lyon-benayacheadil-sipa-1994-credit-adil-benayache-sipa-2503101210",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
+      "id": "fff5de0bf9aa",
+      "outletId": "tf1-info",
+      "headline": "Rhône : dix blessés dont un grave dans un accident entre un tramway et une voiture à Vénissieux",
+      "url": "https://www.tf1info.fr/justice-faits-divers/accident-venissieux-dix-blesses-dont-un-en-urgence-absolue-apres-une-collision-entre-tramway-et-une-voiture-pres-de-lyon-2480018.html",
+      "publishedAt": "2026-12-04T23:05:38.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/683/tramway-darnaise-minguettes-venissieux-2022-0c0e5a-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "e3c604d1a5d6",
       "outletId": "franceinfo",
       "headline": "Un tramway et une voiture entrent en collision près de Lyon, dix blessés dont un grave",
@@ -53,19 +76,9 @@
     }
   ],
   "topicId": "04058c492ef0",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "misc",
   "activity": [
-    {
-      "start": 1796338800000,
-      "end": 1796342400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796342400000,
       "end": 1796346000000,
@@ -295,7 +308,42 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1796425200000,
+      "end": 1796428800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
-  "everInEdition": true
+  "everInEdition": true,
+  "summaries": {
+    "gauche": [
+      "Un accident entre une automobile et une rame de tramway a provoqué dix blessés vendredi soir dans la commune de Vénissieux.",
+      "L'un des passagers se trouve en urgence absolue tandis que neuf autres victimes ont été soignées en urgence relative.",
+      "Les secours ont mobilisé trente-six sapeurs-pompiers et sept usagers du réseau de transport ont dû être transportés vers un établissement hospitalier."
+    ],
+    "centre": [
+      "Une collision s'est produite en fin d'après-midi vendredi à Vénissieux entre une voiture et un tramway.",
+      "Le bilan fait état de dix personnes blessées, dont un occupant du véhicule pris en charge en urgence absolue.",
+      "Trois individus étaient à bord de l'automobile et sept autres blessés sont des usagers du tramway selon les précisions rapportées."
+    ],
+    "droite": [
+      "Une collision violente est intervenue à Vénissieux entre une automobile et une rame de tramway au cours de la soirée.",
+      "La préfecture du Rhône fait état d'un bilan global de dix blessés, dont une victime dont le pronostic est plus sévère.",
+      "Les causes exactes de cet événement demeurent pour l'instant indéterminées et font l'objet d'investigations par les autorités compétentes."
+    ]
+  },
+  "differences": [
+    "La gauche détaille précisément l'intervention des trente-six sapeurs-pompiers et la répartition des blessés légers parmi les usagers des transports.",
+    "Le centre met en avant le déroulement chronologique de l'événement en fin d'après-midi et détaille la répartition exacte des victimes entre la voiture et la rame.",
+    "La droite insiste sur le caractère encore indéterminé des circonstances de la collision selon les autorités préfectorales."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-05T00:01:35.892Z"
 }
