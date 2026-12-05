@@ -6,6 +6,17 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "1ced13a855a9",
+      "outletId": "le-parisien",
+      "headline": "Droits TV de la Ligue 1 : « À 300 millions d’euros, c’est bradé », estime le spécialiste Pierre Maes",
+      "url": "https://www.leparisien.fr/sports/football/ligue-1/droits-tv-de-la-ligue-1-a-300-millions-deuros-cest-brade-estime-le-specialiste-pierre-maes-05-12-2026-LYVKQCUMFVDBVNG5C4NZYURVL4.php",
+      "publishedAt": "2026-12-05T15:01:31.488Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "9ed5a7a865be",
       "outletId": "ouest-france",
       "headline": "Droits TV de la Ligue 1. Deux offres à moins de 300 millions d’euros reçues par la LFP, qui joue la montre en espérant avoir plus",
@@ -81,36 +92,6 @@
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796389200000,
-      "end": 1796392800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796392800000,
-      "end": 1796396400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796396400000,
-      "end": 1796400000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796400000000,
       "end": 1796403600000,
@@ -320,6 +301,59 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796475600000,
+      "end": 1796479200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796479200000,
+      "end": 1796482800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796482800000,
+      "end": 1796486400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La Ligue de Football Professionnel a reporté sa décision cruciale concernant le choix du diffuseur de la Ligue 1 pour la période 2027-2032.",
+      "Le conseil d'administration de l'instance s'est réuni à huis clos pour étudier les propositions reçues, mais l'avenir du football français reste en suspens."
+    ],
+    "centre": [
+      "La LFP a reçu deux offres d'achat de la part de Disney+ et beIN Sports pour la diffusion de la Ligue 1 entre 2027 et 2032.",
+      "Les propositions financières reçues s'avèrent inférieures à 300 millions d'euros, ce qui pousse les dirigeants du football français à jouer la montre pour espérer obtenir davantage.",
+      "Le spécialiste Pierre Maes qualifie le montant de bradé, tandis que la LFP a finalement reporté son conseil d'administration exceptionnel à une date ultérieure."
+    ],
+    "droite": [
+      "La LFP a décidé de reporter sa décision initialement attendue ce vendredi concernant l'attribution des droits de diffusion de la Ligue 1 pour le cycle 2027-2032.",
+      "Seuls les candidats Disney+ et beIN Sports sont en lice pour acquérir ces droits télévisuels."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur l'incertitude institutionnelle et le report d'une échéance qu'elle qualifie de déterminante pour l'avenir du football français.",
+    "Le centre entre dans le détail chiffré des offres financières inférieures à 300 millions d'euros et cite des experts pour illustrer la réticence des dirigeants face à ce qu'ils jugent insuffisant.",
+    "La droite adopte un angle strictement factuel et synthétique sur le report du choix entre les deux seuls candidats en lice, Disney+ et beIN Sports."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-05T15:01:31.488Z"
 }
