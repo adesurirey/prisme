@@ -1,8 +1,8 @@
 {
-  "transport": "cli",
+  "transport": "mcp",
   "project": "main",
   "captureFolder": "pi/sessions",
   "useHookFlow": true,
-  "autoRecall": true,
-  "autoCapture": true
+  "autoRecall": false,
+  "autoCapture": false
 }
