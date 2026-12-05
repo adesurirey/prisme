@@ -6,6 +6,17 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "35d7c3c39261",
+      "outletId": "france-24",
+      "headline": "Nidal Hasan : la Cour suprême américaine autorise son exécution par l'armée",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-nidal-hasan-la-cour-supr%C3%AAme-am%C3%A9ricaine-autorise-son-ex%C3%A9cution-par-l-arm%C3%A9e",
+      "publishedAt": "2026-12-05T10:48:11.000Z",
+      "imageUrl": "https://s.france24.com/media/display/8040cf56-f08f-11f1-a06f-6f4f4903fd92/w:1024/p:16x9/FR-20261205-100732-100854-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "087c6912c22a",
       "outletId": "ouest-france",
       "headline": "Nidal Hasan, auteur d’un attentat contre des soldats américains, va être fusillé par un peloton d’exécution, une première depuis 1945",
@@ -75,40 +86,10 @@
     }
   ],
   "topicId": "16b878f6006a",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796371200000,
-      "end": 1796374800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796374800000,
-      "end": 1796378400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796378400000,
-      "end": 1796382000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796382000000,
       "end": 1796385600000,
@@ -318,25 +299,55 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796457600000,
+      "end": 1796461200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796461200000,
+      "end": 1796464800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796464800000,
+      "end": 1796468400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "La Cour suprême américaine a rejeté le dernier recours de Nidal Hasan.",
-      "Le condamné sera exécuté par peloton sur la base de Fort Hood, au Texas.",
-      "Cette mise à mort fait suite à un attentat commis en 2009 qui avait fait treize morts."
+      "La Cour suprême américaine a rejeté l'ultime recours de Nidal Hasan, validant son exécution imminente par l'armée.",
+      "Le condamné doit être fusillé par un peloton d'exécution sur la base de Fort Hood, au Texas, où il a perpétré l'attentat de 2009.",
+      "Cette mise à mort constitue une première pour l'armée américaine depuis 1961, et la première par peloton depuis 1945."
     ],
     "droite": [
-      "La Cour suprême a validé l'exécution par l'armée de Nidal Hasan, auteur de l'attentat de Fort Hood.",
-      "L'exécution par peloton doit se dérouler ce samedi sur la base militaire texane.",
-      "Il s'agit de la première exécution militaire aux États-Unis depuis 1961 et la première par peloton depuis 1945."
+      "La justice américaine a autorisé l'exécution de Nidal Hasan après le rejet de son dernier recours par la Cour suprême.",
+      "L'attentat de Fort Hood en 2009, inspiré par Al-Qaïda, avait fait 13 morts et plus de 30 blessés.",
+      "La sentence doit être appliquée par un peloton d'exécution sur la base texane, une première militaire depuis 1961."
     ]
   },
   "differences": [
-    "Les médias du centre informent de manière factuelle sur le rejet du dernier recours par la Cour suprême et les modalités de l'exécution prochaine.",
-    "Les médias de droite insistent particulièrement sur le caractère historique de cette mise à mort, rappelant qu'il s'agit de la première exécution militaire depuis 1961 et la première par peloton depuis 1945."
+    "Les médias du centre mettent l'accent sur le rejet procédural de l'ultime recours par la Cour suprême et rappellent la dimension historique de la méthode d'exécution.",
+    "Les médias de droite insistent sur la gravité de l'attentat islamiste de Fort Hood et le profil des victimes militaires avant de mentionner les détails de la procédure."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-05T04:01:29.453Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-05T11:01:29.569Z"
 }

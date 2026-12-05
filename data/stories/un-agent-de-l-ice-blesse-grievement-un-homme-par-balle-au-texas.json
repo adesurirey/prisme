@@ -6,6 +6,17 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "d80c07b24647",
+      "outletId": "france-24",
+      "headline": "États-Unis : un agent de l'ICE blesse grièvement par balle un homme à San Antonio",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-%C3%A9tats-unis-un-agent-de-l-ice-blesse-gri%C3%A8vement-par-balle-un-homme-%C3%A0-san-antonio",
+      "publishedAt": "2026-12-05T10:48:46.000Z",
+      "imageUrl": "https://s.france24.com/media/display/0ce007b4-f091-11f1-b731-39135063a4e7/w:1024/p:16x9/FR-20261205-100855-101016-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "5667afab1470",
       "outletId": "tf1-info",
       "headline": "\"Je vais mourir\" : un agent de l'ICE blesse par balle un homme à San Antonio, hospitalisé dans un \"état critique\"",
@@ -68,26 +79,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796374800000,
-      "end": 1796378400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796378400000,
-      "end": 1796382000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796382000000,
       "end": 1796385600000,
@@ -307,6 +298,51 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1796461200000,
+      "end": 1796464800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796464800000,
+      "end": 1796468400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un habitant de San Antonio a été hospitalisé dans un état critique après avoir reçu une balle tirée par un fonctionnaire de l'ICE vendredi 4 décembre.",
+      "Le chef de la police locale a indiqué que la victime avait été transportée d'urgence au bloc opératoire.",
+      "Les autorités municipales ont ouvert des investigations pour établir le déroulement exact des faits."
+    ],
+    "centre": [
+      "Un contrôle routier mené par l'ICE à San Antonio a dégénéré vendredi 4 décembre, lorsqu'un agent fédéral a grièvement blessé un individu par arme à feu.",
+      "La victime a été prise en charge en soins intensifs tandis que deux fonctionnaires de l'agence suivaient l'homme au moment des tirs.",
+      "La mairie de San Antonio a publiquement mis en cause la brutalité et l'impunité des méthodes employées par la police migratoire sous l'administration Trump."
+    ],
+    "droite": [
+      "Un homme a été atteint par les tirs d'un agent de la police de l'immigration à San Antonio le vendredi 4 décembre.",
+      "La victime a été admise dans un service hospitalier dans un état jugé critique à la suite de l'incident.",
+      "Une enquête officielle a été lancée par les services compétents afin de faire toute la lumière sur cette opération."
+    ]
+  },
+  "differences": [
+    "La gauche privilégie une relation factuelle et sobre des suites opératoires de la victime en relayant les rapports du chef de la police locale sans ajouter d'accusations politiques directes.",
+    "Le centre insiste sur le contexte politique en mettant en avant les critiques de la maire de San Antonio contre la brutalité de l'ICE et le climat national sous la présidence de Donald Trump.",
+    "La droite adopte un ton strictement neutre et concis, se limitant aux faits bruts de la fusillade, à l'hospitalisation de l'homme et à l'ouverture de l'enquête policière."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-05T11:01:29.569Z"
 }
