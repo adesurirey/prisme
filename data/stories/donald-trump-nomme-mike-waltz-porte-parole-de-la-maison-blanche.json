@@ -6,6 +6,17 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "428b414ab903",
+      "outletId": "le-point",
+      "headline": "Mike Waltz, le gaffeur du « Signalgate », nommé nouveau porte-parole de la Maison-Blanche",
+      "url": "https://www.lepoint.fr/monde/mike-waltz-le-gaffeur-du-signalgate-nomme-nouveau-porte-parole-de-la-maison-blanche-FQEUDMYNWRGOVF3JTH7EUWKPT4/",
+      "publishedAt": "2026-12-05T13:55:55.000Z",
+      "imageUrl": "https://www.lepoint.fr/resizer/v2/LVXMODG5EFHKFLWA2DXDWN3HKQ.jpg?auth=bdc83e7774eec5f065c6425474a1bc25de2efdf7f304dc5ce098fdeaa0ceae91&smart=true&width=1200&height=900",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "8af96c93f33d",
       "outletId": "humanite",
       "headline": "Fidèle de Trump, militaire et ambassadeur à l’ONU, Mike Waltz devient porte-parole de la Maison Blanche",
@@ -151,20 +162,10 @@
     }
   ],
   "topicId": "f8507f9427c8",
-  "titledArticleCount": 11,
+  "titledArticleCount": 14,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796389200000,
-      "end": 1796392800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796392800000,
       "end": 1796396400000,
@@ -394,31 +395,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796475600000,
+      "end": 1796479200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Donald Trump a désigné Mike Waltz comme nouveau porte-parole de la Maison-Blanche pour une prise de fonction prévue au 1er janvier.",
-      "Le HuffPost et franceinfo rappellent que Mike Waltz avait dû quitter ses fonctions de conseiller à la sécurité nationale en mai 2025, après quatre mois en poste.",
-      "Le HuffPost souligne que cette nomination intervient après une bourde impliquant une fuite d'informations vers la presse."
+      "Donald Trump a nommé Mike Waltz comme nouveau porte-parole de la Maison-Blanche avec une prise de fonction fixée au 1er janvier.",
+      "L'Humanité analyse cette nomination comme une manœuvre pour parer à l'arrivée d'une majorité démocrate au Congrès.",
+      "Plusieurs médias rappellent que Mike Waltz a été rapidement écarté de son poste de conseiller à la sécurité nationale en 2025 après une bourde impliquant un journaliste."
     ],
     "centre": [
-      "Le président américain Donald Trump a nommé l'ambassadeur auprès de l'ONU Mike Waltz comme porte-parole de la Maison-Blanche.",
-      "Plusieurs articles précisent que Mike Waltz prendra ses fonctions le 1er janvier, succédant à une période de vacance ou à des passages brefs au poste d'attaché de presse.",
-      "Certains médias rappellent le parcours passé de Mike Waltz, notamment son rôle de conseiller à la sécurité nationale et sa fuite d'informations."
+      "Donald Trump a annoncé la nomination de l'ambassadeur auprès de l'ONU Mike Waltz au poste de porte-parole de la Maison-Blanche.",
+      "La prise de fonction de Mike Waltz interviendra le 1er janvier, succédant à des passages éphémères à ce poste.",
+      "Plusieurs articles soulignent son retour sur le devant de la scène après avoir été écarté de ses fonctions de conseiller à la sécurité nationale en raison d'une fuite d'informations."
     ],
     "droite": [
-      "Donald Trump a nommé l'ambassadeur à l'ONU Michael Waltz comme futur porte-parole de la Maison-Blanche à compter du 1er janvier.",
-      "CNews précise que Michael Waltz succède à Katie Zacharia et salue son bilan aux Nations unies selon les déclarations du président.",
-      "Le Figaro et CNews indiquent tous deux qu'il a exercé auparavant les fonctions de conseiller à la sécurité nationale avant d'être nommé à l'ONU."
+      "Donald Trump a nommé l'ambassadeur américain à l'ONU Mike Waltz comme porte-parole de la Maison-Blanche à compter du 1er janvier.",
+      "Mike Waltz succède ainsi à Katie Zacharia, qui avait quitté ses fonctions en octobre après seulement cinq jours en poste.",
+      "Le Figaro et CNews rappellent son parcours institutionnel, mentionnant son ancien rôle de conseiller à la sécurité nationale et sa nomination à l'ONU en septembre 2025."
     ]
   },
   "differences": [
-    "La gauche insiste en premier lieu sur les précédents faux pas et les évènements politiques du parcours de Mike Waltz.",
-    "Le centre livre un compte-rendu factuel et institutionnel centré sur l'annonce de la nomination de l'ambassadeur à l'ONU.",
-    "La droite met en avant la carrière diplomatique de Michael Waltz et les louanges officielles formulées par Donald Trump."
+    "La gauche insiste sur les bévues passées de Mike Waltz et interprète sa nomination comme une stratégie défensive face au Congrès.",
+    "Le centre dresse le portrait d'un responsable politique qui fait son retour au premier plan après avoir été écarté l'année précédente.",
+    "La droite adopte un ton institutionnel centré sur le parcours diplomatique de Mike Waltz et la chronologie des successions à la Maison-Blanche."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 11,
-  "summarizedAt": "2026-12-05T11:01:29.569Z"
+  "summarizedArticleCount": 14,
+  "summarizedAt": "2026-12-05T14:01:27.730Z"
 }

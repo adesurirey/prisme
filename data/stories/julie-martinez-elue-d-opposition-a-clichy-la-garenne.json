@@ -6,6 +6,29 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "db7dbbf984f0",
+      "outletId": "le-figaro",
+      "headline": "«On va parler politique Madame Martinez» : ce que l’on sait de l’agression d’une élue d’opposition PS à Clichy-la-Garenne",
+      "url": "https://www.lefigaro.fr/faits-divers/on-va-parler-politique-madame-martinez-ce-que-l-on-sait-de-l-agression-d-une-elue-d-opposition-ps-a-clichy-la-garenne-20261205",
+      "publishedAt": "2026-12-05T13:40:25.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1535x863_crop/2026/12/05/12e893e71214a95624c6ce966f8042bb6b8fd49a54cc677ddd3965bad8c0a519.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
+      "id": "fb8d82311dd5",
+      "outletId": "humanite",
+      "headline": "Julie Martinez, l’élue d’opposition socialiste à Clichy-la-Garenne, hospitalisée après une agression",
+      "url": "https://www.humanite.fr/politique/agressions-delus/julie-martinez-lelue-dopposition-socialiste-a-clichy-la-garenne-hospitalisee-apres-une-agression",
+      "publishedAt": "2026-12-05T13:08:16.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-14.00.31.jpeg?w=1200",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "dcff27a9d496",
       "outletId": "lopinion",
       "headline": "Clichy-la-Garenne : une élue d’opposition socialiste hospitalisée après une agression devant son domicile",
@@ -23,7 +46,7 @@
       "url": "https://www.ouest-france.fr/faits-divers/agression/menaces-profil-du-suspect-ce-que-lon-sait-de-lagression-de-julie-martinez-elue-socialiste-dopposition-a-clichy-b6a6ea7e-f0a0-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-05T12:27:47.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjRiYzZjMzUyMDdiYWUyNWQ0NTE0NzhiYzFjMjNiNWY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=19d783d68876e10c9f3b9fc3a047032553e13540f4f325abd9aa395bee0369b9",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -179,16 +202,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796389200000,
-      "end": 1796392800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796392800000,
       "end": 1796396400000,
@@ -418,6 +431,16 @@
         "droite": 1
       },
       "total": 4
+    },
+    {
+      "start": 1796475600000,
+      "end": 1796479200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {

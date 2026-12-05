@@ -6,6 +6,17 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "53bf035df6df",
+      "outletId": "le-parisien",
+      "headline": "« Le Maestro s’est éteint » : le chef d’orchestre Alain Lombard est décédé à 86 ans, Emmanuel Macron salue sa « direction flamboyante »",
+      "url": "https://www.leparisien.fr/culture-loisirs/musique/le-maestro-sest-eteint-le-chef-dorchestre-alain-lombard-est-decede-a-86-ans-emmanuel-macron-salue-sa-direction-flamboyante-05-12-2026-PL5DVGVYL5BLXPTYHJMQTOWY7I.php",
+      "publishedAt": "2026-12-05T14:01:27.730Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "980b7dd411ed",
       "outletId": "franceinfo",
       "headline": "Emmanuel Macron rend hommage au chef d'orchestre Alain Lombard, mort le 2 décembre à l'âge de 86 ans",
@@ -23,7 +34,7 @@
       "url": "https://www.ouest-france.fr/culture/musiques/musique-classique/le-maestro-sest-eteint-le-chef-dorchestre-alain-lombard-est-mort-a-86-ans-lelysee-salue-sa-direction-flamboyante-7c5380ca-f0a1-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-05T12:02:08.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGE3NTIwNTJhMTFlY2M1YjFkMmJkODg2ODI5ZmQ5NTU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=beb9ff73c41913929b95c3a4af99179c0001060984da7d2df1f4476e0bbfbb35",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "culture",
       "everFrontPage": true
@@ -53,30 +64,10 @@
     }
   ],
   "topicId": "1050b3a4aa74",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796389200000,
-      "end": 1796392800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796392800000,
-      "end": 1796396400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796396400000,
       "end": 1796400000000,
@@ -296,6 +287,44 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796475600000,
+      "end": 1796479200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796479200000,
+      "end": 1796482800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le chef d'orchestre français Alain Lombard est décédé à l'âge de 86 ans.",
+      "Le chef de l'État et d'autres institutions ont salué la mémoire du musicien disparu."
+    ],
+    "centre": [
+      "Le chef d'orchestre Alain Lombard est décédé à l'âge de 86 ans.",
+      "L'Élysée et Emmanuel Macron ont rendu hommage à sa direction flamboyante.",
+      "Le musicien avait dirigé les plus grandes formations à Paris, Strasbourg, Bordeaux et à l'étranger."
+    ]
+  },
+  "differences": [
+    "Les médias de gauche mettent en avant la disparition du musicien et l'ensemble des hommages institutionnels reçus.",
+    "Les médias du centre privilégient l'hommage appuyé de l'exécutif en reprenant les termes précis de la présidence."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-05T14:01:27.730Z"
 }
