@@ -6,6 +6,17 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "0c509302177d",
+      "outletId": "le-parisien",
+      "headline": "Chine : un incendie dans un tunnel autoroutier fait 26 morts",
+      "url": "https://www.leparisien.fr/international/chine-un-incendie-dans-un-tunnel-autoroutier-fait-26-morts-05-12-2026-KCV6NJIPHBARVFGTD5TMSNTOQU.php",
+      "publishedAt": "2026-12-05T17:01:30.721Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "ea8b1ad7a134",
       "outletId": "la-croix",
       "headline": "En Chine, au moins 26 morts après un incendie dans un tunnel autoroutier",
@@ -66,56 +77,6 @@
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796389200000,
-      "end": 1796392800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796392800000,
-      "end": 1796396400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796396400000,
-      "end": 1796400000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796400000000,
-      "end": 1796403600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796403600000,
-      "end": 1796407200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796407200000,
       "end": 1796410800000,
@@ -305,6 +266,75 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1796475600000,
+      "end": 1796479200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796479200000,
+      "end": 1796482800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796482800000,
+      "end": 1796486400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796486400000,
+      "end": 1796490000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796490000000,
+      "end": 1796493600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Un incendie de camion dans un tunnel de la province du Fujian a fait 26 morts.",
+      "La majorité des victimes se trouvaient dans un autobus bloqué derrière le poids lourd.",
+      "Cet événement est qualifié par les médias d'État de feu le plus meurtrier dans un tunnel routier depuis plusieurs années."
+    ],
+    "droite": [
+      "Vingt-six personnes ont péri dans l'incendie d'un semi-remorque dans le tunnel de Jikeng, situé sur l'autoroute Shenyang-Haikou dans l'est de la Chine.",
+      "Une enquête préliminaire de la télévision d'État indique que les pneus du véhicule ont pris feu à environ 600 mètres de la sortie, piégeant les usagers.",
+      "Le conducteur du camion a survécu au drame et a été placé en garde à vue."
+    ]
+  },
+  "differences": [
+    "Le centre se concentre sur le lourd bilan humain et replace l'accident dans une perspective historique mondiale en le qualifiant de l'un des plus meurtriers.",
+    "La droite détaille davantage les causes techniques et judiciaires du drame, en mentionnant l'enquête préliminaire sur les pneus et la garde à vue du chauffeur."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-05T17:01:30.721Z"
 }

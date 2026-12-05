@@ -6,6 +6,18 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "155f301c4e27",
+      "outletId": "20-minutes",
+      "headline": "Droits TV de la L1 : Disney+ a proposé environ 280 millions d’euros annuels, plus que BeIN",
+      "url": "https://www.20minutes.fr/societe/4268066-20261205-droits-tv-l1-disney-propose-environ-280-millions-euros-annuels-plus-bein?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-05T16:15:14.000Z",
+      "imageUrl": "https://img.20mn.fr/O648DT9oQFa74-hys9nXlSk/1200x768_illustration-de-la-ligue-1-lors-du-match-de-football-du-championnat-de-france-de-ligue-1-entre-le-paris-fc-et-l-ogc-nice-le-30-aout-2026-au-stade-jean-bouin-a-paris-france-photo-hugo-segato-arena-akcji-72763906-hugo-segato-2608311751",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
       "id": "4eb7958e18e8",
       "outletId": "le-figaro",
       "headline": "Droits TV de la Ligue 1 : 280 millions d'euros annuels, Disney+ a proposé plus que BeIN",
@@ -103,16 +115,6 @@
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796400000000,
-      "end": 1796403600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796403600000,
       "end": 1796407200000,
@@ -342,29 +344,40 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1796486400000,
+      "end": 1796490000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La Ligue de Football Professionnel a reporté sa décision cruciale concernant le choix du diffuseur de la Ligue 1 pour la période 2027-2032.",
-      "Le conseil d'administration de l'instance s'est réuni à huis clos pour étudier les propositions reçues, mais l'avenir du football français reste en suspens."
+      "La Ligue de football professionnel a repoussé sa décision concernant l'attribution des droits télévisés de la Ligue 1 pour la période 2027-2032.",
+      "L'Humanité souligne que le football français attendait une journée déterminante qui a finalement été reportée à plus tard après l'étude des offres à huis clos.",
+      "Disney+ a soumis une proposition d'environ 280 millions d'euros par an, devançant l'offre de beIN Sports."
     ],
     "centre": [
-      "La LFP a reçu deux offres d'achat de la part de Disney+ et beIN Sports pour la diffusion de la Ligue 1 entre 2027 et 2032.",
-      "Les propositions financières reçues s'avèrent inférieures à 300 millions d'euros, ce qui pousse les dirigeants du football français à jouer la montre pour espérer obtenir davantage.",
-      "Le spécialiste Pierre Maes qualifie le montant de bradé, tandis que la LFP a finalement reporté son conseil d'administration exceptionnel à une date ultérieure."
+      "La LFP a reçu deux offres d'achat de Disney+ et beIN Sports pour la diffusion de la Ligue 1 entre 2027 et 2032.",
+      "Les propositions financières reçues s'élèvent à moins de 300 millions d'euros annuels, poussant la Ligue à jouer la montre en espérant obtenir davantage.",
+      "Le spécialiste Pierre Maes qualifie cette offre de « bradée » à ce niveau de prix, tandis que le conseil d'administration a été reporté à une date ultérieure."
     ],
     "droite": [
-      "La LFP a décidé de reporter sa décision initialement attendue ce vendredi concernant l'attribution des droits de diffusion de la Ligue 1 pour le cycle 2027-2032.",
-      "Seuls les candidats Disney+ et beIN Sports sont en lice pour acquérir ces droits télévisuels."
+      "La Ligue de football professionnel a reporté sa décision concernant l'attribution des droits de diffusion de la Ligue 1 pour la période 2027-2032.",
+      "Disney+ a formulé une offre d'environ 280 millions d'euros par an, se positionnant devant beIN Sports dans ces négociations menées avec la LFP."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur l'incertitude institutionnelle et le report d'une échéance qu'elle qualifie de déterminante pour l'avenir du football français.",
-    "Le centre entre dans le détail chiffré des offres financières inférieures à 300 millions d'euros et cite des experts pour illustrer la réticence des dirigeants face à ce qu'ils jugent insuffisant.",
-    "La droite adopte un angle strictement factuel et synthétique sur le report du choix entre les deux seuls candidats en lice, Disney+ et beIN Sports."
+    "La gauche insiste sur le caractère manqué et l'attente prolongée d'une journée cruciale pour l'avenir du football français.",
+    "Le centre met l'accent sur l'enjeu financier et la stratégie de la LFP qui joue la montre face à des offres jugées insuffisantes.",
+    "La droite adopte un ton strictement informatif en se focalisant sur le report de la décision et le montant chiffré de l'offre de Disney+."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-05T15:01:31.488Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-05T17:01:30.721Z"
 }
