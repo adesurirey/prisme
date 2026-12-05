@@ -6,6 +6,27 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "9592f5697cf2",
+      "outletId": "france-24",
+      "headline": "En direct : Trump annonce le sauvetage d'un pilote américain après le crash d'un F-16 près du détroit d'Ormuz",
+      "url": "https://www.france24.com/fr/moyen-orient/20261205-en-direct-trump-annonce-sauvetage-pilote-am%C3%A9ricain-apres-le-crash-d-un-f16-iran-d%C3%A9troit-d-ormuz",
+      "publishedAt": "2026-12-05T07:37:53.000Z",
+      "frontPage": false,
+      "kind": "live",
+      "section": "world"
+    },
+    {
+      "id": "68c33ba646f5",
+      "outletId": "cnews",
+      "headline": "Guerre au Moyen-Orient : un pilote américain de F-16 secouru après un crash près du détroit d'Ormuz",
+      "url": "https://www.cnews.fr/monde/2026-12-05/guerre-au-moyen-orient-un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-du",
+      "publishedAt": "2026-12-05T07:36:48.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261111_d74x72u_v1_highres_cyprusdefencesecurity-taille1200_6b13ae59b0805.jpg?h=f692311e&itok=1lpOXZXV",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "b616dbc6316c",
       "outletId": "le-parisien",
       "headline": "« Ils sont allés le chercher » : Trump annonce qu’un pilote américain de F-16 a été secouru après un crash près de l’Iran",
@@ -34,7 +55,7 @@
       "url": "https://www.ouest-france.fr/monde/etats-unis/personne-ne-sait-exactement-ce-qui-est-arrive-a-lavion-un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-liran-selon-trump-be4bf0d4-f074-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-05T06:40:55.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjM4MDcxNDQzMjE2YjI3YzkyMDBjYzY5NDA3YjA1OGU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a9d107a18a901dafa53e8c243ffb6a9e87a1acdbfb4304ccdaf38fb2d933f89b",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -99,7 +120,7 @@
     }
   ],
   "topicId": "b7809cbad362",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -338,34 +359,35 @@
       "end": 1796457600000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "centre": 2,
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Donald Trump a officialisé le sauvetage d'un pilote américain dont le F-16 s'est abîmé près du détroit d'Ormuz.",
-      "Le président américain a déclaré que le militaire se portait bien tout en reconnaissant l'incertitude sur l'origine du crash.",
-      "Le Commandement américain pour le Moyen-Orient a confirmé que l'aviateur était en bonne santé après l'opération de récupération."
+      "Donald Trump a officialisé le sauvetage d'un aviateur américain après le crash de son F-16 dans la zone du détroit d'Ormuz.",
+      "Le chef de l'État américain a indiqué que le militaire se portait bien tout en précisant que les causes exactes de l'accident demeuraient incertaines.",
+      "Plusieurs médias d'outre-Atlantique ont relayé en premier l'incident survenu à proximité des côtes iraniennes."
     ],
     "centre": [
-      "Donald Trump a annoncé qu'un pilote de F-16 avait été secouru près de l'Iran après un crash aux abords du détroit d'Ormuz.",
-      "Les autorités ont souligné que les causes exactes de l'incident restaient pour l'heure confuses et indéterminées.",
-      "Le président américain a affirmé que le militaire secouru se trouvait en bonne santé."
+      "Le président Donald Trump a confirmé qu'un pilote de F-16 de l'armée américaine avait été récupéré sain et sauf après une chute d'appareil près de l'Iran.",
+      "Le haut commandement militaire iranien a affirmé de son côté que l'appareil avait été abattu par erreur lors d'un tir ami.",
+      "Les circonstances précises de l'incident restent pour l'heure confuses selon le Commandement américain pour le Moyen-Orient."
     ],
     "droite": [
-      "Un pilote de F-16 a été récupéré après une éjection d'urgence consécutive à un crash survenu près de l'Iran.",
-      "Le Pentagone envisage l'hypothèse d'un tir de missile sol-air par les forces iraniennes pour expliquer l'incident."
+      "Les forces du CENTCOM ont mené à bien l'extraction d'un pilote de F-16 éjecté en urgence le 4 décembre près des côtes d'Oman.",
+      "Le Pentagone et plusieurs rapports avancent l'hypothèse d'un missile sol-air iranien ayant touché l'appareil de chasse américain.",
+      "L'armée américaine poursuit ses investigations pour déterminer la cause exacte de l'incident survenu dans cette zone hostile."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur les déclarations rassurantes de Donald Trump concernant la santé du pilote tout en soulignant le flou persistant sur les causes de l'accident.",
-    "Le centre adopte un angle purement factuel sur le sauvetage du pilote et l'incertitude des circonstances de l'accident, en combinant les annonces officielles et les rapports des médias américains.",
-    "La droite se distingue en introduisant immédiatement l'hypothèse d'une attaque militaire iranienne basée sur les éléments du Pentagone, là où le centre et la gauche insistent sur la confusion des causes."
+    "La gauche met l'accent sur le flou entourant les causes du crash en reprenant les déclarations de Donald Trump sur l'incertitude générale qui entoure l'événement.",
+    "Le centre adopte une approche factuelle en juxtaposant l'annonce du sauvetage par Washington et les accusations contradictoires du commandement iranien évoquant un tir ami.",
+    "La droite privilégie l'angle sécuritaire et militaire en insistant sur l'hypothèse d'un missile sol-air iranien et sur la nature hostile de la zone d'intervention."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-05T07:01:28.233Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-05T08:01:29.822Z"
 }
