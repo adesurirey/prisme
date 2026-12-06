@@ -6,6 +6,17 @@
   "storyDay": "2026-12-06",
   "articles": [
     {
+      "id": "b4ab0db4292b",
+      "outletId": "cnews",
+      "headline": "Football : Robert Nouzaret, ancien joueur et entraîneur français, est décédé à 83 ans",
+      "url": "https://www.cnews.fr/sport/2026-12-06/football-robert-nouzaret-ancien-joueur-et-entraineur-francais-est-decede-83-ans",
+      "publishedAt": "2026-12-06T20:57:40.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/iconsport_050735_0065-taille1200_6b15bf422799e.jpg?itok=JVJ9mg2P",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "78a2d961e632",
       "outletId": "20-minutes",
       "headline": "Robert Nouzaret, ancien footballeur et entraîneur, est mort",
@@ -77,40 +88,10 @@
     }
   ],
   "topicId": "f9cf58718e6d",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796493600000,
-      "end": 1796497200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796497200000,
-      "end": 1796500800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796500800000,
-      "end": 1796504400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796504400000,
       "end": 1796508000000,
@@ -320,30 +301,61 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796580000000,
+      "end": 1796583600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796583600000,
+      "end": 1796587200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796587200000,
+      "end": 1796590800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "L'ancien joueur et entraîneur Robert Nouzaret est mort dimanche à l'âge de 83 ans.",
-      "Il était une figure de Montpellier et un ami d'enfance de Louis Nicollin.",
-      "Il avait dirigé plusieurs clubs français et des sélections africaines au cours d'une carrière de plus de cinquante ans après des débuts comme milieu à l'Olympique lyonnais."
+      "L'ancien footballeur et sélectionneur Robert Nouzaret est décédé à l'âge de 83 ans.",
+      "Il a marqué le championnat français pendant plus de 50 ans en tant que joueur de l'Olympique lyonnais et entraîneur.",
+      "Le Monde rappelle ses liens étroits avec Louis Nicollin, le président historique du club de Montpellier."
     ],
     "centre": [
-      "Robert Nouzaret, qualifié de figure emblématique du football français, est décédé dimanche à l'âge de 83 ans.",
-      "Le décès a été annoncé à l'AFP par sa fille Karine Nouzaret.",
-      "Il a marqué le championnat de France comme joueur et entraîneur, passant notamment par Lyon, Saint-Étienne et Montpellier, tout en menant une carrière de sélectionneur en Afrique."
+      "Robert Nouzaret est mort à l'âge de 83 ans des suites d'une longue maladie, selon l'annonce de sa fille.",
+      "Il a laissé une empreinte durable dans le football français en tant que joueur et technicien.",
+      "Ouest-France et Le Parisien soulignent son passage marquant à Lyon et à Saint-Étienne."
     ],
     "droite": [
-      "Robert Nouzaret est décédé à l'âge de 83 ans après une carrière de joueur et d'entraîneur en club et en sélection.",
-      "Il a notamment exercé ses fonctions à Montpellier et a occupé le poste de sélectionneur de la Côte d'Ivoire."
+      "Robert Nouzaret, vainqueur de la Coupe de France 1967 avec Lyon, est décédé à 83 ans.",
+      "Il a également dirigé Saint-Étienne et plusieurs sélections africaines au cours de sa carrière d'entraîneur.",
+      "Le Figaro précise qu'il s'est éteint après avoir notamment exercé à Montpellier et à la tête de la Côte d'Ivoire."
     ]
   },
   "differences": [
-    "Le camp gauche met en avant la longévité de sa carrière sur un demi-siècle et ses attaches marseillaises et montpelliéraines.",
-    "Le camp centre dresse un portrait exhaustif du parcours du technicien en s'appuyant sur l'annonce officielle de sa famille.",
-    "Le camp droite retient principalement ses passages remarqués à Montpellier et à la tête de la sélection ivoirienne."
+    "La gauche met en avant sa longévité globale dans le milieu du football et son attachement particulier à la figure de Louis Nicollin à Montpellier.",
+    "Le centre adopte un ton plus généraliste et institutionnel, se concentrant sur son parcours global de joueur et d'éducateur.",
+    "La droite privilégie l'énumération précise de son palmarès et de ses clubs marquants, de Lyon jusqu'à ses expériences internationales en Afrique."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-06T17:01:33.386Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-06T22:01:35.830Z"
 }
