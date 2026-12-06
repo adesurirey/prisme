@@ -1,10 +1,22 @@
 {
   "id": "d8eb5e6ba8e3",
   "slug": "l-armee-americaine-annonce-que-le-f-16-tombe-pres-de-l-iran-a",
-  "title": "L'armée américaine annonce que le F-16 tombé près de l'Iran a été incorrectement ciblé par un autre avion",
+  "title": "L'armée américaine annonce qu'un F-16 tombé près de l'Iran a été ciblé par erreur par un autre appareil",
   "createdAt": "2026-12-06T22:01:35.830Z",
   "storyDay": "2026-12-06",
   "articles": [
+    {
+      "id": "3d3cda92cb5d",
+      "outletId": "le-monde",
+      "headline": "Crash d’un F-16 près de l’Iran : l’avion de chasse a été ciblé par erreur par un autre appareil américain, annonce les Etats-Unis",
+      "url": "https://www.lemonde.fr/international/article/2026/12/06/crash-d-un-f-16-pres-de-l-iran-l-avion-de-chasse-a-ete-cible-par-erreur-par-un-autre-appareil-americain_6818893_3210.html",
+      "publishedAt": "2026-12-06T22:33:20.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/05/526/0/8011/4005/644/322/60/0/b2687ff_upload-1-zycluekzdamd-afp-20260906-c7gm39e-v1-highres-usisraeliranwar.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "ceac66bd52f6",
       "outletId": "le-parisien",
@@ -23,7 +35,7 @@
       "url": "https://www.lefigaro.fr/international/le-f-16-tombe-vendredi-pres-de-l-iran-avait-ete-incorrectement-cible-par-un-autre-avion-americain-20261206",
       "publishedAt": "2026-12-06T21:54:11.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2531x1687_crop/2026/12/06/494a9d5b09e10c8431654bc7063dd198072ce932fda4d64c0b3e1ed5b4650a89.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -35,14 +47,14 @@
       "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-lavion-f-16-tombe-pres-de-liran-a-ete-incorrectement-cible-par-un-autre-avion-americain-annonce-larmee-440334a6-f1b2-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-06T21:36:32.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjU0N2NmZThjYWFkNmFjNWFlZDljMWQxNjIxNDY0M2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6e323176d71b52f3cc5260a9f7a77b9607cc563a2e20545c7bf2dbe038087511",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
     }
   ],
   "topicId": "b7809cbad362",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -280,11 +292,11 @@
       "start": 1796594400000,
       "end": 1796598000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ]
 }
