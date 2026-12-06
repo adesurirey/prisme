@@ -1,15 +1,12 @@
 ---
+import { leaningChartZones, PLATE_CAPTION } from '@prisme/charts';
 import { coverageGroup, LEANING_LABELS, outlets } from '@prisme/domain';
-import {
-  leaningChartZones,
-  outletLogoLookup,
-  PLATE_CAPTION,
-} from '../leaning-chart';
+import { outletLogoLookup } from '../outlet-logo-lookup';
 
 /**
  * The classement page's illustration: every Outlet's logo on a plate, set
  * in its Leaning's column, left to right. The placement logic lives in
- * src/leaning-chart.ts (shared with the quadrant chart); this file is
+ * @prisme/charts (shared with the quadrant chart); this file is
  * only markup.
  *
  * Zones are tinted by Coverage group — the site's public three-camp

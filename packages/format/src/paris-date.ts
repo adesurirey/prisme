@@ -5,7 +5,7 @@
  * `timeZone: 'Europe/Paris'` is pinned in one place — same rule as
  * article-date.ts.
  */
-const TZ = 'Europe/Paris';
+import { PARIS_TZ } from '@prisme/domain';
 
 export function formatParisDate(
   date: Date,
@@ -13,6 +13,6 @@ export function formatParisDate(
 ): string {
   return new Intl.DateTimeFormat('fr-FR', {
     ...options,
-    timeZone: TZ,
+    timeZone: PARIS_TZ,
   }).format(date);
 }

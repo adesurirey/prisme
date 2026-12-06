@@ -1,6 +1,6 @@
 import { leaningOrder, type Outlet } from '@prisme/domain';
 import { describe, expect, it } from 'vitest';
-import { leaningChartZones, logoLookup } from './leaning-chart';
+import { leaningChartZones, logoLookup } from './leaning-chart.ts';
 
 /** Minimal Outlet factory — only the fields the chart reads. */
 const outlet = (

@@ -1,3 +1,5 @@
+import { DAY_MS, PARIS_TZ } from '@prisme/domain';
+
 /**
  * An Article's publication date, as shown in its row (issue #27), computed
  * at build time. Relative wording for today and yesterday — "21:11" (bare
@@ -12,12 +14,12 @@
 const clock = new Intl.DateTimeFormat('fr-FR', {
   hour: '2-digit',
   minute: '2-digit',
-  timeZone: 'Europe/Paris',
+  timeZone: PARIS_TZ,
 });
 const day = new Intl.DateTimeFormat('fr-FR', {
   day: 'numeric',
   month: 'short',
-  timeZone: 'Europe/Paris',
+  timeZone: PARIS_TZ,
 });
 
 export function formatArticleDate(publishedAt: string): string {
@@ -39,6 +41,6 @@ function parisDayPosition(date: Date): {
   const key = (d: Date) => day.format(d);
   return {
     today: key(date) === key(now),
-    yesterday: key(date) === key(new Date(now.getTime() - 24 * 60 * 60 * 1000)),
+    yesterday: key(date) === key(new Date(now.getTime() - DAY_MS)),
   };
 }

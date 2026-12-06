@@ -1,5 +1,11 @@
 import type { ActivityBin, Article, Outlet } from '@prisme/domain';
-import { coverageGroup, DAY_SCALE_MS } from '@prisme/domain';
+import {
+  coverageGroup,
+  DAY_MS,
+  DAY_SCALE_MS,
+  HOUR_MS,
+  PARIS_TZ,
+} from '@prisme/domain';
 import { parisDayKey } from './paris-day.ts';
 
 /**
@@ -24,8 +30,6 @@ import { parisDayKey } from './paris-day.ts';
  * are placed per Paris calendar day, never by a fixed 24h stride.
  */
 
-const PARIS_TZ = 'Europe/Paris';
-
 /** A time window to bin into: `[start, end)` cut into `binMs`-wide bins. */
 export interface ActivityWindow {
   start: number;
@@ -33,9 +37,6 @@ export interface ActivityWindow {
   /** Nominal bin width; day bins around a DST switch may be 23h or 25h. */
   binMs: number;
 }
-
-const HOUR_MS = 3_600_000;
-const DAY_MS = 86_400_000;
 
 /**
  * The UTC instant of Paris midnight of the Paris calendar day `ymd`

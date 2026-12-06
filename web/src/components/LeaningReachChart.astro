@@ -1,14 +1,15 @@
 ---
-import { coverageGroup, LEANING_LABELS, outlets } from '@prisme/domain';
-import { outletLogoLookup, PLATE_CAPTION } from '../leaning-chart';
 import {
+  PLATE_CAPTION,
   PLATE_HEIGHT,
   PLOT_HEIGHT,
   quadrantChartRows,
   reachDomain,
   reachLabel,
   reachTicks,
-} from '../quadrant-chart';
+} from '@prisme/charts';
+import { coverageGroup, LEANING_LABELS, outlets } from '@prisme/domain';
+import { outletLogoLookup } from '../outlet-logo-lookup';
 
 /**
  * Quadrant variant of LeaningChart: the five Leaning bands on the x-axis
@@ -21,7 +22,7 @@ import {
  * quadrant-chart.ts dodges them apart vertically (see PLOT_HEIGHT /
  * PLATE_HEIGHT — the same pixels this component renders).
  *
- * Placement logic lives in src/quadrant-chart.ts; this file is only
+ * Placement logic lives in @prisme/charts; this file is only
  * markup. The chart scrolls horizontally on narrow screens rather than
  * squeezing three decades of reach into a phone width.
  */

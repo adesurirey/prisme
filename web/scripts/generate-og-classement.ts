@@ -1,7 +1,7 @@
 /**
  * One-off generator for the classement page's OG image (1200×630), committed
  * to web/public/og-classement.png. It rasterizes the same logo chart the
- * page renders — placement comes from src/lib/leaning-chart.ts (shared code,
+ * page renders — placement comes from @prisme/charts (packages/charts/src/leaning-chart.ts) (shared code,
  * not a copy) and the logos from src/assets/outlets (the directory manifest).
  * Run manually whenever the Outlet set, a Leaning or a logo changes:
  *
@@ -18,9 +18,9 @@
 import { readdirSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { leaningChartZones, logoId } from '@prisme/charts';
 import { coverageGroup, LEANING_LABELS, outlets } from '@prisme/domain';
 import sharp from 'sharp';
-import { leaningChartZones, logoId } from '../src/leaning-chart';
 
 const ASSETS_DIR = path.resolve(import.meta.dirname, '../src/assets/outlets');
 const OUT = path.resolve(import.meta.dirname, '../public/og-classement.png');

@@ -9,6 +9,7 @@ import {
   reportingOutletIds,
   SECTION_LABELS,
 } from '@prisme/domain';
+import { publishedLine as publishedLineOf } from '@prisme/format';
 import ActivityChart from '../../components/ActivityChart';
 import ArticleList from '../../components/ArticleList';
 import BackToIndex from '../../components/BackToIndex.astro';
@@ -19,7 +20,6 @@ import PrismTabs from '../../components/PrismTabs';
 import StoryImage from '../../components/StoryImage';
 import { loadOutlets, storyStaticPaths, withBase } from '../../data';
 import Base from '../../layouts/Base.astro';
-import { dayStamp, parisDayKey, parisTime } from '../../story-date';
 
 // Every Story file gets its page: live Stories in the Edition, live Stories
 // below the top-20 cut, and frozen Stories (issue #6, ADR-0005), under the
@@ -54,10 +54,7 @@ const mediaCount = reportingOutletIds(story.articles).size;
 // ribbon. Absent on a Story without datable Articles.
 const lifeBins = story.activity;
 
-// "Mis à jour …": bare clock for today ("Mis à jour à 20h23",
-// same as Article rows), "hier à …" for yesterday, absolute date otherwise
-// ("le 11 oct. 2026 à …"). Date and clock joined by "à" (French convention).
-// Shared clock and day markers come from story-date (same as StoryHero).
+// « Publié … mis à jour … » — wording shared with the app (@prisme/format).
 const published = new Date(story.createdAt);
 const updated = new Date(
   Math.max(
@@ -65,20 +62,10 @@ const updated = new Date(
     published.getTime(),
   ),
 );
-// Same day (same minute included): the day marker is stated once, up
-// front and then not repeated — "Publié hier à 12h01, mis à jour à
-// 18h45"; different days carry their own marker ("Publié hier à
-// 23h11, mis à jour aujourd'hui à 09h00"). The shared marker is
-// stamp(published), so it reads "aujourd'hui" only when that day is
-// actually today — a Story published and updated yesterday must not
-// be stamped as today's (issue: story dates always say "aujourd'hui").
-const sameDay = parisDayKey(published) === parisDayKey(updated);
-const sameMinute = dayStamp(published) === dayStamp(updated);
-const publishedLine = sameMinute
-  ? `Publié ${dayStamp(published)}`
-  : sameDay
-    ? `Publié ${dayStamp(published)}\u2003mis à jour à ${parisTime(updated)}`
-    : `Publié ${dayStamp(published)}\u2003mis à jour ${dayStamp(updated)}`;
+const publishedLine = publishedLineOf(
+  story.createdAt,
+  story.articles[0]?.publishedAt,
+);
 
 // SEO (issue #6): Prisme’s own description, derived only from the Coverage
 // counters — never Outlet text (ADR-0003).

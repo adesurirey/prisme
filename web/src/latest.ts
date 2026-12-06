@@ -7,7 +7,7 @@
  * an hourly-built static site reads as news, not as breakage, only if
  * it says when collection last ran.
  */
-import { formatParisDate } from './paris-date';
+import { formatParisDate } from '@prisme/format';
 
 /** The Nouveau window's temporal anchor: the rolling last 24 hours
  * (pipeline/src/ranking.ts's LATEST_WINDOW_MS — the copy mirrors the
