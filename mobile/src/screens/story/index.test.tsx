@@ -750,12 +750,12 @@ describe('the story header (issue #221)', () => {
     expect(screen.getByRole('header', { name: budget.title })).toBeTruthy();
   });
 
-  test('the coverage line: Couverture rate, count over the Outlets, spoken as the card speaks', async () => {
+  test('the coverage line: Couverture rate, media count, spoken as the card speaks', async () => {
     await renderHeader(budget);
 
     expect(screen.getByText('67\u202f% gauche')).toBeTruthy();
-    // 3 reporting Outlets of the 4 the snapshot carries.
-    expect(screen.getByText('3 médias sur 4')).toBeTruthy();
+    expect(screen.getByText('3 médias')).toBeTruthy();
+    // Spoken over the 4 Outlets the snapshot carries, as on the cards.
     expect(
       screen.getByLabelText(
         'Couverture : 3 médias sur 4 — 2 gauche, 0 centre, 1 droite',

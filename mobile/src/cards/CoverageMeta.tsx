@@ -13,7 +13,7 @@
  *
  * The `full` variant is the story page's (issue #221, the web's
  * `fullText`): a 96 pt bar, then the mode's dominant rate — « 46 %
- * droite » in the default ink — and « N médias sur M » in muted. No
+ * droite » in the default ink — and « N médias » in muted. No
  * age: the page's own « Publié … » line carries it. The caller speaks
  * the counts (the page wraps the line in its accessibility label).
  */
@@ -57,8 +57,6 @@ export function CoverageMeta({
     }
   | {
       variant: 'full';
-      /** Outlets in the config — the « sur M » of the line. */
-      totalOutlets: number;
     }
 )) {
   const theme = useTheme();
@@ -71,9 +69,6 @@ export function CoverageMeta({
       style={[styles.text, { color: theme.muted }]}
     >
       {mediaCount(reading.covered ? reporting : 0)}
-      {variant.variant === 'full' && reading.covered
-        ? ` sur ${variant.totalOutlets}`
-        : ''}
     </Text>
   );
   if (variant.variant === 'full') {

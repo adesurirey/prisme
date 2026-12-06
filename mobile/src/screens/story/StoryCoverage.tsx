@@ -1,6 +1,6 @@
 /**
  * The story page's coverage block (issue #221): the full meta line —
- * 96 pt bar, dominant rate, « N médias sur M » — then the Blindspot
+ * 96 pt bar, dominant rate, « N médias » — then the Blindspot
  * pills, when any. The bar follows the app's mode (CoverageBar's
  * 300 ms width animation, instant under Reduce Motion).
  *
@@ -33,7 +33,7 @@ export function StoryCoverage({
   /** The page opens on a photo: the web's tighter gap under the title. */
   hero: boolean;
 }) {
-  // The Outlets in the config — the « sur M » of the line.
+  // The Outlets in the config — the « sur M » of the spoken label.
   const totalOutlets = outletsById.size;
   const counts = coverageCounts(story.articles, outletsById);
   const shares = exposureShares(story.articles, outletsById);
@@ -50,7 +50,6 @@ export function StoryCoverage({
           counts={counts}
           shares={shares}
           reporting={reporting}
-          totalOutlets={totalOutlets}
         />
       </View>
       {spots.length > 0 && (
