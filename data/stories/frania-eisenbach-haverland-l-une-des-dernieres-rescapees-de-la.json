@@ -6,6 +6,38 @@
   "storyDay": "2026-12-06",
   "articles": [
     {
+      "id": "f45b77513872",
+      "outletId": "liberation",
+      "headline": "Mort à 100 ans de la Française Frania Eisenbach Haverland, une des dernières rescapées de la Shoah",
+      "url": "https://www.liberation.fr/sciences/histoire/mort-a-100-ans-de-la-francaise-frania-eisenbach-haverland-une-des-dernieres-rescapees-de-la-shoah-20261206_AISKLYWGH5ENZELFNMUSDIJOVA/",
+      "publishedAt": "2026-12-06T19:53:08.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
+      "id": "30c69294b3b1",
+      "outletId": "le-figaro",
+      "headline": "Décès de Frania Eisenbach Haverland, une des dernières rescapées de la Shoah",
+      "url": "https://www.lefigaro.fr/actualite-france/deces-de-frania-eisenbach-haverland-une-des-dernieres-rescapees-de-la-shoah-20261206",
+      "publishedAt": "2026-12-06T18:55:41.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/06/73f1be13165f13a9a298aa9f7387c6d5edf4532b673f72fcc8cdff292469d02e.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
+      "id": "2078b35d3fea",
+      "outletId": "bfmtv",
+      "headline": "Frania Eisenbach Haverland, l'une des dernières rescapées de la Shoah et grande figure du devoir de mémoire, est décédée à l'âge de 100 ans",
+      "url": "https://www.bfmtv.com/societe/frania-eisenbach-haverland-l-une-des-dernieres-rescapees-de-la-shoah-et-grande-figure-du-devoir-de-memoire-est-decedee-a-l-age-de-100-ans_AD-202612060387.html",
+      "publishedAt": "2026-12-06T18:51:41.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/pvRkKcOOqhtFw6hWUiAxOrV_Gmo=/0x0:1920x1080/800x0/images/Frania-Eisenbach-Haverland-l-une-des-dernieres-rescapees-de-la-Shoah-est-decedee-a-l-age-de-100-ans-2396734.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "f305adb4e6f8",
       "outletId": "tf1-info",
       "headline": "\"Une infatigable passeuse de mémoire\" : Frania Eisenbach Haverland, rescapée de la Shoah, est morte à l'âge de 100 ans",
@@ -42,20 +74,10 @@
     }
   ],
   "topicId": "884f4f927163",
-  "titledArticleCount": 3,
+  "titledArticleCount": 6,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796497200000,
-      "end": 1796500800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796500800000,
       "end": 1796504400000,
@@ -281,10 +303,46 @@
       "end": 1796583600000,
       "counts": {
         "gauche": 0,
+        "centre": 1,
+        "droite": 2
+      },
+      "total": 3
+    },
+    {
+      "start": 1796583600000,
+      "end": 1796587200000,
+      "counts": {
+        "gauche": 1,
         "centre": 0,
-        "droite": 1
+        "droite": 0
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Frania Eisenbach Haverland est décédée à l'âge de 100 ans après avoir survécu à quatre camps nazis dont Auschwitz-Birkenau.",
+      "Arrivée en France en 1945 après sa déportation subie à 17 ans en Pologne, elle a consacré sa vie au devoir de mémoire et à la transmission auprès des jeunes générations.",
+      "Le Monde rappelle qu'elle luttait contre le racisme, l'antisémitisme et toutes les formes de haine."
+    ],
+    "centre": [
+      "Frania Eisenbach Haverland, grande figure du devoir de mémoire et rescapée de la Shoah, est morte à l'âge de 100 ans.",
+      "Elle avait survécu à quatre camps de concentration, notamment Auschwitz-Birkenau, après avoir été déportée à 17 ans.",
+      "Elle s'était engagée à témoigner auprès des jeunes générations et à lutter contre l'antisémitisme.",
+      "Son décès a été annoncé par la Mairie d'Houlgate et la préfecture du Val-d'Oise."
+    ],
+    "droite": [
+      "Frania Eisenbach Haverland est morte à l'âge de 100 ans après avoir été déportée à 17 ans et avoir survécu à quatre camps de concentration.",
+      "Originaire d'une famille juive de musiciens en Pologne, elle a refusé de retourner dans son pays natal à la libération pour s'établir à Paris en juin 1945.",
+      "TF1 Info salue une « infatigable passeuse de mémoire » et relaie l'hommage de la préfecture du Val-d'Oise soulignant un « courage exceptionnel »."
+    ]
+  },
+  "differences": [
+    "La gauche insiste particulièrement sur son combat global contre le racisme et toutes les formes de haine en plus de l'antisémitisme.",
+    "Le centre livre un portrait institutionnel centré sur son rôle de grande figure du devoir de mémoire et les annonces officielles de son décès.",
+    "La droite met en avant ses origines familiales musicales, son refus de regagner la Pologne et emploie des citations directes pour saluer son courage."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-06T20:01:29.922Z"
 }
