@@ -6,6 +6,29 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "cd8a9542d97d",
+      "outletId": "bfmtv",
+      "headline": "Mort de Quentin Deranque: le porte-parole du gouvernement appelle Raphaël Arnault à démissionner ou LFI à l'exclure de l'Assemblée",
+      "url": "https://www.bfmtv.com/politique/gouvernement/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-appelle-raphael-arnault-a-demissionner-ou-lfi-a-l-exclure-de-l-assemblee_AD-202612060233.html",
+      "publishedAt": "2026-12-06T12:56:57.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/731IFZBIOWKi_veg9ACYAImA1_k=/0x40:768x472/800x0/images/Le-ministre-delegue-a-la-Transition-ecologique-Mathieu-Lefevre-a-Paris-le-2-decembre-2026-2395877.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "ac3296180894",
+      "outletId": "le-figaro",
+      "headline": "«Une honte que personne à LFI n’ait daigné le désavouer» : le député Raphaël Arnault doit démissionner, selon le porte-parole du gouvernement",
+      "url": "https://www.lefigaro.fr/politique/une-honte-que-personne-a-lfi-n-ait-daigne-le-desavouer-le-depute-raphael-arnault-doit-demissionner-selon-le-porte-parole-du-gouvernement-20261206",
+      "publishedAt": "2026-12-06T12:40:23.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/06/31ffe5c35c57e628d0456a99d8df6dc71539c15cc90c3f794a4cbb04e0f9f2c9.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "38e3855ba126",
       "outletId": "bfmtv",
       "headline": "Mort de Quentin Deranque: François Bayrou, ancien Premier ministre, juge que le groupe LFI \"devrait obliger\" Raphaël Arnault à quitter l'Assemblée nationale",
@@ -23,9 +46,10 @@
       "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
       "publishedAt": "2026-12-06T11:57:17.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/04/343/0/5991/2995/644/322/60/0/6cf8ee1_ftp-1-mw6plrx39uyo-afp-d6ej8t9.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "politics"
+      "section": "politics",
+      "everFrontPage": true
     },
     {
       "id": "e78ee2170818",
@@ -67,7 +91,7 @@
       "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-bruno-retailleau-et-david-lisnard-reclament-la-demission-du-depute-lfi-raphael-arnault_6818788_823448.html",
       "publishedAt": "2026-12-06T07:03:07.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/04/343/0/5991/2995/644/322/60/0/6cf8ee1_ftp-1-mw6plrx39uyo-afp-d6ej8t9.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -726,6 +750,16 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1796558400000,
+      "end": 1796562000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {

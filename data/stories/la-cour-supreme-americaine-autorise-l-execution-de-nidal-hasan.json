@@ -6,6 +6,28 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "69ddbb8ad398",
+      "outletId": "tf1-info",
+      "headline": "Peloton d'exécution : une première aux États-Unis depuis 1945",
+      "url": "https://www.tf1info.fr/international/videos/video-peloton-d-execution-une-premiere-aux-etats-unis-depuis-1945-22590-2480206.html",
+      "publishedAt": "2026-12-06T12:45:17.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/peloton-d-execution-une-premiere-aux-etats-unis-depuis-1945-2d100f-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "ba5c6e3ededc",
+      "outletId": "franceinfo",
+      "headline": "\"Une vie ôtée n'est pas quelque chose que l'on fête\" : un homme tué par un peloton d'exécution au Texas, une première depuis 1945",
+      "url": "https://www.franceinfo.fr/monde/usa/une-vie-otee-n-est-pas-quelque-chose-que-l-on-fete-un-homme-tue-par-un-peloton-d-execution-au-texas-une-premiere-depuis-1945_8317107.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-06T12:32:01.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/Y3IhvQ9ww3njln9H_VUfHahEkPM/0x44:1218x729/432x243/filters:format(jpg)/2026/12/06/6b1555aa36ba1251506339.png",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "33ba300648ea",
       "outletId": "le-figaro",
       "headline": "«En position, visez, feu !» : le récit des journalistes américains qui ont assisté à la mort par peloton d’exécution de Nidal Hasan au Texas",
@@ -16,6 +38,17 @@
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
+    },
+    {
+      "id": "d24298edefd8",
+      "outletId": "france-24",
+      "headline": "Nidal Hasan fusillé au Texas pour le meurtre de soldats américains",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-nidal-hasan-fusill%C3%A9-au-texas-pour-le-meurtre-de-soldats-am%C3%A9ricains",
+      "publishedAt": "2026-12-06T11:27:46.000Z",
+      "imageUrl": "https://s.france24.com/media/display/895ad202-f15d-11f1-a770-39135063a4e7/w:1024/p:16x9/FR-20261206-101035-101230-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
     },
     {
       "id": "49923b908157",
@@ -342,7 +375,7 @@
     }
   ],
   "topicId": "16b878f6006a",
-  "titledArticleCount": 25,
+  "titledArticleCount": 33,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -751,37 +784,45 @@
       "end": 1796558400000,
       "counts": {
         "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
+    },
+    {
+      "start": 1796558400000,
+      "end": 1796562000000,
+      "counts": {
+        "gauche": 1,
         "centre": 0,
         "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Nidal Hasan a été exécuté par peloton militaire à Fort Hood après l'échec de ses recours juridiques.",
-      "L'ancien major de l'armée américaine avait perpétré un attentat jihadiste en 2009 qui avait fait treize morts.",
-      "Le Monde souligne que cette exécution ravive le souvenir d'un précédent désastreux remontant à 1945.",
-      "L'Humanité rappelle que le soutien populaire à la peine de mort n'a jamais été aussi faible aux États-Unis."
+      "L'ancien major Nidal Hasan a été exécuté par un peloton militaire à Fort Hood pour l'attentat de 2009.",
+      "Le HuffPost et l'Humanité rappellent que cette mise à mort survient après une longue bataille judiciaire.",
+      "Franceinfo souligne les hésitations initiales autour d'une possible retransmission télévisée voulue par le gouvernement."
     ],
     "centre": [
-      "La Cour suprême a rejeté les derniers recours de Nidal Hasan, permettant son exécution par l'armée.",
-      "Le condamné a été fusillé samedi par un peloton sur la base de Fort Hood au Texas.",
-      "Il s'agit de la première exécution militaire de ce type depuis plusieurs décennies selon les sources.",
-      "L'attentat de 2009 avait coûté la vie à treize personnes et blessé des dizaines d'autres."
+      "Nidal Hasan a été fusillé par un peloton d'exécution à Fort Hood, au Texas, le samedi 5 décembre.",
+      "L'attaque perpétrée en 2009 avait fait treize morts et plus de trente blessés sur cette même base militaire.",
+      "La Cour suprême avait rejeté les derniers recours présentés par la défense avant l'application de la peine."
     ],
     "droite": [
-      "Nidal Hasan a été mis à mort par balle par l'armée américaine sur la base militaire de Fort Hood.",
-      "Donald Trump a salué un acte de justice concernant l'auteur de la tuerie de 2009.",
-      "Les médias rappellent qu'il s'agit d'une première pour l'armée depuis 1945 ou 1961 selon les précisions."
+      "Nidal Hasan a été exécuté par un peloton de quatorze soldats sur la base militaire de Fort Hood.",
+      "Le Figaro rapporte les déclarations de Donald qualifiant cette mise à mort d'acte de justice.",
+      "CNews et Europe 1 précisent que le condamné avait agi pour protester contre les interventions en Irak et en Afghanistan."
     ]
   },
   "differences": [
-    "La gauche insiste sur le contexte judiciaire tendu et les critiques historiques ou sociétales entourant le retour de cette méthode d'exécution.",
-    "Le centre adopte un format factuel et chronologique centré sur les décisions de la Cour suprême et le déroulement technique de l'opération.",
-    "La droite met en avant la qualification politique de l'acte par l'ancien président Donald Trump et insiste sur la sévérité de la sanction."
+    "La gauche met l'accent sur le débat éthique entourant la peine capitale et les controverses initiales sur la mise en scène médiatique de l'exécution.",
+    "Le centre adopte un format factuel et chronologique centré sur les détails de l'attentat de 2009 et le rejet des derniers recours judiciaires.",
+    "La droite privilégie le récit d'action de l'exécution et les réactions de satisfaction des proches de victimes rapportées par les témoins."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 25,
-  "summarizedAt": "2026-12-06T05:01:29.102Z"
+  "summarizedArticleCount": 33,
+  "summarizedAt": "2026-12-06T13:01:35.824Z"
 }
