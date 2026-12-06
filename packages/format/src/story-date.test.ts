@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dayStamp, parisDayKey, parisTime } from './story-date.ts';
+import { dayStamp, parisDayLabel, parisTime } from './story-date.ts';
 
 describe('parisTime', () => {
   it('formats the clock as "18h45" on the Paris clock', () => {
@@ -20,6 +20,6 @@ describe('dayStamp', () => {
 
   it('gives the absolute date for an older day', () => {
     const d = new Date(Date.now() - 8 * 24 * 60 * 60 * 1000);
-    expect(dayStamp(d)).toBe(`le ${parisDayKey(d)} à ${parisTime(d)}`);
+    expect(dayStamp(d)).toBe(`le ${parisDayLabel(d)} à ${parisTime(d)}`);
   });
 });

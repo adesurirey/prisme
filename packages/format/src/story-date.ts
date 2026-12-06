@@ -8,9 +8,10 @@
  * bare clock already says "just now"), the Story page's two-half sentence
  * keeps it so both timestamps carry their day.
  */
+import { DAY_MS } from '@prisme/domain';
 import { formatParisDate } from './paris-date.ts';
 
-export const parisDayKey = (date: Date) =>
+export const parisDayLabel = (date: Date) =>
   formatParisDate(date, { day: 'numeric', month: 'short', year: 'numeric' });
 
 export const parisTime = (date: Date) =>
@@ -20,10 +21,10 @@ export const parisTime = (date: Date) =>
   );
 
 export function dayStamp(date: Date): string {
-  const k = parisDayKey(date);
+  const k = parisDayLabel(date);
   const now = new Date();
-  if (k === parisDayKey(now)) return `aujourd’hui à ${parisTime(date)}`;
-  if (k === parisDayKey(new Date(now.getTime() - 24 * 60 * 60 * 1000)))
+  if (k === parisDayLabel(now)) return `aujourd’hui à ${parisTime(date)}`;
+  if (k === parisDayLabel(new Date(now.getTime() - DAY_MS)))
     return `hier à ${parisTime(date)}`;
   return `le ${k} à ${parisTime(date)}`;
 }

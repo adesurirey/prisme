@@ -11,13 +11,8 @@
  */
 
 import type { ActivityBin, CoverageGroup } from '@prisme/domain';
-import { DAY_SCALE_MS } from '@prisme/domain';
+import { DAY_MS, DAY_SCALE_MS, HOUR_MS, PARIS_TZ } from '@prisme/domain';
 import { formatParisDate } from '@prisme/format';
-
-const PARIS_TZ = 'Europe/Paris';
-
-const HOUR_MS = 3_600_000;
-const DAY_MS = 86_400_000;
 
 /** The bin's start in the reader's clock: « 16h » on an hour scale, the
  *  bare Paris date (« 22 oct. ») on a day scale. Shared by the hover

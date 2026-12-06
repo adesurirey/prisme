@@ -8,7 +8,7 @@
  * the newest Article's publication, never earlier than the Story's own
  * creation.
  */
-import { dayStamp, parisDayKey, parisTime } from './story-date.ts';
+import { dayStamp, parisDayLabel, parisTime } from './story-date.ts';
 
 export function publishedLine(
   createdAt: string,
@@ -23,7 +23,7 @@ export function publishedLine(
   );
   // Same day (same minute included): the day marker is stated once, up
   // front and then not repeated.
-  const sameDay = parisDayKey(published) === parisDayKey(updated);
+  const sameDay = parisDayLabel(published) === parisDayLabel(updated);
   const sameMinute = dayStamp(published) === dayStamp(updated);
   return sameMinute
     ? `Publié ${dayStamp(published)}`
