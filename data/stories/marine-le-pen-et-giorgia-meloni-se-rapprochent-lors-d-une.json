@@ -6,6 +6,29 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "12230bbebb61",
+      "outletId": "france-24",
+      "headline": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-marine-le-pen-%C3%A0-rome-pour-nouer-de-nouvelles-alliances-europ%C3%A9ennes",
+      "publishedAt": "2026-12-06T11:13:43.000Z",
+      "imageUrl": "https://s.france24.com/media/display/176c947e-f15c-11f1-b78f-6f4f4903fd92/w:1024/p:16x9/FR-20261206-100645-100808-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "031752039a0c",
+      "outletId": "le-figaro",
+      "headline": "Marine Le Pen et Marion Maréchal en Italie pour sceller une « alliance » avec Giorgia Meloni",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
+      "publishedAt": "2026-12-06T10:31:06.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/2994x1684_crop/2026/12/03/659bf5a6d6e4c257226ea2f3f1db9d06d09512fcecbad07fac4c696ed0502662.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "7f06b536ca29",
       "outletId": "huffpost",
       "headline": "Marine Le Pen à Rome pour rencontrer Giorgia Meloni, et avancer vers une « minorité de blocage » européenne",
@@ -135,7 +158,7 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/06/giorgia-meloni-de-retour-a-atreju-la-fete-de-son-parti-devenue-un-rendez-vous-de-l-internationale-reactionnaire_6818767_3210.html",
       "publishedAt": "2026-12-06T04:30:12.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/05/339/0/4076/2038/644/322/60/0/0ed54f4_ftp-1-ynqassoampue-10ccf099414243db9ff1d07c43fb9478-0-81c29599e9e64922babf4d06ff69e439.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -196,7 +219,7 @@
     }
   ],
   "topicId": "3180b151d309",
-  "titledArticleCount": 15,
+  "titledArticleCount": 19,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -469,28 +492,61 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796547600000,
+      "end": 1796551200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796551200000,
+      "end": 1796554800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1796554800000,
+      "end": 1796558400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Marine Le Pen se rend au festival Atreju à Rome pour participer à l'événement du parti Fratelli d'Italia dirigé par Giorgia Meloni.",
-      "La presse de gauche qualifie la réunion de rapprochement de raison et évoque un rassemblement imprégné d'une culture politique qualifiée de postfasciste et d'internationale noire."
+      "Marine Le Pen se rend à Rome pour participer à la fête Atreju organisée par le parti de Giorgia Meloni afin de bâtir une minorité de blocage au sein de l'Union européenne.",
+      "Les médias de gauche soulignent que cet événement est issu de la culture post-fasciste, xénophobe et homophobe du mouvement de la dirigeante italienne.",
+      "Le HuffPost et Libération rappellent que ce rapprochement constitue une alliance de raison après des années de relations distantes entre les deux figures d'extrême droite."
     ],
     "centre": [
-      "Marine Le Pen effectue un déplacement à Rome ce dimanche pour rencontrer la Première ministre italienne Giorgia Meloni lors du festival Atreju.",
-      "Les médias soulignent la volonté de la candidate du Rassemblement national de nouer une alliance stratégique et d'afficher un axe des droites européennes en vue de l'élection présidentielle de 2027."
+      "Marine Le Pen est reçue à Rome par la Première ministre italienne Giorgia Meloni à l'occasion du festival Atreju du parti Fratelli d'Italia.",
+      "Cette visite marque une volonté de sceller un nouvel axe des droites européennes englobant l'Espagne pour peser sur les politiques de l'Union européenne.",
+      "Plusieurs médias soulignent la rareté des rencontres entre les deux dirigeantes depuis 2015, sur fond de divergences persistantes en politique étrangère."
     ],
     "droite": [
-      "Marine Le Pen est l'invitée vedette de Giorgia Meloni à Rome pour afficher un rapprochement politique entre les deux formations à l'approche de 2027.",
-      "La presse de droite met en avant l'objectif de constituer une minorité de blocage européenne aux côtés de l'Espagne et de la Pologne."
+      "Marine Le Pen se rend à Rome, accompagnée de sa nièce Marion Maréchal, pour sceller une alliance politique avec la présidente du Conseil italien Giorgia Meloni.",
+      "Le Point revient sur les tensions passées entre les deux femmes, marquées par des rancunes tenaces et des désaccords sur l'Otan et l'Ukraine.",
+      "Le Figaro et CNews soulignent que ce déplacement vise à bâtir une minorité de blocage européenne tout en affirmant le statut international de la candidate à la présidentielle."
     ]
   },
   "differences": [
-    "La gauche insiste sur l'origine idéologique du festival Atreju et qualifie la rencontre de démarche opportuniste avec l'internationale noire.",
-    "Le centre analyse la démarche comme une stratégie de communication électorale visant à briser l'isolement international du Rassemblement national à l'approche de la présidentielle.",
-    "La droite se focalise sur la géopolitique européenne en soulignant la constitution potentielle d'un nouvel axe stratégique et d'une minorité de blocage à Bruxelles."
+    "La gauche insiste lourdement sur la nature post-fasciste, xénophobe et réactionnaire de l'événement et du parti de Giorgia Meloni pour qualifier ce rapprochement d'alliance de circonstance.",
+    "Le centre adopte une approche factuelle et stratégique en mettant en avant les enjeux géopolitiques européens et la volonté de constituer un axe des droites.",
+    "La droite se concentre sur la réconciliation personnelle et politique entre les deux dirigeantes, tout en explicitant les désaccords passés sur la scène internationale pour mieux valoriser la constitution d'un nouveau bloc de droite."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 15,
-  "summarizedAt": "2026-12-06T07:01:41.074Z"
+  "summarizedArticleCount": 19,
+  "summarizedAt": "2026-12-06T12:01:37.642Z"
 }

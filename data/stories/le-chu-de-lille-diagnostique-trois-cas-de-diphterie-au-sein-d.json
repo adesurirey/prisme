@@ -306,5 +306,30 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Trois cas de diphtérie ont été confirmés au sein d'une même famille accueillie au CHU de Lille.",
+      "Le premier patient est un jeune enfant pris en charge aux urgences pédiatriques de l'hôpital.",
+      "L'ARS des Hauts-de-France a immédiatement déclenché un dépistage ciblant les proches et les soignants."
+    ],
+    "centre": [
+      "Trois cas de diphtérie ont été identifiés au CHU de Lille chez des membres d'une même famille, incluant deux enfants.",
+      "Le premier cas a été découvert aux urgences pédiatriques, révélant une infection rare en France grâce à la vaccination mais potentiellement mortelle sans elle.",
+      "Le Parisien signale qu'il s'agit du troisième foyer détecté depuis le mois de septembre dans le département du Nord."
+    ],
+    "droite": [
+      "Trois cas de diphtérie ont été diagnostiqués à Lille au sein d'une seule et même famille.",
+      "L'Agence régionale de santé a officialisé la découverte de cette infection bactérienne rare en France grâce à la couverture vaccinale.",
+      "Un premier cas chez un jeune enfant a permis d'identifier deux autres porteurs de la maladie par le biais du dépistage."
+    ]
+  },
+  "differences": [
+    "franceinfo adopte un angle sanitaire et organisationnel en insistant immédiatement sur le protocole de dépistage déployé autour de l'enfant et des soignants.",
+    "BFMTV et Le Parisien privilégient une approche pédagogique et préventive en rappelant la dangerosité de la maladie, les modes de transmission et en contextualisant l'événement par rapport aux foyers précédents dans la région.",
+    "TF1 Info centre son traitement sur la confirmation institutionnelle de l'ARS des Hauts-de-France tout en insistant sur le caractère devenu rare de cette pathologie grâce à la vaccination."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-06T12:01:37.642Z"
 }

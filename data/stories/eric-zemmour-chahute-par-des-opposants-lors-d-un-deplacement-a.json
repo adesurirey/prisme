@@ -6,6 +6,17 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "ecd539c8a16f",
+      "outletId": "bfmtv",
+      "headline": "Éric Zemmour victime de jets de projectiles à Amiens: le candidat Reconquête dénonce des \"milices d'extrême gauche qui veulent pourrir le débat\"",
+      "url": "https://www.bfmtv.com/politique/video-eric-zemmour-victime-de-jets-de-projectiles-a-amiens-le-candidat-reconquete-denonce-des-milices-d-extreme-gauche-qui-veulent-pourrir-le-debat_VN-202612060189.html",
+      "publishedAt": "2026-12-06T10:53:07.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_2w8DOjMpE-Wicx-sR-X5pFGmMM=/0x0:1280x720/800x0/images/Eric-Zemmour-victime-de-jets-de-projectiles-a-Amiens-le-candidat-Reconquete-denonce-des-milices-d-extreme-gauche-qui-veulent-pourrir-le-debat-2396567.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "e7a5906d9bd8",
       "outletId": "europe-1",
       "headline": "Éric Zemmour chahuté lors d'un déplacement à Amiens",
@@ -162,20 +173,10 @@
     }
   ],
   "topicId": "415b7ef2b58b",
-  "titledArticleCount": 12,
+  "titledArticleCount": 15,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796464800000,
-      "end": 1796468400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796468400000,
       "end": 1796472000000,
@@ -405,31 +406,41 @@
         "droite": 2
       },
       "total": 2
+    },
+    {
+      "start": 1796551200000,
+      "end": 1796554800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le candidat de Reconquête Éric Zemmour a dû écourter sa visite au marché de Noël d'Amiens après avoir été pris à partie par des manifestants.",
-      "Il s'est réfugié dans la cathédrale Notre-Dame d'Amiens tandis que des protestataires scandaient « Jésus est antifasciste ».",
-      "Le journal Libération précise que plusieurs dizaines de manifestants étaient mobilisés à proximité de l'édifice religieux."
+      "Le candidat a dû écourter sa visite au marché de Noël d'Amiens après avoir été pris à partie par des manifestants.",
+      "Il a trouvé refuge dans la cathédrale Notre-Dame sous les slogans hostiles des protestataires.",
+      "La presse de gauche note la pancarte « Jésus est antifasciste » brandie lors de l'incident."
     ],
     "centre": [
-      "Éric Zemmour a été ciblé par des slogans hostiles et des jets de projectiles lors d'un déplacement au marché de Noël d'Amiens.",
-      "Le candidat a dû interrompre sa visite et trouver refuge dans la cathédrale Notre-Dame, protégée par les forces de l'ordre.",
-      "Trois personnes ont été interpellées à la suite de ces incidents selon les informations relayées par les médias."
+      "Éric Zemmour a dû interrompre sa déambulation au marché de Noël d'Amiens suite à des jets de projectiles et d'œufs.",
+      "Trois individus ont été interpellés par les forces de l'ordre après ces bousculades.",
+      "Le candidat a déclaré qu'il ne céderait pas face à la menace."
     ],
     "droite": [
-      "Le président de Reconquête a été contraint d'écourter sa venue à Amiens après des jets d'œufs et de projectiles.",
-      "Des dizaines de manifestants, principalement des lycéens et des étudiants, ont perturbé l'événement et empêché le candidat d'échanger avec les passants.",
-      "Éric Zemmour a dénoncé une situation « absolument scandaleuse » et déclaré qu'il ne cèderait pas devant la menace."
+      "Le président de Reconquête a qualifié de scandaleux les agissements de l'extrême gauche visant à perturber sa campagne.",
+      "Il s'est brièvement réfugié dans la cathédrale d'Amiens pour échapper aux manifestants hostiles.",
+      "Les médias de droite soulignent que les protestataires étaient en grande majorité des lycéens et des étudiants."
     ]
   },
   "differences": [
-    "La gauche met en avant l'aspect contestataire du rassemblement en reprenant le slogan scandé par les manifestants et en soulignant le refuge pris par le candidat.",
-    "Le centre adopte un ton factuel et centré sur l'événement en lui-même, en insistant sur l'intervention des forces de l'ordre et les interpellations.",
-    "La droite qualifie vigoureusement les faits de scandaleux et met en lumière le profil des protestataires ainsi que les réactions indignées d'Éric Zemmour."
+    "La gauche insiste sur la contestation étudiante et l'épisode du refuge dans l'édifice religieux.",
+    "Le centre livre un compte-rendu strictement factuel des incidents et des interpellations policières.",
+    "La droite relaie la colère du candidat face aux agressions de l'extrême gauche en insistant sur le caractère inacceptable de ces violences."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 12,
-  "summarizedAt": "2026-12-06T06:01:29.116Z"
+  "summarizedArticleCount": 15,
+  "summarizedAt": "2026-12-06T12:01:37.642Z"
 }

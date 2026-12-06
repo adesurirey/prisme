@@ -6,6 +6,28 @@
   "storyDay": "2026-12-04",
   "articles": [
     {
+      "id": "04490f7c902a",
+      "outletId": "humanite",
+      "headline": "À Paris, une rue rebaptisée en hommage à Malik Oussekine, frappé à mort par des policiers il y a 40 ans",
+      "url": "https://www.humanite.fr/societe/malik-oussekine/a-paris-une-rue-rebaptisee-en-hommage-a-malik-oussekine-frappe-a-mort-par-des-policiers-il-y-a-40-ans",
+      "publishedAt": "2026-12-06T11:17:28.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/p4-Bonne-nouvelle_LUN.jpg?w=1200",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "f24f2fe96787",
+      "outletId": "huffpost",
+      "headline": "À Paris, une avenue qui célébrait une figure de la colonisation va prendre le nom de Malik Oussekine",
+      "url": "https://www.huffingtonpost.fr/france/article/a-paris-une-avenue-qui-celebrait-une-figure-de-la-colonisation-va-prendre-le-nom-de-malik-oussekine_370263.html",
+      "publishedAt": "2026-12-06T11:14:10.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/06/423/0/8127/4571/0/0/60/0/3c42f4b_upload-1-zzqemk7wdlcs-afp-20261206-d9me74d-v1-highres-francepoliticsanniversaryoussekine.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "2bc9b954f3cf",
       "outletId": "le-parisien",
       "headline": "Paris : l’avenue Lamoricière, figure de la colonisation de l’Algérie, sera rebaptisée Malik Oussekine",
@@ -35,7 +57,7 @@
       "url": "https://www.lefigaro.fr/actualite-france/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-20261206",
       "publishedAt": "2026-12-06T10:56:27.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/06/e8c282d505c17b2f7cde28a590ae5526d40d221bb8691d69bc4fdbff4e6071a8.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -624,11 +646,11 @@
       "start": 1796554800000,
       "end": 1796558400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
