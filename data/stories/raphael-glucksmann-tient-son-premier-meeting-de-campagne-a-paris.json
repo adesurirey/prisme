@@ -6,6 +6,51 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "4bbcc60cc0fc",
+      "outletId": "la-croix",
+      "headline": "Présidentielle 2027 : à Paris, Raphaël Glucksmann impose sa gauche",
+      "url": "https://www.la-croix.com/politique/presidentielle-2027-a-paris-raphael-glucksmann-impose-sa-gauche-20261206",
+      "publishedAt": "2026-12-06T20:16:23.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/06/2606938-raphael-glucksmann-candidat-de-place-publique-et-d.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "2586f249a037",
+      "outletId": "liberation",
+      "headline": "Raphaël Glucksmann à la Villette : un premier grand oral pour retrouver le moral",
+      "url": "https://www.liberation.fr/politique/elections/raphael-glucksmann-en-meeting-jinstaurerai-la-proportionnelle-avant-toutes-elections-legislatives-20261206_ORRA6T3TBFBZNABGK2TDLIBCNE/",
+      "publishedAt": "2026-12-06T19:19:11.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "3734cfab46d3",
+      "outletId": "20-minutes",
+      "headline": "Présidentielle 2027 : Glucksmann et Roussel en meeting pour lancer leurs campagnes, tandis que Bayrou tacle Lisnard",
+      "url": "https://www.20minutes.fr/politique/4268169-20261206-presidentielle-2027-glucksmann-roussel-meeting-lancer-campagnes-tandis-bayrou-tacle-lisnard?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-06T19:15:42.000Z",
+      "imageUrl": "https://img.20mn.fr/V2IkBuNERrW-F72a7P9Uoik/1200x768_raphael-glucksmann-copresident-du-parti-francais-place-publique-et-candidat-a-la-presidentielle-de-2027-au-centre-lors-d-un-rassemblement-de-campagne-a-paris-le-dimanche-6-decembre-2026-ap-photo-teresa-suarez-sua111-26340600172060-2612061756",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
+      "id": "8fdfa3235b35",
+      "outletId": "20-minutes",
+      "headline": "Présidentielle 2027 : « Je ne lâcherai rien…» Raphaël Glucksmann tente de se relancer (et de dissiper les doutes au PS)",
+      "url": "https://www.20minutes.fr/politique/4268152-20261206-presidentielle-2027-lacherai-rien-raphael-glucksmann-tente-relancer-dissiper-doutes-ps?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-06T19:09:58.000Z",
+      "imageUrl": "https://img.20mn.fr/iGNaN7nBSbiybpLfaYBjXSk/1200x768_le-candidat-socialiste-a-la-presidentielle-francaise-raphael-glucksmann-fait-un-geste-lors-d-un-rassemblement-de-campagne-a-paris-le-dimanche-6-decembre-2026-ap-photo-teresa-suarez-sua111-26340599876711-2612061758",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "4f645f47ee7d",
       "outletId": "le-parisien",
       "headline": "« Il ferait mieux de se retirer » : au meeting de Glucksmann, Hollande agace",
@@ -687,11 +732,21 @@
       "start": 1796583600000,
       "end": 1796587200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 3,
         "centre": 3,
         "droite": 0
       },
-      "total": 3
+      "total": 6
+    },
+    {
+      "start": 1796587200000,
+      "end": 1796590800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "everInEdition": true,

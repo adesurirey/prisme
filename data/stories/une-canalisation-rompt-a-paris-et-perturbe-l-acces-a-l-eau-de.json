@@ -1,10 +1,32 @@
 {
   "id": "5df51c1d12db",
   "slug": "une-canalisation-rompt-a-paris-et-perturbe-l-acces-a-l-eau-de",
-  "title": "Une canalisation rompt à Paris et perturbe l'accès à l'eau de milliers de foyers ainsi que le trafic du RER C",
+  "title": "Une canalisation rompt près de la tour Eiffel à Paris, privant des milliers d'usagers d'eau et perturbant le trafic du RER C",
   "createdAt": "2026-12-06T20:01:29.922Z",
   "storyDay": "2026-12-06",
   "articles": [
+    {
+      "id": "720bf8607943",
+      "outletId": "le-parisien",
+      "headline": "Paris : « Des milliers de mètres cubes d’eau se sont engouffrés »… La gare du RER C de Champ-de-Mars - Tour Eiffel restera fermée dimanche soir",
+      "url": "https://www.leparisien.fr/paris-75/paris-des-milliers-de-metres-cubes-deau-se-sont-engouffres-la-gare-du-rer-c-de-champ-de-mars-tour-eiffel-restera-fermee-dimanche-soir-06-12-2026-VBVPCAPHUZFXJBE3SKVTPRNN4E.php",
+      "publishedAt": "2026-12-06T21:01:31.117Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "8a3ef4f7e3e5",
+      "outletId": "tf1-info",
+      "headline": "Rupture d'une canalisation : un arrondissement de Paris inondé",
+      "url": "https://www.tf1info.fr/societe/videos/video-rupture-d-une-canalisation-un-arrondissement-de-paris-inonde-55215-2480271.html",
+      "publishedAt": "2026-12-06T20:35:11.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/rupture-d-une-canalisation-un-arrondissement-de-paris-inonde-7a69a2-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "bdd7d14767ca",
       "outletId": "bfmtv",
@@ -41,30 +63,10 @@
     }
   ],
   "topicId": "5df51c1d12db",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796500800000,
-      "end": 1796504400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796504400000,
-      "end": 1796508000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796508000000,
       "end": 1796511600000,
@@ -284,6 +286,45 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796587200000,
+      "end": 1796590800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1796590800000,
+      "end": 1796594400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Une canalisation d'eau potable a rompu à proximité du quai Jacques-Chirac et de l'avenue de Suffren, provoquant des inondations.",
+      "Plusieurs milliers de foyers parisiens ont subi des coupures d'eau avant que l'alimentation ne soit rétablie.",
+      "Le trafic du RER C a été fortement perturbé et la gare Champ-de-Mars - Tour Eiffel est restée fermée."
+    ],
+    "droite": [
+      "Une canalisation a cédé dans le 7e arrondissement de Paris, inondant des rues et l'accès à la Tour Eiffel.",
+      "Des milliers d'usagers ont été privés d'eau potable et de nombreux commerces ont subi des dégâts considérables.",
+      "Les sapeurs-pompiers sont intervenus sur les lieux pour faire face aux inondations et sécuriser la zone."
+    ]
+  },
+  "differences": [
+    "La presse du centre adopte un angle factuel et institutionnel, mettant en avant la rapidité du rétablissement de l'eau et l'impact logistique sur le RER C.",
+    "La presse de droite insiste sur le caractère impressionnant de l'incident et lourd de conséquences pour les commerces locaux du 7e arrondissement."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-06T21:01:31.117Z"
 }
