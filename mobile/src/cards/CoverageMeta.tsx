@@ -10,20 +10,29 @@
  * Hierarchy as on the web: the count in muted, the age in faint. The
  * line wraps when Dynamic Type grows it — never truncates — and stops
  * growing at 1.3×.
+ *
+ * The `full` variant is the story page's (issue #221, the web's
+ * `fullText`): a 96 pt bar, then the mode's dominant rate — « 46 %
+ * droite » in the default ink — and « N médias sur M » in muted. No
+ * age: the page's own « Publié … » line carries it. The caller speaks
+ * the counts (the page wraps the line in its accessibility label).
  */
 
-import type { CoverageGroup } from '@prisme/domain';
+import { type CoverageGroup, LEANING_LABELS } from '@prisme/domain';
 import { StyleSheet, Text, View } from 'react-native';
 
 import { useMode } from '@/mode/mode';
 import { useTheme } from '@/theme';
 
 import { CoverageBar } from './CoverageBar';
-import { coverageReading } from './coverage-reading';
+import { coverageReading, dominantSegment } from './coverage-reading';
 import { META_MAX_FONT_SCALE } from './metrics';
 
 /** The card's micro-bar, as on the web. */
 const BAR_WIDTH = 48;
+
+/** The story page's bar: the web's barWidth={96}. */
+const FULL_BAR_WIDTH = 96;
 
 /** « 0 média », « 1 média », « 7 médias ». */
 export function mediaCount(count: number): string {
@@ -34,26 +43,58 @@ export function CoverageMeta({
   counts,
   shares,
   reporting,
-  age,
+  ...variant
 }: {
   counts: Record<CoverageGroup, number>;
   shares: Record<CoverageGroup, number>;
   /** Distinct Outlets on the Story, editorials included. */
   reporting: number;
-  /** The Story's relative age (« 1h »); empty renders nothing. */
-  age?: string;
-}) {
+} & (
+  | {
+      variant?: 'card';
+      /** The Story's relative age (« 1h »); empty renders nothing. */
+      age?: string;
+    }
+  | {
+      variant: 'full';
+      /** Outlets in the config — the « sur M » of the line. */
+      totalOutlets: number;
+    }
+)) {
   const theme = useTheme();
   const { mode } = useMode();
   const reading = coverageReading(counts, shares, mode);
+  const dominant = variant.variant === 'full' ? dominantSegment(reading) : null;
   const count = (
     <Text
       maxFontSizeMultiplier={META_MAX_FONT_SCALE}
       style={[styles.text, { color: theme.muted }]}
     >
       {mediaCount(reading.covered ? reporting : 0)}
+      {variant.variant === 'full' && reading.covered
+        ? ` sur ${variant.totalOutlets}`
+        : ''}
     </Text>
   );
+  if (variant.variant === 'full') {
+    return (
+      <View style={styles.line}>
+        {reading.covered && (
+          <CoverageBar segments={reading.segments} width={FULL_BAR_WIDTH} />
+        )}
+        {dominant != null && (
+          <Text
+            maxFontSizeMultiplier={META_MAX_FONT_SCALE}
+            style={[styles.text, { color: theme.ink }]}
+          >
+            {`${dominant.percent}\u202f% ${LEANING_LABELS[dominant.group].toLowerCase()}`}
+          </Text>
+        )}
+        {count}
+      </View>
+    );
+  }
+  const age = variant.age;
   return (
     <View style={styles.line}>
       {reading.covered && (

@@ -40,3 +40,22 @@ export function coverageReading(
       .map((group) => ({ group, weight: weight(group) })),
   };
 }
+
+/**
+ * The leading segment of a reading and its rounded share — the
+ * « 46 % droite » of the meta line's full variant. Ties go to the first
+ * group in coverageOrder (gauche before droite, matching the bar's
+ * segment order), as on the web. Null when nothing is covered.
+ */
+export function dominantSegment(
+  reading: CoverageReading,
+): { group: CoverageGroup; percent: number } | null {
+  if (!reading.covered) return null;
+  const [first, ...rest] = reading.segments;
+  if (first == null) return null;
+  const best = rest.reduce(
+    (leader, segment) => (segment.weight > leader.weight ? segment : leader),
+    first,
+  );
+  return { group: best.group, percent: Math.round(best.weight * 100) };
+}

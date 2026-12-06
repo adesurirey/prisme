@@ -1,7 +1,8 @@
 /**
- * The story screen (issues #199, #204, #208): the chrome — back, mode,
- * share — over the placeholder body (the body is #182). The Story is
- * addressed by its web path, `/<storyDay>/<slug>`, and resolves through
+ * The story screen (issues #199, #204, #208, #221): the chrome — back,
+ * mode, share — over the scrolling body (StoryBody; its header — hero,
+ * title, coverage, published line — is #221, the rest is #182). The
+ * Story is addressed by its web path, `/<storyDay>/<slug>`, and resolves through
  * the same `useEdition` door every screen reads (issue #179): the Edition
  * snapshot first, then the Story's own artifact (any Story the site
  * publishes opens, not only the Edition's ~70).
@@ -30,7 +31,7 @@
 
 import type { Story as StoryModel } from '@prisme/domain';
 import { useRouter } from 'expo-router';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { ScreenHeader } from '@/chrome/ScreenHeader';
@@ -38,6 +39,8 @@ import { useEdition } from '@/data/edition';
 import { findStory, storyWebUrl } from '@/data/story';
 import { useTheme } from '@/theme';
 import { parseSummarizedAt, useReadBaseline } from '@/trending/read-baseline';
+
+import { StoryBody } from './StoryBody';
 
 /** What the Story's own artifact said, for a path the Edition lacks. */
 type Remote =
@@ -124,6 +127,17 @@ export function Story({ day, slug }: { day: string; slug: string }) {
     recordRead(shownId, parseSummarizedAt(shownSummarizedAt));
   }, [shownId, shownSummarizedAt, recordRead]);
 
+  // The Outlets the coverage reads against — the snapshot's, whichever
+  // copy of the Story is on screen.
+  const snapshotOutlets =
+    phase.status === 'ready' ? phase.snapshot.outlets : null;
+  const outletsById = useMemo(
+    () => new Map((snapshotOutlets ?? []).map((o) => [o.id, o])),
+    [snapshotOutlets],
+  );
+  // The page has left its top — Android's bar shows its hairline.
+  const [scrolled, setScrolled] = useState(false);
+
   const webUrl = storyWebUrl({ storyDay: day, slug });
 
   return (
@@ -143,21 +157,25 @@ export function Story({ day, slug }: { day: string; slug: string }) {
             </Text>
           </Pressable>
         </View>
+      ) : shown != null ? (
+        <StoryBody
+          story={shown}
+          outletsById={outletsById}
+          onScrolledChange={setScrolled}
+        />
       ) : (
-        // The body is #182 — the placeholder keeps the route's 5a text.
-        <View style={styles.body} testID="story-body">
-          <Text style={[styles.placeholder, { color: theme.prose }]}>
-            Le récit s'écrira ici — le corps de page arrive avec #182.
-          </Text>
-          <Text style={[styles.caption, { color: theme.prose }]}>
-            {shown != null ? shown.title : `${day}/${slug}`}
-          </Text>
-        </View>
+        // Still being looked up: nothing is said (no not-found flash).
+        <View style={styles.body} testID="story-pending" />
       )}
       {/* The chrome renders last — RN hit-tests later siblings first,
           so the pills win presses over the body beneath them (the
           home's own ordering, issue #196). */}
-      <ScreenHeader onBack={() => router.back()} shareUrl={webUrl} mode />
+      <ScreenHeader
+        onBack={() => router.back()}
+        shareUrl={webUrl}
+        mode
+        scrolled={scrolled}
+      />
     </View>
   );
 }
@@ -171,8 +189,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     gap: 16,
   },
-  placeholder: { fontSize: 16, lineHeight: 26, textAlign: 'center' },
-  caption: { fontSize: 12, opacity: 0.5 },
   message: { fontSize: 18, lineHeight: 26, textAlign: 'center' },
   button: {
     borderWidth: StyleSheet.hairlineWidth,

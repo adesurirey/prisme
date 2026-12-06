@@ -7,7 +7,13 @@ import {
   waitFor,
 } from '@testing-library/react-native';
 import { File } from 'expo-file-system';
-import { AppState, type AppStateStatus, Linking, Share } from 'react-native';
+import {
+  AppState,
+  type AppStateStatus,
+  Linking,
+  Share,
+  StyleSheet,
+} from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import fixtureEdition from '@/data/__fixtures__/edition.json';
 import fixtureOutlets from '@/data/__fixtures__/outlets.json';
@@ -18,7 +24,7 @@ import type {
   StoryResolution,
 } from '@/data/edition-client';
 import { editionCacheDirectory } from '@/data/runtime';
-import { ModeProvider } from '@/mode/mode';
+import { ModeProvider, type ModeStorage } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
 import {
   READ_BASELINE_STORAGE_KEY,
@@ -78,9 +84,10 @@ function storyTree(
   slug: string,
   client?: EditionClient,
   baselineStorage?: ReadBaselineStorage,
+  modeStorage?: ModeStorage,
 ) {
   return (
-    <ModeProvider>
+    <ModeProvider {...(modeStorage != null && { storage: modeStorage })}>
       <ReadBaselineProvider
         {...(baselineStorage != null && { storage: baselineStorage })}
       >
@@ -270,6 +277,7 @@ describe('the story screen (issues #199, #204)', () => {
 
   test('the chrome renders above the content — the pills win hit-testing', async () => {
     const { toJSON } = await render(storyTree(DAY, SLUG));
+    await waitFor(() => screen.getByTestId('story-body'));
 
     // RN presses land on the topmost later sibling: the header must
     // render AFTER the screen's body, or the pills go dead (the
@@ -593,5 +601,239 @@ describe('opening a Story records a read (issue #210, ADR-0045)', () => {
     await waitFor(() => screen.getByTestId('story-unavailable'));
 
     expect(storage.stories()).toEqual({});
+  });
+});
+
+// --- The header: hero, title, coverage, published line (issue #221) --------
+
+// The budget Story over the fixture Outlets: L'Obs and Le Monde (gauche),
+// Le Figaro (droite), no centre — so a centre Blindspot. 2 gauche / 1
+// droite: 67 % in Couverture. In Exposition (Reach, sqrt-compressed:
+// √10.5M + √95.5M against √125.9M) gauche leads at 54 %.
+const budget = fixtureEdition.stories[0] as unknown as StoryModel;
+
+/** A Story with a hotlinked image on Le Figaro's Article. */
+const withImage: StoryModel = {
+  ...budget,
+  articles: budget.articles.map((article) =>
+    article.outletId === 'le-figaro'
+      ? { ...article, imageUrl: 'https://img.example/budget.jpg' }
+      : article,
+  ),
+};
+
+/** A client whose Edition carries exactly this Story (and one centre Outlet). */
+function clientWith(story: StoryModel) {
+  const snapshot: EditionSnapshot = {
+    ...cachedSnapshot,
+    outlets: [
+      ...cachedSnapshot.outlets,
+      { ...cachedSnapshot.outlets[0], id: 'le-centre', leaning: 'centre' },
+    ],
+    edition: {
+      ...cachedSnapshot.edition,
+      stories: [story],
+      feedStories: [],
+      latestStories: [],
+    },
+  };
+  return {
+    readCache: jest.fn().mockResolvedValue(snapshot),
+    revalidate: jest.fn().mockResolvedValue({ kind: 'unchanged', snapshot }),
+  } as unknown as EditionClient;
+}
+
+async function renderHeader(
+  story: StoryModel,
+  modeStorage?: ModeStorage,
+): Promise<void> {
+  await render(
+    storyTree(
+      story.storyDay,
+      story.slug,
+      clientWith(story),
+      undefined,
+      modeStorage,
+    ),
+  );
+  await waitFor(() => screen.getByTestId('story-body'));
+  // The stored mode lands a tick after mount.
+  await act(async () => undefined);
+}
+
+const exposure: ModeStorage = {
+  getItem: async () => 'exposure',
+  setItem: async () => undefined,
+};
+
+// Fake only the clock: the published line compares against `new Date()`.
+const fakeNow = (iso: string) =>
+  jest.useFakeTimers({
+    now: new Date(iso),
+    doNotFake: [
+      'setTimeout',
+      'clearTimeout',
+      'setInterval',
+      'clearInterval',
+      'setImmediate',
+      'clearImmediate',
+      'nextTick',
+      'queueMicrotask',
+      'requestAnimationFrame',
+      'cancelAnimationFrame',
+      'performance',
+    ],
+  });
+
+const fontSize = (element: { props: { style?: unknown } }) =>
+  StyleSheet.flatten(element.props.style as never).fontSize;
+
+describe('the story header (issue #221)', () => {
+  afterEach(() => jest.useRealTimers());
+
+  test('with an image: the full-bleed hero, then the section, the title and the credit', async () => {
+    await renderHeader(withImage);
+
+    const hero = screen.getByTestId('story-hero');
+    // 16:9, full-bleed: no radius, no horizontal margin.
+    const frame = StyleSheet.flatten(hero.props.style);
+    expect(frame.aspectRatio).toBeCloseTo(16 / 9);
+    expect(frame.borderRadius).toBeUndefined();
+
+    expect(screen.getByText('Politique')).toBeTruthy();
+    const title = screen.getByRole('header', { name: budget.title });
+    expect(fontSize(title)).toBe(24);
+
+    // The credit names the Outlet that supplied the photo.
+    expect(screen.getByLabelText('Crédit photo : Le Figaro')).toBeTruthy();
+
+    // Hero first, then the section, then the title.
+    const markers = collectMarkers(screen.toJSON() as MarkerNode);
+    expect(markers.indexOf('story-hero')).toBeLessThan(
+      markers.indexOf('Politique'),
+    );
+    expect(markers.indexOf('Politique')).toBeLessThan(
+      markers.indexOf(budget.title),
+    );
+  });
+
+  test('the credit unfolds on a tap and folds when the page scrolls', async () => {
+    await renderHeader(withImage);
+
+    await fireEvent.press(screen.getByTestId('image-credit'));
+    expect(screen.getByText('Photo : Le Figaro')).toBeTruthy();
+
+    await fireEvent(screen.getByTestId('story-body'), 'scrollBeginDrag');
+    expect(screen.queryByText('Photo : Le Figaro')).toBeNull();
+  });
+
+  test('without an image: no hero, the page starts at the title, 28 pt', async () => {
+    await renderHeader(budget);
+
+    expect(screen.queryByTestId('story-hero')).toBeNull();
+    expect(screen.queryByTestId('image-credit')).toBeNull();
+    const title = screen.getByRole('header', { name: budget.title });
+    expect(fontSize(title)).toBe(28);
+  });
+
+  test('the title scales with Dynamic Type, uncapped', async () => {
+    await renderHeader(budget);
+
+    const title = screen.getByRole('header', { name: budget.title });
+    expect(title.props.maxFontSizeMultiplier).toBeUndefined();
+  });
+
+  test('no section, no label', async () => {
+    await renderHeader({ ...budget, section: undefined });
+
+    expect(screen.queryByText('Politique')).toBeNull();
+    expect(screen.getByRole('header', { name: budget.title })).toBeTruthy();
+  });
+
+  test('the coverage line: Couverture rate, count over the Outlets, spoken as the card speaks', async () => {
+    await renderHeader(budget);
+
+    expect(screen.getByText('67\u202f% gauche')).toBeTruthy();
+    // 3 reporting Outlets of the 4 the snapshot carries.
+    expect(screen.getByText('3 médias sur 4')).toBeTruthy();
+    expect(
+      screen.getByLabelText(
+        'Couverture : 3 médias sur 4 — 2 gauche, 0 centre, 1 droite',
+      ),
+    ).toBeTruthy();
+  });
+
+  test('the Exposition mode reads its own dominant rate', async () => {
+    await renderHeader(budget, exposure);
+
+    expect(screen.getByText('54\u202f% gauche')).toBeTruthy();
+    expect(screen.queryByText('67\u202f% gauche')).toBeNull();
+  });
+
+  test('the bar is 96 pt wide', async () => {
+    await renderHeader(budget);
+
+    const bar = screen.getByTestId('coverage-segment-gauche', {
+      includeHiddenElements: true,
+    }).parent;
+    expect(StyleSheet.flatten(bar?.props.style).width).toBe(96);
+  });
+
+  test('a Blindspot shows its pill, and is spoken', async () => {
+    await renderHeader(budget);
+
+    expect(screen.getByText('Angle mort')).toBeTruthy();
+    expect(
+      screen.getByLabelText('Aucun média centre ne semble couvrir ce sujet'),
+    ).toBeTruthy();
+  });
+
+  test('no Blindspot when every group reports', async () => {
+    await renderHeader({
+      ...budget,
+      articles: [
+        ...budget.articles,
+        { ...budget.articles[0], id: 'centre-1', outletId: 'le-centre' },
+      ],
+    });
+
+    expect(screen.queryByText('Angle mort')).toBeNull();
+  });
+
+  test('published and updated in the same minute: the stamp once', async () => {
+    fakeNow('2026-11-10T20:00:00Z');
+    await renderHeader({ ...budget, articles: [] });
+
+    expect(screen.getByText('Publié aujourd’hui à 09h15')).toBeTruthy();
+  });
+
+  test('published and updated the same day: the day once, then only the clock', async () => {
+    fakeNow('2026-11-10T20:00:00Z');
+    await renderHeader({
+      ...budget,
+      articles: [
+        { ...budget.articles[0], publishedAt: '2026-11-10T16:45:00Z' },
+      ],
+    });
+
+    expect(
+      screen.getByText('Publié aujourd’hui à 09h15\u2003mis à jour à 17h45'),
+    ).toBeTruthy();
+  });
+
+  test('published and updated on different days: each half carries its day', async () => {
+    fakeNow('2026-11-11T20:00:00Z');
+    await renderHeader({
+      ...budget,
+      articles: [
+        { ...budget.articles[0], publishedAt: '2026-11-11T07:00:00Z' },
+      ],
+    });
+
+    expect(
+      screen.getByText(
+        'Publié hier à 09h15\u2003mis à jour aujourd’hui à 08h00',
+      ),
+    ).toBeTruthy();
   });
 });
