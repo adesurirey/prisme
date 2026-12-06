@@ -3,8 +3,8 @@
  * sorts are pages of one pager, and swipeable pages under a row of tabs
  * is the platform's own pattern — iOS keeps its floating segmented
  * control (SortSwitcher). Three fixed tabs sharing the width, each
- * label in ink when active and muted when not, Material's medium tab
- * weight under the bolder title, a ripple per tab, and the active
+ * label in ink when active and muted when not, Material's tab
+ * label under the bolder title, a ripple per tab, and the active
  * indicator — a 3dp ink bar running past each side of its label, never
  * to the screen's edges — sliding with the pager's scroll position,
  * finger and all. The bar's
@@ -133,10 +133,12 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   label: {
-    // Material's tab label (title small, medium weight), a step under
-    // the header's text button — the tabs don't compete with the lens.
-    fontSize: 15,
-    fontWeight: '500',
+    // Material's tab label, a step up in size and weight for legibility
+    // (the row's 48dp height is fixed, so the header doesn't grow). One
+    // weight for every tab: the indicator's measured width never jumps
+    // on a switch.
+    fontSize: 16,
+    fontWeight: '600',
   },
   indicator: {
     position: 'absolute',

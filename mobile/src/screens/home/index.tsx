@@ -88,9 +88,10 @@ import { visibleCount } from './batches';
 const PAGE_CARD_RADIUS = 62;
 
 // Android's modal drawer: Material's scrim over the page, and the
-// rounding of the drawer's open edge.
+// rounding of the drawer's open edge — Material's extra-large corner,
+// the mode sheet's own radius.
 const ANDROID_SCRIM = 'rgba(0, 0, 0, 0.32)';
-const ANDROID_DRAWER_RADIUS = 16;
+const ANDROID_DRAWER_RADIUS = 28;
 
 // How far the light-reflection wash goes at full open (issue #198):
 // the content never disappears, it recedes into the paper.

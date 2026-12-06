@@ -53,6 +53,7 @@ import {
   pillsRowTop,
   STAMP_GAP,
   STAMP_LINE_HEIGHT,
+  TITLE_BLOCK_BOTTOM_PADDING,
   TITLE_BLOCK_HEIGHT,
   TITLE_LINE_HEIGHT,
   TITLE_MAX_FONT_SCALE,
@@ -193,7 +194,11 @@ export function HomeHeader({
           <Text
             maxFontSizeMultiplier={TITLE_MAX_FONT_SCALE}
             onLayout={(event) => setTitleLine(event.nativeEvent.layout.height)}
-            style={[styles.title, { color: theme.ink }]}
+            style={[
+              styles.title,
+              Platform.OS === 'android' && styles.titleAndroid,
+              { color: theme.ink },
+            ]}
           >
             À la une
           </Text>
@@ -210,9 +215,9 @@ export function HomeHeader({
                 style={[
                   styles.stamp,
                   Platform.OS === 'android'
-                    ? // Metadata, like the cards' « Couvert par … »:
-                      // muted and regular, under the tabs' voice.
-                      [styles.stampQuiet, { color: theme.muted }]
+                    ? // A timestamp, like the cards' age (« 18h »):
+                      // faint and regular, a caption under the title.
+                      [styles.stampQuiet, { color: theme.faint }]
                     : { color: theme.ink },
                 ]}
               >
@@ -277,11 +282,18 @@ const styles = StyleSheet.create({
     // and reports what it measured (issue #203).
     minHeight: TITLE_BLOCK_HEIGHT,
     paddingHorizontal: GUTTER,
+    paddingBottom: TITLE_BLOCK_BOTTOM_PADDING,
   },
   title: {
     fontSize: 26,
     lineHeight: TITLE_LINE_HEIGHT,
     fontWeight: '700',
+  },
+  // Android: a step down — still the anchor, but the bar's other text
+  // (reading, tabs) sits closer to it. The line height stays, so the
+  // buttons keep their centering.
+  titleAndroid: {
+    fontSize: 24,
   },
   stamp: {
     marginTop: STAMP_GAP,
@@ -290,6 +302,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   stampQuiet: {
+    fontSize: 13,
     fontWeight: '400',
   },
   pillsRow: {

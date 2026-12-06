@@ -388,8 +388,8 @@ describe('Home', () => {
           drawerStyle: {
             width: '78%',
             backgroundColor: '#ffffff',
-            borderTopLeftRadius: 16,
-            borderBottomLeftRadius: 16,
+            borderTopLeftRadius: 28,
+            borderBottomLeftRadius: 28,
           },
           // Material's scrim: the page stays put, dimmed beneath.
           overlayStyle: { backgroundColor: 'rgba(0, 0, 0, 0.32)' },

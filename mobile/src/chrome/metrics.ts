@@ -64,10 +64,18 @@ export const STAMP_LINE_HEIGHT = 16;
 /** Gap between the title line and the stamp. */
 export const STAMP_GAP = 2;
 
-/** The title block at default text size — title, gap, stamp. The
- *  floor of the measured block: a taller system text size grows it. */
+/** Android: room under the stamp, before the sort tabs — the stamp
+ *  reads as the title's caption, not as a row of the tabs. */
+export const TITLE_BLOCK_BOTTOM_PADDING = ANDROID ? 4 : 0;
+
+/** The title block at default text size — title, gap, stamp (and
+ *  Android's room under it). The floor of the measured block: a taller
+ *  system text size grows it. */
 export const TITLE_BLOCK_HEIGHT =
-  TITLE_LINE_HEIGHT + STAMP_GAP + STAMP_LINE_HEIGHT;
+  TITLE_LINE_HEIGHT +
+  STAMP_GAP +
+  STAMP_LINE_HEIGHT +
+  TITLE_BLOCK_BOTTOM_PADDING;
 
 /** Breathing room between the header and the first content line. */
 const CONTENT_TOP_GAP = 12;

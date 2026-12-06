@@ -70,7 +70,7 @@ describe('HomeHeader (issue #196, amended)', () => {
     expect(screen.getByText('Dernier point à 14h')).toBeTruthy();
   });
 
-  test('the stamp: ink and semibold on iOS, muted metadata on Android', async () => {
+  test('the stamp: ink and semibold on iOS, faint timestamp on Android', async () => {
     const stampStyle = () =>
       StyleSheet.flatten(screen.getByText('Dernier point à 14h').props.style);
 
@@ -80,9 +80,9 @@ describe('HomeHeader (issue #196, amended)', () => {
     const os = jest.replaceProperty(Platform, 'OS', 'android');
     try {
       await renderHeader({ stamp: 'Dernier point à 14h' });
-      // Like the cards' « Couvert par … » line, under the tabs' voice.
+      // Like the cards' age: faint, regular.
       expect(stampStyle()).toMatchObject({
-        color: light.muted,
+        color: light.faint,
         fontWeight: '400',
       });
     } finally {

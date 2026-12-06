@@ -109,7 +109,7 @@ function ModeTextButton({
           style={styles.textButton}
         >
           {children}
-          <ChevronDown size={20} strokeWidth={2} color={theme.ink} />
+          <ChevronDown size={18} strokeWidth={2} color={theme.ink} />
         </Pressable>
       </View>
     </Pressable>
@@ -193,7 +193,9 @@ export function ModeButton({ style }: { style?: ModeButtonStyle }) {
               entering={FadeInDown.duration(130)}
               exiting={FadeOutUp.duration(85)}
             >
-              <GlassPillText>{current.label}</GlassPillText>
+              <GlassPillText style={styles.textButtonLabel}>
+                {current.label}
+              </GlassPillText>
             </Animated.View>
           </ModeTextButton>
         ) : (
@@ -309,6 +311,13 @@ const styles = StyleSheet.create({
     gap: 4,
     paddingLeft: 12,
     paddingRight: 8,
+  },
+  // The tabs' size, regular weight: a setting, quieter than the tabs'
+  // navigation and the title — the bar speaks in as few sizes and
+  // weights as it can (the chevron carries the affordance).
+  textButtonLabel: {
+    fontSize: 16,
+    fontWeight: '400',
   },
   short: {
     minWidth: 52,
