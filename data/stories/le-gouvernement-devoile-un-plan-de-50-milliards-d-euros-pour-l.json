@@ -6,6 +6,18 @@
   "storyDay": "2026-12-06",
   "articles": [
     {
+      "id": "5d0bca74d130",
+      "outletId": "ouest-france",
+      "headline": "Réchauffement climatique : le gouvernement veut investir 50 milliards d’euros pour adapter les écoles, logements, hôpitaux, Ehpad",
+      "url": "https://www.ouest-france.fr/environnement/rechauffement-climatique/rechauffement-climatique-le-gouvernement-veut-investir-50-milliards-deuros-pour-adapter-les-ecoles-logements-hopitaux-ehpad-4207257c-f194-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-06T18:12:53.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNGVmNmRiZjQyODdkZmU3YjM1MjE4YzQxMTMzZWVkOWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b8ec8a121aff92b672ad78462da91d9c710148f798c7f59cf060021e5ca01504",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "816bdaca34e7",
       "outletId": "liberation",
       "headline": "Adaptation au changement climatique : un plan de 50 milliards d’euros dévoilé lundi par le gouvernement",
@@ -50,20 +62,10 @@
     }
   ],
   "topicId": "ec790ded11f7",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796493600000,
-      "end": 1796497200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796497200000,
       "end": 1796500800000,
@@ -293,24 +295,42 @@
         "droite": 1
       },
       "total": 4
+    },
+    {
+      "start": 1796580000000,
+      "end": 1796583600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La ministre Monique Barbut a présenté un plan quinquennal de 50 milliards d'euros pour adapter la France à une hausse de température de 4 °C.",
-      "Les actions prioritaires du dispositif gouvernemental cibleront les écoles, les hôpitaux et les maisons de retraite face aux canicules répétées.",
-      "L'Humanité qualifie cette initiative de mesure tardive et insuffisante face à des années d'inaction climatique."
+      "La ministre de la Transition écologique, Monique Barbut, présente dans Le Parisien le plan quinquennal de l'exécutif pour faire face aux canicules.",
+      "Le dispositif priorise l'aide aux écoles, hôpitaux et maisons de retraite, doté d'un budget global de 50 milliards d'euros.",
+      "L'Humanité qualifie le plan de « poudre aux yeux » et dénonce une réponse jugée trop tardive face à l'inaction climatique."
+    ],
+    "centre": [
+      "Le gouvernement dévoile un investissement de 50 milliards d'euros sur cinq ans pour adapter les infrastructures aux hausses de températures.",
+      "La ministre de la Transition écologique détaille le plan baptisé Vivre à + 4 °C, la France s'adapte dans un entretien accordé au journal Le Parisien.",
+      "Le texte prévoit de cibler en priorité les Ehpad, les logements, les hôpitaux et les établissements scolaires.",
+      "Le financement de ce programme d'adaptation doit encore faire l'objet d'un vote au Parlement dans le cadre du budget pour 2027."
     ],
     "droite": [
-      "Le gouvernement a annoncé un investissement de 50 milliards d'euros destiné à adapter le territoire à la hausse des températures.",
-      "Ce programme quinquennal, baptisé Vivre à + 4 °C, la France s'adapte, doit faire l'objet d'un vote au Parlement lors de l'examen du budget 2027."
+      "Le gouvernement annonce une enveloppe de 50 milliards d'euros pour financer un plan d'adaptation aux vagues de chaleur.",
+      "Le dispositif prévoit des investissements dans plusieurs secteurs afin de préparer le pays à la hausse des températures.",
+      "La mise en œuvre de ce plan reste conditionnée à son adoption par les députés et les sénateurs lors de l'examen du projet de budget pour 2027."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la portée jugée insuffisante du dispositif face aux urgences climatiques et intègre une tribune critique dénonçant de l'inaction.",
-    "La droite adopte un ton strictement informatif sur le montant du plan et les étapes institutionnelles de son adoption budgétaire."
+    "La gauche intègre une tribune critique qualifiant la mesure de manœuvre insuffisante, tout en soulignant la priorité donnée aux établissements de santé et d'éducation.",
+    "Le centre adopte une couverture institutionnelle détaillée du plan gouvernemental et de son calendrier budgétaire, oscillant entre des angles purement informatifs et des rappels sur le contexte caniculaire.",
+    "La droite se concentre strictement sur l'annonce chiffrée et sur la procédure parlementaire à venir pour valider les crédits budgétaires."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-06T18:01:24.533Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-06T19:01:34.502Z"
 }
