@@ -151,6 +151,15 @@ export function homeContentTop(
     : contentTopClearance(insetTop, blockHeight);
 }
 
+/** Where a pushed screen's body starts (the story page): right at the
+ *  solid bar's edge on Android — a photo meets it — and below the
+ *  floating pills plus the breathing gap on iOS. */
+export function screenContentTop(insetTop: number): number {
+  return Platform.OS === 'android'
+    ? screenBarBottom(insetTop)
+    : contentTopClearance(insetTop);
+}
+
 /** Where the home lists end: above the floating switcher (iOS);
  *  Android's sorts are tabs up top, so only the breathing gap. */
 export function homeContentBottom(insetBottom: number): number {

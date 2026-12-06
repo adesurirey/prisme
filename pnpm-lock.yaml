@@ -29,6 +29,9 @@ importers:
       '@prisme/domain':
         specifier: workspace:*
         version: link:../packages/domain
+      '@prisme/format':
+        specifier: workspace:*
+        version: link:../packages/format
       '@prisme/tokens':
         specifier: workspace:*
         version: link:../packages/tokens

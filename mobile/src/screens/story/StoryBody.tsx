@@ -1,0 +1,88 @@
+/**
+ * The story page's scroll (issue #221): its content starts at the
+ * chrome's clearance and scrolls beneath the header's pills. Top to
+ * bottom: the hero photo (only when the Story has an image), then in
+ * the text gutter the title block, the coverage block and the
+ * published line. Each block is its own component here — the
+ * Résumés, the articles and the chart (#182) add siblings.
+ *
+ * One credit dismissal for the page: a drag folds the unfolded
+ * « Photo : <Outlet> » pill (credit-dismissal.ts).
+ */
+
+import { type Outlet, pickStoryImage, type Story } from '@prisme/domain';
+import { useMemo } from 'react';
+import { Platform, ScrollView, StyleSheet, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+
+import {
+  CreditDismissalContext,
+  createCreditDismissal,
+} from '@/cards/credit-dismissal';
+import { screenContentTop } from '@/chrome/metrics';
+
+import { HeroImage } from './HeroImage';
+import { PublishedLine } from './PublishedLine';
+import { StoryCoverage } from './StoryCoverage';
+import { StoryTitle } from './StoryTitle';
+
+export function StoryBody({
+  story,
+  outletsById,
+  onScrolledChange,
+}: {
+  story: Story;
+  outletsById: Map<string, Outlet>;
+  /** The page has left (or returned to) its top — Android's bar
+   *  shows its hairline. */
+  onScrolledChange: (scrolled: boolean) => void;
+}) {
+  const insets = useSafeAreaInsets();
+  const dismissal = useMemo(createCreditDismissal, []);
+  const image = pickStoryImage(story);
+  const hero = image != null;
+
+  return (
+    <CreditDismissalContext.Provider value={dismissal}>
+      <ScrollView
+        testID="story-body"
+        onScroll={(event) =>
+          onScrolledChange(event.nativeEvent.contentOffset.y > 0)
+        }
+        onScrollBeginDrag={dismissal.dismiss}
+        scrollEventThrottle={16}
+        contentContainerStyle={{
+          // Below the pills (iOS), at the bar's edge (Android).
+          paddingTop: screenContentTop(insets.top),
+          paddingBottom: insets.bottom + 32,
+        }}
+      >
+        {image?.imageUrl != null && (
+          <HeroImage
+            storyId={story.id}
+            uri={image.imageUrl}
+            creditName={outletsById.get(image.outletId)?.name}
+          />
+        )}
+        {/* The text gutter. Android's bar edge leaves a plain title
+            no room of its own: it breathes here. */}
+        <View
+          style={[
+            styles.text,
+            (hero || Platform.OS === 'android') && styles.belowEdge,
+          ]}
+        >
+          <StoryTitle story={story} hero={hero} />
+          <StoryCoverage story={story} outletsById={outletsById} hero={hero} />
+          <PublishedLine story={story} hero={hero} />
+        </View>
+      </ScrollView>
+    </CreditDismissalContext.Provider>
+  );
+}
+
+const styles = StyleSheet.create({
+  text: { paddingHorizontal: 20 },
+  // pt-4 under the photo, or under Android's bar edge.
+  belowEdge: { paddingTop: 16 },
+});
