@@ -6,6 +6,29 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "3e4d71c17f2c",
+      "outletId": "cnews",
+      "headline": "Présidentielle : Marine Le Pen ne se représentera plus si elle est battue en 2027",
+      "url": "https://www.cnews.fr/france/2026-12-06/presidentielle-marine-le-pen-ne-se-representera-plus-si-elle-est-battue-en-2027",
+      "publishedAt": "2026-12-06T06:50:54.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-11-19t175447z_1990052858_rc23roaxoihl_rtrmadp_3_france-politics-taille1200_6b150613f0e33.jpg?h=a57eef45&itok=3AkQZ7rp",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "2f73aeb811fe",
+      "outletId": "le-figaro",
+      "headline": "Présidentielle 2027 : Marine Le Pen ne se représentera plus si elle est battue au printemps",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-marine-le-pen-ne-se-representera-plus-si-elle-est-battue-au-printemps-20261206",
+      "publishedAt": "2026-12-06T06:17:08.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/06/7c274e6f9c6efa5c8524b0887af6fd6d8b90de49898465803a43cfe48a514143.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "1aa9815937b0",
       "outletId": "bfmtv",
       "headline": "Présidentielle 2027: Marine Le Pen assure qu'elle ne se représentera plus si elle est de nouveau battue",
@@ -74,20 +97,10 @@
     }
   ],
   "topicId": "720565f4124d",
-  "titledArticleCount": 5,
+  "titledArticleCount": 8,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796450400000,
-      "end": 1796454000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796454000000,
       "end": 1796457600000,
@@ -317,30 +330,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796536800000,
+      "end": 1796540400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 2
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Marine Le Pen a officialisé sur LCI qu'elle jouait sa quatrième et ultime course à l'Élysée en cas d'échec en 2027.",
-      "La candidate du Rassemblement national, favorite dans les enquêtes d'opinion pour le premier tour, s'envole ensuite pour Rome afin de s'entretenir avec Giorgia Meloni."
+      "Le Monde indique que Marine Le Pen effectue sa quatrième et dernière tentative pour l'élection présidentielle en cas d'échec.",
+      "Le quotidien de centre gauche précise que la candidate du Rassemblement national est en tête des intentions de vote pour le premier tour.",
+      "Le journal mentionne son déplacement à Rome prévu le lendemain pour rencontrer Giorgia Meloni."
     ],
     "centre": [
-      "Marine Le Pen a confirmé lors d'un entretien télévisé qu'elle ne retenterait pas sa chance pour la présidentielle si les électeurs la désavouaient.",
-      "La figure de proue du Rassemblement national a profité de son passage médiatique pour épingler l'attitude d'Emmanuel Macron.",
-      "La responsable politique a mis le cap sur l'Italie pour renouer le contact avec Giorgia Meloni après une période d'éloignement."
+      "Marine Le Pen a officialisé sur LCI qu'elle abandonnera la course à l'Élysée si elle subit une nouvelle défaite au printemps.",
+      "La candidate du Rassemblement national briguait alors sa quatrième participation à un scrutin présidentiel.",
+      "Plusieurs titres soulignent qu'elle devance ses adversaires dans les enquêtes d'opinion tout en rejetant tout excès d'arrogance."
     ],
     "droite": [
-      "Marine Le Pen a déclaré qu'elle tournerait la page de la course présidentielle si elle essuyait un échec au scrutin de 2027.",
-      "La candidate du Rassemblement national a profité de son entretien sur LCI pour lancer des piques contre le chef de l'État.",
-      "La responsable politique a pris la direction de Rome pour nouer des contacts et s'afficher avec Giorgia Meloni."
+      "Marine Le Pen a confirmé lors d'un entretien télévisé qu'elle ne se présenterait plus jamais en cas de nouvel échec en 2027.",
+      "Les médias conservateurs rappellent qu'elle bénéficie d'une large avance dans les sondages pour ce scrutin.",
+      "La responsable politique a nié posséder le moindre orgueil mal placé ou ego démesuré face au choix des électeurs."
     ]
   },
   "differences": [
-    "Le camp de gauche met en avant la dimension stratégique et les alliances internationales de la candidate du Rassemblement national avec son déplacement à Rome.",
-    "Le camp du centre privilégie une mise en récit politique classique, articulant l'annonce de retrait avec les critiques acerbes portées contre l'exécutif.",
-    "Le camp de droite insiste sur le caractère dramatique et définitif de la déclaration de la candidate concernant son avenir politique."
+    "Le Monde ancre l'annonce dans l'actualité diplomatique internationale en mentionnant la visite de la candidate à Rome et ses liens avec Giorgia Meloni.",
+    "Les médias centristes adoptent un angle strictement informatif en insistant sur le caractère définitif de son retrait en cas de quatrième échec consécutif.",
+    "La droite privilégie une mise en scène axée sur la posture personnelle de la candidate, reprenant ses déclarations sur son absence d'arrogance et sa domination dans les sondages."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-06T00:01:29.982Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-06T07:01:41.074Z"
 }
