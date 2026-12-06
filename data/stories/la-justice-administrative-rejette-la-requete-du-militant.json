@@ -1,10 +1,22 @@
 {
   "id": "4213f34ee601",
   "slug": "la-justice-administrative-rejette-la-requete-du-militant",
-  "title": "La justice administrative rejette la requête du militant propalestinien suédois Andreas Malm qui voulait revenir en France",
+  "title": "Expulsé vers la Suède, le militant Andreas Malm voit sa requête pour revenir en France rejetée par la justice",
   "createdAt": "2026-12-05T22:01:29.490Z",
   "storyDay": "2026-12-05",
   "articles": [
+    {
+      "id": "91e26b771dd7",
+      "outletId": "le-monde",
+      "headline": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+      "publishedAt": "2026-12-05T23:34:36.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/04/637/0/2976/1488/644/322/60/0/34f1aba_ftp-1-lwttu3qc4u18-afp-d9hp4ke.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
+    },
     {
       "id": "28df4277d035",
       "outletId": "le-parisien",
@@ -42,20 +54,10 @@
     }
   ],
   "topicId": "3a7326135d1e",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796425200000,
-      "end": 1796428800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796428800000,
       "end": 1796432400000,
@@ -285,6 +287,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796511600000,
+      "end": 1796515200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le tribunal administratif de Paris a rejeté la requête du militant Andreas Malm visant à annuler son interdiction de séjour en France.",
+      "L'universitaire suédois avait été expulsé vers son pays natal vendredi à la suite de controverses concernant ses propos sur les attaques du 7-Octobre.",
+      "Cette décision judiciaire empêche le chercheur de participer aux événements prévus avec ses éditeurs et à une rencontre universitaire."
+    ],
+    "centre": [
+      "La justice administrative a débouté le militant suédois Andreas Malm, qui cherchait à contester son expulsion de France.",
+      "Le théoricien écologiste avait été renvoyé vers la Suède avant de pouvoir assister à des rendez-vous éditoriaux et universitaires.",
+      "La mesure d'éloignement prise à l'encontre de l'universitaire propalestinien reste donc pleinement en vigueur."
+    ],
+    "droite": [
+      "Le tribunal a refusé d'autoriser le retour en France d'Andreas Malm après son expulsion vers la Suède.",
+      "Le théoricien du sabotage écologique avait été arrêté et renvoyé dans son pays avant d'intervenir lors d'une invitation à la Sorbonne.",
+      "Le quotidien Le Figaro insiste sur le caractère très controversé du militant, rappelé pour ses positions qualifiées de glorification du Hamas et du 7 Octobre."
+    ]
+  },
+  "differences": [
+    "Le camp gauche insiste sobrement sur les conséquences de la décision judiciaire pour les activités universitaires et éditoriales du militant, sans requalifier ses prises de position.",
+    "Le camp centre adopte une formulation strictement factuelle et neutre, se limitant à relater le rejet de la requête du militant par la justice administrative.",
+    "Le camp droite qualifie explicitement le militant de théoricien du sabotage écologique et souligne son soutien allégué aux actions du Hamas pour caractériser la controverse."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-06T00:01:29.982Z"
 }

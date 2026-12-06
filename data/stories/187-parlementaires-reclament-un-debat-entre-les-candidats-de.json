@@ -1,10 +1,21 @@
 {
   "id": "97cf571f9af3",
   "slug": "187-parlementaires-reclament-un-debat-entre-les-candidats-de",
-  "title": "187 parlementaires réclament un débat entre les candidats de droite et du centre pour la présidentielle 2027",
+  "title": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
   "createdAt": "2026-12-05T22:01:29.490Z",
   "storyDay": "2026-12-05",
   "articles": [
+    {
+      "id": "b0fc9558a75d",
+      "outletId": "le-parisien",
+      "headline": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
+      "publishedAt": "2026-12-06T00:01:29.982Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "41df3bf77c9d",
       "outletId": "bfmtv",
@@ -42,30 +53,10 @@
     }
   ],
   "topicId": "84339d0cec45",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796425200000,
-      "end": 1796428800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796428800000,
-      "end": 1796432400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796432400000,
       "end": 1796436000000,
@@ -285,6 +276,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796511600000,
+      "end": 1796515200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796515200000,
+      "end": 1796518800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Cent quatre-vingt-sept parlementaires publient une tribune pour exiger une confrontation programmatique entre David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe.",
+      "Cette initiative intervient au lendemain de la tentative infructueuse de Gérard Larcher de réunir les dirigeants lors d'un dîner au Sénat.",
+      "L'objectif affiché de ce débat prévu en janvier est de construire une alternative politique face à l'alternative bloquée entre le Rassemblement national et La France insoumise."
+    ],
+    "droite": [
+      "Un groupe de cent quatre-vingt-sept parlementaires réclame l'organisation d'un moment d'échange démocratique entre quatre figures majeures, incluant David Lisnard et Bruno Retailleau.",
+      "L'appel à cette confrontation entre les personnalités de la droite et du centre est lancé après l'échec d'un dîner politique orchestré par le président du Sénat Gérard Larcher."
+    ]
+  },
+  "differences": [
+    "La presse centriste met l'accent sur la nécessité stratégique de bâtir une offre politique alternative face au blocage d'un second tour polarisé entre les extrêmes.",
+    "La presse de droite privilégie le récit factuel de l'initiative parlementaire en insistant sur son déclenchement consécutif à l'échec du dîner sénatorial de Gérard Larcher."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-06T00:01:29.982Z"
 }

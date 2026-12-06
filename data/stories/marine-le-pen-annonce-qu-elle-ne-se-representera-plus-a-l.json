@@ -1,10 +1,33 @@
 {
   "id": "a117dae59fda",
   "slug": "marine-le-pen-annonce-qu-elle-ne-se-representera-plus-a-l",
-  "title": "Marine Le Pen annonce qu'elle ne se représentera plus à l'élection présidentielle en cas de défaite en 2027",
+  "title": "Présidentielle 2027 : Marine Le Pen annonce qu'elle ne se représentera plus en cas de défaite",
   "createdAt": "2026-12-05T22:01:29.490Z",
   "storyDay": "2026-12-05",
   "articles": [
+    {
+      "id": "9732f1404037",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html",
+      "publishedAt": "2026-12-05T23:25:01.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/02/232/0/6957/3478/644/322/60/0/c656516_ftp-1-r7in3ezdcyzx-e217e340b5fb49869f373e071478a8a5-0-42e3c89effaf495e8cba96671b88a614.jpg",
+      "frontPage": false,
+      "kind": "live",
+      "section": "politics"
+    },
+    {
+      "id": "81623c37222b",
+      "outletId": "ouest-france",
+      "headline": "Présidentielle 2027 : Marine Le Pen ne se représentera pas en cas de défaite",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-ne-se-representera-pas-en-cas-de-defaite-6cb7e0a2-f0f6-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-05T23:11:04.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTMyNWJkM2E3Yjg5YjlkYWUyMWYxY2M1YjYyMWZkZDQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8f7a47c24eb996909c25d5fb1d25d0b4f46b14c65ea90b6164c2d69c2fcff080",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
     {
       "id": "c1555e2d7693",
       "outletId": "le-parisien",
@@ -40,20 +63,10 @@
     }
   ],
   "topicId": "720565f4124d",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796425200000,
-      "end": 1796428800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796428800000,
       "end": 1796432400000,
@@ -283,6 +296,40 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796511600000,
+      "end": 1796515200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Marine Le Pen a officialisé sur LCI qu'elle jouait sa quatrième et ultime course à l'Élysée en cas d'échec en 2027.",
+      "La candidate du Rassemblement national, favorite dans les enquêtes d'opinion pour le premier tour, s'envole ensuite pour Rome afin de s'entretenir avec Giorgia Meloni."
+    ],
+    "centre": [
+      "Marine Le Pen a confirmé lors d'un entretien télévisé qu'elle ne retenterait pas sa chance pour la présidentielle si les électeurs la désavouaient.",
+      "La figure de proue du Rassemblement national a profité de son passage médiatique pour épingler l'attitude d'Emmanuel Macron.",
+      "La responsable politique a mis le cap sur l'Italie pour renouer le contact avec Giorgia Meloni après une période d'éloignement."
+    ],
+    "droite": [
+      "Marine Le Pen a déclaré qu'elle tournerait la page de la course présidentielle si elle essuyait un échec au scrutin de 2027.",
+      "La candidate du Rassemblement national a profité de son entretien sur LCI pour lancer des piques contre le chef de l'État.",
+      "La responsable politique a pris la direction de Rome pour nouer des contacts et s'afficher avec Giorgia Meloni."
+    ]
+  },
+  "differences": [
+    "Le camp de gauche met en avant la dimension stratégique et les alliances internationales de la candidate du Rassemblement national avec son déplacement à Rome.",
+    "Le camp du centre privilégie une mise en récit politique classique, articulant l'annonce de retrait avec les critiques acerbes portées contre l'exécutif.",
+    "Le camp de droite insiste sur le caractère dramatique et définitif de la déclaration de la candidate concernant son avenir politique."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-06T00:01:29.982Z"
 }

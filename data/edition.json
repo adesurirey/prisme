@@ -1,13 +1,25 @@
 {
-  "builtAt": "2026-12-05T23:01:26.859Z",
+  "builtAt": "2026-12-06T00:01:29.982Z",
   "latestStories": [
     {
       "id": "4213f34ee601",
       "slug": "la-justice-administrative-rejette-la-requete-du-militant",
-      "title": "La justice administrative rejette la requête du militant propalestinien suédois Andreas Malm qui voulait revenir en France",
+      "title": "Expulsé vers la Suède, le militant Andreas Malm voit sa requête pour revenir en France rejetée par la justice",
       "createdAt": "2026-12-05T22:01:29.490Z",
       "storyDay": "2026-12-05",
       "articles": [
+        {
+          "id": "91e26b771dd7",
+          "outletId": "le-monde",
+          "headline": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+          "publishedAt": "2026-12-05T23:34:36.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/04/637/0/2976/1488/644/322/60/0/34f1aba_ftp-1-lwttu3qc4u18-afp-d9hp4ke.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "society",
+          "everFrontPage": true
+        },
         {
           "id": "28df4277d035",
           "outletId": "le-parisien",
@@ -45,20 +57,10 @@
         }
       ],
       "topicId": "3a7326135d1e",
-      "titledArticleCount": 3,
+      "titledArticleCount": 4,
       "section": "society",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1796428800000,
           "end": 1796432400000,
@@ -288,16 +290,74 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
         }
-      ]
+      ],
+      "summaries": {
+        "gauche": [
+          "Le tribunal administratif de Paris a rejeté la requête du militant Andreas Malm visant à annuler son interdiction de séjour en France.",
+          "L'universitaire suédois avait été expulsé vers son pays natal vendredi à la suite de controverses concernant ses propos sur les attaques du 7-Octobre.",
+          "Cette décision judiciaire empêche le chercheur de participer aux événements prévus avec ses éditeurs et à une rencontre universitaire."
+        ],
+        "centre": [
+          "La justice administrative a débouté le militant suédois Andreas Malm, qui cherchait à contester son expulsion de France.",
+          "Le théoricien écologiste avait été renvoyé vers la Suède avant de pouvoir assister à des rendez-vous éditoriaux et universitaires.",
+          "La mesure d'éloignement prise à l'encontre de l'universitaire propalestinien reste donc pleinement en vigueur."
+        ],
+        "droite": [
+          "Le tribunal a refusé d'autoriser le retour en France d'Andreas Malm après son expulsion vers la Suède.",
+          "Le théoricien du sabotage écologique avait été arrêté et renvoyé dans son pays avant d'intervenir lors d'une invitation à la Sorbonne.",
+          "Le quotidien Le Figaro insiste sur le caractère très controversé du militant, rappelé pour ses positions qualifiées de glorification du Hamas et du 7 Octobre."
+        ]
+      },
+      "differences": [
+        "Le camp gauche insiste sobrement sur les conséquences de la décision judiciaire pour les activités universitaires et éditoriales du militant, sans requalifier ses prises de position.",
+        "Le camp centre adopte une formulation strictement factuelle et neutre, se limitant à relater le rejet de la requête du militant par la justice administrative.",
+        "Le camp droite qualifie explicitement le militant de théoricien du sabotage écologique et souligne son soutien allégué aux actions du Hamas pour caractériser la controverse."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
     },
     {
       "id": "a117dae59fda",
       "slug": "marine-le-pen-annonce-qu-elle-ne-se-representera-plus-a-l",
-      "title": "Marine Le Pen annonce qu'elle ne se représentera plus à l'élection présidentielle en cas de défaite en 2027",
+      "title": "Présidentielle 2027 : Marine Le Pen annonce qu'elle ne se représentera plus en cas de défaite",
       "createdAt": "2026-12-05T22:01:29.490Z",
       "storyDay": "2026-12-05",
       "articles": [
+        {
+          "id": "9732f1404037",
+          "outletId": "le-monde",
+          "headline": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html",
+          "publishedAt": "2026-12-05T23:25:01.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/02/232/0/6957/3478/644/322/60/0/c656516_ftp-1-r7in3ezdcyzx-e217e340b5fb49869f373e071478a8a5-0-42e3c89effaf495e8cba96671b88a614.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "politics"
+        },
+        {
+          "id": "81623c37222b",
+          "outletId": "ouest-france",
+          "headline": "Présidentielle 2027 : Marine Le Pen ne se représentera pas en cas de défaite",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-ne-se-representera-pas-en-cas-de-defaite-6cb7e0a2-f0f6-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-05T23:11:04.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTMyNWJkM2E3Yjg5YjlkYWUyMWYxY2M1YjYyMWZkZDQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8f7a47c24eb996909c25d5fb1d25d0b4f46b14c65ea90b6164c2d69c2fcff080",
+          "frontPage": true,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
         {
           "id": "c1555e2d7693",
           "outletId": "le-parisien",
@@ -333,20 +393,10 @@
         }
       ],
       "topicId": "720565f4124d",
-      "titledArticleCount": 3,
+      "titledArticleCount": 5,
       "section": "politics",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1796428800000,
           "end": 1796432400000,
@@ -576,16 +626,61 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
         }
-      ]
+      ],
+      "summaries": {
+        "gauche": [
+          "Marine Le Pen a officialisé sur LCI qu'elle jouait sa quatrième et ultime course à l'Élysée en cas d'échec en 2027.",
+          "La candidate du Rassemblement national, favorite dans les enquêtes d'opinion pour le premier tour, s'envole ensuite pour Rome afin de s'entretenir avec Giorgia Meloni."
+        ],
+        "centre": [
+          "Marine Le Pen a confirmé lors d'un entretien télévisé qu'elle ne retenterait pas sa chance pour la présidentielle si les électeurs la désavouaient.",
+          "La figure de proue du Rassemblement national a profité de son passage médiatique pour épingler l'attitude d'Emmanuel Macron.",
+          "La responsable politique a mis le cap sur l'Italie pour renouer le contact avec Giorgia Meloni après une période d'éloignement."
+        ],
+        "droite": [
+          "Marine Le Pen a déclaré qu'elle tournerait la page de la course présidentielle si elle essuyait un échec au scrutin de 2027.",
+          "La candidate du Rassemblement national a profité de son entretien sur LCI pour lancer des piques contre le chef de l'État.",
+          "La responsable politique a pris la direction de Rome pour nouer des contacts et s'afficher avec Giorgia Meloni."
+        ]
+      },
+      "differences": [
+        "Le camp de gauche met en avant la dimension stratégique et les alliances internationales de la candidate du Rassemblement national avec son déplacement à Rome.",
+        "Le camp du centre privilégie une mise en récit politique classique, articulant l'annonce de retrait avec les critiques acerbes portées contre l'exécutif.",
+        "Le camp de droite insiste sur le caractère dramatique et définitif de la déclaration de la candidate concernant son avenir politique."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
     },
     {
       "id": "97cf571f9af3",
       "slug": "187-parlementaires-reclament-un-debat-entre-les-candidats-de",
-      "title": "187 parlementaires réclament un débat entre les candidats de droite et du centre pour la présidentielle 2027",
+      "title": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
       "createdAt": "2026-12-05T22:01:29.490Z",
       "storyDay": "2026-12-05",
       "articles": [
+        {
+          "id": "b0fc9558a75d",
+          "outletId": "le-parisien",
+          "headline": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
+          "publishedAt": "2026-12-06T00:01:29.982Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "politics"
+        },
         {
           "id": "41df3bf77c9d",
           "outletId": "bfmtv",
@@ -623,30 +718,10 @@
         }
       ],
       "topicId": "84339d0cec45",
-      "titledArticleCount": 3,
+      "titledArticleCount": 4,
       "section": "politics",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796428800000,
-          "end": 1796432400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1796432400000,
           "end": 1796436000000,
@@ -866,8 +941,46 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796515200000,
+          "end": 1796518800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
-      ]
+      ],
+      "summaries": {
+        "centre": [
+          "Cent quatre-vingt-sept parlementaires publient une tribune pour exiger une confrontation programmatique entre David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe.",
+          "Cette initiative intervient au lendemain de la tentative infructueuse de Gérard Larcher de réunir les dirigeants lors d'un dîner au Sénat.",
+          "L'objectif affiché de ce débat prévu en janvier est de construire une alternative politique face à l'alternative bloquée entre le Rassemblement national et La France insoumise."
+        ],
+        "droite": [
+          "Un groupe de cent quatre-vingt-sept parlementaires réclame l'organisation d'un moment d'échange démocratique entre quatre figures majeures, incluant David Lisnard et Bruno Retailleau.",
+          "L'appel à cette confrontation entre les personnalités de la droite et du centre est lancé après l'échec d'un dîner politique orchestré par le président du Sénat Gérard Larcher."
+        ]
+      },
+      "differences": [
+        "La presse centriste met l'accent sur la nécessité stratégique de bâtir une offre politique alternative face au blocage d'un second tour polarisé entre les extrêmes.",
+        "La presse de droite privilégie le récit factuel de l'initiative parlementaire en insistant sur son déclenchement consécutif à l'échec du dîner sénatorial de Gérard Larcher."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
     },
     {
       "id": "2ab9990c021a",
@@ -1438,10 +1551,21 @@
     {
       "id": "4ac21cd1f890",
       "slug": "les-marins-remorqueurs-reconduisent-leur-greve-dans-les-ports",
-      "title": "Les marins remorqueurs reconduisent leur grève dans les ports français",
+      "title": "Les marins remorqueurs reconduisent leur grève dans les principaux ports français",
       "createdAt": "2026-12-05T23:01:26.859Z",
       "storyDay": "2026-12-05",
       "articles": [
+        {
+          "id": "44b342773422",
+          "outletId": "europe-1",
+          "headline": "Grève des remorqueurs reconduite dans les ports français, des navires commerciaux toujours bloqués",
+          "url": "https://www.europe1.fr/societe/greve-des-remorqueurs-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques-1251854?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-05T18:21:35.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/05/18/afp_20261127_d8rm269_v2_highres_franceeconomytransport_1_6b14505ec7b5d.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "economy"
+        },
         {
           "id": "a364d94a9667",
           "outletId": "franceinfo",
@@ -1466,19 +1590,9 @@
         }
       ],
       "topicId": "4ac21cd1f890",
-      "titledArticleCount": 2,
+      "titledArticleCount": 3,
       "section": "economy",
       "activity": [
-        {
-          "start": 1796407200000,
-          "end": 1796410800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1796410800000,
           "end": 1796414400000,
@@ -1708,8 +1822,19 @@
             "droite": 0
           },
           "total": 2
+        },
+        {
+          "start": 1796493600000,
+          "end": 1796497200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
         }
-      ]
+      ],
+      "everInEdition": true
     },
     {
       "id": "415b7ef2b58b",
@@ -6422,7 +6547,7 @@
           "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-ses-attaques-contre-la-chaine-a8afe5c0-f0ef-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-05T21:40:58.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTk4YjZiZTYwMzFkZjAzNzhiNTQzYjgyOTllOTAwNjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c3e357968f60a8d1e18b6f220673ef796a37db2a48c04101a7f6572ed8378bdf",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
@@ -8540,7 +8665,7 @@
           "url": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
           "publishedAt": "2026-12-05T13:00:07.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/05/600/0/3445/1722/644/322/60/0/586fd8f_ftp-1-8nhalpsyp72e-2026-12-05t110407z-634651974-rc2m1pa81uf9-rtrmadp-3-pakistan-security-mine.JPG",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -9346,6 +9471,17 @@
       "storyDay": "2026-12-05",
       "articles": [
         {
+          "id": "eedce545e929",
+          "outletId": "bfmtv",
+          "headline": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, réagit sur BFMTV",
+          "url": "https://www.bfmtv.com/politique/parti-socialiste/elle-vit-un-cauchermar-un-collaborateur-de-julie-martinez-elue-ps-violemment-agressee-a-clichy-la-garenne-reagit-sur-bfmtv_AV-202612050473.html",
+          "publishedAt": "2026-12-05T23:00:58.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IqjJ00BoENL6SBI7IegfU_2nBpA=/0x0:1920x1080/800x0/images/Julie-Martinez-2396252.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
           "id": "1ca221094137",
           "outletId": "bfmtv",
           "headline": "Élue socialiste agressée à Clichy-la-Garenne: \"C'est dramatique ce qu'elle est en train de vivre\", raconte Pierre Flecheux, directeur de campagne de Julie Martinez",
@@ -9631,16 +9767,6 @@
       "everInEdition": true,
       "activity": [
         {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
           "start": 1796428800000,
           "end": 1796432400000,
           "counts": {
@@ -9863,6 +9989,16 @@
         {
           "start": 1796508000000,
           "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
           "counts": {
             "gauche": 0,
             "centre": 1,
@@ -11469,7 +11605,7 @@
           "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-ses-attaques-contre-la-chaine-a8afe5c0-f0ef-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-05T21:40:58.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTk4YjZiZTYwMzFkZjAzNzhiNTQzYjgyOTllOTAwNjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c3e357968f60a8d1e18b6f220673ef796a37db2a48c04101a7f6572ed8378bdf",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
@@ -12177,6 +12313,17 @@
       "storyDay": "2026-12-05",
       "articles": [
         {
+          "id": "eedce545e929",
+          "outletId": "bfmtv",
+          "headline": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, réagit sur BFMTV",
+          "url": "https://www.bfmtv.com/politique/parti-socialiste/elle-vit-un-cauchermar-un-collaborateur-de-julie-martinez-elue-ps-violemment-agressee-a-clichy-la-garenne-reagit-sur-bfmtv_AV-202612050473.html",
+          "publishedAt": "2026-12-05T23:00:58.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IqjJ00BoENL6SBI7IegfU_2nBpA=/0x0:1920x1080/800x0/images/Julie-Martinez-2396252.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
           "id": "1ca221094137",
           "outletId": "bfmtv",
           "headline": "Élue socialiste agressée à Clichy-la-Garenne: \"C'est dramatique ce qu'elle est en train de vivre\", raconte Pierre Flecheux, directeur de campagne de Julie Martinez",
@@ -12462,16 +12609,6 @@
       "everInEdition": true,
       "activity": [
         {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
           "start": 1796428800000,
           "end": 1796432400000,
           "counts": {
@@ -12694,6 +12831,16 @@
         {
           "start": 1796508000000,
           "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
           "counts": {
             "gauche": 0,
             "centre": 1,
@@ -14965,6 +15112,987 @@
       "summarizedAt": "2026-12-05T21:01:21.829Z"
     },
     {
+      "id": "97cf571f9af3",
+      "slug": "187-parlementaires-reclament-un-debat-entre-les-candidats-de",
+      "title": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
+      "createdAt": "2026-12-05T22:01:29.490Z",
+      "storyDay": "2026-12-05",
+      "articles": [
+        {
+          "id": "b0fc9558a75d",
+          "outletId": "le-parisien",
+          "headline": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
+          "publishedAt": "2026-12-06T00:01:29.982Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "41df3bf77c9d",
+          "outletId": "bfmtv",
+          "headline": "Présidentielle: 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_AD-202612050451.html",
+          "publishedAt": "2026-12-05T22:09:18.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/aq6Hx83a7qFyBIdzN7qsoxlhUlg=/0x0:1920x1080/800x0/images/Gabriel-Attal-Edouard-Philippe-David-Lisnard-et-Bruno-Retailleau-2378624.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "ea518e3801d8",
+          "outletId": "ouest-france",
+          "headline": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-reclament-un-debat-entre-les-candidats-de-droite-et-du-centre-176c2958-f0f3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-05T21:54:20.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODIyZDU4ZGE4MTEwMmE5Nzk1YTExMzdlMjJkODkyMGY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8d51d100001b1c5e6c15da7bb53c1f80a5ca3febc0bdcc5646d5e9c493a06e39",
+          "frontPage": true,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
+        {
+          "id": "f4afa37bc122",
+          "outletId": "le-figaro",
+          "headline": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-20261205",
+          "publishedAt": "2026-12-05T21:37:07.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/05/53e7e66b1cb14bea3c8de9ebdf6e260f5735c7a45b22e37033576aacc19e11dc.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "84339d0cec45",
+      "titledArticleCount": 4,
+      "section": "politics",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796432400000,
+          "end": 1796436000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796436000000,
+          "end": 1796439600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796439600000,
+          "end": 1796443200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796443200000,
+          "end": 1796446800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796446800000,
+          "end": 1796450400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796450400000,
+          "end": 1796454000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796454000000,
+          "end": 1796457600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796457600000,
+          "end": 1796461200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796461200000,
+          "end": 1796464800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796464800000,
+          "end": 1796468400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796468400000,
+          "end": 1796472000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796472000000,
+          "end": 1796475600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796475600000,
+          "end": 1796479200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796479200000,
+          "end": 1796482800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796482800000,
+          "end": 1796486400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796486400000,
+          "end": 1796490000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796490000000,
+          "end": 1796493600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796493600000,
+          "end": 1796497200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796497200000,
+          "end": 1796500800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796500800000,
+          "end": 1796504400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796504400000,
+          "end": 1796508000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1796508000000,
+          "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796515200000,
+          "end": 1796518800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "centre": [
+          "Cent quatre-vingt-sept parlementaires publient une tribune pour exiger une confrontation programmatique entre David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe.",
+          "Cette initiative intervient au lendemain de la tentative infructueuse de Gérard Larcher de réunir les dirigeants lors d'un dîner au Sénat.",
+          "L'objectif affiché de ce débat prévu en janvier est de construire une alternative politique face à l'alternative bloquée entre le Rassemblement national et La France insoumise."
+        ],
+        "droite": [
+          "Un groupe de cent quatre-vingt-sept parlementaires réclame l'organisation d'un moment d'échange démocratique entre quatre figures majeures, incluant David Lisnard et Bruno Retailleau.",
+          "L'appel à cette confrontation entre les personnalités de la droite et du centre est lancé après l'échec d'un dîner politique orchestré par le président du Sénat Gérard Larcher."
+        ]
+      },
+      "differences": [
+        "La presse centriste met l'accent sur la nécessité stratégique de bâtir une offre politique alternative face au blocage d'un second tour polarisé entre les extrêmes.",
+        "La presse de droite privilégie le récit factuel de l'initiative parlementaire en insistant sur son déclenchement consécutif à l'échec du dîner sénatorial de Gérard Larcher."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
+    },
+    {
+      "id": "4213f34ee601",
+      "slug": "la-justice-administrative-rejette-la-requete-du-militant",
+      "title": "Expulsé vers la Suède, le militant Andreas Malm voit sa requête pour revenir en France rejetée par la justice",
+      "createdAt": "2026-12-05T22:01:29.490Z",
+      "storyDay": "2026-12-05",
+      "articles": [
+        {
+          "id": "91e26b771dd7",
+          "outletId": "le-monde",
+          "headline": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+          "publishedAt": "2026-12-05T23:34:36.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/04/637/0/2976/1488/644/322/60/0/34f1aba_ftp-1-lwttu3qc4u18-afp-d9hp4ke.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "society",
+          "everFrontPage": true
+        },
+        {
+          "id": "28df4277d035",
+          "outletId": "le-parisien",
+          "headline": "Expulsé, Andreas Malm voulait revenir en France : la requête du militant propalestinien suédois a été rejetée",
+          "url": "https://www.leparisien.fr/faits-divers/expulse-andreas-malm-voulait-revenir-en-france-la-requete-du-militant-propalestinien-suedois-a-ete-rejetee-05-12-2026-N3GEZETDOVDGPP7HGDACGL7YOU.php",
+          "publishedAt": "2026-12-05T22:01:29.490Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "59af739d189f",
+          "outletId": "le-figaro",
+          "headline": "Le militant suédois Andreas Malm voulait revenir en France, sa demande rejetée",
+          "url": "https://www.lefigaro.fr/actualite-france/le-militant-suedois-andreas-malm-voulait-revenir-en-france-sa-demande-rejetee-20261205",
+          "publishedAt": "2026-12-05T21:53:47.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/05/808a8b18d36dec9cf4f1f6ea9c41a2f09cb59bb5c2b2bd1d25319eb374429617.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "society",
+          "everFrontPage": true
+        },
+        {
+          "id": "1053bcc6e16f",
+          "outletId": "ouest-france",
+          "headline": "Expulsé vers la Suède, le militant et universitaire Andreas Malm voulait revenir en France, la justice administrative rejette sa demande",
+          "url": "https://www.ouest-france.fr/europe/suede/expulse-vers-la-suede-le-militant-et-universitaire-andreas-malm-voulait-revenir-en-france-la-justice-administrative-rejette-sa-demande-8162d866-f0f3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-05T21:48:17.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzU3MzdlZmI5NGRjMWNmMjI5MGZlNzE1MjBiNjhlMmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b6831a575ebb4f51f17d723956299972a6b7f0ae95c474cbe2135cb5cce28a45",
+          "frontPage": true,
+          "kind": "news",
+          "section": "society",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "3a7326135d1e",
+      "titledArticleCount": 4,
+      "section": "society",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796428800000,
+          "end": 1796432400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796432400000,
+          "end": 1796436000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796436000000,
+          "end": 1796439600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796439600000,
+          "end": 1796443200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796443200000,
+          "end": 1796446800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796446800000,
+          "end": 1796450400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796450400000,
+          "end": 1796454000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796454000000,
+          "end": 1796457600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796457600000,
+          "end": 1796461200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796461200000,
+          "end": 1796464800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796464800000,
+          "end": 1796468400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796468400000,
+          "end": 1796472000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796472000000,
+          "end": 1796475600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796475600000,
+          "end": 1796479200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796479200000,
+          "end": 1796482800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796482800000,
+          "end": 1796486400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796486400000,
+          "end": 1796490000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796490000000,
+          "end": 1796493600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796493600000,
+          "end": 1796497200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796497200000,
+          "end": 1796500800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796500800000,
+          "end": 1796504400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796504400000,
+          "end": 1796508000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1796508000000,
+          "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le tribunal administratif de Paris a rejeté la requête du militant Andreas Malm visant à annuler son interdiction de séjour en France.",
+          "L'universitaire suédois avait été expulsé vers son pays natal vendredi à la suite de controverses concernant ses propos sur les attaques du 7-Octobre.",
+          "Cette décision judiciaire empêche le chercheur de participer aux événements prévus avec ses éditeurs et à une rencontre universitaire."
+        ],
+        "centre": [
+          "La justice administrative a débouté le militant suédois Andreas Malm, qui cherchait à contester son expulsion de France.",
+          "Le théoricien écologiste avait été renvoyé vers la Suède avant de pouvoir assister à des rendez-vous éditoriaux et universitaires.",
+          "La mesure d'éloignement prise à l'encontre de l'universitaire propalestinien reste donc pleinement en vigueur."
+        ],
+        "droite": [
+          "Le tribunal a refusé d'autoriser le retour en France d'Andreas Malm après son expulsion vers la Suède.",
+          "Le théoricien du sabotage écologique avait été arrêté et renvoyé dans son pays avant d'intervenir lors d'une invitation à la Sorbonne.",
+          "Le quotidien Le Figaro insiste sur le caractère très controversé du militant, rappelé pour ses positions qualifiées de glorification du Hamas et du 7 Octobre."
+        ]
+      },
+      "differences": [
+        "Le camp gauche insiste sobrement sur les conséquences de la décision judiciaire pour les activités universitaires et éditoriales du militant, sans requalifier ses prises de position.",
+        "Le camp centre adopte une formulation strictement factuelle et neutre, se limitant à relater le rejet de la requête du militant par la justice administrative.",
+        "Le camp droite qualifie explicitement le militant de théoricien du sabotage écologique et souligne son soutien allégué aux actions du Hamas pour caractériser la controverse."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
+    },
+    {
+      "id": "a117dae59fda",
+      "slug": "marine-le-pen-annonce-qu-elle-ne-se-representera-plus-a-l",
+      "title": "Présidentielle 2027 : Marine Le Pen annonce qu'elle ne se représentera plus en cas de défaite",
+      "createdAt": "2026-12-05T22:01:29.490Z",
+      "storyDay": "2026-12-05",
+      "articles": [
+        {
+          "id": "9732f1404037",
+          "outletId": "le-monde",
+          "headline": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html",
+          "publishedAt": "2026-12-05T23:25:01.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/02/232/0/6957/3478/644/322/60/0/c656516_ftp-1-r7in3ezdcyzx-e217e340b5fb49869f373e071478a8a5-0-42e3c89effaf495e8cba96671b88a614.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "politics"
+        },
+        {
+          "id": "81623c37222b",
+          "outletId": "ouest-france",
+          "headline": "Présidentielle 2027 : Marine Le Pen ne se représentera pas en cas de défaite",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-ne-se-representera-pas-en-cas-de-defaite-6cb7e0a2-f0f6-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-05T23:11:04.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTMyNWJkM2E3Yjg5YjlkYWUyMWYxY2M1YjYyMWZkZDQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8f7a47c24eb996909c25d5fb1d25d0b4f46b14c65ea90b6164c2d69c2fcff080",
+          "frontPage": true,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
+        {
+          "id": "c1555e2d7693",
+          "outletId": "le-parisien",
+          "headline": "Marine Le Pen annonce qu’elle ne se représentera plus à l’élection présidentielle en cas de défaite en 2027",
+          "url": "https://www.leparisien.fr/elections/presidentielle/marine-le-pen-annonce-quelle-ne-se-representera-plus-a-lelection-presidentielle-en-cas-de-defaite-en-2027-05-12-2026-7PYCQRUPPVHILMZLZRE7WDXBUY.php",
+          "publishedAt": "2026-12-05T22:01:29.490Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "e523f2c5f58f",
+          "outletId": "tf1-info",
+          "headline": "EN BREF - Présidentielle 2027 : ce qu'il faut retenir de l'interview de Marine Le Pen à LCI",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/en-bref-presidentielle-2027-ce-qu-il-faut-retenir-de-l-interview-de-marine-le-pen-a-lci-2480159.html",
+          "publishedAt": "2026-12-05T21:51:04.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/903/480/marine-le-pen-rochebin-0ea213-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "151ad34da218",
+          "outletId": "tf1-info",
+          "headline": "Présidentielle : \"Si je perds, ce sera ma dernière campagne\" - Marine Le Pen",
+          "url": "https://www.tf1info.fr/politique/videos/video-presidentielle-si-je-perds-ce-sera-ma-derniere-campagne-marine-le-pen-33314-2480158.html",
+          "publishedAt": "2026-12-05T21:40:08.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/576/presidentielle-si-je-perds-ce-sera-ma-derniere-campagne-marine-le-pen-85715f-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        }
+      ],
+      "topicId": "720565f4124d",
+      "titledArticleCount": 5,
+      "section": "politics",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796428800000,
+          "end": 1796432400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796432400000,
+          "end": 1796436000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796436000000,
+          "end": 1796439600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796439600000,
+          "end": 1796443200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796443200000,
+          "end": 1796446800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796446800000,
+          "end": 1796450400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796450400000,
+          "end": 1796454000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796454000000,
+          "end": 1796457600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796457600000,
+          "end": 1796461200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796461200000,
+          "end": 1796464800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796464800000,
+          "end": 1796468400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796468400000,
+          "end": 1796472000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796472000000,
+          "end": 1796475600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796475600000,
+          "end": 1796479200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796479200000,
+          "end": 1796482800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796482800000,
+          "end": 1796486400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796486400000,
+          "end": 1796490000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796490000000,
+          "end": 1796493600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796493600000,
+          "end": 1796497200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796497200000,
+          "end": 1796500800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796500800000,
+          "end": 1796504400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796504400000,
+          "end": 1796508000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 2
+          },
+          "total": 2
+        },
+        {
+          "start": 1796508000000,
+          "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Marine Le Pen a officialisé sur LCI qu'elle jouait sa quatrième et ultime course à l'Élysée en cas d'échec en 2027.",
+          "La candidate du Rassemblement national, favorite dans les enquêtes d'opinion pour le premier tour, s'envole ensuite pour Rome afin de s'entretenir avec Giorgia Meloni."
+        ],
+        "centre": [
+          "Marine Le Pen a confirmé lors d'un entretien télévisé qu'elle ne retenterait pas sa chance pour la présidentielle si les électeurs la désavouaient.",
+          "La figure de proue du Rassemblement national a profité de son passage médiatique pour épingler l'attitude d'Emmanuel Macron.",
+          "La responsable politique a mis le cap sur l'Italie pour renouer le contact avec Giorgia Meloni après une période d'éloignement."
+        ],
+        "droite": [
+          "Marine Le Pen a déclaré qu'elle tournerait la page de la course présidentielle si elle essuyait un échec au scrutin de 2027.",
+          "La candidate du Rassemblement national a profité de son entretien sur LCI pour lancer des piques contre le chef de l'État.",
+          "La responsable politique a pris la direction de Rome pour nouer des contacts et s'afficher avec Giorgia Meloni."
+        ]
+      },
+      "differences": [
+        "Le camp de gauche met en avant la dimension stratégique et les alliances internationales de la candidate du Rassemblement national avec son déplacement à Rome.",
+        "Le camp du centre privilégie une mise en récit politique classique, articulant l'annonce de retrait avec les critiques acerbes portées contre l'exécutif.",
+        "Le camp de droite insiste sur le caractère dramatique et définitif de la déclaration de la candidate concernant son avenir politique."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
+    },
+    {
       "id": "ce72308fe832",
       "slug": "bruno-retailleau-saisit-le-conseil-constitutionnel-pour",
       "title": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates de l'élection présidentielle de 2027",
@@ -16326,586 +17454,6 @@
       "summarizedAt": "2026-12-05T13:01:24.746Z"
     },
     {
-      "id": "97cf571f9af3",
-      "slug": "187-parlementaires-reclament-un-debat-entre-les-candidats-de",
-      "title": "187 parlementaires réclament un débat entre les candidats de droite et du centre pour la présidentielle 2027",
-      "createdAt": "2026-12-05T22:01:29.490Z",
-      "storyDay": "2026-12-05",
-      "articles": [
-        {
-          "id": "41df3bf77c9d",
-          "outletId": "bfmtv",
-          "headline": "Présidentielle: 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_AD-202612050451.html",
-          "publishedAt": "2026-12-05T22:09:18.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/aq6Hx83a7qFyBIdzN7qsoxlhUlg=/0x0:1920x1080/800x0/images/Gabriel-Attal-Edouard-Philippe-David-Lisnard-et-Bruno-Retailleau-2378624.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "ea518e3801d8",
-          "outletId": "ouest-france",
-          "headline": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
-          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-reclament-un-debat-entre-les-candidats-de-droite-et-du-centre-176c2958-f0f3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-05T21:54:20.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODIyZDU4ZGE4MTEwMmE5Nzk1YTExMzdlMjJkODkyMGY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8d51d100001b1c5e6c15da7bb53c1f80a5ca3febc0bdcc5646d5e9c493a06e39",
-          "frontPage": true,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "f4afa37bc122",
-          "outletId": "le-figaro",
-          "headline": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-20261205",
-          "publishedAt": "2026-12-05T21:37:07.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/05/53e7e66b1cb14bea3c8de9ebdf6e260f5735c7a45b22e37033576aacc19e11dc.jpg",
-          "frontPage": true,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "84339d0cec45",
-      "titledArticleCount": 3,
-      "section": "politics",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796428800000,
-          "end": 1796432400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796432400000,
-          "end": 1796436000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796436000000,
-          "end": 1796439600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796439600000,
-          "end": 1796443200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796443200000,
-          "end": 1796446800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796446800000,
-          "end": 1796450400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796450400000,
-          "end": 1796454000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796454000000,
-          "end": 1796457600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796457600000,
-          "end": 1796461200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796461200000,
-          "end": 1796464800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796464800000,
-          "end": 1796468400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796468400000,
-          "end": 1796472000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796472000000,
-          "end": 1796475600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796475600000,
-          "end": 1796479200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796479200000,
-          "end": 1796482800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796482800000,
-          "end": 1796486400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796486400000,
-          "end": 1796490000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796490000000,
-          "end": 1796493600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796493600000,
-          "end": 1796497200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796497200000,
-          "end": 1796500800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796500800000,
-          "end": 1796504400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796504400000,
-          "end": 1796508000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1796508000000,
-          "end": 1796511600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ]
-    },
-    {
-      "id": "4213f34ee601",
-      "slug": "la-justice-administrative-rejette-la-requete-du-militant",
-      "title": "La justice administrative rejette la requête du militant propalestinien suédois Andreas Malm qui voulait revenir en France",
-      "createdAt": "2026-12-05T22:01:29.490Z",
-      "storyDay": "2026-12-05",
-      "articles": [
-        {
-          "id": "28df4277d035",
-          "outletId": "le-parisien",
-          "headline": "Expulsé, Andreas Malm voulait revenir en France : la requête du militant propalestinien suédois a été rejetée",
-          "url": "https://www.leparisien.fr/faits-divers/expulse-andreas-malm-voulait-revenir-en-france-la-requete-du-militant-propalestinien-suedois-a-ete-rejetee-05-12-2026-N3GEZETDOVDGPP7HGDACGL7YOU.php",
-          "publishedAt": "2026-12-05T22:01:29.490Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "59af739d189f",
-          "outletId": "le-figaro",
-          "headline": "Le militant suédois Andreas Malm voulait revenir en France, sa demande rejetée",
-          "url": "https://www.lefigaro.fr/actualite-france/le-militant-suedois-andreas-malm-voulait-revenir-en-france-sa-demande-rejetee-20261205",
-          "publishedAt": "2026-12-05T21:53:47.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/05/808a8b18d36dec9cf4f1f6ea9c41a2f09cb59bb5c2b2bd1d25319eb374429617.jpg",
-          "frontPage": true,
-          "kind": "news",
-          "section": "society",
-          "everFrontPage": true
-        },
-        {
-          "id": "1053bcc6e16f",
-          "outletId": "ouest-france",
-          "headline": "Expulsé vers la Suède, le militant et universitaire Andreas Malm voulait revenir en France, la justice administrative rejette sa demande",
-          "url": "https://www.ouest-france.fr/europe/suede/expulse-vers-la-suede-le-militant-et-universitaire-andreas-malm-voulait-revenir-en-france-la-justice-administrative-rejette-sa-demande-8162d866-f0f3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-05T21:48:17.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzU3MzdlZmI5NGRjMWNmMjI5MGZlNzE1MjBiNjhlMmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b6831a575ebb4f51f17d723956299972a6b7f0ae95c474cbe2135cb5cce28a45",
-          "frontPage": true,
-          "kind": "news",
-          "section": "society",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "3a7326135d1e",
-      "titledArticleCount": 3,
-      "section": "society",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796428800000,
-          "end": 1796432400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796432400000,
-          "end": 1796436000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796436000000,
-          "end": 1796439600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796439600000,
-          "end": 1796443200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796443200000,
-          "end": 1796446800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796446800000,
-          "end": 1796450400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796450400000,
-          "end": 1796454000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796454000000,
-          "end": 1796457600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796457600000,
-          "end": 1796461200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796461200000,
-          "end": 1796464800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796464800000,
-          "end": 1796468400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796468400000,
-          "end": 1796472000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796472000000,
-          "end": 1796475600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796475600000,
-          "end": 1796479200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796479200000,
-          "end": 1796482800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796482800000,
-          "end": 1796486400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796486400000,
-          "end": 1796490000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796490000000,
-          "end": 1796493600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796493600000,
-          "end": 1796497200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796497200000,
-          "end": 1796500800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796500800000,
-          "end": 1796504400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796504400000,
-          "end": 1796508000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1796508000000,
-          "end": 1796511600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ]
-    },
-    {
       "id": "f8507f9427c8",
       "slug": "donald-trump-nomme-mike-waltz-porte-parole-de-la-maison-blanche",
       "title": "Donald Trump nomme Mike Waltz porte-parole de la Maison-Blanche",
@@ -18031,6 +18579,555 @@
       ]
     },
     {
+      "id": "7b09ba8bc0cc",
+      "slug": "bruno-retailleau-reclame-la-demission-du-depute-raphael-arnault",
+      "title": "Mort de Quentin Deranque : le rapport d'autopsie dévoilé et la démission du député Raphaël Arnault réclamée",
+      "createdAt": "2026-12-05T13:01:24.746Z",
+      "storyDay": "2026-12-04",
+      "articles": [
+        {
+          "id": "3dc02c65a9b3",
+          "outletId": "bfmtv",
+          "headline": "Quentin Deranque : les messages troublants d'un député LFI - 05/12",
+          "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-quentin-deranque-les-messages-troublants-d-un-depute-lfi-05-12_VN-202612050474.html",
+          "publishedAt": "2026-12-05T22:57:51.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hLPttDozhPyS9bKBGwF933GeOXQ=/0x0:1280x720/800x0/images/Quentin-Deranque-les-messages-troublants-d-un-depute-LFI-05-12-2396476.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "e352f8585e0a",
+          "outletId": "bfmtv",
+          "headline": "Révélations dans l'affaire Quentin Deranque: Raphaël Arnault \"n’a pas été entendu pour des faits relatifs à des violences mortelles\", rappelle son avocate, Chirinne Ardakani",
+          "url": "https://www.bfmtv.com/police-justice/video-revelations-dans-l-affaire-quentin-deranque-raphael-arnault-n-a-pas-ete-entendu-pour-des-faits-relatifs-a-des-violences-mortelles-rappelle-son-avocate-chirinne-ardakani_VN-202612050466.html",
+          "publishedAt": "2026-12-05T22:43:32.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/il09dMLepr3BC8tU0C5LqgSH_oQ=/0x0:1280x720/800x0/images/Revelations-dans-l-affaire-Quentin-Deranque-Raphael-Arnault-n-a-pas-ete-entendu-pour-des-faits-relatifs-a-des-violences-mortelles-rappelle-son-avocate-Chirinne-Ardakani-2396471.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "e2cf565794e7",
+          "outletId": "bfmtv",
+          "headline": "Affaire Quentin Deranque: Martin Mechin, avocat de l'un des jeunes mis en examen, a pris la parole",
+          "url": "https://www.bfmtv.com/police-justice/video-affaire-quentin-deranque-martin-mechin-avocat-de-l-un-des-jeunes-mis-en-examen-a-pris-la-parole_VN-202612050432.html",
+          "publishedAt": "2026-12-05T21:02:11.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8lQmGGSrIegpvorltSsP3LTXxy4=/0x0:1280x720/800x0/images/Affaire-Quentin-Deranque-Martin-Mechin-avocat-de-l-un-des-jeunes-mis-en-examen-a-pris-la-parole-2396450.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "21e439394d91",
+          "outletId": "bfmtv",
+          "headline": "Nouvelles révélations dans l'affaire Quentin Deranque: les messages \"ne changent rien\", explique Martin Mechin, avocat de l'un des jeunes mis en examen",
+          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-dans-l-affaire-quentin-deranque-les-messages-ne-changent-rien-explique-martin-mechin-avocat-de-l-un-des-jeunes-mis-en-examen_VN-202612050427.html",
+          "publishedAt": "2026-12-05T20:46:16.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/S1Km75KPhFcEbdLeQ7x9iI-y8OM=/0x0:1280x720/800x0/images/Nouvelles-revelations-dans-l-affaire-Quentin-Deranque-les-messages-ne-changent-rien-explique-Martin-Mechin-avocat-de-l-un-des-jeunes-mis-en-examen-2396446.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "5f223305e03a",
+          "outletId": "bfmtv",
+          "headline": "Nouvelles révélations dans l'affaire Quentin Deranque: \"Ce sont des choses qui sont dans le dossier d'instruction\", rappelle Martin Mechin, avocat de l'un des jeunes mis en examen",
+          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-dans-l-affaire-quentin-deranque-ce-sont-des-choses-qui-sont-dans-le-dossier-d-instruction-rappelle-martin-mechin-avocat-de-l-un-des-jeunes-mis-en-examen_VN-202612050425.html",
+          "publishedAt": "2026-12-05T20:40:29.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/jGQ7PIkZkrpK4dbwk3UFx1pPcNU=/0x0:1280x720/800x0/images/Nouvelles-revelations-dans-l-affaire-Quentin-Deranque-Ce-sont-des-choses-qui-sont-dans-le-dossier-d-instruction-rappelle-Martin-Mechin-avocat-de-l-un-des-jeunes-mis-en-examen-2396444.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "12051a40ed77",
+          "outletId": "bfmtv",
+          "headline": "Nouvelles révélations dans l'affaire Quentin Deranque: voici ce que l'on sait",
+          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-dans-l-affaire-quentin-deranque-voici-ce-que-l-on-sait_VN-202612050423.html",
+          "publishedAt": "2026-12-05T20:33:14.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/d32EbVCytdTIhc4qMvPQJfDbQ00=/0x0:1280x720/800x0/images/Nouvelles-revelations-dans-l-affaire-Quentin-Deranque-voici-ce-que-l-on-sait-2396443.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "cdd080dc4e7b",
+          "outletId": "bfmtv",
+          "headline": "Mort de Quentin Deranque: son avocat s'exprime sur les nouvelles révélations",
+          "url": "https://www.bfmtv.com/police-justice/video-mort-de-quentin-deranque-son-avocat-s-exprime-sur-les-nouvelles-revelations_VN-202612050403.html",
+          "publishedAt": "2026-12-05T19:17:11.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bQBMWFRBBnOyahoaBHhmG3KR9Hw=/0x0:1280x720/800x0/images/Mort-de-Quentin-Deranque-son-avocat-s-exprime-sur-les-nouvelles-revelations-2396426.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "8f910d26865b",
+          "outletId": "bfmtv",
+          "headline": "Nouvelles révélations après la mort de Quentin Deranque: \"La famille est extrêmement déterminée\", déclare l'avocat Fabien Rajon",
+          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-apres-la-mort-de-quentin-deranque-la-famille-est-extremement-determinee-declare-l-avocat-fabien-rajon_VN-202612050380.html",
+          "publishedAt": "2026-12-05T18:33:12.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vszHeGW9clvJ0lL9vRVBNtz3k4g=/0x0:1280x720/800x0/images/Nouvelles-revelations-apres-la-mort-de-Quentin-Deranque-La-famille-est-extremement-determinee-declare-l-avocat-Fabien-Rajon-2396412.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "0b030ad6e09a",
+          "outletId": "bfmtv",
+          "headline": "Nouvelles révélations après la mort de Quentin Deranque: \"La vérité finira par triompher\", déclare Fabien Rajon, avocat de la famille",
+          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-apres-la-mort-de-quentin-deranque-la-verite-finira-par-triompher-declare-fabien-rajon-avocat-de-la-famille_VN-202612050378.html",
+          "publishedAt": "2026-12-05T18:27:38.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/g8YATE68Jiu4Yop7ACOysVAnpu0=/0x0:1280x720/800x0/images/Nouvelles-revelations-apres-la-mort-de-Quentin-Deranque-La-verite-finira-par-triompher-declare-Fabien-Rajon-avocat-de-la-famille-2396409.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "a05e5c429f70",
+          "outletId": "liberation",
+          "headline": "Mort de Quentin Deranque : Lisnard et Retailleau réclament la démission du député LFI Raphaël Arnault",
+          "url": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/",
+          "publishedAt": "2026-12-05T17:00:37.000Z",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "ed647029e24b",
+          "outletId": "bfmtv",
+          "headline": "Mort de Quentin Deranque: les échanges entre Raphaël Arnault et les mis en cause juste après la rixe",
+          "url": "https://www.bfmtv.com/police-justice/video-mort-de-quentin-deranque-les-echanges-entre-raphael-arnault-et-les-mis-en-cause-juste-apres-la-rixe_VN-202612050346.html",
+          "publishedAt": "2026-12-05T16:55:59.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yXwcdnAY5CypMTriILcwBiCH8CA=/0x0:1280x720/800x0/images/Mort-de-Quentin-Deranque-les-echanges-entre-Raphael-Arnault-et-les-mis-en-cause-juste-apres-la-rixe-2396385.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "1b9726498639",
+          "outletId": "franceinfo",
+          "headline": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-05T13:48:53.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/m6hiI7_A9yWCuTBoe9CFWny-e9M/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/05/6b1406d5dc68b650959113.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "0951f7062836",
+          "outletId": "le-parisien",
+          "headline": "Mort de Quentin Deranque à Lyon : Raphaël Arnault « était informé », il est « impossible qu’on laisse siéger », dit Bruno Retailleau",
+          "url": "https://www.leparisien.fr/faits-divers/mort-de-quentin-deranque-a-lyon-raphael-arnault-etait-informe-il-est-impossible-quon-laisse-sieger-dit-bruno-retailleau-05-12-2026-UJAQ5MGFOVG4XCEB6BQLDHHXRE.php",
+          "publishedAt": "2026-12-05T13:01:24.746Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "e2469a4abd3f",
+          "outletId": "ouest-france",
+          "headline": "Mort de Quentin Deranque : « Impossible qu’on laisse siéger » le député Insoumis Raphaël Arnault, estime Bruno Retailleau",
+          "url": "https://www.ouest-france.fr/politique/la-france-insoumise/mort-de-quentin-deranque-impossible-quon-laisse-sieger-le-depute-insoumis-raphael-arnault-estime-bruno-retailleau-6e6f13d0-f0a5-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-05T12:42:10.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjA4OWY0NmEyNzMzY2I1YzY3ZjJhZjFhZTAwNTdhOWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=def9aca582e89a79c61b55fbb8c519d0d491b93dcddeb22a7280eed0eef8b68c",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
+        {
+          "id": "c5c54278e5d6",
+          "outletId": "bfmtv",
+          "headline": "Mort de Quentin Deranque: Bruno Retailleau juge \"impossible qu'on laisse siéger\" Raphaël Arnault et réclame sa démission",
+          "url": "https://www.bfmtv.com/politique/les-republicains/mort-de-quentin-deranque-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-raphael-arnault-et-reclame-sa-demission_AD-202612050264.html",
+          "publishedAt": "2026-12-05T12:19:23.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yJOQXy4ygqvyI1Owm2sztbe4OsA=/0x40:768x472/800x0/images/Bruno-Retailleau-candidat-du-parti-de-droite-Les-Republicains-LR-a-l-election-presidentielle-de-2027-arrive-devant-l-hotel-Matignon-a-Paris-le-22-octobre-2026-2377536.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "6473dd39d61e",
+          "outletId": "europe-1",
+          "headline": "Mort de Quentin Deranque : « Il est impossible qu'on laisse siéger » Raphaël Arnault, dit Retailleau",
+          "url": "https://www.europe1.fr/politique/mort-de-quentin-deranque-il-est-impossible-quon-laisse-sieger-raphael-arnault-dit-retailleau-1251773?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-05T12:15:16.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Bruno%20Retailleau/cr_tetiana_dzhafarova_afp_6a1530612935e.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "64dafd16ba79",
+          "outletId": "europe-1",
+          "headline": "Mort de Quentin Deranque : Raphaël Arnault sous pression après la divulgation de ses échanges avec des militants de la Jeune Garde",
+          "url": "https://www.europe1.fr/politique/mort-de-quentin-deranque-raphael-arnault-sous-pression-apres-la-divulgation-de-ses-echanges-avec-des-militants-de-la-jeune-garde-1251377?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-05T05:24:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/04/19/afp_20261104_hl_stenani_3373166_v1_highres_francepoliticsgovernmentparliament_1_6b1301038ac1f.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "af1f98f8362a",
+          "outletId": "le-jdd",
+          "headline": "Mort de Quentin Deranque : crâne fracassé, lésions irréversibles… ce que révèle le rapport d’autopsie",
+          "url": "https://www.lejdd.fr/politique/mort-de-quentin-deranque-crane-fracasse-lesions-irreversibles-ce-que-revele-le-rapport-dautopsie-190452",
+          "publishedAt": "2026-12-04T16:13:52.000Z",
+          "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/04/17/abaca_988933_006.jpg?VersionId=jd7YAJai7VrLv1TfA0n_W.0gaTffmGRS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        }
+      ],
+      "topicId": "e7e52f33191f",
+      "titledArticleCount": 18,
+      "section": "misc",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796400000000,
+          "end": 1796403600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1796403600000,
+          "end": 1796407200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796407200000,
+          "end": 1796410800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796410800000,
+          "end": 1796414400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796414400000,
+          "end": 1796418000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796418000000,
+          "end": 1796421600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796421600000,
+          "end": 1796425200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796425200000,
+          "end": 1796428800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796428800000,
+          "end": 1796432400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796432400000,
+          "end": 1796436000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796436000000,
+          "end": 1796439600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796439600000,
+          "end": 1796443200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796443200000,
+          "end": 1796446800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796446800000,
+          "end": 1796450400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1796450400000,
+          "end": 1796454000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796454000000,
+          "end": 1796457600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796457600000,
+          "end": 1796461200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796461200000,
+          "end": 1796464800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796464800000,
+          "end": 1796468400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796468400000,
+          "end": 1796472000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796472000000,
+          "end": 1796475600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 1
+          },
+          "total": 3
+        },
+        {
+          "start": 1796475600000,
+          "end": 1796479200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1796479200000,
+          "end": 1796482800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796482800000,
+          "end": 1796486400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796486400000,
+          "end": 1796490000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796490000000,
+          "end": 1796493600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796493600000,
+          "end": 1796497200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1796497200000,
+          "end": 1796500800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796500800000,
+          "end": 1796504400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 3,
+            "droite": 0
+          },
+          "total": 3
+        },
+        {
+          "start": 1796504400000,
+          "end": 1796508000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796508000000,
+          "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 0
+          },
+          "total": 2
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le quotidien Libération rapporte que Bruno Retailleau et David Lisnard exigent la démission du député LFI Raphaël Arnault.",
+          "La demande fait suite aux révélations du Figaro concernant des messages échangés entre le député et des militants antifascistes."
+        ],
+        "centre": [
+          "BFMTV, Le Parisien et Ouest-France rapportent que le président des Républicains Bruno Retailleau juge impossible de laisser siéger le député Raphaël Arnault.",
+          "Des messages SMS révélés par Le Figaro montrent que le parlementaire LFI échangeait avec des mis en cause trois heures après la rixe mortelle de Quentin Deranque.",
+          "L'avocat de la famille de la victime, Fabien Rajon, affirme que ses clients sont extrêmement déterminés après ces révélations.",
+          "L'avocate de Raphaël Arnault rappelle toutefois que son client n'a pas été entendu pour des faits de violences mortelles."
+        ],
+        "droite": [
+          "Europe 1 et Le JDD soulignent la pression croissante qui pèse sur Raphaël Arnault après la divulgation de ses messages avec des militants de la Jeune Garde.",
+          "Plusieurs personnalités politiques, dont David Lisnard, Sarah Knafo et Marion Maréchal, réclament son départ de l'Assemblée nationale.",
+          "Bruno Retailleau demande à la présidente de l'Assemblée nationale de convoquer un bureau pour trancher sur son maintien.",
+          "Le JDD publie les détails glaçants du rapport d'autopsie faisant état d'un crâne fracassé et de lésions irréversibles."
+        ]
+      },
+      "differences": [
+        "La gauche relaie de manière factuelle la réclamation de démission formulée par des personnalités politiques de droite à l'encontre de Raphaël Arnault.",
+        "Le centre détaille l'enquête journalistique du Figaro, les messages textuels échangés après l'agression et les réactions des conseils juridiques des deux parties.",
+        "La droite accentue la charge politique contre Raphaël Arnault en reprenant les appels à son départ de l'Assemblée nationale et en publiant le contenu du rapport d'autopsie."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 18,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
+    },
+    {
       "id": "1991004351fc",
       "slug": "yael-braun-pivet-presente-un-projet-de-reforme-institutionnelle",
       "title": "Yaël Braun-Pivet présente un projet de réforme institutionnelle incluant la suppression du 49.3",
@@ -18660,294 +19757,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 6,
       "summarizedAt": "2026-12-05T20:01:27.509Z"
-    },
-    {
-      "id": "a117dae59fda",
-      "slug": "marine-le-pen-annonce-qu-elle-ne-se-representera-plus-a-l",
-      "title": "Marine Le Pen annonce qu'elle ne se représentera plus à l'élection présidentielle en cas de défaite en 2027",
-      "createdAt": "2026-12-05T22:01:29.490Z",
-      "storyDay": "2026-12-05",
-      "articles": [
-        {
-          "id": "c1555e2d7693",
-          "outletId": "le-parisien",
-          "headline": "Marine Le Pen annonce qu’elle ne se représentera plus à l’élection présidentielle en cas de défaite en 2027",
-          "url": "https://www.leparisien.fr/elections/presidentielle/marine-le-pen-annonce-quelle-ne-se-representera-plus-a-lelection-presidentielle-en-cas-de-defaite-en-2027-05-12-2026-7PYCQRUPPVHILMZLZRE7WDXBUY.php",
-          "publishedAt": "2026-12-05T22:01:29.490Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "e523f2c5f58f",
-          "outletId": "tf1-info",
-          "headline": "EN BREF - Présidentielle 2027 : ce qu'il faut retenir de l'interview de Marine Le Pen à LCI",
-          "url": "https://www.tf1info.fr/politique/elections/presidentielle/en-bref-presidentielle-2027-ce-qu-il-faut-retenir-de-l-interview-de-marine-le-pen-a-lci-2480159.html",
-          "publishedAt": "2026-12-05T21:51:04.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/903/480/marine-le-pen-rochebin-0ea213-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "151ad34da218",
-          "outletId": "tf1-info",
-          "headline": "Présidentielle : \"Si je perds, ce sera ma dernière campagne\" - Marine Le Pen",
-          "url": "https://www.tf1info.fr/politique/videos/video-presidentielle-si-je-perds-ce-sera-ma-derniere-campagne-marine-le-pen-33314-2480158.html",
-          "publishedAt": "2026-12-05T21:40:08.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/576/presidentielle-si-je-perds-ce-sera-ma-derniere-campagne-marine-le-pen-85715f-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        }
-      ],
-      "topicId": "720565f4124d",
-      "titledArticleCount": 3,
-      "section": "politics",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796428800000,
-          "end": 1796432400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796432400000,
-          "end": 1796436000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796436000000,
-          "end": 1796439600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796439600000,
-          "end": 1796443200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796443200000,
-          "end": 1796446800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796446800000,
-          "end": 1796450400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796450400000,
-          "end": 1796454000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796454000000,
-          "end": 1796457600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796457600000,
-          "end": 1796461200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796461200000,
-          "end": 1796464800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796464800000,
-          "end": 1796468400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796468400000,
-          "end": 1796472000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796472000000,
-          "end": 1796475600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796475600000,
-          "end": 1796479200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796479200000,
-          "end": 1796482800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796482800000,
-          "end": 1796486400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796486400000,
-          "end": 1796490000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796490000000,
-          "end": 1796493600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796493600000,
-          "end": 1796497200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796497200000,
-          "end": 1796500800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796500800000,
-          "end": 1796504400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796504400000,
-          "end": 1796508000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 2
-          },
-          "total": 2
-        },
-        {
-          "start": 1796508000000,
-          "end": 1796511600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ]
     },
     {
       "id": "97aeddf5d112",
@@ -19924,7 +20733,7 @@
           "url": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
           "publishedAt": "2026-12-05T13:00:07.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/05/600/0/3445/1722/644/322/60/0/586fd8f_ftp-1-8nhalpsyp72e-2026-12-05t110407z-634651974-rc2m1pa81uf9-rtrmadp-3-pakistan-security-mine.JPG",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -20288,224 +21097,50 @@
       "summarizedAt": "2026-12-05T16:01:29.895Z"
     },
     {
-      "id": "7b09ba8bc0cc",
-      "slug": "bruno-retailleau-reclame-la-demission-du-depute-raphael-arnault",
-      "title": "Mort de Quentin Deranque : de nouvelles révélations sur les messages et le rapport d'autopsie",
-      "createdAt": "2026-12-05T13:01:24.746Z",
-      "storyDay": "2026-12-04",
+      "id": "4ac21cd1f890",
+      "slug": "les-marins-remorqueurs-reconduisent-leur-greve-dans-les-ports",
+      "title": "Les marins remorqueurs reconduisent leur grève dans les principaux ports français",
+      "createdAt": "2026-12-05T23:01:26.859Z",
+      "storyDay": "2026-12-05",
       "articles": [
         {
-          "id": "e2cf565794e7",
-          "outletId": "bfmtv",
-          "headline": "Affaire Quentin Deranque: Martin Mechin, avocat de l'un des jeunes mis en examen, a pris la parole",
-          "url": "https://www.bfmtv.com/police-justice/video-affaire-quentin-deranque-martin-mechin-avocat-de-l-un-des-jeunes-mis-en-examen-a-pris-la-parole_VN-202612050432.html",
-          "publishedAt": "2026-12-05T21:02:11.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8lQmGGSrIegpvorltSsP3LTXxy4=/0x0:1280x720/800x0/images/Affaire-Quentin-Deranque-Martin-Mechin-avocat-de-l-un-des-jeunes-mis-en-examen-a-pris-la-parole-2396450.jpg",
+          "id": "44b342773422",
+          "outletId": "europe-1",
+          "headline": "Grève des remorqueurs reconduite dans les ports français, des navires commerciaux toujours bloqués",
+          "url": "https://www.europe1.fr/societe/greve-des-remorqueurs-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques-1251854?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-05T18:21:35.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/05/18/afp_20261127_d8rm269_v2_highres_franceeconomytransport_1_6b14505ec7b5d.jpg",
           "frontPage": false,
           "kind": "news",
-          "section": "misc"
+          "section": "economy"
         },
         {
-          "id": "21e439394d91",
-          "outletId": "bfmtv",
-          "headline": "Nouvelles révélations dans l'affaire Quentin Deranque: les messages \"ne changent rien\", explique Martin Mechin, avocat de l'un des jeunes mis en examen",
-          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-dans-l-affaire-quentin-deranque-les-messages-ne-changent-rien-explique-martin-mechin-avocat-de-l-un-des-jeunes-mis-en-examen_VN-202612050427.html",
-          "publishedAt": "2026-12-05T20:46:16.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/S1Km75KPhFcEbdLeQ7x9iI-y8OM=/0x0:1280x720/800x0/images/Nouvelles-revelations-dans-l-affaire-Quentin-Deranque-les-messages-ne-changent-rien-explique-Martin-Mechin-avocat-de-l-un-des-jeunes-mis-en-examen-2396446.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "5f223305e03a",
-          "outletId": "bfmtv",
-          "headline": "Nouvelles révélations dans l'affaire Quentin Deranque: \"Ce sont des choses qui sont dans le dossier d'instruction\", rappelle Martin Mechin, avocat de l'un des jeunes mis en examen",
-          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-dans-l-affaire-quentin-deranque-ce-sont-des-choses-qui-sont-dans-le-dossier-d-instruction-rappelle-martin-mechin-avocat-de-l-un-des-jeunes-mis-en-examen_VN-202612050425.html",
-          "publishedAt": "2026-12-05T20:40:29.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/jGQ7PIkZkrpK4dbwk3UFx1pPcNU=/0x0:1280x720/800x0/images/Nouvelles-revelations-dans-l-affaire-Quentin-Deranque-Ce-sont-des-choses-qui-sont-dans-le-dossier-d-instruction-rappelle-Martin-Mechin-avocat-de-l-un-des-jeunes-mis-en-examen-2396444.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "12051a40ed77",
-          "outletId": "bfmtv",
-          "headline": "Nouvelles révélations dans l'affaire Quentin Deranque: voici ce que l'on sait",
-          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-dans-l-affaire-quentin-deranque-voici-ce-que-l-on-sait_VN-202612050423.html",
-          "publishedAt": "2026-12-05T20:33:14.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/d32EbVCytdTIhc4qMvPQJfDbQ00=/0x0:1280x720/800x0/images/Nouvelles-revelations-dans-l-affaire-Quentin-Deranque-voici-ce-que-l-on-sait-2396443.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "cdd080dc4e7b",
-          "outletId": "bfmtv",
-          "headline": "Mort de Quentin Deranque: son avocat s'exprime sur les nouvelles révélations",
-          "url": "https://www.bfmtv.com/police-justice/video-mort-de-quentin-deranque-son-avocat-s-exprime-sur-les-nouvelles-revelations_VN-202612050403.html",
-          "publishedAt": "2026-12-05T19:17:11.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bQBMWFRBBnOyahoaBHhmG3KR9Hw=/0x0:1280x720/800x0/images/Mort-de-Quentin-Deranque-son-avocat-s-exprime-sur-les-nouvelles-revelations-2396426.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "8f910d26865b",
-          "outletId": "bfmtv",
-          "headline": "Nouvelles révélations après la mort de Quentin Deranque: \"La famille est extrêmement déterminée\", déclare l'avocat Fabien Rajon",
-          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-apres-la-mort-de-quentin-deranque-la-famille-est-extremement-determinee-declare-l-avocat-fabien-rajon_VN-202612050380.html",
-          "publishedAt": "2026-12-05T18:33:12.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vszHeGW9clvJ0lL9vRVBNtz3k4g=/0x0:1280x720/800x0/images/Nouvelles-revelations-apres-la-mort-de-Quentin-Deranque-La-famille-est-extremement-determinee-declare-l-avocat-Fabien-Rajon-2396412.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "0b030ad6e09a",
-          "outletId": "bfmtv",
-          "headline": "Nouvelles révélations après la mort de Quentin Deranque: \"La vérité finira par triompher\", déclare Fabien Rajon, avocat de la famille",
-          "url": "https://www.bfmtv.com/police-justice/video-nouvelles-revelations-apres-la-mort-de-quentin-deranque-la-verite-finira-par-triompher-declare-fabien-rajon-avocat-de-la-famille_VN-202612050378.html",
-          "publishedAt": "2026-12-05T18:27:38.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/g8YATE68Jiu4Yop7ACOysVAnpu0=/0x0:1280x720/800x0/images/Nouvelles-revelations-apres-la-mort-de-Quentin-Deranque-La-verite-finira-par-triompher-declare-Fabien-Rajon-avocat-de-la-famille-2396409.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "a05e5c429f70",
-          "outletId": "liberation",
-          "headline": "Mort de Quentin Deranque : Lisnard et Retailleau réclament la démission du député LFI Raphaël Arnault",
-          "url": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/",
-          "publishedAt": "2026-12-05T17:00:37.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "ed647029e24b",
-          "outletId": "bfmtv",
-          "headline": "Mort de Quentin Deranque: les échanges entre Raphaël Arnault et les mis en cause juste après la rixe",
-          "url": "https://www.bfmtv.com/police-justice/video-mort-de-quentin-deranque-les-echanges-entre-raphael-arnault-et-les-mis-en-cause-juste-apres-la-rixe_VN-202612050346.html",
-          "publishedAt": "2026-12-05T16:55:59.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yXwcdnAY5CypMTriILcwBiCH8CA=/0x0:1280x720/800x0/images/Mort-de-Quentin-Deranque-les-echanges-entre-Raphael-Arnault-et-les-mis-en-cause-juste-apres-la-rixe-2396385.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "1b9726498639",
+          "id": "a364d94a9667",
           "outletId": "franceinfo",
-          "headline": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
-          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-05T13:48:53.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/m6hiI7_A9yWCuTBoe9CFWny-e9M/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/05/6b1406d5dc68b650959113.jpg",
+          "headline": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
+          "url": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-05T17:57:44.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/_MQ1sbSPUi6G-bZ0PXDxYnN56oQ/0x147:5780x3398/432x243/filters:format(jpg)/2026/12/05/6b144f2196122937879867.jpg",
           "frontPage": false,
           "kind": "news",
-          "section": "politics"
+          "section": "economy"
         },
         {
-          "id": "0951f7062836",
-          "outletId": "le-parisien",
-          "headline": "Mort de Quentin Deranque à Lyon : Raphaël Arnault « était informé », il est « impossible qu’on laisse siéger », dit Bruno Retailleau",
-          "url": "https://www.leparisien.fr/faits-divers/mort-de-quentin-deranque-a-lyon-raphael-arnault-etait-informe-il-est-impossible-quon-laisse-sieger-dit-bruno-retailleau-05-12-2026-UJAQ5MGFOVG4XCEB6BQLDHHXRE.php",
-          "publishedAt": "2026-12-05T13:01:24.746Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "e2469a4abd3f",
-          "outletId": "ouest-france",
-          "headline": "Mort de Quentin Deranque : « Impossible qu’on laisse siéger » le député Insoumis Raphaël Arnault, estime Bruno Retailleau",
-          "url": "https://www.ouest-france.fr/politique/la-france-insoumise/mort-de-quentin-deranque-impossible-quon-laisse-sieger-le-depute-insoumis-raphael-arnault-estime-bruno-retailleau-6e6f13d0-f0a5-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-05T12:42:10.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjA4OWY0NmEyNzMzY2I1YzY3ZjJhZjFhZTAwNTdhOWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=def9aca582e89a79c61b55fbb8c519d0d491b93dcddeb22a7280eed0eef8b68c",
+          "id": "aa9fbd599a6d",
+          "outletId": "le-monde",
+          "headline": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+          "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
+          "publishedAt": "2026-12-05T17:10:42.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/10/30/559/0/5780/2890/644/322/60/0/b9b9f78_ftp-1-3vigg8sxa9sp-afp-d4wa29f.jpg",
           "frontPage": false,
           "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "c5c54278e5d6",
-          "outletId": "bfmtv",
-          "headline": "Mort de Quentin Deranque: Bruno Retailleau juge \"impossible qu'on laisse siéger\" Raphaël Arnault et réclame sa démission",
-          "url": "https://www.bfmtv.com/politique/les-republicains/mort-de-quentin-deranque-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-raphael-arnault-et-reclame-sa-demission_AD-202612050264.html",
-          "publishedAt": "2026-12-05T12:19:23.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yJOQXy4ygqvyI1Owm2sztbe4OsA=/0x40:768x472/800x0/images/Bruno-Retailleau-candidat-du-parti-de-droite-Les-Republicains-LR-a-l-election-presidentielle-de-2027-arrive-devant-l-hotel-Matignon-a-Paris-le-22-octobre-2026-2377536.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "6473dd39d61e",
-          "outletId": "europe-1",
-          "headline": "Mort de Quentin Deranque : « Il est impossible qu'on laisse siéger » Raphaël Arnault, dit Retailleau",
-          "url": "https://www.europe1.fr/politique/mort-de-quentin-deranque-il-est-impossible-quon-laisse-sieger-raphael-arnault-dit-retailleau-1251773?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-05T12:15:16.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Bruno%20Retailleau/cr_tetiana_dzhafarova_afp_6a1530612935e.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "64dafd16ba79",
-          "outletId": "europe-1",
-          "headline": "Mort de Quentin Deranque : Raphaël Arnault sous pression après la divulgation de ses échanges avec des militants de la Jeune Garde",
-          "url": "https://www.europe1.fr/politique/mort-de-quentin-deranque-raphael-arnault-sous-pression-apres-la-divulgation-de-ses-echanges-avec-des-militants-de-la-jeune-garde-1251377?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-05T05:24:00.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/04/19/afp_20261104_hl_stenani_3373166_v1_highres_francepoliticsgovernmentparliament_1_6b1301038ac1f.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "af1f98f8362a",
-          "outletId": "le-jdd",
-          "headline": "Mort de Quentin Deranque : crâne fracassé, lésions irréversibles… ce que révèle le rapport d’autopsie",
-          "url": "https://www.lejdd.fr/politique/mort-de-quentin-deranque-crane-fracasse-lesions-irreversibles-ce-que-revele-le-rapport-dautopsie-190452",
-          "publishedAt": "2026-12-04T16:13:52.000Z",
-          "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/04/17/abaca_988933_006.jpg?VersionId=jd7YAJai7VrLv1TfA0n_W.0gaTffmGRS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
+          "section": "economy"
         }
       ],
-      "topicId": "e7e52f33191f",
-      "titledArticleCount": 14,
-      "section": "misc",
-      "everInEdition": true,
+      "topicId": "4ac21cd1f890",
+      "titledArticleCount": 3,
+      "section": "economy",
       "activity": [
-        {
-          "start": 1796400000000,
-          "end": 1796403600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1796403600000,
-          "end": 1796407200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796407200000,
-          "end": 1796410800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1796410800000,
           "end": 1796414400000,
@@ -20612,9 +21247,9 @@
           "counts": {
             "gauche": 0,
             "centre": 0,
-            "droite": 1
+            "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1796450400000,
@@ -20681,20 +21316,20 @@
           "end": 1796475600000,
           "counts": {
             "gauche": 0,
-            "centre": 2,
-            "droite": 1
+            "centre": 0,
+            "droite": 0
           },
-          "total": 3
+          "total": 0
         },
         {
           "start": 1796475600000,
           "end": 1796479200000,
           "counts": {
-            "gauche": 1,
-            "centre": 1,
+            "gauche": 0,
+            "centre": 0,
             "droite": 0
           },
-          "total": 2
+          "total": 0
         },
         {
           "start": 1796479200000,
@@ -20721,86 +21356,33 @@
           "end": 1796490000000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
+            "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1796490000000,
           "end": 1796493600000,
           "counts": {
-            "gauche": 1,
+            "gauche": 2,
             "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 2
         },
         {
           "start": 1796493600000,
           "end": 1796497200000,
           "counts": {
             "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1796497200000,
-          "end": 1796500800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796500800000,
-          "end": 1796504400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 3,
-            "droite": 0
-          },
-          "total": 3
-        },
-        {
-          "start": 1796504400000,
-          "end": 1796508000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
+            "centre": 0,
+            "droite": 1
           },
           "total": 1
         }
       ],
-      "summaries": {
-        "gauche": [
-          "Le quotidien Franceinfo rapporte que Bruno Retailleau réclame la démission du député Raphaël Arnault après des révélations du journal Le Figaro."
-        ],
-        "centre": [
-          "Trois heures après la mort de Quentin Deranque, le député Raphaël Arnault échangeait des messages avec les suspects mis en examen pour homicide volontaire.",
-          "Le député s'était entraîné au combat avec des militants antifascistes quelques mois avant la rixe, suite à la dissolution de son collectif La Jeune Garde.",
-          "Bruno Retailleau qualifie d'impossible le maintien de Raphaël Arnault à l'Assemblée nationale et demande sa démission.",
-          "L'avocat de l'un des mis en examen affirme que ces messages ne changent rien au dossier d'instruction."
-        ],
-        "droite": [
-          "Le Figaro révèle que le député LFI Raphaël Arnault était informé et en lien avec des militants de la Jeune Garde dès le soir de l'agression mortelle.",
-          "Plusieurs personnalités politiques de droite réclament son départ de l'Assemblée nationale, estimant qu'il ne peut plus siéger.",
-          "Le Journal du Dimanche publie les conclusions du rapport d'autopsie de Quentin Deranque, décrivant des lésions irréversibles et un crâne fracassé."
-        ]
-      },
-      "differences": [
-        "La gauche se limite strictement à relayer les déclarations ministérielles concernant les accusations portées contre le député.",
-        "Le centre expose de manière factuelle les révélations sur les messages échangés et les réactions politiques associées.",
-        "La droite accentue la pression politique en exigeant la destitution du député et en relayant les détails glaçants du rapport d'autopsie."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 14,
-      "summarizedAt": "2026-12-05T21:01:21.829Z"
+      "everInEdition": true
     },
     {
       "id": "1050b3a4aa74",
@@ -21131,328 +21713,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 5,
       "summarizedAt": "2026-12-05T14:01:27.730Z"
-    },
-    {
-      "id": "f2f7d5d70f79",
-      "slug": "jean-jacques-goldman-fait-une-apparition-surprise-au-telethon",
-      "title": "Jean-Jacques Goldman fait une apparition surprise lors du Téléthon et offre son Grammy Award",
-      "createdAt": "2026-12-05T10:01:29.480Z",
-      "storyDay": "2026-12-05",
-      "articles": [
-        {
-          "id": "fa350177dad4",
-          "outletId": "huffpost",
-          "headline": "Jean-Jacques Goldman fait une apparition surprise au Téléthon et offre son Grammy Award pour l’occasion",
-          "url": "https://www.huffingtonpost.fr/divertissement/article/jean-jacques-goldman-fait-une-apparition-surprise-au-telethon-et-offre-son-grammy-award-pour-l-occasion_369701.html",
-          "publishedAt": "2026-12-05T15:36:10.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2022/07/24/0/0/527/296/0/0/60/0/f76e57a_1658681602707-5c93719a230000a5006cdd61.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "6d9abdbae42d",
-          "outletId": "le-monde",
-          "headline": "Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola",
-          "url": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html",
-          "publishedAt": "2026-12-05T11:02:45.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/05/154/0/2880/1440/644/322/60/0/3ef52ae_upload-1-oyiuda9kosgd-capture-d-e-cran-2026-12-05-a-11-16-41.png",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "1f2f695b6816",
-          "outletId": "le-parisien",
-          "headline": "Téléthon 2026 : énorme surprise , Jean-Jacques Goldman fait une apparition en direct et offre l’un de ses trophées",
-          "url": "https://www.leparisien.fr/culture-loisirs/tv/enorme-surprise-au-telethon-2026-jean-jacques-goldman-fait-une-apparition-en-direct-et-offre-lun-de-ses-trophees-05-12-2026-X4YIMNLAOFESLB6XEZ7VN7F3BA.php",
-          "publishedAt": "2026-12-05T10:01:29.480Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "b9a8e04c1b6b",
-          "outletId": "ouest-france",
-          "headline": "Jean-Jacques Goldman fait une apparition surprise lors du Téléthon et offre un objet unique pour la bonne cause",
-          "url": "https://www.ouest-france.fr/sante/telethon/jean-jacques-goldman-fait-une-apparition-surprise-lors-du-telethon-et-offre-un-objet-unique-pour-la-bonne-cause-86ed7756-f089-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-05T09:49:31.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjRlYWJhNzA4NmRkM2IwYjBmM2E5NTQ0YzY2MWJmZTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e09d8795eb80b7bba19351ad3c45b074d3733f1c428cfe7b51321a5a423053a1",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "f2f7d5d70f79",
-      "titledArticleCount": 4,
-      "section": "culture",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796400000000,
-          "end": 1796403600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796403600000,
-          "end": 1796407200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796407200000,
-          "end": 1796410800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796410800000,
-          "end": 1796414400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796414400000,
-          "end": 1796418000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796418000000,
-          "end": 1796421600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796421600000,
-          "end": 1796425200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796428800000,
-          "end": 1796432400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796432400000,
-          "end": 1796436000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796436000000,
-          "end": 1796439600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796439600000,
-          "end": 1796443200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796443200000,
-          "end": 1796446800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796446800000,
-          "end": 1796450400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796450400000,
-          "end": 1796454000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796454000000,
-          "end": 1796457600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796457600000,
-          "end": 1796461200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796461200000,
-          "end": 1796464800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796464800000,
-          "end": 1796468400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796468400000,
-          "end": 1796472000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796472000000,
-          "end": 1796475600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796475600000,
-          "end": 1796479200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796479200000,
-          "end": 1796482800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796482800000,
-          "end": 1796486400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Jean-Jacques Goldman a surpris les spectateurs lors de la soirée du Téléthon diffusée sur France 3.",
-          "Le chanteur a répondu à l'invitation du parrain Patrick Fiori pour faire une courte intervention.",
-          "Il a cédé pour l'occasion le Grammy Award remporté en 1997 pour le disque de Céline Dion.",
-          "Le Monde précise que cette participation s'est faite par visioconférence au profit de la tombola."
-        ],
-        "centre": [
-          "La personnalité préférée des Français a fait une incursion inattendue à l'antenne du Téléthon.",
-          "Le Parisien qualifie cette intervention en direct d'énorme surprise pour les téléspectateurs.",
-          "Ouest-France souligne le caractère exceptionnel de cette apparition médiatique au service d'une cause caritative.",
-          "L'artiste a mis en jeu l'un de ses trophées musicaux pour soutenir la collecte de dons."
-        ]
-      },
-      "differences": [
-        "La gauche privilégie un récit factuel et détaillé, mentionnant explicitement la visioconférence et la nature exacte de la récompense offerte.",
-        "Le centre mise sur la surprise et le caractère rarissime de l'intervention de la star pour valoriser l'événement caritatif."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 4,
-      "summarizedAt": "2026-12-05T22:01:29.490Z"
     }
   ],
   "stories": [
@@ -21504,7 +21764,7 @@
           "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-ses-attaques-contre-la-chaine-a8afe5c0-f0ef-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-05T21:40:58.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTk4YjZiZTYwMzFkZjAzNzhiNTQzYjgyOTllOTAwNjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c3e357968f60a8d1e18b6f220673ef796a37db2a48c04101a7f6572ed8378bdf",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
@@ -22737,6 +22997,17 @@
       "storyDay": "2026-12-05",
       "articles": [
         {
+          "id": "eedce545e929",
+          "outletId": "bfmtv",
+          "headline": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, réagit sur BFMTV",
+          "url": "https://www.bfmtv.com/politique/parti-socialiste/elle-vit-un-cauchermar-un-collaborateur-de-julie-martinez-elue-ps-violemment-agressee-a-clichy-la-garenne-reagit-sur-bfmtv_AV-202612050473.html",
+          "publishedAt": "2026-12-05T23:00:58.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IqjJ00BoENL6SBI7IegfU_2nBpA=/0x0:1920x1080/800x0/images/Julie-Martinez-2396252.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
           "id": "1ca221094137",
           "outletId": "bfmtv",
           "headline": "Élue socialiste agressée à Clichy-la-Garenne: \"C'est dramatique ce qu'elle est en train de vivre\", raconte Pierre Flecheux, directeur de campagne de Julie Martinez",
@@ -23022,16 +23293,6 @@
       "everInEdition": true,
       "activity": [
         {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
           "start": 1796428800000,
           "end": 1796432400000,
           "counts": {
@@ -23254,6 +23515,16 @@
         {
           "start": 1796508000000,
           "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
           "counts": {
             "gauche": 0,
             "centre": 1,
@@ -28272,7 +28543,7 @@
           "url": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
           "publishedAt": "2026-12-05T13:00:07.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/05/600/0/3445/1722/644/322/60/0/586fd8f_ftp-1-8nhalpsyp72e-2026-12-05t110407z-634651974-rc2m1pa81uf9-rtrmadp-3-pakistan-security-mine.JPG",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -28638,10 +28909,32 @@
     {
       "id": "7b09ba8bc0cc",
       "slug": "bruno-retailleau-reclame-la-demission-du-depute-raphael-arnault",
-      "title": "Mort de Quentin Deranque : de nouvelles révélations sur les messages et le rapport d'autopsie",
+      "title": "Mort de Quentin Deranque : le rapport d'autopsie dévoilé et la démission du député Raphaël Arnault réclamée",
       "createdAt": "2026-12-05T13:01:24.746Z",
       "storyDay": "2026-12-04",
       "articles": [
+        {
+          "id": "3dc02c65a9b3",
+          "outletId": "bfmtv",
+          "headline": "Quentin Deranque : les messages troublants d'un député LFI - 05/12",
+          "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-quentin-deranque-les-messages-troublants-d-un-depute-lfi-05-12_VN-202612050474.html",
+          "publishedAt": "2026-12-05T22:57:51.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hLPttDozhPyS9bKBGwF933GeOXQ=/0x0:1280x720/800x0/images/Quentin-Deranque-les-messages-troublants-d-un-depute-LFI-05-12-2396476.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "e352f8585e0a",
+          "outletId": "bfmtv",
+          "headline": "Révélations dans l'affaire Quentin Deranque: Raphaël Arnault \"n’a pas été entendu pour des faits relatifs à des violences mortelles\", rappelle son avocate, Chirinne Ardakani",
+          "url": "https://www.bfmtv.com/police-justice/video-revelations-dans-l-affaire-quentin-deranque-raphael-arnault-n-a-pas-ete-entendu-pour-des-faits-relatifs-a-des-violences-mortelles-rappelle-son-avocate-chirinne-ardakani_VN-202612050466.html",
+          "publishedAt": "2026-12-05T22:43:32.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/il09dMLepr3BC8tU0C5LqgSH_oQ=/0x0:1280x720/800x0/images/Revelations-dans-l-affaire-Quentin-Deranque-Raphael-Arnault-n-a-pas-ete-entendu-pour-des-faits-relatifs-a-des-violences-mortelles-rappelle-son-avocate-Chirinne-Ardakani-2396471.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
         {
           "id": "e2cf565794e7",
           "outletId": "bfmtv",
@@ -28820,7 +29113,7 @@
         }
       ],
       "topicId": "e7e52f33191f",
-      "titledArticleCount": 14,
+      "titledArticleCount": 18,
       "section": "misc",
       "everInEdition": true,
       "activity": [
@@ -29123,32 +29416,44 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1796508000000,
+          "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 0
+          },
+          "total": 2
         }
       ],
       "summaries": {
         "gauche": [
-          "Le quotidien Franceinfo rapporte que Bruno Retailleau réclame la démission du député Raphaël Arnault après des révélations du journal Le Figaro."
+          "Le quotidien Libération rapporte que Bruno Retailleau et David Lisnard exigent la démission du député LFI Raphaël Arnault.",
+          "La demande fait suite aux révélations du Figaro concernant des messages échangés entre le député et des militants antifascistes."
         ],
         "centre": [
-          "Trois heures après la mort de Quentin Deranque, le député Raphaël Arnault échangeait des messages avec les suspects mis en examen pour homicide volontaire.",
-          "Le député s'était entraîné au combat avec des militants antifascistes quelques mois avant la rixe, suite à la dissolution de son collectif La Jeune Garde.",
-          "Bruno Retailleau qualifie d'impossible le maintien de Raphaël Arnault à l'Assemblée nationale et demande sa démission.",
-          "L'avocat de l'un des mis en examen affirme que ces messages ne changent rien au dossier d'instruction."
+          "BFMTV, Le Parisien et Ouest-France rapportent que le président des Républicains Bruno Retailleau juge impossible de laisser siéger le député Raphaël Arnault.",
+          "Des messages SMS révélés par Le Figaro montrent que le parlementaire LFI échangeait avec des mis en cause trois heures après la rixe mortelle de Quentin Deranque.",
+          "L'avocat de la famille de la victime, Fabien Rajon, affirme que ses clients sont extrêmement déterminés après ces révélations.",
+          "L'avocate de Raphaël Arnault rappelle toutefois que son client n'a pas été entendu pour des faits de violences mortelles."
         ],
         "droite": [
-          "Le Figaro révèle que le député LFI Raphaël Arnault était informé et en lien avec des militants de la Jeune Garde dès le soir de l'agression mortelle.",
-          "Plusieurs personnalités politiques de droite réclament son départ de l'Assemblée nationale, estimant qu'il ne peut plus siéger.",
-          "Le Journal du Dimanche publie les conclusions du rapport d'autopsie de Quentin Deranque, décrivant des lésions irréversibles et un crâne fracassé."
+          "Europe 1 et Le JDD soulignent la pression croissante qui pèse sur Raphaël Arnault après la divulgation de ses messages avec des militants de la Jeune Garde.",
+          "Plusieurs personnalités politiques, dont David Lisnard, Sarah Knafo et Marion Maréchal, réclament son départ de l'Assemblée nationale.",
+          "Bruno Retailleau demande à la présidente de l'Assemblée nationale de convoquer un bureau pour trancher sur son maintien.",
+          "Le JDD publie les détails glaçants du rapport d'autopsie faisant état d'un crâne fracassé et de lésions irréversibles."
         ]
       },
       "differences": [
-        "La gauche se limite strictement à relayer les déclarations ministérielles concernant les accusations portées contre le député.",
-        "Le centre expose de manière factuelle les révélations sur les messages échangés et les réactions politiques associées.",
-        "La droite accentue la pression politique en exigeant la destitution du député et en relayant les détails glaçants du rapport d'autopsie."
+        "La gauche relaie de manière factuelle la réclamation de démission formulée par des personnalités politiques de droite à l'encontre de Raphaël Arnault.",
+        "Le centre détaille l'enquête journalistique du Figaro, les messages textuels échangés après l'agression et les réactions des conseils juridiques des deux parties.",
+        "La droite accentue la charge politique contre Raphaël Arnault en reprenant les appels à son départ de l'Assemblée nationale et en publiant le contenu du rapport d'autopsie."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 14,
-      "summarizedAt": "2026-12-05T21:01:21.829Z"
+      "summarizedArticleCount": 18,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
     },
     {
       "id": "96279b42c5eb",
@@ -31565,146 +31870,64 @@
       "summarizedAt": "2026-12-05T19:01:21.738Z"
     },
     {
-      "id": "22b2f4162230",
-      "slug": "le-coup-d-envoi-du-match-manchester-united-coventry-est-reporte",
-      "title": "Le coup d'envoi du match Manchester United-Coventry reporté après le blocage du bus par des supporters",
-      "createdAt": "2026-12-05T15:01:31.488Z",
+      "id": "97cf571f9af3",
+      "slug": "187-parlementaires-reclament-un-debat-entre-les-candidats-de",
+      "title": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
+      "createdAt": "2026-12-05T22:01:29.490Z",
       "storyDay": "2026-12-05",
       "articles": [
         {
-          "id": "07488b421e25",
-          "outletId": "ouest-france",
-          "headline": "Premier League. Malgré un avant-match très perturbé par la grogne de ses fans, Manchester United bat Coventry mais reste relégable",
-          "url": "https://www.ouest-france.fr/sport/football/angleterre/manchester-united/football-malgre-un-avant-match-tres-perturbe-manchester-united-bat-coventry-mais-reste-relegable-e1617852-f0db-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-05T18:57:11.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzM5MjFkODIzNjM3MTY2MDM0ZWU2Y2E1OWZjZGFmYzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=222a135904ce5ee04dfcc047d73ea9b4cf66575455a572649e85d30fb44d4fde",
-          "frontPage": false,
-          "kind": "news",
-          "section": "sport",
-          "everFrontPage": true
-        },
-        {
-          "id": "60198bb37fce",
+          "id": "b0fc9558a75d",
           "outletId": "le-parisien",
-          "headline": "Bus des joueurs bloqué par les supporters, dirigeants conspués… Cinq minutes pour comprendre la crise que traverse Manchester United",
-          "url": "https://www.leparisien.fr/sports/football/bus-des-joueurs-bloque-par-les-supporters-dirigeants-conspues-cinq-minutes-pour-comprendre-la-crise-que-traverse-manchester-united-05-12-2026-GQDXDPX3WVBAFBAVKTGPZV4GKQ.php",
-          "publishedAt": "2026-12-05T17:01:30.721Z",
+          "headline": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
+          "publishedAt": "2026-12-06T00:01:29.982Z",
           "frontPage": false,
           "datedAtCollection": true,
           "kind": "news",
-          "section": "sport"
+          "section": "politics"
         },
         {
-          "id": "9ec52805cc73",
-          "outletId": "le-parisien",
-          "headline": "Des supporters de Manchester United en colère bloquent le bus des joueurs avant le match contre Coventry, le coup d’envoi repoussé",
-          "url": "https://www.leparisien.fr/sports/football/supporters-en-colere-joueurs-destabilises-des-fans-de-manchester-united-bloquent-le-bus-de-leur-equipe-avant-le-match-contre-coventry-05-12-2026-NS4NE7JPRRFCTEWDCV7PBYVRLQ.php",
-          "publishedAt": "2026-12-05T15:01:31.488Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "sport"
-        },
-        {
-          "id": "d4d8f003e00b",
-          "outletId": "le-monde",
-          "headline": "Des supporteurs de Manchester United bloquent le car des joueurs, le match contre Coventry est « reporté »",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/05/football-des-supporteurs-de-manchester-united-bloquent-le-car-des-joueurs-le-match-contre-coventry-est-reporte_6818567_3242.html",
-          "publishedAt": "2026-12-05T14:58:01.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/05/159/0/6816/3408/644/322/60/0/b8fc0ab_ftp-1-s6ih4lgfzvtz-afp-d9kt6ud.jpg",
+          "id": "41df3bf77c9d",
+          "outletId": "bfmtv",
+          "headline": "Présidentielle: 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_AD-202612050451.html",
+          "publishedAt": "2026-12-05T22:09:18.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/aq6Hx83a7qFyBIdzN7qsoxlhUlg=/0x0:1920x1080/800x0/images/Gabriel-Attal-Edouard-Philippe-David-Lisnard-et-Bruno-Retailleau-2378624.jpg",
           "frontPage": false,
           "kind": "news",
-          "section": "sport"
+          "section": "politics"
         },
         {
-          "id": "982df710f979",
+          "id": "ea518e3801d8",
           "outletId": "ouest-france",
-          "headline": "Football. Le coup d’envoi du match Manchester United-Coventry « reporté » après le blocage du bus par des supporters",
-          "url": "https://www.ouest-france.fr/sport/football/angleterre/manchester-united/football-le-coup-denvoi-du-match-manchester-united-coventry-reporte-apres-le-blocage-du-bus-par-des-supporters-9be15b50-f0b6-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-05T14:35:37.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyM2EzY2RjODliNWUwZjc2YWQzZTNlN2M0N2JlY2IyMjM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9fade85ea2a5a19ba2f6f7dff01d231612bede369b9abbdbd199017782dac48e",
-          "frontPage": false,
+          "headline": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-reclament-un-debat-entre-les-candidats-de-droite-et-du-centre-176c2958-f0f3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-05T21:54:20.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODIyZDU4ZGE4MTEwMmE5Nzk1YTExMzdlMjJkODkyMGY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8d51d100001b1c5e6c15da7bb53c1f80a5ca3febc0bdcc5646d5e9c493a06e39",
+          "frontPage": true,
           "kind": "news",
-          "section": "sport",
+          "section": "politics",
           "everFrontPage": true
         },
         {
-          "id": "05629bf626b1",
-          "outletId": "franceinfo",
-          "headline": "Le coup d'envoi de Manchester United-Coventry reporté après une manifestation de supporters ayant bloqué la route du bus mancunien",
-          "url": "https://www.franceinfo.fr/sports/foot/manchester-united/le-coup-d-envoi-de-manchester-united-coventry-reporte-apres-une-manifestation-de-supporters-ayant-bloque-la-route-du-bus-mancunien_8316249.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-05T14:24:56.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/wb6JY86hmle3MvT8vU1za7gTNag/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/05/6b141dec1e712222592365.jpg",
-          "frontPage": false,
+          "id": "f4afa37bc122",
+          "outletId": "le-figaro",
+          "headline": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-20261205",
+          "publishedAt": "2026-12-05T21:37:07.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/05/53e7e66b1cb14bea3c8de9ebdf6e260f5735c7a45b22e37033576aacc19e11dc.jpg",
+          "frontPage": true,
           "kind": "news",
-          "section": "sport"
+          "section": "politics",
+          "everFrontPage": true
         }
       ],
-      "topicId": "22b2f4162230",
-      "titledArticleCount": 5,
-      "section": "sport",
+      "topicId": "84339d0cec45",
+      "titledArticleCount": 4,
+      "section": "politics",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1796410800000,
-          "end": 1796414400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796414400000,
-          "end": 1796418000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796418000000,
-          "end": 1796421600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796421600000,
-          "end": 1796425200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796428800000,
-          "end": 1796432400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1796432400000,
           "end": 1796436000000,
@@ -31839,21 +32062,21 @@
           "start": 1796479200000,
           "end": 1796482800000,
           "counts": {
-            "gauche": 2,
-            "centre": 1,
+            "gauche": 0,
+            "centre": 0,
             "droite": 0
           },
-          "total": 3
+          "total": 0
         },
         {
           "start": 1796482800000,
           "end": 1796486400000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
+            "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1796486400000,
@@ -31870,14 +32093,74 @@
           "end": 1796493600000,
           "counts": {
             "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796493600000,
+          "end": 1796497200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796497200000,
+          "end": 1796500800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796500800000,
+          "end": 1796504400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796504400000,
+          "end": 1796508000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1796508000000,
+          "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
             "centre": 1,
             "droite": 0
           },
           "total": 1
         },
         {
-          "start": 1796493600000,
-          "end": 1796497200000,
+          "start": 1796511600000,
+          "end": 1796515200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796515200000,
+          "end": 1796518800000,
           "counts": {
             "gauche": 0,
             "centre": 1,
@@ -31887,164 +32170,84 @@
         }
       ],
       "summaries": {
-        "gauche": [
-          "Le coup d'envoi de la rencontre entre Manchester United et Coventry a été retardé après l'obstruction de la route du car des joueurs par des manifestants.",
-          "Les contestataires exigent le départ de la famille Glazer, propriétaire du club, ainsi que de l'actionnaire minoritaire Jim Ratcliffe.",
-          "L'équipe mancunienne occupe actuellement la position d'avant-dernière au classement du championnat anglais."
-        ],
         "centre": [
-          "Le match de Premier League opposant Manchester United à Coventry a subi un report du coup d'envoi suite à une action des supporters.",
-          "Le bus transportant l'effectif a été bloqué par des fans mécontents lors de son trajet depuis le centre d'entraînement.",
-          "Manchester United s'est finalement imposé sur le score de 3 buts à 1 mais demeure en position de relégable au classement."
+          "Cent quatre-vingt-sept parlementaires publient une tribune pour exiger une confrontation programmatique entre David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe.",
+          "Cette initiative intervient au lendemain de la tentative infructueuse de Gérard Larcher de réunir les dirigeants lors d'un dîner au Sénat.",
+          "L'objectif affiché de ce débat prévu en janvier est de construire une alternative politique face à l'alternative bloquée entre le Rassemblement national et La France insoumise."
+        ],
+        "droite": [
+          "Un groupe de cent quatre-vingt-sept parlementaires réclame l'organisation d'un moment d'échange démocratique entre quatre figures majeures, incluant David Lisnard et Bruno Retailleau.",
+          "L'appel à cette confrontation entre les personnalités de la droite et du centre est lancé après l'échec d'un dîner politique orchestré par le président du Sénat Gérard Larcher."
         ]
       },
       "differences": [
-        "La gauche insiste sur les motifs politiques et contestataires des supporters en ciblant explicitement la direction et l'actionnariat.",
-        "Le centre privilégie le récit sportif de la crise en combinant les incidents extrasportifs avec la mauvaise posture des Red Devils au classement général."
+        "La presse centriste met l'accent sur la nécessité stratégique de bâtir une offre politique alternative face au blocage d'un second tour polarisé entre les extrêmes.",
+        "La presse de droite privilégie le récit factuel de l'initiative parlementaire en insistant sur son déclenchement consécutif à l'échec du dîner sénatorial de Gérard Larcher."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 6,
-      "summarizedAt": "2026-12-05T20:01:27.509Z"
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
     },
     {
-      "id": "f2f7d5d70f79",
-      "slug": "jean-jacques-goldman-fait-une-apparition-surprise-au-telethon",
-      "title": "Jean-Jacques Goldman fait une apparition surprise lors du Téléthon et offre son Grammy Award",
-      "createdAt": "2026-12-05T10:01:29.480Z",
+      "id": "4213f34ee601",
+      "slug": "la-justice-administrative-rejette-la-requete-du-militant",
+      "title": "Expulsé vers la Suède, le militant Andreas Malm voit sa requête pour revenir en France rejetée par la justice",
+      "createdAt": "2026-12-05T22:01:29.490Z",
       "storyDay": "2026-12-05",
       "articles": [
         {
-          "id": "fa350177dad4",
-          "outletId": "huffpost",
-          "headline": "Jean-Jacques Goldman fait une apparition surprise au Téléthon et offre son Grammy Award pour l’occasion",
-          "url": "https://www.huffingtonpost.fr/divertissement/article/jean-jacques-goldman-fait-une-apparition-surprise-au-telethon-et-offre-son-grammy-award-pour-l-occasion_369701.html",
-          "publishedAt": "2026-12-05T15:36:10.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2022/07/24/0/0/527/296/0/0/60/0/f76e57a_1658681602707-5c93719a230000a5006cdd61.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "6d9abdbae42d",
+          "id": "91e26b771dd7",
           "outletId": "le-monde",
-          "headline": "Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola",
-          "url": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html",
-          "publishedAt": "2026-12-05T11:02:45.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/05/154/0/2880/1440/644/322/60/0/3ef52ae_upload-1-oyiuda9kosgd-capture-d-e-cran-2026-12-05-a-11-16-41.png",
-          "frontPage": false,
+          "headline": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+          "publishedAt": "2026-12-05T23:34:36.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/04/637/0/2976/1488/644/322/60/0/34f1aba_ftp-1-lwttu3qc4u18-afp-d9hp4ke.jpg",
+          "frontPage": true,
           "kind": "news",
-          "section": "culture",
+          "section": "society",
           "everFrontPage": true
         },
         {
-          "id": "1f2f695b6816",
+          "id": "28df4277d035",
           "outletId": "le-parisien",
-          "headline": "Téléthon 2026 : énorme surprise , Jean-Jacques Goldman fait une apparition en direct et offre l’un de ses trophées",
-          "url": "https://www.leparisien.fr/culture-loisirs/tv/enorme-surprise-au-telethon-2026-jean-jacques-goldman-fait-une-apparition-en-direct-et-offre-lun-de-ses-trophees-05-12-2026-X4YIMNLAOFESLB6XEZ7VN7F3BA.php",
-          "publishedAt": "2026-12-05T10:01:29.480Z",
+          "headline": "Expulsé, Andreas Malm voulait revenir en France : la requête du militant propalestinien suédois a été rejetée",
+          "url": "https://www.leparisien.fr/faits-divers/expulse-andreas-malm-voulait-revenir-en-france-la-requete-du-militant-propalestinien-suedois-a-ete-rejetee-05-12-2026-N3GEZETDOVDGPP7HGDACGL7YOU.php",
+          "publishedAt": "2026-12-05T22:01:29.490Z",
           "frontPage": false,
           "datedAtCollection": true,
           "kind": "news",
-          "section": "culture"
+          "section": "society"
         },
         {
-          "id": "b9a8e04c1b6b",
-          "outletId": "ouest-france",
-          "headline": "Jean-Jacques Goldman fait une apparition surprise lors du Téléthon et offre un objet unique pour la bonne cause",
-          "url": "https://www.ouest-france.fr/sante/telethon/jean-jacques-goldman-fait-une-apparition-surprise-lors-du-telethon-et-offre-un-objet-unique-pour-la-bonne-cause-86ed7756-f089-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-05T09:49:31.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjRlYWJhNzA4NmRkM2IwYjBmM2E5NTQ0YzY2MWJmZTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e09d8795eb80b7bba19351ad3c45b074d3733f1c428cfe7b51321a5a423053a1",
-          "frontPage": false,
+          "id": "59af739d189f",
+          "outletId": "le-figaro",
+          "headline": "Le militant suédois Andreas Malm voulait revenir en France, sa demande rejetée",
+          "url": "https://www.lefigaro.fr/actualite-france/le-militant-suedois-andreas-malm-voulait-revenir-en-france-sa-demande-rejetee-20261205",
+          "publishedAt": "2026-12-05T21:53:47.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/05/808a8b18d36dec9cf4f1f6ea9c41a2f09cb59bb5c2b2bd1d25319eb374429617.jpg",
+          "frontPage": true,
           "kind": "news",
-          "section": "culture",
+          "section": "society",
+          "everFrontPage": true
+        },
+        {
+          "id": "1053bcc6e16f",
+          "outletId": "ouest-france",
+          "headline": "Expulsé vers la Suède, le militant et universitaire Andreas Malm voulait revenir en France, la justice administrative rejette sa demande",
+          "url": "https://www.ouest-france.fr/europe/suede/expulse-vers-la-suede-le-militant-et-universitaire-andreas-malm-voulait-revenir-en-france-la-justice-administrative-rejette-sa-demande-8162d866-f0f3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-05T21:48:17.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzU3MzdlZmI5NGRjMWNmMjI5MGZlNzE1MjBiNjhlMmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b6831a575ebb4f51f17d723956299972a6b7f0ae95c474cbe2135cb5cce28a45",
+          "frontPage": true,
+          "kind": "news",
+          "section": "society",
           "everFrontPage": true
         }
       ],
-      "topicId": "f2f7d5d70f79",
+      "topicId": "3a7326135d1e",
       "titledArticleCount": 4,
-      "section": "culture",
+      "section": "society",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1796400000000,
-          "end": 1796403600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796403600000,
-          "end": 1796407200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796407200000,
-          "end": 1796410800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796410800000,
-          "end": 1796414400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796414400000,
-          "end": 1796418000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796418000000,
-          "end": 1796421600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796421600000,
-          "end": 1796425200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1796428800000,
           "end": 1796432400000,
@@ -32140,30 +32343,30 @@
           "end": 1796464800000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
+            "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1796464800000,
           "end": 1796468400000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
+            "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1796468400000,
           "end": 1796472000000,
           "counts": {
-            "gauche": 1,
+            "gauche": 0,
             "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1796472000000,
@@ -32199,6 +32402,86 @@
           "start": 1796482800000,
           "end": 1796486400000,
           "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796486400000,
+          "end": 1796490000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796490000000,
+          "end": 1796493600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796493600000,
+          "end": 1796497200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796497200000,
+          "end": 1796500800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796500800000,
+          "end": 1796504400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796504400000,
+          "end": 1796508000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1796508000000,
+          "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
+          "counts": {
             "gauche": 1,
             "centre": 0,
             "droite": 0
@@ -32208,240 +32491,99 @@
       ],
       "summaries": {
         "gauche": [
-          "Jean-Jacques Goldman a surpris les spectateurs lors de la soirée du Téléthon diffusée sur France 3.",
-          "Le chanteur a répondu à l'invitation du parrain Patrick Fiori pour faire une courte intervention.",
-          "Il a cédé pour l'occasion le Grammy Award remporté en 1997 pour le disque de Céline Dion.",
-          "Le Monde précise que cette participation s'est faite par visioconférence au profit de la tombola."
+          "Le tribunal administratif de Paris a rejeté la requête du militant Andreas Malm visant à annuler son interdiction de séjour en France.",
+          "L'universitaire suédois avait été expulsé vers son pays natal vendredi à la suite de controverses concernant ses propos sur les attaques du 7-Octobre.",
+          "Cette décision judiciaire empêche le chercheur de participer aux événements prévus avec ses éditeurs et à une rencontre universitaire."
         ],
         "centre": [
-          "La personnalité préférée des Français a fait une incursion inattendue à l'antenne du Téléthon.",
-          "Le Parisien qualifie cette intervention en direct d'énorme surprise pour les téléspectateurs.",
-          "Ouest-France souligne le caractère exceptionnel de cette apparition médiatique au service d'une cause caritative.",
-          "L'artiste a mis en jeu l'un de ses trophées musicaux pour soutenir la collecte de dons."
+          "La justice administrative a débouté le militant suédois Andreas Malm, qui cherchait à contester son expulsion de France.",
+          "Le théoricien écologiste avait été renvoyé vers la Suède avant de pouvoir assister à des rendez-vous éditoriaux et universitaires.",
+          "La mesure d'éloignement prise à l'encontre de l'universitaire propalestinien reste donc pleinement en vigueur."
+        ],
+        "droite": [
+          "Le tribunal a refusé d'autoriser le retour en France d'Andreas Malm après son expulsion vers la Suède.",
+          "Le théoricien du sabotage écologique avait été arrêté et renvoyé dans son pays avant d'intervenir lors d'une invitation à la Sorbonne.",
+          "Le quotidien Le Figaro insiste sur le caractère très controversé du militant, rappelé pour ses positions qualifiées de glorification du Hamas et du 7 Octobre."
         ]
       },
       "differences": [
-        "La gauche privilégie un récit factuel et détaillé, mentionnant explicitement la visioconférence et la nature exacte de la récompense offerte.",
-        "Le centre mise sur la surprise et le caractère rarissime de l'intervention de la star pour valoriser l'événement caritatif."
+        "Le camp gauche insiste sobrement sur les conséquences de la décision judiciaire pour les activités universitaires et éditoriales du militant, sans requalifier ses prises de position.",
+        "Le camp centre adopte une formulation strictement factuelle et neutre, se limitant à relater le rejet de la requête du militant par la justice administrative.",
+        "Le camp droite qualifie explicitement le militant de théoricien du sabotage écologique et souligne son soutien allégué aux actions du Hamas pour caractériser la controverse."
       ],
       "promptVersion": "sum-7",
       "summarizedArticleCount": 4,
-      "summarizedAt": "2026-12-05T22:01:29.490Z"
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
     },
     {
-      "id": "04058c492ef0",
-      "slug": "une-collision-entre-un-tramway-et-une-voiture-fait-dix-blesses",
-      "title": "Une collision entre un tramway et une voiture fait dix blessés à Vénissieux",
-      "createdAt": "2026-12-04T22:01:29.497Z",
-      "storyDay": "2026-12-04",
+      "id": "a117dae59fda",
+      "slug": "marine-le-pen-annonce-qu-elle-ne-se-representera-plus-a-l",
+      "title": "Présidentielle 2027 : Marine Le Pen annonce qu'elle ne se représentera plus en cas de défaite",
+      "createdAt": "2026-12-05T22:01:29.490Z",
+      "storyDay": "2026-12-05",
       "articles": [
         {
-          "id": "bd0b1cf59146",
-          "outletId": "tf1-info",
-          "headline": "Tramway : dix blessés dans un accident à Vénissieux",
-          "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-tramway-dix-blesses-dans-un-accident-a-venissieux-84765-2480083.html",
-          "publishedAt": "2026-12-05T13:25:11.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/576/tramway-dix-blesses-dans-un-accident-a-venissieux-54e435-0@1x.jpeg",
+          "id": "9732f1404037",
+          "outletId": "le-monde",
+          "headline": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html",
+          "publishedAt": "2026-12-05T23:25:01.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/02/232/0/6957/3478/644/322/60/0/c656516_ftp-1-r7in3ezdcyzx-e217e340b5fb49869f373e071478a8a5-0-42e3c89effaf495e8cba96671b88a614.jpg",
           "frontPage": false,
-          "kind": "news",
-          "section": "misc"
+          "kind": "live",
+          "section": "politics"
         },
         {
-          "id": "ec7db2790427",
-          "outletId": "franceinfo",
-          "headline": "Un tramway percute une voiture à Vénissieux, faisant 10 blessés",
-          "url": "https://www.franceinfo.fr/faits-divers/un-tramway-percute-une-voiture-a-venissieux-faisant-10-blesses_8316141.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-05T11:41:22.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/bsyI9tiSTubswXXYz5l9CpTxGI0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b13f824716e3843477466.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "6a0914eed14f",
-          "outletId": "cnews",
-          "headline": "Lyon : une collission entre un tramway et une voiture fait dix blessés à Vénissieux (Vidéo)",
-          "url": "https://www.cnews.fr/faits-divers/2026-12-05/lyon-une-collission-entre-un-tramway-et-une-voiture-fait-dix-blesses",
-          "publishedAt": "2026-12-05T10:30:16.000Z",
-          "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/collage-16_9_6b13e760ccd57.jpg?itok=85E-KWXH",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "3a3d2bd57b92",
-          "outletId": "20-minutes",
-          "headline": "Lyon : Une collision entre un tramway et une voiture fait au moins dix blessés",
-          "url": "https://www.20minutes.fr/faits_divers/faits-divers-lyon/4267996-20261205-lyon-collision-entre-tramway-voiture-fait-moins-dix-blesses?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-04T23:18:51.000Z",
-          "imageUrl": "https://img.20mn.fr/YEZ9eJ5JTvy4shoywVukOCk/1200x768_un-tramway-a-lyon-benayacheadil-sipa-1994-credit-adil-benayache-sipa-2503101210",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc",
-          "everFrontPage": true
-        },
-        {
-          "id": "fff5de0bf9aa",
-          "outletId": "tf1-info",
-          "headline": "Rhône : dix blessés dont un grave dans un accident entre un tramway et une voiture à Vénissieux",
-          "url": "https://www.tf1info.fr/justice-faits-divers/accident-venissieux-dix-blesses-dont-un-en-urgence-absolue-apres-une-collision-entre-tramway-et-une-voiture-pres-de-lyon-2480018.html",
-          "publishedAt": "2026-12-04T23:05:38.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/683/tramway-darnaise-minguettes-venissieux-2022-0c0e5a-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "e3c604d1a5d6",
-          "outletId": "franceinfo",
-          "headline": "Un tramway et une voiture entrent en collision près de Lyon, dix blessés dont un grave",
-          "url": "https://www.franceinfo.fr/faits-divers/accident/un-tramway-et-une-voiture-entrent-en-collision-pres-de-lyon-dix-blesses-dont-un-grave_8315457.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-04T22:32:35.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/g9kepFRQM495iOccZufGhMhe9m4/0x80:1024x656/432x243/filters:format(jpg)/2026/12/04/6b133df65204d649663876.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "fbfe6ad3ceb0",
-          "outletId": "le-figaro",
-          "headline": "Un tramway et une voiture entrent en collision près de Lyon, dix blessés dont un grave",
-          "url": "https://www.lefigaro.fr/faits-divers/un-tramway-et-une-voiture-entrent-en-collision-pres-de-lyon-dix-blesses-dont-un-grave-20261204",
-          "publishedAt": "2026-12-04T22:08:35.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/2400x1600_crop/2026/12/04/46ff3e8dacaa059132a9e5eaffdad8264955664f0cb4e9b9ed97724aae8dc297.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc",
-          "everFrontPage": true
-        },
-        {
-          "id": "35ac3616c5e0",
+          "id": "81623c37222b",
           "outletId": "ouest-france",
-          "headline": "Un tramway heurte une voiture à Vénissieux : dix personnes blessées, dont une en urgence absolue",
-          "url": "https://www.ouest-france.fr/faits-divers/accidents/un-tramway-heurte-une-voiture-a-venissieux-dix-blesses-dont-un-en-urgence-absolue-eb529d70-f02a-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-04T21:53:34.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTk0ODk4MjI5YzgyM2E4ZDgzYzE3NDAzZjMwMzNlYTA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c2fea29a07ab5d7f2f0a8538d5cadb32cb27f7daf8511d4592d2ead2ca2c259b",
-          "frontPage": false,
+          "headline": "Présidentielle 2027 : Marine Le Pen ne se représentera pas en cas de défaite",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-ne-se-representera-pas-en-cas-de-defaite-6cb7e0a2-f0f6-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-05T23:11:04.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTMyNWJkM2E3Yjg5YjlkYWUyMWYxY2M1YjYyMWZkZDQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8f7a47c24eb996909c25d5fb1d25d0b4f46b14c65ea90b6164c2d69c2fcff080",
+          "frontPage": true,
           "kind": "news",
-          "section": "misc",
+          "section": "politics",
           "everFrontPage": true
         },
         {
-          "id": "f19b6b826f60",
-          "outletId": "bfmtv",
-          "headline": "Une collision entre un tramway et une voiture fait 10 blessés, dont un en urgence absolue, à Vénissieux",
-          "url": "https://www.bfmtv.com/rhone/une-collision-entre-un-tramway-et-une-voiture-fait-10-blesses-dont-un-en-urgence-absolue-a-venissieux_AN-202612040857.html",
-          "publishedAt": "2026-12-04T21:35:14.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/gy-xTblqzeUmQzLjmZnxQvueY_E=/0x0:1024x576/800x0/images/-205054.jpg",
+          "id": "c1555e2d7693",
+          "outletId": "le-parisien",
+          "headline": "Marine Le Pen annonce qu’elle ne se représentera plus à l’élection présidentielle en cas de défaite en 2027",
+          "url": "https://www.leparisien.fr/elections/presidentielle/marine-le-pen-annonce-quelle-ne-se-representera-plus-a-lelection-presidentielle-en-cas-de-defaite-en-2027-05-12-2026-7PYCQRUPPVHILMZLZRE7WDXBUY.php",
+          "publishedAt": "2026-12-05T22:01:29.490Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "e523f2c5f58f",
+          "outletId": "tf1-info",
+          "headline": "EN BREF - Présidentielle 2027 : ce qu'il faut retenir de l'interview de Marine Le Pen à LCI",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/en-bref-presidentielle-2027-ce-qu-il-faut-retenir-de-l-interview-de-marine-le-pen-a-lci-2480159.html",
+          "publishedAt": "2026-12-05T21:51:04.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/903/480/marine-le-pen-rochebin-0ea213-0@1x.jpeg",
           "frontPage": false,
           "kind": "news",
-          "section": "misc"
+          "section": "politics"
+        },
+        {
+          "id": "151ad34da218",
+          "outletId": "tf1-info",
+          "headline": "Présidentielle : \"Si je perds, ce sera ma dernière campagne\" - Marine Le Pen",
+          "url": "https://www.tf1info.fr/politique/videos/video-presidentielle-si-je-perds-ce-sera-ma-derniere-campagne-marine-le-pen-33314-2480158.html",
+          "publishedAt": "2026-12-05T21:40:08.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/576/presidentielle-si-je-perds-ce-sera-ma-derniere-campagne-marine-le-pen-85715f-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
         }
       ],
-      "topicId": "04058c492ef0",
-      "titledArticleCount": 8,
-      "section": "misc",
+      "topicId": "720565f4124d",
+      "titledArticleCount": 5,
+      "section": "politics",
+      "everInEdition": true,
       "activity": [
-        {
-          "start": 1796392800000,
-          "end": 1796396400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796396400000,
-          "end": 1796400000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796400000000,
-          "end": 1796403600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796403600000,
-          "end": 1796407200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796407200000,
-          "end": 1796410800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796410800000,
-          "end": 1796414400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796414400000,
-          "end": 1796418000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796418000000,
-          "end": 1796421600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1796421600000,
-          "end": 1796425200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1796425200000,
-          "end": 1796428800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 2
-        },
         {
           "start": 1796428800000,
           "end": 1796432400000,
@@ -32548,19 +32690,19 @@
           "counts": {
             "gauche": 0,
             "centre": 0,
-            "droite": 1
+            "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1796468400000,
           "end": 1796472000000,
           "counts": {
-            "gauche": 1,
+            "gauche": 0,
             "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1796472000000,
@@ -32578,37 +32720,135 @@
           "counts": {
             "gauche": 0,
             "centre": 0,
-            "droite": 1
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796479200000,
+          "end": 1796482800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796482800000,
+          "end": 1796486400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796486400000,
+          "end": 1796490000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796490000000,
+          "end": 1796493600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796493600000,
+          "end": 1796497200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796497200000,
+          "end": 1796500800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796500800000,
+          "end": 1796504400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796504400000,
+          "end": 1796508000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 2
+          },
+          "total": 2
+        },
+        {
+          "start": 1796508000000,
+          "end": 1796511600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1796511600000,
+          "end": 1796515200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
         }
       ],
-      "everInEdition": true,
       "summaries": {
         "gauche": [
-          "Un tramway est entré en collision avec une voiture à Vénissieux, provoquant un déraillage.",
-          "Le bilan fait état de dix blessés, dont un pronostic vital engagé en urgence absolue.",
-          "Sept passagers du tramway ont été transportés à l'hôpital en urgence relative, pris en charge par 36 sapeurs-pompiers."
+          "Marine Le Pen a officialisé sur LCI qu'elle jouait sa quatrième et ultime course à l'Élysée en cas d'échec en 2027.",
+          "La candidate du Rassemblement national, favorite dans les enquêtes d'opinion pour le premier tour, s'envole ensuite pour Rome afin de s'entretenir avec Giorgia Meloni."
         ],
         "centre": [
-          "Une voiture et un tramway se sont percutés vendredi 4 décembre à Vénissieux, près de Lyon.",
-          "L'accident a causé dix blessés, parmi lesquels une personne en urgence absolue.",
-          "Trois occupants de la voiture et sept usagers du tramway figurent parmi les victimes."
+          "Marine Le Pen a confirmé lors d'un entretien télévisé qu'elle ne retenterait pas sa chance pour la présidentielle si les électeurs la désavouaient.",
+          "La figure de proue du Rassemblement national a profité de son passage médiatique pour épingler l'attitude d'Emmanuel Macron.",
+          "La responsable politique a mis le cap sur l'Italie pour renouer le contact avec Giorgia Meloni après une période d'éloignement."
         ],
         "droite": [
-          "Une collision violente entre un tramway de la ligne T4 et une voiture s'est produite aux Minguettes à Vénissieux.",
-          "Le choc a éjecté le tramway de ses rails, qui a ensuite percuté un poteau métallique avec une voiture à l'avant entièrement détruite.",
-          "CNews relaie des images spectaculaires de la scène publiées sur les réseaux sociaux tandis que Le Figaro précise que les circonstances restent à déterminer selon la préfecture du Rhône."
+          "Marine Le Pen a déclaré qu'elle tournerait la page de la course présidentielle si elle essuyait un échec au scrutin de 2027.",
+          "La candidate du Rassemblement national a profité de son entretien sur LCI pour lancer des piques contre le chef de l'État.",
+          "La responsable politique a pris la direction de Rome pour nouer des contacts et s'afficher avec Giorgia Meloni."
         ]
       },
       "differences": [
-        "La gauche livre un compte-rendu strictement factuel et institutionnel centré sur le bilan des secours, sans s'attarder sur les aspects visuels de l'accident.",
-        "Le centre livre une synthèse neutre et directe de l'accident en insistant sur la répartition des victimes entre les deux véhicules impliqués.",
-        "La droite adopte un traitement visuel et spectaculaire en relayant des vidéos amateurs des réseaux sociaux et en décrivant en détail les dégâts matériels aux Minguettes."
+        "Le camp de gauche met en avant la dimension stratégique et les alliances internationales de la candidate du Rassemblement national avec son déplacement à Rome.",
+        "Le camp du centre privilégie une mise en récit politique classique, articulant l'annonce de retrait avec les critiques acerbes portées contre l'exécutif.",
+        "Le camp de droite insiste sur le caractère dramatique et définitif de la déclaration de la candidate concernant son avenir politique."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 8,
-      "summarizedAt": "2026-12-05T12:01:25.082Z"
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2026-12-06T00:01:29.982Z"
     }
   ]
 }
