@@ -3,8 +3,8 @@
  * chrome's clearance and scrolls beneath the header's pills. Top to
  * bottom: the hero photo (only when the Story has an image), then in
  * the text gutter the title block, the coverage block and the
- * published line. Each block is its own component here — the
- * Résumés, the articles and the chart (#182) add siblings.
+ * published line. After them the Résumés and Comparaison (#222). Each block is its
+ * own component here — the articles and the chart (#182) add siblings.
  *
  * One credit dismissal for the page: a drag folds the unfolded
  * « Photo : <Outlet> » pill (credit-dismissal.ts).
@@ -24,6 +24,7 @@ import { screenContentTop } from '@/chrome/metrics';
 import { HeroImage } from './HeroImage';
 import { PublishedLine } from './PublishedLine';
 import { StoryCoverage } from './StoryCoverage';
+import { StorySummaries } from './StorySummaries';
 import { StoryTitle } from './StoryTitle';
 
 export function StoryBody({
@@ -75,6 +76,7 @@ export function StoryBody({
           <StoryTitle story={story} hero={hero} />
           <StoryCoverage story={story} outletsById={outletsById} hero={hero} />
           <PublishedLine story={story} hero={hero} />
+          <StorySummaries story={story} outletsById={outletsById} />
         </View>
       </ScrollView>
     </CreditDismissalContext.Provider>
