@@ -1,10 +1,21 @@
 {
   "id": "010daee82033",
   "slug": "un-homme-arrete-sur-la-plage-de-bondi-en-australie-avant-une",
-  "title": "Un homme arrêté sur la plage de Bondi en Australie avant une cérémonie commémorative",
+  "title": "Australie : un homme arrêté sur la plage de Bondi avant une cérémonie commémorative",
   "createdAt": "2026-12-06T07:01:41.074Z",
   "storyDay": "2026-12-06",
   "articles": [
+    {
+      "id": "3239cdee7c45",
+      "outletId": "cnews",
+      "headline": "Australie : un an après l'attentat antisémite, un homme arrêté à Bondi Beach avant une cérémonie commémorative",
+      "url": "https://www.cnews.fr/monde/2026-12-06/australie-un-apres-lattentat-antisemite-un-homme-arrete-bondi-beach-avant-une",
+      "publishedAt": "2026-12-06T07:13:21.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/2026-11-28t232747z_1569082665_rc2ffoa05h5i_rtrmadp_3_australia-crime-bravery_1_6b15015a13006.jpg?itok=byQFpi7Y",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "ee21394ee3dd",
       "outletId": "le-parisien",
@@ -41,7 +52,7 @@
     }
   ],
   "topicId": "010daee82033",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -281,9 +292,26 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Un homme de 32 ans a été interpellé par les forces de l'ordre sur la plage de Bondi à Sydney, en Australie.",
+      "L'intervention policière s'est déroulée à quelques heures d'une cérémonie commémorative organisée un an après l'attentat de Sydney."
+    ],
+    "droite": [
+      "Un individu de 32 ans a été arrêté par la police sur la plage de Bondi à Sydney, une zone d'exclusion ayant été immédiatement mise en place.",
+      "L'événement intervient avant le concert commémoratif intitulé «We Are One», destiné à rassembler près de 15.000 personnes en hommage aux victimes de l'attentat antisémite de décembre 2025.",
+      "Le premier ministre australien, Anthony Albanese, est attendu sur place pour participer à cette journée de deuil et à la cérémonie officielle."
+    ]
+  },
+  "differences": [
+    "La droite privilégie un récit détaillé en insistant sur le contexte sécuritaire, le nom du concert commémoratif et la présence du premier ministre Anthony Albanese, tandis que le centre livre un résumé factuel et concis de l'arrestation."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-06T08:01:35.773Z"
 }

@@ -1,10 +1,21 @@
 {
   "id": "97cf571f9af3",
   "slug": "187-parlementaires-reclament-un-debat-entre-les-candidats-de",
-  "title": "Cent quatre-vingt-sept parlementaires réclament un débat entre les candidats de droite et du centre pour la présidentielle 2027",
+  "title": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
   "createdAt": "2026-12-05T22:01:29.490Z",
   "storyDay": "2026-12-05",
   "articles": [
+    {
+      "id": "a8fb93ce7e9a",
+      "outletId": "le-monde",
+      "headline": "Présidentielle 2027 : un débat entre les candidats de la droite et du centre demandé par 187 parlementaires dans une tribune",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/06/presidentielle-2027-un-debat-entre-les-candidats-de-la-droite-et-du-centre-demande-par-187-parlementaires-dans-une-tribune_6818790_823448.html",
+      "publishedAt": "2026-12-06T07:51:02.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/25/170/0/2048/1024/644/322/60/0/ac4c5f8_upload-1-gto59tme2mtf-nz83520.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "e004789e9a8a",
       "outletId": "franceinfo",
@@ -75,20 +86,10 @@
     }
   ],
   "topicId": "84339d0cec45",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796454000000,
-      "end": 1796457600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796457600000,
       "end": 1796461200000,
@@ -318,24 +319,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796540400000,
+      "end": 1796544000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Cent quatre-vingt-sept parlementaires publient une tribune pour réclamer un débat en janvier entre figures de la droite et du centre.",
+      "Cette initiative vise à contrer la perspective d'un second tour de l'élection présidentielle 2027 opposant Jean-Luc Mélenchon à Marine Le Pen.",
+      "Le projet invite nommément Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard à confronter leurs programmes selon des règles strictes."
+    ],
     "centre": [
-      "Cent quatre-vingt-sept parlementaires publient une tribune pour exiger un « moment d’échange démocratique » en janvier entre David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe.",
-      "Cette initiative intervient dans le sillage de l'échec d'un dîner politique organisé par le président LR du Sénat Gérard Larcher.",
-      "Les signataires souhaitent confronter les projets des différents prétendants afin de proposer une alternative à un duel entre le Rassemblement national et La France insoumise."
+      "Un groupe de 187 parlementaires demande l'organisation d'un débat public entre quatre personnalités de la droite et du centre.",
+      "Cette proposition intervient dans le sillage de l'échec d'un dîner politique réuni par le président du Sénat Gérard Larcher.",
+      "L'événement est planifié pour le mois de janvier afin de permettre à David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe d'exposer leurs propositions."
     ],
     "droite": [
-      "Un groupe de cent quatre-vingt-sept parlementaires réclame l'organisation d'un débat entre David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe.",
-      "Cette démarche collective fait suite à l'échec de la tentative de rassemblement menée lors d'un dîner par le président LR du Sénat Gérard Larcher."
+      "Cent quatre-vingt-sept élus lancent un appel public en faveur d'un temps d'échange démocratique entre responsables de droite et du centre.",
+      "L'initiative fait suite à la tentative infructueuse de rassemblement initiée par le président du Sénat Gérard Larcher.",
+      "Le format s'adresse directement à David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe pour confronter leurs visions."
     ]
   },
   "differences": [
-    "Les médias centristes insistent sur l'objectif programmatique de l'appel, qui vise à bâtir une alternative face au risque d'un second tour polarisé.",
-    "Le quotidien de droite met en avant l'échec de la tentative initiale de conciliation menée par Gérard Larcher au Sénat."
+    "Le camp de gauche (centre gauche) insiste particulièrement sur la menace d'un second tour polarisé entre le Rassemblement national et La France insoumise pour justifier la démarche.",
+    "Le camp centré met l'accent sur le contexte institutionnel en reliant directement cette tribune aux suites de l'échec du dîner organisé par Gérard Larcher au Sénat.",
+    "Le camp de droite met en avant la notion de débat démocratique et s'attarde sur le profil des quatre personnalités interpellées sans mentionner explicitement le duel redouté avec les extrêmes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-06T06:01:29.116Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-06T08:01:35.773Z"
 }
