@@ -108,7 +108,12 @@ export function StorySummaries({
             ]}
             sliderStyle={
               Platform.OS === 'android'
-                ? { borderRadius: CONTROL_HEIGHT / 2 - 2 }
+                ? {
+                    borderRadius: CONTROL_HEIGHT / 2 - 2,
+                    // The replica's thumb ships a shadow; the UI is flat.
+                    elevation: 0,
+                    shadowOpacity: 0,
+                  }
                 : undefined
             }
             tintColor={
