@@ -1,10 +1,32 @@
 {
   "id": "351d820919ee",
   "slug": "philippe-diallo-candidate-a-la-presidence-de-la-fifa",
-  "title": "Philippe Diallo candidate à la présidence de la Fifa",
+  "title": "Philippe Diallo lance sa campagne pour la présidence de la Fifa face aux pays membres de l'UEFA",
   "createdAt": "2026-12-06T17:01:33.386Z",
   "storyDay": "2026-12-06",
   "articles": [
+    {
+      "id": "8591c9cf8b2d",
+      "outletId": "le-parisien",
+      "headline": "Élection à la Fifa : « Mon approche sera de la haute couture, pas du prêt-à-porter », Philippe Diallo a lancé sa campagne à Belfast",
+      "url": "https://www.leparisien.fr/sports/football/election-a-la-fifa-mon-approche-sera-de-la-haute-couture-pas-du-pret-a-porter-philippe-diallo-a-lance-sa-campagne-a-belfast-06-12-2026-U23PHMUQENGQVPTHQ6A3YDOWZM.php",
+      "publishedAt": "2026-12-06T18:01:24.533Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
+      "id": "f504a6709bb3",
+      "outletId": "le-jdd",
+      "headline": "«Nous allons gagner ce match» : le grand oral offensif de Philippe Diallo à Belfast",
+      "url": "https://www.lejdd.fr/sport/nous-allons-gagner-ce-match-le-grand-oral-offensif-de-philippe-diallo-a-belfast-190671",
+      "publishedAt": "2026-12-06T17:21:17.000Z",
+      "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/06/18/sipa_ap23078942_000008.jpg?VersionId=04LSUBrTtI_vdU2xstT5bm0uTzY1SCD0",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
     {
       "id": "adc3ad43e6a1",
       "outletId": "le-figaro",
@@ -12,7 +34,7 @@
       "url": "https://www.lefigaro.fr/sports/football/presidence-de-la-fifa-philippe-diallo-lance-sa-campagne-et-denonce-une-crise-morale-20261206",
       "publishedAt": "2026-12-06T16:56:43.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/06/ec2bc3c24e7a93b1145602ff8c482874e34d9685f8793fdff964fe33fb02315c.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -30,30 +52,10 @@
     }
   ],
   "topicId": "351d820919ee",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796490000000,
-      "end": 1796493600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796493600000,
-      "end": 1796497200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796497200000,
       "end": 1796500800000,
@@ -273,6 +275,51 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1796576400000,
+      "end": 1796580000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1796580000000,
+      "end": 1796583600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Philippe Diallo a prononcé à Belfast un discours de vingt minutes marquant le lancement officiel de sa campagne face à Gianni Infantino.",
+      "Le président de la Fédération française de football a estimé que « la confiance a été brisée » au sein de l'instance internationale.",
+      "Cette prise de parole s'est déroulée devant les pays membres de l'UEFA juste avant le tirage au sort des qualifications pour l'Euro 2028."
+    ],
+    "centre": [
+      "Philippe Diallo a tenu son premier discours de candidat à la présidence de la Fifa à Belfast, en Irlande du Nord, devant les dirigeants du football européen.",
+      "Il a comparé son projet à de « la haute couture, pas du prêt-à-porter » pour se démarquer des méthodes actuelles.",
+      "Le président de la FFF s'est positionné en opposant direct au président sortant Gianni Infantino."
+    ],
+    "droite": [
+      "Philippe Diallo a prononcé un grand oral offensif en anglais pendant plus de vingt minutes devant les instances européennes à Belfast.",
+      "Le candidat à la tête de la Fifa a réclamé publiquement la fin « du pouvoir d'un seul homme » en visant le bilan de Gianni Infantino.",
+      "Il a profité de ce déplacement pour dévoiler l'identité de son directeur de campagne et envoyer des messages ciblés aux fédérations africaines."
+    ]
+  },
+  "differences": [
+    "Le camp centre-gauche insiste sur la rupture de confiance institutionnelle et le contexte sportif du tirage au sort de l'Euro 2028.",
+    "Le camp centre privilégie une approche technique et mesurée en soulignant la méthode artisanale revendiquée par le candidat.",
+    "Le camp droite adopte un ton résolument combatif en mettant en avant les attaques directes contre la gouvernance centralisée de Gianni Infantino."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-06T18:01:24.533Z"
 }
