@@ -28,7 +28,7 @@ export default function PaywallBadge({
     if (paywall !== 'full') return null;
     return (
       <span
-        className="pointer-events-none absolute inset-x-0 bottom-0 rounded-b-md bg-canvas/85 px-1.5 py-1 text-center text-[10px] leading-tight text-ink opacity-100 backdrop-blur-sm transition-opacity duration-150 ease-out md:opacity-0 md:group-hover/article:opacity-100 md:group-focus-within/article:opacity-100"
+        className="pointer-events-none absolute inset-x-0 bottom-0 rounded-b-2xl [corner-shape:squircle] bg-canvas/85 px-1.5 py-1 text-center text-[10px] leading-tight text-ink opacity-100 backdrop-blur-sm transition-opacity duration-150 ease-out md:opacity-0 md:group-hover/article:opacity-100 md:group-focus-within/article:opacity-100"
         role="note"
       >
         {label}

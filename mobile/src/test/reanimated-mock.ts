@@ -29,6 +29,8 @@ export const reanimatedMock = {
   // Layout animations: no-op descriptors, durations accepted and dropped.
   FadeInDown: { duration: () => ({}) },
   FadeOutUp: { duration: () => ({}) },
+  // The follow-ups' reveal (issue #223).
+  FadeIn: { duration: () => ({ reduceMotion: () => ({}) }) },
 
   useSharedValue: <T>(initial: T): SharedValue<T> => ({ value: initial }),
   // The style at rest: the updater runs once, its animations already

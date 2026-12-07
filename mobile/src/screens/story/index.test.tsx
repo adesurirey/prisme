@@ -268,7 +268,7 @@ describe('the story screen (issues #199, #204)', () => {
 
       // The Edition no longer carries the Story; the page is unchanged.
       expect(screen.getByTestId('story-body')).toBeTruthy();
-      expect(screen.getByText(/budget 2027/i)).toBeTruthy();
+      expect(screen.getAllByText(/budget 2027/i).length).toBeGreaterThan(0);
       expect(screen.queryByTestId('story-gone')).toBeNull();
     } finally {
       AppState.addEventListener = original;
@@ -498,7 +498,7 @@ describe('opening a Story the Edition does not carry (issue #208)', () => {
 
     await render(storyTree(DAY, SLUG, client));
 
-    await waitFor(() => screen.getByText(/budget 2027/i));
+    await waitFor(() => screen.getAllByText(/budget 2027/i));
     expect(client.readStoryCache).not.toHaveBeenCalled();
     expect(client.resolveStory).not.toHaveBeenCalled();
   });

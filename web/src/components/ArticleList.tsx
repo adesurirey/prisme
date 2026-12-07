@@ -143,10 +143,10 @@ function Row({
         href={article.url}
         rel="noopener noreferrer"
         target="_blank"
-        className="group/article flex items-center gap-3 rounded-2xl px-5 py-5"
+        className="group/article flex items-start gap-3 rounded-2xl px-5 py-5"
       >
         <ArticleRow article={article} headline={headline} outlet={outlet} />
-        <div className="relative shrink-0 self-center">
+        <div className="relative shrink-0 self-start">
           <StoryImage
             article={article}
             outlet={outlet}

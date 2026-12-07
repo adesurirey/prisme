@@ -21,12 +21,18 @@ import { useRipple } from '@/theme';
 export function CardPressable({
   accessibilityLabel,
   accessibilityHint,
+  role = 'button',
+  expanded,
   onPress,
   style,
   children,
 }: {
   accessibilityLabel: string;
   accessibilityHint?: string;
+  /** A row that leaves the app is a link (issue #223). */
+  role?: 'button' | 'link';
+  /** A disclosure's state, announced with the button (issue #223). */
+  expanded?: boolean;
   onPress: () => void;
   style?: StyleProp<ViewStyle>;
   children: ReactNode;
@@ -34,7 +40,8 @@ export function CardPressable({
   const ripple = useRipple({ foreground: true });
   return (
     <Pressable
-      accessibilityRole="button"
+      accessibilityRole={role}
+      accessibilityState={expanded == null ? undefined : { expanded }}
       accessibilityLabel={accessibilityLabel}
       accessibilityHint={accessibilityHint}
       onPress={onPress}
