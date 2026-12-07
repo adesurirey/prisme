@@ -1,10 +1,21 @@
 {
   "id": "fa662225df76",
   "slug": "le-pilote-qui-avait-largue-des-tracts-au-dessus-de-cuba",
-  "title": "Le pilote qui avait largué des tracts au-dessus de Cuba disparaît dans un crash",
+  "title": "Le pilote qui avait largué des tracts au-dessus de Cuba disparaît dans un crash d'avion",
   "createdAt": "2026-12-07T05:01:31.729Z",
   "storyDay": "2026-12-07",
   "articles": [
+    {
+      "id": "618c4b70bda1",
+      "outletId": "tf1-info",
+      "headline": "Cuba : le pilote de l'avion qui lançait des tracts au-dessus de La Havane porté disparu après un crash",
+      "url": "https://www.tf1info.fr/international/cuba-le-pilote-de-l-avion-qui-lancait-des-tracts-au-dessus-de-la-havane-porte-disparu-apres-un-crash-2480305.html",
+      "publishedAt": "2026-12-07T07:23:25.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/681/cuba-illustration-1a7a6b-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "e928a8ee094c",
       "outletId": "bfmtv",
@@ -52,20 +63,10 @@
     }
   ],
   "topicId": "786769bdeed1",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796540400000,
-      "end": 1796544000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796544000000,
       "end": 1796547600000,
@@ -295,6 +296,43 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1796626800000,
+      "end": 1796630400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le pilote canadien Steven Edwin Mylrea, âgé de 37 ans, est porté disparu à la suite d'un accident d'avion.",
+      "L'appareil se serait abîmé dans la zone marécageuse des Everglades, dans le sud de la Floride.",
+      "Les autorités ont confirmé la disparition en s'appuyant sur des rapports de médias américains."
+    ],
+    "centre": [
+      "Le pilote responsable d'un largage de tracts politiques au-dessus de La Havane est porté disparu après un crash.",
+      "Le président cubain Miguel Diaz-Canel a dénoncé cette opération en la qualifiant d'escalade agressive.",
+      "Les tracts incitaient la population locale à réclamer l'indépendance de l'île.",
+      "L'appareil s'est écrasé dans une zone marécageuse des États-Unis et le pilote a été déclaré introuvable."
+    ],
+    "droite": [
+      "Le Canadien Steven Edwin Mylrea, âgé de 37 ans, a fait l'objet d'une interpellation en Floride après un premier vol au-dessus de La Havane.",
+      "Le pilote menait une opération de largage de tracts appelant à l'indépendance de Cuba.",
+      "Il est désormais porté disparu après le crash de son appareil dans les Everglades.",
+      "Les services de secours et les autorités locales ignorent encore le lieu exact de l'accident."
+    ]
+  },
+  "differences": [
+    "Le camp gauche se focalise strictement sur l'identité du pilote canadien et sa disparition dans les Everglades en s'appuyant sur les sources américaines.",
+    "Le camp centre élargit le récit en intégrant la dimension politique immédiate, notamment la réaction du président cubain Miguel Diaz-Canel qualifiant l'opération d'escalade agressive.",
+    "Le camp droite insiste particulièrement sur le parcours récent du pilote, mentionnant son interpellation préalable en Floride et soulignant l'incertitude quant à la localisation précise du crash."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-07T08:01:24.923Z"
 }
