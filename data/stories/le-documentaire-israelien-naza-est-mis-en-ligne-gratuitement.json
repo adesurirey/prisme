@@ -6,6 +6,28 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "c7dc3b4c082d",
+      "outletId": "franceinfo",
+      "headline": "Le documentaire israélien \"Naza\" désormais disponible gratuitement en ligne",
+      "url": "https://www.franceinfo.fr/culture/cinema/le-documentaire-israelien-naza-desormais-disponible-gratuitement-en-ligne_8317959.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-07T08:50:56.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/kpi5zR9mevSRajbiS6TsZU3RhN4/0x17:4720x2672/432x243/filters:format(jpg)/2026/12/07/6b166dda78af2963747395.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
+      "id": "77a6425956e7",
+      "outletId": "le-monde",
+      "headline": "Le documentaire « Naza » sur les frappes israéliennes à Gaza disponible en streaming gratuit",
+      "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/07/le-documentaire-naza-sur-les-frappes-israeliennes-a-gaza-disponible-en-streaming-gratuit_6819085_6325529.html",
+      "publishedAt": "2026-12-07T08:25:17.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/06/456/0/5472/2736/644/322/60/0/4d8588d_ftp-1-owbomskyjipt-afp-d9m99nm.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "6ba3b0b00d16",
       "outletId": "humanite",
       "headline": "« Naza » de Yuval Abraham et Rachel Szor : le documentaire israélien qui sonde les exécutants du génocide à Gaza, disponible gratuitement",
@@ -52,20 +74,10 @@
     }
   ],
   "topicId": "01f66ab8f823",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796544000000,
-      "end": 1796547600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796547600000,
       "end": 1796551200000,
@@ -295,6 +307,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796630400000,
+      "end": 1796634000000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le documentaire « Naza », réalisé par Yuval Abraham et Rachel Szor, est mis en ligne gratuitement à partir du 7 décembre sur le site du « Guardian ».",
+      "Le film recueille les témoignages anonymes de 24 soldats et agents israéliens impliqués dans des frappes à distance à Gaza.",
+      "Il met en lumière les mécanismes de la guerre et l'acceptation de dommages collatéraux qualifiés de génocidaires par la presse de gauche.",
+      "Les deux réalisateurs résident actuellement à Londres et n'ont pas pu retourner en Israël, où le film reste non diffusé."
+    ],
+    "centre": [
+      "Le documentaire « NAZA », primé à la Mostra de Venise, est accessible gratuitement en ligne dès ce lundi 7 décembre.",
+      "Il met en cause l'armée israélienne et l'accuse de tuer délibérément des civils dans la bande de Gaza.",
+      "Le film s'appuie sur le témoignage de 24 militaires et agents des services de renseignement travaillant sur les toits de Tel-Aviv.",
+      "Ses réalisateurs, installés à Londres, espèrent que cette diffusion mondiale gratuite suscitera un débat public inédit sur les méthodes militaires."
+    ],
+    "droite": [
+      "Le documentaire israélien « NAZA » est mis en ligne gratuitement à partir du 7 décembre.",
+      "Il a été tourné sur les toits de Tel-Aviv et donne la parole, sous couvert d'anonymat, à 24 soldats et membres des services de renseignement.",
+      "Le film détaille en particulier les systèmes de ciblage alimentés par l'intelligence artificielle qui sont utilisés pour mener les frappes à Gaza.",
+      "Ses réalisateurs résidant à Londres n'ont toujours pas regagné Israël depuis la sortie de leur œuvre."
+    ]
+  },
+  "differences": [
+    "La gauche qualifie explicitement le sujet de « mécanique génocidaire » et insiste sur les responsabilités humaines des militaires dans le « massacre des Gazaouis ».",
+    "Le centre retient la dimension controversée et primée du film, en se focalisant sur l'accusation portée contre l'armée israélienne de cibler des civils.",
+    "La droite adopte un angle technique et factuel, en mettant en avant l'utilisation de systèmes de ciblage par intelligence artificielle évoqués par les soldats."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-07T10:01:25.365Z"
 }
