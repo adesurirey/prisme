@@ -215,13 +215,13 @@ describe('the Classement page (issue #229)', () => {
     }
   });
 
-  test('each outlet shows its name, site badge, paywall badge and Leaning note', async () => {
+  test('each outlet row shows its name, site badge and paywall badge — its note and sources live on its own page', async () => {
     await renderClassement();
 
     const gauche = within(screen.getByTestId('leaning-group-gauche'));
     expect(gauche.getByText('Le Quotidien Rouge')).toBeTruthy();
+    expect(gauche.getByText('quotidien-rouge.fr')).toBeTruthy();
     expect(gauche.getByText('Partiellement payant')).toBeTruthy();
-    expect(gauche.getByText('Note de classement de g1.')).toBeTruthy();
     // No paywall, no badge.
     expect(gauche.getByText('Média g2')).toBeTruthy();
     expect(gauche.getAllByText('Partiellement payant')).toHaveLength(1);
@@ -231,76 +231,34 @@ describe('the Classement page (issue #229)', () => {
       ),
     ).toBeTruthy();
 
-    // The badge wears the short domain and opens the site.
+    // Hairlines between the rows, none around them.
+    expect(gauche.getAllByTestId('inset-group-separator')).toHaveLength(1);
+    expect(
+      within(screen.getByTestId('leaning-group-droite')).getAllByTestId(
+        'inset-group-separator',
+      ),
+    ).toHaveLength(3);
+
+    expect(screen.queryByText('Note de classement de g1.')).toBeNull();
+    expect(screen.queryByText('Sources et audience')).toBeNull();
+    expect(screen.queryByText('Source A sur g1')).toBeNull();
+  });
+
+  test('pressing an outlet row pushes its page — the whole row is the target', async () => {
+    await renderClassement();
+
+    const gauche = within(screen.getByTestId('leaning-group-gauche'));
+    await fireEvent.press(gauche.getByText('Le Quotidien Rouge'));
+    // The site badge is part of the row, not a link of its own.
     await fireEvent.press(gauche.getByText('quotidien-rouge.fr'));
-    expect(openedUrls()).toEqual(['https://www.quotidien-rouge.fr/']);
-  });
-
-  test('each outlet’s « Sources et audience » starts collapsed and toggles on its own', async () => {
-    await renderClassement();
-
-    const gauche = within(screen.getByTestId('leaning-group-gauche'));
-    const [toggle, otherToggle] = gauche.getAllByText('Sources et audience');
-    expect(screen.queryByText('Source A sur g1')).toBeNull();
-    expect(screen.queryByText(/^Audience/)).toBeNull();
-
-    await fireEvent.press(toggle!);
-
-    expect(screen.getByText('Source A sur g1')).toBeTruthy();
-    expect(screen.getByText('— Auteur A, 2026')).toBeTruthy();
-    expect(screen.getByText('Ce que dit la source A sur g1.')).toBeTruthy();
-    // An undated source drops the comma.
-    expect(screen.getByText('— Auteur B')).toBeTruthy();
-    expect(
-      screen.getByText('Audience : ACPM : 12e rang, 3 millions de visites.'),
-    ).toBeTruthy();
-    expect(
-      screen.getByText(
-        'Fouille de textes et de données (TDM) : opposition déclarée, vérifié le 6 novembre 2026',
-      ),
-    ).toBeTruthy();
-    // The other outlet stays collapsed.
-    expect(screen.queryByText('Source A sur g2')).toBeNull();
-
-    await fireEvent.press(otherToggle!);
-    expect(screen.getByText('Audience : Audience de g2.')).toBeTruthy();
-    expect(
-      screen.getByText(
-        'Fouille de textes et de données (TDM) : aucune opposition déclarée, vérifié le 6 novembre 2026',
-      ),
-    ).toBeTruthy();
-
-    // A second press folds it back.
-    await fireEvent.press(toggle!);
-    expect(screen.queryByText('Source A sur g1')).toBeNull();
-  });
-
-  test('a blocked TDM probe reads « non déterminé » with its own check date', async () => {
-    await renderClassement();
-
-    const centre = within(screen.getByTestId('leaning-group-centre'));
-    await fireEvent.press(centre.getAllByText('Sources et audience')[1]!);
-
-    expect(
-      screen.getByText(
-        'Fouille de textes et de données (TDM) : non déterminé, vérifié le 16 octobre 2026',
-      ),
-    ).toBeTruthy();
-  });
-
-  test('source titles and audience figures open in the in-app browser', async () => {
-    await renderClassement();
-
-    const gauche = within(screen.getByTestId('leaning-group-gauche'));
-    await fireEvent.press(gauche.getAllByText('Sources et audience')[0]!);
-
-    await fireEvent.press(screen.getByText('Source B sur g1'));
     await fireEvent.press(
-      screen.getByText('ACPM : 12e rang, 3 millions de visites.'),
+      within(screen.getByTestId('leaning-group-droite')).getByText('Média d4'),
     );
-    expect(openedUrls()).toEqual([
-      'https://source-b.example/g1',
-      'https://www.acpm.fr/classements',
+    expect(mockPush.mock.calls).toEqual([
+      ['/classement/g1'],
+      ['/classement/g1'],
+      ['/classement/d4'],
     ]);
+    expect(openedUrls()).toEqual([]);
   });
 });
