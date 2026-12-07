@@ -6,6 +6,18 @@
   "storyDay": "2026-12-06",
   "articles": [
     {
+      "id": "da9b3442bbb8",
+      "outletId": "le-figaro",
+      "headline": "Paris : les images des importantes inondations près de la tour Eiffel après la rupture d’une canalisation, le RER C perturbé",
+      "url": "https://www.lefigaro.fr/conjoncture/paris-les-images-d-importantes-inondations-pres-de-la-tour-eiffel-apres-la-rupture-d-une-canalisation-le-rer-c-perturbe-20261207",
+      "publishedAt": "2026-12-07T06:46:33.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/07/486cceb3c493d4c7a42b96432bdf2b54c48d5623f58e6ccdbd46d199987e8ade.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "5cb4664b6807",
       "outletId": "le-parisien",
       "headline": "Rupture de canalisation à Paris : la gare du RER C de Champ-de-Mars - tour Eiffel non desservie « jusqu’à nouvel avis »",
@@ -74,7 +86,7 @@
     }
   ],
   "topicId": "5df51c1d12db",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -314,28 +326,28 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "centre": [
-      "Une canalisation d'eau potable a rompu à proximité du quai Jacques-Chirac et de l'avenue de Suffren, provoquant des inondations.",
-      "Plusieurs milliers de foyers parisiens ont subi des coupures d'eau avant que l'alimentation ne soit rétablie.",
-      "Le trafic du RER C a été fortement perturbé et la gare Champ-de-Mars - Tour Eiffel est restée fermée."
+      "Une canalisation d'eau potable a rompu à Paris, inondant les 7e et 15e arrondissements et privant des milliers de foyers d'eau.",
+      "Le trafic du RER C a été fortement perturbé, la station Champ-de-Mars - Tour Eiffel restant fermée jusqu'à nouvel avis.",
+      "L'alimentation en eau a rapidement été rétablie par les services compétents, tandis que les pompiers ont pompé l'eau des souterrains."
     ],
     "droite": [
-      "Une canalisation a cédé dans le 7e arrondissement de Paris, inondant des rues et l'accès à la Tour Eiffel.",
-      "Des milliers d'usagers ont été privés d'eau potable et de nombreux commerces ont subi des dégâts considérables.",
-      "Les sapeurs-pompiers sont intervenus sur les lieux pour faire face aux inondations et sécuriser la zone."
+      "Une canalisation du réseau d'eau potable a cédé dans le 7e arrondissement à l'angle du quai Jacques-Chirac et de l'avenue de Suffren.",
+      "L'incident a provoqué des inondations, perturbé la circulation et rendu l'accès à la Tour Eiffel impossible.",
+      "Les sapeurs-pompiers sont intervenus pour maîtriser la fuite qui a engendré des dégâts considérables dans de nombreux commerces."
     ]
   },
   "differences": [
-    "La presse du centre adopte un angle factuel et institutionnel, mettant en avant la rapidité du rétablissement de l'eau et l'impact logistique sur le RER C.",
-    "La presse de droite insiste sur le caractère impressionnant de l'incident et lourd de conséquences pour les commerces locaux du 7e arrondissement."
+    "Le camp du centre met l'accent sur l'impact global pour les usagers, soulignant le rétablissement rapide de l'eau et la fermeture prolongée de la station de RER C.",
+    "Le camp de droite privilégie un angle visuel et localisé, insistant sur les dégâts matériels importants dans les commerces et l'impossibilité d'accéder à la Tour Eiffel."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-06T21:01:31.117Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-07T07:01:34.251Z"
 }

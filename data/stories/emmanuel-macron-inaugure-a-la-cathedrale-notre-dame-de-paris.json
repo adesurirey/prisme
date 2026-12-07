@@ -6,6 +6,18 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "cbb7012b85bb",
+      "outletId": "le-monde",
+      "headline": "Notre-Dame de Paris : Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale, voulus par l’Eglise mais critiqués par les défenseurs du patrimoine",
+      "url": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html",
+      "publishedAt": "2026-12-07T06:28:25.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/07/288/0/8640/4320/644/322/60/0/d62d41c_upload-1-jxgznxcwdidn-ap25344416805294.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "culture",
+      "everFrontPage": true
+    },
+    {
       "id": "320db589dfec",
       "outletId": "cnews",
       "headline": "Notre-Dame de Paris : malgré la polémique, les vitraux contemporains dévoilés ce lundi en présence d'Emmanuel Macron",
@@ -51,20 +63,10 @@
     }
   ],
   "topicId": "e6c21a79de60",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796536800000,
-      "end": 1796540400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796540400000,
       "end": 1796544000000,
@@ -294,6 +296,41 @@
         "droite": 2
       },
       "total": 4
+    },
+    {
+      "start": 1796623200000,
+      "end": 1796626800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le chef de l'Etat et l'archevêque de Paris, Laurent Ulrich, ont conjointement voulu l'installation de ces nouveaux vitraux.",
+      "Le projet de ces imposants vitraux symbolisant chacun un verset de la Pentecôte a pris forme au lendemain de l'incendie de la cathédrale.",
+      "Le Monde note que cette initiative suscite l'opposition des défenseurs du patrimoine."
+    ],
+    "centre": [
+      "Six nouveaux vitraux contemporains sont inaugurés ce lundi 7 décembre à Notre-Dame de Paris par Emmanuel Macron et l'archevêque Laurent Ulrich.",
+      "L'artiste Claire Tabouret et l'Atelier Simon-Marq ont conçu ces verrières de l'allée de la Pentecôte.",
+      "La Croix a pu découvrir ces œuvres en avant-première, tandis que BFMTV et Europe 1 soulignent le caractère très controversé de cette étape de reconstruction."
+    ],
+    "droite": [
+      "Emmanuel Macron inaugure ce lundi les six vitraux contemporains créés par l'artiste Claire Tabouret pour la cathédrale Notre-Dame de Paris.",
+      "Ces œuvres monumentales de sept mètres de haut remplacent celles de Viollet-le-Duc dans les chapelles du bas-côté sud.",
+      "Les médias de droite rappellent que cette commande publique, soutenue par le président et l'archevêque Mgr Laurent Ulrich, provoque de vives critiques et divise le monde du patrimoine."
+    ]
+  },
+  "differences": [
+    "Le Monde met en avant l'opposition des défenseurs du patrimoine face à une volonté conjointe de l'Elysée et de l'archevêché.",
+    "La Croix privilégie une approche artistique et culturelle en dévoilant les œuvres en avant-première, tandis que BFMTV et Europe 1 insistants sur le contexte de controverse.",
+    "CNews et Europe 1 insistent sur la polémique et la rupture avec les monuments historiques en remplaçant les verrières de Viollet-le-Duc."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-07T07:01:34.251Z"
 }
