@@ -837,3 +837,24 @@ describe('the story header (issue #221)', () => {
     ).toBeTruthy();
   });
 });
+
+// --- The coverage chronology (issue #224) -----------------------------------
+
+describe('the coverage chronology (issue #224)', () => {
+  test('sits between the Article heading and the list', async () => {
+    await renderHeader(budget);
+
+    const markers = collectMarkers(screen.toJSON() as MarkerNode);
+    expect(markers).toContain('3 articles');
+    const chart = markers.indexOf('activity-chart');
+    expect(chart).toBeGreaterThan(markers.indexOf('3 articles'));
+    expect(chart).toBeLessThan(markers.indexOf('article-list'));
+  });
+
+  test('absent when the Story carries no activity', async () => {
+    await renderHeader({ ...budget, activity: undefined });
+
+    expect(screen.queryByTestId('activity-chart')).toBeNull();
+    expect(screen.getByTestId('article-list')).toBeTruthy();
+  });
+});

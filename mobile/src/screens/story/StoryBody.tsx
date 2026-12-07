@@ -4,7 +4,8 @@
  * bottom: the hero photo (only when the Story has an image), then in
  * the text gutter the title block, the coverage block and the
  * published line. After them the Résumés and Comparaison (#222). Each block is its
- * own component here — the Articles (#223) and the chart (#182) add siblings.
+ * own component here. Then the Articles (#223): their heading, the
+ * coverage chronology (#224) when the Story carries its bins, the list.
  *
  * One credit dismissal for the page: a drag folds the unfolded
  * « Photo : <Outlet> » pill (credit-dismissal.ts).
@@ -21,6 +22,7 @@ import {
 } from '@/cards/credit-dismissal';
 import { screenContentTop } from '@/chrome/metrics';
 
+import { ActivityChart } from './ActivityChart';
 import { ArticleHeading, ArticleList } from './ArticleList';
 import { HeroImage } from './HeroImage';
 import { PublishedLine } from './PublishedLine';
@@ -83,6 +85,11 @@ export function StoryBody({
             row; the heading and rows carry the gutter themselves. */}
         <View style={styles.articles}>
           <ArticleHeading articles={story.articles} />
+          {story.activity && (
+            <View style={styles.chart}>
+              <ActivityChart bins={story.activity} />
+            </View>
+          )}
           <ArticleList articles={story.articles} outletsById={outletsById} />
         </View>
       </ScrollView>
@@ -94,6 +101,8 @@ const styles = StyleSheet.create({
   text: { paddingHorizontal: 20 },
   // mt-10 (the web's section).
   articles: { marginTop: 40 },
+  // In the gutter, mb-5 before the list.
+  chart: { paddingHorizontal: 20, marginBottom: 20 },
   // pt-4 under the photo, or under Android's bar edge.
   belowEdge: { paddingTop: 16 },
 });

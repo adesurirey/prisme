@@ -26,6 +26,9 @@ importers:
       '@lodev09/react-native-true-sheet':
         specifier: ^4.1.0
         version: 4.1.0(6d46470a1b67dde5cd54468d4d692b2c)
+      '@prisme/charts':
+        specifier: workspace:*
+        version: link:../packages/charts
       '@prisme/domain':
         specifier: workspace:*
         version: link:../packages/domain
