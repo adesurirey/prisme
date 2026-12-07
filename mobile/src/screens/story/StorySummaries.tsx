@@ -91,7 +91,17 @@ export function StorySummaries({
       <View style={wide ? styles.controlsWide : undefined}>
         <View
           accessibilityLabel="Le sujet par tendance"
-          style={wide ? styles.controlWide : undefined}
+          // The track is ours, not the control's (like SortSwitcher): a
+          // backgroundColor on iOS's UISegmentedControl gets blended
+          // into its own fill and squares the corners, so the control
+          // goes transparent and this capsule paints toggleTrack. iOS
+          // still draws its tertiarySystemFill over a transparent
+          // control — that fill alone is the track there.
+          style={[
+            styles.track,
+            Platform.OS !== 'ios' && { backgroundColor: theme.toggleTrack },
+            wide && styles.controlWide,
+          ]}
         >
           <SegmentedControl
             testID="summaries-control"
@@ -116,6 +126,7 @@ export function StorySummaries({
                   }
                 : undefined
             }
+            backgroundColor="transparent"
             tintColor={
               theme[comparing ? defaultGroup(counts, summaries) : active]
             }
@@ -240,6 +251,7 @@ const styles = StyleSheet.create({
   section: { marginTop: 40 },
   // The segment row and the button share one height — the pills' capsule.
   control: { height: CONTROL_HEIGHT },
+  track: { borderRadius: CONTROL_HEIGHT / 2, overflow: 'hidden' },
   // sm:flex-row sm:items-center sm:gap-2.5.
   controlsWide: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   controlWide: { width: 300 },
