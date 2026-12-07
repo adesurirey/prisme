@@ -112,15 +112,20 @@ describe('Home', () => {
       StyleSheet.flatten(
         screen.getByTestId('stories-brulant').props.contentContainerStyle,
       );
+    // iOS: the clearance is an inset (the pull spinner lands below the
+    // header), not padding.
+    const inset = () =>
+      screen.getByTestId('stories-brulant').props.contentInset;
+    expect(padding().paddingTop).toBe(0);
     // Default text size: the old geometry, nothing moves.
-    expect(padding().paddingTop).toBe(59 + 0 + 50 + 12);
+    expect(inset().top).toBe(59 + 0 + 50 + 12);
     expect(padding().paddingBottom).toBe(34 + 72);
 
     // Largest text size: the title block outgrows its default.
     await fireEvent(screen.getByTestId('title-block'), 'layout', {
       nativeEvent: { layout: { x: 0, y: 0, width: 393, height: 150 } },
     });
-    expect(padding().paddingTop).toBe(59 + 0 + 150 + 12);
+    expect(inset().top).toBe(59 + 0 + 150 + 12);
   });
 
   it('keeps the rendered Edition when pull-to-refresh fails offline', async () => {
@@ -208,7 +213,7 @@ describe('Home', () => {
     });
 
     expect(scrollToOffset).toHaveBeenCalledWith({
-      offset: 0,
+      offset: -(59 + 50 + 12),
       animated: false,
     });
   });
@@ -323,7 +328,7 @@ describe('Home', () => {
     });
 
     expect(scrollToOffset).toHaveBeenCalledWith({
-      offset: 0,
+      offset: -(59 + 50 + 12),
       animated: false,
     });
   });
@@ -605,11 +610,9 @@ describe('Home', () => {
       await renderHome(client);
       await screen.findByText('Dernier point à 14h');
 
-      expect(
-        StyleSheet.flatten(
-          screen.getByTestId('stories-brulant').props.contentContainerStyle,
-        ).paddingTop,
-      ).toBe(59 + 50 + 12);
+      expect(screen.getByTestId('stories-brulant').props.contentInset.top).toBe(
+        59 + 50 + 12,
+      );
     });
 
     it('shows no hero in a sort whose first Story has no image', async () => {
@@ -619,11 +622,9 @@ describe('Home', () => {
       await fireEvent.press(screen.getByTestId('sort-segment-2'));
 
       expect(screen.queryByTestId('hero-badge-slot')).toBeNull();
-      expect(
-        StyleSheet.flatten(
-          screen.getByTestId('stories-nouveau').props.contentContainerStyle,
-        ).paddingTop,
-      ).toBe(59 + 50 + 12);
+      expect(screen.getByTestId('stories-nouveau').props.contentInset.top).toBe(
+        59 + 50 + 12,
+      );
     });
 
     it('a tap on the hero pushes the story route', async () => {

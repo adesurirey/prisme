@@ -26,7 +26,7 @@ import {
   CreditDismissalContext,
   createCreditDismissal,
 } from '@/cards/credit-dismissal';
-import { screenContentTop } from '@/chrome/metrics';
+import { headerClearance, screenContentTop } from '@/chrome/metrics';
 
 import { ActivityChart } from './ActivityChart';
 import { ArticleHeading, ArticleList } from './ArticleList';
@@ -56,6 +56,8 @@ export function StoryBody({
   const dismissal = useMemo(createCreditDismissal, []);
   const image = pickStoryImage(story);
   const hero = image != null;
+  const top = screenContentTop(insets.top);
+  const clearance = headerClearance(top);
 
   return (
     <CreditDismissalContext.Provider value={dismissal}>
@@ -67,17 +69,20 @@ export function StoryBody({
             onRefresh={onRefresh}
             // Android's spinner starts behind the fixed header: drop it
             // to where the content starts (the home's offset).
-            progressViewOffset={screenContentTop(insets.top)}
+            progressViewOffset={top}
           />
         }
+        {...clearance.scrollProps}
         onScroll={(event) =>
-          onScrolledChange(event.nativeEvent.contentOffset.y > 0)
+          onScrolledChange(
+            event.nativeEvent.contentOffset.y > clearance.restOffset,
+          )
         }
         onScrollBeginDrag={dismissal.dismiss}
         scrollEventThrottle={16}
         contentContainerStyle={{
           // Below the pills (iOS), at the bar's edge (Android).
-          paddingTop: screenContentTop(insets.top),
+          paddingTop: clearance.paddingTop,
           paddingBottom: insets.bottom + 32,
         }}
       >

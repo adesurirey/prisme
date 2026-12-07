@@ -168,6 +168,34 @@ export function screenContentTop(insetTop: number): number {
     : contentTopClearance(insetTop);
 }
 
+/** How a scroll view keeps its content clear of the fixed header.
+ *  iOS draws the pull spinner above the content's origin, so padding
+ *  would leave it behind the header: the clearance is an inset instead,
+ *  and the view rests at `-top` (not 0). Android keeps plain padding
+ *  (its spinner takes `progressViewOffset`). */
+export function headerClearance(top: number): {
+  /** Spread onto the ScrollView / FlatList. */
+  scrollProps: {
+    contentInset?: { top: number };
+    contentOffset?: { x: number; y: number };
+  };
+  /** The container's `paddingTop`. */
+  paddingTop: number;
+  /** The scroll offset at which the content rests at its top. */
+  restOffset: number;
+} {
+  return Platform.OS === 'android'
+    ? { scrollProps: {}, paddingTop: top, restOffset: 0 }
+    : {
+        scrollProps: {
+          contentInset: { top },
+          contentOffset: { x: 0, y: -top },
+        },
+        paddingTop: 0,
+        restOffset: -top,
+      };
+}
+
 /** Where the home lists end: above the floating switcher (iOS);
  *  Android's sorts are tabs up top, so only the breathing gap. */
 export function homeContentBottom(insetBottom: number): number {

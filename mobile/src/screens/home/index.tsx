@@ -46,6 +46,7 @@ import { hasHeroImage, StoryHero } from '@/cards/StoryHero';
 import { BurgerTile } from '@/chrome/BurgerTile';
 import { HomeHeader } from '@/chrome/HomeHeader';
 import {
+  headerClearance,
   homeContentBottom,
   homeContentTop,
   SWITCHER_BOTTOM_OFFSET,
@@ -279,9 +280,16 @@ export function Home() {
   const scrollState = useRef<'idle' | 'dragging' | 'settling'>('idle');
   const pendingReset = useRef<number | null>(null);
 
+  const { restOffset } = headerClearance(
+    homeContentTop(insets.top, headerBlock),
+  );
+
   const resetToTop = (index: number) => {
     if (scrollState.current === 'idle') {
-      listRefs.current[index]?.scrollToOffset({ offset: 0, animated: false });
+      listRefs.current[index]?.scrollToOffset({
+        offset: restOffset,
+        animated: false,
+      });
     } else {
       // Mid-settle: wait for idle, then reset the landed page —
       // never yank the page under a settling finger.
@@ -316,7 +324,10 @@ export function Home() {
     if (scrollState.current === 'idle' && pendingReset.current !== null) {
       const index = pendingReset.current;
       pendingReset.current = null;
-      listRefs.current[index]?.scrollToOffset({ offset: 0, animated: false });
+      listRefs.current[index]?.scrollToOffset({
+        offset: restOffset,
+        animated: false,
+      });
     }
   };
 
@@ -366,7 +377,8 @@ export function Home() {
           const all = lists[sort.key];
           const shown = visibleCount(all.length, batches[sort.key]);
           const hasHero = all.length > 0 && hasHeroImage(all[0]);
-          const headerClearance = homeContentTop(insets.top, headerBlock);
+          const contentTop = homeContentTop(insets.top, headerBlock);
+          const clearance = headerClearance(contentTop);
           return (
             <AnimatedFlatList
               key={sort.key}
@@ -382,7 +394,7 @@ export function Home() {
               // hairline; a neighbour settling off-screen never does.
               onScroll={(event) => {
                 if (index === sortIndex) {
-                  setScrolled(event.nativeEvent.contentOffset.y > 0);
+                  setScrolled(event.nativeEvent.contentOffset.y > restOffset);
                 }
               }}
               scrollEventThrottle={16}
@@ -399,20 +411,21 @@ export function Home() {
               }}
               // Android's spinner starts at the screen top, behind the
               // fixed header: drop it to where the content starts.
-              progressViewOffset={headerClearance}
+              progressViewOffset={contentTop}
               // iOS draws the scroll indicator from the very top, behind
               // the fixed header: start it where the content starts. iOS
               // already adds the safe-area top to the indicator inset
               // (automaticallyAdjustsScrollIndicatorInsets), so it is
               // left out here.
               scrollIndicatorInsets={{
-                top: headerClearance - insets.top,
+                top: contentTop - insets.top,
               }}
+              {...clearance.scrollProps}
               contentContainerStyle={{
                 // The fixed header sits here at rest (amending #196/#197);
                 // the content starts right below it and scrolls under the
                 // frost — the geometry is unchanged.
-                paddingTop: headerClearance,
+                paddingTop: clearance.paddingTop,
                 // The last row must clear the floating switcher (issue
                 // #197) — iOS's; Android's sorts are tabs up top.
                 paddingBottom: homeContentBottom(insets.bottom),

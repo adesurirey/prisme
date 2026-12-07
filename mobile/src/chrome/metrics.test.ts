@@ -5,6 +5,7 @@ import {
   contentBottomClearance,
   contentTopClearance,
   HEADER_ROW_HEIGHT,
+  headerClearance,
   homeBarBottom,
   homeContentBottom,
   homeContentTop,
@@ -64,6 +65,28 @@ describe('chrome metrics (issue #203)', () => {
       expect(homeContentTop(59, 120)).toBe(homeBarBottom(59, 120));
       // No floating switcher to clear — the breathing gap only.
       expect(homeContentBottom(34)).toBe(34 + 16);
+    } finally {
+      os.restore();
+    }
+  });
+
+  test('the header clearance: an inset on iOS (the spinner clears the header), padding on Android', () => {
+    expect(headerClearance(121)).toEqual({
+      scrollProps: {
+        contentInset: { top: 121 },
+        contentOffset: { x: 0, y: -121 },
+      },
+      paddingTop: 0,
+      restOffset: -121,
+    });
+
+    const os = jest.replaceProperty(Platform, 'OS', 'android');
+    try {
+      expect(headerClearance(121)).toEqual({
+        scrollProps: {},
+        paddingTop: 121,
+        restOffset: 0,
+      });
     } finally {
       os.restore();
     }
