@@ -1,5 +1,6 @@
+import { light } from '@prisme/tokens';
 import { fireEvent, render, screen } from '@testing-library/react-native';
-import { Share } from 'react-native';
+import { Share, StyleSheet } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ModeProvider } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
@@ -137,5 +138,19 @@ describe('the Méthode page (issue #229)', () => {
     expect(links).toHaveLength(2);
     for (const link of links) await fireEvent.press(link);
     expect(mockPush.mock.calls).toEqual([['/classement'], ['/classement']]);
+  });
+
+  test('links read in ink, semibold, never underlined, and dim while pressed', async () => {
+    await renderMethode();
+
+    const [link] = screen.getAllByText('« Classement politique des médias »');
+    const style = () => StyleSheet.flatten(link!.props.style);
+    expect(style()).toMatchObject({ color: light.ink, fontWeight: '600' });
+    expect(style().textDecorationLine ?? 'none').toBe('none');
+
+    await fireEvent(link!, 'pressIn');
+    expect(style().color).toBe(light.faint);
+    await fireEvent(link!, 'pressOut');
+    expect(style().color).toBe(light.ink);
   });
 });

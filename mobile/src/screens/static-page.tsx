@@ -68,10 +68,36 @@ export function Prose({ children }: { children: ReactNode }) {
   return <Text style={[styles.prose, { color: theme.prose }]}>{children}</Text>;
 }
 
-/** An inline link to the other static page, nested in a paragraph —
- *  the web's InlineLink: permanent underline in the text's own color
- *  (issue #229). A web link to a section anchor (`/methode/#angle-mort`)
- *  opens the page at its top: no scroll-to-anchor. */
+/** The inline link's look, nested in a paragraph (issue #229): the
+ *  web's hover state as its resting state — ink over the prose color,
+ *  semibold, no underline — dimmed to `faint` while pressed. A nested
+ *  `Text` is a span of its paragraph, not a view: it takes no opacity,
+ *  so the press feedback is a color. */
+function InlineLink({
+  onPress,
+  children,
+}: {
+  onPress: () => void;
+  children: ReactNode;
+}) {
+  const theme = useTheme();
+  const [pressed, setPressed] = useState(false);
+  return (
+    <Text
+      accessibilityRole="link"
+      onPress={onPress}
+      onPressIn={() => setPressed(true)}
+      onPressOut={() => setPressed(false)}
+      style={[styles.link, { color: pressed ? theme.faint : theme.ink }]}
+    >
+      {children}
+    </Text>
+  );
+}
+
+/** An inline link to the other static page. A web link to a section
+ *  anchor (`/methode/#angle-mort`) opens the page at its top: no
+ *  scroll-to-anchor (issue #229). */
 export function RouteLink({
   route,
   children,
@@ -80,20 +106,11 @@ export function RouteLink({
   children: ReactNode;
 }) {
   const router = useRouter();
-  return (
-    <Text
-      accessibilityRole="link"
-      onPress={() => router.push(route)}
-      style={styles.link}
-    >
-      {children}
-    </Text>
-  );
+  return <InlineLink onPress={() => router.push(route)}>{children}</InlineLink>;
 }
 
-/** An inline link out of the app, nested in a paragraph — the same
- *  underline as RouteLink; it opens in the in-app browser, as the
- *  Articles do (issue #229). */
+/** An inline link out of the app: it opens in the in-app browser, as
+ *  the Articles do (issue #229). */
 export function ExternalLink({
   url,
   children,
@@ -103,13 +120,9 @@ export function ExternalLink({
 }) {
   const theme = useTheme();
   return (
-    <Text
-      accessibilityRole="link"
-      onPress={() => void openArticle(url, theme)}
-      style={styles.link}
-    >
+    <InlineLink onPress={() => void openArticle(url, theme)}>
       {children}
-    </Text>
+    </InlineLink>
   );
 }
 
@@ -145,7 +158,7 @@ const styles = StyleSheet.create({
     marginVertical: 18,
   },
   prose: { fontSize: 16, lineHeight: 26 },
-  link: { textDecorationLine: 'underline' },
+  link: { fontWeight: '600' },
   // The content gap (14) plus this margin: the web's mt-10 between
   // sections; inside, the web's space-y-4.
   section: { marginTop: 26, gap: 16 },
