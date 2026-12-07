@@ -10,6 +10,7 @@
  * over the scroll beneath them (the home's own ordering, issue #196).
  */
 
+import { useRouter } from 'expo-router';
 import { type ReactNode, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -58,11 +59,58 @@ export function StaticPage({
   );
 }
 
-/** A paragraph of the pages' placeholder prose — the shared body text
- *  style. Rich content (images, graphs) renders as plain children. */
+/** A paragraph of the pages' prose — the shared body text style.
+ *  Inline links nest inside as `Text` (issue #229). Rich content
+ *  (images, graphs) renders as plain children. */
 export function Prose({ children }: { children: ReactNode }) {
   const theme = useTheme();
   return <Text style={[styles.prose, { color: theme.prose }]}>{children}</Text>;
+}
+
+/** An inline link to the other static page, nested in a paragraph —
+ *  the web's InlineLink: permanent underline in the text's own color
+ *  (issue #229). A web link to a section anchor (`/methode/#angle-mort`)
+ *  opens the page at its top: no scroll-to-anchor. */
+export function RouteLink({
+  route,
+  children,
+}: {
+  route: '/classement' | '/methode';
+  children: ReactNode;
+}) {
+  const router = useRouter();
+  return (
+    <Text
+      accessibilityRole="link"
+      onPress={() => router.push(route)}
+      style={styles.link}
+    >
+      {children}
+    </Text>
+  );
+}
+
+/** One titled section of a page — the web's `<section>` + `<h2>`, the
+ *  same 40pt break between sections (issue #229). */
+export function Section({
+  title,
+  children,
+}: {
+  title: string;
+  children: ReactNode;
+}) {
+  const theme = useTheme();
+  return (
+    <View style={styles.section}>
+      <Text
+        accessibilityRole="header"
+        style={[styles.heading, { color: theme.ink }]}
+      >
+        {title}
+      </Text>
+      {children}
+    </View>
+  );
 }
 
 const styles = StyleSheet.create({
@@ -74,4 +122,9 @@ const styles = StyleSheet.create({
     marginVertical: 18,
   },
   prose: { fontSize: 16, lineHeight: 26 },
+  link: { textDecorationLine: 'underline' },
+  // The content gap (14) plus this margin: the web's mt-10 between
+  // sections; inside, the web's space-y-4.
+  section: { marginTop: 26, gap: 16 },
+  heading: { fontSize: 16, fontWeight: '600' },
 });

@@ -5,11 +5,19 @@ import { ModeProvider } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
 import { Methode } from './index';
 
-// The router pops the chrome (issue #195's push; the story's seam).
+// The router pops the chrome (issue #195's push; the story's seam) and
+// pushes the Classement (issue #229's cross-page links).
 const mockBack = jest.fn();
+const mockPush = jest.fn();
 
 jest.mock('expo-router', () => ({
-  useRouter: () => ({ back: mockBack }),
+  useRouter: () => ({ back: mockBack, push: mockPush }),
+}));
+
+// The page counts the Outlets of a hand-counted config, not the real one.
+jest.mock('@prisme/domain', () => ({
+  ...jest.requireActual('@prisme/domain'),
+  outlets: require('@/test/outlet-config').testOutlets,
 }));
 
 // The header statically imports the mode pill (its sheet and haptics).
@@ -80,7 +88,54 @@ describe('the Méthode screen (issue #199)', () => {
     // simulator-found bug, issue #199).
     const markers = collectMarkers(toJSON() as MarkerNode);
     expect(markers.indexOf('back-button')).toBeGreaterThan(
-      markers.indexOf('Méthode'),
+      markers.indexOf('Comment fonctionne Prisme'),
     );
+  });
+});
+
+describe('the Méthode page (issue #229)', () => {
+  beforeEach(() => mockPush.mockClear());
+
+  test('the web title, the intro, then the five sections in web order', async () => {
+    const { toJSON } = await renderMethode();
+
+    expect(screen.getByText('Comment fonctionne Prisme')).toBeTruthy();
+    expect(
+      screen.getByText(/^Cette page explique d’où viennent les articles/),
+    ).toBeTruthy();
+    const markers = collectMarkers(toJSON() as MarkerNode);
+    const sections = [
+      'Ce que Prisme montre',
+      'Comment se forment les sujets',
+      'On classe les médias, pas les articles',
+      'L’angle mort',
+      'Ce que Prisme ne fait pas',
+    ].map((heading) => markers.indexOf(heading));
+    expect(sections.every((index) => index >= 0)).toBe(true);
+    expect([...sections].sort((a, b) => a - b)).toEqual(sections);
+  });
+
+  test('the camps are counted from the Outlet config', async () => {
+    await renderMethode();
+
+    // The hand-counted test config: 2 + 2 left, 3 centre, 2 + 4 right.
+    // (RNTL's default normalizer folds the no-break spaces to plain ones.)
+    expect(
+      screen.getByText(
+        /^Sur Prisme, les médias sont regroupés en trois camps : 4 à gauche \(dont 2 au centre gauche\), 3 au centre et 6 à droite \(dont 2 au centre droit\)\. /,
+      ),
+    ).toBeTruthy();
+    expect(
+      screen.getByText(/la répartition inégale des 13 médias reflète/),
+    ).toBeTruthy();
+  });
+
+  test('both links to the Classement push its route', async () => {
+    await renderMethode();
+
+    const links = screen.getAllByText('« Classement politique des médias »');
+    expect(links).toHaveLength(2);
+    for (const link of links) fireEvent.press(link);
+    expect(mockPush.mock.calls).toEqual([['/classement'], ['/classement']]);
   });
 });
