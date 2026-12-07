@@ -6,6 +6,16 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "c68b2303270e",
+      "outletId": "liberation",
+      "headline": "Venezuela : le couple Maduro aurait détourné au total 36 milliards de dollars, selon une ONG",
+      "url": "https://www.liberation.fr/international/amerique/venezuela-le-couple-maduro-aurait-detourne-au-total-36-milliards-de-dollars-selon-une-ong-20261207_JDYJDVSKLNA5VDMZS3J447Z564/",
+      "publishedAt": "2026-12-07T20:31:05.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "93f0fa28cb33",
       "outletId": "le-figaro",
       "headline": "Venezuela : la corruption attribuée au couple Maduro a coûté 36 milliards de dollars au pays, dénonce une ONG",
@@ -23,9 +33,10 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/07/l-antenne-venezuelienne-de-transparency-international-accuse-le-couple-maduro-d-avoir-detourne-36-milliards-de-dollars_6819169_3210.html",
       "publishedAt": "2026-12-07T19:46:57.000Z",
       "imageUrl": "https://img.lemde.fr/2026/02/04/526/0/6318/3159/644/322/60/0/04279a1_ftp-1-5vwyhnmfj6um-5071857-01-06.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "world"
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "65ca97bc18ed",
@@ -34,27 +45,17 @@
       "url": "https://www.ouest-france.fr/faits-divers/corruption/lex-president-du-venezuela-nicolas-maduro-et-son-epouse-cilia-flores-sont-accuses-de-36-milliards-de-dollars-de-corruption-e980dc40-f26f-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-07T19:16:03.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWZlMjBiOThlY2YxZjM4MmQzYTgzNTVkOWIxYWJkY2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d101dac3469686f7432c83cbda6b11bfc9f8f33834c2167fe38209bc3ea32c73",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
     }
   ],
   "topicId": "9823983c69aa",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796587200000,
-      "end": 1796590800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796590800000,
       "end": 1796594400000,
@@ -284,6 +285,39 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1796673600000,
+      "end": 1796677200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Transparencia Venezuela a transmis à la justice des Etats-Unis un rapport documentant un réseau de corruption évalué à 36 milliards de dollars.",
+      "Le document met en cause Nicolás Maduro et son épouse Cilia Flores pour des faits commis pendant plus d'une décennie au Venezuela et à l'étranger.",
+      "Le Monde ajoute que l'ancien président vénézuélien et sa femme ont été enlevés par l'armée américaine au début du mois de janvier."
+    ],
+    "centre": [
+      "Une organisation non gouvernementale accuse Nicolás Maduro et Cilia Flores d'avoir détourné 36 milliards de dollars dans le cadre de dossiers de corruption.",
+      "Le procureur fédéral du district sud de New York a pris possession des documents incriminant le président déchu du Venezuela et son épouse."
+    ],
+    "droite": [
+      "La branche vénézuélienne de Transparency International chiffre à 36 milliards de dollars le coût pour le pays de la corruption liée au couple Maduro.",
+      "Le rapport recensant 154 affaires de corruption a été officiellement remis à la justice américaine."
+    ]
+  },
+  "differences": [
+    "La gauche intègre la nuance du Monde qui mentionne l'enlèvement du couple par l'armée américaine en janvier dernier.",
+    "Le centre retient l'angle de la transmission des pièces justificatives au procureur fédéral de New York pour cibler l'ex-dirigeant.",
+    "La droite privilégie le décompte précis de 154 dossiers recensés par l'ONG pour étayer le préjudice financier."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-07T21:01:29.520Z"
 }
