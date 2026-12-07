@@ -13,6 +13,13 @@
  * `<title>`). At 48 pt a single bin is too small to tap; the chart reads
  * as one image whose label carries count, span and peak.
  *
+ * Deviation from the web, needed: the web stretches a `0 0 n 100`
+ * viewBox and asks for `shapeRendering="crispEdges"`; react-native-svg
+ * has no shape-rendering, and fractional bar edges anti-alias into a
+ * hairline seam between neighbors. So the chart measures its width and
+ * draws in points, every bar and segment edge rounded to a device pixel
+ * — neighbors share an edge exactly. Same shape, no seam.
+ *
  * The chart counts Articles whatever the Couverture/Exposition mode.
  */
 
@@ -23,14 +30,22 @@ import {
   binStamp,
 } from '@prisme/charts';
 import type { ActivityBin } from '@prisme/domain';
-import { StyleSheet, Text, View } from 'react-native';
+import { useState } from 'react';
+import { PixelRatio, StyleSheet, Text, View } from 'react-native';
 import Svg, { G, Line, Rect } from 'react-native-svg';
 
 import { META_MAX_FONT_SCALE } from '@/cards/metrics';
 import { useTheme } from '@/theme';
 
+/** h-12. */
+const PLOT_HEIGHT = 48;
+
+const snap = (value: number) => PixelRatio.roundToNearestPixel(value);
+
 export function ActivityChart({ bins }: { bins: ActivityBin[] }) {
   const theme = useTheme();
+  // The plot's width in points, once laid out: no bar before it.
+  const [width, setWidth] = useState(0);
   const max = Math.max(...bins.map((bin) => bin.total));
   const n = bins.length;
   const tickIndexes = activityTickIndexes(n);
@@ -40,42 +55,52 @@ export function ActivityChart({ bins }: { bins: ActivityBin[] }) {
         accessible
         accessibilityRole="image"
         accessibilityLabel={activityChartLabel(bins)}
+        testID="activity-plot"
+        onLayout={(event) => setWidth(event.nativeEvent.layout.width)}
         style={styles.plot}
       >
-        <Svg
-          width="100%"
-          height="100%"
-          viewBox={`0 0 ${n} 100`}
-          preserveAspectRatio="none"
-        >
-          {/* The baseline: the quiet frame that makes the shape read as
-              a chart. */}
-          <Line
-            x1={0}
-            y1={100}
-            x2={n}
-            y2={100}
-            stroke={theme.lineStrong}
-            strokeWidth={0.5}
-          />
-          {bins.map((bin, i) => (
-            // Segments stack from the baseline up, fixed group order.
-            // Width 1 with no gap: contiguous bars.
-            <G key={bin.start}>
-              {activityStack(bin, max).map(({ group, y, height }) => (
-                <Rect
-                  key={group}
-                  testID={`activity-bar-${i}-${group}`}
-                  x={i}
-                  y={y}
-                  width={1}
-                  height={height}
-                  fill={theme[group]}
-                />
-              ))}
-            </G>
-          ))}
-        </Svg>
+        {width > 0 && (
+          <Svg width={width} height={PLOT_HEIGHT}>
+            {/* The baseline: the quiet frame that makes the shape read
+                as a chart — the web's 0.5-unit stroke on its 100-unit
+                height, half of it below the edge. */}
+            <Line
+              x1={0}
+              y1={PLOT_HEIGHT}
+              x2={width}
+              y2={PLOT_HEIGHT}
+              stroke={theme.lineStrong}
+              strokeWidth={0.005 * PLOT_HEIGHT}
+            />
+            {bins.map((bin, i) => {
+              // Contiguous bars: bin i spans [i, i + 1] of n, snapped —
+              // its right edge is its neighbor's left edge.
+              const left = snap((i / n) * width);
+              const right = snap(((i + 1) / n) * width);
+              return (
+                // Segments stack from the baseline up, fixed group order;
+                // top and bottom snapped alike, so they meet too.
+                <G key={bin.start}>
+                  {activityStack(bin, max).map(({ group, y, height }) => {
+                    const top = snap((y / 100) * PLOT_HEIGHT);
+                    const bottom = snap(((y + height) / 100) * PLOT_HEIGHT);
+                    return (
+                      <Rect
+                        key={group}
+                        testID={`activity-bar-${i}-${group}`}
+                        x={left}
+                        y={top}
+                        width={right - left}
+                        height={bottom - top}
+                        fill={theme[group]}
+                      />
+                    );
+                  })}
+                </G>
+              );
+            })}
+          </Svg>
+        )}
       </View>
       {/* The ticks: decorative, the image label speaks for the chart. An
           invisible stamp gives the row its line height; each tick sits
@@ -118,8 +143,7 @@ export function ActivityChart({ bins }: { bins: ActivityBin[] }) {
 const styles = StyleSheet.create({
   // mt-3 under the heading's own mb-6.
   figure: { marginTop: 12 },
-  // h-12.
-  plot: { height: 48 },
+  plot: { height: PLOT_HEIGHT },
   // mt-1, 11 pt faint.
   ticks: { marginTop: 4 },
   tick: { fontSize: 11, lineHeight: 16 },
