@@ -858,3 +858,186 @@ describe('the coverage chronology (issue #224)', () => {
     expect(screen.getByTestId('article-list')).toBeTruthy();
   });
 });
+
+// --- Pull-to-refresh on the story page (issue #225) ----------------------
+
+const NEWEST = '2099-01-01T00:00:00.000Z';
+
+/** The pull, as the native RefreshControl fires it. */
+async function pull() {
+  const control = screen.getByTestId('story-body').props.refreshControl;
+  await act(async () => {
+    control.props.onRefresh();
+  });
+}
+
+function withBudgetTitle(snapshot: EditionSnapshot, title: string) {
+  const budget = snapshot.edition.stories.find((s) => s.slug === SLUG);
+  const fresh = { ...budget, title, summarizedAt: NEWEST } as StoryModel;
+  return {
+    fresh,
+    snapshot: {
+      ...snapshot,
+      edition: {
+        ...snapshot.edition,
+        stories: snapshot.edition.stories.map((s) =>
+          s.slug === SLUG ? fresh : s,
+        ),
+      },
+    } as EditionSnapshot,
+  };
+}
+
+function pullClient(opts: {
+  forced: () => Promise<unknown>;
+  resolve?: () => Promise<StoryResolution>;
+  cached?: StoryModel | null;
+}) {
+  return {
+    readCache: jest.fn().mockResolvedValue(cachedSnapshot),
+    revalidate: jest.fn((arg?: { force?: boolean }) =>
+      arg?.force
+        ? opts.forced()
+        : Promise.resolve({ kind: 'unchanged', snapshot: cachedSnapshot }),
+    ),
+    readStoryCache: jest.fn().mockResolvedValue(opts.cached ?? null),
+    resolveStory: jest.fn(opts.resolve ?? (async () => ({ kind: 'gone' }))),
+  } as unknown as EditionClient & {
+    resolveStory: jest.Mock;
+    revalidate: jest.Mock;
+  };
+}
+
+describe('pull-to-refresh on the story page (issue #225)', () => {
+  test('a pull re-pins to the fresh Edition’s copy and records it as read', async () => {
+    const { fresh, snapshot } = withBudgetTitle(
+      cachedSnapshot,
+      'Titre tout neuf',
+    );
+    const storage = baselineStorage();
+    const client = pullClient({
+      forced: async () => ({ kind: 'fresh', snapshot }),
+    });
+    await render(storyTree(DAY, SLUG, client, storage));
+    await waitFor(() => screen.getAllByText(/budget 2027/i));
+
+    await pull();
+
+    await waitFor(() => screen.getAllByText('Titre tout neuf'));
+    expect(client.resolveStory).not.toHaveBeenCalled();
+    await waitFor(() =>
+      expect(storage.stories()[fresh.id]?.readSummarizedAt).toBe(
+        Date.parse(NEWEST),
+      ),
+    );
+  });
+
+  test('a pull asks the site when the fresh Edition dropped the path', async () => {
+    const emptied: EditionSnapshot = {
+      ...cachedSnapshot,
+      edition: {
+        ...cachedSnapshot.edition,
+        stories: [],
+        feedStories: [],
+        latestStories: [],
+      },
+    };
+    const { fresh } = withBudgetTitle(cachedSnapshot, 'Titre du site');
+    const client = pullClient({
+      forced: async () => ({ kind: 'fresh', snapshot: emptied }),
+      resolve: async () => ({ kind: 'found', story: fresh }),
+    });
+    await render(storyTree(DAY, SLUG, client));
+    await waitFor(() => screen.getAllByText(/budget 2027/i));
+
+    await pull();
+
+    await waitFor(() => screen.getAllByText('Titre du site'));
+    expect(client.resolveStory).toHaveBeenCalledWith(DAY, SLUG, emptied);
+  });
+
+  test.each([
+    ['gone', async () => ({ kind: 'gone' }) as StoryResolution],
+    ['unavailable', async () => ({ kind: 'unavailable' }) as StoryResolution],
+    [
+      'a throw',
+      async (): Promise<StoryResolution> => {
+        throw new Error('boom');
+      },
+    ],
+  ])('a pull keeps the copy on %s', async (_name, resolve) => {
+    const emptied: EditionSnapshot = {
+      ...cachedSnapshot,
+      edition: {
+        ...cachedSnapshot.edition,
+        stories: [],
+        feedStories: [],
+        latestStories: [],
+      },
+    };
+    const client = pullClient({
+      forced: async () => ({ kind: 'fresh', snapshot: emptied }),
+      resolve,
+    });
+    await render(storyTree(DAY, SLUG, client));
+    await waitFor(() => screen.getAllByText(/budget 2027/i));
+
+    await pull();
+    await waitFor(() => expect(client.resolveStory).toHaveBeenCalled());
+
+    expect(screen.getAllByText(/budget 2027/i).length).toBeGreaterThan(0);
+    expect(screen.queryByTestId('story-gone')).toBeNull();
+    expect(screen.queryByTestId('story-unavailable')).toBeNull();
+  });
+
+  test('a pull keeps the copy when the Edition round throws', async () => {
+    const client = pullClient({
+      forced: async () => {
+        throw new Error('offline');
+      },
+    });
+    await render(storyTree(DAY, SLUG, client));
+    await waitFor(() => screen.getAllByText(/budget 2027/i));
+
+    await pull();
+
+    expect(screen.getAllByText(/budget 2027/i).length).toBeGreaterThan(0);
+  });
+
+  test('a Story from its own artifact is refreshed through resolveStory alone', async () => {
+    const client = pullClient({
+      forced: async () => {
+        throw new Error('must not refresh the Edition');
+      },
+      cached: offStory('Avant'),
+      resolve: async () => ({ kind: 'found', story: offStory('Après') }),
+    });
+    await render(storyTree(OFF_DAY, OFF_SLUG, client));
+    await waitFor(() => screen.getByText('Après'));
+
+    client.resolveStory.mockResolvedValue({
+      kind: 'found',
+      story: offStory('Encore après'),
+    });
+    await pull();
+
+    await waitFor(() => screen.getByText('Encore après'));
+    expect(client.revalidate).not.toHaveBeenCalledWith({ force: true });
+  });
+
+  test('a background refresh still never re-pins', async () => {
+    const { snapshot } = withBudgetTitle(cachedSnapshot, 'Titre tout neuf');
+    let land!: (r: unknown) => void;
+    const client = pullClient({ forced: async () => ({}) });
+    client.revalidate.mockReturnValue(
+      new Promise((resolve) => {
+        land = resolve;
+      }),
+    );
+    await render(storyTree(DAY, SLUG, client));
+    await waitFor(() => screen.getAllByText(/budget 2027/i));
+    await act(async () => land({ kind: 'fresh', snapshot }));
+
+    expect(screen.queryByText('Titre tout neuf')).toBeNull();
+  });
+});

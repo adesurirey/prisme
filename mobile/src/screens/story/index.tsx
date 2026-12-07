@@ -62,7 +62,7 @@ const DEAD_ENDS = {
 } as const;
 
 export function Story({ day, slug }: { day: string; slug: string }) {
-  const { phase, readStoryCache, resolveStory } = useEdition();
+  const { phase, refresh, readStoryCache, resolveStory } = useEdition();
   const router = useRouter();
   const theme = useTheme();
 
@@ -106,6 +106,30 @@ export function Story({ day, slug }: { day: string; slug: string }) {
       active = false;
     };
   }, [day, slug, editionStatus, readStoryCache, resolveStory]);
+
+  // Pull-to-refresh (issue #225): the reader's explicit ask for the newest
+  // copy — the only thing besides the first resolve that re-pins. Anything
+  // but a fresh copy keeps what is shown: a pull never empties the page.
+  const [pulling, setPulling] = useState(false);
+  const onPull = async () => {
+    setPulling(true);
+    try {
+      let fresh: StoryModel | null = null;
+      if (pinned != null && remote.kind !== 'found') {
+        const snapshot = await refresh();
+        if (snapshot != null) fresh = findStory(day, slug, snapshot.edition);
+      }
+      if (fresh == null) {
+        const result = await resolveStory(day, slug);
+        if (result.kind === 'found') fresh = result.story;
+      }
+      if (fresh != null) setPinned(fresh);
+    } catch {
+      // keep the current copy
+    } finally {
+      setPulling(false);
+    }
+  };
 
   const shown = pinned ?? (remote.kind === 'found' ? remote.story : null);
   const deadEnd =
@@ -162,6 +186,8 @@ export function Story({ day, slug }: { day: string; slug: string }) {
           story={shown}
           outletsById={outletsById}
           onScrolledChange={setScrolled}
+          refreshing={pulling}
+          onRefresh={() => void onPull()}
         />
       ) : (
         // Still being looked up: nothing is said (no not-found flash).

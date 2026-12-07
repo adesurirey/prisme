@@ -196,7 +196,10 @@ function PageCard({
 }
 
 export function Home() {
-  const { phase, refreshing, refresh } = useEdition();
+  const { phase, refreshing, refresh: refreshEdition } = useEdition();
+  const refresh = useCallback(async () => {
+    await refreshEdition();
+  }, [refreshEdition]);
   const router = useRouter();
   const theme = useTheme();
   const insets = useSafeAreaInsets();

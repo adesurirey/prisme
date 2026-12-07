@@ -43,8 +43,9 @@ export interface EditionStore {
   cacheReady: boolean;
   /** True while a pull-to-refresh round runs — the spinner's state. */
   refreshing: boolean;
-  /** Pull-to-refresh: force a revalidation round now. */
-  refresh: () => Promise<void>;
+  /** Pull-to-refresh: force a revalidation round now. Resolves with the
+   *  snapshot current once it ends (null when there is none). */
+  refresh: () => Promise<EditionSnapshot | null>;
   /** A Story's disk copy, instantly (issue #208) — null when none. */
   readStoryCache: (storyDay: string, slug: string) => Promise<Story | null>;
   /** Open any published Story by its web path (issue #208): the Edition's
@@ -129,10 +130,20 @@ export function EditionProvider({
     };
   }, [client, apply]);
 
+  // The Story door resolves against the snapshot current at call time,
+  // through a ref (see resolveStory below).
+  const snapshotRef = useRef<EditionSnapshot | null>(null);
+  snapshotRef.current = phase.status === 'ready' ? phase.snapshot : null;
+
   const refresh = useCallback(async () => {
     setRefreshing(true);
     try {
-      apply(await client.revalidate({ force: true }));
+      const result = await client.revalidate({ force: true });
+      apply(result);
+      // Synchronously, so a Story lookup right after the pull already
+      // reads the fresh Edition, not the one the next render will drop.
+      if (result.kind === 'fresh') snapshotRef.current = result.snapshot;
+      return snapshotRef.current;
     } finally {
       setRefreshing(false);
     }
@@ -141,8 +152,6 @@ export function EditionProvider({
   // The Story door resolves against the snapshot current at call time,
   // through a ref: its identity never changes, so a screen's effect is
   // not re-run by every Edition refresh.
-  const snapshotRef = useRef<EditionSnapshot | null>(null);
-  snapshotRef.current = phase.status === 'ready' ? phase.snapshot : null;
 
   const readStoryCache = useCallback(
     (storyDay: string, slug: string) => client.readStoryCache(storyDay, slug),

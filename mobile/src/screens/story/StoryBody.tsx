@@ -13,7 +13,13 @@
 
 import { type Outlet, pickStoryImage, type Story } from '@prisme/domain';
 import { useMemo } from 'react';
-import { Platform, ScrollView, StyleSheet, View } from 'react-native';
+import {
+  Platform,
+  RefreshControl,
+  ScrollView,
+  StyleSheet,
+  View,
+} from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import {
@@ -34,12 +40,17 @@ export function StoryBody({
   story,
   outletsById,
   onScrolledChange,
+  refreshing,
+  onRefresh,
 }: {
   story: Story;
   outletsById: Map<string, Outlet>;
   /** The page has left (or returned to) its top — Android's bar
    *  shows its hairline. */
   onScrolledChange: (scrolled: boolean) => void;
+  /** Pull-to-refresh (issue #225): the spinner's state and the pull. */
+  refreshing: boolean;
+  onRefresh: () => void;
 }) {
   const insets = useSafeAreaInsets();
   const dismissal = useMemo(createCreditDismissal, []);
@@ -50,6 +61,15 @@ export function StoryBody({
     <CreditDismissalContext.Provider value={dismissal}>
       <ScrollView
         testID="story-body"
+        refreshControl={
+          <RefreshControl
+            refreshing={refreshing}
+            onRefresh={onRefresh}
+            // Android's spinner starts behind the fixed header: drop it
+            // to where the content starts (the home's offset).
+            progressViewOffset={screenContentTop(insets.top)}
+          />
+        }
         onScroll={(event) =>
           onScrolledChange(event.nativeEvent.contentOffset.y > 0)
         }
