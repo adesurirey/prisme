@@ -6,6 +6,17 @@
   "storyDay": "2026-12-06",
   "articles": [
     {
+      "id": "d0c7e9036421",
+      "outletId": "france-24",
+      "headline": "Israël : Gadi Eisenkot annonce un \"gouvernement minoritaire\", la fin de l'ère Netanyahu ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-isra%C3%ABl-gadi-eisenkot-annonce-un-gouvernement-minoritaire-la-fin-de-l-%C3%A8re-netanyahu",
+      "publishedAt": "2026-12-07T11:45:06.000Z",
+      "imageUrl": "https://s.france24.com/media/display/40a89a5e-f233-11f1-95f5-bb901a9e300d/w:1024/p:16x9/AP26336494888023.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "f83cdcfbf4ef",
       "outletId": "france-24",
       "headline": "En Israël, Gadi Eisenkot annonce un gouvernement minoritaire",
@@ -323,16 +334,6 @@
   "everInEdition": true,
   "activity": [
     {
-      "start": 1796554800000,
-      "end": 1796558400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
       "start": 1796558400000,
       "end": 1796562000000,
       "counts": {
@@ -561,31 +562,41 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796641200000,
+      "end": 1796644800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le centriste Gadi Eisenkot a annoncé au président Isaac Herzog être en mesure de former un gouvernement pour succéder à Benyamin Nétanyahou.",
-      "Le bloc anti-Nétanyahou, vainqueur des élections générales du 27 octobre, s'apprête à instaurer un gouvernement d'urgence minoritaire.",
-      "L'ancien général dispose d'un délai expirant mercredi pour obtenir la confiance de la Knesset."
+      "L'ancien chef d'état-major Gadi Eisenkot a annoncé dimanche 6 décembre avoir formé un « gouvernement d'urgence » minoritaire pour succéder à Benyamin Nétanyahou.",
+      "Faute d'entente avec les partis ultraorthodoxes sur la conscription, la coalition naissante devra s'appuyer sur l'appoint extérieur des formations arabes pour obtenir l'investiture de la Knesset.",
+      "L'élu centriste dispose d'un ultime délai de sept jours pour soumettre son équipe au vote de confiance du Parlement et devenir le quinzième Premier ministre israélien."
     ],
     "centre": [
-      "Gadi Eisenkot a affirmé dimanche être en mesure de former un gouvernement d'urgence minoritaire afin d'écarter Benyamin Nétanyahou.",
-      "Le nouveau Premier ministre désigné doit soumettre cette coalition à un vote de confiance au Parlement israélien dans les prochains jours.",
-      "Les tractations se poursuivent pour élargir le gouvernement, avec la perspective d'un ralliement potentiel de partis ultra-orthodoxes."
+      "Le centriste Gadi Eisenkot a déclaré qu'il était en mesure de former un gouvernement minoritaire pour remplacer l'exécutif de Benyamin Nétanyahou avant l'expiration de son mandat.",
+      "L'ancien général a mené des tractations intenses jusqu'aux dernières heures pour bâtir cette coalition hétéroclite, avec l'intention d'élargir son assise après son entrée en fonction.",
+      "Le projet gouvernemental doit impérativement franchir l'étape du vote de confiance à la Knesset pour écarter le Premier ministre sortant, en poste depuis décembre 2022."
     ],
     "droite": [
-      "Le centriste Gadi Eisenkot a annoncé dimanche être parvenu à former un gouvernement d'urgence pour succéder à Benyamin Nétanyahou.",
-      "Ce gouvernement minoritaire doit être soumis dans les prochains jours à un vote de confiance à la Knesset.",
-      "Le Likoud a vivement critiqué cette annonce en accusant le futur Premier ministre de s'associer aux ennemis d'Israël."
+      "Le chef du parti Yashar, Gadi Eisenkot, a affirmé être en capacité de présenter à la Knesset un « gouvernement d'urgence » minoritaire pour évincer Benyamin Nétanyahou.",
+      "L'ancien chef d'état-major a déjoué les pronostics au terme de négociations menées jusqu'au dernier moment, obtenant un mandat pour soumettre son équipe au Parlement.",
+      "TF1 Info rapporte que le Likoud fustige une alliance qualifiée d'association avec les « ennemis » d'Israël, tandis que Le Figaro souligne le parcours inattendu de ce dirigeant."
     ]
   },
   "differences": [
-    "La gauche insiste sur l'aboutissement du processus institutionnel et la fin imminente de l'ère Nétanyahou, en mettant en avant la victoire du bloc anti-Nétanyahou.",
-    "Le centre adopte un compte rendu factuel et détaillé des tractations menées par le chef du parti Yashar, tout en soulignant le défi du vote de confiance à venir à la Knesset.",
-    "La droite qualifie Gadi Eisenkot de rival centriste et met en avant les critiques acerbes du Likoud concernant la composition fragile de ce gouvernement minoritaire."
+    "La gauche met l'accent sur la nécessité pour la coalition de s'appuyer sur des voix arabes en raison de désaccords sur la conscription avec les ultraorthodoxes.",
+    "Le centre privilégie un récit factuel axé sur le suspense institutionnel du calendrier et l'échéance du vote de confiance à la Knesset.",
+    "La droite insiste sur le profil inattendu du futur Premier ministre tout en relayant les vives critiques du Likoud concernant les soutiens parlementaires de la coalition."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 19,
-  "summarizedAt": "2026-12-06T22:01:35.830Z"
+  "summarizedArticleCount": 29,
+  "summarizedAt": "2026-12-07T12:01:30.110Z"
 }
