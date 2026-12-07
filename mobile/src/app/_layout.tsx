@@ -9,6 +9,13 @@ import { EditionProvider } from '@/data/edition';
 import { ModeProvider } from '@/mode/mode';
 import { ReadBaselineProvider } from '@/trending/read-baseline';
 
+/**
+ * « À la une » anchors the root Stack: a cold deep link (a shared Story,
+ * a universal link) opens its route above the home, so back and
+ * swipe-back always have somewhere to go — never a dead end.
+ */
+export const unstable_settings = { initialRouteName: 'index' };
+
 export default function RootLayout() {
   const colorScheme = useColorScheme();
   const palette = colorScheme === 'dark' ? dark : light;
