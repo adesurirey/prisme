@@ -34,7 +34,7 @@
       "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
       "publishedAt": "2026-12-07T08:00:03.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/07/9e24cd6eae56ef4082d9409919c89df08a40c247f93e5e9c703f671b25acbedd.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "politics",
       "everFrontPage": true
@@ -319,5 +319,25 @@
       },
       "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "David Lisnard progresse fortement dans les sondages pour la présidentielle 2027 et se classe troisième.",
+      "Cette montée en puissance suscite des critiques virulentes de ses adversaires politiques contre son programme libéral.",
+      "Le maire LFI de Saint-Denis, Bally Bagayoko, a qualifié David Lisnard de terroriste sur le plan social après sa proposition de supprimer 400.000 postes de fonctionnaires."
+    ],
+    "droite": [
+      "David Lisnard est propulsé troisième homme dans les sondages pour la présidentielle de 2027 et subit les attaques de ses rivaux.",
+      "Une vive passe d'armes a opposé David Lisnard au maire de Saint-Denis, Bally Bagayoko, qui l'a qualifié de terroriste sur le plan social.",
+      "David Lisnard a répondu sèchement en rappelant que son détracteur appartient à un parti dont une figure vient d'être condamnée pour apologie du terrorisme.",
+      "Ses adversaires ciblent son programme libéral ainsi que le succès de sa campagne menée sur les réseaux sociaux."
+    ]
+  },
+  "differences": [
+    "Les médias du centre adoptent une approche informative neutre en se concentrant sur la progression dans les sondages et les réactions politiques factuelles.",
+    "Les médias de droite théâtralisent l'affrontement verbal en mettant en valeur la réplique cinglante de David Lisnard et l'ampleur des attaques de ses rivaux."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-07T20:01:28.823Z"
 }
