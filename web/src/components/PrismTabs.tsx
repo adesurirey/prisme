@@ -51,7 +51,7 @@ export default function PrismTabs(props: {
       >
         {/* Segmented control: one Coverage group per segment. Full-width rows on
             mobile (equal segments), inline from sm up. */}
-        <div className="flex rounded-lg bg-line p-0.5 sm:self-start">
+        <div className="flex rounded-lg bg-toggle-track p-0.5 sm:self-start">
           {coverageOrder.map((leaning) => {
             const selected = active === leaning;
             return (
