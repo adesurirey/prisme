@@ -13,7 +13,9 @@
  * its own artifact is never swapped for the Edition's copy when the
  * Edition later carries it. The one quiet exception is a Story fetched
  * from the site itself: its cached copy shows at once and the revalidated
- * one replaces it (new Articles joining a Live Story).
+ * one replaces it (new Articles joining a Live Story). A pull-to-refresh
+ * (issue #225) is the reader's explicit ask for the newest copy and the
+ * only other thing that re-pins: it never empties the page.
  *
  * States: nothing is said while the Edition or the Story is still being
  * looked up (no not-found flash); `gone` (the site answered 404 — deleted
