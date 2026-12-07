@@ -27,6 +27,7 @@ import { CLASSEMENT_WEB_URL } from '@/data/pages';
 import { Prose, RouteLink, Section, StaticPage } from '@/screens/static-page';
 import { useTheme } from '@/theme';
 
+import { InsetGroup, InsetGroupRow } from './InsetGroup';
 import { OutletDirectory } from './OutletDirectory';
 
 const perLeaning = (leaning: Leaning): number =>
@@ -125,16 +126,18 @@ export function Classement() {
         <Prose>
           Certains médias ne figurent pas dans la sélection. Voici pourquoi.
         </Prose>
-        <View style={styles.excludedList}>
+        <InsetGroup>
           {excludedOutlets.map((excluded) => (
-            <View key={excluded.id} style={styles.excluded}>
+            <InsetGroupRow key={excluded.id}>
               <Text style={[styles.excludedName, { color: theme.ink }]}>
                 {excluded.name}
               </Text>
-              <Prose>{frenchTypography(excluded.publicReason)}</Prose>
-            </View>
+              <Text style={[styles.excludedReason, { color: theme.prose }]}>
+                {frenchTypography(excluded.publicReason)}
+              </Text>
+            </InsetGroupRow>
           ))}
-        </View>
+        </InsetGroup>
       </Section>
 
       <Section title="Média par média">
@@ -149,9 +152,6 @@ const styles = StyleSheet.create({
   // bottom margin plus the content gap.
   updated: { fontSize: 13, marginTop: -24 },
   emphasis: { fontStyle: 'italic' },
-  // The web's mt-4 under the intro (the section's gap gives 16), then
-  // gap-6 between excluded outlets.
-  excludedList: { gap: 24 },
-  excluded: { gap: 4 },
   excludedName: { fontSize: 16, fontWeight: '500' },
+  excludedReason: { fontSize: 15, lineHeight: 22 },
 });

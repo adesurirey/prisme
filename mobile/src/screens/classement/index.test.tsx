@@ -173,6 +173,10 @@ describe('the Classement page (issue #229)', () => {
         { normalizer: getDefaultNormalizer({ collapseWhitespace: false }) },
       ),
     ).toBeTruthy();
+    // A plain row: no page of its own to open.
+    await fireEvent.press(screen.getByText('Le Bloqué'));
+    expect(mockPush).not.toHaveBeenCalled();
+    expect(openedUrls()).toEqual([]);
   });
 
   test('média par média: one group per Leaning, Gauche to Droite, dotted in its Coverage group color and counted', async () => {
