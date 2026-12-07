@@ -6,6 +6,28 @@
   "storyDay": "2026-12-05",
   "articles": [
     {
+      "id": "1b30e8364bec",
+      "outletId": "france-24",
+      "headline": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
+      "publishedAt": "2026-12-06T21:37:51.000Z",
+      "imageUrl": "https://s.france24.com/media/display/aa560022-f1bb-11f1-9303-dbc46eed09f8/w:1024/p:16x9/FR-20261206-160721-171006-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "1cb043e32f3f",
+      "outletId": "mediapart",
+      "headline": "«La République, c’est nous!»: à la Villette, Glucksmann veut croire que «rien n’est joué»",
+      "url": "https://www.mediapart.fr/journal/politique/061226/la-republique-c-est-nous-la-villette-glucksmann-veut-croire-que-rien-n-est-joue",
+      "publishedAt": "2026-12-06T21:33:38.000Z",
+      "imageUrl": "https://static.mediapart.fr/etmagine/default/files/2026/12/06/afp-20261206-d9n798z-v1-highres-france2027politicselection.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "7b806c779ca7",
       "outletId": "rfi",
       "headline": "Présidentielle 2027: dans son premier grand meeting, Raphaël Glucksmann appelle à éviter «un second tour suicidaire» RN-LFI",
@@ -763,11 +785,11 @@
       "start": 1796590800000,
       "end": 1796594400000,
       "counts": {
-        "gauche": 0,
-        "centre": 1,
+        "gauche": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 3
     }
   ],
   "everInEdition": true,

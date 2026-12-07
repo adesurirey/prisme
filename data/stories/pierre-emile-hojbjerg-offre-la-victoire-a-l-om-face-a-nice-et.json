@@ -6,6 +6,17 @@
   "storyDay": "2026-12-06",
   "articles": [
     {
+      "id": "57a6d253fad8",
+      "outletId": "bfmtv",
+      "headline": "OM-Nice: \"En aucun cas on ne doit s’arrêter\", les Niçois entre colère et frustration sur le but d’Hojbjerg au bout du temps additionnel",
+      "url": "https://rmcsport.bfmtv.com/football/ligue-1/om-nice-en-aucun-cas-on-ne-doit-s-arreter-les-nicois-entre-colere-et-frustration-sur-le-but-d-hojbjerg-au-bout-du-temps-additionnel_AV-202612060481.html",
+      "publishedAt": "2026-12-06T23:20:01.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hQS9bWCtGZgKs1-j_ru51sEwJTc=/0x106:2048x1258/800x0/images/OM-Nice-en-Ligue-1-le-7-decembre-2026-2396820.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "c7517682f970",
       "outletId": "le-figaro",
       "headline": "Marseille-Nice : Höjbjerg en héros, le Vélodrome récompensé, un derby du Sud décevant… Les tops et les flops",
@@ -81,16 +92,6 @@
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796511600000,
-      "end": 1796515200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796515200000,
       "end": 1796518800000,
@@ -320,6 +321,39 @@
         "droite": 2
       },
       "total": 4
+    },
+    {
+      "start": 1796598000000,
+      "end": 1796601600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le journal 20 Minutes a assuré le suivi en direct de la victoire de l'Olympique de Marseille contre l'OGC Nice lors de la 13e journée de Ligue 1.",
+      "La rencontre s'est soldée par un score de un à zéro grâce à une frappe décisive signée Pierre-Emile Hojbjerg dans les arrêts de jeu."
+    ],
+    "centre": [
+      "L'Olympique de Marseille s'est imposé un à zéro face à l'OGC Nice grâce à un but de Pierre-Emile Hojbjerg inscrit dans les arrêts de jeu au stade Vélodrome.",
+      "Les Niçois ont exprimé de la colère et de la frustration après avoir encaissé ce but alors que plusieurs joueurs s'étaient arrêtés pour prendre des nouvelles d'Hicham Boudaoui blessé.",
+      "Cette victoire permet aux Olympiens de grimper sur le podium de la Ligue 1 pour la première fois de la saison."
+    ],
+    "droite": [
+      "Le Figaro qualifie Pierre-Emile Hojbjerg de héros pour son but victorieux inscrit dans les derniers instants du derby de la Méditerranée face à Nice.",
+      "Le quotidien salue une performance qui permet à l'Olympique de Marseille de s'emparer de la deuxième place du classement de la Ligue 1 derrière le Paris Saint-Germain."
+    ]
+  },
+  "differences": [
+    "Le camp de gauche se concentre exclusivement sur le compte rendu en direct du déroulement du match par le biais d'un format live.",
+    "Le camp du centre insiste sur les circonstances polémiques de la fin de rencontre et sur l'impact comptable immédiat de ce succès pour l'OM.",
+    "Le camp de droite met en avant la dimension héroïque de l'action décisive et la position de dauphin acquise par le club marseillais."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-07T00:01:28.505Z"
 }
