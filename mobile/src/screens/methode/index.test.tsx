@@ -135,7 +135,7 @@ describe('the Méthode page (issue #229)', () => {
 
     const links = screen.getAllByText('« Classement politique des médias »');
     expect(links).toHaveLength(2);
-    for (const link of links) fireEvent.press(link);
+    for (const link of links) await fireEvent.press(link);
     expect(mockPush.mock.calls).toEqual([['/classement'], ['/classement']]);
   });
 });

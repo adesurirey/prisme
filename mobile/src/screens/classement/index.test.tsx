@@ -1,16 +1,34 @@
-import { fireEvent, render, screen } from '@testing-library/react-native';
+import {
+  fireEvent,
+  getDefaultNormalizer,
+  render,
+  screen,
+} from '@testing-library/react-native';
 import { Share } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ModeProvider } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
 import { Classement } from './index';
 
-// The router pops the chrome (issue #195's push; the story's seam).
+// The router pops the chrome (issue #195's push; the story's seam) and
+// pushes the Méthode (issue #229's cross-page links).
 const mockBack = jest.fn();
+const mockPush = jest.fn();
 
 jest.mock('expo-router', () => ({
-  useRouter: () => ({ back: mockBack }),
+  useRouter: () => ({ back: mockBack, push: mockPush }),
 }));
+
+// The page renders a hand-counted Outlet config, not the real one.
+jest.mock('@prisme/domain', () => {
+  const config = require('@/test/outlet-config');
+  return {
+    ...jest.requireActual('@prisme/domain'),
+    outlets: config.testOutlets,
+    excludedOutlets: config.testExcludedOutlets,
+    OUTLETS_CHECKED_AT: config.TEST_OUTLETS_CHECKED_AT,
+  };
+});
 
 // The header statically imports the mode pill (its sheet and haptics).
 jest.mock('@lodev09/react-native-true-sheet', () => ({
@@ -83,5 +101,63 @@ describe('the Classement screen (issue #199)', () => {
     expect(markers.indexOf('back-button')).toBeGreaterThan(
       markers.indexOf('Classement politique des médias'),
     );
+  });
+});
+
+describe('the Classement page (issue #229)', () => {
+  beforeEach(() => mockPush.mockClear());
+
+  test('the update date, the intro, the charts slot, then the sections in web order', async () => {
+    const { toJSON } = await renderClassement();
+
+    expect(screen.getByText('Mis à jour le 6 novembre 2026')).toBeTruthy();
+    // (RNTL's default normalizer folds the no-break spaces to plain ones.)
+    expect(
+      screen.getByText(
+        /^Prisme suit les articles de 13 médias français\. Chaque média est classé à la main dans l’une de cinq tendances : gauche, centre gauche, centre, centre droit ou droite\. Sur Prisme, ces tendances/,
+      ),
+    ).toBeTruthy();
+    const markers = collectMarkers(toJSON() as MarkerNode);
+    const order = [
+      'Mis à jour le 6 novembre 2026',
+      'classement-charts',
+      'On classe les médias, pas les articles',
+      'Une sélection qui ne cherche pas l’équilibre',
+      'Les médias exclus',
+      'Média par média',
+    ].map((marker) => markers.indexOf(marker));
+    expect(order.every((index) => index >= 0)).toBe(true);
+    expect([...order].sort((a, b) => a - b)).toEqual(order);
+  });
+
+  test('the selection is counted per Leaning from the Outlet config', async () => {
+    await renderClassement();
+
+    expect(
+      screen.getByText(
+        /^Les 13 médias sont retenus pour leur audience et leur poids éditorial, pas pour équilibrer les camps\. La répartition est donc inégale : 2 à gauche, 2 au centre gauche, 3 au centre, 2 au centre droit et 4 à droite, à l’image/,
+      ),
+    ).toBeTruthy();
+  });
+
+  test('the Méthode links push its route — the angle-mort anchor opens the page at its top', async () => {
+    await renderClassement();
+
+    await fireEvent.press(screen.getByText('« Comment fonctionne Prisme »'));
+    await fireEvent.press(screen.getByText('« L’angle mort »'));
+    expect(mockPush.mock.calls).toEqual([['/methode'], ['/methode']]);
+  });
+
+  test('each excluded outlet shows its name and its public reason, French-typeset', async () => {
+    await renderClassement();
+
+    expect(screen.getByText('Le Bloqué')).toBeTruthy();
+    // The no-break space before the colon survives (frenchTypography).
+    expect(
+      screen.getByText(
+        'Le Bloqué bloque nos programmes\u00a0: nous l’ajouterons plus tard.',
+        { normalizer: getDefaultNormalizer({ collapseWhitespace: false }) },
+      ),
+    ).toBeTruthy();
   });
 });
