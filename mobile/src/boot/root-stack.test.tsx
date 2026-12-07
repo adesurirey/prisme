@@ -27,6 +27,7 @@ const routes = (initialUrl: string) =>
       },
       index: stub('home'),
       classement: stub('classement'),
+      'classement/[outlet]': stub('outlet'),
       methode: stub('methode'),
       '[day]/[slug]': stub('story'),
     },
@@ -34,17 +35,19 @@ const routes = (initialUrl: string) =>
   );
 
 describe('cold deep links land above « À la une »', () => {
-  test.each(['/2026-12-07/une-story', '/classement', '/methode'])(
-    '%s: back returns to the home',
-    async (path) => {
-      const router = await routes(path);
-      expect(router.getPathname()).toBe(path);
+  test.each([
+    '/2026-12-07/une-story',
+    '/classement',
+    '/classement/lemonde',
+    '/methode',
+  ])('%s: back returns to the home', async (path) => {
+    const router = await routes(path);
+    expect(router.getPathname()).toBe(path);
 
-      expect(testRouter.canGoBack()).toBe(true);
-      await act(() => testRouter.back());
-      // The anchor inherits the link's params; the home reads none.
-      expect(router.getPathname()).toBe('/');
-      expect(screen.getByText('home')).toBeTruthy();
-    },
-  );
+    expect(testRouter.canGoBack()).toBe(true);
+    await act(() => testRouter.back());
+    // The anchor inherits the link's params; the home reads none.
+    expect(router.getPathname()).toBe('/');
+    expect(screen.getByText('home')).toBeTruthy();
+  });
 });

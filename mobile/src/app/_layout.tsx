@@ -49,6 +49,7 @@ export default function RootLayout() {
             <Stack screenOptions={{ headerShown: false }}>
               <Stack.Screen name="index" />
               <Stack.Screen name="classement" />
+              <Stack.Screen name="classement/[outlet]" />
               <Stack.Screen name="methode" />
               <Stack.Screen name="[day]/[slug]" />
             </Stack>
