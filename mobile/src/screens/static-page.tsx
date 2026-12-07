@@ -17,6 +17,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { contentTopClearance } from '@/chrome/metrics';
 import { ScreenHeader } from '@/chrome/ScreenHeader';
+import { openArticle } from '@/screens/story/open-article';
 import { useTheme } from '@/theme';
 
 export function StaticPage({
@@ -83,6 +84,28 @@ export function RouteLink({
     <Text
       accessibilityRole="link"
       onPress={() => router.push(route)}
+      style={styles.link}
+    >
+      {children}
+    </Text>
+  );
+}
+
+/** An inline link out of the app, nested in a paragraph — the same
+ *  underline as RouteLink; it opens in the in-app browser, as the
+ *  Articles do (issue #229). */
+export function ExternalLink({
+  url,
+  children,
+}: {
+  url: string;
+  children: ReactNode;
+}) {
+  const theme = useTheme();
+  return (
+    <Text
+      accessibilityRole="link"
+      onPress={() => void openArticle(url, theme)}
       style={styles.link}
     >
       {children}

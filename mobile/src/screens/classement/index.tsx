@@ -27,6 +27,8 @@ import { CLASSEMENT_WEB_URL } from '@/data/pages';
 import { Prose, RouteLink, Section, StaticPage } from '@/screens/static-page';
 import { useTheme } from '@/theme';
 
+import { OutletDirectory } from './OutletDirectory';
+
 const perLeaning = (leaning: Leaning): number =>
   outlets.filter((o) => o.leaning === leaning).length;
 
@@ -135,7 +137,9 @@ export function Classement() {
         </View>
       </Section>
 
-      <Section title="Média par média">{null}</Section>
+      <Section title="Média par média">
+        <OutletDirectory />
+      </Section>
     </StaticPage>
   );
 }
