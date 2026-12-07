@@ -1,12 +1,13 @@
 /**
  * The story page's coverage chronology (« chronologie de couverture »,
  * issue #224, ADR-0032): the web's ActivityChart ported element for
- * element to react-native-svg. Articles per bin as one stacked histogram
+ * element to react-native-svg. Articles per bin as one stacked chart
  * over the bins the pipeline embeds on the Story (`story.activity`) —
  * rendered, never re-derived. Segments stack bottom→top in coverage
  * order in the three leaning colors; contiguous bars over bin index, not
  * a time axis; a baseline rule; about four Paris-clock ticks underneath.
- * Labels come from @prisme/charts, so both platforms say the same French.
+ * Labels, ticks and stacking come from @prisme/charts, so both platforms
+ * draw the same chart and say the same French.
  *
  * Deviation from the web, decided: no per-bin tooltip (the web's hover
  * `<title>`). At 48 pt a single bin is too small to tap; the chart reads
@@ -15,8 +16,13 @@
  * The chart counts Articles whatever the Couverture/Exposition mode.
  */
 
-import { activityAriaLabel, activitySpanLabel, binStamp } from '@prisme/charts';
-import { type ActivityBin, coverageOrder } from '@prisme/domain';
+import {
+  activityChartLabel,
+  activityStack,
+  activityTickIndexes,
+  binStamp,
+} from '@prisme/charts';
+import type { ActivityBin } from '@prisme/domain';
 import { StyleSheet, Text, View } from 'react-native';
 import Svg, { G, Line, Rect } from 'react-native-svg';
 
@@ -27,17 +33,13 @@ export function ActivityChart({ bins }: { bins: ActivityBin[] }) {
   const theme = useTheme();
   const max = Math.max(...bins.map((bin) => bin.total));
   const n = bins.length;
-  // ≈4 ticks, always including both ends.
-  const tickIndexes =
-    n <= 4
-      ? bins.map((_, i) => i)
-      : [0, Math.round(n / 3), Math.round((2 * n) / 3), n - 1];
+  const tickIndexes = activityTickIndexes(n);
   return (
     <View testID="activity-chart" style={styles.figure}>
       <View
         accessible
         accessibilityRole="image"
-        accessibilityLabel={`Chronologie des publications : ${activityAriaLabel(bins, activitySpanLabel(bins))}`}
+        accessibilityLabel={activityChartLabel(bins)}
         style={styles.plot}
       >
         <Svg
@@ -56,33 +58,23 @@ export function ActivityChart({ bins }: { bins: ActivityBin[] }) {
             stroke={theme.lineStrong}
             strokeWidth={0.5}
           />
-          {bins.map((bin, i) => {
+          {bins.map((bin, i) => (
             // Segments stack from the baseline up, fixed group order.
-            let cumulative = 0;
-            return (
-              // Width 1 with no gap: contiguous bars, a true histogram.
-              <G key={bin.start}>
-                {coverageOrder.map((group) => {
-                  const count = bin.counts[group];
-                  if (count === 0) return null;
-                  const height = (count / max) * 100;
-                  const y = 100 - cumulative - height;
-                  cumulative += height;
-                  return (
-                    <Rect
-                      key={group}
-                      testID={`activity-bar-${i}-${group}`}
-                      x={i}
-                      y={y}
-                      width={1}
-                      height={height}
-                      fill={theme[group]}
-                    />
-                  );
-                })}
-              </G>
-            );
-          })}
+            // Width 1 with no gap: contiguous bars.
+            <G key={bin.start}>
+              {activityStack(bin, max).map(({ group, y, height }) => (
+                <Rect
+                  key={group}
+                  testID={`activity-bar-${i}-${group}`}
+                  x={i}
+                  y={y}
+                  width={1}
+                  height={height}
+                  fill={theme[group]}
+                />
+              ))}
+            </G>
+          ))}
         </Svg>
       </View>
       {/* The ticks: decorative, the image label speaks for the chart. An
@@ -110,7 +102,7 @@ export function ActivityChart({ bins }: { bins: ActivityBin[] }) {
               styles.tick,
               styles.placed,
               { color: theme.faint },
-              i === n - 1 && n > 1
+              i === n - 1
                 ? { right: `${100 / n}%` }
                 : { left: `${(i / n) * 100}%` },
             ]}
