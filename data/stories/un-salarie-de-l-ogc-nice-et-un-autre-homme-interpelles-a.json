@@ -6,6 +6,17 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "2a67b67643d0",
+      "outletId": "le-parisien",
+      "headline": "Marseille-Nice : la Ligue « condamne avec la plus grande fermeté » les propos racistes des membres de la délégation niçoise",
+      "url": "https://www.leparisien.fr/sports/football/ligue-1/marseille-nice-la-ligue-condamne-avec-la-plus-grande-fermete-les-propos-racistes-des-membres-de-la-delegation-nicoise-07-12-2026-BX6TZ2S6PNDJZNVO3VU2O5MACE.php",
+      "publishedAt": "2026-12-07T11:01:34.182Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "4ce90d5ba869",
       "outletId": "le-parisien",
       "headline": "« Des propos ignobles » : Éric Ciotti « condamne avec force » la vidéo raciste des membres de la délégation de l’OGC Nice à Marseille",
@@ -66,16 +77,6 @@
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796554800000,
-      "end": 1796558400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796558400000,
       "end": 1796562000000,
@@ -305,6 +306,35 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796641200000,
+      "end": 1796644800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Deux hommes ont été interpellés au stade Vélodrome après des propos racistes tenus avant la rencontre entre l'Olympique de Marseille et l'OGC Nice.",
+      "Le référent supporters de l'OGC Nice fait partie des individus interpellés pour avoir prononcé des commentaires racistes filmés.",
+      "L'Olympique de Nice et l'Olympique de Marseille ont tous deux vivement condamné ces déclarations."
+    ],
+    "centre": [
+      "La Ligue de football professionnel a condamné avec la plus grande fermeté les propos racistes de membres de la délégation niçoise à Marseille.",
+      "Un salarié de l'OGC Nice s'est filmé en tenant des propos racistes en marge du match OM-Nice au Vélodrome.",
+      "Éric Ciotti a condamné avec force la vidéo raciste émanant de membres de la délégation de l'OGC Nice."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur l'identité des interpellés, notamment le référent supporters de l'OGC Nice, et les interpellations au Vélodrome.",
+    "Le centre met l'avant les condamnations institutionnelles de la Ligue et des personnalités politiques comme Éric Ciotti face à cette vidéo."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-07T11:01:34.182Z"
 }

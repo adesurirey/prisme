@@ -6,6 +6,18 @@
   "storyDay": "2026-12-06",
   "articles": [
     {
+      "id": "b6a784b6992e",
+      "outletId": "le-monde",
+      "headline": "Procès de Dylan Thiry : ce que dit l’enquête préliminaire visant l’influenceur, jugé pour « abus de confiance »",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/07/proces-de-dylan-thiry-ce-que-dit-l-enquete-preliminaire-visant-l-influenceur-juge-pour-abus-de-confiance_6819100_4408996.html",
+      "publishedAt": "2026-12-07T10:30:00.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/05/88/0/1170/585/644/322/60/0/782c891_upload-1-acdbpu3kjy5l-the-most-beautiful-journeys-are-those-that-allow-us-to-be-of-benefit-to-others-our-prophet.png",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "4565a7ee1eac",
       "outletId": "le-parisien",
       "headline": "L’influenceur Dylan Thiry devant la justice ce lundi pour des soupçons de détournement de cagnottes humanitaires",
@@ -51,49 +63,9 @@
     }
   ],
   "topicId": "eded2dda627c",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "activity": [
-    {
-      "start": 1796540400000,
-      "end": 1796544000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796544000000,
-      "end": 1796547600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796547600000,
-      "end": 1796551200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796551200000,
-      "end": 1796554800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796554800000,
       "end": 1796558400000,
@@ -293,7 +265,66 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796626800000,
+      "end": 1796630400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796630400000,
+      "end": 1796634000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796634000000,
+      "end": 1796637600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796637600000,
+      "end": 1796641200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
-  "everInEdition": true
+  "everInEdition": true,
+  "summaries": {
+    "gauche": [
+      "L'ancien candidat de téléréalité Dylan Thiry comparaît devant le tribunal correctionnel de Paris pour abus de confiance.",
+      "Il est jugé aux côtés d'une ancienne associée pour le détournement présumé de 255 000 euros de dons récoltés en 2022 pour Madagascar et la Palestine.",
+      "L'enquête initiale a été ouverte par la brigade de répression de la délinquance astucieuse à la suite de plaintes déposées en 2023.",
+      "L'influenceur continue de clamer son innocence tandis que la presse de gauche pointe sa poursuite d'activités lucratives dans l'humanitaire."
+    ],
+    "centre": [
+      "L'influenceur Dylan Thiry comparaît ce lundi devant la justice pour répondre de soupçons de détournement de cagnottes humanitaires.",
+      "L'affaire concerne des collectes destinées aux enfants de Madagascar et gérées via une association aujourd'hui dissoute."
+    ]
+  },
+  "differences": [
+    "La gauche adopte un ton incisif en soulignant la persistance des activités humanitaires lucratives de l'influenceur et chiffre précisément les fonds détournés à 255 000 euros.",
+    "Le centre livre un compte rendu factuel et synthétique axé principalement sur l'ouverture du procès pour détournement de cagnottes."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-07T11:01:34.182Z"
 }

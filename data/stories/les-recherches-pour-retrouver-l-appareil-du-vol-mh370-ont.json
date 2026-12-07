@@ -6,12 +6,33 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "9b6591fc87d2",
+      "outletId": "france-24",
+      "headline": "La Malaisie relance les recherches pour retrouver les débris du vol MH370",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-la-malaisie-relance-les-recherches-pour-retrouver-les-d%C3%A9bris-du-vol-mh370",
+      "publishedAt": "2026-12-07T10:40:12.000Z",
+      "imageUrl": "https://s.france24.com/media/display/dc1c05a8-f223-11f1-bcbc-39135063a4e7/w:1024/p:16x9/FR-20261207-092126-092240-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "c297de1ceb6a",
       "outletId": "rfi",
       "headline": "Disparition du vol MH370: la Malaisie relance les recherches douze ans après",
       "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-disparition-du-vol-mh370-la-malaisie-relance-les-recherches-douze-ans-apr%C3%A8s",
       "publishedAt": "2026-12-07T09:18:54.000Z",
       "imageUrl": "https://s.rfi.fr/media/display/592f594e-1222-11ea-aa6f-005056a99247/w:1024/p:16x9/gettyimages-477212335_0.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "bf482e8d2686",
+      "outletId": "liberation",
+      "headline": "Les recherches de l’épave du MH370 relancées, douze ans après la mystérieuse disparition de l’avion",
+      "url": "https://www.liberation.fr/international/asie-pacifique/les-recherches-de-lepave-du-mh370-relancees-douze-ans-apres-la-mysterieuse-disparition-de-lavion-20261207_BCG7GIYYCFGXTFLSTF5JZEZVSA/",
+      "publishedAt": "2026-12-07T08:20:20.000Z",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -130,20 +151,10 @@
     }
   ],
   "topicId": "3f0de5407514",
-  "titledArticleCount": 10,
+  "titledArticleCount": 13,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796551200000,
-      "end": 1796554800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796554800000,
       "end": 1796558400000,
@@ -358,11 +369,11 @@
       "start": 1796630400000,
       "end": 1796634000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 0,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1796634000000,
@@ -373,30 +384,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796637600000,
+      "end": 1796641200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La Malaisie a relancé les opérations pour tenter de retrouver le Boeing 777 disparu le 8 mars 2014 avec 239 personnes à bord.",
-      "Les investigations se déroulent de manière intermittente sur une période cumulée de soixante jours dans l'océan Indien.",
-      "Le mystère reste entier depuis plus de douze ans pour cet appareil qui reliait Kuala Lumpur à Pékin."
+      "La Malaisie a renouvelé son contrat avec la société américaine Ocean Infinity afin de relancer les recherches pour retrouver l'épave du vol MH370.",
+      "Le Boeing 777 avait disparu en mars 2014 au-dessus de la mer de Chine méridionale, emportant 239 passagers.",
+      "Les opérations se déroulent en eaux profondes et visent à élucider ce mystère persistant de l'aviation civile.",
+      "Les médias de ce bord soulignent le caractère mystérieux de cette disparition survenue il y a douze ans."
     ],
     "centre": [
-      "Les recherches du vol MH370 ont repris dans l'océan Indien sud sous la direction de la société Ocean Infinity.",
-      "Cette initiative ravive l'espoir des familles des 239 victimes, douze ans après la disparition inexpliquée de l'avion de Malaysia Airlines."
+      "La Malaisie a relancé les recherches sous-marines pour retrouver les débris du vol MH370 plus de douze ans après sa disparition.",
+      "Les opérations sont pilotées par la société Ocean Infinity, utilisant notamment le navire Armada 8605 dans l'océan Indien sud.",
+      "Le ministère des Transports malaisien a précisé que les recherches seraient menées de manière intermittente sur une période cumulée de soixante jours.",
+      "Cette nouvelle campagne ravive l'espoir des familles des 239 personnes qui se trouvaient à bord lors de la liaison Kuala Lumpur-Pékin."
     ],
     "droite": [
-      "La Malaisie a confirmé la reprise des recherches du vol MH370, disparu en mars 2014 lors d'un vol entre Kuala Lumpur et Pékin.",
-      "Les opérations menées par le navire Armada 86-05 ciblent une zone en eaux profondes de l'océan Indien sud jugée prometteuse.",
-      "Europe 1 précise que les interventions s'étaleront sur soixante jours de manière intermittente, ravivant l'espoir de retrouver l'épave."
+      "Les recherches pour retrouver le vol MH370 de Malaysia Airlines ont repris douze ans après sa disparition.",
+      "Les opérations se concentrent dans une zone cible de l'océan Indien sud jugée particulièrement prometteuse par les experts.",
+      "Le navire de recherche en eaux profondes Armada 86-05 est mobilisé pour cette mission menée par la société Ocean Infinity.",
+      "Ces nouvelles investigations offrent un nouvel espoir aux proches des 239 passagers et membres d'équipage."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la persistance du mystère historique et la durée de l'interruption avant cette relance officielle.",
-    "Le centre adopte un angle centré sur l'aspect humain et l'émotion des familles face à cette nouvelle tentative.",
-    "La droite privilégie les détails techniques des opérations en nommant les prestataires, les navires et les zones géographiques explorées."
+    "La gauche met l'accent sur le mystère historique de la disparition au-dessus de la mer de Chine méridionale et sur le partenariat renouvelé avec Ocean Infinity.",
+    "Le centre livre un compte-rendu factuel et institutionnel centré sur le calendrier des opérations malaisiennes et l'espoir renouvelé des familles.",
+    "La droite insiste sur la précision des données techniques et géographiques qui ont permis de cibler une zone particulièrement prometteuse dans l'océan Indien sud."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 10,
-  "summarizedAt": "2026-12-07T07:01:34.251Z"
+  "summarizedArticleCount": 13,
+  "summarizedAt": "2026-12-07T11:01:34.182Z"
 }

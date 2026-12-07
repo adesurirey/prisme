@@ -6,6 +6,17 @@
   "storyDay": "2026-12-06",
   "articles": [
     {
+      "id": "5f52889962db",
+      "outletId": "bfmtv",
+      "headline": "Le maire de Toulouse exclut de recevoir l'ambassadeur des États-Unis et dénonce \"un système politique (qu’il) refuse de cautionner\"",
+      "url": "https://www.bfmtv.com/toulouse/le-maire-de-toulouse-refuse-de-recevoir-l-ambassadeur-des-etats-unis-et-denonce-un-systeme-politique-qu-il-refuse-de-cautionner_AD-202612070394.html",
+      "publishedAt": "2026-12-07T10:31:35.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2RYTyqqNW9W-DslvZxNZ0bz6oH8=/0x106:2048x1258/800x0/images/Le-maire-de-Toulouse-Jean-Luc-Moudenc-a-l-Opera-national-du-Capitole-le-20-octobre-2025-2182344.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "d3cfe79d2f0e",
       "outletId": "liberation",
       "headline": "«Un système que je refuse de cautionner» : le maire de Toulouse refuse de recevoir l’ambassadeur américain en France",
@@ -52,40 +63,10 @@
     }
   ],
   "topicId": "07584094a567",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796544000000,
-      "end": 1796547600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796547600000,
-      "end": 1796551200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796551200000,
-      "end": 1796554800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796554800000,
       "end": 1796558400000,
@@ -295,6 +276,60 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796630400000,
+      "end": 1796634000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796634000000,
+      "end": 1796637600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796637600000,
+      "end": 1796641200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le maire divers droite de Toulouse, Jean-Luc Moudenc, refuse de rencontrer l'ambassadeur des États-Unis en France, Charles Kushner, lors de sa visite ce lundi dans la ville.",
+      "L'édile justifie sa décision en déclarant rejeter un système politique qu'il refuse de cautionner.",
+      "Libération et 20 Minutes précisent que le maire pointe particulièrement la confusion entre intérêts privés et exercice du pouvoir au sein de l'administration Trump."
+    ],
+    "centre": [
+      "Jean-Luc Moudenc annonce qu'il ne recevra pas Charles Kushner, ambassadeur américain en visite à Toulouse ce lundi.",
+      "Le maire de la ville qualifie le système politique incarné par ce proche de Donald Trump de inacceptable.",
+      "Il explique sur le réseau social X les raisons motivant son refus de le rencontrer."
+    ],
+    "droite": [
+      "Le maire de Toulouse, Jean-Luc Moudenc, refuse de recevoir l'ambassadeur des États-Unis, Charles Kushner, en déplacement dans la commune.",
+      "Il dénonce une politique étrangère américaine brutale dont les répercussions dépassent largement le territoire des États-Unis."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur la critique de la confusion entre affaires privées et sphère publique propre à l'administration américaine.",
+    "Le centre livre un compte-rendu factuel et centré sur l'annonce institutionnelle du refus opposé à l'ambassadeur.",
+    "La droite focalise son angle sur la dimension géopolitique et la condamnation de la politique étrangère menée par les États-Unis."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-07T11:01:34.182Z"
 }
