@@ -1,10 +1,21 @@
 {
   "id": "9823983c69aa",
   "slug": "une-ong-accuse-nicolas-maduro-et-son-epouse-d-avoir-detourne-36",
-  "title": "Une ONG accuse Nicolás Maduro et son épouse d'avoir détourné 36 milliards de dollars",
+  "title": "Une ONG accuse l'ex-président vénézuélien Nicolás Maduro et son épouse Cilia Flores d'avoir détourné 36 milliards de dollars",
   "createdAt": "2026-12-07T20:01:28.823Z",
   "storyDay": "2026-12-07",
   "articles": [
+    {
+      "id": "86f9b54cfc13",
+      "outletId": "la-croix",
+      "headline": "Venezuela : 36 milliards de dollars de corruption attribués au couple Maduro, selon une ONG",
+      "url": "https://www.la-croix.com/international/venezuela-36-milliards-de-dollars-de-corruption-attribues-au-couple-maduro-selon-une-ong-20261207",
+      "publishedAt": "2026-12-07T21:30:00.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/07/2607866-nicolas-maduro-et-son-epouse-cilia-flores-sont-acc.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "c68b2303270e",
       "outletId": "liberation",
@@ -52,20 +63,10 @@
     }
   ],
   "topicId": "9823983c69aa",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796590800000,
-      "end": 1796594400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796594400000,
       "end": 1796598000000,
@@ -295,29 +296,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796677200000,
+      "end": 1796680800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Transparencia Venezuela a transmis à la justice des Etats-Unis un rapport documentant un réseau de corruption évalué à 36 milliards de dollars.",
-      "Le document met en cause Nicolás Maduro et son épouse Cilia Flores pour des faits commis pendant plus d'une décennie au Venezuela et à l'étranger.",
-      "Le Monde ajoute que l'ancien président vénézuélien et sa femme ont été enlevés par l'armée américaine au début du mois de janvier."
+      "Transparencia Venezuela a transmis aux autorités judiciaires des États-Unis un dossier chiffrant à 36 milliards de dollars le montant des détournements imputés à Nicolas Maduro et Cilia Flores",
+      "Le rapport mentionne que le réseau de corruption a été entretenu pendant plus de dix ans tant sur le territoire national qu'à l'étranger",
+      "Le Monde ajoute que l'ancien chef de l'État et son épouse ont été appréhendés par l'armée américaine au début du mois de janvier"
     ],
     "centre": [
-      "Une organisation non gouvernementale accuse Nicolás Maduro et Cilia Flores d'avoir détourné 36 milliards de dollars dans le cadre de dossiers de corruption.",
-      "Le procureur fédéral du district sud de New York a pris possession des documents incriminant le président déchu du Venezuela et son épouse."
+      "Transparencia Venezuela accuse Nicolas Maduro et Cilia Flores d'avoir mis en place un vaste système de corruption impliquant plus de 860 entreprises sur plus de dix ans",
+      "Un rapport détaillé évaluant le préjudice financier à 36 milliards de dollars a été remis à la justice américaine, selon La Croix",
+      "Ouest-France précise que les documents incriminants ont été adressés directement au procureur fédéral du district sud de New York"
     ],
     "droite": [
-      "La branche vénézuélienne de Transparency International chiffre à 36 milliards de dollars le coût pour le pays de la corruption liée au couple Maduro.",
-      "Le rapport recensant 154 affaires de corruption a été officiellement remis à la justice américaine."
+      "La branche vénézuélienne de Transparency International a transmis à la justice des États-Unis un rapport documentant la corruption imputée au couple présidentiel",
+      "Le document recense précisément 154 affaires de corruption impliquant Nicolas Maduro et son épouse Cilia Flores",
+      "Le coût total de ces agissements illlicites pour le pays est évalué à 36 milliards de dollars"
     ]
   },
   "differences": [
-    "La gauche intègre la nuance du Monde qui mentionne l'enlèvement du couple par l'armée américaine en janvier dernier.",
-    "Le centre retient l'angle de la transmission des pièces justificatives au procureur fédéral de New York pour cibler l'ex-dirigeant.",
-    "La droite privilégie le décompte précis de 154 dossiers recensés par l'ONG pour étayer le préjudice financier."
+    "La gauche intègre des éléments géopolitiques majeurs en mentionnant l'intervention de l'armée américaine pour extrader le couple présidentiel",
+    "Le centre privilégie une approche technique et institutionnelle en détaillant le volume des entreprises impliquées et la transmission des pièces au procureur fédéral new-yorkais",
+    "La droite adopte un angle strictement documentaire en mettant l'accent sur le recensement précis des affaires illicites recensées par Transparency International"
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-07T21:01:29.520Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-07T22:01:31.268Z"
 }
