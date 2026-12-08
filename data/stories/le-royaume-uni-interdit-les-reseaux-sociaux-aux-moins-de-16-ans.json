@@ -6,6 +6,17 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "c24f6473a506",
+      "outletId": "la-croix",
+      "headline": "Réseaux sociaux : le Royaume-Uni va interdire l’accès aux moins de 16 ans en 2027",
+      "url": "https://www.la-croix.com/international/reseaux-sociaux-le-royaume-uni-va-interdire-l-acces-aux-moins-de-16-ans-en-2027-20261208",
+      "publishedAt": "2026-12-08T08:51:09.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/08/2608171-les-reseaux-sociaux-devront-devenir-inaccessibles-.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "e80078186376",
       "outletId": "liberation",
       "headline": "Le Royaume-Uni va bientôt interdire à son tour les réseaux sociaux pour les moins de 16 ans",
@@ -75,20 +86,10 @@
     }
   ],
   "topicId": "2f0f399bab71",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796630400000,
-      "end": 1796634000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796634000000,
       "end": 1796637600000,
@@ -318,28 +319,40 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796716800000,
+      "end": 1796720400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le gouvernement britannique a fixé au mois de mai 2027 l'interdiction des réseaux sociaux pour les mineurs de moins de 16 ans.",
-      "Une consultation nationale menée par Downing Street avait recueilli l'adhésion de près de neuf parents sur dix en faveur de cette mesure."
+      "Le gouvernement britannique, dirigé par Andy Burnham, met en place une interdiction des plateformes pour les utilisateurs de moins de 16 ans.",
+      "La mesure d'interdiction entrera en vigueur en mai prochain.",
+      "Les entreprises du secteur devront elles-mêmes implémenter les dispositifs de vérification de l'âge des inscrits."
     ],
     "centre": [
-      "Le gouvernement britannique a officialisé l'interdiction des réseaux sociaux aux moins de 16 ans pour le 26 mai 2027.",
-      "Les plateformes proposant un fil infini ou des fonctionnalités persuasives sont ciblées par la mesure et encourent de lourdes amendes si elles ne déploient pas des contrôles d'âge efficaces."
+      "Le gouvernement britannique a officialisé l'interdiction des réseaux sociaux pour les moins de 16 ans à partir du 26 mai 2027.",
+      "Les plateformes concernées risquent une sanction financière de 10 % de leur chiffre d'affaires mondial en cas de non-respect.",
+      "L'interdiction cible spécifiquement les services proposant un fil infini ou des fonctionnalités incitant à une connexion prolongée."
     ],
     "droite": [
-      "Le gouvernement britannique a détaillé la liste des plateformes concernées par l'interdiction des réseaux sociaux pour les moins de 16 ans dès le 26 mai 2027.",
-      "Des applications majeures telles que YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord et Pinterest devraient être soumises à cette restriction."
+      "Le gouvernement britannique a fixé l'application de la mesure d'interdiction au 26 mai 2027.",
+      "Une liste précise de plateformes visées a été communiquée par l'exécutif, incluant YouTube, X, Facebook, Instagram et TikTok."
     ]
   },
   "differences": [
-    "Le camp gauche insiste sur la légitimité populaire de la mesure en s'appuyant sur la consultation nationale et le soutien massif des parents.",
-    "Le camp centre adopte une approche technique et réglementaire en détaillant les fonctionnalités ciblées et les obligations de contrôle d'âge.",
-    "Le camp droite se distingue en dressant la liste précise des plateformes privées visées par l'interdiction."
+    "La gauche met l'accent sur le calendrier rapproché de mai prochain et le rôle direct dévolu aux plateformes pour la vérification de l'âge, avec une mention spécifique au chef du gouvernement.",
+    "Le centre détaille les aspects techniques de la régulation en ciblant les interfaces addictives et insiste lourdement sur le montant dissuasif des amendes prévues.",
+    "La droite se distingue par une énumération exhaustive des services numériques ciblés par la disposition gouvernementale."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-08T01:01:25.842Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-08T09:01:33.023Z"
 }

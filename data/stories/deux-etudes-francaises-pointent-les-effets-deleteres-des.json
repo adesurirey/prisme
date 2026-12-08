@@ -6,6 +6,17 @@
   "storyDay": "2026-12-08",
   "articles": [
     {
+      "id": "3c4c475619c5",
+      "outletId": "tf1-info",
+      "headline": "Gare à ces contaminants et colorants alimentaires, ils pourraient favoriser plusieurs maladies chroniques",
+      "url": "https://www.tf1info.fr/sante/gare-a-ces-contaminants-et-colorants-alimentaires-ils-pourraient-favoriser-plusieurs-maladies-chroniques-2480556.html",
+      "publishedAt": "2026-12-08T08:35:56.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/683/bonbons-2041-c4fa56-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "3000b4d9c71f",
       "outletId": "huffpost",
       "headline": "Colorants alimentaires et contaminants peuvent favoriser certaines maladies chroniques",
@@ -15,6 +26,17 @@
       "frontPage": false,
       "kind": "news",
       "section": "science"
+    },
+    {
+      "id": "faf8cc9af2b1",
+      "outletId": "franceinfo",
+      "headline": "Les contaminants et colorants alimentaires peuvent favoriser certaines maladies chroniques, suggèrent deux études françaises",
+      "url": "https://www.franceinfo.fr/sante/les-contaminants-et-colorants-alimentaires-peuvent-favoriser-certaines-maladies-chroniques-suggerent-deux-etudes-francaises_8319555.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-08T07:54:57.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/Hbixzllwi1_1XGiSUL3zLOnbPro/0x12:1024x588/432x243/filters:format(jpg)/2026/12/08/6b17b6e097aa7011720642.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
     },
     {
       "id": "90253fb8af7e",
@@ -74,7 +96,7 @@
     }
   ],
   "topicId": "8ef91eabdd6f",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "society",
   "everInEdition": true,
   "activity": [
@@ -302,11 +324,11 @@
       "start": 1796713200000,
       "end": 1796716800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     },
     {
       "start": 1796716800000,
@@ -314,26 +336,36 @@
       "counts": {
         "gauche": 1,
         "centre": 0,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Deux recherches de l'Inserm fondées sur le suivi de plus de 100 000 participants de la cohorte NutriNet-Santé mettent en évidence des liens préoccupants entre maladies chroniques, colorants et contaminants.",
-      "Libération signale que l'épidémiologiste Mathilde Touvier réclame l'apposition obligatoire de la mention « aliment ultratransformé » sur les emballages des denrées concernées."
+      "Deux grandes études de l'Inserm analysent les liens entre la santé et l'exposition aux colorants, aux polluants environnementaux et aux substances issues des emballages.",
+      "Ces recherches associent ces substances à un risque accru de développer de l'hypertension et des maladies cardiovasculaires.",
+      "Libération précise que ces travaux s'appuient sur le suivi de plus de 100 000 participants de la cohorte NutriNet-Santé.",
+      "L'épidémiologiste Mathilde Touvier plaide pour l'ajout obligatoire de la mention « aliment ultratransformé » sur les produits concernés."
     ],
     "centre": [
-      "Deux publications scientifiques françaises démontrent que les colorants alimentaires et les polluants chimiques issus des emballages accroissent les risques d'hypertension, de diabète de type 2 et de pathologies cardiovasculaires.",
-      "Ouest-France rapporte que la direction de ces travaux préconise un renforcement de la réglementation pour assurer une meilleure protection des consommateurs."
+      "Deux études françaises publiées ce mardi 8 décembre révèlent que certains colorants alimentaires et contaminants chimiques d'emballage favorisent les maladies chroniques.",
+      "Les travaux signalent un risque aggravé d'hypertension, de maladies cardiovasculaires et de diabète de type 2 chez les forts consommateurs.",
+      "Ouest-France rapporte que la directrice de l'étude réclame un renforcement de la réglementation pour assurer la protection des consommateurs.",
+      "Le Monde souligne que l'exposition aux contaminants issus des procédés de transformation est formellement mise en cause."
+    ],
+    "droite": [
+      "Deux recherches récentes examinent l'impact sanitaire de colorants alimentaires et de contaminants migrant depuis les emballages ou générés par la transformation.",
+      "Les gros consommateurs de ces produits affichent une probabilité plus élevée de développer des pathologies graves.",
+      "TF1 Info précise que ces observations constituent un faisceau d'indices scientifiques sans pour autant confirmer formellement un lien de cause à effet direct."
     ]
   },
   "differences": [
-    "La gauche met en avant la méthodologie de la cohorte NutriNet-Santé et relaie la revendication précise de l'épidémiologiste coordonnatrice sur l'étiquetage des produits.",
-    "Le centre insiste globalement sur les conséquences sanitaires concrètes des contaminants chimiques tout en soulignant la nécessité d'une intervention réglementaire accrue."
+    "La gauche met fortement en avant l'origine institutionnelle des recherches en citant l'Inserm et relaie une revendication politique directe pour un étiquetage strict.",
+    "Le centre adopte une approche sanitaire globale en listant précisément les pathologies ciblées et en insistant sur la demande de durcissement réglementaire.",
+    "La droite privilégie une formulation prudente en insistant sur la notion de faisceau d'indices et en rappelant l'absence de preuve définitive d'un lien causal."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-08T08:01:31.927Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-08T09:01:33.023Z"
 }
