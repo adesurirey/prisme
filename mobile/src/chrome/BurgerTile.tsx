@@ -18,7 +18,7 @@
  */
 
 import { useRouter } from 'expo-router';
-import { ChartColumn, CircleHelp, Share, Share2 } from 'lucide-react-native';
+import { CircleHelp, MoveHorizontal, Share, Share2 } from 'lucide-react-native';
 import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useDrawerProgress } from 'react-native-drawer-layout';
 import Reanimated, {
@@ -47,12 +47,14 @@ const TILES = [
   {
     route: '/classement',
     label: 'Classement des médias',
-    // The spectrum chart the page will draw (#183).
-    Icon: ChartColumn,
+    // The left-to-right axis the page places each Outlet on — a
+    // spectrum, never a ranking (docs/brand.md).
+    Icon: MoveHorizontal,
   },
   {
     route: '/methode',
-    label: 'Comment ça marche',
+    // Same words as the web page's title and its inline links.
+    label: 'Comment fonctionne Prisme',
     Icon: CircleHelp,
   },
 ] as const;

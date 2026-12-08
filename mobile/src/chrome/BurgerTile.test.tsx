@@ -61,7 +61,7 @@ describe('BurgerTile (issue #198)', () => {
       screen.getByRole('button', { name: 'Classement des médias' }),
     ).toBeTruthy();
     expect(
-      screen.getByRole('button', { name: 'Comment ça marche' }),
+      screen.getByRole('button', { name: 'Comment fonctionne Prisme' }),
     ).toBeTruthy();
   });
 
@@ -80,7 +80,7 @@ describe('BurgerTile (issue #198)', () => {
 
     await act(async () => {
       fireEvent.press(
-        screen.getByRole('button', { name: 'Comment ça marche' }),
+        screen.getByRole('button', { name: 'Comment fonctionne Prisme' }),
       );
     });
     expect(mockPush).toHaveBeenCalledWith('/methode');

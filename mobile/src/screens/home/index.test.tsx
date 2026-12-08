@@ -376,7 +376,7 @@ describe('Home', () => {
         }),
       ).toBeTruthy();
       expect(
-        screen.getByRole('button', { name: 'Comment ça marche' }),
+        screen.getByRole('button', { name: 'Comment fonctionne Prisme' }),
       ).toBeTruthy();
     });
 
@@ -409,7 +409,7 @@ describe('Home', () => {
 
       await act(async () => {
         fireEvent.press(
-          screen.getByRole('button', { name: 'Comment ça marche' }),
+          screen.getByRole('button', { name: 'Comment fonctionne Prisme' }),
         );
       });
 
