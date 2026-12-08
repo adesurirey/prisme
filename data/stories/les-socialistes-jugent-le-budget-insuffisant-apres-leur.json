@@ -56,7 +56,7 @@
       "url": "https://www.lefigaro.fr/politique/le-compte-n-y-est-pas-les-socialistes-inflexibles-apres-leur-rencontre-a-matignon-sur-le-budget-20261207",
       "publishedAt": "2026-12-07T21:46:05.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/07/126f101a1807c8ae657f3e884ee10e98fcc44372ca7a98ca91d66587947219a8.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -307,5 +307,32 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'exécutif a présenté ses mesures rectificatives aux parlementaires socialistes lors d'une réunion à Matignon.",
+      "Les discussions sur le budget se trouvent dans l'impasse au Parlement.",
+      "La question des retraites figure au cœur des échanges entre le gouvernement et les socialistes.",
+      "Le groupe socialiste juge que « le compte n'y est pas » à l'issue de la rencontre."
+    ],
+    "centre": [
+      "Sébastien Lecornu a reçu les parlementaires à Matignon lundi soir pour tenter de débloquer le budget.",
+      "Le Premier ministre se dit prêt à recourir au 49.3 dès mardi pour faire adopter le texte de la Sécurité sociale.",
+      "Le Rassemblement national indique qu'il ne fera pas le choix du désordre en ne votant probablement pas la censure.",
+      "Le parti socialiste estime que « le compte n'y est pas » concernant le projet budgétaire."
+    ],
+    "droite": [
+      "Les députés socialistes se montrent inflexibles après leur réunion à Matignon sur le budget.",
+      "L'option d'un recours au 49.3 semble désormais avoir la préférence de Sébastien Lecornu.",
+      "La députée Estelle Mercier a confirmé la position du groupe socialiste par message."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur l'impasse des négociations à Matignon et détaille les points de crispation sur les retraites et les mesures rectificatives de l'exécutif.",
+    "Le centre privilégie la chronologie politique immédiate en insistant sur l'utilisation imminente du 49.3 et la posture du Rassemblement national face au texte.",
+    "La droite se focalise sur l'inflexibilité du groupe socialiste après la réunion et rapporte la préférence de Sébastien Lecornu pour l'article 49.3."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-08T08:01:31.927Z"
 }
