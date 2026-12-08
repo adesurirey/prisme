@@ -105,6 +105,12 @@ html[data-app] body {
   padding-bottom: var(--app-inset-bottom, 0px);
 }
 
+/* The app's inset-top already places the title where its screens'
+   titles sit: the page's own top padding goes. */
+html[data-app] main > :first-child {
+  padding-top: 0;
+}
+
 html[data-app] article [id] {
   scroll-margin-top: calc(var(--app-inset-top, 0px) + 1.25rem);
 }

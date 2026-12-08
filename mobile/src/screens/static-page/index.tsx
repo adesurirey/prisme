@@ -16,6 +16,7 @@ import {
   ActivityIndicator,
   type NativeScrollEvent,
   type NativeSyntheticEvent,
+  Platform,
   Pressable,
   StyleSheet,
   Text,
@@ -41,8 +42,13 @@ export function StaticPage({ route }: { route: StaticPageRoute }) {
   const theme = useTheme();
   const insets = useSafeAreaInsets();
   const webUrl = STATIC_PAGE_WEB_URLS[route];
+  // The page's title sits where a Story's does: below the pills (iOS),
+  // or the bar's edge plus its breathing gap (Android, StoryBody's
+  // belowEdge). App mode drops the page's own top padding.
   const pageUrl = appModeUrl(webUrl, {
-    top: screenContentTop(insets.top),
+    top:
+      screenContentTop(insets.top) +
+      (Platform.OS === 'android' ? ANDROID_TITLE_GAP : 0),
     bottom: insets.bottom,
   });
   const ripple = useRipple();
@@ -123,6 +129,9 @@ export function StaticPage({ route }: { route: StaticPageRoute }) {
     </View>
   );
 }
+
+/** Under Android's bar edge, a plain title breathes (StoryBody's pt-4). */
+const ANDROID_TITLE_GAP = 16;
 
 const styles = StyleSheet.create({
   container: { flex: 1 },
