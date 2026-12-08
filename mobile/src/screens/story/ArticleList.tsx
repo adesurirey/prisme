@@ -7,7 +7,7 @@
  * lives with the row, not the scroll.
  *
  * A row is a link: it opens the Article in the system's in-app browser
- * (open-article.ts). Press feedback is the cards': none on iOS, the
+ * (chrome/open-in-browser.ts). Press feedback is the cards': none on iOS, the
  * shared ripple on Android. The paywall chip rides the thumbnail's
  * bottom, `full` only — always visible, the web's own touch rule.
  */
@@ -28,10 +28,10 @@ import { CardPressable } from '@/cards/CardPressable';
 import { FrostedPill } from '@/cards/FrostedPill';
 import { META_MAX_FONT_SCALE } from '@/cards/metrics';
 import { StoryImage } from '@/cards/StoryImage';
+import { openInBrowser } from '@/chrome/open-in-browser';
 import { useTheme } from '@/theme';
 
 import { groupArticles } from './article-groups';
-import { openArticle } from './open-article';
 
 const REVEAL = FadeIn.duration(150).reduceMotion(ReduceMotion.System);
 
@@ -140,7 +140,7 @@ function ArticleRow({
     <CardPressable
       role="link"
       accessibilityLabel={label}
-      onPress={() => void openArticle(article.url, theme)}
+      onPress={() => void openInBrowser(article.url, theme)}
       style={styles.row}
     >
       <View style={styles.text}>

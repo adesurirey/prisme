@@ -236,3 +236,33 @@ describe('installPullToRefresh', () => {
     expect(document.body.children).toHaveLength(1); // only the test's `base`
   });
 });
+
+describe('installPullToRefresh in app mode (issue #230)', () => {
+  afterEach(() => {
+    document.documentElement.removeAttribute('data-app');
+    delete document.body.dataset.pullToRefreshInstalled;
+  });
+
+  it('stays off under the mobile app, which owns the page reload', () => {
+    // app-mode.js marks <html data-app> before first paint.
+    document.documentElement.setAttribute('data-app', '');
+    delete document.body.dataset.pullToRefreshInstalled;
+    const reload = vi.fn();
+    const win = { scrollY: 0, location: { reload } } as unknown as Window;
+
+    installPullToRefresh(document, win);
+
+    const pull = (
+      type: string,
+      points: Array<{ clientY: number; clientX: number }>,
+    ) => {
+      const event = new Event(type, { bubbles: true, cancelable: true });
+      Object.defineProperty(event, 'touches', { value: points });
+      document.body.dispatchEvent(event);
+    };
+    pull('touchstart', [{ clientY: 100, clientX: 200 }]);
+    pull('touchmove', [{ clientY: 300, clientX: 200 }]);
+    pull('touchend', []);
+    expect(reload).not.toHaveBeenCalled();
+  });
+});

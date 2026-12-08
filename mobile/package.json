@@ -19,6 +19,7 @@
       "@react-native-segmented-control/segmented-control": "<rootDir>/src/chrome/segmented-control.mock.tsx",
       "react-native-pager-view": "<rootDir>/src/chrome/pager-view.mock.tsx",
       "react-native-drawer-layout": "<rootDir>/src/chrome/drawer-layout.mock.tsx",
+      "react-native-webview": "<rootDir>/src/screens/static-page/webview.mock.tsx",
       "lucide-react-native": "<rootDir>/node_modules/lucide-react-native/dist/cjs/lucide-react-native.js",
       "^@/assets/(.*)$": "<rootDir>/assets/$1",
       "^@/(.*)$": "<rootDir>/src/$1"
@@ -61,6 +62,7 @@
     "react-native-safe-area-context": "~5.11.1",
     "react-native-screens": "~4.30.1",
     "react-native-svg": "15.16.0",
+    "react-native-webview": "14.0.1",
     "react-native-worklets": "0.13.0"
   },
   "devDependencies": {

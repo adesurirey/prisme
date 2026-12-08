@@ -91,6 +91,35 @@ article [id] {
 }
 
 /*
+ * App mode (issue #229, app-mode.js): the mobile app's WebView, under its
+ * own native chrome. The site's chrome goes; the page clears the app's
+ * floating pills and home indicator (its inset-top / inset-bottom), and
+ * anchors land below the pills instead of the hidden sticky header.
+ */
+html[data-app] [data-app-hidden] {
+  display: none;
+}
+
+html[data-app] body {
+  padding-top: var(--app-inset-top, 0px);
+  padding-bottom: var(--app-inset-bottom, 0px);
+  /* The body's `overscroll-behavior-y: none` only keeps the site's own
+   * pull-to-refresh from fighting Chrome's; app mode has none
+   * (pull-to-refresh.ts), so the page bounces like a native screen. */
+  overscroll-behavior-y: auto;
+}
+
+/* The app's inset-top already places the title where its screens'
+   titles sit: the page's own top padding goes. */
+html[data-app] main > :first-child {
+  padding-top: 0;
+}
+
+html[data-app] article [id] {
+  scroll-margin-top: calc(var(--app-inset-top, 0px) + 1.25rem);
+}
+
+/*
  * Disclosure reveal (ArticleList follow-ups): the list is prerendered
  * with the `hidden` attribute; when it becomes visible, @starting-style
  * provides the pre-transition state so it fades and slides in. Pure CSS,
@@ -176,7 +205,7 @@ html[data-mode="exposure"] .mode-text-exp {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   min-height: 28px; /* touch target (issue #89) */
   padding: 2px;
-  border-radius: var(--radius-md);
+  border-radius: 9999px; /* capsule, like the app's controls (#183) */
   background: var(--toggle-track);
   font-size: 12px;
   line-height: 1;
@@ -189,7 +218,7 @@ html[data-mode="exposure"] .mode-text-exp {
   bottom: 2px;
   left: 2px;
   width: calc(50% - 2px);
-  border-radius: calc(var(--radius-md) - 2px);
+  border-radius: 9999px;
   background: var(--surface);
   box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
   transition: transform 200ms ease-out;
@@ -203,7 +232,7 @@ html[data-mode="exposure"] .mode-toggle::before {
   position: relative;
   z-index: 1;
   padding: 0 12px;
-  border-radius: calc(var(--radius-md) - 2px);
+  border-radius: 9999px;
   color: var(--muted);
   background: transparent;
   cursor: pointer;
@@ -242,7 +271,7 @@ html[data-mode="exposure"] .mode-toggle::before {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   min-height: 28px; /* same touch target as the reading toggle (issue #89) */
   padding: 2px;
-  border-radius: var(--radius-md);
+  border-radius: 9999px; /* capsule, like the app's controls (#183) */
   background: var(--toggle-track);
   font-size: 12px;
   line-height: 1;
@@ -255,7 +284,7 @@ html[data-mode="exposure"] .mode-toggle::before {
   bottom: 2px;
   left: 2px;
   width: calc(50% - 2px);
-  border-radius: calc(var(--radius-md) - 2px);
+  border-radius: 9999px;
   background: var(--surface);
   box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
   transition: transform 200ms ease-out;
@@ -269,7 +298,7 @@ html[data-mode="exposure"] .mode-toggle::before {
   position: relative;
   z-index: 1;
   padding: 0 12px;
-  border-radius: calc(var(--radius-md) - 2px);
+  border-radius: 9999px;
   color: var(--muted);
   background: transparent;
   cursor: pointer;
@@ -280,8 +309,22 @@ html[data-mode="exposure"] .mode-toggle::before {
   font-weight: 500;
 }
 
-.chart-tabs [role="tab"]:hover {
-  color: var(--ink);
+/* Hover only where a pointer hovers: on touch, a tapped tab would keep
+ * its hover color stuck (issue #230). */
+@media (hover: hover) {
+  .chart-tabs [role="tab"]:hover {
+    color: var(--ink);
+  }
+}
+
+/* Touch screens (issue #230): the native segmented-control height
+ * (iOS UISegmentedControl, 32 pt), so the tabs read and hit like the
+ * app's own control. Desktop keeps the reading toggle's 28 px. */
+@media (pointer: coarse) {
+  .chart-tabs [role="tablist"] {
+    min-height: 32px;
+    font-size: 13px;
+  }
 }
 
 .chart-tabs [role="tab"][aria-selected="true"] {

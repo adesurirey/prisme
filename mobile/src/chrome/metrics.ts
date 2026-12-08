@@ -168,6 +168,20 @@ export function screenContentTop(insetTop: number): number {
     : contentTopClearance(insetTop);
 }
 
+/** The room above a pushed screen's title, inside its body (the web's
+ *  pt-4): under a photo, and under Android's bar edge, which leaves a
+ *  plain title no room of its own. iOS's plain title already clears
+ *  the pills with the content gap. */
+export function screenTitleGap(hero: boolean): number {
+  return hero || Platform.OS === 'android' ? 16 : 0;
+}
+
+/** Where a pushed screen's plain title sits (no photo above it): a
+ *  Story's, and the static pages' — their WebView pads the page to it. */
+export function screenTitleTop(insetTop: number): number {
+  return screenContentTop(insetTop) + screenTitleGap(false);
+}
+
 /** How a scroll view keeps its content clear of the fixed header.
  *  iOS draws the pull spinner above the content's origin, so padding
  *  would leave it behind the header: the clearance is an inset instead,
