@@ -103,6 +103,10 @@ html[data-app] [data-app-hidden] {
 html[data-app] body {
   padding-top: var(--app-inset-top, 0px);
   padding-bottom: var(--app-inset-bottom, 0px);
+  /* The body's `overscroll-behavior-y: none` only keeps the site's own
+   * pull-to-refresh from fighting Chrome's; app mode has none
+   * (pull-to-refresh.ts), so the page bounces like a native screen. */
+  overscroll-behavior-y: auto;
 }
 
 /* The app's inset-top already places the title where its screens'
