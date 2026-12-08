@@ -1,11 +1,11 @@
 /**
  * The Classement route (issue #195): pushed from the drawer tile, the
- * native edge-swipe and the Android back pop it. The screen carries
- * the chrome — back and share (issue #199); the page is #183.
+ * native edge-swipe and the Android back pop it. The page is the live
+ * web page in a WebView under the app's chrome (issue #229).
  */
 
-import { Classement } from '@/screens/classement';
+import { StaticPage } from '@/screens/static-page';
 
 export default function ClassementRoute() {
-  return <Classement />;
+  return <StaticPage route="/classement" />;
 }
