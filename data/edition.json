@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T03:01:26.684Z",
+  "builtAt": "2026-12-08T04:01:23.811Z",
   "latestStories": [
     {
       "id": "00c4008a7545",
@@ -848,7 +848,7 @@
           "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
           "publishedAt": "2026-12-08T00:10:24.000Z",
           "imageUrl": "https://img.lemde.fr/2026/11/25/684/0/8192/4096/644/322/60/0/163210c_ftp-1-ufeeetp41fzc-2026-11-25t065631z-753737872-rc2qciagaq3f-rtrmadp-3-australia-internet.JPG",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -2051,10 +2051,21 @@
     {
       "id": "c0344f3a313a",
       "slug": "donald-trump-menace-de-suspendre-l-aide-americaine-a-l-ukraine",
-      "title": "Donald Trump menace de suspendre l'aide américaine à l'Ukraine en cas de paralysie budgétaire",
+      "title": "Donald Trump menace de suspendre l'aide à l'Ukraine en cas de paralysie budgétaire",
       "createdAt": "2026-12-07T21:01:29.520Z",
       "storyDay": "2026-12-07",
       "articles": [
+        {
+          "id": "38facc564ca9",
+          "outletId": "france-24",
+          "headline": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+          "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
+          "publishedAt": "2026-12-08T03:48:26.000Z",
+          "imageUrl": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
         {
           "id": "3a4c13c9b15e",
           "outletId": "20-minutes",
@@ -2102,30 +2113,10 @@
         }
       ],
       "topicId": "c0344f3a313a",
-      "titledArticleCount": 4,
+      "titledArticleCount": 5,
       "section": "world",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1796608800000,
-          "end": 1796612400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796612400000,
-          "end": 1796616000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1796616000000,
           "end": 1796619600000,
@@ -2345,8 +2336,52 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1796695200000,
+          "end": 1796698800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796698800000,
+          "end": 1796702400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
-      ]
+      ],
+      "summaries": {
+        "gauche": [
+          "Donald Trump menace de geler l'aide internationale, en particulier celle destinée à l'Ukraine, si le Congrès ne parvient pas à voter un budget d'ici la fin de la semaine.",
+          "Le risque d'une paralysie budgétaire fédérale, ou shutdown, survient alors que les démocrates ont remporté les élections de mi-mandat.",
+          "Le président américain évoque également la possibilité de retirer des troupes déployées à l'étranger si le blocage institutionnel persiste."
+        ],
+        "centre": [
+          "Donald Trump prévient que les États-Unis ne pourront plus financer l'aide étrangère ni soutenir l'Ukraine en cas de shutdown.",
+          "La menace d'une paralysie de l'administration fédérale pèse sur le Congrès américain à l'approche de la date limite fixée à vendredi.",
+          "Le chef de l'État lie directement le financement du budget fédéral et l'allocation de ressources militaires et financières internationales."
+        ],
+        "droite": [
+          "Donald Trump menace de réduire l'aide militaire à l'Ukraine et de rapatrier des soldats stationnés en Europe si le Congrès refuse de voter son budget.",
+          "Le président dénonce l'hypocrisie du Congrès, qu'il accuse de vouloir distribuer des montants illimités à l'Ukraine tout en rejetant le budget demandé pour le Pentagone."
+        ]
+      },
+      "differences": [
+        "La gauche met en avant la dimension politique institutionnelle du blocage budgétaire consécutif aux élections de mi-mandat et le contexte global des menaces sur les troupes à l'étranger.",
+        "Le centre adopte un ton factuel et centré sur l'annonce institutionnelle du risque de shutdown et ses conséquences immédiates sur les flux financiers extérieurs.",
+        "La droite insiste sur le contraste budgétaire soulevé par Donald Trump entre l'aide massive accordée à Kiev et le refus de financer l'appareil militaire national."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2026-12-08T04:01:23.811Z"
     },
     {
       "id": "13a85f11ed87",
@@ -2657,40 +2692,39 @@
       "summarizedAt": "2026-12-07T21:01:29.520Z"
     },
     {
-      "id": "0736cf9bc39d",
-      "slug": "un-homme-meurt-en-iran-apres-une-intervention-de-la-police-lors",
-      "title": "Un homme meurt en Iran après une intervention de la police lors d'une fête mixte",
-      "createdAt": "2026-12-07T21:01:29.520Z",
+      "id": "c8fe3ce292a3",
+      "slug": "donald-trump-veut-financer-son-arche-geante-avec-l-argent-d-un",
+      "title": "Donald Trump veut financer son arche géante avec l'argent d'un accord judiciaire avec TikTok",
+      "createdAt": "2026-12-08T04:01:23.811Z",
       "storyDay": "2026-12-07",
       "articles": [
         {
-          "id": "8549ff1cad33",
-          "outletId": "le-figaro",
-          "headline": "Iran : un homme battu à mort par la police après une descente lors d'une fête mixte interdite",
-          "url": "https://www.lefigaro.fr/flash-actu/iran-un-homme-battu-a-mort-par-la-police-apres-une-descente-lors-d-une-fete-mixte-interdite-20261207",
-          "publishedAt": "2026-12-07T20:23:01.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/07/a59d0b7d91ed391c0d2bf3b6d202828b2d4db26483218b0fa0f1360d5febdbfd.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "8ec830e12b2a",
-          "outletId": "bfmtv",
-          "headline": "Un homme meurt en Iran après une intervention de la police pour interrompre une fête mêlant hommes et femmes",
-          "url": "https://www.bfmtv.com/international/moyen-orient/iran/un-homme-meurt-en-iran-apres-une-intervention-de-la-police-pour-interrompre-une-fete-melant-hommes-et-femmes_AD-202612070851.html",
-          "publishedAt": "2026-12-07T20:12:40.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1pjPBE6GPtrQn-c1cbU9rPIW65E=/0x106:2048x1258/800x0/images/Un-officier-de-police-iranien-se-tient-sur-un-vehicule-blinde-durant-une-manifestation-pro-regime-a-Teheran-en-Iran-Le-30-avril-2026-2279619.jpg",
+          "id": "6b3006f2cf77",
+          "outletId": "rfi",
+          "headline": "États-Unis: Donald Trump veut utiliser l’argent d’un compromis judiciaire avec TikTok pour financer son arche géante",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261207-%C3%A9tats-unis-des-millions-vers%C3%A9s-par-tiktok-pour-financer-l-arc-de-triomphe-de-trun",
+          "publishedAt": "2026-12-07T20:18:42.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/6fbbe020-f275-11f1-9578-bb901a9e300d/w:1024/p:16x9/AP26181635156222.jpg",
           "frontPage": false,
           "kind": "news",
           "section": "world"
+        },
+        {
+          "id": "88a553e74d32",
+          "outletId": "20-minutes",
+          "headline": "Etats-Unis : L’Arc de triomphe de Trump sera financé par un accord passé avec TikTok",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4268532-20261207-etats-unis-arc-triomphe-trump-finance-accord-passe-tiktok?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-07T20:15:29.000Z",
+          "imageUrl": "https://img.20mn.fr/F_R2mdFWRw6gwWHFlXWk8Sk/1200x768_le-president-donald-trump-prononce-le-discours-liminaire-lors-du-reagan-national-defense-forum-dans-le-pavillon-air-force-one-de-la-bibliotheque-presidentielle-ronald-reagan-le-vendredi-4-decembre-2026-a-simi-valley-en-californie-photo-ap-julia-demaree-nikhinson-cajn371-26339043176744-2612050213",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
         }
       ],
-      "topicId": "0736cf9bc39d",
+      "topicId": "c8fe3ce292a3",
       "titledArticleCount": 2,
       "section": "world",
-      "everInEdition": true,
       "activity": [
         {
           "start": 1796590800000,
@@ -2926,11 +2960,301 @@
           "start": 1796673600000,
           "end": 1796677200000,
           "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
+      "id": "0736cf9bc39d",
+      "slug": "un-homme-meurt-en-iran-apres-une-intervention-de-la-police-lors",
+      "title": "Un homme meurt en Iran après une intervention de la police lors d'une fête mixte",
+      "createdAt": "2026-12-07T21:01:29.520Z",
+      "storyDay": "2026-12-07",
+      "articles": [
+        {
+          "id": "c0b79ebbcf8f",
+          "outletId": "20-minutes",
+          "headline": "Un homme battu à mort lors d’une descente de police dans une fête mixte en Iran",
+          "url": "https://www.20minutes.fr/monde/4268538-20261208-homme-battu-mort-lors-descente-police-fete-mixte-iran?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-08T02:59:45.000Z",
+          "imageUrl": "https://img.20mn.fr/aJkXX3y9RmyVNnbkIetokSk/1200x768_les-forces-speciales-de-la-police-iranienne-montent-la-garde-lors-d-un-cortege-funebre-pour-alireza-tangsiri-chef-de-la-marine-du-corps-des-gardiens-de-la-revolution-islamique-iranien-et-d-autres-personnes-tuees-lors-de-frappes-israeliennes-fin-mars-a-teheran-en-iran-le-mercredi-1er-avril-2026-ap-photo-vahid-salemi-xem111-26091481722963-2604011527",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "8549ff1cad33",
+          "outletId": "le-figaro",
+          "headline": "Iran : un homme battu à mort par la police après une descente lors d'une fête mixte interdite",
+          "url": "https://www.lefigaro.fr/flash-actu/iran-un-homme-battu-a-mort-par-la-police-apres-une-descente-lors-d-une-fete-mixte-interdite-20261207",
+          "publishedAt": "2026-12-07T20:23:01.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/07/a59d0b7d91ed391c0d2bf3b6d202828b2d4db26483218b0fa0f1360d5febdbfd.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "8ec830e12b2a",
+          "outletId": "bfmtv",
+          "headline": "Un homme meurt en Iran après une intervention de la police pour interrompre une fête mêlant hommes et femmes",
+          "url": "https://www.bfmtv.com/international/moyen-orient/iran/un-homme-meurt-en-iran-apres-une-intervention-de-la-police-pour-interrompre-une-fete-melant-hommes-et-femmes_AD-202612070851.html",
+          "publishedAt": "2026-12-07T20:12:40.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1pjPBE6GPtrQn-c1cbU9rPIW65E=/0x106:2048x1258/800x0/images/Un-officier-de-police-iranien-se-tient-sur-un-vehicule-blinde-durant-une-manifestation-pro-regime-a-Teheran-en-Iran-Le-30-avril-2026-2279619.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "0736cf9bc39d",
+      "titledArticleCount": 3,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796612400000,
+          "end": 1796616000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796616000000,
+          "end": 1796619600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796619600000,
+          "end": 1796623200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796623200000,
+          "end": 1796626800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796626800000,
+          "end": 1796630400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796630400000,
+          "end": 1796634000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796634000000,
+          "end": 1796637600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796637600000,
+          "end": 1796641200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796641200000,
+          "end": 1796644800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796644800000,
+          "end": 1796648400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796648400000,
+          "end": 1796652000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796652000000,
+          "end": 1796655600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796655600000,
+          "end": 1796659200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796659200000,
+          "end": 1796662800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796662800000,
+          "end": 1796666400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796666400000,
+          "end": 1796670000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796670000000,
+          "end": 1796673600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796673600000,
+          "end": 1796677200000,
+          "counts": {
             "gauche": 0,
             "centre": 1,
             "droite": 1
           },
           "total": 2
+        },
+        {
+          "start": 1796677200000,
+          "end": 1796680800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796680800000,
+          "end": 1796684400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796684400000,
+          "end": 1796688000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796688000000,
+          "end": 1796691600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796691600000,
+          "end": 1796695200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796695200000,
+          "end": 1796698800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
         }
       ]
     },
@@ -3214,6 +3538,282 @@
         {
           "start": 1796691600000,
           "end": 1796695200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "id": "4567c2a1f5a5",
+      "slug": "l-allemagne-va-fournir-des-renseignements-a-l-ukraine-pour",
+      "title": "L'Allemagne va fournir des renseignements à l'Ukraine pour cibler l'armée russe",
+      "createdAt": "2026-12-08T04:01:23.811Z",
+      "storyDay": "2026-12-07",
+      "articles": [
+        {
+          "id": "8d4935c31efe",
+          "outletId": "rfi",
+          "headline": "L'Allemagne va fournir des renseignements à l'Ukraine pour mieux frapper les cibles militaires en Russie",
+          "url": "https://www.rfi.fr/fr/europe/20261208-l-allemagne-va-fournir-des-renseignements-%C3%A0-l-ukraine-pour-mieux-frapper-les-cibles-militaires-en-russie",
+          "publishedAt": "2026-12-08T00:13:21.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/41447358-f296-11f1-be6f-39135063a4e7/w:1024/p:16x9/AP26286509959367.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "9c1501ec4255",
+          "outletId": "humanite",
+          "headline": "Guerre en Ukraine : les renseignements allemands pourraient transmettre à Kiev les coordonnées de cibles militaires russes",
+          "url": "https://www.humanite.fr/monde/allemagne/guerre-en-ukraine-les-renseignements-allemands-pourraient-transmettre-a-kiev-les-coordonnees-de-cibles-militaires-russes",
+          "publishedAt": "2026-12-07T19:39:19.000Z",
+          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/ABACA_BRXinhua20261207_416.jpg?w=1200",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "e2d3468bc0ed",
+      "titledArticleCount": 2,
+      "section": "world",
+      "activity": [
+        {
+          "start": 1796605200000,
+          "end": 1796608800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796608800000,
+          "end": 1796612400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796612400000,
+          "end": 1796616000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796616000000,
+          "end": 1796619600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796619600000,
+          "end": 1796623200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796623200000,
+          "end": 1796626800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796626800000,
+          "end": 1796630400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796630400000,
+          "end": 1796634000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796634000000,
+          "end": 1796637600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796637600000,
+          "end": 1796641200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796641200000,
+          "end": 1796644800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796644800000,
+          "end": 1796648400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796648400000,
+          "end": 1796652000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796652000000,
+          "end": 1796655600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796655600000,
+          "end": 1796659200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796659200000,
+          "end": 1796662800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796662800000,
+          "end": 1796666400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796666400000,
+          "end": 1796670000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796670000000,
+          "end": 1796673600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796673600000,
+          "end": 1796677200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796677200000,
+          "end": 1796680800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796680800000,
+          "end": 1796684400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796684400000,
+          "end": 1796688000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796688000000,
+          "end": 1796691600000,
           "counts": {
             "gauche": 0,
             "centre": 1,
@@ -4164,6 +4764,283 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 4,
       "summarizedAt": "2026-12-07T20:01:28.823Z"
+    },
+    {
+      "id": "1d0ce19d7b3d",
+      "slug": "l-extreme-droite-pourrait-presider-la-region-de-saxe-anhalt-et",
+      "title": "L'extrême droite pourrait présider la région de Saxe-Anhalt et défier le cordon sanitaire",
+      "createdAt": "2026-12-08T04:01:23.811Z",
+      "storyDay": "2026-12-07",
+      "articles": [
+        {
+          "id": "5db0c21a332c",
+          "outletId": "rfi",
+          "headline": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cordon sanitaire» au parlement régional",
+          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional",
+          "publishedAt": "2026-12-08T03:28:26.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/5cbe1206-f2af-11f1-988d-bb901a9e300d/w:1024/p:16x9/2026-12-07T142212Z-283248580-RC203PAOQNHC-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "bd61cf886d60",
+          "outletId": "humanite",
+          "headline": "Allemagne : l’extrême droite pourrait présider une région entière, la Saxe-Anhalt",
+          "url": "https://www.humanite.fr/monde/afd/allemagne-lextreme-droite-pourrait-presider-une-region-entiere-la-saxe-anhalt",
+          "publishedAt": "2026-12-07T18:30:53.000Z",
+          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/der-Ulrich-Siegmund.jpg?w=1200",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "1d0ce19d7b3d",
+      "titledArticleCount": 2,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796616000000,
+          "end": 1796619600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796619600000,
+          "end": 1796623200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796623200000,
+          "end": 1796626800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796626800000,
+          "end": 1796630400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796630400000,
+          "end": 1796634000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796634000000,
+          "end": 1796637600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796637600000,
+          "end": 1796641200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796641200000,
+          "end": 1796644800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796644800000,
+          "end": 1796648400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796648400000,
+          "end": 1796652000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796652000000,
+          "end": 1796655600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796655600000,
+          "end": 1796659200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796659200000,
+          "end": 1796662800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796662800000,
+          "end": 1796666400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796666400000,
+          "end": 1796670000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796670000000,
+          "end": 1796673600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796673600000,
+          "end": 1796677200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796677200000,
+          "end": 1796680800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796680800000,
+          "end": 1796684400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796684400000,
+          "end": 1796688000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796688000000,
+          "end": 1796691600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796691600000,
+          "end": 1796695200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796695200000,
+          "end": 1796698800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796698800000,
+          "end": 1796702400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ]
     },
     {
       "id": "1331cff69144",
@@ -7302,7 +8179,7 @@
           "url": "https://www.lemonde.fr/sante/article/2026/12/07/apres-la-mort-d-une-jeune-femme-malgre-son-appel-au-samu-la-ministre-de-la-sante-stephanie-rist-promet-d-etre-particulierement-attentive-aux-circonstances_6819164_1651302.html",
           "publishedAt": "2026-12-07T18:32:13.000Z",
           "imageUrl": "https://img.lemde.fr/2024/10/24/375/0/2250/1125/644/322/60/0/4e171be_1729786778722-frame-159.jpg",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "society",
           "everFrontPage": true
@@ -8081,7 +8958,7 @@
           "url": "https://www.20minutes.fr/faits_divers/4268340-20261207-tueur-serie-francis-heaulme-decede-prison-age-67-ans?at_medium=display&at_campaign=149",
           "publishedAt": "2026-12-07T08:14:02.000Z",
           "imageUrl": "https://img.20mn.fr/7C_YUj-0RPiXckaNgPm6Vyk/1200x768_le-meurtrier-en-serie-francis-heaulme-comparait-depuis-le-3-decembre-2001-devant-la-cour-d-assises-de-la-moselle-pour-le-meurtre-de-annick-maurice-en-1986",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -12021,295 +12898,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 7,
       "summarizedAt": "2026-12-07T21:01:29.520Z"
-    },
-    {
-      "id": "2a09c05741b2",
-      "slug": "lg-energy-solution-suspend-sa-production-mondiale-apres-une",
-      "title": "LG Energy Solution suspend sa production mondiale après une cyberattaque",
-      "createdAt": "2026-12-07T05:01:31.729Z",
-      "storyDay": "2026-12-07",
-      "articles": [
-        {
-          "id": "a88d0776b29c",
-          "outletId": "bfmtv",
-          "headline": "C’est l’un des plus grands fabricants mondiaux de batteries pour véhicules électriques: l’entreprise sud-coréenne LG Energy Solution suspend sa production mondiale après une cyberattaque",
-          "url": "https://www.bfmtv.com/economie/entreprises/c-est-l-un-des-plus-grands-fabricants-mondiaux-de-batteries-pour-vehicules-electriques-l-entreprise-sud-coreenne-lg-energy-solution-suspend-sa-production-mondiale-apres-une-cyberattaque_AD-202612070084.html",
-          "publishedAt": "2026-12-07T05:34:54.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/nePRIQBtwu5cLATU1KTxdK6yYZw=/0x106:2048x1258/800x0/images/Le-logo-de-LG-Energy-Solution-Ltd-apparait-sur-l-ecran-d-un-smartphone-dans-cette-photo-d-illustration-photo-d-illustration-AFP-2396854.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "8324b506d671",
-          "outletId": "ouest-france",
-          "headline": "Cyberattaque : LG Energy Solution suspend sa production mondiale",
-          "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-lg-energy-solution-suspend-sa-production-mondiale-78ae91f8-f1f5-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-07T04:27:15.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTM2YmI3NmE3MzZlNjNkMGU0MzEwZmVkMTkzODc0NmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a6c7a3b2dc17917fe7fd54e935be24082e8497245ef7193cbc164c30a08c1a2b",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy",
-          "everFrontPage": true
-        },
-        {
-          "id": "bd751ef2c949",
-          "outletId": "le-figaro",
-          "headline": "LG Energy Solution suspend sa production mondiale après une cyberattaque",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/lg-energy-solution-suspend-sa-production-mondiale-apres-une-cyberattaque-20261207",
-          "publishedAt": "2026-12-07T03:14:44.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/07/f2ad9fff06a4253f5a2dd8e05d12eddae90af008e543e635dca882cb550cf842.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        }
-      ],
-      "topicId": "2a09c05741b2",
-      "titledArticleCount": 3,
-      "section": "economy",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796536800000,
-          "end": 1796540400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796540400000,
-          "end": 1796544000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796544000000,
-          "end": 1796547600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796547600000,
-          "end": 1796551200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796551200000,
-          "end": 1796554800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796554800000,
-          "end": 1796558400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796558400000,
-          "end": 1796562000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796562000000,
-          "end": 1796565600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796565600000,
-          "end": 1796569200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796569200000,
-          "end": 1796572800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796572800000,
-          "end": 1796576400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796576400000,
-          "end": 1796580000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796580000000,
-          "end": 1796583600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796583600000,
-          "end": 1796587200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796587200000,
-          "end": 1796590800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796590800000,
-          "end": 1796594400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796594400000,
-          "end": 1796598000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796598000000,
-          "end": 1796601600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796601600000,
-          "end": 1796605200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796605200000,
-          "end": 1796608800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796608800000,
-          "end": 1796612400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796612400000,
-          "end": 1796616000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1796616000000,
-          "end": 1796619600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796619600000,
-          "end": 1796623200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ]
     }
   ],
   "feedStories": [
@@ -13101,6 +13689,341 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 45,
       "summarizedAt": "2026-12-07T22:01:31.268Z"
+    },
+    {
+      "id": "c0344f3a313a",
+      "slug": "donald-trump-menace-de-suspendre-l-aide-americaine-a-l-ukraine",
+      "title": "Donald Trump menace de suspendre l'aide à l'Ukraine en cas de paralysie budgétaire",
+      "createdAt": "2026-12-07T21:01:29.520Z",
+      "storyDay": "2026-12-07",
+      "articles": [
+        {
+          "id": "38facc564ca9",
+          "outletId": "france-24",
+          "headline": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+          "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
+          "publishedAt": "2026-12-08T03:48:26.000Z",
+          "imageUrl": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "3a4c13c9b15e",
+          "outletId": "20-minutes",
+          "headline": "Otan, aide à l’Ukraine… Trump menace en cas de « shutdown » aux États-Unis",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4268555-20261208-otan-aide-ukraine-trump-menace-cas-shutdown-etats-unis?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-08T01:50:24.000Z",
+          "imageUrl": "https://img.20mn.fr/bUcpUIAxRsaXQPaz1pZxgik/1200x768_le-president-donald-trump-prend-la-parole-lors-d-une-ceremonie-de-remise-de-la-medaille-d-honneur-du-kennedy-center-dans-le-bureau-ovale-de-la-maison-blanche-le-lundi-7-decembre-2026-a-washington-ap-photo-alex-brandon-dcje302-26341731869654-2612072121",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "d17929b8af3b",
+          "outletId": "le-figaro",
+          "headline": "Trump menace de réduire l’aide à l’Ukraine et de retirer des troupes d'Europe si le Congrès n’adopte pas de budget",
+          "url": "https://www.lefigaro.fr/conjoncture/trump-menace-de-reduire-l-aide-a-l-ukraine-et-de-retirer-des-troupes-d-europe-si-le-congres-n-adopte-pas-de-budget-20261207",
+          "publishedAt": "2026-12-07T20:56:44.000Z",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "902b9c66b9e9",
+          "outletId": "bfmtv",
+          "headline": "En cas de paralysie budgétaire, Donald Trump prévient que les États-Unis \"ne seront pas en mesure d'accorder davantage d'aide étrangère, notamment à l'Ukraine\"",
+          "url": "https://www.bfmtv.com/economie/entreprises/defense/en-cas-de-paralysie-budgetaire-donald-trump-previent-que-les-etats-unis-ne-seront-pas-en-mesure-d-accorder-davantage-d-aide-etrangere-notamment-a-l-ukraine_AD-202612070869.html",
+          "publishedAt": "2026-12-07T20:40:04.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bJeNKL9_x7MDoD05rCg9IsCerXE=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-s-exprime-lors-d-une-conference-de-presse-dans-la-salle-Brady-de-la-Maison-Blanche-a-Washington-DC-le-20-novembre-2026-2387952.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "02cb3e2b7295",
+          "outletId": "le-monde",
+          "headline": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
+          "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
+          "publishedAt": "2026-12-07T20:38:16.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/05/234/0/2808/1404/644/322/60/0/8363525_ftp-1-f1xdhiwsxnag-b306838b48174f8c9ad01e5c96993ae4-0-916d694320a645d38de51d8e0cb909ab.jpg",
+          "frontPage": true,
+          "kind": "live",
+          "section": "world",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "c0344f3a313a",
+      "titledArticleCount": 5,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796616000000,
+          "end": 1796619600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796619600000,
+          "end": 1796623200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796623200000,
+          "end": 1796626800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796626800000,
+          "end": 1796630400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796630400000,
+          "end": 1796634000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796634000000,
+          "end": 1796637600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796637600000,
+          "end": 1796641200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796641200000,
+          "end": 1796644800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796644800000,
+          "end": 1796648400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796648400000,
+          "end": 1796652000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796652000000,
+          "end": 1796655600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796655600000,
+          "end": 1796659200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796659200000,
+          "end": 1796662800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796662800000,
+          "end": 1796666400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796666400000,
+          "end": 1796670000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796670000000,
+          "end": 1796673600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796673600000,
+          "end": 1796677200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 3
+        },
+        {
+          "start": 1796677200000,
+          "end": 1796680800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796680800000,
+          "end": 1796684400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796684400000,
+          "end": 1796688000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796688000000,
+          "end": 1796691600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796691600000,
+          "end": 1796695200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796695200000,
+          "end": 1796698800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796698800000,
+          "end": 1796702400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Donald Trump menace de geler l'aide internationale, en particulier celle destinée à l'Ukraine, si le Congrès ne parvient pas à voter un budget d'ici la fin de la semaine.",
+          "Le risque d'une paralysie budgétaire fédérale, ou shutdown, survient alors que les démocrates ont remporté les élections de mi-mandat.",
+          "Le président américain évoque également la possibilité de retirer des troupes déployées à l'étranger si le blocage institutionnel persiste."
+        ],
+        "centre": [
+          "Donald Trump prévient que les États-Unis ne pourront plus financer l'aide étrangère ni soutenir l'Ukraine en cas de shutdown.",
+          "La menace d'une paralysie de l'administration fédérale pèse sur le Congrès américain à l'approche de la date limite fixée à vendredi.",
+          "Le chef de l'État lie directement le financement du budget fédéral et l'allocation de ressources militaires et financières internationales."
+        ],
+        "droite": [
+          "Donald Trump menace de réduire l'aide militaire à l'Ukraine et de rapatrier des soldats stationnés en Europe si le Congrès refuse de voter son budget.",
+          "Le président dénonce l'hypocrisie du Congrès, qu'il accuse de vouloir distribuer des montants illimités à l'Ukraine tout en rejetant le budget demandé pour le Pentagone."
+        ]
+      },
+      "differences": [
+        "La gauche met en avant la dimension politique institutionnelle du blocage budgétaire consécutif aux élections de mi-mandat et le contexte global des menaces sur les troupes à l'étranger.",
+        "Le centre adopte un ton factuel et centré sur l'annonce institutionnelle du risque de shutdown et ses conséquences immédiates sur les flux financiers extérieurs.",
+        "La droite insiste sur le contraste budgétaire soulevé par Donald Trump entre l'aide massive accordée à Kiev et le refus de financer l'appareil militaire national."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2026-12-08T04:01:23.811Z"
     },
     {
       "id": "a7779a037f0a",
@@ -13949,7 +14872,7 @@
           "url": "https://www.lemonde.fr/sante/article/2026/12/07/apres-la-mort-d-une-jeune-femme-malgre-son-appel-au-samu-la-ministre-de-la-sante-stephanie-rist-promet-d-etre-particulierement-attentive-aux-circonstances_6819164_1651302.html",
           "publishedAt": "2026-12-07T18:32:13.000Z",
           "imageUrl": "https://img.lemde.fr/2024/10/24/375/0/2250/1125/644/322/60/0/4e171be_1729786778722-frame-159.jpg",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "society",
           "everFrontPage": true
@@ -14528,7 +15451,7 @@
           "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
           "publishedAt": "2026-12-08T00:10:24.000Z",
           "imageUrl": "https://img.lemde.fr/2026/11/25/684/0/8192/4096/644/322/60/0/163210c_ftp-1-ufeeetp41fzc-2026-11-25t065631z-753737872-rc2qciagaq3f-rtrmadp-3-australia-internet.JPG",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -15737,306 +16660,6 @@
       "summarizedAt": "2026-12-07T21:01:29.520Z"
     },
     {
-      "id": "c0344f3a313a",
-      "slug": "donald-trump-menace-de-suspendre-l-aide-americaine-a-l-ukraine",
-      "title": "Donald Trump menace de suspendre l'aide américaine à l'Ukraine en cas de paralysie budgétaire",
-      "createdAt": "2026-12-07T21:01:29.520Z",
-      "storyDay": "2026-12-07",
-      "articles": [
-        {
-          "id": "3a4c13c9b15e",
-          "outletId": "20-minutes",
-          "headline": "Otan, aide à l’Ukraine… Trump menace en cas de « shutdown » aux États-Unis",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4268555-20261208-otan-aide-ukraine-trump-menace-cas-shutdown-etats-unis?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-08T01:50:24.000Z",
-          "imageUrl": "https://img.20mn.fr/bUcpUIAxRsaXQPaz1pZxgik/1200x768_le-president-donald-trump-prend-la-parole-lors-d-une-ceremonie-de-remise-de-la-medaille-d-honneur-du-kennedy-center-dans-le-bureau-ovale-de-la-maison-blanche-le-lundi-7-decembre-2026-a-washington-ap-photo-alex-brandon-dcje302-26341731869654-2612072121",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "d17929b8af3b",
-          "outletId": "le-figaro",
-          "headline": "Trump menace de réduire l’aide à l’Ukraine et de retirer des troupes d'Europe si le Congrès n’adopte pas de budget",
-          "url": "https://www.lefigaro.fr/conjoncture/trump-menace-de-reduire-l-aide-a-l-ukraine-et-de-retirer-des-troupes-d-europe-si-le-congres-n-adopte-pas-de-budget-20261207",
-          "publishedAt": "2026-12-07T20:56:44.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "902b9c66b9e9",
-          "outletId": "bfmtv",
-          "headline": "En cas de paralysie budgétaire, Donald Trump prévient que les États-Unis \"ne seront pas en mesure d'accorder davantage d'aide étrangère, notamment à l'Ukraine\"",
-          "url": "https://www.bfmtv.com/economie/entreprises/defense/en-cas-de-paralysie-budgetaire-donald-trump-previent-que-les-etats-unis-ne-seront-pas-en-mesure-d-accorder-davantage-d-aide-etrangere-notamment-a-l-ukraine_AD-202612070869.html",
-          "publishedAt": "2026-12-07T20:40:04.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bJeNKL9_x7MDoD05rCg9IsCerXE=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-s-exprime-lors-d-une-conference-de-presse-dans-la-salle-Brady-de-la-Maison-Blanche-a-Washington-DC-le-20-novembre-2026-2387952.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "02cb3e2b7295",
-          "outletId": "le-monde",
-          "headline": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
-          "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
-          "publishedAt": "2026-12-07T20:38:16.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/05/234/0/2808/1404/644/322/60/0/8363525_ftp-1-f1xdhiwsxnag-b306838b48174f8c9ad01e5c96993ae4-0-916d694320a645d38de51d8e0cb909ab.jpg",
-          "frontPage": true,
-          "kind": "live",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "c0344f3a313a",
-      "titledArticleCount": 4,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796608800000,
-          "end": 1796612400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796612400000,
-          "end": 1796616000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796616000000,
-          "end": 1796619600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796619600000,
-          "end": 1796623200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796623200000,
-          "end": 1796626800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796626800000,
-          "end": 1796630400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796630400000,
-          "end": 1796634000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796634000000,
-          "end": 1796637600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796637600000,
-          "end": 1796641200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796641200000,
-          "end": 1796644800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796644800000,
-          "end": 1796648400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796648400000,
-          "end": 1796652000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796652000000,
-          "end": 1796655600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796655600000,
-          "end": 1796659200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796659200000,
-          "end": 1796662800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796662800000,
-          "end": 1796666400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796666400000,
-          "end": 1796670000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796670000000,
-          "end": 1796673600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796673600000,
-          "end": 1796677200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 3
-        },
-        {
-          "start": 1796677200000,
-          "end": 1796680800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796680800000,
-          "end": 1796684400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796684400000,
-          "end": 1796688000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796688000000,
-          "end": 1796691600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796691600000,
-          "end": 1796695200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ]
-    },
-    {
       "id": "4cfde7dd9760",
       "slug": "vincent-bollore-comparait-devant-le-tribunal-pour-corruption-d",
       "title": "Vincent Bolloré comparaît devant le tribunal à Paris pour corruption d'agent public étranger",
@@ -16630,6 +17253,296 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 19,
       "summarizedAt": "2026-12-07T22:01:31.268Z"
+    },
+    {
+      "id": "0736cf9bc39d",
+      "slug": "un-homme-meurt-en-iran-apres-une-intervention-de-la-police-lors",
+      "title": "Un homme meurt en Iran après une intervention de la police lors d'une fête mixte",
+      "createdAt": "2026-12-07T21:01:29.520Z",
+      "storyDay": "2026-12-07",
+      "articles": [
+        {
+          "id": "c0b79ebbcf8f",
+          "outletId": "20-minutes",
+          "headline": "Un homme battu à mort lors d’une descente de police dans une fête mixte en Iran",
+          "url": "https://www.20minutes.fr/monde/4268538-20261208-homme-battu-mort-lors-descente-police-fete-mixte-iran?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-08T02:59:45.000Z",
+          "imageUrl": "https://img.20mn.fr/aJkXX3y9RmyVNnbkIetokSk/1200x768_les-forces-speciales-de-la-police-iranienne-montent-la-garde-lors-d-un-cortege-funebre-pour-alireza-tangsiri-chef-de-la-marine-du-corps-des-gardiens-de-la-revolution-islamique-iranien-et-d-autres-personnes-tuees-lors-de-frappes-israeliennes-fin-mars-a-teheran-en-iran-le-mercredi-1er-avril-2026-ap-photo-vahid-salemi-xem111-26091481722963-2604011527",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "8549ff1cad33",
+          "outletId": "le-figaro",
+          "headline": "Iran : un homme battu à mort par la police après une descente lors d'une fête mixte interdite",
+          "url": "https://www.lefigaro.fr/flash-actu/iran-un-homme-battu-a-mort-par-la-police-apres-une-descente-lors-d-une-fete-mixte-interdite-20261207",
+          "publishedAt": "2026-12-07T20:23:01.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/07/a59d0b7d91ed391c0d2bf3b6d202828b2d4db26483218b0fa0f1360d5febdbfd.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "8ec830e12b2a",
+          "outletId": "bfmtv",
+          "headline": "Un homme meurt en Iran après une intervention de la police pour interrompre une fête mêlant hommes et femmes",
+          "url": "https://www.bfmtv.com/international/moyen-orient/iran/un-homme-meurt-en-iran-apres-une-intervention-de-la-police-pour-interrompre-une-fete-melant-hommes-et-femmes_AD-202612070851.html",
+          "publishedAt": "2026-12-07T20:12:40.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1pjPBE6GPtrQn-c1cbU9rPIW65E=/0x106:2048x1258/800x0/images/Un-officier-de-police-iranien-se-tient-sur-un-vehicule-blinde-durant-une-manifestation-pro-regime-a-Teheran-en-Iran-Le-30-avril-2026-2279619.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "0736cf9bc39d",
+      "titledArticleCount": 3,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796612400000,
+          "end": 1796616000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796616000000,
+          "end": 1796619600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796619600000,
+          "end": 1796623200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796623200000,
+          "end": 1796626800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796626800000,
+          "end": 1796630400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796630400000,
+          "end": 1796634000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796634000000,
+          "end": 1796637600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796637600000,
+          "end": 1796641200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796641200000,
+          "end": 1796644800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796644800000,
+          "end": 1796648400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796648400000,
+          "end": 1796652000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796652000000,
+          "end": 1796655600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796655600000,
+          "end": 1796659200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796659200000,
+          "end": 1796662800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796662800000,
+          "end": 1796666400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796666400000,
+          "end": 1796670000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796670000000,
+          "end": 1796673600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796673600000,
+          "end": 1796677200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1796677200000,
+          "end": 1796680800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796680800000,
+          "end": 1796684400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796684400000,
+          "end": 1796688000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796688000000,
+          "end": 1796691600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796691600000,
+          "end": 1796695200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796695200000,
+          "end": 1796698800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ]
     },
     {
       "id": "7c5799e28166",
@@ -17570,7 +18483,7 @@
           "url": "https://www.20minutes.fr/faits_divers/4268340-20261207-tueur-serie-francis-heaulme-decede-prison-age-67-ans?at_medium=display&at_campaign=149",
           "publishedAt": "2026-12-07T08:14:02.000Z",
           "imageUrl": "https://img.20mn.fr/7C_YUj-0RPiXckaNgPm6Vyk/1200x768_le-meurtrier-en-serie-francis-heaulme-comparait-depuis-le-3-decembre-2001-devant-la-cour-d-assises-de-la-moselle-pour-le-meurtre-de-annick-maurice-en-1986",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -19999,6 +20912,283 @@
       "summarizedAt": "2026-12-08T01:01:25.842Z"
     },
     {
+      "id": "1d0ce19d7b3d",
+      "slug": "l-extreme-droite-pourrait-presider-la-region-de-saxe-anhalt-et",
+      "title": "L'extrême droite pourrait présider la région de Saxe-Anhalt et défier le cordon sanitaire",
+      "createdAt": "2026-12-08T04:01:23.811Z",
+      "storyDay": "2026-12-07",
+      "articles": [
+        {
+          "id": "5db0c21a332c",
+          "outletId": "rfi",
+          "headline": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cordon sanitaire» au parlement régional",
+          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional",
+          "publishedAt": "2026-12-08T03:28:26.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/5cbe1206-f2af-11f1-988d-bb901a9e300d/w:1024/p:16x9/2026-12-07T142212Z-283248580-RC203PAOQNHC-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "bd61cf886d60",
+          "outletId": "humanite",
+          "headline": "Allemagne : l’extrême droite pourrait présider une région entière, la Saxe-Anhalt",
+          "url": "https://www.humanite.fr/monde/afd/allemagne-lextreme-droite-pourrait-presider-une-region-entiere-la-saxe-anhalt",
+          "publishedAt": "2026-12-07T18:30:53.000Z",
+          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/der-Ulrich-Siegmund.jpg?w=1200",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "1d0ce19d7b3d",
+      "titledArticleCount": 2,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796616000000,
+          "end": 1796619600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796619600000,
+          "end": 1796623200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796623200000,
+          "end": 1796626800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796626800000,
+          "end": 1796630400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796630400000,
+          "end": 1796634000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796634000000,
+          "end": 1796637600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796637600000,
+          "end": 1796641200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796641200000,
+          "end": 1796644800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796644800000,
+          "end": 1796648400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796648400000,
+          "end": 1796652000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796652000000,
+          "end": 1796655600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796655600000,
+          "end": 1796659200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796659200000,
+          "end": 1796662800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796662800000,
+          "end": 1796666400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796666400000,
+          "end": 1796670000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796670000000,
+          "end": 1796673600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796673600000,
+          "end": 1796677200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796677200000,
+          "end": 1796680800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796680800000,
+          "end": 1796684400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796684400000,
+          "end": 1796688000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796688000000,
+          "end": 1796691600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796691600000,
+          "end": 1796695200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796695200000,
+          "end": 1796698800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796698800000,
+          "end": 1796702400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
       "id": "00c4008a7545",
       "slug": "un-dirigeant-de-nvidia-contredit-jensen-huang-concernant-la",
       "title": "Un dirigeant de Nvidia contredit Jensen Huang concernant la société Megaspeed",
@@ -21515,1220 +22705,6 @@
           "total": 1
         }
       ]
-    },
-    {
-      "id": "d8535f0e49a9",
-      "slug": "en-israel-gadi-eisenkot-annonce-former-un-gouvernement-pour",
-      "title": "En Israël, Gadi Eisenkot annonce la formation d'un gouvernement minoritaire pour succéder à Benyamin Nétanyahou",
-      "createdAt": "2026-12-06T20:01:29.922Z",
-      "storyDay": "2026-12-06",
-      "articles": [
-        {
-          "id": "d6dd448493da",
-          "outletId": "le-point",
-          "headline": "Un gouvernement d’urgence pour remplacer Netanyahou, le pari risqué d’Eisenkot",
-          "url": "https://www.lepoint.fr/monde/israel-un-gouvernement-durgence-pour-remplacer-netanyahou-le-pari-risque-deisenkot-XWPZ4YG7MNAULGVNHFF2LSVDPQ/",
-          "publishedAt": "2026-12-07T20:07:37.000Z",
-          "imageUrl": "https://www.lepoint.fr/resizer/v2/ALZO6WK4CZDR7OEL7MDVKG4FTM.jpg?auth=12857e0e1d84a55fc0dd7c50ecfd226e82ba7fdf1b62eb37c93e781ed4f03a32&smart=true&width=1200&height=900",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "19b3d3535ffe",
-          "outletId": "le-parisien",
-          "headline": "Israël : avec Eisenkot à la tête du gouvernement, la page Netanyahou se tourne… Jusqu’où ?",
-          "url": "https://www.leparisien.fr/international/israel/israel-avec-eisenkot-a-la-tete-du-gouvernement-la-page-netanyahou-se-tourne-jusquou-07-12-2026-DHXV7FWIWVFXXDTHUK7YSXYZBM.php",
-          "publishedAt": "2026-12-07T20:01:28.823Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "bc76323f68d2",
-          "outletId": "france-24",
-          "headline": "Israël : Gadi Eisenkot, proche du but ?",
-          "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261207-isra%C3%ABl-gadi-eisenkot-proche-du-but",
-          "publishedAt": "2026-12-07T19:26:37.000Z",
-          "imageUrl": "https://s.france24.com/media/display/40a89a5e-f233-11f1-95f5-bb901a9e300d/w:1024/p:16x9/AP26336494888023.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "d5ce0907a7ad",
-          "outletId": "liberation",
-          "headline": "Gouvernement «d’urgence» en Israël : le délicat numéro d’équilibriste de Gadi Eisenkot",
-          "url": "https://www.liberation.fr/international/moyen-orient/gouvernement-durgence-en-israel-le-delicat-numero-dequilibriste-de-gadi-eisenkot-20261207_NN76XYV6KRCH5B3DPMT4DZPIHU/",
-          "publishedAt": "2026-12-07T18:59:16.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "1e4c1de1f353",
-          "outletId": "le-figaro",
-          "headline": "L’éditorial de Patrick Saint-Paul : «En Israël, le pari de la normalité du futur premier ministre»",
-          "url": "https://www.lefigaro.fr/vox/monde/l-editorial-de-patrick-saint-paul-en-israel-le-pari-de-la-normalite-du-futur-premier-ministre-20261207",
-          "publishedAt": "2026-12-07T18:42:04.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/1902x1070_crop/2026/12/07/61b6e6df1dca9e94b3717bda0224d38411befacb0a77a38c19e1f09f72e3d23c.jpg",
-          "frontPage": true,
-          "kind": "opinion",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "b758c659645f",
-          "outletId": "courrier-international",
-          "headline": "Est-ce vraiment la fin de l’ère Nétanyahou en Israël ?",
-          "url": "https://www.courrierinternational.com/article/analyse-est-ce-vraiment-la-fin-de-l-ere-netanyahou-en-israel_293338",
-          "publishedAt": "2026-12-07T18:27:21.000Z",
-          "imageUrl": "https://focus.courrierinternational.com/2026/12/07/0/0/1157/1058/644/0/60/0/9dc8fc4_upload-1-xwjtlgc4j4em-kichka-2026-12-07-8111-copie.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "fe3b111b69e5",
-          "outletId": "lopinion",
-          "headline": "Israël : le pari arabe de Gadi Eisenkot",
-          "url": "https://www.lopinion.fr/international/israel-le-pari-arabe-de-gadi-eisenkot",
-          "publishedAt": "2026-12-07T17:45:00.000Z",
-          "imageUrl": "https://beymedias.brightspotcdn.com/52/61/9e8806174cb3afa77ae3053f00e2/sipa-sipahub60254549-000007.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "b95a3ab4f0d1",
-          "outletId": "le-figaro",
-          "headline": "En Israël, Gadi Eisenkot accouche d’une coalition au forceps",
-          "url": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-accouche-d-une-coalition-au-forceps-20261207",
-          "publishedAt": "2026-12-07T17:15:59.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/07/918cf4f8fc3bf9eae00ca2a39b97c067ddfd2c43c80d4851f5bc0d7fcf3868c6.jpg",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "0f7a071fe8ed",
-          "outletId": "courrier-international",
-          "headline": "En Israël, le gouvernement Eisenkot à l’épreuve avant même son investiture",
-          "url": "https://www.courrierinternational.com/article/vu-de-tel-aviv-en-israel-le-gouvernement-eisenkot-a-l-epreuve-avant-meme-son-investiture_293357",
-          "publishedAt": "2026-12-07T16:52:39.000Z",
-          "imageUrl": "https://focus.courrierinternational.com/2026/12/06/0/0/6176/4119/644/0/60/0/ca4207f_ftp-1-2p7wiw2es3we-2026-12-06t191728z-1340275215-rc2zboatd7av-rtrmadp-3-israel-politics.JPG",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "dce514bf2f42",
-          "outletId": "france-24",
-          "headline": "Israël se rapproche d'un nouveau gouvernement avec Gadi Eisenkot",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-isra%C3%ABl-se-rapproche-d-un-nouveau-gouvernement-avec-gadi-eisenkot",
-          "publishedAt": "2026-12-07T16:13:29.000Z",
-          "imageUrl": "https://s.france24.com/media/display/aaae9150-f252-11f1-abdf-bb901a9e300d/w:1024/p:16x9/FR-20261207-160450-160626-CS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "639c294e0368",
-          "outletId": "france-24",
-          "headline": "Qui est Gadi Eisenkot, le général imperturbable prêt à détrôner Netanyahu ?",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-qui-est-gadi-eisenkot-le-g%C3%A9n%C3%A9ral-imperturbable-pr%C3%AAt-%C3%A0-d%C3%A9tr%C3%B4ner-netanyahu",
-          "publishedAt": "2026-12-07T15:35:14.000Z",
-          "imageUrl": "https://s.france24.com/media/display/4042af4a-f252-11f1-9ed1-7347ce762d59/w:1024/p:16x9/minieisenkot.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "2ef96a448c54",
-          "outletId": "rfi",
-          "headline": "Israël: les délicates tractations de Gadi Eisenkot pour élargir son gouvernement minoritaire",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261207-isra%C3%ABl-les-d%C3%A9licates-tractations-de-gadi-eisenkot-pour-%C3%A9largir-son-gouvernement-minoritaire",
-          "publishedAt": "2026-12-07T13:40:24.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/513ff2ba-f240-11f1-8ae7-7347ce762d59/w:1024/p:16x9/2026-12-06T191728Z-1340275215-RC2ZBOATD7AV-RTRMADP-3-ISRAEL-POLITICS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "d0c7e9036421",
-          "outletId": "france-24",
-          "headline": "Israël : Gadi Eisenkot annonce un \"gouvernement minoritaire\", la fin de l'ère Netanyahu ?",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-isra%C3%ABl-gadi-eisenkot-annonce-un-gouvernement-minoritaire-la-fin-de-l-%C3%A8re-netanyahu",
-          "publishedAt": "2026-12-07T11:45:06.000Z",
-          "imageUrl": "https://s.france24.com/media/display/40a89a5e-f233-11f1-95f5-bb901a9e300d/w:1024/p:16x9/AP26336494888023.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "f83cdcfbf4ef",
-          "outletId": "france-24",
-          "headline": "En Israël, Gadi Eisenkot annonce un gouvernement minoritaire",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-en-isra%C3%ABl-gadi-eisenkot-annonce-un-gouvernement-minoritaire",
-          "publishedAt": "2026-12-07T10:04:11.000Z",
-          "imageUrl": "https://s.france24.com/media/display/69d5c904-f226-11f1-a079-dbc46eed09f8/w:1024/p:16x9/AP26336494909257.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "548470c5709a",
-          "outletId": "le-parisien",
-          "headline": "« Les juifs pleurent » : l’extrême droite israélienne attaque la coalition de Gadi Eisenkot, avant le vote de confiance",
-          "url": "https://www.leparisien.fr/international/israel/les-juifs-pleurent-lextreme-droite-israelienne-attaque-la-coalition-de-gadi-eisenkot-avant-le-vote-de-confiance-07-12-2026-NBAVF5P5EVD6ZBNMNIZPKKWMDA.php",
-          "publishedAt": "2026-12-07T10:01:25.365Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "d800c32d0495",
-          "outletId": "france-24",
-          "headline": "Gadi Eisenkot présente un \"gouvernement d'urgence\" minoritaire en Israël",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-gadi-eisenkot-pr%C3%A9sente-un-gouvernement-d-urgence-minoritaire-en-isra%C3%ABl",
-          "publishedAt": "2026-12-07T09:58:57.000Z",
-          "imageUrl": "https://s.france24.com/media/display/bc582312-f220-11f1-a2b8-39135063a4e7/w:1024/p:16x9/FR-20261207-090212-090410-CS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "cf5a24289d51",
-          "outletId": "france-24",
-          "headline": "En direct : Eisenkot s'efforce à consolider sa coalition après avoir annoncé un gouvernement minoritaire",
-          "url": "https://www.france24.com/fr/moyen-orient/20261207-en-direct-eisenkot-s-%C3%A9fforce-%C3%A0-consolider-sa-coalition-apr%C3%A8s-avoir-annonc%C3%A9-un-gouvernement-minoritaire",
-          "publishedAt": "2026-12-07T09:20:02.000Z",
-          "imageUrl": "https://s.france24.com/media/display/f5241ad2-f21d-11f1-87ed-6f4f4903fd92/w:1024/p:16x9/AP26336494685634.jpg",
-          "frontPage": false,
-          "kind": "live",
-          "section": "world"
-        },
-        {
-          "id": "634b0917ea87",
-          "outletId": "liberation",
-          "headline": "En Israël, pour tourner la page Nétanyahou, Eisenkot fait le pari d’un «gouvernement d’urgence»",
-          "url": "https://www.liberation.fr/international/moyen-orient/en-israel-pour-tourner-la-page-netanyahou-eisenkot-fait-le-pari-dun-gouvernement-durgence-20261207_7JK6QYHFU5B53JQEYQJ4M5YNH4/",
-          "publishedAt": "2026-12-07T06:50:10.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "98ed8caf15f4",
-          "outletId": "franceinfo",
-          "headline": "En Israël, l'exploit politique de Gadi Eisenkot qui est parvenu à former un \"gouvernement d'urgence minoritaire\"",
-          "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/en-israel-l-exploit-politique-de-gadi-eisenkot-qui-est-parvenu-a-former-un-gouvernement-d-urgence-minoritaire_8295317.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-07T06:36:23.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/Y5pq18n7UDU2eKqiZA1PYJgRWrI/0x71:1200x746/432x243/filters:format(jpg)/2026/12/07/6b16522c2a550818574903.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "a438255c2236",
-          "outletId": "bfmtv",
-          "headline": "L'ÉDITO INTERNATIONAL - Gadi Eisenkot annonce être en mesure de former un \"gouvernement d'urgence\" minoritaire en Israël",
-          "url": "https://www.bfmtv.com/politique/elections/video-l-edito-international-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-d-urgence-minoritaire-en-israel_VN-202612070070.html",
-          "publishedAt": "2026-12-07T05:19:41.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8QFD14OxvFihEGTigXgcyLqidkQ=/0x0:1280x720/800x0/images/L-EDITO-INTERNATIONAL-Gadi-Eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-d-urgence-minoritaire-en-Israel-2396843.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "43d8cb7b71d7",
-          "outletId": "courrier-international",
-          "headline": "En Israël, Gabi Eisenkot affirme pouvoir former un gouvernement minoritaire et destituer Benyamin Nétanyahou",
-          "url": "https://www.courrierinternational.com/article/politique-en-israel-gabi-eisenkot-affirme-pouvoir-former-un-gouvernement-minoritaire-et-destituer-benyamin-netanyahou_293208",
-          "publishedAt": "2026-12-07T04:59:57.000Z",
-          "imageUrl": "https://focus.courrierinternational.com/2026/12/06/0/0/8111/5464/644/0/60/0/ce8288d_ftp-1-bqdfeauv1acs-2026-12-06t191746z-1173542945-rc270mab8l1u-rtrmadp-3-israel-politics.JPG",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "707e9a10e263",
-          "outletId": "ouest-france",
-          "headline": "Guerre au Moyen-Orient : un gouvernement minoritaire annoncé en Israël, deux pétroliers en feu dans le détroit d’Ormuz… Les dernières infos",
-          "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-un-gouvernement-minoritaire-annonce-en-israel-deux-petroliers-en-feu-dans-le-detroit-dormuz-les-dernieres-infos-1591e2ca-f1e9-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-07T03:45:03.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjY5YTdlODBjOWUxZmJlZmY4ZmZmYTY5NGEyNGQ2Y2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d60d4686c274df7d05aa0e24e265dd98969f99e461b694d842eadc832c12b550",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "4e9dc4abdf40",
-          "outletId": "tf1-info",
-          "headline": "Israël : prêt à succéder à Netanyahou, Eisenkot annonce la formation imminente d'un \"gouvernement d'urgence\"",
-          "url": "https://www.tf1info.fr/international/israel-pret-a-succeder-a-netanyahou-eisenkot-annonce-la-formation-imminente-d-un-gouvernement-d-urgence-2480276.html",
-          "publishedAt": "2026-12-06T21:19:58.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/683/gadi-eisenkot-knesset-jerusalem-2026-64bd09-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "54ec541c9f00",
-          "outletId": "cnews",
-          "headline": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement pour succéder à Benjamin Netanyahou",
-          "url": "https://www.cnews.fr/monde/2026-12-06/israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour",
-          "publishedAt": "2026-12-06T21:12:30.000Z",
-          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-11-30t134631z_292020638_rc2cyoabg57m_rtrmadp_3_israel-politics_6b15c9e9df7b5.jpg?h=8ba26d87&itok=PfNXe2Zv",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "a2853197d700",
-          "outletId": "humanite",
-          "headline": "En Israël, Gadi Eisenkot « a réussi » et s’attelle à former un gouvernement sans Netanyahou",
-          "url": "https://www.humanite.fr/monde/benyamin-netanyahou/en-israel-gadi-eisenkot-a-reussi-et-sattelle-a-former-un-gouvernement-sans-netanyahou",
-          "publishedAt": "2026-12-06T20:57:05.000Z",
-          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/Eisenkot.jpg?w=1200",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "9b76990e0da9",
-          "outletId": "france-24",
-          "headline": "Nitzan Horowitz : \"Gadi Eisenkot a fait le nécessaire, c'est un moment historique pour Israël\"",
-          "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
-          "publishedAt": "2026-12-06T20:35:18.000Z",
-          "imageUrl": "https://s.france24.com/media/display/26e5b232-f1b1-11f1-b06b-39135063a4e7/w:1024/p:16x9/FR-20261206-200216-205556-CS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "f971daccd5bf",
-          "outletId": "le-parisien",
-          "headline": "Israël : Eisenkot a annoncé être en mesure de former un gouvernement",
-          "url": "https://www.leparisien.fr/international/israel-eisenkot-a-annonce-etre-en-mesure-de-former-un-gouvernement-06-12-2026-2CRS23H7TNFNBBYPCGPXPPSULI.php",
-          "publishedAt": "2026-12-06T20:01:29.922Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "61c984c5a4a8",
-          "outletId": "liberation",
-          "headline": "Israël : Gadi Eisenkot a annoncé être en mesure de former un gouvernement",
-          "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y/",
-          "publishedAt": "2026-12-06T19:55:17.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "d27557d66967",
-          "outletId": "huffpost",
-          "headline": "En Israël, Gadi Eisenkot annonce avoir formé un gouvernement et ouvre la voie au départ de Benjamin Netanyahu",
-          "url": "https://www.huffingtonpost.fr/international/article/en-israel-gadi-eisenkot-annonce-avoir-forme-un-gouvernement-et-ouvre-la-voie-au-depart-de-benjamin-netanyahu_370428.html",
-          "publishedAt": "2026-12-06T19:54:42.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2026/12/06/53/0/1024/576/0/0/60/0/18b53a0_upload-1-hpxwx96zua1m-afp-20261130-2307048468-v1-midres-knessetmeetsasisraelsgovernmentstilltobedecid.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "5913da759078",
-          "outletId": "la-croix",
-          "headline": "Israël : Gadi Eisenkot parvient à former un « gouvernement d’urgence »",
-          "url": "https://www.la-croix.com/international/israel-gadi-eisenkot-parvient-a-former-un-gouvernement-d-urgence-20261206",
-          "publishedAt": "2026-12-06T19:54:01.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/06/2606931-gadi-eisenkot-durant-une-seance-de-la-knesset-le-2.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "3ba267b09751",
-          "outletId": "20-minutes",
-          "headline": "Israël : Eisenkot annonce être en mesure de former un « gouvernement d’urgence » minoritaire",
-          "url": "https://www.20minutes.fr/monde/4268174-20261206-israel-eisenkot-annonce-etre-mesure-former-gouvernement-urgence-minoritaire?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-06T19:51:41.000Z",
-          "imageUrl": "https://img.20mn.fr/Xh1eVO-2Q6ekt-uWhCFFAyk/1200x768_261130-jerusalem-30-novembre-2026-xinhua-le-chef-du-parti-yashar-gadi-eisenkot-prend-la-parole-lors-d-une-reunion-du-parti-a-la-knesset-le-parlement-israelien-a-jerusalem-le-30-novembre-2026-photo-de-gil-cohen-magen-xinhua-gil-cohen-magen-chine-nouvelle-cmxztpe000020-20261201-pepfn0a001-credit-chine-nouvelle-sipa-2612010752",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "40b0d39b2e6d",
-          "outletId": "franceinfo",
-          "headline": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
-          "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-06T19:51:14.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/XgC3xqnTilV-LVNgqYisUZCND3o/0x234:4500x2765/432x243/filters:format(jpg)/2026/12/06/6b15ba48185a9396006437.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "b767bd799053",
-          "outletId": "bfmtv",
-          "headline": "Israël: Gadi Eisenkot annonce être en mesure de former un \"gouvernement d'urgence\" minoritaire",
-          "url": "https://www.bfmtv.com/international/moyen-orient/israel/israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-d-urgence-minoritaire_AD-202612060412.html",
-          "publishedAt": "2026-12-06T19:49:39.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/l66g8di5BIp70QKYr56bbqnjblk=/0x106:2048x1258/800x0/images/Gadi-Eisenkot-a-Jerusalem-le-8-novembre-2026-2380882.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "32a1f17a17d6",
-          "outletId": "le-figaro",
-          "headline": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement «d’urgence» pour remplacer celui de Netanyahou",
-          "url": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-a-annonce-etre-en-mesure-de-former-un-gouvernement-20261206",
-          "publishedAt": "2026-12-06T19:47:55.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/06/e0e5d14f8858eae36d530fa17663ddf9531c53fbf0cdd209212172e969d8eba2.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "e5c17576480e",
-          "outletId": "le-figaro",
-          "headline": "Gadi Eisenkot, le général sous-estimé bientôt premier ministre d’Israël",
-          "url": "https://www.lefigaro.fr/international/gadi-eisenkot-le-general-sous-estime-bientot-premier-ministre-d-israel-20261206",
-          "publishedAt": "2026-12-06T19:44:25.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2035_crop/2026/12/06/113ab4d9484a539f02fcec9a4c1272e92e2961afb11f8bc1da012425fce91e07.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "8fbabe55f8ce",
-          "outletId": "rfi",
-          "headline": "Israël: le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour évincer Benyamin Netanyahu",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement",
-          "publishedAt": "2026-12-06T19:31:08.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/61cb105a-f1ab-11f1-b5b7-dbc46eed09f8/w:1024/p:16x9/2026-12-02T123849Z-1935227014-RC2NZOAQHEY4-RTRMADP-3-ISRAEL-POLITICS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "d0a46b56119d",
-          "outletId": "france-24",
-          "headline": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
-          "url": "https://www.france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
-          "publishedAt": "2026-12-06T19:25:32.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "d24166422db1",
-          "outletId": "le-monde",
-          "headline": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
-          "publishedAt": "2026-12-06T19:16:28.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/02/120/0/5122/2561/644/322/60/0/de5477d_ftp-1-rqng9gissdz4-6442bb02a95346fd9b8e8d4cbe414132-0-69145321da3f4023a81864afc9181c4e.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "30400cbecf0d",
-          "outletId": "ouest-france",
-          "headline": "Israël : Gadi Eisenkot propose un gouvernement minoritaire, sans Benyamin Netanyahou et en attendant le soutien d’un parti ultraorthodoxe",
-          "url": "https://www.ouest-france.fr/monde/israel/israel-gadi-eisenkot-propose-un-gouvernement-minoritaire-sans-benyamin-netanyahou-et-en-attendant-un-soutien-dun-parti-ultraorthodoxe-d1a17054-f174-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-06T19:16:17.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGIyMzQ0NzY0NjRkYTljYzcyZThmODY4ZjY4MmE2MTk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=36e3d5da4932627416d512d9d1671c3b7b50d0e035070a072aaa16e2d92a979a",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "ee68ed170db6",
-          "outletId": "france-24",
-          "headline": "Israël : l'heure du choix pour Eisenkot, il \"pourrait présenter une coalition\"",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-isra%C3%ABl-l-heure-du-choix-pour-eisenkot-il-pourrait-pr%C3%A9senter-une-coalition",
-          "publishedAt": "2026-12-06T14:33:20.000Z",
-          "imageUrl": "https://s.france24.com/media/display/37c3861e-f171-11f1-8adb-7347ce762d59/w:1024/p:16x9/FR-20261206-130308-131932-CS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "b47b0b1a4909",
-          "outletId": "france-24",
-          "headline": "Israël : annoncer un gouvernement ou poursuivre les tractations, l'heure du choix pour Eisenkot",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-isra%C3%ABl-annoncer-un-gouvernement-ou-poursuivre-les-tractations-l-heure-du-choix-pour-eisenkot",
-          "publishedAt": "2026-12-06T14:31:32.000Z",
-          "imageUrl": "https://s.france24.com/media/display/40bab5c2-f170-11f1-8e99-dbc46eed09f8/w:1024/p:16x9/FR-20261206-130125-130306-CS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "a33bb0fdd2f6",
-      "titledArticleCount": 41,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796565600000,
-          "end": 1796569200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1796569200000,
-          "end": 1796572800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796572800000,
-          "end": 1796576400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796576400000,
-          "end": 1796580000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796580000000,
-          "end": 1796583600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796583600000,
-          "end": 1796587200000,
-          "counts": {
-            "gauche": 5,
-            "centre": 5,
-            "droite": 2
-          },
-          "total": 12
-        },
-        {
-          "start": 1796587200000,
-          "end": 1796590800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 3
-        },
-        {
-          "start": 1796590800000,
-          "end": 1796594400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 2
-          },
-          "total": 2
-        },
-        {
-          "start": 1796594400000,
-          "end": 1796598000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796598000000,
-          "end": 1796601600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796601600000,
-          "end": 1796605200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796605200000,
-          "end": 1796608800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796608800000,
-          "end": 1796612400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796612400000,
-          "end": 1796616000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796616000000,
-          "end": 1796619600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796619600000,
-          "end": 1796623200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796623200000,
-          "end": 1796626800000,
-          "counts": {
-            "gauche": 2,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1796626800000,
-          "end": 1796630400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796630400000,
-          "end": 1796634000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796634000000,
-          "end": 1796637600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1796637600000,
-          "end": 1796641200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1796641200000,
-          "end": 1796644800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796644800000,
-          "end": 1796648400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796648400000,
-          "end": 1796652000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796652000000,
-          "end": 1796655600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796655600000,
-          "end": 1796659200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796659200000,
-          "end": 1796662800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1796662800000,
-          "end": 1796666400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 2
-          },
-          "total": 2
-        },
-        {
-          "start": 1796666400000,
-          "end": 1796670000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 3
-        },
-        {
-          "start": 1796670000000,
-          "end": 1796673600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796673600000,
-          "end": 1796677200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Gadi Eisenkot a annoncé dimanche 6 décembre avoir formé un gouvernement d'urgence minoritaire pour remplacer Benyamin Nétanyahou.",
-          "Le chef du parti Yashar doit obtenir la confiance de la Knesset pour devenir le quinzième Premier ministre d'Israël.",
-          "Faute d'accord avec les partis ultraorthodoxes sur la conscription, il doit s'appuyer sur le soutien extérieur des formations arabes."
-        ],
-        "centre": [
-          "L'ancien chef d'état-major Gadi Eisenkot a informé le président Isaac Herzog qu'il était en mesure de former un gouvernement d'urgence minoritaire.",
-          "Le futur Premier ministre dispose d'un délai de sept jours pour obtenir la confiance de la Knesset et écarter Benyamin Nétanyahou.",
-          "Des tractations se poursuivent pour élargir la coalition, tandis que les partis arabes posent leurs conditions pour accorder leur soutien."
-        ],
-        "droite": [
-          "Le centriste Gadi Eisenkot a annoncé la formation imminente d'un gouvernement d'urgence minoritaire pour succéder à Benyamin Nétanyahou.",
-          "La coalition fait face aux vives critiques de l'extrême droite et du Likoud, qui l'accusent de dépendre de partis arabes hostiles à Israël.",
-          "Une tribune du Figaro souligne que le futur Premier ministre entend normaliser le pays sur le plan intérieur et extérieur sans faire la paix avec les Palestiniens."
-        ]
-      },
-      "differences": [
-        "La gauche met en avant la performance politique d'un gouvernement qualifié d'urgence et insiste sur la nécessité de tourner la page de l'ère Nétanyahou malgré un numéro d'équilibriste parlementaire.",
-        "Le centre adopte un ton informatif et chronologique en détaillant les tractations menées par l'ancien général pour surmonter les obstacles institutionnels et obtenir le vote de confiance de la Knesset.",
-        "La droite insiste sur la fragilité de cette coalition qualifiée de hâtive au forceps, le centre droit soulignant le pari risqué de l'alliance avec les partis arabes tandis que le Figaro met en garde dans sa tribune contre les choix diplomatiques du futur dirigeant."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 41,
-      "summarizedAt": "2026-12-07T22:01:31.268Z"
-    },
-    {
-      "id": "07584094a567",
-      "slug": "le-maire-de-toulouse-refuse-de-recevoir-l-ambassadeur-des-etats",
-      "title": "Le maire de Toulouse refuse de recevoir l'ambassadeur des États-Unis",
-      "createdAt": "2026-12-07T04:01:25.762Z",
-      "storyDay": "2026-12-06",
-      "articles": [
-        {
-          "id": "e940a24055f7",
-          "outletId": "20-minutes",
-          "headline": "« Pas demandé de rencontre »… L’ambassade américaine répond au maire de Toulouse",
-          "url": "https://www.20minutes.fr/societe/4268553-20261208-demande-rencontre-ambassade-americaine-repond-maire-toulouse?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-08T00:40:33.000Z",
-          "imageUrl": "https://img.20mn.fr/hfrNikBwT2S5ejbH4hjnlik/1200x768_charles-kushner-ambassadeur-des-etats-unis-aupres-de-la-republique-francaise-et-de-la-principaute-de-monaco-pose-pour-un-portrait-a-sa-residence-officielle-a-paris-en-france-le-1er-juillet-2026-biaudet-daniel-biaudet0004-credit-daniel-biaudet-sipa-2607161140",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "589f63a39581",
-          "outletId": "europe-1",
-          "headline": "L'ambassadeur des États-Unis nie avoir demandé à être reçu à la mairie de Toulouse",
-          "url": "https://www.europe1.fr/international/lambassadeur-des-etats-unis-nie-avoir-demande-a-etre-recu-a-la-mairie-de-toulouse-1253180?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-07T21:48:11.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/07/22/afp_20260615_b76g7gv_v1_highres_franceg7politicsdiplomacysummitarrivals_1_6b17245e6f64d.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "5f52889962db",
-          "outletId": "bfmtv",
-          "headline": "Le maire de Toulouse exclut de recevoir l'ambassadeur des États-Unis et dénonce \"un système politique (qu’il) refuse de cautionner\"",
-          "url": "https://www.bfmtv.com/toulouse/le-maire-de-toulouse-refuse-de-recevoir-l-ambassadeur-des-etats-unis-et-denonce-un-systeme-politique-qu-il-refuse-de-cautionner_AD-202612070394.html",
-          "publishedAt": "2026-12-07T10:31:35.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2RYTyqqNW9W-DslvZxNZ0bz6oH8=/0x106:2048x1258/800x0/images/Le-maire-de-Toulouse-Jean-Luc-Moudenc-a-l-Opera-national-du-Capitole-le-20-octobre-2025-2182344.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "d3cfe79d2f0e",
-          "outletId": "liberation",
-          "headline": "«Un système que je refuse de cautionner» : le maire de Toulouse refuse de recevoir l’ambassadeur américain en France",
-          "url": "https://www.liberation.fr/politique/un-systeme-que-je-refuse-de-cautionner-le-maire-de-toulouse-refuse-de-recevoir-lambassadeur-americain-20261207_EJN2CWGCCZDXZG73PDOGVUWYA4/",
-          "publishedAt": "2026-12-07T07:02:57.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "e9245d0edc20",
-          "outletId": "le-parisien",
-          "headline": "« Un système que je refuse de cautionner » : le non à Trump du maire de Toulouse, qui refuse de recevoir l’ambassadeur des États-Unis",
-          "url": "https://www.leparisien.fr/politique/un-systeme-que-je-refuse-de-cautionner-le-non-a-trump-du-maire-de-toulouse-qui-refuse-de-recevoir-lambassadeur-des-etats-unis-07-12-2026-YGX7DSBHCRABPJAYZS3M57PDZE.php",
-          "publishedAt": "2026-12-07T04:01:25.762Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "8e0433c66983",
-          "outletId": "20-minutes",
-          "headline": "« Un système que je refuse de cautionner »… Le maire de Toulouse refuse de recevoir l’ambassadeur des États-Unis",
-          "url": "https://www.20minutes.fr/politique/4268178-20261206-systeme-refuse-cautionner-maire-toulouse-refuse-recevoir-ambassadeur-etats-unis?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-06T20:58:10.000Z",
-          "imageUrl": "https://img.20mn.fr/d5sMD6KNT2yrEiT1uoY0Syk/1200x768_jean-luc-moudenc-maire-de-toulouse-pres-du-capitole-edouard-philippe-ancien-premier-ministre-2017-2020-maire-du-havre-depuis-2020-leader-du-parti-horizon-et-candidat-a-la-presidence-francaise-se-rend-a-toulouse-dans-le-cadre-de-sa-campagne-presidentielle-le-13-novembre-2026-a-toulouse-en-france-haedrichjm-jmh-122-credit-jean-marc-haedrich-sipa-2611140335",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "afe39dbf83c3",
-          "outletId": "le-figaro",
-          "headline": "Le maire de Toulouse refuse de recevoir l'ambassadeur des États-Unis",
-          "url": "https://www.lefigaro.fr/actualite-france/le-maire-de-toulouse-refuse-de-recevoir-l-ambassadeur-des-etats-unis-20261206",
-          "publishedAt": "2026-12-06T20:41:57.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/06/1b2a2c958e04873d57b375b6793a907516416b3a5f92fe3dae2618122418ca2a.JPG",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "07584094a567",
-      "titledArticleCount": 7,
-      "section": "politics",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796587200000,
-          "end": 1796590800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1796590800000,
-          "end": 1796594400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796594400000,
-          "end": 1796598000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796598000000,
-          "end": 1796601600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796601600000,
-          "end": 1796605200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796605200000,
-          "end": 1796608800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796608800000,
-          "end": 1796612400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796612400000,
-          "end": 1796616000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796616000000,
-          "end": 1796619600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796619600000,
-          "end": 1796623200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796623200000,
-          "end": 1796626800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796626800000,
-          "end": 1796630400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796630400000,
-          "end": 1796634000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796634000000,
-          "end": 1796637600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796637600000,
-          "end": 1796641200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1796641200000,
-          "end": 1796644800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796644800000,
-          "end": 1796648400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796648400000,
-          "end": 1796652000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796652000000,
-          "end": 1796655600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796655600000,
-          "end": 1796659200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796659200000,
-          "end": 1796662800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796662800000,
-          "end": 1796666400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796666400000,
-          "end": 1796670000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796670000000,
-          "end": 1796673600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796673600000,
-          "end": 1796677200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796677200000,
-          "end": 1796680800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1796680800000,
-          "end": 1796684400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796684400000,
-          "end": 1796688000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796688000000,
-          "end": 1796691600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le maire divers droite de Toulouse, Jean-Luc Moudenc, a annoncé sur X qu'il refuserait de rencontrer l'ambassadeur américain Charles Kushner lors de sa venue.",
-          "L'édile toulousain a justifié sa décision en expliquant qu'il refusait de cautionner le système politique et la confusion des intérêts de l'administration Trump.",
-          "Selon les services de l'ambassade américaine cités par 20 Minutes, aucune demande de rencontre n'avait en réalité été adressée à la mairie."
-        ],
-        "centre": [
-          "Le maire de Toulouse, Jean-Luc Moudenc, a déclaré qu'il ne recevrait pas l'ambassadeur des États-Unis, Charles Kushner, en visite dans la ville.",
-          "L'élu a motivé son refus par son opposition au système politique et aux agissements incarnés par ce proche de Donald Trump.",
-          "L'ambassade américaine a toutefois rétorqué qu'aucune demande officielle de rendez-vous n'avait été formulée auprès des services de la mairie."
-        ],
-        "droite": [
-          "Le maire de Toulouse, Jean-Luc Moudenc, a refusé de recevoir l'ambassadeur des États-Unis, Charles Kushner, évoquant une politique étrangère américaine jugée brutale.",
-          "L'édile a également affirmé sur X ne pas vouloir cautionner le système politique représenté par ce proche de Donald Trump.",
-          "L'ambassade des États-Unis a démenti ces déclarations, assurant par la voix d'un porte-parole qu'aucune demande de rencontre n'avait été transmise à la mairie."
-        ]
-      },
-      "differences": [
-        "La gauche met l'accent sur les motivations idéologiques du maire et sur le démenti de l'ambassade américaine concernant la prétendue demande de rendez-vous.",
-        "Le centre adopte un ton factuel en se concentrant sur l'annonce du refus du maire et sur la réponse de l'ambassade des États-Unis.",
-        "La droite insiste sur les critiques formulées par le maire à l'encontre de la politique étrangère américaine tout en rapportant le démenti de l'ambassade."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 7,
-      "summarizedAt": "2026-12-08T01:01:25.842Z"
     }
   ],
   "stories": [
@@ -24478,7 +24454,7 @@
           "url": "https://www.20minutes.fr/faits_divers/4268340-20261207-tueur-serie-francis-heaulme-decede-prison-age-67-ans?at_medium=display&at_campaign=149",
           "publishedAt": "2026-12-07T08:14:02.000Z",
           "imageUrl": "https://img.20mn.fr/7C_YUj-0RPiXckaNgPm6Vyk/1200x768_le-meurtrier-en-serie-francis-heaulme-comparait-depuis-le-3-decembre-2001-devant-la-cour-d-assises-de-la-moselle-pour-le-meurtre-de-annick-maurice-en-1986",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -25379,7 +25355,7 @@
           "url": "https://www.lemonde.fr/sante/article/2026/12/07/apres-la-mort-d-une-jeune-femme-malgre-son-appel-au-samu-la-ministre-de-la-sante-stephanie-rist-promet-d-etre-particulierement-attentive-aux-circonstances_6819164_1651302.html",
           "publishedAt": "2026-12-07T18:32:13.000Z",
           "imageUrl": "https://img.lemde.fr/2024/10/24/375/0/2250/1125/644/322/60/0/4e171be_1729786778722-frame-159.jpg",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "society",
           "everFrontPage": true
@@ -31302,6 +31278,341 @@
       "summarizedAt": "2026-12-07T22:01:31.268Z"
     },
     {
+      "id": "c0344f3a313a",
+      "slug": "donald-trump-menace-de-suspendre-l-aide-americaine-a-l-ukraine",
+      "title": "Donald Trump menace de suspendre l'aide à l'Ukraine en cas de paralysie budgétaire",
+      "createdAt": "2026-12-07T21:01:29.520Z",
+      "storyDay": "2026-12-07",
+      "articles": [
+        {
+          "id": "38facc564ca9",
+          "outletId": "france-24",
+          "headline": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+          "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
+          "publishedAt": "2026-12-08T03:48:26.000Z",
+          "imageUrl": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "3a4c13c9b15e",
+          "outletId": "20-minutes",
+          "headline": "Otan, aide à l’Ukraine… Trump menace en cas de « shutdown » aux États-Unis",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4268555-20261208-otan-aide-ukraine-trump-menace-cas-shutdown-etats-unis?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-08T01:50:24.000Z",
+          "imageUrl": "https://img.20mn.fr/bUcpUIAxRsaXQPaz1pZxgik/1200x768_le-president-donald-trump-prend-la-parole-lors-d-une-ceremonie-de-remise-de-la-medaille-d-honneur-du-kennedy-center-dans-le-bureau-ovale-de-la-maison-blanche-le-lundi-7-decembre-2026-a-washington-ap-photo-alex-brandon-dcje302-26341731869654-2612072121",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "d17929b8af3b",
+          "outletId": "le-figaro",
+          "headline": "Trump menace de réduire l’aide à l’Ukraine et de retirer des troupes d'Europe si le Congrès n’adopte pas de budget",
+          "url": "https://www.lefigaro.fr/conjoncture/trump-menace-de-reduire-l-aide-a-l-ukraine-et-de-retirer-des-troupes-d-europe-si-le-congres-n-adopte-pas-de-budget-20261207",
+          "publishedAt": "2026-12-07T20:56:44.000Z",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "902b9c66b9e9",
+          "outletId": "bfmtv",
+          "headline": "En cas de paralysie budgétaire, Donald Trump prévient que les États-Unis \"ne seront pas en mesure d'accorder davantage d'aide étrangère, notamment à l'Ukraine\"",
+          "url": "https://www.bfmtv.com/economie/entreprises/defense/en-cas-de-paralysie-budgetaire-donald-trump-previent-que-les-etats-unis-ne-seront-pas-en-mesure-d-accorder-davantage-d-aide-etrangere-notamment-a-l-ukraine_AD-202612070869.html",
+          "publishedAt": "2026-12-07T20:40:04.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bJeNKL9_x7MDoD05rCg9IsCerXE=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-s-exprime-lors-d-une-conference-de-presse-dans-la-salle-Brady-de-la-Maison-Blanche-a-Washington-DC-le-20-novembre-2026-2387952.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "02cb3e2b7295",
+          "outletId": "le-monde",
+          "headline": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
+          "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
+          "publishedAt": "2026-12-07T20:38:16.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/05/234/0/2808/1404/644/322/60/0/8363525_ftp-1-f1xdhiwsxnag-b306838b48174f8c9ad01e5c96993ae4-0-916d694320a645d38de51d8e0cb909ab.jpg",
+          "frontPage": true,
+          "kind": "live",
+          "section": "world",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "c0344f3a313a",
+      "titledArticleCount": 5,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796616000000,
+          "end": 1796619600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796619600000,
+          "end": 1796623200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796623200000,
+          "end": 1796626800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796626800000,
+          "end": 1796630400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796630400000,
+          "end": 1796634000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796634000000,
+          "end": 1796637600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796637600000,
+          "end": 1796641200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796641200000,
+          "end": 1796644800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796644800000,
+          "end": 1796648400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796648400000,
+          "end": 1796652000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796652000000,
+          "end": 1796655600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796655600000,
+          "end": 1796659200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796659200000,
+          "end": 1796662800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796662800000,
+          "end": 1796666400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796666400000,
+          "end": 1796670000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796670000000,
+          "end": 1796673600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796673600000,
+          "end": 1796677200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 3
+        },
+        {
+          "start": 1796677200000,
+          "end": 1796680800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796680800000,
+          "end": 1796684400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796684400000,
+          "end": 1796688000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796688000000,
+          "end": 1796691600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796691600000,
+          "end": 1796695200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796695200000,
+          "end": 1796698800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796698800000,
+          "end": 1796702400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Donald Trump menace de geler l'aide internationale, en particulier celle destinée à l'Ukraine, si le Congrès ne parvient pas à voter un budget d'ici la fin de la semaine.",
+          "Le risque d'une paralysie budgétaire fédérale, ou shutdown, survient alors que les démocrates ont remporté les élections de mi-mandat.",
+          "Le président américain évoque également la possibilité de retirer des troupes déployées à l'étranger si le blocage institutionnel persiste."
+        ],
+        "centre": [
+          "Donald Trump prévient que les États-Unis ne pourront plus financer l'aide étrangère ni soutenir l'Ukraine en cas de shutdown.",
+          "La menace d'une paralysie de l'administration fédérale pèse sur le Congrès américain à l'approche de la date limite fixée à vendredi.",
+          "Le chef de l'État lie directement le financement du budget fédéral et l'allocation de ressources militaires et financières internationales."
+        ],
+        "droite": [
+          "Donald Trump menace de réduire l'aide militaire à l'Ukraine et de rapatrier des soldats stationnés en Europe si le Congrès refuse de voter son budget.",
+          "Le président dénonce l'hypocrisie du Congrès, qu'il accuse de vouloir distribuer des montants illimités à l'Ukraine tout en rejetant le budget demandé pour le Pentagone."
+        ]
+      },
+      "differences": [
+        "La gauche met en avant la dimension politique institutionnelle du blocage budgétaire consécutif aux élections de mi-mandat et le contexte global des menaces sur les troupes à l'étranger.",
+        "Le centre adopte un ton factuel et centré sur l'annonce institutionnelle du risque de shutdown et ses conséquences immédiates sur les flux financiers extérieurs.",
+        "La droite insiste sur le contraste budgétaire soulevé par Donald Trump entre l'aide massive accordée à Kiev et le refus de financer l'appareil militaire national."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2026-12-08T04:01:23.811Z"
+    },
+    {
       "id": "07584094a567",
       "slug": "le-maire-de-toulouse-refuse-de-recevoir-l-ambassadeur-des-etats",
       "title": "Le maire de Toulouse refuse de recevoir l'ambassadeur des États-Unis",
@@ -31724,7 +32035,7 @@
           "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
           "publishedAt": "2026-12-08T00:10:24.000Z",
           "imageUrl": "https://img.lemde.fr/2026/11/25/684/0/8192/4096/644/322/60/0/163210c_ftp-1-ufeeetp41fzc-2026-11-25t065631z-753737872-rc2qciagaq3f-rtrmadp-3-australia-internet.JPG",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -33410,306 +33721,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 6,
       "summarizedAt": "2026-12-07T20:01:28.823Z"
-    },
-    {
-      "id": "c0344f3a313a",
-      "slug": "donald-trump-menace-de-suspendre-l-aide-americaine-a-l-ukraine",
-      "title": "Donald Trump menace de suspendre l'aide américaine à l'Ukraine en cas de paralysie budgétaire",
-      "createdAt": "2026-12-07T21:01:29.520Z",
-      "storyDay": "2026-12-07",
-      "articles": [
-        {
-          "id": "3a4c13c9b15e",
-          "outletId": "20-minutes",
-          "headline": "Otan, aide à l’Ukraine… Trump menace en cas de « shutdown » aux États-Unis",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4268555-20261208-otan-aide-ukraine-trump-menace-cas-shutdown-etats-unis?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-08T01:50:24.000Z",
-          "imageUrl": "https://img.20mn.fr/bUcpUIAxRsaXQPaz1pZxgik/1200x768_le-president-donald-trump-prend-la-parole-lors-d-une-ceremonie-de-remise-de-la-medaille-d-honneur-du-kennedy-center-dans-le-bureau-ovale-de-la-maison-blanche-le-lundi-7-decembre-2026-a-washington-ap-photo-alex-brandon-dcje302-26341731869654-2612072121",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "d17929b8af3b",
-          "outletId": "le-figaro",
-          "headline": "Trump menace de réduire l’aide à l’Ukraine et de retirer des troupes d'Europe si le Congrès n’adopte pas de budget",
-          "url": "https://www.lefigaro.fr/conjoncture/trump-menace-de-reduire-l-aide-a-l-ukraine-et-de-retirer-des-troupes-d-europe-si-le-congres-n-adopte-pas-de-budget-20261207",
-          "publishedAt": "2026-12-07T20:56:44.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "902b9c66b9e9",
-          "outletId": "bfmtv",
-          "headline": "En cas de paralysie budgétaire, Donald Trump prévient que les États-Unis \"ne seront pas en mesure d'accorder davantage d'aide étrangère, notamment à l'Ukraine\"",
-          "url": "https://www.bfmtv.com/economie/entreprises/defense/en-cas-de-paralysie-budgetaire-donald-trump-previent-que-les-etats-unis-ne-seront-pas-en-mesure-d-accorder-davantage-d-aide-etrangere-notamment-a-l-ukraine_AD-202612070869.html",
-          "publishedAt": "2026-12-07T20:40:04.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bJeNKL9_x7MDoD05rCg9IsCerXE=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-s-exprime-lors-d-une-conference-de-presse-dans-la-salle-Brady-de-la-Maison-Blanche-a-Washington-DC-le-20-novembre-2026-2387952.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "02cb3e2b7295",
-          "outletId": "le-monde",
-          "headline": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
-          "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
-          "publishedAt": "2026-12-07T20:38:16.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/05/234/0/2808/1404/644/322/60/0/8363525_ftp-1-f1xdhiwsxnag-b306838b48174f8c9ad01e5c96993ae4-0-916d694320a645d38de51d8e0cb909ab.jpg",
-          "frontPage": true,
-          "kind": "live",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "c0344f3a313a",
-      "titledArticleCount": 4,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796608800000,
-          "end": 1796612400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796612400000,
-          "end": 1796616000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796616000000,
-          "end": 1796619600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796619600000,
-          "end": 1796623200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796623200000,
-          "end": 1796626800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796626800000,
-          "end": 1796630400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796630400000,
-          "end": 1796634000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796634000000,
-          "end": 1796637600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796637600000,
-          "end": 1796641200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796641200000,
-          "end": 1796644800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796644800000,
-          "end": 1796648400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796648400000,
-          "end": 1796652000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796652000000,
-          "end": 1796655600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796655600000,
-          "end": 1796659200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796659200000,
-          "end": 1796662800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796662800000,
-          "end": 1796666400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796666400000,
-          "end": 1796670000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796670000000,
-          "end": 1796673600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796673600000,
-          "end": 1796677200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 3
-        },
-        {
-          "start": 1796677200000,
-          "end": 1796680800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796680800000,
-          "end": 1796684400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796684400000,
-          "end": 1796688000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796688000000,
-          "end": 1796691600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796691600000,
-          "end": 1796695200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ]
     },
     {
       "id": "3c6cb0835e88",
