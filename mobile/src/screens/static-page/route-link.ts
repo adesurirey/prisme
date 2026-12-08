@@ -8,7 +8,11 @@
  * Articles do.
  */
 
-import { STATIC_PAGE_WEB_URLS, type StaticPageRoute } from '@/data/pages';
+import {
+  STATIC_PAGE_ROUTES,
+  STATIC_PAGE_WEB_URLS,
+  type StaticPageRoute,
+} from '@/data/pages';
 
 export type LinkRoute =
   | { kind: 'stay' }
@@ -25,10 +29,10 @@ export function routeLink(url: string, pageUrl: string): LinkRoute {
   if (documentOf(url) === documentOf(pageUrl)) return { kind: 'stay' };
 
   const target = new URL(url);
-  for (const [route, webUrl] of Object.entries(STATIC_PAGE_WEB_URLS)) {
-    const page = new URL(webUrl);
+  for (const route of STATIC_PAGE_ROUTES) {
+    const page = new URL(STATIC_PAGE_WEB_URLS[route]);
     if (target.origin === page.origin && target.pathname === page.pathname) {
-      return { kind: 'push', route: route as StaticPageRoute };
+      return { kind: 'push', route };
     }
   }
   return { kind: 'browser', url };

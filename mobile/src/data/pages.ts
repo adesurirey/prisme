@@ -12,7 +12,9 @@ export const CLASSEMENT_WEB_URL = `${ARTIFACT_BASE_URL}/classement-politique-des
 export const METHODE_WEB_URL = `${ARTIFACT_BASE_URL}/methode/`;
 
 /** The app routes that render a static page (issue #229). */
-export type StaticPageRoute = '/methode' | '/classement';
+export const STATIC_PAGE_ROUTES = ['/methode', '/classement'] as const;
+
+export type StaticPageRoute = (typeof STATIC_PAGE_ROUTES)[number];
 
 /** Each static page's public URL, by the app route that renders it. */
 export const STATIC_PAGE_WEB_URLS: Record<StaticPageRoute, string> = {
