@@ -96,6 +96,9 @@ export function startsInInnerScroller(target: Element | null): boolean {
  * later calls return without adding listeners.
  */
 export function installPullToRefresh(doc: Document, win: Window): void {
+  // App mode (issue #230, app-mode.js): the mobile app's WebView. A pull
+  // there should bounce like a native screen, not reload the page.
+  if (doc.documentElement.hasAttribute('data-app')) return;
   if (doc.body.dataset.pullToRefreshInstalled) return;
   doc.body.dataset.pullToRefreshInstalled = 'true';
 
