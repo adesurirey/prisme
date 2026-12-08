@@ -19,3 +19,18 @@ export const STATIC_PAGE_WEB_URLS: Record<StaticPageRoute, string> = {
   '/methode': METHODE_WEB_URL,
   '/classement': CLASSEMENT_WEB_URL,
 };
+
+/**
+ * The URL the static-page WebView loads (issue #229): the public page in
+ * the web's app mode (`?app=1` — no site chrome), padded by the app's
+ * clearances so the content clears the floating pills and the home
+ * indicator. Never shared: the share pills offer the plain public URL.
+ */
+export function appModeUrl(
+  webUrl: string,
+  clearance: { top: number; bottom: number },
+): string {
+  const top = Math.round(clearance.top);
+  const bottom = Math.round(clearance.bottom);
+  return `${webUrl}?app=1&inset-top=${top}&inset-bottom=${bottom}`;
+}
