@@ -305,8 +305,22 @@ html[data-mode="exposure"] .mode-toggle::before {
   font-weight: 500;
 }
 
-.chart-tabs [role="tab"]:hover {
-  color: var(--ink);
+/* Hover only where a pointer hovers: on touch, a tapped tab would keep
+ * its hover color stuck (issue #230). */
+@media (hover: hover) {
+  .chart-tabs [role="tab"]:hover {
+    color: var(--ink);
+  }
+}
+
+/* Touch screens (issue #230): the native segmented-control height
+ * (iOS UISegmentedControl, 32 pt), so the tabs read and hit like the
+ * app's own control. Desktop keeps the reading toggle's 28 px. */
+@media (pointer: coarse) {
+  .chart-tabs [role="tablist"] {
+    min-height: 32px;
+    font-size: 13px;
+  }
 }
 
 .chart-tabs [role="tab"][aria-selected="true"] {
