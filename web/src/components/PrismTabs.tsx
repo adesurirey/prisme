@@ -50,8 +50,9 @@ export default function PrismTabs(props: {
         className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-2.5"
       >
         {/* Segmented control: one Coverage group per segment. Full-width rows on
-            mobile (equal segments), inline from sm up. */}
-        <div className="flex rounded-lg bg-toggle-track p-0.5 sm:self-start">
+            mobile (equal segments), inline from sm up. A 36 px capsule, like
+            the app's (mobile StorySummaries, CONTROL_HEIGHT). */}
+        <div className="flex h-9 rounded-full bg-toggle-track p-0.5 sm:self-start">
           {coverageOrder.map((leaning) => {
             const selected = active === leaning;
             return (
@@ -61,7 +62,7 @@ export default function PrismTabs(props: {
                 role="tab"
                 aria-selected={selected}
                 onClick={() => setActive(leaning)}
-                className={`flex-1 rounded-md px-3.5 py-[5px] text-center text-[14px] transition-colors cursor-pointer sm:flex-none ${
+                className={`flex-1 rounded-full px-3.5 text-center text-[14px] transition-colors cursor-pointer sm:flex-none ${
                   selected
                     ? 'font-medium text-on-leaning'
                     : 'text-muted hover:text-ink'
@@ -82,7 +83,7 @@ export default function PrismTabs(props: {
           role="tab"
           aria-selected={active === 'comparaison'}
           onClick={() => setActive('comparaison')}
-          className={`inline-flex items-center justify-center gap-2 rounded-lg border px-3.5 py-1.5 text-[14px] transition-colors cursor-pointer sm:justify-start ${
+          className={`inline-flex h-9 items-center justify-center gap-2 rounded-full border px-4 text-[14px] transition-colors cursor-pointer sm:justify-start ${
             active === 'comparaison'
               ? 'border-ink bg-ink text-canvas'
               : 'border-line text-muted hover:border-line-strong hover:text-ink'
