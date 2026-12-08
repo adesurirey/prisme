@@ -6,6 +6,28 @@
   "storyDay": "2026-12-08",
   "articles": [
     {
+      "id": "c957027d2ea1",
+      "outletId": "la-croix",
+      "headline": "« Nous n’oublions pas » : en Syrie, les familles de disparus attendent toujours justice et réparation",
+      "url": "https://www.la-croix.com/international/nous-n-oublions-pas-en-syrie-les-familles-de-disparus-attendent-toujours-justice-et-reparation-20261208",
+      "publishedAt": "2026-12-08T10:37:16.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/08/2608258-des-proches-de-personnes-disparues-en-syrie-sous-l.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "e17028025afa",
+      "outletId": "france-24",
+      "headline": "Deux ans après la chute d'Assad, la Syrie peine à se reconstruire",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-deux-ans-apr%C3%A8s-la-chute-d-assad-la-syrie-peine-toujours-%C3%A0-se-reconstruire",
+      "publishedAt": "2026-12-08T09:54:49.000Z",
+      "imageUrl": "https://s.france24.com/media/display/c92f206a-f2eb-11f1-a61b-bb901a9e300d/w:1024/p:16x9/FR-20261208-093218-093458-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "802b05920030",
       "outletId": "rfi",
       "headline": "Syrie: deux ans après la chute de Bachar al-Assad, les attentes de justice et de reconstruction restent immenses",
@@ -51,50 +73,10 @@
     }
   ],
   "topicId": "b47a61cd9bca",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796626800000,
-      "end": 1796630400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796630400000,
-      "end": 1796634000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796634000000,
-      "end": 1796637600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796637600000,
-      "end": 1796641200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796641200000,
       "end": 1796644800000,
@@ -294,6 +276,65 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796713200000,
+      "end": 1796716800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796716800000,
+      "end": 1796720400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796720400000,
+      "end": 1796724000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1796724000000,
+      "end": 1796727600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le gouvernement de transition dirigé par Ahmed al-Charaa fait face à une situation économique jugée catastrophique deux ans après l'effondrement du régime de Bachar al-Assad.",
+      "Les habitants de Damas oscillent entre célébration de la révolution et désillusion face aux difficultés persistantes de reconstruction."
+    ],
+    "centre": [
+      "Deux ans après la chute de Bachar al-Assad le 8 décembre 2024, la Syrie reste confrontée à une économie exsangue où neuf habitants sur dix vivent sous le seuil de pauvreté malgré la levée de sanctions et le retour d'investisseurs.",
+      "Près de 250 000 à 300 000 personnes sont toujours portées disparues, tandis que la recherche des proches par les familles est entravée par le manque de moyens et les rivalités institutionnelles.",
+      "La reconstruction des zones détruites, telles que Maarrat Al-Nouman ou la banlieue de Damas, est largement menée par les habitants eux-mêmes en raison de l'absence de financements étatiques.",
+      "Les premiers procès de responsables de l'ancien régime se sont ouverts, mais les attentes de justice et de réparation restent immenses pour les familles de victimes."
+    ]
+  },
+  "differences": [
+    "Le camp gauche, représenté par un média de centre gauche, insiste sur l'héritage économique catastrophique du gouvernement de transition et le sentiment de désillusion de la population.",
+    "Le camp centre aborde la situation à travers des reportages de terrain détaillant l'ampleur de la pauvreté, le drame des disparus et l'autonomie des habitants face à l'absence de l'État."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-08T11:01:36.445Z"
 }

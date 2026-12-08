@@ -6,6 +6,17 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "6c75ceef6135",
+      "outletId": "bfmtv",
+      "headline": "Une enquête rouverte par le parquet de Grenoble après la mort de Morgane durant un appel au Samu",
+      "url": "https://www.bfmtv.com/police-justice/une-enquete-rouverte-par-le-parquet-de-grenoble-apres-la-mort-de-morgane-durant-un-appel-au-samu_AN-202612080389.html",
+      "publishedAt": "2026-12-08T10:51:48.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/k3Xpea8KAsnqecULvB_QB0xeJpc=/0x106:2048x1258/800x0/images/GENDARMERIE-2199691.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "ee84b1633e31",
       "outletId": "tf1-info",
       "headline": "M*rt de Morgane d'une embolie pulmonaire lors d'un appel aux services de secours : le Samu reconnaît \"une erreur\"",
@@ -101,7 +112,7 @@
       "url": "https://www.20minutes.fr/faits_divers/4268531-20261207-grenoble-protocole-embolie-plainte-point-mort-morgane-1h15-apres-appel-detresse-samu?at_medium=display&at_campaign=149",
       "publishedAt": "2026-12-07T19:55:33.000Z",
       "imageUrl": "https://img.20mn.fr/73N3DxNESZ2qTEuF0tIXGyk/1200x768_illustration-ambulance-medicale-d-urgence-du-samu-le-1er-octobre-2024-paris-hubert-thomas-illustration-samu-1-credit-thomas-hubert-sipa-2410011958",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -680,6 +691,26 @@
         "gauche": 0,
         "centre": 0,
         "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1796720400000,
+      "end": 1796724000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796724000000,
+      "end": 1796727600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
       },
       "total": 1
     }
