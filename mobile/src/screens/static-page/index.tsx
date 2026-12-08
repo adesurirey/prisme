@@ -25,13 +25,13 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { WebView, type WebViewNavigation } from 'react-native-webview';
 
 import { screenTitleTop } from '@/chrome/metrics';
+import { openInBrowser } from '@/chrome/open-in-browser';
 import { ScreenHeader } from '@/chrome/ScreenHeader';
 import {
   appModeUrl,
   STATIC_PAGE_WEB_URLS,
   type StaticPageRoute,
 } from '@/data/pages';
-import { openArticle } from '@/screens/story/open-article';
 import { useRipple, useTheme } from '@/theme';
 
 import { routeLink } from './route-link';
@@ -68,7 +68,7 @@ export function StaticPage({ route }: { route: StaticPageRoute }) {
   const shouldStartLoad = ({ url }: WebViewNavigation): boolean => {
     const link = routeLink(url, pageUrl);
     if (link.kind === 'push') router.push(link.route);
-    if (link.kind === 'browser') void openArticle(link.url, theme);
+    if (link.kind === 'browser') void openInBrowser(link.url, theme);
     return link.kind === 'stay';
   };
 
