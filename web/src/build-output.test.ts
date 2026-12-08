@@ -654,6 +654,64 @@ describe('in-page anchors (PageToc « Sur cette page »)', () => {
   });
 });
 
+describe('app mode (issue #229)', () => {
+  const STATIC_PAGES = [
+    'methode/index.html',
+    'classement-politique-des-medias/index.html',
+  ];
+
+  /** The opening tag of every element carrying the app-mode marker. */
+  const hiddenInAppMode = (html: string) =>
+    [...html.matchAll(/<[^>]*\sdata-app-hidden[\s>][^>]*>?/g)].map((m) => m[0]);
+
+  it.each(STATIC_PAGES)(
+    '%s runs the switch inline in <head>, before first paint',
+    async (page) => {
+      const html = await readDist(page);
+      const head = html.slice(0, html.indexOf('</head>'));
+      const script = await readFile(
+        path.join(WEB_DIR, 'src/app-mode.js'),
+        'utf8',
+      );
+      // A classic inline script, verbatim — not a deferred module.
+      expect(head).toContain(`<script>${script}</script>`);
+    },
+  );
+
+  it.each(STATIC_PAGES)(
+    '%s marks the site chrome for app mode to hide',
+    async (page) => {
+      const marked = hiddenInAppMode(await readDist(page));
+
+      expect(marked.some((tag) => tag.startsWith('<header'))).toBe(true);
+      expect(marked.some((tag) => tag.startsWith('<footer'))).toBe(true);
+      expect(
+        marked.some((tag) => tag.includes('aria-label="Sur cette page"')),
+      ).toBe(true);
+      // « ← À la une » — the back link's paragraph.
+      expect(marked.some((tag) => tag.startsWith('<p'))).toBe(true);
+      expect(marked).toHaveLength(4);
+    },
+  );
+
+  it('ships the rule that hides the marked chrome under <html data-app> only', async () => {
+    const html = await readDist('methode/index.html');
+    const css = (
+      await Promise.all(
+        [
+          ...html.matchAll(
+            /<link rel="stylesheet" href="\/(_astro\/[^"]+\.css)"/g,
+          ),
+        ].map((m) => readFile(path.join(fixtureDist, m[1]), 'utf8')),
+      )
+    ).join('');
+
+    expect(css).toMatch(
+      /html\[data-app\]\s*\[data-app-hidden\]\s*\{\s*display:\s*none/,
+    );
+  });
+});
+
 describe('the app data artifact (ADR-0043, issue #176)', () => {
   it('publishes edition.json and outlets.json byte-identical into the build output', async () => {
     // "No transformation, no second shape" (ADR-0043): the shipped files

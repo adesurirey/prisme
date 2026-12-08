@@ -91,6 +91,25 @@ article [id] {
 }
 
 /*
+ * App mode (issue #229, app-mode.js): the mobile app's WebView, under its
+ * own native chrome. The site's chrome goes; the page clears the app's
+ * floating pills and home indicator (its inset-top / inset-bottom), and
+ * anchors land below the pills instead of the hidden sticky header.
+ */
+html[data-app] [data-app-hidden] {
+  display: none;
+}
+
+html[data-app] body {
+  padding-top: var(--app-inset-top, 0px);
+  padding-bottom: var(--app-inset-bottom, 0px);
+}
+
+html[data-app] article [id] {
+  scroll-margin-top: calc(var(--app-inset-top, 0px) + 1.25rem);
+}
+
+/*
  * Disclosure reveal (ArticleList follow-ups): the list is prerendered
  * with the `hidden` attribute; when it becomes visible, @starting-style
  * provides the pre-transition state so it fades and slides in. Pure CSS,

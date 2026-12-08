@@ -6,7 +6,8 @@
 // and nesting are caller-owned copy: methode lists its sections flat, the
 // classement page nests its five tendances under « Média par média ».
 // Entries wear the back-link grammar (muted, hover to ink), not the prose
-// underline — a list of underlined links reads as noise.
+// underline — a list of underlined links reads as noise. Hidden in app
+// mode (issue #229), with the rest of the site's navigation.
 interface TocChild {
   label: string;
   href: string;
@@ -19,7 +20,7 @@ interface Props {
 const { entries } = Astro.props;
 ---
 
-<nav aria-label="Sur cette page" class="mt-10">
+<nav aria-label="Sur cette page" data-app-hidden class="mt-10">
   <p class="text-[13px] font-semibold text-ink">Sur cette page</p>
   <ul class="mt-3 space-y-1.5 text-[14px] leading-relaxed">
     {
