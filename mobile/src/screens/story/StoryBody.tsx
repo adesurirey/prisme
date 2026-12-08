@@ -13,20 +13,18 @@
 
 import { type Outlet, pickStoryImage, type Story } from '@prisme/domain';
 import { useMemo } from 'react';
-import {
-  Platform,
-  RefreshControl,
-  ScrollView,
-  StyleSheet,
-  View,
-} from 'react-native';
+import { RefreshControl, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import {
   CreditDismissalContext,
   createCreditDismissal,
 } from '@/cards/credit-dismissal';
-import { headerClearance, screenContentTop } from '@/chrome/metrics';
+import {
+  headerClearance,
+  screenContentTop,
+  screenTitleGap,
+} from '@/chrome/metrics';
 
 import { ActivityChart } from './ActivityChart';
 import { ArticleHeading, ArticleList } from './ArticleList';
@@ -95,12 +93,7 @@ export function StoryBody({
         )}
         {/* The text gutter. Android's bar edge leaves a plain title
             no room of its own: it breathes here. */}
-        <View
-          style={[
-            styles.text,
-            (hero || Platform.OS === 'android') && styles.belowEdge,
-          ]}
-        >
+        <View style={[styles.text, { paddingTop: screenTitleGap(hero) }]}>
           <StoryTitle story={story} hero={hero} />
           <StoryCoverage story={story} outletsById={outletsById} hero={hero} />
           <PublishedLine story={story} hero={hero} />
@@ -128,6 +121,4 @@ const styles = StyleSheet.create({
   articles: { marginTop: 40 },
   // In the gutter, mb-5 before the list.
   chart: { paddingHorizontal: 20, marginBottom: 20 },
-  // pt-4 under the photo, or under Android's bar edge.
-  belowEdge: { paddingTop: 16 },
 });

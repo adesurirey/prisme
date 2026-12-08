@@ -12,6 +12,8 @@ import {
   pillsRowTop,
   SORT_TABS_HEIGHT,
   screenBarBottom,
+  screenTitleGap,
+  screenTitleTop,
   TITLE_BLOCK_HEIGHT,
   TITLE_LINE_HEIGHT,
 } from './metrics';
@@ -65,6 +67,24 @@ describe('chrome metrics (issue #203)', () => {
       expect(homeContentTop(59, 120)).toBe(homeBarBottom(59, 120));
       // No floating switcher to clear — the breathing gap only.
       expect(homeContentBottom(34)).toBe(34 + 16);
+    } finally {
+      os.restore();
+    }
+  });
+
+  test("a pushed screen's title: iOS's clears the pills, Android's breathes under the bar edge", () => {
+    // iOS: a plain title sits right at the content clearance; under a
+    // photo it breathes (the web's pt-4).
+    expect(screenTitleGap(false)).toBe(0);
+    expect(screenTitleGap(true)).toBe(16);
+    expect(screenTitleTop(59)).toBe(59 + 0 + 50 + 12);
+
+    const os = jest.replaceProperty(Platform, 'OS', 'android');
+    try {
+      // The bar's edge leaves a plain title no room of its own.
+      expect(screenTitleGap(false)).toBe(16);
+      expect(screenTitleGap(true)).toBe(16);
+      expect(screenTitleTop(59)).toBe(screenBarBottom(59) + 16);
     } finally {
       os.restore();
     }

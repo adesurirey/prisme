@@ -16,7 +16,6 @@ import {
   ActivityIndicator,
   type NativeScrollEvent,
   type NativeSyntheticEvent,
-  Platform,
   Pressable,
   StyleSheet,
   Text,
@@ -25,7 +24,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { WebView, type WebViewNavigation } from 'react-native-webview';
 
-import { screenContentTop } from '@/chrome/metrics';
+import { screenTitleTop } from '@/chrome/metrics';
 import { ScreenHeader } from '@/chrome/ScreenHeader';
 import {
   appModeUrl,
@@ -42,13 +41,10 @@ export function StaticPage({ route }: { route: StaticPageRoute }) {
   const theme = useTheme();
   const insets = useSafeAreaInsets();
   const webUrl = STATIC_PAGE_WEB_URLS[route];
-  // The page's title sits where a Story's does: below the pills (iOS),
-  // or the bar's edge plus its breathing gap (Android, StoryBody's
-  // belowEdge). App mode drops the page's own top padding.
+  // The page's title sits where a Story's does. App mode drops the
+  // page's own top padding.
   const pageUrl = appModeUrl(webUrl, {
-    top:
-      screenContentTop(insets.top) +
-      (Platform.OS === 'android' ? ANDROID_TITLE_GAP : 0),
+    top: screenTitleTop(insets.top),
     bottom: insets.bottom,
   });
   const ripple = useRipple();
@@ -129,9 +125,6 @@ export function StaticPage({ route }: { route: StaticPageRoute }) {
     </View>
   );
 }
-
-/** Under Android's bar edge, a plain title breathes (StoryBody's pt-4). */
-const ANDROID_TITLE_GAP = 16;
 
 const styles = StyleSheet.create({
   container: { flex: 1 },
