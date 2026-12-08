@@ -25,6 +25,9 @@ export const STATIC_PAGE_WEB_URLS: Record<StaticPageRoute, string> = {
  * the web's app mode (`?app=1` — no site chrome), padded by the app's
  * clearances so the content clears the floating pills and the home
  * indicator. Never shared: the share pills offer the plain public URL.
+ *
+ * The URL contract (`app`, `inset-top`, `inset-bottom`) is read by
+ * web/src/app-mode.js: change both sides together.
  */
 export function appModeUrl(
   webUrl: string,

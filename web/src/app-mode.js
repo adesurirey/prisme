@@ -6,7 +6,8 @@
  * [data-app-hidden] chrome and pads the page by the app's clearances
  * (`inset-top`, `inset-bottom`, in px), which clear its floating pills
  * and the home indicator. The web owns what app mode hides; the app
- * only knows this URL contract.
+ * only knows this URL contract, which it builds in
+ * mobile/src/data/pages.ts (`appModeUrl`): change both sides together.
  */
 try {
   const params = new URLSearchParams(location.search);
