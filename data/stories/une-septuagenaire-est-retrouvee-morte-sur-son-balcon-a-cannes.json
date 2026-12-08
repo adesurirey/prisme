@@ -56,7 +56,7 @@
       "url": "https://www.lefigaro.fr/nice/a-cannes-le-terrible-supplice-de-claire-76-ans-morte-sur-son-balcon-ou-ses-enfants-la-retenaient-prisonniere-20261208",
       "publishedAt": "2026-12-08T10:17:26.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2250_crop/2026/12/08/71297af1f7d63cb0181df1eee5a027bb2a97cd64aaa61c845c51e1ff6fefd415.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -307,5 +307,27 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Deux quadragénaires ont été interpellés à Cannes suite au décès de leur mère âgée, retrouvée le 8 décembre sur le balcon de leur logement partagé où elle était confinée.",
+      "Libération souligne que l'enquête doit faire lumière sur le rôle et la responsabilité des voisins, tandis que 20 Minutes précise à la une que la victime était décédée depuis plusieurs jours."
+    ],
+    "centre": [
+      "Le corps sans vie d'une femme de 76 ans a été retrouvé sur son balcon à Cannes, après avoir été enfermée par ses enfants.",
+      "Le parquet de Grasse a confirmé les faits et les enfants de la victime ont été écroués selon Le Parisien et BFMTV."
+    ],
+    "droite": [
+      "À Cannes, une septuagénaire prénommée Claire est décédée sur son balcon après y avoir été maintenue prisonnière et maltraitée durant plusieurs semaines par son fils et sa fille.",
+      "Le Figaro indique que les mis en cause ont été mis en examen pour séquestration suivie de mort et placés en détention provisoire."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les circonstances immédiates de l'interpellation des enfants et les interrogations sur le voisinage.",
+    "Le centre livre un récit factuel et institutionnel centré sur la confirmation du parquet et la découverte du corps.",
+    "La droite adopte un ton plus dramatique et détaillé en nommant la victime et en qualifiant l'affaire de supplice découlant de maltraitances prolongées."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-08T18:01:30.688Z"
 }
