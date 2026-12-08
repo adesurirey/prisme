@@ -17,6 +17,17 @@
       "section": "misc"
     },
     {
+      "id": "abb87a11e215",
+      "outletId": "le-figaro",
+      "headline": "Deux adolescents poursuivis pour meurtre après le lynchage d’un cuisinier chinois à New York",
+      "url": "https://www.lefigaro.fr/international/deux-adolescents-poursuivis-pour-meurtre-apres-le-lynchage-d-un-cuisinier-chinois-a-new-york-20261208",
+      "publishedAt": "2026-12-07T23:53:53.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/08/dc001e7fdc2efcfde8cfcf18969b06197da3f8f975398d63d120c7bddf3eae0b.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "8dd69f4945df",
       "outletId": "france-24",
       "headline": "\"Chinese Lives Matter\" : vif émoi après le tabassage à mort d’un immigré chinois à New York",
@@ -26,6 +37,17 @@
       "frontPage": false,
       "kind": "news",
       "section": "misc"
+    },
+    {
+      "id": "b77584795219",
+      "outletId": "france-24",
+      "headline": "Le meurtre d’un chef chinois à New York ravive les inquiétudes sur les violences anti-asiatiques",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-le-meurtre-d-un-chef-chinois-%C3%A0-new-york-ravive-les-inqui%C3%A9tudes-sur-les-violences-anti-asiatiques",
+      "publishedAt": "2026-12-07T16:49:30.000Z",
+      "imageUrl": "https://s.france24.com/media/display/29d3c294-f25c-11f1-861f-bb901a9e300d/w:1024/p:16x9/FR-20261207-170445-170642-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
     },
     {
       "id": "2bc0c375a743",
@@ -40,7 +62,7 @@
     }
   ],
   "topicId": "3c6cb0835e88",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -199,10 +221,10 @@
       "end": 1796662800000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1796662800000,
@@ -270,9 +292,9 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 0
+        "droite": 1
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1796688000000,
@@ -284,5 +306,25 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Le chef cuisinier Liang Jiecai a succombé à ses blessures le 4 décembre après avoir été violemment agressé dans le métro de New York le 25 novembre.",
+      "Trois adolescents, deux garçons de 13 et 17 ans ainsi qu'une fille de 15 ans, ont été inculpés pour leur participation à cette agression mortelle.",
+      "La mort de la victime a provoqué une vive émotion et des rassemblements au sein de la communauté américano-asiatique sous le mot d'ordre « Chinese Lives Matter ».",
+      "Pékin a publiquement interpellé Washington pour exiger des mesures contre les violences ciblées visant la population asiatique."
+    ],
+    "droite": [
+      "Jacky Liang, un cuisinier chinois de 42 ans, est mort des suites d'un lynchage perpétré par trois mineurs dans le métro new-yorkais.",
+      "Deux adolescents âgés de 13 et 17 ans font l'objet de poursuites judiciaires pour meurtre dans le cadre de cette affaire.",
+      "Le drame a généré une indignation générale aux États-Unis et jusqu'en Chine, mettant en lumière le problème de l'ultraviolence urbaine."
+    ]
+  },
+  "differences": [
+    "Le centre insiste sur la dimension communautaire et géopolitique du drame, en relayant les mobilisations sous la bannière « Chinese Lives Matter » et les interpellations de Pékin envers Washington concernant les violences anti-asiatiques.",
+    "La droite qualifie l'agression de « lynchage » et met l'accent sur le registre de l'ultraviolence et la qualification criminelle directe de meurtre pour les mineurs mis en cause."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-08T01:01:25.842Z"
 }

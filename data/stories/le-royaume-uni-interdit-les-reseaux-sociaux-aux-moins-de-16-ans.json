@@ -6,6 +6,18 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "92998d708d21",
+      "outletId": "le-monde",
+      "headline": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
+      "publishedAt": "2026-12-08T00:10:24.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/25/684/0/8192/4096/644/322/60/0/163210c_ftp-1-ufeeetp41fzc-2026-11-25t065631z-753737872-rc2qciagaq3f-rtrmadp-3-australia-internet.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "a292795540a1",
       "outletId": "le-parisien",
       "headline": "« Rendre l’enfance à nouveau possible » : au Royaume-Uni, les moins de 16 ans privés de réseaux sociaux dès mai 2027",
@@ -53,7 +65,7 @@
     }
   ],
   "topicId": "2f0f399bab71",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -291,29 +303,33 @@
       "start": 1796688000000,
       "end": 1796691600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
+    "gauche": [
+      "Le gouvernement britannique a fixé au mois de mai 2027 l'interdiction des réseaux sociaux pour les mineurs de moins de 16 ans.",
+      "Une consultation nationale menée par Downing Street avait recueilli l'adhésion de près de neuf parents sur dix en faveur de cette mesure."
+    ],
     "centre": [
-      "Le gouvernement britannique a annoncé l'interdiction des réseaux sociaux pour les mineurs de moins de 16 ans à partir du 26 mai 2027.",
-      "La mesure cible les plateformes proposant un fil infini ou des fonctionnalités persuasives incitant à la connexion.",
-      "Les entreprises concernées devront instaurer des systèmes de vérification de l'âge sous peine de sanctions financières importantes."
+      "Le gouvernement britannique a officialisé l'interdiction des réseaux sociaux aux moins de 16 ans pour le 26 mai 2027.",
+      "Les plateformes proposant un fil infini ou des fonctionnalités persuasives sont ciblées par la mesure et encourent de lourdes amendes si elles ne déploient pas des contrôles d'âge efficaces."
     ],
     "droite": [
-      "Le gouvernement britannique a fixé au 26 mai 2027 l'interdiction des réseaux sociaux pour les moins de 16 ans.",
-      "Le Figaro précise que des plateformes majeures comme YouTube, X, Facebook, Instagram et TikTok devraient figurer sur la liste des sites interdits."
+      "Le gouvernement britannique a détaillé la liste des plateformes concernées par l'interdiction des réseaux sociaux pour les moins de 16 ans dès le 26 mai 2027.",
+      "Des applications majeures telles que YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord et Pinterest devraient être soumises à cette restriction."
     ]
   },
   "differences": [
-    "Le camp centre privilégie l'exposé des critères techniques de la mesure gouvernementale, notamment les fonctionnalités persuasives et les contrôles d'âge.",
-    "Le camp droite se distingue en dressant la liste concrète des applications et plateformes qui devraient être concernées par cette interdiction."
+    "Le camp gauche insiste sur la légitimité populaire de la mesure en s'appuyant sur la consultation nationale et le soutien massif des parents.",
+    "Le camp centre adopte une approche technique et réglementaire en détaillant les fonctionnalités ciblées et les obligations de contrôle d'âge.",
+    "Le camp droite se distingue en dressant la liste précise des plateformes privées visées par l'interdiction."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-08T00:01:25.307Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-08T01:01:25.842Z"
 }
