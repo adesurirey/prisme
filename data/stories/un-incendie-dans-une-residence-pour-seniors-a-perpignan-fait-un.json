@@ -6,6 +6,17 @@
   "storyDay": "2026-12-08",
   "articles": [
     {
+      "id": "9f85091f534d",
+      "outletId": "tf1-info",
+      "headline": "Perpignan : un mort et 85 résidents évacués après un incendie dans une résidence pour personnes âgées",
+      "url": "https://www.tf1info.fr/justice-faits-divers/perpignan-un-mort-et-85-residents-evacues-apres-un-incendie-dans-une-residence-pour-personnes-agees-2480753.html",
+      "publishedAt": "2026-12-08T21:11:34.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/612/femme-senior-infirmiere-mains-ea97f2-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "ec8f191a2386",
       "outletId": "le-parisien",
       "headline": "Perpignan : un mort et 85 personnes évacuées après un incendie dans une résidence senior",
@@ -69,16 +80,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796677200000,
-      "end": 1796680800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796680800000,
       "end": 1796684400000,
@@ -308,6 +309,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796763600000,
+      "end": 1796767200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un incendie mortel s'est déclaré mardi vers 17 heures dans la résidence pour seniors Domitys, située dans le quartier Saint-Assiscle à Perpignan.",
+      "Le sinistre, qui a probablement pris dans une chambre du premier étage, a entraîné l'évacuation de 85 résidents.",
+      "Douze personnes ont été intoxiquées par les fumées, parmi lesquelles cinq résidents et sept fonctionnaires de police."
+    ],
+    "centre": [
+      "Un feu s'est déclaré un mardi en fin d'après-midi dans une résidence pour personnes âgées à Perpignan, près de la gare.",
+      "Le drame a causé la mort d'une personne et nécessité l'évacuation de 85 résidents.",
+      "Une dizaine de personnes, incluant des policiers intervenus sur place, ont été prises en charge après avoir inhalé des fumées."
+    ],
+    "droite": [
+      "Un incendie est survenu mardi en fin d'après-midi dans une résidence pour personnes âgées située à proximité de la gare de Perpignan.",
+      "Le bilan fait état d'un décès et de 85 résidents évacués par les services de secours.",
+      "Les flammes et les fumées ont nécessité la prise en charge d'une dizaine d'intoxiqués, dont plusieurs policiers, avant que le feu ne soit maîtrisé vers 18h30."
+    ]
+  },
+  "differences": [
+    "La gauche apporte des précisions topographiques et logistiques précises en mentionnant le nom de la structure Domitys, le quartier Saint-Assiscle et l'origine probable du feu dans une chambre du premier étage, tout en détaillant la répartition exacte des blessés légers.",
+    "Le centre adopte un format synthétique centré sur le bilan humain global et le déroulement chronologique de l'intervention à proximité de la gare, sans mentionner l'enseigne de la résidence.",
+    "La droite met en avant le travail des pompiers en précisant l'horaire de maîtrise de l'incendie à 18h30 et se concentre sur l'intervention des forces de l'ordre face aux fumées toxiques."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-08T23:01:32.012Z"
 }

@@ -6,6 +6,28 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "542bd2427a97",
+      "outletId": "rfi",
+      "headline": "L'extrême droite aux commandes d'un Land: ce que change l'élection en Saxe-Anhalt",
+      "url": "https://www.rfi.fr/fr/europe/20261208-l-extr%C3%AAme-droite-aux-commandes-d-un-land-ce-que-change-l-%C3%A9lection-en-saxe-anhalt",
+      "publishedAt": "2026-12-08T22:58:59.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/9fca41ca-f357-11f1-8f09-bb901a9e300d/w:1024/p:16x9/2026-12-08T184908Z-1694585596-RC2S3PAGH971-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT-PROTESTS-CANDLES.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "ba2ae97e5fc6",
+      "outletId": "franceinfo",
+      "headline": "\"On avait dit 'plus jamais ça' et maintenant, ils sont là\" : en Allemagne, l'extrême droite accède au pouvoir en Saxe-Anhalt pour la première fois depuis 1945",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-accede-au-pouvoir-en-saxe-anhalt-pour-la-premiere-fois-depuis-1945_8320689.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-08T19:30:54.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/42QpNcWxooadHNj6J9lohp2n8C8/0x54:1017x627/432x243/filters:format(jpg)/2026/12/08/6b185a4cc1b7a239201670.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "08a702fffdfa",
       "outletId": "liberation",
       "headline": "L’extrême droite au pouvoir en Saxe-Anhalt : mardi noir en Allemagne",
@@ -643,8 +665,38 @@
       "start": 1796756400000,
       "end": 1796760000000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 0,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1796760000000,
+      "end": 1796763600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796763600000,
+      "end": 1796767200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796767200000,
+      "end": 1796770800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
         "droite": 0
       },
       "total": 1
