@@ -9,7 +9,8 @@
     "android": "expo run:android",
     "ios": "expo run:ios",
     "typecheck": "tsc --noEmit",
-    "test": "jest"
+    "test": "jest",
+    "generate:icons": "tsx scripts/generate-icons.ts"
   },
   "jest": {
     "preset": "jest-expo",
@@ -68,11 +69,14 @@
   "devDependencies": {
     "@testing-library/react-native": "^14.1.0",
     "@types/jest": "30.0.0",
+    "@types/node": "^24.19.1",
     "@types/react": "~19.3.0",
     "babel-preset-expo": "^58.0.25",
     "expo-mcp": "~0.2.4",
     "jest": "~30.5.2",
     "jest-expo": "~58.0.14",
+    "sharp": "^0.35.5",
+    "tsx": "^4.23.15",
     "typescript": "~6.0.3"
   }
 }
