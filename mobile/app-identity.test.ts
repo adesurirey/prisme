@@ -46,6 +46,10 @@ describe('app identity', () => {
     expect(expo.android.adaptiveIcon.backgroundColor).toBe(light.canvas);
   });
 
+  it("makes the Android theme primary color the ink, not Expo's template blue", () => {
+    expect(expo.primaryColor).toBe(light.ink);
+  });
+
   it('references only assets that exist, none of them an Expo template', () => {
     const assets = [
       expo.icon,
