@@ -6,13 +6,34 @@
   "storyDay": "2026-12-09",
   "articles": [
     {
+      "id": "1f50bf948328",
+      "outletId": "liberation",
+      "headline": "Infertilité : le Cese appelle les politiques à agir pour lever les freins à la parentalité",
+      "url": "https://www.liberation.fr/societe/sante/infertilite-le-cese-appelle-les-politiques-a-agir-pour-lever-les-freins-a-la-parentalite-20261209_JW3AE5EB2FFQRBKRNAMUDMCHUQ/",
+      "publishedAt": "2026-12-09T08:57:07.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
+      "id": "15fe2eaae268",
+      "outletId": "tf1-info",
+      "headline": "\"Un problème de société global\" : la France est \"en retard\" dans la lutte contre l'infertilité, alerte le Cese",
+      "url": "https://www.tf1info.fr/societe/un-probleme-de-societe-global-la-france-est-en-retard-dans-la-lutte-contre-l-infertilite-alerte-le-cese-2480793.html",
+      "publishedAt": "2026-12-09T08:21:01.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/732/illus-infertilite-0dd287-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "8f7cf0442122",
       "outletId": "ouest-france",
       "headline": "Accès à l’assistance médicale, recul de l’âge, « obstacles à la parentalité »… La France en retard dans la lutte conte l’infertilité",
       "url": "https://www.ouest-france.fr/sante/acces-a-lassistance-medicale-recul-de-lage-obstacles-a-la-parentalite-la-france-en-retard-dans-la-lutte-conte-linfertilite-31c4d8f2-f3a2-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-09T07:58:52.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWM0NTBiMmIzZDUwOWRkOGJkNzk4YmVhYzM1MjBjMzI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=13ee386f4717bf080322caae1b57c8e99f905ff437eca2803dd3442489d79fe9",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "society",
       "everFrontPage": true
@@ -63,20 +84,10 @@
     }
   ],
   "topicId": "c1dc5fa7f67a",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796716800000,
-      "end": 1796720400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796720400000,
       "end": 1796724000000,
@@ -306,6 +317,40 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1796803200000,
+      "end": 1796806800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le Cese qualifie l'infertilité de problème de société global et juge la France en retard dans ce domaine.",
+      "Libération souligne l'appel à activer des droits dès le premier enfant et à améliorer le congé parental.",
+      "Le HuffPost analyse le rapport comme une critique cinglante du réarmement démographique prôné par Emmanuel Macron."
+    ],
+    "centre": [
+      "Le Conseil économique, social et environnemental met en avant une natalité en berne et des freins politiques à lever.",
+      "Ouest-France rappelle que la France a enregistré 644 000 naissances en 2025, soit près d'un quart de moins qu'en 2010.",
+      "BFMTV et franceinfo insistent sur la nécessité d'agir contre le manque de prévention et de lever les obstacles à la parentalité."
+    ],
+    "droite": [
+      "TF1 Info rapporte l'alerte lancée par le Cese concernant le retard de la France face à ce problème de société global.",
+      "Le média souligne la baisse de la natalité et la possibilité de lever progressivement les freins à la parentalité grâce à l'engagement politique."
+    ]
+  },
+  "differences": [
+    "La gauche politicise fortement le sujet en dressant un parallèle critique avec la politique de réarmement démographique de l'exécutif.",
+    "Le centre adopte un angle strictement démographique et préventif, en s'appuyant sur les chiffres de la natalité pour exposer les obstacles structurels à la parentalité.",
+    "La droite privilégie une approche factuelle centrée sur les déclarations du Cese et la nécessité d'une prise de conscience politique face à la baisse de la natalité."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-09T09:01:42.812Z"
 }
