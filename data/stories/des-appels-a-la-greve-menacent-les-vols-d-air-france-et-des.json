@@ -6,6 +6,28 @@
   "storyDay": "2026-12-09",
   "articles": [
     {
+      "id": "e299f0d5ce19",
+      "outletId": "bfmtv",
+      "headline": "Des syndicats appellent à la grève avant les fêtes de Noël dans les aéroports de Paris et au sein de la compagnie Air France",
+      "url": "https://www.bfmtv.com/economie/entreprises/transports/des-syndicats-appellent-a-la-greve-avant-les-fetes-de-noel-dans-les-aeroports-de-paris-et-au-sein-de-la-compagnie-air-france_AD-202612090495.html",
+      "publishedAt": "2026-12-09T12:49:07.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HvyuauL72kxqCHTUv31WkqLF-W0=/0x160:2048x1312/800x0/images/Air-France-aeroport-Paris-Roissy-2387806.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "d4e7ace93dd3",
+      "outletId": "tf1-info",
+      "headline": "Aéroports de Paris, Air France... Les appels à la grève se multiplient pour la période de Noël",
+      "url": "https://www.tf1info.fr/transports/aeroports-de-paris-air-france-les-appels-a-la-greve-se-multiplient-pour-la-periode-de-noel-2026-2480874.html",
+      "publishedAt": "2026-12-09T12:43:04.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/603/air-france-orly-2020-68fa2e-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "0df5ee7a92ef",
       "outletId": "le-parisien",
       "headline": "Air France : un appel à la grève lancé pendant les vacances de Noël",
@@ -51,7 +73,7 @@
     }
   ],
   "topicId": "af77d3ef4b6a",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -290,10 +312,33 @@
       "end": 1796821200000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "centre": 2,
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Plusieurs syndicats ont lancé des appels à la grève dans les aéroports de Paris et au sein de la compagnie Air France pour la période de Noël.",
+      "Le mouvement social, prévu entre le 17 et le 26 décembre, est motivé par des revendications concernant les rémunérations et l'emploi pour les aéroports, et les indemnités de départ pour Air France."
+    ],
+    "centre": [
+      "Des préavis de grève ont été déposés par des syndicats du Groupe ADP et d'Air France pour la période des fêtes de fin d'année.",
+      "Le mouvement conteste les rémunérations, l'emploi et la fiscalité des indemnités de départ à la retraite, menaçant le trafic aérien entre le 17 et le 26 décembre."
+    ],
+    "droite": [
+      "Le secteur aérien fait face à des menaces de perturbation en raison d'appels à la grève lancés dans les aéroports parisiens et chez Air France avant Noël.",
+      "Les grévistes protestent notamment contre de possibles évolutions concernant la fiscalité des indemnités de fin de carrière, sur fond de débats relatifs au projet de loi de finances 2027.",
+      "Le Groupe ADP est concerné par des préavis de la CGT et de FO du 17 au 20 décembre, tandis qu'Air France fait face à des appels du 17 au 26 décembre."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les revendications sociales et salariales des salariés en insistant sur l'emploi et les conditions de rémunération.",
+    "Le centre adopte un ton factuel et synthétique en se concentrant sur l'annonce des préavis de grève et les perturbations potentielles pour les voyageurs.",
+    "La droite lie explicitement les mouvements sociaux aux débats institutionnels et budgétaires, notamment la loi de finances 2027 et la fiscalité des indemnités."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-09T13:01:30.343Z"
 }
