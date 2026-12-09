@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-09T02:01:26.408Z",
+  "builtAt": "2026-12-09T03:01:25.550Z",
   "latestStories": [
     {
       "id": "7cd0ac0b0641",
@@ -8,6 +8,29 @@
       "createdAt": "2026-12-09T02:01:26.408Z",
       "storyDay": "2026-12-09",
       "articles": [
+        {
+          "id": "c2046f83e981",
+          "outletId": "le-monde",
+          "headline": "La démocrate Nancy Pelosi, figure emblématique de la politique américaine depuis quatre décennies, fait ses adieux au Congrès",
+          "url": "https://www.lemonde.fr/international/article/2026/12/09/la-democrate-nancy-pelosi-figure-emblematique-de-la-politique-americaine-depuis-quatre-decennies-fait-ses-adieux-au-congres_6819685_3210.html",
+          "publishedAt": "2026-12-09T02:28:18.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/09/500/0/6000/3000/644/322/60/0/e78ffef_ftp-1-hdw83vw6fium-f838a66d366e4763ad8c2f98c5b4c804-1-042eab43b4d24be78748a4171fe4859f.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "1ca06a46e1e9",
+          "outletId": "20-minutes",
+          "headline": "Etats-Unis : 40 ans après son entrée au Congrès, la démocrate Nancy Pelosi fait ses adieux",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4268785-20261209-etats-unis-40-ans-apres-entree-congres-democrate-nancy-pelosi-fait-adieux?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-09T02:02:33.000Z",
+          "imageUrl": "https://img.20mn.fr/F2xS1oNiQlyLk4wnEFPpmSk/1200x768_etats-unis-18-novembre-la-representante-nancy-pelosi-d-calif-arrive-pour-les-elections-a-la-direction-des-democrates-de-la-chambre-des-representants-dans-l-immeuble-de-bureaux-de-longworth-house-le-mercredi-18-novembre-2026-tom-williams-cq-roll-call-sipa-etats-unis-75180783-tw-2611182058",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
         {
           "id": "1f6e39ee99cb",
           "outletId": "ouest-france",
@@ -34,20 +57,10 @@
         }
       ],
       "topicId": "7cd0ac0b0641",
-      "titledArticleCount": 2,
+      "titledArticleCount": 4,
       "section": "world",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1796695200000,
-          "end": 1796698800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1796698800000,
           "end": 1796702400000,
@@ -277,6 +290,16 @@
             "droite": 1
           },
           "total": 2
+        },
+        {
+          "start": 1796781600000,
+          "end": 1796785200000,
+          "counts": {
+            "gauche": 2,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 2
         }
       ]
     },
@@ -306,7 +329,7 @@
           "url": "https://www.lefigaro.fr/international/nouvelle-zelande-la-haute-cour-invalide-le-plan-climatique-du-gouvernement-20261209",
           "publishedAt": "2026-12-09T01:24:31.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/09/892424a99e8dcc44831c16758ea620465ad91658a7c5c87df772ce36974e8d92.jpg",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -1426,6 +1449,282 @@
             "droite": 0
           },
           "total": 2
+        }
+      ]
+    },
+    {
+      "id": "37c3acf9e77f",
+      "slug": "denis-villeneuve-et-zendaya-evoquent-la-sortie-de-l-epilogue-de",
+      "title": "Denis Villeneuve et Zendaya évoquent la sortie de l'épilogue de la saga Dune",
+      "createdAt": "2026-12-09T03:01:25.550Z",
+      "storyDay": "2026-12-08",
+      "articles": [
+        {
+          "id": "43fe973259d9",
+          "outletId": "tf1-info",
+          "headline": "\"Dune, troisième partie\" : la plus grande fierté du réalisateur Denis Villeneuve",
+          "url": "https://www.tf1info.fr/culture/videos/video-dune-troisieme-partie-la-plus-grande-fierte-du-realisateur-denis-villeneuve-86530-2480770.html",
+          "publishedAt": "2026-12-08T22:00:10.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/576/dune-troisieme-partie-la-plus-grande-fierte-du-realisateur-denis-villeneuve-de9506-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "b44e9bbf2740",
+          "outletId": "franceinfo",
+          "headline": "\"Dune, troisième partie\" : \"C'est incroyable d'avoir pu grandir dans cet univers\", se réjouit Zendaya, à l'affiche de l'épilogue de la saga",
+          "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/dune-troisieme-partie-c-est-incroyable-d-avoir-pu-grandir-dans-cet-univers-se-rejouit-zendaya-a-l-affiche-de-la-conclusion-de-la-saga_8320809.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-08T21:56:15.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/3SZ7dJfb0UJhwwe1sweNV0gTG8U/0x0:1091x613/432x243/filters:format(jpg)/2026/12/08/6b187cf590296101146286.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        }
+      ],
+      "topicId": "37c3acf9e77f",
+      "titledArticleCount": 2,
+      "section": "culture",
+      "activity": [
+        {
+          "start": 1796684400000,
+          "end": 1796688000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796688000000,
+          "end": 1796691600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796691600000,
+          "end": 1796695200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796695200000,
+          "end": 1796698800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796698800000,
+          "end": 1796702400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796702400000,
+          "end": 1796706000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796706000000,
+          "end": 1796709600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796709600000,
+          "end": 1796713200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796713200000,
+          "end": 1796716800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796716800000,
+          "end": 1796720400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796720400000,
+          "end": 1796724000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796724000000,
+          "end": 1796727600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796727600000,
+          "end": 1796731200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796731200000,
+          "end": 1796734800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796734800000,
+          "end": 1796738400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796738400000,
+          "end": 1796742000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796742000000,
+          "end": 1796745600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796745600000,
+          "end": 1796749200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796749200000,
+          "end": 1796752800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796752800000,
+          "end": 1796756400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796756400000,
+          "end": 1796760000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796760000000,
+          "end": 1796763600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796763600000,
+          "end": 1796767200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796767200000,
+          "end": 1796770800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
         }
       ]
     },
@@ -3816,6 +4115,283 @@
             "gauche": 0,
             "centre": 0,
             "droite": 1
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "id": "ce89e44fb6ce",
+      "slug": "huit-francais-sont-mis-en-examen-pour-des-viols-d-enfants",
+      "title": "Huit Français sont mis en examen pour des viols d'enfants philippins filmés en direct en ligne",
+      "createdAt": "2026-12-09T03:01:25.550Z",
+      "storyDay": "2026-12-08",
+      "articles": [
+        {
+          "id": "0029d3ed5a6d",
+          "outletId": "le-monde",
+          "headline": "Viols d’enfants philippins en ligne : huit hommes mis en examen en France",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/08/viols-d-enfants-philippins-en-ligne-huit-hommes-mis-en-examen-en-france_6819559_3224.html",
+          "publishedAt": "2026-12-08T22:53:26.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/07/28/250/0/3000/1500/644/322/60/0/da5aacb_upload-1-vhqfy6yrplr7-frame-1191.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "misc",
+          "everFrontPage": true
+        },
+        {
+          "id": "cf0f56165bbc",
+          "outletId": "humanite",
+          "headline": "Des enfants philippins filmés en train d’être violés pour des Occidentaux : huit Français mis en examen",
+          "url": "https://www.humanite.fr/monde/colonialisme/des-enfants-philippins-filmes-en-train-detre-violes-pour-des-occidentaux-huit-francais-mis-en-examen",
+          "publishedAt": "2026-12-08T17:55:59.000Z",
+          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP__20250307__36ZK3JB__v1__MidRes__FranceCrimePoliceArrestInvestigationRomania-2.jpg?w=1200",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        }
+      ],
+      "topicId": "8010edf51f08",
+      "titledArticleCount": 2,
+      "section": "misc",
+      "activity": [
+        {
+          "start": 1796684400000,
+          "end": 1796688000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796688000000,
+          "end": 1796691600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796691600000,
+          "end": 1796695200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796695200000,
+          "end": 1796698800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796698800000,
+          "end": 1796702400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796702400000,
+          "end": 1796706000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796706000000,
+          "end": 1796709600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796709600000,
+          "end": 1796713200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796713200000,
+          "end": 1796716800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796716800000,
+          "end": 1796720400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796720400000,
+          "end": 1796724000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796724000000,
+          "end": 1796727600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796727600000,
+          "end": 1796731200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796731200000,
+          "end": 1796734800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796734800000,
+          "end": 1796738400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796738400000,
+          "end": 1796742000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796742000000,
+          "end": 1796745600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796745600000,
+          "end": 1796749200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796749200000,
+          "end": 1796752800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1796752800000,
+          "end": 1796756400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796756400000,
+          "end": 1796760000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796760000000,
+          "end": 1796763600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796763600000,
+          "end": 1796767200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796767200000,
+          "end": 1796770800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
           },
           "total": 1
         }
@@ -12891,6 +13467,308 @@
       "summarizedAt": "2026-12-08T20:01:26.730Z"
     },
     {
+      "id": "7cd0ac0b0641",
+      "slug": "nancy-pelosi-quitte-le-congres-apres-quarante-ans",
+      "title": "Nancy Pelosi quitte le Congrès après quarante ans",
+      "createdAt": "2026-12-09T02:01:26.408Z",
+      "storyDay": "2026-12-09",
+      "articles": [
+        {
+          "id": "c2046f83e981",
+          "outletId": "le-monde",
+          "headline": "La démocrate Nancy Pelosi, figure emblématique de la politique américaine depuis quatre décennies, fait ses adieux au Congrès",
+          "url": "https://www.lemonde.fr/international/article/2026/12/09/la-democrate-nancy-pelosi-figure-emblematique-de-la-politique-americaine-depuis-quatre-decennies-fait-ses-adieux-au-congres_6819685_3210.html",
+          "publishedAt": "2026-12-09T02:28:18.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/09/500/0/6000/3000/644/322/60/0/e78ffef_ftp-1-hdw83vw6fium-f838a66d366e4763ad8c2f98c5b4c804-1-042eab43b4d24be78748a4171fe4859f.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "1ca06a46e1e9",
+          "outletId": "20-minutes",
+          "headline": "Etats-Unis : 40 ans après son entrée au Congrès, la démocrate Nancy Pelosi fait ses adieux",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4268785-20261209-etats-unis-40-ans-apres-entree-congres-democrate-nancy-pelosi-fait-adieux?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-09T02:02:33.000Z",
+          "imageUrl": "https://img.20mn.fr/F2xS1oNiQlyLk4wnEFPpmSk/1200x768_etats-unis-18-novembre-la-representante-nancy-pelosi-d-calif-arrive-pour-les-elections-a-la-direction-des-democrates-de-la-chambre-des-representants-dans-l-immeuble-de-bureaux-de-longworth-house-le-mercredi-18-novembre-2026-tom-williams-cq-roll-call-sipa-etats-unis-75180783-tw-2611182058",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "1f6e39ee99cb",
+          "outletId": "ouest-france",
+          "headline": "Nancy Pelosi, figure emblématique de la politique américaine, a fait ses adieux après plus de 40 ans au Congrès",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/nancy-pelosi-figure-emblematique-de-la-politique-americaine-a-fait-ses-adieux-apres-plus-de-40-ans-au-congres-1e980d48-f371-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-09T01:52:12.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjBlYzQzNDI1YmIwMzlhMTk0ZDRiNGUzODgzZDc2ZTk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b730a4df0137d9cad2eccd7d75f201df1cd912b5fa5c58309216559c36fa51cb",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "aeeb63e67769",
+          "outletId": "le-figaro",
+          "headline": "Figure de proue des démocrates et ennemie jurée de Trump, Nancy Pelosi fait ses adieux au Congrès",
+          "url": "https://www.lefigaro.fr/international/figure-de-proue-des-democrates-et-ennemie-juree-de-trump-nancy-pelosi-fait-ses-adieux-au-congres-20261209",
+          "publishedAt": "2026-12-09T01:51:39.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/09/719e753ecb0c8c964e4a1419581d5562cc538ad9b1da958f2f9699573240ba5f.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "7cd0ac0b0641",
+      "titledArticleCount": 4,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1796698800000,
+          "end": 1796702400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796702400000,
+          "end": 1796706000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796706000000,
+          "end": 1796709600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796709600000,
+          "end": 1796713200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796713200000,
+          "end": 1796716800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796716800000,
+          "end": 1796720400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796720400000,
+          "end": 1796724000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796724000000,
+          "end": 1796727600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796727600000,
+          "end": 1796731200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796731200000,
+          "end": 1796734800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796734800000,
+          "end": 1796738400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796738400000,
+          "end": 1796742000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796742000000,
+          "end": 1796745600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796745600000,
+          "end": 1796749200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796749200000,
+          "end": 1796752800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796752800000,
+          "end": 1796756400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796756400000,
+          "end": 1796760000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796760000000,
+          "end": 1796763600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796763600000,
+          "end": 1796767200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796767200000,
+          "end": 1796770800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796770800000,
+          "end": 1796774400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796774400000,
+          "end": 1796778000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1796778000000,
+          "end": 1796781600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1796781600000,
+          "end": 1796785200000,
+          "counts": {
+            "gauche": 2,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
       "id": "5cdfcbe80840",
       "slug": "les-socialistes-jugent-le-budget-insuffisant-apres-leur",
       "title": "Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécurité sociale et fait face à des motions de censure",
@@ -19253,285 +20131,6 @@
       "summarizedAt": "2026-12-08T22:01:28.344Z"
     },
     {
-      "id": "7cd0ac0b0641",
-      "slug": "nancy-pelosi-quitte-le-congres-apres-quarante-ans",
-      "title": "Nancy Pelosi quitte le Congrès après quarante ans",
-      "createdAt": "2026-12-09T02:01:26.408Z",
-      "storyDay": "2026-12-09",
-      "articles": [
-        {
-          "id": "1f6e39ee99cb",
-          "outletId": "ouest-france",
-          "headline": "Nancy Pelosi, figure emblématique de la politique américaine, a fait ses adieux après plus de 40 ans au Congrès",
-          "url": "https://www.ouest-france.fr/monde/etats-unis/nancy-pelosi-figure-emblematique-de-la-politique-americaine-a-fait-ses-adieux-apres-plus-de-40-ans-au-congres-1e980d48-f371-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-09T01:52:12.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjBlYzQzNDI1YmIwMzlhMTk0ZDRiNGUzODgzZDc2ZTk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b730a4df0137d9cad2eccd7d75f201df1cd912b5fa5c58309216559c36fa51cb",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "aeeb63e67769",
-          "outletId": "le-figaro",
-          "headline": "Figure de proue des démocrates et ennemie jurée de Trump, Nancy Pelosi fait ses adieux au Congrès",
-          "url": "https://www.lefigaro.fr/international/figure-de-proue-des-democrates-et-ennemie-juree-de-trump-nancy-pelosi-fait-ses-adieux-au-congres-20261209",
-          "publishedAt": "2026-12-09T01:51:39.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/09/719e753ecb0c8c964e4a1419581d5562cc538ad9b1da958f2f9699573240ba5f.jpg",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "7cd0ac0b0641",
-      "titledArticleCount": 2,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1796695200000,
-          "end": 1796698800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796698800000,
-          "end": 1796702400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796702400000,
-          "end": 1796706000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796706000000,
-          "end": 1796709600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796709600000,
-          "end": 1796713200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796713200000,
-          "end": 1796716800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796716800000,
-          "end": 1796720400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796720400000,
-          "end": 1796724000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796724000000,
-          "end": 1796727600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796727600000,
-          "end": 1796731200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796731200000,
-          "end": 1796734800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796734800000,
-          "end": 1796738400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796738400000,
-          "end": 1796742000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796742000000,
-          "end": 1796745600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796745600000,
-          "end": 1796749200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796749200000,
-          "end": 1796752800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796752800000,
-          "end": 1796756400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796756400000,
-          "end": 1796760000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796760000000,
-          "end": 1796763600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796763600000,
-          "end": 1796767200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796767200000,
-          "end": 1796770800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796770800000,
-          "end": 1796774400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796774400000,
-          "end": 1796778000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1796778000000,
-          "end": 1796781600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        }
-      ]
-    },
-    {
       "id": "dbb9e9e98f60",
       "slug": "la-haute-cour-de-nouvelle-zelande-invalide-le-plan-climatique",
       "title": "La Haute Cour de Nouvelle-Zélande invalide le plan climatique du gouvernement",
@@ -19557,7 +20156,7 @@
           "url": "https://www.lefigaro.fr/international/nouvelle-zelande-la-haute-cour-invalide-le-plan-climatique-du-gouvernement-20261209",
           "publishedAt": "2026-12-09T01:24:31.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/09/892424a99e8dcc44831c16758ea620465ad91658a7c5c87df772ce36974e8d92.jpg",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
