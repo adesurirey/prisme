@@ -6,6 +6,17 @@
   "storyDay": "2026-12-08",
   "articles": [
     {
+      "id": "bb646cd78aab",
+      "outletId": "huffpost",
+      "headline": "Steven Cheung, adepte des déclarations ordurières et proche de Donald Trump, quitte la Maison Blanche",
+      "url": "https://www.huffingtonpost.fr/international/article/steven-cheung-adepte-des-declarations-ordurieres-et-proche-de-donald-trump-quitte-la-maison-blanche_371945.html",
+      "publishedAt": "2026-12-09T06:43:20.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/09/249/0/4779/2688/0/0/60/0/75de1ff_upload-1-623dbgnzv17f-afp-20261015-2300368974-v1-highres-presidenttrumpattendslunchinthewhitehouseros.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "476aac602182",
       "outletId": "rfi",
       "headline": "États-Unis: Steven Cheung, directeur de la communication de la Maison Blanche, annonce son départ",
@@ -68,7 +79,7 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/08/le-directeur-de-la-communication-de-donald-trump-quitte-la-maison-blanche_6819555_3210.html",
       "publishedAt": "2026-12-08T21:01:01.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/08/522/0/6270/3135/644/322/60/0/3df2270_ftp-1-ijguobfuh8lg-afp-d9wc29g.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -324,11 +335,11 @@
       "start": 1796796000000,
       "end": 1796799600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
