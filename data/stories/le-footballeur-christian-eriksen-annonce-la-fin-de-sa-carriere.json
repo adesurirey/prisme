@@ -34,7 +34,7 @@
       "url": "https://www.ouest-france.fr/sport/football/equipe-danemark/football-christian-eriksen-ex-international-danois-passe-notamment-par-manchester-united-annonce-mettre-un-terme-a-sa-carriere-8dbc7ed4-f3cb-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-09T12:32:53.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTliNzhjOTJmYjA0Njg2ZTczMmRjYjRkNmQ3ZWMzZGU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=dfe34ccccd6dd7bdb57d157b2f8ef683e89e5e633080f4a9be385f8250868a77",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -285,5 +285,24 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Le footballeur danois Christian Eriksen met un terme à sa carrière à l'âge de 34 ans.",
+      "L'ancien milieu de terrain avait subi un arrêt cardiaque en plein match en 2021 avant de reprendre la compétition.",
+      "Le joueur a déclaré qu'il s'agissait entièrement de sa propre décision."
+    ],
+    "droite": [
+      "Christian Eriksen annonce sa retraite sportive à l'âge de 34 ans.",
+      "L'ancien joueur de Tottenham et de Manchester United raccroche les crampons ce mercredi.",
+      "Il avait effectué un retour au plus haut niveau après son arrêt cardiaque lors de l'Euro 2021."
+    ]
+  },
+  "differences": [
+    "Le centre insiste sur le caractère personnel de la décision du joueur et mentionne plusieurs malaises cardiaques au cours de sa trajectoire.",
+    "La droite met en avant son parcours dans des clubs prestigieux comme Tottenham et Manchester United ainsi que son retour au plus haut niveau."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-09T19:01:28.800Z"
 }

@@ -35,7 +35,7 @@
       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-des-discussions-militaires-entre-europeens-et-americains-dans-les-prochains-jours-20261208",
       "publishedAt": "2026-12-08T22:35:20.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/08/0d37167a6b424ae3a7f0012778bd28ec5bfaefb1600261d6036937faebde095a.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -382,5 +382,28 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'émissaire américain Jared Kushner a annoncé la tenue prochaine d'une réunion à Bruxelles entre des responsables militaires des États-Unis, de l'Ukraine, de l'OTAN et de plusieurs pays européens.",
+      "Le Royaume-Uni, la France, l'Allemagne, l'Italie et la Pologne devraient participer à ces pourparlers.",
+      "L'objectif déclaré de cette rencontre est de planifier le soutien à Kiev ainsi que les arrangements de sécurité pour l'après-guerre."
+    ],
+    "centre": [
+      "Jared Kushner, émissaire de Donald Trump pour la paix, a annoncé que des représentants militaires américains, ukrainiens et européens se réuniront à Bruxelles.",
+      "Ces discussions prévues dans les prochains jours viseront à organiser le soutien à l'Ukraine et à préparer la sécurité pour la période post-conflit."
+    ],
+    "droite": [
+      "Jared Kushner, qualifié de gendre de Donald Trump, a annoncé la tenue de pourparlers militaires à Bruxelles entre Européens et Américains dans les prochains jours.",
+      "Ces négociations associant l'Ukraine ont pour but précis de planifier le soutien militaire et les structures de sécurité d'après-guerre."
+    ]
+  },
+  "differences": [
+    "Le camp gauche insiste sur le format multilatéral détaillé en citant explicitement les six pays européens participants et l'organisation précise des réunions en direct.",
+    "Le camp centre met en avant le rôle de l'émissaire de Donald Trump en rappelant son mandat spécifique pour la paix et la chronologie précise de l'annonce.",
+    "Le camp droite focalise son angle sur la figure de Jared Kushner en tant que gendre de Donald Trump tout en synthétisant l'objectif sécuritaire des discussions."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-09T19:01:28.800Z"
 }

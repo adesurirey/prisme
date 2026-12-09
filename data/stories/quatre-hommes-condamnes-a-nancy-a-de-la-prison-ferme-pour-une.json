@@ -12,7 +12,7 @@
       "url": "https://www.lemonde.fr/pixels/article/2026/12/09/escroquerie-aux-cryptomonnaies-a-nancy-quatre-hommes-condamnes-a-des-peines-de-trois-a-dix-ans-de-prison_6819782_4408996.html",
       "publishedAt": "2026-12-09T12:01:52.000Z",
       "imageUrl": "https://img.lemde.fr/2025/04/10/188/0/3000/1500/644/322/60/0/aabf3d8_sirius-fs-upload-1-rtewzxvvtv9y-1744297403460-frame-12.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -307,5 +307,29 @@
       },
       "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Quatre individus ont été condamnés à Nancy à des peines de prison ferme s'étalant de trois à dix ans.",
+      "Le jugement fait suite à une vaste escroquerie reposant sur de faux investissements en diamants et en cryptomonnaies.",
+      "Le montant global du préjudice subi par les victimes est évalué à quatre millions d'euros."
+    ],
+    "centre": [
+      "Quatre personnes ont écopé de peines de prison à Nancy pour une escroquerie financière.",
+      "L'escroquerie ciblait des placements en cryptomonnaies et représentait plus de quatre millions d'euros de préjudice."
+    ],
+    "droite": [
+      "Quatre hommes ont été condamnés à Nancy à des peines de trois à dix ans de prison ferme pour escroquerie aux cryptomonnaies et aux diamants.",
+      "L'escroquerie a touché une centaine de victimes entre 2017 et 2018 via un démarchage téléphonique agressif et de fausses sessions de trading.",
+      "Europe 1 précise que le commanditaire principal s'est réfugié en Israël et fait l'objet d'un mandat d'arrêt, tandis que Le Figaro mentionne des poursuites pour une tentative d'escroquerie additionnelle dépassant deux millions d'euros."
+    ]
+  },
+  "differences": [
+    "La gauche livre un compte-rendu factuel et synthétique des condamnations prononcées à Nancy et du montant global du préjudice.",
+    "Le centre opte pour une approche très condensée qui va droit à l'essentiel en résumant le jugement et la nature financière de l'affaire.",
+    "La droite propose un traitement plus approfondi et narratif : TF1 Info et Europe 1 détaillent le mode opératoire des escrocs ainsi que le nombre de victimes, tandis que Le Figaro et Europe 1 apportent des précisions contextuelles spécifiques sur les compléments d'enquête et les mandats d'arrêt."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-09T19:01:28.800Z"
 }
