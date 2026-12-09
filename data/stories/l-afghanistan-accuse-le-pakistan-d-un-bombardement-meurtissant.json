@@ -6,6 +6,29 @@
   "storyDay": "2026-12-08",
   "articles": [
     {
+      "id": "14c459177576",
+      "outletId": "franceinfo",
+      "headline": "L'Afghanistan annonce avoir lancé des frappes aériennes sur le Pakistan en représailles à une attaque menée la veille sur son sol",
+      "url": "https://www.franceinfo.fr/monde/afghanistan/l-afghanistan-annonce-avoir-lance-des-frappes-aeriennes-sur-le-pakistan-en-represailles-a-une-attaque-menee-la-veille-sur-son-sol_8320863.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-08T23:40:08.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/OsQHLWwN5GC2FhYvGwsuqCDO3vY/0x155:3000x1843/432x243/filters:format(jpg)/2026/12/09/6b1894f63153c064572381.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "c6c194232ed7",
+      "outletId": "le-monde",
+      "headline": "L’Afghanistan annonce avoir mené des frappes de représailles « meurtrières » au Pakistan",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html",
+      "publishedAt": "2026-12-08T23:38:18.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/08/286/0/3431/1715/644/322/60/0/a2df35a_ftp-1-uaqdak6kghwz-2026-12-08t094200z-1733892000-rc2l3pa2crx9-rtrmadp-3-afghanistan-pakistan.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "9f1528981588",
       "outletId": "le-figaro",
       "headline": "L’Afghanistan annonce avoir mené des frappes de représailles contre le Pakistan",
@@ -52,20 +75,10 @@
     }
   ],
   "topicId": "a9aa83997822",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796684400000,
-      "end": 1796688000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796688000000,
       "end": 1796691600000,
@@ -295,6 +308,43 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1796770800000,
+      "end": 1796774400000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'Afghanistan a mené des frappes aériennes de représailles contre le Pakistan au lendemain d'un bombardement dans la province de Nimroz.",
+      "Le bombardement pakistanais a fait plus de 30 morts, incluant trois membres des forces de sécurité afghanes.",
+      "Islamabad justifie son intervention par une attaque récente contre une mine d'or et de cuivre sur son territoire.",
+      "L'ONU signale plus de 500 civils tués dans les affrontements transfrontaliers entre le 1er octobre 2025 et le 30 septembre."
+    ],
+    "centre": [
+      "Kaboul a répliqué au bombardement pakistanais de la veille en lançant des frappes aériennes.",
+      "Le raid initial du Pakistan dans la province de Nimroz a coûté la vie à trois membres des forces de sécurité afghanes.",
+      "Les autorités pakistanaises confirment avoir visé des individus liés à une attaque meurtrière contre une mine.",
+      "RFI précise que la frappe afghane n'a pas été confirmée par Islamabad au moment des faits."
+    ],
+    "droite": [
+      "L'Afghanistan a initié des frappes de représailles en direction du Pakistan.",
+      "L'opération menée par les autorités talibanes ciblait un site des services de renseignement pakistanais.",
+      "Ces frappes font suite à un bombardement d'Islamabad dans la province afghane de Nimroz."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur le lourd bilan humain totalisant plus de 30 morts et contextualise l'escalade par le lourd tribut civil recensé par l'ONU sur un an.",
+    "Le centre adopte une couverture strictement factuelle et équilibrée, soulignant les justifications d'Islamabad concernant la mine tout en rapportant les divergences d'annonces entre les belligérants.",
+    "La droite met l'accent sur la nature militaire et stratégique de la riposte des autorités talibanes en ciblant précisément les services de renseignement pakistanais."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-09T00:01:30.621Z"
 }
