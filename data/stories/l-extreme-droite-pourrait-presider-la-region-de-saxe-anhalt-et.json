@@ -6,6 +6,28 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "78c4ee3b5aa4",
+      "outletId": "mediapart",
+      "headline": "En Saxe-Anhalt, le gouvernement AfD recrute dans la mouvance néonazie et… à la CDU",
+      "url": "https://www.mediapart.fr/journal/international/091226/en-saxe-anhalt-le-gouvernement-afd-recrute-dans-la-mouvance-neonazie-et-la-cdu",
+      "publishedAt": "2026-12-09T18:10:05.000Z",
+      "imageUrl": "https://static.mediapart.fr/etmagine/default/files/2026/12/09/261209-img-en-saxe.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "6431f2de4541",
+      "outletId": "la-croix",
+      "headline": "Allemagne : expulsions, audiovisuel public… l’AfD prône un « changement fondamental » en Saxe-Anhalt",
+      "url": "https://www.la-croix.com/international/allemagne-expulsions-audiovisuel-public-l-afd-prone-un-changement-fondamental-en-saxe-anhalt-20261209",
+      "publishedAt": "2026-12-09T17:17:27.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/09/2609744-le-candidat-de-l-afd-ulrich-siegmund-a-ete-investi.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "14d9c70457bd",
       "outletId": "france-24",
       "headline": "L'AfD au pouvoir : les nouveaux visages de l’extrême droite allemande en Saxe-Anhalt",
@@ -45,6 +67,17 @@
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-en-allemagne-l-extr%C3%AAme-droite-%C3%A0-la-t%C3%AAte-d-une-r%C3%A9gion-une-premi%C3%A8re-depuis-1945",
       "publishedAt": "2026-12-09T12:47:59.000Z",
       "imageUrl": "https://s.france24.com/media/display/45ac0260-f3ba-11f1-ac70-39135063a4e7/w:1024/p:16x9/FR-20261209-110756-110936-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "9b746d335ce4",
+      "outletId": "lexpress",
+      "headline": "\"Un tabou s'est brisé\" : le triomphe de l'AfD en Saxe-Anhalt vu par la presse étrangère",
+      "url": "https://www.lexpress.fr/monde/europe/un-tabou-sest-brise-le-triomphe-de-lafd-en-saxe-anhalt-vu-par-la-presse-etrangere-XWQSU4YZ3NDHTM7KG2VV2GK23E/",
+      "publishedAt": "2026-12-09T11:25:19.000Z",
+      "imageUrl": "https://www.lexpress.fr/resizer/v2/GGTRIFG7PFF3BP36XCE3SPJAEY.JPG?auth=1e71d4c57e83c9ad27542720c05850e333210afe353cd97d2aaf416b518920f1&smart=true&width=4857&height=3238",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -959,10 +992,10 @@
       "end": 1796817600000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1796817600000,
@@ -1003,6 +1036,36 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1796832000000,
+      "end": 1796835600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796835600000,
+      "end": 1796839200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1796839200000,
+      "end": 1796842800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {

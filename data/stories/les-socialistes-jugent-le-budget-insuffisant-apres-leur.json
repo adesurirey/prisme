@@ -6,6 +6,17 @@
   "storyDay": "2026-12-07",
   "articles": [
     {
+      "id": "0ab86e359188",
+      "outletId": "huffpost",
+      "headline": "Marine Le Pen offre un répit à Sébastien Lecornu sur la censure du budget de la Sécurité sociale",
+      "url": "https://www.huffingtonpost.fr/politique/article/marine-le-pen-offre-un-repit-a-sebastien-lecornu-sur-la-censure-du-budget-de-la-securite-sociale_372013.html",
+      "publishedAt": "2026-12-09T20:40:11.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/09/01/195/0/3744/2106/0/0/60/0/5439eec_upload-1-vhyoj1jl8ee5-afp-20260724-hl-quentindegroeve-3239861-v1-highres-francepoliticsripostbilllaw.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "46aee4e7418a",
       "outletId": "le-parisien",
       "headline": "« Un nouveau chantage » : entre Marine Le Pen et Sébastien Lecornu, la guerre des nerfs a commencé",
@@ -58,6 +69,17 @@
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
+    },
+    {
+      "id": "2d81393da07f",
+      "outletId": "cnews",
+      "headline": "Budget de la Sécu : le RN ne votera pas les motions de censure de la gauche",
+      "url": "https://www.cnews.fr/france/2026-12-09/budget-de-la-secu-le-rn-ne-votera-pas-les-motions-de-censure-de-la-gauche-1969414",
+      "publishedAt": "2026-12-09T18:44:08.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20260610_pinto-question260609_npbsn_v1_highres_questionstothefrenchgovernme-taille2500_6b19a0f3c1de4.jpg?itok=hifhDOD7",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
     },
     {
       "id": "efa7fca3a6e8",
@@ -1198,9 +1220,9 @@
       "counts": {
         "gauche": 3,
         "centre": 4,
-        "droite": 1
+        "droite": 2
       },
-      "total": 8
+      "total": 9
     },
     {
       "start": 1796842800000,
@@ -1208,6 +1230,16 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1796846400000,
+      "end": 1796850000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
         "droite": 0
       },
       "total": 1
