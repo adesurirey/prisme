@@ -2,9 +2,11 @@
 /**
  * Generator for every app icon and splash asset (issue #232), committed
  * under mobile/assets/. Like web/scripts/generate-icons.ts, it derives
- * everything from the Prisme mark's single source —
- * web/src/assets/brand/prisme-mark.svg — and never from a hand-exported
- * PNG. Run it whenever the mark or the canvas/ink tokens change, then
+ * everything from the brand's single sources in web/src/assets/brand/ —
+ * the mark (prisme-mark.svg) for the icons, the wordmark
+ * (prisme-wordmark-nav.svg) for the splash — and never from a
+ * hand-exported PNG. Run it whenever either source or the canvas/ink
+ * tokens change, then
  * rebuild the native app (icons and splash are native, not JS):
  *
  *   pnpm --filter @prisme/mobile generate:icons
@@ -24,18 +26,19 @@
  *   icon's layers, the mark inside the 66dp safe circle of the 108dp
  *   canvas (the background is app.json's canvas color). The monochrome
  *   layer is what Android 13+ tints for themed icons.
- * - images/splash-icon{,-dark}.png — the splash mark, ink on transparent,
- *   one per scheme (app.json pairs them with the canvas colors).
+ * - images/splash-icon{,-dark}.png — the splash wordmark, ink on
+ *   transparent, one per scheme (app.json pairs them with the canvas
+ *   colors). The icon the reader just tapped already shows the P; the
+ *   splash is where the app says its name.
  */
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { dark, light } from '@prisme/tokens';
 import sharp from 'sharp';
 
-const MARK = path.resolve(
-  __dirname,
-  '../../web/src/assets/brand/prisme-mark.svg',
-);
+const BRAND = path.resolve(__dirname, '../../web/src/assets/brand');
+const MARK = path.join(BRAND, 'prisme-mark.svg');
+const WORDMARK = path.join(BRAND, 'prisme-wordmark-nav.svg');
 const ASSETS = path.resolve(__dirname, '../assets');
 
 type Box = { x: number; y: number; w: number; h: number };
@@ -102,9 +105,11 @@ const IOS_FIT = 0.6;
 // next to the Pixel launcher's own icons, themed or not; 0.36 matches
 // their glyph scale (about half the visible circle).
 const ANDROID_FIT = 0.36;
-// Splash: Android 12+ masks the splash icon to a circle of 2/3 the image;
-// the same box-in-circle rule gives 0.5, and iOS shares the asset.
-const SPLASH_FIT = 0.5;
+// Splash: Android 12+ masks the splash icon to a circle of 2/3 the image,
+// so the wordmark's whole box must sit inside it. The wordmark is ~6:1,
+// its diagonal barely longer than its width: 0.62 leaves a margin inside
+// the 0.67 circle. iOS shares the asset.
+const SPLASH_FIT = 0.62;
 
 // The two colors outside the tokens, both luminance sources rather than
 // colors: Android themes the monochrome layer from its alpha (any opaque
@@ -140,6 +145,7 @@ const iconJson = {
 
 async function main(): Promise<void> {
   const source = await readFile(MARK, 'utf8');
+  const wordmark = await readFile(WORDMARK, 'utf8');
   const iosMark = markSquareSvg(source, light.ink, IOS_FIT);
   const files: Array<[string, string | Buffer]> = [
     ['prisme.icon/icon.json', `${JSON.stringify(iconJson, null, 2)}\n`],
@@ -155,11 +161,11 @@ async function main(): Promise<void> {
     ],
     [
       'images/splash-icon.png',
-      await png(markSquareSvg(source, light.ink, SPLASH_FIT)),
+      await png(markSquareSvg(wordmark, light.ink, SPLASH_FIT)),
     ],
     [
       'images/splash-icon-dark.png',
-      await png(markSquareSvg(source, dark.ink, SPLASH_FIT)),
+      await png(markSquareSvg(wordmark, dark.ink, SPLASH_FIT)),
     ],
   ];
 
