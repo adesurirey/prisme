@@ -16,7 +16,8 @@
  * - prisme.icon — the iOS Icon Composer document (iOS 26+). One layer,
  *   the mark; field and glyph colors carry a dark specialization, so the
  *   home-screen icon is ink-on-canvas in light mode and flips in dark
- *   mode; iOS derives the clear and tinted variants itself.
+ *   mode, and the glyph turns white when tinted (iOS tints that from
+ *   luminance; the clear variants follow from it).
  * - images/icon.png — the 1024² opaque fallback (Expo's top-level icon),
  *   the light treatment.
  * - images/android-icon-{foreground,monochrome}.png — the adaptive
@@ -39,15 +40,14 @@ const ASSETS = path.resolve(__dirname, '../assets');
 
 type Box = { x: number; y: number; w: number; h: number };
 
-/** The mark centered in a `size`×`size` SVG square, its bounding box
- * scaled to `fit` of the side — both dimensions constrained: the pinched
- * P is wider than tall, so width is the binding one. */
-function markSquareSvg(
-  source: string,
-  color: string,
-  fit: number,
-  size: number,
-): string {
+/** Every asset is drawn on a 1024 square (Icon Composer's grid, and
+ * Expo's expected source size for icons and splash). */
+const SIZE = 1024;
+
+/** The mark centered in a SIZE×SIZE SVG square, its bounding box scaled
+ * to `fit` of the side — both dimensions constrained: the pinched P is
+ * wider than tall, so width is the binding one. */
+function markSquareSvg(source: string, color: string, fit: number): string {
   const [x, y, w, h] = source
     .match(/viewBox="([^"]+)"/)![1]
     .split(' ')
@@ -63,7 +63,7 @@ function markSquareSvg(
   return source
     .replace(
       /viewBox="[^"]+"/,
-      `width="${size}" height="${size}" viewBox="${square.x} ${square.y} ${square.w} ${square.h}"`,
+      `width="${SIZE}" height="${SIZE}" viewBox="${square.x} ${square.y} ${square.w} ${square.h}"`,
     )
     .replace(/ role="img" aria-label="Prisme"/, '')
     .replaceAll('currentColor', color);
@@ -106,7 +106,13 @@ const ANDROID_FIT = 0.36;
 // the same box-in-circle rule gives 0.5, and iOS shares the asset.
 const SPLASH_FIT = 0.5;
 
-const SIZE = 1024;
+// The two colors outside the tokens, both luminance sources rather than
+// colors: Android themes the monochrome layer from its alpha (any opaque
+// color works), and iOS tints the glyph from its luminance — a white
+// glyph keeps the most contrast; the dark ink all but vanished in
+// tinted dark.
+const THEMED_ICON_MASK = '#000000';
+const TINTED_GLYPH = '#ffffff';
 
 const iconJson = {
   'fill-specializations': byAppearance(light.canvas, dark.canvas),
@@ -114,10 +120,11 @@ const iconJson = {
     {
       layers: [
         {
-          // Tinted (and clear) icons are tinted from luminance: a white
-          // glyph is the one that keeps the most contrast; the dark ink
-          // all but vanished in tinted dark.
-          'fill-specializations': byAppearance(light.ink, dark.ink, '#ffffff'),
+          'fill-specializations': byAppearance(
+            light.ink,
+            dark.ink,
+            TINTED_GLYPH,
+          ),
           'image-name': 'prisme-mark.svg',
           name: 'prisme-mark',
         },
@@ -133,31 +140,26 @@ const iconJson = {
 
 async function main(): Promise<void> {
   const source = await readFile(MARK, 'utf8');
+  const iosMark = markSquareSvg(source, light.ink, IOS_FIT);
   const files: Array<[string, string | Buffer]> = [
     ['prisme.icon/icon.json', `${JSON.stringify(iconJson, null, 2)}\n`],
-    [
-      'prisme.icon/Assets/prisme-mark.svg',
-      markSquareSvg(source, light.ink, IOS_FIT, SIZE),
-    ],
-    [
-      'images/icon.png',
-      await png(markSquareSvg(source, light.ink, IOS_FIT, SIZE), light.canvas),
-    ],
+    ['prisme.icon/Assets/prisme-mark.svg', iosMark],
+    ['images/icon.png', await png(iosMark, light.canvas)],
     [
       'images/android-icon-foreground.png',
-      await png(markSquareSvg(source, light.ink, ANDROID_FIT, SIZE)),
+      await png(markSquareSvg(source, light.ink, ANDROID_FIT)),
     ],
     [
       'images/android-icon-monochrome.png',
-      await png(markSquareSvg(source, '#000000', ANDROID_FIT, SIZE)),
+      await png(markSquareSvg(source, THEMED_ICON_MASK, ANDROID_FIT)),
     ],
     [
       'images/splash-icon.png',
-      await png(markSquareSvg(source, light.ink, SPLASH_FIT, SIZE)),
+      await png(markSquareSvg(source, light.ink, SPLASH_FIT)),
     ],
     [
       'images/splash-icon-dark.png',
-      await png(markSquareSvg(source, dark.ink, SPLASH_FIT, SIZE)),
+      await png(markSquareSvg(source, dark.ink, SPLASH_FIT)),
     ],
   ];
 
