@@ -45,7 +45,7 @@
       "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/stature-presidentielle-david-lisnard-renforce-sa-position-au-detriment-d-edouard-philippe-et-de-marine-le-pen-20261210",
       "publishedAt": "2026-12-10T07:38:18.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1935_crop/2026/12/10/8a10994765054abe3b6c80f3ed9513798b82ea97f1eae07351907dbbabd246ef.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -79,7 +79,7 @@
       "url": "https://www.lefigaro.fr/elections/presidentielles/le-plus-dur-commence-david-lisnard-de-la-percee-dans-les-sondages-au-defi-de-la-consolidation-20261210",
       "publishedAt": "2026-12-10T05:30:00.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/09/71a38438d44e108cb511e972013dde89ea074c3ad6dd987d768e9ebbb8ecefb8.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -330,5 +330,28 @@
       },
       "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "David Lisnard participe à l'émission « L’heure de vérité » sur France 2 pour défendre son projet libéral.",
+      "Le maire de Cannes fait face aux critiques de ses adversaires sur la sincérité et la popularité de son programme."
+    ],
+    "centre": [
+      "David Lisnard est attendu à l'émission « L’heure de vérité » et en meeting à Lyon pour tester sa percée dans l’opinion.",
+      "Le candidat Nouvelle Énergie doit préciser son programme économique libéral et démontrer sa capacité à convaincre au-delà des milieux économiques."
+    ],
+    "droite": [
+      "David Lisnard fait face à ses premiers grands défis de campagne à quatre mois de l'élection présidentielle de 2027.",
+      "Le maire de Cannes cherche à transformer sa percée dans les sondages en dynamique politique lors de ses interventions de fin de semaine.",
+      "Le baromètre Verian indique que le candidat Nouvelle Énergie commence à séduire les électeurs du centre au détriment d'Édouard Philippe et de Marine Le Pen."
+    ]
+  },
+  "differences": [
+    "La gauche analyse la séquence comme un test de crédibilité face à un projet jugé trop libéral.",
+    "Le centre aborde l'événement en scrutant la capacité du candidat à consolider son élan et à préciser ses propositions économiques.",
+    "La droite met l'accent sur la montée en puissance du maire de Cannes dans les sondages et sa confrontation imminente avec ses rivaux."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-10T12:01:37.973Z"
 }

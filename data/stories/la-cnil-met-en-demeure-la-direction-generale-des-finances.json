@@ -6,6 +6,29 @@
   "storyDay": "2026-12-10",
   "articles": [
     {
+      "id": "3f09237da2a3",
+      "outletId": "20-minutes",
+      "headline": "Après le piratage du Fisc cet été, la Cnil met en demeure le ministère de résoudre ses « manquements » de sécurité",
+      "url": "https://www.20minutes.fr/societe/4269111-20261210-apres-piratage-fisc-cnil-met-demeure-ministere-resoudre-manquements-securite?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-10T10:40:30.000Z",
+      "imageUrl": "https://img.20mn.fr/ReAujqYAT2Wleuo8fdZ8Iyk/1200x768_david-amiel-ministre-francais-de-l-action-et-des-comptes-publics-part-apres-avoir-assiste-a-la-reunion-hebdomadaire-du-cabinet-au-palais-de-l-elysee-a-paris-le-28-octobre-2026-accorsini-jeanne-cdm-0011-credit-jeanne-accorsini-sipa-2610281230",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
+      "id": "c23650e093eb",
+      "outletId": "le-monde",
+      "headline": "Piratages de données : la CNIL met en demeure la direction générale des finances publiques pour « manquements à son obligation de sécurité »",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/10/piratages-de-donnees-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-manquements-a-son-obligation-de-securite_6820303_4408996.html",
+      "publishedAt": "2026-12-10T10:15:47.000Z",
+      "imageUrl": "https://img.lemde.fr/2024/10/10/252/0/3008/1504/644/322/60/0/c815b80_1728546853501-papier-271-37.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "9e68d4e8025b",
       "outletId": "la-croix",
       "headline": "Cyberattaque : le fisc mis en demeure par la CNIL de renforcer sa sécurité informatique",
@@ -23,7 +46,7 @@
       "url": "https://www.lefigaro.fr/secteur/high-tech/piratage-du-fisc-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-de-nombreux-manquements-20261210",
       "publishedAt": "2026-12-10T09:25:39.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/10/f041f6ac5969e667747cd62aaf5b5a2251341185587cef87f5ce6b483a863869.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -95,20 +118,10 @@
     }
   ],
   "topicId": "85d7306aef2a",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796810400000,
-      "end": 1796814000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796814000000,
       "end": 1796817600000,
@@ -338,29 +351,39 @@
         "droite": 3
       },
       "total": 6
+    },
+    {
+      "start": 1796896800000,
+      "end": 1796900400000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "La Cnil a prononcé une mise en demeure contre la Direction générale des finances publiques après deux piratages informatiques survenus pendant l'été.",
-      "Les services des impôts font l'objet d'une procédure du gendarme de la protection des données pour des manquements relatifs à la sécurité des fichiers."
+      "La Commission nationale de l'informatique et des libertés a adressé une mise en demeure à la Direction générale des finances publiques après les deux piratages survenus au cours de l'été.",
+      "Le gendarme des données personnelles relève des manquements à l'obligation de sécurité et laisse un délai de six mois pour corriger ces défaillances."
     ],
     "centre": [
-      "Le ministère des comptes publics et la Direction générale des finances publiques ont été mis en demeure par la Cnil après deux cyberattaques estivales.",
-      "Ces intrusions ont exposé les données fiscales d'un million de personnes, entraînant une injonction de mise en conformité de la sécurité sous six mois."
+      "La CNIL a mis en demeure Bercy et le ministère des Comptes publics à la suite du vol des informations fiscales et cadastrales d'un million de personnes.",
+      "L'institution pointe des lacunes dans la conservation des fichiers, la sécurisation des systèmes et les dispositifs d'alerte face aux cyberattaques."
     ],
     "droite": [
-      "La Cnil a mis en demeure la Direction générale des finances publiques pour de nombreux manquements au règlement général sur la protection des données.",
-      "Le Figaro précise que les agents de la DGFIP pouvaient utiliser leurs ordinateurs personnels pour accéder à certaines applications du ministère.",
-      "Europe 1 indique que le vol de données fiscales et cadastrales a touché plus d'un million de particuliers et de professionnels lors d'intrusions sur l'application e-contacts."
+      "La Cnil a mis en demeure la Direction générale des finances publiques pour de nombreux manquements après des violations de données survenues pendant l'été.",
+      "Le Figaro précise que l'institution pointe la possibilité pour les agents d'utiliser leurs ordinateurs personnels pour accéder à certaines applications du ministère.",
+      "Europe 1 indique que les intrusions ont touché l'application e-contacts et relève un non-respect du RGPD et des règles de sécurité de l'État."
     ]
   },
   "differences": [
-    "La gauche adopte un format factuel et concis en se concentrant sur la sanction de la Cnil sans détailler les failles techniques.",
-    "Le centre insiste sur le volume des données compromises et l'obligation de mise en conformité dans un délai imparti.",
-    "La droite détaille précisément les failles de sécurité, notamment l'utilisation d'ordinateurs personnels par les agents et l'application ciblée."
+    "La gauche se focalise strictement sur la sanction de la Cnil et le délai de mise en conformité imparti aux services fiscaux.",
+    "Le centre détaille les types de données dérobées et insiste sur les défaillances techniques relevées en matière de surveillance et d'alerte.",
+    "La droite complète l'information en soulignant des vulnérabilités pratiques précises, telles que l'usage d'ordinateurs personnels par les agents."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-10T10:01:32.506Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-10T12:01:37.973Z"
 }
