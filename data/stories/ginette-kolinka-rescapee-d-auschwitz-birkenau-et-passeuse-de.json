@@ -6,13 +6,24 @@
   "storyDay": "2026-12-09",
   "articles": [
     {
+      "id": "7f9d5ee76493",
+      "outletId": "rfi",
+      "headline": "A la Une: l’hommage à Ginette Kolinka",
+      "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261210-a-la-une-l-hommage-%C3%A0-ginette-kolinka",
+      "publishedAt": "2026-12-10T08:39:07.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/06f0e926-dc7b-11ef-bacc-005056bfb2b6/w:1024/p:16x9/Ginette%20Kolinka.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "c77d8fca2cb3",
       "outletId": "le-figaro",
       "headline": "«Une grande voix de la mémoire de la Shoah s’éteint» : les hommages se multiplient après la mort de Ginette Kolinka",
       "url": "https://www.lefigaro.fr/actualite-france/une-grande-voix-de-la-memoire-de-la-shoah-s-eteint-les-hommages-se-multiplient-apres-la-mort-de-ginette-kolinka-20261210",
       "publishedAt": "2026-12-10T07:24:13.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/10/afa7c402c2d9eb8f428f714005674025bbd883182889af5fed431af8abfb484a.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "society",
       "everFrontPage": true
@@ -24,7 +35,7 @@
       "url": "https://www.ouest-france.fr/societe/direct-video-disparition-de-ginette-kolinka-les-top-recherches-sur-google-en-2026-on-lit-le-journal-ensemble-3379fc4a-f3ac-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-10T07:11:59.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMmM2ZTdlZGJjYTlmZWM1YzZjNzhmNTU3ZmU5YTQ0Y2Y?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ae5b33f360e6d15fc21fec6745879d8ba0c704724e32f258a555718a5dbf69db",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "society",
       "everFrontPage": true
@@ -213,7 +224,7 @@
       "url": "https://www.lemonde.fr/disparitions/article/2026/12/09/ginette-kolinka-survivante-du-camp-d-extermination-d-auschwitz-birkenau-est-morte_6819839_3383.html",
       "publishedAt": "2026-12-09T19:47:43.000Z",
       "imageUrl": "https://img.lemde.fr/2026/04/28/886/0/5328/2664/644/322/60/0/6d4e37b_upload-1-ibtulnb7bxwm-ginette-001l1160871-modifier.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "society",
       "everFrontPage": true
@@ -337,16 +348,6 @@
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796803200000,
-      "end": 1796806800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796806800000,
       "end": 1796810400000,
@@ -576,6 +577,16 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1796889600000,
+      "end": 1796893200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
