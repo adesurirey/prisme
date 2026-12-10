@@ -296,5 +296,28 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La Chambre des représentants américaine a validé le 9 décembre l'interdiction des acquisitions d'actions en Bourse visant les parlementaires, le président et le vice-président.",
+      "Le texte législatif prévoit certaines exceptions et a provoqué des divisions au sein du camp démocrate avant son envoi au Sénat."
+    ],
+    "centre": [
+      "La Chambre des représentants américaine a voté mercredi 9 décembre une proposition de loi interdisant aux élus, au président et au vice-président d'acheter des actions en Bourse.",
+      "Le texte intègre des exceptions et doit désormais être examiné par le Sénat, qui ne devrait pas statuer avant la fin de l'année.",
+      "Le projet suscite des tensions politiques, les démocrates suspectant une manœuvre de la part des républicains."
+    ],
+    "droite": [
+      "Les députés américains ont voté un texte interdisant l'achat d'actions boursières pour les parlementaires ainsi que pour le président et le vice-président.",
+      "La proposition de loi adoptée le 9 décembre doit encore être transmise au Sénat pour y être examinée."
+    ]
+  },
+  "differences": [
+    "Le camp gauche insiste sur les exceptions prévues par le texte et les désaccords internes qu'il a suscités chez les démocrates.",
+    "Le camp centre met l'accent sur le calendrier parlementaire à venir au Sénat et sur les soupçons de manœuvre politique attribués aux républicains.",
+    "Le camp droite propose une relation factuelle et épurée de la chronologie du vote, sans s'attarder sur les controverses partisanes."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-10T18:01:37.134Z"
 }
