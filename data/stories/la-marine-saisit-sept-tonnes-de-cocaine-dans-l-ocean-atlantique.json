@@ -6,13 +6,24 @@
   "storyDay": "2026-12-10",
   "articles": [
     {
+      "id": "c9a8b558cc4c",
+      "outletId": "cnews",
+      "headline": "Un «coup majeur porté aux narcotrafiquants» : Emmanuel Macron annonce la saisie de sept tonnes de cocaïne dans l'Atlantique",
+      "url": "https://www.cnews.fr/faits-divers/2026-12-10/un-coup-majeur-porte-aux-narcotrafiquants-emmanuel-macron-annonce-la-saisie",
+      "publishedAt": "2026-12-10T21:13:00.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/collage-4_3_6b1b13a8bc05b.jpg?h=b5d1f342&itok=vr_JW8_P",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "91686db30b90",
       "outletId": "ouest-france",
       "headline": "Sept tonnes de cocaïne saisies dans l’Atlantique, « un coup majeur porté aux narcotrafiquants », estime Emmanuel Macron",
       "url": "https://www.ouest-france.fr/faits-divers/trafic/sept-tonnes-de-cocaine-saisies-dans-latlantique-un-coup-majeur-porte-aux-narcotrafiquants-estime-emmanuel-macron-4599693c-f4d4-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-10T20:27:05.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmM4NGQ0MDU1NzEwZWM5ZTk5ZDUwZGQ4ZTE0MmFjMjA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7479e8a3f7778d516e7ced59f8453b16b4f6df78e2fc894cdd78a6d2cf8234c5",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -28,6 +39,17 @@
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
+    },
+    {
+      "id": "5f12522077dd",
+      "outletId": "tf1-info",
+      "headline": "Narcotrafiquants interceptés en pleine mer : sept tonnes de cocaïne saisies",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-narcotrafiquants-interceptes-en-pleine-mer-sept-tonnes-de-cocaine-saisies-32015-2481213.html",
+      "publishedAt": "2026-12-10T20:10:16.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/narcotrafiquants-interceptes-en-pleine-mer-sept-tonnes-de-cocaine-saisies-5d4e4b-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
     },
     {
       "id": "bfb4416d6383",
@@ -86,20 +108,10 @@
     }
   ],
   "topicId": "979f2477ab57",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796850000000,
-      "end": 1796853600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796853600000,
       "end": 1796857200000,
@@ -326,34 +338,41 @@
       "counts": {
         "gauche": 1,
         "centre": 2,
-        "droite": 0
+        "droite": 1
       },
-      "total": 3
+      "total": 4
+    },
+    {
+      "start": 1796936400000,
+      "end": 1796940000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La Marine française a saisi sept tonnes de cocaïne dans l'océan Atlantique le 3 décembre, constituant la plus importante saisie de l'année.",
-      "Emmanuel Macron a salué un « coup majeur porté aux narcotrafiquants » avant de lancer sa tournée aux Antilles depuis la Martinique.",
-      "L'opération a été menée par les forces armées aux Antilles et correspond à la dixième prise de l'année 2026."
+      "La Marine nationale a saisi sept tonnes de cocaïne dans l'océan Atlantique le 3 décembre, constituant la plus importante interception de l'année.",
+      "Cette opération record intervient à la veille d'une tournée qu'Emmanuel Macron doit lancer ce vendredi en Martinique et aux Antilles."
     ],
     "centre": [
-      "La marine française a intercepté sept tonnes de cocaïne dans l'océan Atlantique, selon une annonce d'Emmanuel Macron.",
-      "Le chef de l'État a qualifié cette opération de « coup majeur porté aux narcotrafiquants » à la veille de son déplacement aux Antilles.",
-      "Les autorités soulignent la nécessité de ne pas relâcher les efforts pour lutter contre l'emprise des réseaux criminels."
+      "Emmanuel Macron a salué sur le réseau social X un « coup majeur porté aux narcotrafiquants » après la saisie de sept tonnes de cocaïne dans l'Atlantique.",
+      "L'opération a été menée par la Marine française et s'inscrit dans les efforts continus des autorités pour démanteler les réseaux criminels et protéger les quartiers."
     ],
     "droite": [
-      "Sept tonnes de cocaïne ont été saisies par la Marine nationale dans l'océan Atlantique lors d'une opération d'envergure.",
-      "Emmanuel Macron s'est réjoui d'un « coup majeur porté aux narcotrafiquants » et a affirmé la volonté de maintenir la pression sur ces réseaux.",
-      "Cette annonce intervient directement à la veille d'un déplacement officiel du président de la République en Martinique."
+      "Le président de la République a annoncé jeudi 10 décembre la saisie de sept tonnes de cocaïne par la Marine nationale dans l'océan Atlantique.",
+      "Emmanuel Macron a affirmé depuis Paris que la France ne relâche pas ses efforts pour lutter contre l'emprise des narcotrafiquants, avant de se rendre aux Antilles."
     ]
   },
   "differences": [
-    "La gauche contextualise l'opération en précisant la date exacte de l'intervention et en la qualifiant de dixième prise de l'année selon les forces armées aux Antilles.",
-    "Le centre livre un compte rendu institutionnel direct centré sur les déclarations présidentielles et l'ampleur de la prise maritime.",
-    "La droite met en perspective la saisie avec le calendrier politique du chef de l'État et ses déclarations sur la continuité de la lutte antidrogue."
+    "Le camp gauche met en avant le caractère record et la date exacte de l'interception en lien avec le déplacement présidentiel.",
+    "Le camp centre se concentre sur l'annonce institutionnelle du chef de l'État et la communication officielle relative à la lutte contre les trafics.",
+    "Le camp droite insiste sur la fermeté de l'exécutif face aux réseaux criminels en soulignant l'ampleur de l'opération maritime."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-10T21:01:41.610Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-10T22:01:38.761Z"
 }
