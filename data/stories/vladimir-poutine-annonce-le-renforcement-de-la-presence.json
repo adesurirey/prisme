@@ -6,6 +6,29 @@
   "storyDay": "2026-12-10",
   "articles": [
     {
+      "id": "9b45de767bcf",
+      "outletId": "la-croix",
+      "headline": "Guerre en Ukraine : Poutine évasif sur la fin du conflit ; report de la visite de Zelensky à Paris",
+      "url": "https://www.la-croix.com/international/ukraine-russie-jour-1751-point-conflit-ukrainien-poutine-aujourdhui-20261210",
+      "publishedAt": "2026-12-10T18:55:17.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/10/2610409-des-secouristes-ukrainiens-sur-les-lieux-d-une-fra.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "bef37423cb9b",
+      "outletId": "le-figaro",
+      "headline": "Vladimir Poutine annonce un renforcement de la défense de Kaliningrad",
+      "url": "https://www.lefigaro.fr/international/vladimir-poutine-annonce-un-renforcement-de-la-defense-de-kaliningrad-20261210",
+      "publishedAt": "2026-12-10T18:46:58.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2046_crop/2026/12/10/a68cebe79cccd71a5a224d63b04339c4287504814e8bce9ae60200a040970026.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "80e1669864c9",
       "outletId": "le-figaro",
       "headline": "Moscou prévoirait de déployer 40.000 soldats à Kaliningrad, selon Volodymyr Zelensky",
@@ -213,16 +236,6 @@
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796839200000,
-      "end": 1796842800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796842800000,
       "end": 1796846400000,
@@ -452,6 +465,16 @@
         "droite": 2
       },
       "total": 3
+    },
+    {
+      "start": 1796925600000,
+      "end": 1796929200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
