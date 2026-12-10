@@ -1,10 +1,22 @@
 {
   "id": "56ad2701e601",
   "slug": "mediapart-revele-que-les-comptes-facebook-de-jean-luc-melenchon",
-  "title": "Mediapart révèle que les comptes Facebook de Jean-Luc Mélenchon ont partagé des messages antisémites",
+  "title": "Mediapart révèle le partage de messages antisémites sur les comptes Facebook de Jean-Luc Mélenchon, LFI invoquant des erreurs",
   "createdAt": "2026-12-10T00:01:43.041Z",
   "storyDay": "2026-12-09",
   "articles": [
+    {
+      "id": "bf8d44ef76c1",
+      "outletId": "20-minutes",
+      "headline": "Présidentielle 2027 : « Mediapart » épingle Mélenchon pour le relais de posts Facebook antisémites",
+      "url": "https://www.20minutes.fr/politique/4269020-20261210-presidentielle-2027-mediapart-epingle-melenchon-relais-posts-facebook-antisemites?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-10T00:46:44.000Z",
+      "imageUrl": "https://img.20mn.fr/sPWxI3LaTGaSJCpAEA5ncik/1200x768_jean-luc-melenchon-eric-coquerel-des-manifestants-defilent-a-l-appel-des-syndicats-entre-la-place-d-italie-et-la-place-de-la-republique-a-la-suite-des-remarques-de-sophie-binet-secretaire-generale-de-la-cgt-avant-le-depart-du-cortege-a-paris-en-france-le-1er-decembre-2026-sipa-s0804-credit-nolan-gueffier-sipa-2612011832",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
     {
       "id": "64b3815c1b45",
       "outletId": "france-24",
@@ -73,7 +85,7 @@
     }
   ],
   "topicId": "56ad2701e601",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -311,29 +323,34 @@
       "start": 1796860800000,
       "end": 1796864400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Mediapart a révélé qu'une demi-douzaine de publications antisémites et complotistes ont été partagées entre juin et septembre sur les comptes Facebook de Jean-Luc Mélenchon.",
-      "L'équipe de La France insoumise et le parti ont plaidé des « erreurs » de modération et ont supprimé la plupart des messages mis en cause.",
-      "Libération et Le Monde ont précisé que des mesures internes ont été prises pour renforcer le contrôle des contenus."
+      "Le média d'investigation Mediapart révèle qu'une demi-douzaine de publications antisémites ou complotistes ont été diffusées sur les profils Facebook officiels et personnels de Jean-Luc Mélenchon entre juin et septembre.",
+      "La France insoumise attribue ces publications à des erreurs de manipulation commises par les équipes chargées de la modération, qui auraient copié des liens sans intention de les relayer.",
+      "La majeure partie des messages incriminés a été retirée des réseaux sociaux après signalement, bien que certains soient restés visibles en ligne."
+    ],
+    "centre": [
+      "Mediapart a mis en lumière la présence d'au moins six messages antisémites et complotistes sur les pages Facebook de Jean-Luc Mélenchon.",
+      "L'entourage du responsable politique insoumis qualifie ces diffusions d'erreurs imputables à la gestion des comptes par ses collaborateurs."
     ],
     "droite": [
-      "Le Figaro a rapporté que Jean-Luc Mélenchon a été épinglé par Mediapart pour avoir partagé des publications antisémites, complotistes et issues de l'extrême droite.",
-      "Le leader insoumis a dénoncé une « campagne d’accusation d’antisémitisme » tout en plaidant une simple « erreur »."
+      "Jean-Luc Mélenchon a été épinglé par Mediapart pour avoir partagé des contenus relevant de l'antisémitisme, du complotisme et de l'extrême droite depuis le mois de juin.",
+      "Le dirigeant insoumis a rejeté ces mises en cause en dénonçant une « campagne d’accusation d’antisémitisme » tout en évoquant une erreur."
     ]
   },
   "differences": [
-    "La gauche se focalise sur les explications techniques de La France insoumise et la suppression des publications par l'équipe.",
-    "La droite met en avant les accusations directes visant le leader insoumis et sa défense face à la polémique."
+    "La gauche détaille le mode opératoire des publications en insistant sur les explications techniques fournies par La France insoumise concernant la modération.",
+    "Le centre livre un exposé factuel et synthétique des révélations de Mediapart et des justifications de l'équipe politique.",
+    "La droite met en avant la défense de Jean-Luc Mélenchon qui conteste la portée des accusations en parlant d'une campagne ciblée."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-10T00:01:43.041Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-10T03:01:29.372Z"
 }
