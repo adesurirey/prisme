@@ -6,6 +6,39 @@
   "storyDay": "2026-12-10",
   "articles": [
     {
+      "id": "a4bd5219ce01",
+      "outletId": "le-monde",
+      "headline": "Gaz : le prix de référence augmentera de 3,9 % en janvier",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/10/gaz-le-prix-de-reference-augmentera-de-3-9-en-janvier_6820300_3244.html",
+      "publishedAt": "2026-12-10T09:48:44.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/27/125/0/1500/750/644/322/60/0/bcd32f7_upload-1-gwzwuhgn0vfx-radiateur.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "economy",
+      "everFrontPage": true
+    },
+    {
+      "id": "bc1822e2a89b",
+      "outletId": "franceinfo",
+      "headline": "Le prix de référence du gaz augmentera de 3,9% en janvier, une hausse de plus de 56% sur un an",
+      "url": "https://www.franceinfo.fr/economie/le-prix-de-reference-du-gaz-augmentera-de-3-9-en-janvier-une-hausse-de-plus-de-56-sur-un-an_8323161.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-10T09:39:32.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/2GCHypCUZAC_hCbUc1hQWfWwrJM/0x18:1024x594/432x243/filters:format(jpg)/2026/12/10/6b1a6a6fa8a2f220565323.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "19c3758b501b",
+      "outletId": "liberation",
+      "headline": "Le prix de référence du gaz va encore augmenter en janvier, de 3,9 %",
+      "url": "https://www.liberation.fr/economie/le-prix-de-reference-du-gaz-va-encore-augmenter-en-janvier-de-39-20261210_LYICQBCXOZAD5LLT3B6ILQ3I2Q/",
+      "publishedAt": "2026-12-10T09:03:55.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "5a2ae9aa5d66",
       "outletId": "le-parisien",
       "headline": "Gaz : le prix de référence augmentera de 3,9 % en janvier 2027",
@@ -13,6 +46,17 @@
       "publishedAt": "2026-12-10T09:01:37.688Z",
       "frontPage": false,
       "datedAtCollection": true,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "e7cab699e4a3",
+      "outletId": "europe-1",
+      "headline": "Le prix de référence du gaz augmentera de 3,9 % en janvier",
+      "url": "https://www.europe1.fr/economie/le-prix-de-reference-du-gaz-augmentera-de-39-en-janvier-1255187?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-10T09:01:10.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/10/10/pexels-mateusz-feliksik-1896604-13422435_1_6b0d8c5e0b224_6b1a6a533a66e.jpg",
+      "frontPage": false,
       "kind": "news",
       "section": "economy"
     },
@@ -52,7 +96,7 @@
     }
   ],
   "topicId": "622c09fdfc80",
-  "titledArticleCount": 4,
+  "titledArticleCount": 8,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -290,11 +334,37 @@
       "start": 1796893200000,
       "end": 1796896800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 3,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 5
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La Commission de régulation de l'énergie officialise une hausse de 3,9 % du prix repère du gaz pour le mois de janvier.",
+      "Le tarif au mégawattheure s'établit à 214,37 euros au 1er janvier, contre 206,26 euros au 1er décembre.",
+      "Cette progression tarifaire touche environ six millions de foyers abonnés à une offre indexée sur ce tarif de référence."
+    ],
+    "centre": [
+      "Le prix repère de vente de gaz progresse de 3,9 % au 1er janvier selon l'annonce de la Commission de régulation de l'énergie.",
+      "Cette revalorisation tarifaire, la cinquième consécutive, concerne six millions de foyers résidentiels.",
+      "L'impact budgétaire additionnel est évalué à douze euros TTC en moyenne pour le mois de janvier."
+    ],
+    "droite": [
+      "La Commission de régulation de l'énergie valide une augmentation de 3,9 % du prix de référence du gaz applicable dès le 1er janvier.",
+      "Le montant du mégawattheure passe ainsi à 214,37 euros TTC par rapport au tarif de 206,26 euros TTC relevé en décembre.",
+      "Cette évolution résulte directement de la remontée des cours sur les marchés internationaux du gaz au cours du mois de novembre.",
+      "La facture des abonnés concernés enregistre une majoration moyenne estimée à douze euros TTC pour le premier mois de l'année."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur la progression continue des tarifs et précise les montants exacts au mégawattheure pour illustrer l'alourdissement de la dépense.",
+    "Le centre met en avant le caractère répété de cette augmentation mensuelle et chiffre l'impact concret de douze euros pour le consommateur.",
+    "La droite contextualise l'évolution par la situation des marchés énergétiques mondiaux et intègre les données tarifaires précises au mégawattheure."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-10T10:01:32.506Z"
 }
