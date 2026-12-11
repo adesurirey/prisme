@@ -102,7 +102,7 @@
       "url": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
       "publishedAt": "2026-12-11T10:10:49.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/11/99/0/5950/2975/644/322/60/0/9a8ae37_ftp-1-oyis3zoza2hi-afp-e2889g7.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -125,7 +125,7 @@
       "url": "https://www.20minutes.fr/animaux/4269362-20261211-punch-petit-singe-peluche-bouleverse-monde-mort?at_medium=display&at_campaign=149",
       "publishedAt": "2026-12-11T09:25:33.000Z",
       "imageUrl": "https://img.20mn.fr/j4oWFrW2QA-05WHUIHMsVSk/1200x768_le-petit-macaque-punch-est-mort-a-annonce-le-zoo-de-la-ville-d-ichikawa-au-japon-ce-vendredi-11-decembre-2026",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -379,22 +379,28 @@
   ],
   "summaries": {
     "gauche": [
-      "Le bébé macaque Punch est décédé au zoo d'Ichikawa près de Tokyo, à l'âge d'un an.",
-      "L'animal avait été abandonné par sa mère à la naissance puis avait attiré l'attention en serrant une peluche d'orang-outan.",
-      "Le HuffPost mentionne qu'il avait également été harcelé au sein du parc zoologique.",
-      "Le Monde précise qu'il est mort d'une infection intestinale parasitaire après avoir été accepté par ses congénères, tout en soulignant les critiques des défenseurs des animaux."
+      "Le macaque Punch est mort au zoo d'Ichikawa, près de Tokyo, à l'âge d'un an.",
+      "Il avait été abandonné par sa mère à la naissance et s'était attaché à une peluche d'orang-outan.",
+      "Le jeune animal est décédé après avoir contracté une infection intestinale parasitaire.",
+      "Certains médias rappellent qu'il avait été harcelé par ses congénères au zoo et que son exposition médiatique avait été critiquée par des associations."
+    ],
+    "centre": [
+      "Punch, le bébé macaque japonais devenu célèbre sur les réseaux sociaux pour sa peluche d'orang-outan, est mort à l'âge d'un an.",
+      "Le zoo d'Ichikawa a annoncé le décès survenu ce vendredi, ainsi que la future organisation d'une cérémonie d'adieu par la ville.",
+      "L'animal avait été rejeté par sa mère dès sa naissance, ce qui l'avait conduit à adopter cette peluche comme substitut maternel."
     ],
     "droite": [
-      "Punch, le jeune macaque japonais du zoo d'Ichikawa devenu une star des réseaux sociaux grâce à sa peluche IKEA, est mort à l'âge d'un an.",
-      "Le zoo a annoncé son décès survenu à l'hôpital vétérinaire de l'établissement.",
-      "CNews précise qu'il a succombé à une infection, probablement la balantidiose, après des mois d'attachement à sa peluche et des difficultés d'intégration."
+      "Le macaque Punch, star d'internet connue pour avoir adopté une peluche après avoir été abandonné par sa mère, est mort au Japon à un an ou seize mois selon les sources.",
+      "Le zoo d'Ichikawa a précisé que l'animal est décédé à l'hôpital vétérinaire des suites d'une infection, identifiée comme une balantidiose par CNews.",
+      "La mort du jeune singe a suscité de nombreuses réactions d'émotion chez les internautes, les influenceurs et les associations de protection animale."
     ]
   },
   "differences": [
-    "La gauche insiste sur les conditions de vie difficiles du singe, mentionnant son harcèlement au zoo et la contestation de sa captivité par les défenseurs des animaux, tout en qualifiant le site de centre gauche.",
-    "La droite adopte un ton plus attendri et factuel sur la popularité de l'animal, CNews détaillant précisément la cause médicale de son décès et les annonces du zoo sur le réseau social X."
+    "La gauche insiste sur la vulnérabilité du singe en mentionnant son harcèlement par ses congénères et les critiques des associations contre son exploitation.",
+    "Le centre livre un récit factuel et neutre centré sur la célébrité mondiale de l'animal et l'annonce officielle du zoo.",
+    "La droite met en avant l'émotion populaire sur les réseaux sociaux, le Figaro évoquant un décès à seize mois tandis que CNews précise l'origine médicale exacte de l'infection."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-11T13:01:30.339Z"
+  "summarizedArticleCount": 11,
+  "summarizedAt": "2026-12-11T18:01:31.334Z"
 }

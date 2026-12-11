@@ -6,6 +6,28 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "3115e2fc954d",
+      "outletId": "le-monde",
+      "headline": "La France insoumise annonce refuser jusqu’à nouvel ordre toute sollicitation de BFM-TV",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/la-france-insoumise-annonce-refuser-jusqu-a-nouvel-ordre-toute-sollicitation-de-bfm-tv_6820734_823448.html",
+      "publishedAt": "2026-12-11T16:47:49.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/05/539/0/8000/4000/644/322/60/0/03faad2_upload-1-3capifj80wsn-jmug261205069.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "53e6bf32435e",
+      "outletId": "le-jdd",
+      "headline": "Après les tensions avec Mélenchon, La France insoumise annonce boycotter BFMTV",
+      "url": "https://www.lejdd.fr/Societe/apres-les-tensions-avec-melenchon-la-france-insoumise-annonce-boycotter-bfmtv-191109",
+      "publishedAt": "2026-12-11T16:34:24.000Z",
+      "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/11/17/sipa_01323549_000035.jpg?VersionId=fw3RIwJwrWMQPTo4oQOI25A6Mmg7x8U7",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "7fde11d667e4",
       "outletId": "le-parisien",
       "headline": "Présidentielle 2027 : le torchon continue de brûler entre LFI et BFMTV, les Insoumis ne veulent plus répondre aux sollicitations de la chaîne",
@@ -33,7 +55,7 @@
       "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/tensions-bfmtv-et-lfi-invitee-ce-dimanche-clemence-guette-se-desiste-la-chaine-reaffirme-vouloir-donner-la-parole-a-tous-les-partis-c4f96ca0-f569-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-11T15:52:58.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjhlNTI5NDQxYzEwNDE5MWFiYTY0NDE0OGJmOTZjMjM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=97e492c16060ac98448156454a88316a5472b3244c24c0aa72a500d8a4358e77",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -45,14 +67,14 @@
       "url": "https://www.lefigaro.fr/politique/nouveau-bras-de-fer-entre-bfmtv-et-lfi-qui-ne-repondra-plus-a-la-chaine-20261211",
       "publishedAt": "2026-12-11T15:49:17.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/11/bb7f9b47e2b875b61303525f1c640341889a76a2a0931faf8abc18901c43668d.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
     }
   ],
   "topicId": "250f0a1d7ea0",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -290,11 +312,34 @@
       "start": 1797004800000,
       "end": 1797008400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La France insoumise a suspendu sa participation aux émissions de BFMTV, incluant le désistement de Clémence Guetté de l'émission Le Grand Oral.",
+      "Le mouvement justifie ce boycott par des manquements déontologiques de la chaîne après l'interruption de la retransmission en direct du meeting de Jean-Luc Mélenchon au Havre le 5 décembre."
+    ],
+    "centre": [
+      "La France insoumise a officialisé le gel de ses relations avec BFMTV et refuse désormais de répondre à toutes les sollicitations de la chaîne d'information.",
+      "La chaîne réaffirme sa volonté d'assurer le pluralisme et de maintenir l'accès à l'antenne pour l'ensemble des forces politiques malgré ce conflit.",
+      "Ce nouveau désaccord fait suite à l'arrêt de la diffusion du meeting de Jean-Luc Mélenchon au Havre en raison de critiques visant Rodolphe Saadé."
+    ],
+    "droite": [
+      "Les relations entre BFMTV et La France insoumise se sont dégradées au point d'aboutir à un boycott total des invitations par le mouvement politique.",
+      "La rupture est intervenue après que la chaîne a coupé la diffusion d'un meeting de Jean-Luc Mélenchon, entraînant une demande d'explications adressée à la direction."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur la défense du mouvement face à un manquement déontologique précis de la chaîne.",
+    "Le centre met en balance la décision de boycott de LFI et la défense du pluralisme politique revendiquée par la direction de la chaîne.",
+    "La droite qualifie l'événement de nouveau bras de fer en soulignant l'escalade des tensions entre le parti et le média."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-11T18:01:31.334Z"
 }
