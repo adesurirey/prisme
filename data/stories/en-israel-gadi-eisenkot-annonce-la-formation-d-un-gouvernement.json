@@ -6,6 +6,29 @@
   "storyDay": "2026-12-08",
   "articles": [
     {
+      "id": "3363308e022a",
+      "outletId": "france-24",
+      "headline": "Eisenkot : le fin de l'ère Netanyahu ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261210-eisenkot-le-fin-de-l-%C3%A8re-netanyahu",
+      "publishedAt": "2026-12-10T23:53:34.000Z",
+      "imageUrl": "https://s.france24.com/media/display/c3264e3e-dd4f-11f1-a6a1-3f371022a770/w:1024/p:16x9/AP26314586138425.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "fc83ead6b023",
+      "outletId": "le-monde",
+      "headline": "« Nous ne pouvons pas changer le passé, ni effacer la douleur de la guerre. Mais nous pouvons écrire l’avenir » : la mission réparation de Gadi Eisenkot, quinzième premier ministre d’Israël",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas-changer-le-passe-ni-effacer-la-douleur-de-la-guerre-mais-nous-pouvons-ecrire-l-avenir-la-mission-reparation-de-gadi-eisenkot-quinzieme-premier-ministre-d-israel_6820444_3210.html",
+      "publishedAt": "2026-12-10T23:41:27.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/10/500/0/6000/3000/644/322/60/0/624e940_ftp-1-e2oqrs8147ti-2026-12-10t162131z-713731354-rc225padxtf1-rtrmadp-3-israel-politics.JPG",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "7bbbc4e75e44",
       "outletId": "bfmtv",
       "headline": "Un \"nouveau chapitre\" à ouvrir: Emmanuel Macron adresse ses \"chaleureuses félicitations\" à Gadi Eisenkot, nouveau Premier ministre israélien",
@@ -390,7 +413,7 @@
       "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
       "publishedAt": "2026-12-10T17:46:27.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/10/388/0/4659/2329/644/322/60/0/fb26168_ftp-1-t0dlzkatgrxh-2026-12-10t163452z-213943412-rc235pazdzqz-rtrmadp-3-israel-politics.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "world",
       "everFrontPage": true
@@ -831,6 +854,16 @@
         "droite": 7
       },
       "total": 48
+    },
+    {
+      "start": 1796943600000,
+      "end": 1797030000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
