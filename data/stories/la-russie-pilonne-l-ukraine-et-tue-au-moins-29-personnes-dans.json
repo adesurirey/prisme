@@ -6,6 +6,40 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "67bfb128c27d",
+      "outletId": "le-parisien",
+      "headline": "Guerre en Ukraine : au moins 25 civils morts dans une frappe sur un bus à Zaporijjia, quatre militaires tués par un attentat à Kiev",
+      "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-au-moins-25-civils-morts-dans-une-frappe-sur-un-bus-a-zaporijjia-quatre-militaires-tues-par-un-attentat-a-kiev-11-12-2026-W5VZPIQFAVFVHPTJBJNGHWZWMA.php",
+      "publishedAt": "2026-12-11T19:01:28.412Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "3b6023f0e1d0",
+      "outletId": "le-monde",
+      "headline": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
+      "publishedAt": "2026-12-11T18:32:34.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/11/1358/0/8640/4320/644/322/60/0/fa185ff_ftp-1-71aiqmnexehj-691f24f3e1f74fff8420b3436d22e293-0-b9d2a64e0bec4724a7111338536aae1a.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "db657da13446",
+      "outletId": "humanite",
+      "headline": "Guerre en Ukraine : À Zaporijjia au moins vingt-cinq civils tués dans deux attaques russes",
+      "url": "https://www.humanite.fr/monde/guerre-en-ukraine/guerre-en-ukraine-a-zaporijjia-au-moins-vingt-cinq-civils-tues-dans-deux-attaques-russes",
+      "publishedAt": "2026-12-11T18:00:00.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/Zaporizhzhia-Ukraine.jpg?w=1200",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "9a7c215f3165",
       "outletId": "bfmtv",
       "headline": "Guerre en Ukraine: une frappe russe sur un bus fait au moins 20 morts et onze blessés",
@@ -107,30 +141,10 @@
     }
   ],
   "topicId": "f40ed8685777",
-  "titledArticleCount": 9,
+  "titledArticleCount": 12,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796925600000,
-      "end": 1796929200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796929200000,
-      "end": 1796932800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796932800000,
       "end": 1796936400000,
@@ -350,31 +364,54 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1797012000000,
+      "end": 1797015600000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1797015600000,
+      "end": 1797019200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Des frappes russes sur un bus à Zaporijjia et dans la capitale ont fait au moins 25 morts selon certains articles et près de 30 au total.",
-      "Un attentat à la voiture piégée a tué quatre personnes, dont trois militaires haut gradés, dans le centre de Kiev.",
-      "Le président français a réaffirmé son soutien à l'Ukraine face à une Russie enlisée dans le conflit."
+      "À Zaporijjia, des frappes russes sur des transports publics ont causé la mort d'au moins vingt-cinq civils.",
+      "Un attentat à la voiture piégée en plein centre de Kiev a tué quatre militaires ukrainiens, dont trois hauts gradés.",
+      "Le bilan total de cette journée de bombardements s'élève à près de trente morts à travers le pays.",
+      "Libération souligne la volonté française de maintenir son soutien à l'Ukraine face à une Russie enlisée."
     ],
     "centre": [
-      "Une frappe russe sur des transports publics à Zaporijjia a causé la mort d'au moins 20 à 25 civils selon les articles.",
-      "Un attentat qualifié de terroriste à Kiev a coûté la vie à quatre personnes, dont trois hauts gradés de l'armée.",
-      "Le président ukrainien Volodymyr Zelensky a vivement dénoncé une attaque absurde et sauvage."
+      "Une frappe russe visant un bus et un taxi collectifs a fait entre vingt et vingt-cinq morts à Zaporijjia.",
+      "Un attentat à la voiture piégée a coûté la vie à quatre militaires à Kiev, ciblant notamment des hauts gradés de l'armée ukrainienne.",
+      "Volodymyr Zelensky qualifie la frappe sur le bus de « totalement insensée et sauvage » sur le réseau social X.",
+      "Courrier international qualifie ces attaques de « crimes cyniques » et note qu'il s'agit du premier attentat de ce type dans la capitale."
     ],
     "droite": [
-      "Une frappe russe a visé un bus municipal et un taxi collectif à Zaporijjia, faisant au moins 20 morts et de nombreux blessés.",
-      "Une explosion provoquée par une voiture piégée a tué quatre personnes en plein centre de Kiev, parmi lesquelles figurent trois militaires haut gradés.",
-      "Ces attaques surviennent au lendemain de la conférence de presse annuelle de Vladimir Poutine."
+      "Des attaques russes menées conjointement à Zaporijjia et Kiev ont fait au moins vingt-cinq morts au total.",
+      "Dans le sud, une frappe sur un bus municipal et un taxi collectif a fait une vingtaine de victimes civiles et onze blessés.",
+      "À Kiev, l'explosion d'une voiture piégée a tué quatre personnes, parmi lesquelles figurent des militaires haut gradés comme le général de brigade Sirchenko.",
+      "Le Figaro replace ces frappes au lendemain de la conférence de presse annuelle de Vladimir Poutine."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le bilan humain global et le contexte géopolitique du conflit tout en mentionnant les victimes à Kiev et Zaporijjia.",
-    "Le centre se focalise sur le bilan précis des attaques à Zaporijjia et qualifie l'explosion de Kiev d'attentat terroriste en reprenant les condamnations officielles.",
-    "La droite détaille précisément les types de véhicules visés dans le sud et contextualise les frappes par rapport aux déclarations récentes de Vladimir Poutine."
+    "La gauche insiste sur le lourd bilan global et replace les attaques dans le contexte d'un conflit où la Russie s'enlise.",
+    "Le centre met en avant les qualifications morales des attaques, reprenant les condamnations officielles et qualifiant les faits de crimes cyniques.",
+    "La droite privilégie le détail précis des bilans par zone et chronologique, en reliant les frappes aux interventions récentes du pouvoir russe."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 9,
-  "summarizedAt": "2026-12-11T18:01:31.334Z"
+  "summarizedArticleCount": 12,
+  "summarizedAt": "2026-12-11T19:01:28.412Z"
 }

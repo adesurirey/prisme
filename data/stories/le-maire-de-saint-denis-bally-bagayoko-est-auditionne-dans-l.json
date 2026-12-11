@@ -6,6 +6,28 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "a718571715f9",
+      "outletId": "le-monde",
+      "headline": "Le maire de Saint-Denis, Bally Bagayoko, entendu dans l’enquête du Parquet national financier sur son emploi à la RATP",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-saint-denis-bally-bagayoko-entendu-dans-l-enquete-du-parquet-national-financier-sur-son-emploi-a-la-ratp_6820766_823448.html",
+      "publishedAt": "2026-12-11T18:39:25.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/11/640/0/5780/2890/644/322/60/0/6764a38_ftp-1-nk2mtv6114ux-afp-e2a27kh.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
+      "id": "4c759d63150c",
+      "outletId": "liberation",
+      "headline": "Bally Bagayoko entendu par la justice sur son emploi à la RATP",
+      "url": "https://www.liberation.fr/societe/police-justice/bally-bagayoko-entendu-par-la-justice-sur-son-emploi-a-la-ratp-20261211_KYZAIJTPFZDH5FOJ3JDJA5UFXY/",
+      "publishedAt": "2026-12-11T18:15:42.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "2ef0705e2b75",
       "outletId": "franceinfo",
       "headline": "Soupçons d'emploi fictif à la RATP : le maire de Saint-Denis, Bally Bagayoko, auditionné par des policiers",
@@ -53,20 +75,10 @@
     }
   ],
   "topicId": "169bed7bb068",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796925600000,
-      "end": 1796929200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796929200000,
       "end": 1796932800000,
@@ -296,6 +308,34 @@
         "droite": 2
       },
       "total": 4
+    },
+    {
+      "start": 1797012000000,
+      "end": 1797015600000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le maire de Saint-Denis Bally Bagayoko a été auditionné ce vendredi 11 décembre dans le cadre de l'enquête préliminaire du Parquet national financier ouverte en août pour des faits de détournement de fonds publics, recel et concussion.",
+      "L'avocat de l'élu, Didier Seban, a indiqué que cette audition s'est achevée dans de bonnes conditions.",
+      "D'autres élus franciliens pourraient également être concernés par ces investigations visant des soupçons d'emplois fictifs au sein de la RATP."
+    ],
+    "droite": [
+      "Bally Bagayoko, maire LFI de Saint-Denis, a été entendu par les enquêteurs dans le cadre de l'enquête préliminaire ouverte par le Parquet national financier concernant son emploi à la RATP.",
+      "La municipalité a confirmé que l'édile avait répondu à une convocation et rappelé qu'il demandait depuis le mois d'août à être auditionné par la justice."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur le cadre juridique de la procédure en nommant l'avocat Didier Seban et les qualifications pénales retenues par le Parquet national financier, tout en élargissant la perspective aux autres élus franciliens potentiellement concernés.",
+    "La droite met en avant l'appartenance politique LFI de Bally Bagayoko et l'évolution temporelle de sa convocation par les enquêteurs, en reprenant les précisions communiquées par la municipalité."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-11T19:01:28.412Z"
 }

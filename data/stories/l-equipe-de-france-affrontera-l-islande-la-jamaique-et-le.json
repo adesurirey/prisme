@@ -6,6 +6,29 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "a753d2ce9ff1",
+      "outletId": "la-croix",
+      "headline": "Mondial féminin : la France affrontera l’Islande, la Jamaïque et le Cameroun au premier tour",
+      "url": "https://www.la-croix.com/mondial-2027-feminin-la-france-opposee-au-1er-tour-a-l-islande-a-la-jamaique-et-au-cameroun-20261211",
+      "publishedAt": "2026-12-11T18:46:31.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/11/2611922-les-legendes-bresiliennes-formiga-et-kaka-proceden.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
+      "id": "d0c9a9b47dd6",
+      "outletId": "20-minutes",
+      "headline": "Mondial féminin 2027 : Les Bleues affronteront la Jamaïque, l’Islande et le Cameroun lors du premier tour au Brésil",
+      "url": "https://www.20minutes.fr/sport/football/4269515-20261211-mondial-feminin-2027-bleues-affronteront-jamaique-islande-cameroun-lors-premier-tour-bresil?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-11T18:24:05.000Z",
+      "imageUrl": "https://img.20mn.fr/0lHNwXqhT-SnHXQrUm6sbik/1200x768_victorieuses-de-l-angleterre-tenante-du-titre-lors-de-leur-entree-en-lice-les-bleues-peuvent-avoir-de-l-ambition-dans-cet-euro-2025",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
       "id": "2a848dd26568",
       "outletId": "france-24",
       "headline": "Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules",
@@ -50,20 +73,10 @@
     }
   ],
   "topicId": "d2ec59b433ab",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796925600000,
-      "end": 1796929200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796929200000,
       "end": 1796932800000,
@@ -293,6 +306,40 @@
         "droite": 1
       },
       "total": 4
+    },
+    {
+      "start": 1797012000000,
+      "end": 1797015600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le tirage au sort effectué le 11 décembre à Rio de Janeiro place l'équipe de France dans un groupe abordable avec l'Islande, la Jamaïque et le Cameroun.",
+      "La compétition se déroulera au Brésil du 24 juin au 25 juillet 2027.",
+      "Les médias de ce bord qualifient le tirage de favorable ou clément pour les joueuses entraînées par Laurent Bonadei."
+    ],
+    "centre": [
+      "L'équipe de France affrontera l'Islande, la Jamaïque et la sélection camerounaise lors du premier tour du Mondial féminin 2027.",
+      "Le tournoi est programmé au Brésil du 24 juin au 25 juillet 2027.",
+      "Placées dans le premier chapeau, les Françaises dirigées par Laurent Bonadei ont évité les principales têtes de série selon le tirage réalisé à Rio de Janeiro."
+    ],
+    "droite": [
+      "L'équipe de France connaît ses adversaires pour la phase de groupes de la Coupe du monde féminine 2027.",
+      "Le tirage au sort organisé ce vendredi a attribué l'Islande, la Jamaïque et le Cameroun aux Bleues pour le premier tour de la compétition."
+    ]
+  },
+  "differences": [
+    "La gauche met en avant le caractère favorable du tirage pour les Bleues en qualifiant le programme de clément.",
+    "Le centre détaille les modalités du tirage au sort à Rio de Janeiro et l'avantage d'appartenir au premier chapeau pour éviter les cadors mondiaux.",
+    "La droite livre un compte-rendu factuel et synthétique de la composition du groupe sans commentaire particulier sur la difficulté de la poule."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-11T19:01:28.412Z"
 }
