@@ -20,9 +20,11 @@
  * under the toggle saying what the destination reading does. The count
  * persists (prisme:mode-whisper) — after two, never again.
  */
-import { type CoverageGroup, LEANING_LABELS } from '@prisme/domain';
-
-export type ReadingMode = 'coverage' | 'exposure';
+import {
+  type CoverageGroup,
+  LEANING_LABELS,
+  type ReadingMode,
+} from '@prisme/domain';
 
 /** localStorage key; absent or unreadable = Couverture. */
 const KEY = 'prisme:mode';

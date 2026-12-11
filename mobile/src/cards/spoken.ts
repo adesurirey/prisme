@@ -6,29 +6,9 @@
  * separately tappable.
  */
 
-import {
-  blindspots,
-  type CoverageGroup,
-  coverageOrder,
-  LEANING_LABELS,
-} from '@prisme/domain';
+import { blindspots, type CoverageGroup, coverageLabel } from '@prisme/domain';
 
 import { blindspotHint } from './BlindspotPill';
-import { mediaCount } from './CoverageMeta';
-
-/** The spoken coverage — its breakdown comma-separated for speech. The
- *  Couverture always: the default meaning never silently changes with
- *  the mode. */
-export function coverageLabel(
-  counts: Record<CoverageGroup, number>,
-  reporting: number,
-  totalOutlets: number,
-): string {
-  const breakdown = coverageOrder
-    .map((group) => `${counts[group]} ${LEANING_LABELS[group].toLowerCase()}`)
-    .join(', ');
-  return `Couverture : ${mediaCount(reporting)} sur ${totalOutlets} — ${breakdown}`;
-}
 
 /** The compact age read aloud: « 1h » → « il y a 1h ». */
 export function spokenAge(age: string): string {

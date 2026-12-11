@@ -24,7 +24,9 @@
  */
 
 import {
+  coverageReading,
   formatStoryAgeLong,
+  mediaCount,
   type Outlet,
   pickStoryImage,
   type Story,
@@ -38,8 +40,6 @@ import { useTheme } from '@/theme';
 
 import { CardPressable } from './CardPressable';
 import { CoverageBar } from './CoverageBar';
-import { mediaCount } from './CoverageMeta';
-import { coverageReading } from './coverage-reading';
 import { HERO_PHOTO_RATIO, META_MAX_FONT_SCALE } from './metrics';
 import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';

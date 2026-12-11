@@ -1,5 +1,12 @@
-import type { CoverageGroup } from '@prisme/domain';
-import { coverageOrder, LEANING_LABELS } from '@prisme/domain';
+import type { CoverageGroup, CoverageReading } from '@prisme/domain';
+import {
+  coverageLabel,
+  coverageOrder,
+  coverageReading,
+  dominantSegment,
+  LEANING_LABELS,
+  mediaCount,
+} from '@prisme/domain';
 import type { CSSProperties } from 'react';
 
 /**
@@ -44,26 +51,11 @@ export default function CoverageMeta({
   barWidth?: number;
   fullText?: boolean;
 }) {
-  const total = coverageOrder.reduce((sum, l) => sum + counts[l], 0);
-  const covered = total > 0;
-  const breakdown = coverageOrder
-    .map((l) => `${counts[l]} ${LEANING_LABELS[l].toLowerCase()}`)
-    .join(' | ');
-  // The dominant Coverage group and its share of the reporting Outlets —
-  // the "46 % droite" of the meta line. Ties go to the first group in
-  // coverageOrder (gauche before droite, matching the bar's segment order).
-  const dominant = coverageOrder.reduce((best, l) =>
-    counts[l] > counts[best] ? l : best,
-  );
-  const rate = covered ? Math.round((counts[dominant] / total) * 100) : 0;
-  // The Exposition reading of the same line: the dominant group by
-  // Reach-weighted share (ties go to the first group in coverageOrder,
-  // matching the bar) and its rounded percentage of the Story's total
-  // weight.
-  const dominantExp = coverageOrder.reduce((best, l) =>
-    shares[l] > shares[best] ? l : best,
-  );
-  const rateExp = covered ? Math.round(shares[dominantExp] * 100) : 0;
+  // Both readings render at once: CSS shows the one <html data-mode>
+  // picks. The leader is the "46 % droite" of each (@prisme/domain).
+  const couverture = coverageReading(counts, shares, 'coverage');
+  const exposition = coverageReading(counts, shares, 'exposure');
+  const { covered } = couverture;
   // Under sm: the whole text wrapper goes (important: global.css's
   // unlayered mode rules would otherwise win): an empty wrapper would
   // still take a flex gap and push the count away from the bar.
@@ -72,7 +64,7 @@ export default function CoverageMeta({
     <span
       className={`inline-flex flex-wrap items-center gap-x-[1em] gap-y-0.5 ${className}`}
       role="img"
-      aria-label={`Couverture : ${reporting} média${reporting > 1 ? 's' : ''} sur ${totalOutlets} — ${breakdown}`}
+      aria-label={coverageLabel(counts, reporting, totalOutlets)}
     >
       {covered && (
         <span
@@ -111,35 +103,46 @@ export default function CoverageMeta({
           the dates' color. */}
       {covered ? (
         <>
-          <span className={`mode-text-cov whitespace-nowrap ${narrowHide}`}>
-            <span>
-              <span className="text-ink">
-                {rate}
-                {'\u202F'}%{' '}
-              </span>
-              <span className="text-ink">
-                {LEANING_LABELS[dominant].toLowerCase()}
-              </span>
-            </span>
-          </span>
-          <span className={`mode-text-exp whitespace-nowrap ${narrowHide}`}>
-            <span>
-              <span className="text-ink">
-                {rateExp}
-                {'\u202F'}%{' '}
-              </span>
-              <span className="text-ink">
-                {LEANING_LABELS[dominantExp].toLowerCase()}
-              </span>
-            </span>
-          </span>
+          <Leader
+            reading={couverture}
+            className={`mode-text-cov ${narrowHide}`}
+          />
+          <Leader
+            reading={exposition}
+            className={`mode-text-exp ${narrowHide}`}
+          />
           <span className="whitespace-nowrap text-muted">
-            {reporting} média{reporting > 1 ? 's' : ''}
+            {mediaCount(reporting)}
           </span>
         </>
       ) : (
-        <span className="whitespace-nowrap">0 média</span>
+        <span className="whitespace-nowrap">{mediaCount(0)}</span>
       )}
+    </span>
+  );
+}
+
+/** A reading's leading group and its rate — « 46 % droite », in ink. */
+function Leader({
+  reading,
+  className,
+}: {
+  reading: CoverageReading;
+  className: string;
+}) {
+  const leader = dominantSegment(reading);
+  if (leader == null) return null;
+  return (
+    <span className={`whitespace-nowrap ${className}`}>
+      <span>
+        <span className="text-ink">
+          {leader.percent}
+          {'\u202F'}%{' '}
+        </span>
+        <span className="text-ink">
+          {LEANING_LABELS[leader.group].toLowerCase()}
+        </span>
+      </span>
     </span>
   );
 }

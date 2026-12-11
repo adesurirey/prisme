@@ -1,7 +1,7 @@
 /**
  * The coverage bar (issue #211, ported from the web's CoverageMeta):
  * one tri-color bar, segment widths from the app's reading — Couverture
- * counts or Exposition shares (coverage-reading.ts). Shared: a 6 pt
+ * counts or Exposition shares (@prisme/domain's coverageReading). Shared: a 6 pt
  * bar of 48 pt on the list cards; on the hero (#212) full width when
  * `width` is left out and, `labeled`, 24 pt tall with each segment
  * carrying its own legend (« Gauche 67 % »): the full leaning name
@@ -13,7 +13,11 @@
  * makes it instant when the reader asked the OS for less motion.
  */
 
-import { type CoverageGroup, LEANING_LABELS } from '@prisme/domain';
+import {
+  type CoverageGroup,
+  type CoverageSegment,
+  LEANING_LABELS,
+} from '@prisme/domain';
 import { useEffect, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, {
@@ -26,7 +30,6 @@ import Animated, {
 
 import { useTheme } from '@/theme';
 
-import type { CoverageReading } from './coverage-reading';
 import { META_MAX_FONT_SCALE } from './metrics';
 
 /** The web's transition: 300 ms, CSS `ease-out`. */
@@ -45,7 +48,7 @@ export function CoverageBar({
   width,
   labeled = false,
 }: {
-  segments: CoverageReading['segments'];
+  segments: CoverageSegment[];
   /** Fixed width in pt; omitted, the bar fills its row. */
   width?: number;
   /** The hero's tall bar, each segment carrying its legend. */
@@ -63,11 +66,12 @@ export function CoverageBar({
         width != null ? { width } : styles.fill,
       ]}
     >
-      {segments.map(({ group, weight }) => (
+      {segments.map(({ group, weight, percent }) => (
         <Segment
           key={group}
           group={group}
           weight={weight}
+          percent={percent}
           color={theme[group]}
           labeled={labeled}
         />
@@ -79,11 +83,14 @@ export function CoverageBar({
 function Segment({
   group,
   weight,
+  percent,
   color,
   labeled,
 }: {
   group: CoverageGroup;
   weight: number;
+  /** The segment's legend, « 67 % ». */
+  percent: number;
   color: string;
   labeled: boolean;
 }) {
@@ -114,7 +121,7 @@ function Segment({
           maxFontSizeMultiplier={META_MAX_FONT_SCALE}
           style={[styles.legend, { color: theme.onLeaning }]}
         >
-          {`${wide ? LEANING_LABELS[group] : LEANING_LABELS[group].charAt(0)}\u00A0${Math.round(weight * 100)}\u202F%`}
+          {`${wide ? LEANING_LABELS[group] : LEANING_LABELS[group].charAt(0)}\u00A0${percent}\u202F%`}
         </Text>
       )}
     </Animated.View>

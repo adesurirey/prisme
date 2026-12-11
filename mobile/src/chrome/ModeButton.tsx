@@ -28,6 +28,7 @@
  */
 
 import { TrueSheet } from '@lodev09/react-native-true-sheet';
+import type { ReadingMode } from '@prisme/domain';
 import * as Haptics from 'expo-haptics';
 import { Check, ChevronDown } from 'lucide-react-native';
 import { type ReactNode, useEffect, useRef } from 'react';
@@ -42,12 +43,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import {
-  flipMode,
-  modeShortLabel,
-  type ReadingMode,
-  useMode,
-} from '@/mode/mode';
+import { flipMode, modeShortLabel, useMode } from '@/mode/mode';
 import { useRipple, useTheme } from '@/theme';
 
 import { GlassPill, GlassPillText } from './GlassPill';

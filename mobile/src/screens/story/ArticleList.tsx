@@ -16,6 +16,7 @@ import {
   type Article,
   countedArticles,
   coverageGroup,
+  mediaCount,
   type Outlet,
   reportingOutletIds,
 } from '@prisme/domain';
@@ -48,7 +49,7 @@ export function ArticleHeading({ articles }: { articles: Article[] }) {
       <Text style={[styles.count, { color: theme.ink }]}>
         {`${count} article${count > 1 ? 's' : ''}`}
       </Text>
-      {` de ${media} média${media > 1 ? 's' : ''}`}
+      {` de ${mediaCount(media)}`}
     </Text>
   );
 }

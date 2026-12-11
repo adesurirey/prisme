@@ -8,11 +8,19 @@
  * Exposition via <html data-mode>) as CoverageMeta's compact bar
  * (issue #89, ADR-0016). Whole card is one link to the Story page.
  */
-import type { CoverageGroup, Outlet, Story } from '@prisme/domain';
+import type {
+  CoverageGroup,
+  CoverageReading,
+  Outlet,
+  Story,
+} from '@prisme/domain';
 import {
+  coverageLabel,
   coverageOrder,
+  coverageReading,
   formatStoryAgeLong,
   LEANING_LABELS,
+  mediaCount,
   storyOverview,
 } from '@prisme/domain';
 import { withBase } from '../data';
@@ -31,11 +39,14 @@ const { story, outlets } = Astro.props;
 const { counts, shares, reporting, cover, coverOutlet, founded } =
   storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
 
-const total = coverageOrder.reduce((sum, l) => sum + counts[l], 0);
-const covered = total > 0;
-const covRate = (l: CoverageGroup) =>
-  covered ? Math.round((counts[l] / total) * 100) : 0;
-const expRate = (l: CoverageGroup) => Math.round(shares[l] * 100);
+// Both readings render at once; CSS shows the one <html data-mode> picks.
+const couverture = coverageReading(counts, shares, 'coverage');
+const exposition = coverageReading(counts, shares, 'exposure');
+const { covered } = couverture;
+const rateIn = (reading: CoverageReading) => (l: CoverageGroup) =>
+  reading.segments.find((segment) => segment.group === l)?.percent ?? 0;
+const covRate = rateIn(couverture);
+const expRate = rateIn(exposition);
 
 // Per-segment legends: the rate text ("42\u202F%"), one per reading —
 // Couverture (default) and Exposition — so the mode-text swap shows the
@@ -44,9 +55,7 @@ const expRate = (l: CoverageGroup) => Math.round(shares[l] * 100);
 // one that fits (see the bar below).
 const rateText = (rate: number) => `\u00A0${rate}\u202F%`;
 
-const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} sur ${outlets.length} — ${coverageOrder
-  .map((l) => `${counts[l]} ${LEANING_LABELS[l].toLowerCase()}`)
-  .join(' | ')}`;
+const ariaLabel = coverageLabel(counts, reporting, outlets.length);
 ---
 
 {
@@ -129,7 +138,7 @@ const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} s
                 until then. */}
             <p class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-muted">
               <span>
-                Couvert par {reporting} média{reporting > 1 ? 's' : ''}
+                Couvert par {mediaCount(reporting)}
               </span>
               {founded !== undefined && (
                 <span class="text-faint">

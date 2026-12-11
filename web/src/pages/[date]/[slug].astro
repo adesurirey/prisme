@@ -1,6 +1,11 @@
 ---
 import type { Story } from '@prisme/domain';
-import { countedArticles, SECTION_LABELS, storyOverview } from '@prisme/domain';
+import {
+  countedArticles,
+  mediaCount,
+  SECTION_LABELS,
+  storyOverview,
+} from '@prisme/domain';
 import { publishedLine as publishedLineOf } from '@prisme/format';
 import ActivityChart from '../../components/ActivityChart';
 import ArticleList from '../../components/ArticleList';
@@ -62,9 +67,7 @@ const publishedLine = publishedLineOf(
 // counters — never Outlet text (ADR-0003).
 const description =
   reporting > 0
-    ? `Comment la presse française couvre « ${story.title} » : ${reporting} média${
-        reporting > 1 ? 's' : ''
-      } sur ${outlets.length}, ${counts.gauche} gauche, ${counts.centre} centre, ${counts.droite} droite.`
+    ? `Comment la presse française couvre « ${story.title} » : ${mediaCount(reporting)} sur ${outlets.length}, ${counts.gauche} gauche, ${counts.centre} centre, ${counts.droite} droite.`
     : undefined;
 
 // JSON-LD (NewsArticle): the Story as a press-review entry. isBasedOn lists
@@ -219,7 +222,7 @@ const jsonLd = {
         <span class="font-semibold text-ink">
           {articleCount} article{articleCount > 1 ? "s" : ""}
         </span>{" "}
-        de {reporting} média{reporting > 1 ? "s" : ""}
+        de {mediaCount(reporting)}
       </h2>
       {
         lifeBins && (

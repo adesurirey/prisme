@@ -276,6 +276,9 @@ export * from './activity.ts';
 // on URL quality and freshness — no Leaning involved.
 export * from './cover.ts';
 export * from './coverage.ts';
+// The coverage bar's two readings, Couverture and Exposition (ADR-0016):
+// segments, the leading group, and the bar's words — drawn by both clients.
+export * from './coverage-reading.ts';
 // The Exposure rule: Reach-weighted shares per Coverage group (issue #88).
 export * from './exposure.ts';
 // French typography for Story titles: no-break spaces around punctuation, « », digit groups and %.

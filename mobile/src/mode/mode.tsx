@@ -6,6 +6,7 @@
  * same injection pattern as the web's `storedMode` (mode-toggle.ts).
  */
 
+import type { ReadingMode } from '@prisme/domain';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   createContext,
@@ -15,10 +16,6 @@ import {
   useMemo,
   useState,
 } from 'react';
-
-/** How every coverage bar on every screen reads. Same vocabulary as the
- *  web (mode-toggle.ts): 'coverage' | 'exposure'. */
-export type ReadingMode = 'coverage' | 'exposure';
 
 /** AsyncStorage key; absent or unreadable = Couverture. */
 export const MODE_STORAGE_KEY = 'prisme.mode';

@@ -18,14 +18,19 @@
  * the counts (the page wraps the line in its accessibility label).
  */
 
-import { type CoverageGroup, LEANING_LABELS } from '@prisme/domain';
+import {
+  type CoverageGroup,
+  coverageReading,
+  dominantSegment,
+  LEANING_LABELS,
+  mediaCount,
+} from '@prisme/domain';
 import { StyleSheet, Text, View } from 'react-native';
 
 import { useMode } from '@/mode/mode';
 import { useTheme } from '@/theme';
 
 import { CoverageBar } from './CoverageBar';
-import { coverageReading, dominantSegment } from './coverage-reading';
 import { META_MAX_FONT_SCALE } from './metrics';
 
 /** The card's micro-bar, as on the web. */
@@ -33,11 +38,6 @@ const BAR_WIDTH = 48;
 
 /** The story page's bar: the web's barWidth={96}. */
 const FULL_BAR_WIDTH = 96;
-
-/** « 0 média », « 1 média », « 7 médias ». */
-export function mediaCount(count: number): string {
-  return `${count} média${count > 1 ? 's' : ''}`;
-}
 
 export function CoverageMeta({
   counts,

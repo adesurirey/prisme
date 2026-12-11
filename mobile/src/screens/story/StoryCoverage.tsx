@@ -9,12 +9,16 @@
  * tooltip on touch — speaks its Blindspot sentence.
  */
 
-import { type Outlet, type Story, storyOverview } from '@prisme/domain';
+import {
+  coverageLabel,
+  type Outlet,
+  type Story,
+  storyOverview,
+} from '@prisme/domain';
 import { StyleSheet, View } from 'react-native';
 
 import { BlindspotPill, blindspotHint } from '@/cards/BlindspotPill';
 import { CoverageMeta } from '@/cards/CoverageMeta';
-import { coverageLabel } from '@/cards/spoken';
 
 export function StoryCoverage({
   story,
