@@ -45,7 +45,7 @@
       "url": "https://www.ouest-france.fr/sport/football/hugo-lloris/equipe-de-france-premiere-selection-capitanat-hugo-lloris-en-10-moments-forts-chez-les-bleus-9696b5e0-74a1-11ed-a624-3ce68ebc51cd?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-11T19:52:21.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWQ5MDZkZjVkNDA2MzhjYjM0MjJhN2UyNjFmMmUxMzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cb25c81a3fb111ebd1d5710b05364863ba096ec8bc2be7d89a8d72b43d9392ff",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -61,6 +61,17 @@
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
+    },
+    {
+      "id": "4d7da4e36342",
+      "outletId": "france-24",
+      "headline": "Hugo Lloris, capitaine des Bleus lors du deuxième titre mondial, met fin à sa carrière",
+      "url": "https://www.france24.com/fr/sports/20261211-hugo-lloris-capitaine-des-bleus-lors-du-deuxi%C3%A8me-titre-mondial-met-fin-%C3%A0-sa-carri%C3%A8re",
+      "publishedAt": "2026-12-11T19:17:35.000Z",
+      "imageUrl": "https://s.france24.com/media/display/81138bba-0fb2-11e9-915a-005056bff430/w:1024/p:16x9/hugo-lloris-110718_0.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
     },
     {
       "id": "dc082f4e3568",
@@ -373,10 +384,10 @@
       "end": 1797019200000,
       "counts": {
         "gauche": 2,
-        "centre": 2,
+        "centre": 3,
         "droite": 0
       },
-      "total": 4
+      "total": 5
     },
     {
       "start": 1797019200000,

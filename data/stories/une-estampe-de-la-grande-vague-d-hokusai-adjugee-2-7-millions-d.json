@@ -6,6 +6,28 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "5c2a9dbfa75f",
+      "outletId": "tf1-info",
+      "headline": "\"La Grande vague\" d'Hokusai adjugée à plus de 2,7 millions d'euros aux enchères à Paris",
+      "url": "https://www.tf1info.fr/culture/oeuvres-d-art-la-grande-vague-d-hokusai-adjugee-a-plus-de-2-7-millions-d-euros-aux-encheres-a-paris-2481460.html",
+      "publishedAt": "2026-12-11T21:57:02.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/656/grande-vague-kanagawa-1830-1831-46f592-1@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
+      "id": "06153a6690b6",
+      "outletId": "la-croix",
+      "headline": "Art : « La Grande Vague » d’Hokusai vendue 2,7 millions d’euros aux enchères",
+      "url": "https://www.la-croix.com/culture/art-la-grande-vague-d-hokusai-vendue-27-millions-deuros-aux-encheres-20261211",
+      "publishedAt": "2026-12-11T21:30:15.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/11/2611949-la-celebre-estampe-sous-la-vague-au-large-de-kanag.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "f37ec320ec33",
       "outletId": "le-parisien",
       "headline": "Un exemplaire original de « La Grande Vague » d’Hokusai vendu 2,7 millions d’euros aux enchères à Paris",
@@ -40,7 +62,7 @@
     }
   ],
   "topicId": "9531cc37f661",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "culture",
   "everInEdition": true,
   "activity": [
@@ -279,10 +301,32 @@
       "end": 1797026400000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "centre": 2,
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le journal Le Monde relate la vente aux enchères à Paris de l'estampe La Grande Vague de Hokusai pour la somme de 2,7 millions d'euros.",
+      "L'œuvre d'art, reconnue comme l'une des images les plus emblématiques de l'histoire artistique, disposait d'une estimation initiale oscillant entre 500 000 et 600 000 euros."
+    ],
+    "centre": [
+      "La célèbre estampe Sous la vague au large de Kanagawa de Katsushika Hokusai a été vendue pour 2,7 millions d'euros à l'hôtel Drouot à Paris par la maison Audap & Associés.",
+      "Cette vente dépasse largement les estimations initiales prévues entre 500 000 et 600 000 euros pour cet exemplaire original des années 1830."
+    ],
+    "droite": [
+      "Une estampe de La Grande Vague de Hokusai a atteint le montant de 2,7 millions d'euros lors d'une vente aux enchères menée à l'hôtel Drouot à Paris par TF1 Info et Le Figaro.",
+      "La maison Drouot a confirmé qu'il s'agissait d'un record mondial pour une estampe japonaise aux enchères, tandis que l'identité de l'acquéreur demeure secrète."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur la dimension historique et artistique universelle de l'œuvre en insistant sur son statut d'image emblématique de l'art.",
+    "Le centre privilégie les aspects techniques et institutionnels de la vente en nommant précisément la maison de vente et le lieu exact de l'événement.",
+    "La droite insiste sur le caractère exceptionnel et financier de la vente en soulignant la notion de record mondial pour une estampe japonaise."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-11T22:01:30.282Z"
 }
