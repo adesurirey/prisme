@@ -1,10 +1,43 @@
 {
   "id": "250e0a74eeca",
   "slug": "un-joueur-remporte-un-jackpot-de-157-millions-d-euros-a-l",
-  "title": "Un joueur remporte un jackpot de 157 millions d'euros à l'EuroMillions en France",
+  "title": "Un jackpot de 157 millions d'euros remporté à l'EuroMillions en France",
   "createdAt": "2026-12-11T22:01:30.282Z",
   "storyDay": "2026-12-11",
   "articles": [
+    {
+      "id": "03d22aed39e5",
+      "outletId": "franceinfo",
+      "headline": "EuroMillions : le jackpot de 157 millions d'euros remporté en France",
+      "url": "https://www.franceinfo.fr/culture/euromillions-le-jackpot-de-157-millions-d-euros-remporte-en-france_8325975.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-11T22:16:53.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/pu8t4L5kIGpby1YLZNb7IgwbcSA/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/11/6b1c7608af8b7080657131.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
+      "id": "9005d589c3fe",
+      "outletId": "tf1-info",
+      "headline": "Le jackpot de 157 millions d'euros à l'EuroMillions remporté en France",
+      "url": "https://www.tf1info.fr/societe/le-jackpot-de-157-millions-d-euros-a-l-euromillions-remporte-en-france-2481467.html",
+      "publishedAt": "2026-12-11T22:15:59.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/683/euromillions-victoire-2ca2ec-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "03f4ee572df9",
+      "outletId": "europe-1",
+      "headline": "EuroMillions : le jackpot de 157 millions d'euros remporté en France",
+      "url": "https://www.europe1.fr/societe/euromillions-le-jackpot-de-157-millions-deuros-remporte-en-france-1256492?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-11T22:00:34.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/11/22/euromillions_jean-marc_barr_re_hans_lucas_hans_lucas_via_afp_6b1c725750ae5.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
     {
       "id": "2f9f6f77ede1",
       "outletId": "le-figaro",
@@ -12,9 +45,10 @@
       "url": "https://www.lefigaro.fr/conjoncture/euromillions-le-jackpot-de-157-millions-d-euros-a-ete-remporte-en-france-20261211",
       "publishedAt": "2026-12-11T21:55:31.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2250_crop/2026/12/11/9f1104822d49f8032014186a60a69d39a0d61d74b71d89f09a56967b86a0c444.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "economy"
+      "section": "economy",
+      "everFrontPage": true
     },
     {
       "id": "ca6ea1217635",
@@ -29,20 +63,10 @@
     }
   ],
   "topicId": "250e0a74eeca",
-  "titledArticleCount": 2,
-  "section": "economy",
+  "titledArticleCount": 5,
+  "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796940000000,
-      "end": 1796943600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796943600000,
       "end": 1796947200000,
@@ -272,6 +296,39 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1797026400000,
+      "end": 1797030000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 2
+      },
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un joueur en France a remporté la somme de 157 millions d'euros lors du tirage de l'EuroMillions.",
+      "La combinaison gagnante est composée des numéros 22-25-32-37-39 et des étoiles 3 et 4, selon les informations de FDJ United."
+    ],
+    "centre": [
+      "Un jackpot de plus de 157 millions d'euros a été décroché en France ce vendredi 11 décembre à l'EuroMillions.",
+      "La combinaison officielle qu'il fallait valider comprenait les chiffres 22-25-32-37-39 ainsi que les étoiles 3 et 4."
+    ],
+    "droite": [
+      "Un unique joueur a validé une grille gagnante en France pour décrocher le jackpot de 157 millions d'euros de l'EuroMillions.",
+      "La FDJ a officialisé la combinaison gagnante : 22-25-32-37-39 avec les étoiles 3 et 4.",
+      "Le record national demeure fixé à 250 millions d'euros remportés en août 2025."
+    ]
+  },
+  "differences": [
+    "La gauche se focalise strictement sur l'annonce du gain et la combinaison officielle fournie par l'opérateur.",
+    "Le centre met en avant la date précise du tirage pour rapporter la victoire du jackpot en France.",
+    "La droite contextualise l'événement en rappelant le précédent record national de 250 millions d'euros et insiste sur le fait qu'il s'agit d'un gagnant unique."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-11T23:01:31.018Z"
 }
