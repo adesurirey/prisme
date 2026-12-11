@@ -6,6 +6,16 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "c757d6e2a533",
+      "outletId": "liberation",
+      "headline": "Poursuivi pour viols et agressions sexuelles sur trois femmes, l’avocat Juan Branco obtient un non-lieu",
+      "url": "https://www.liberation.fr/societe/police-justice/poursuivi-pour-viols-et-agressions-sexuelles-sur-trois-femmes-lavocat-juan-branco-obtient-un-non-lieu-20261211_OMLMX2MOMRHZRFC6P33OI5SD5A/",
+      "publishedAt": "2026-12-11T20:12:02.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "0769b082feb3",
       "outletId": "le-parisien",
       "headline": "Non-lieu en faveur de l’avocat Juan Branco, poursuivi pour viols",
@@ -54,20 +64,10 @@
     }
   ],
   "topicId": "b33197955670",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796932800000,
-      "end": 1796936400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796936400000,
       "end": 1796940000000,
@@ -297,6 +297,40 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797019200000,
+      "end": 1797022800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le juge d'instruction parisien a prononcé un non-lieu en faveur de Juan Branco, mis en examen pour viols et agressions sexuelles sur trois femmes.",
+      "Libération signale que le conseil d'une plaignante a immédiatement interjeté appel de la décision, estimant que les réquisitions du parquet n'avaient pas été suivies.",
+      "Le Monde rappelle que l'avocat et candidat à la présidentielle était sous le coup d'une procédure judiciaire pour ces faits."
+    ],
+    "centre": [
+      "La justice a ordonné un non-lieu pour l'avocat Juan Branco, qui faisait l'objet de poursuites pour des accusations de viols.",
+      "Ouest-France précise qu'il était mis en examen pour des faits de viols sur deux femmes et des agressions sexuelles sur une troisième.",
+      "Le Monde ajoute que les avocats des trois plaignantes ont fait appel de cette décision."
+    ],
+    "droite": [
+      "L'avocat parisien Juan Branco bénéficie d'un non-lieu après avoir été poursuivi pour des faits de viols et d'agressions sexuelles.",
+      "Le Figaro indique que cette information a été transmise par l'Agence France-Presse ce vendredi 11 décembre."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur la contestation immédiate de la décision par la partie civile et la non-suivie des réquisitions du parquet.",
+    "Le centre livre un compte-rendu factuel et synthétique de la procédure judiciaire en listant les accusations de viols et d'agressions sexuelles.",
+    "La droite se focalise sur l'annonce institutionnelle du non-lieu en reprenant sobrement les qualifications juridiques de l'AFP."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-11T21:01:28.877Z"
 }
