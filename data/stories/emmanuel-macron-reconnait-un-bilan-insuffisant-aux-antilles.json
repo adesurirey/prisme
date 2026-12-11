@@ -6,6 +6,28 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "d6d74b1e51bf",
+      "outletId": "le-monde",
+      "headline": "Emmanuel Macron reconnaît que les résultats aux Antilles ne sont « pas à la hauteur », avant un déplacement de trois jours",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/emmanuel-macron-reconnait-que-les-resultats-aux-antilles-ne-sont-pas-a-la-hauteur-avant-un-deplacement-de-trois-jours_6820671_823448.html",
+      "publishedAt": "2026-12-11T07:54:07.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/10/436/0/5230/2615/644/322/60/0/35b430d_ftp-1-itutgg8ishkl-043e445285c94dc88ea078a88e2d2aeb-0-30c9817a8fe540dd8eb4bdfa2fcf899b.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
+      "id": "f00340fed6de",
+      "outletId": "liberation",
+      "headline": "Attendu aux Antilles, Emmanuel Macron reconnaît que son bilan n’est pas «à la hauteur»",
+      "url": "https://www.liberation.fr/politique/attendu-aux-antilles-emmanuel-macron-reconnait-que-son-bilan-nest-pas-a-la-hauteur-20261211_L2HSVJFP4FDRVA6OMTP7PG7PTQ/",
+      "publishedAt": "2026-12-11T07:44:03.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "96568f577679",
       "outletId": "huffpost",
       "headline": "Le rare acte de contrition de Macron sur sa politique aux Antilles « pas à la hauteur »",
@@ -62,20 +84,10 @@
     }
   ],
   "topicId": "83e79e6ccf7d",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796886000000,
-      "end": 1796889600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796889600000,
       "end": 1796893200000,
@@ -305,31 +317,43 @@
         "droite": 0
       },
       "total": 4
+    },
+    {
+      "start": 1796972400000,
+      "end": 1796976000000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le chef de l'Etat réalise une visite de trois jours en Martinique, en Guadeloupe et à Saint-Martin pour dresser un bilan dans ces territoires.",
-      "Il qualifie lui-même sa politique outre-mer de pas à la hauteur des attentes.",
-      "Ce déplacement présidentiel dans les Antilles françaises intervient après huit années d'absence."
+      "Le chef de l'Etat a admis publiquement l'insuffisance de ses actions menées aux Antilles au cours de la dernière décennie.",
+      "Emmanuel Macron effectue une tournée de trois jours en Martinique, en Guadeloupe et à Saint-Martin juste avant son départ de l'Elysée.",
+      "La presse de gauche qualifie cet entretien accordé à « France Antilles » de rare acte de contrition politique.",
+      "Le président se rend dans ces territoires d'outre-mer pour la première fois depuis huit ans."
     ],
     "centre": [
-      "Emmanuel Macron effectue une tournée de trois jours en Martinique, en Guadeloupe et à Saint-Martin avant son départ de l'Elysée.",
-      "Il admet dans un entretien à France-Antilles que ses résultats locaux ne sont pas à la hauteur face aux crises non réglées.",
-      "Le dirigeant cite notamment les dossiers épineux de l'eau et des sargasses."
+      "Emmanuel Macron a concédé que les résultats de ses mandats aux Antilles n'étaient pas à la hauteur des attentes.",
+      "Le chef de l'Etat entame une visite officielle de trois jours comprenant des étapes en Martinique, en Guadeloupe et à Saint-Martin.",
+      "Les articles mettent en avant la persistance de crises locales majeures non réglées, telles que celles de l'eau et des sargasses."
     ],
     "droite": [
-      "Le président effectue une ultime tournée de trois jours aux Antilles pour faire le bilan de ses mandats.",
-      "Il reconnaît des résultats insuffisants face aux inégalités persistantes et aux crises non résolues.",
-      "CNews souligne un rendez-vous manqué dans des collectivités acquises à Jean-Luc Mélenchon et Marine Le Pen en 2022."
+      "Emmanuel Macron a qualifié ses résultats aux Antilles de « pas à la hauteur » lors d'un entretien accordé à « France Antilles ».",
+      "Le chef de l'Etat réalise une ultime tournée de trois jours dans les départements antillais avant la fin de son mandat présidentiel.",
+      "La presse de droite souligne l'existence de crises non résolues depuis dix ans et de fortes inégalités persistantes avec l'Hexagone.",
+      "Les articles rappellent que ces collectivités ultramarines ont massivement voté pour Jean-Luc Mélenchon et Marine Le Pen lors du scrutin de 2022."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la rareté de ce déplacement présidentiel aux Antilles après huit années d'absence.",
-    "Le centre privilégie un compte rendu institutionnel centré sur les déclarations présidentielles relatives aux crises locales de l'eau et des sargasses.",
-    "La droite insiste sur le caractère d'échec de ce bilan, qualifiant la visite de rendez-vous manqué face au vote contestataire de 2022."
+    "La gauche insiste particulièrement sur la dimension tardive et le caractère de contrition de cette autocritique présidentielle après dix ans de pouvoir.",
+    "Le centre adopte un ton strictement factuel et neutre en se concentrant sur le programme de la visite et les crises environnementales mentionnées.",
+    "La droite qualifie le déplacement de tournée-bilan d'un mandat marqué par des rendez-vous manqués et rappelle le contexte électoral défavorable de 2022."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-11T08:01:35.723Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-11T09:01:37.884Z"
 }
