@@ -137,6 +137,10 @@ _Avoid_: Rising story, hot story, viral
 A Story seen through every Leaning at once: its Coverage, its Articles grouped by Coverage group, its Summaries and its Differences.
 _Avoid_: Analysis, breakdown
 
+**Story overview**:
+A Story at a glance: its Coverage, Exposition, reporting Outlet count, Blindspots, cover image and founding instant, read in one pass from its Articles and the Outlet config (`storyOverview` in `packages/domain`). Every card, hero and Story page header on the web and in the app shows it; they lay it out, never re-derive it.
+_Avoid_: Story stats, card data, story meta
+
 **Coverage group**:
 The three-camp grouping of Leanings that Coverage, Blindspots and Summaries work in: Centre gauche counts with Gauche and Centre droit with Droite. The granular Leaning is what the UI shows per Outlet; the group is what the counters and tabs speak in.
 _Avoid_: Bucket, camp, bloc

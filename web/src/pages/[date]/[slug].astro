@@ -1,14 +1,6 @@
 ---
 import type { Story } from '@prisme/domain';
-import {
-  blindspots,
-  countedArticles,
-  coverageCounts,
-  exposureShares,
-  pickStoryImage,
-  reportingOutletIds,
-  SECTION_LABELS,
-} from '@prisme/domain';
+import { countedArticles, SECTION_LABELS, storyOverview } from '@prisme/domain';
 import { publishedLine as publishedLineOf } from '@prisme/format';
 import ActivityChart from '../../components/ActivityChart';
 import ArticleList from '../../components/ArticleList';
@@ -30,18 +22,17 @@ export const getStaticPaths = storyStaticPaths;
 
 const { story } = Astro.props as { story: Story };
 const outlets = loadOutlets();
-const byId = new Map(outlets.map((o) => [o.id, o]));
-
-const counts = coverageCounts(story.articles, byId);
-const shares = exposureShares(story.articles, byId);
-const reporting = reportingOutletIds(story.articles).size;
-const spots = blindspots(counts);
-const image = pickStoryImage(story, byId);
-const imageOutlet = image && byId.get(image.outletId);
+const {
+  counts,
+  shares,
+  reporting,
+  blindspots: spots,
+  cover,
+  coverOutlet,
+} = storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
 
 // One mixed list, all Leanings together, newest first (ArticleList sorts): // each Outlet's extra Articles collapse behind their own "+N autres" row.
 const articleCount = countedArticles(story.articles);
-const mediaCount = reportingOutletIds(story.articles).size;
 
 // The coverage chronology: the Story's whole life (first→last
 // Article) binned per hour — per Paris day beyond 48 hours — split per
@@ -87,7 +78,7 @@ const jsonLd = {
   datePublished: published.toISOString(),
   dateModified: updated.toISOString(),
   inLanguage: 'fr',
-  image: image?.imageUrl ? [image.imageUrl] : undefined,
+  image: cover?.imageUrl ? [cover.imageUrl] : undefined,
   isBasedOn: story.articles.map((a) => a.url),
   mainEntityOfPage: Astro.url,
   publisher: { '@type': 'Organization', name: 'Prisme', url: Astro.site?.href },
@@ -106,7 +97,7 @@ const jsonLd = {
 <Base
   title={story.title}
   description={description}
-  ogImage={image?.imageUrl}
+  ogImage={cover?.imageUrl}
   ogType="article"
   publishedTime={published.toISOString()}
   jsonLd={jsonLd}
@@ -119,7 +110,7 @@ const jsonLd = {
   >
     <BackToIndex backLink />
     {
-      image && imageOutlet ? (
+      cover && coverOutlet ? (
         // Hero header: the photo is the first-class citizen, no text on it.
         // Phones: full-bleed, no radius (-mx-5; the text below returns to
         // the gutter with px-5), like the mobile app. From sm up: the photo
@@ -133,13 +124,13 @@ const jsonLd = {
               meta and the start of the content stay on screen: 260–440px. */}
           <div class="relative aspect-video sm:aspect-auto sm:h-[clamp(260px,calc(100svh_-_520px),440px)] sm:overflow-hidden sm:rounded-2xl">
             <StoryImage
-              article={image}
-              outlet={imageOutlet}
+              article={cover}
+              outlet={coverOutlet}
               className="h-full w-full"
               sizes="(max-width: 896px) 100vw, 896px"
               eager
             />
-            <ImageCredit name={imageOutlet.name} />
+            <ImageCredit name={coverOutlet.name} />
           </div>
           <div class="px-5 pt-4 sm:px-0">
             {story.section && (
@@ -169,7 +160,7 @@ const jsonLd = {
             )}
             <p class="mt-2 text-[13px] text-faint">{publishedLine}</p>
           </div>
-          <figcaption class="sr-only">Photo : {imageOutlet.name}</figcaption>
+          <figcaption class="sr-only">Photo : {coverOutlet.name}</figcaption>
         </figure>
       ) : (
         <>
@@ -228,7 +219,7 @@ const jsonLd = {
         <span class="font-semibold text-ink">
           {articleCount} article{articleCount > 1 ? "s" : ""}
         </span>{" "}
-        de {mediaCount} média{mediaCount > 1 ? "s" : ""}
+        de {reporting} média{reporting > 1 ? "s" : ""}
       </h2>
       {
         lifeBins && (

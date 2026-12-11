@@ -9,14 +9,7 @@
  * tooltip on touch — speaks its Blindspot sentence.
  */
 
-import {
-  blindspots,
-  coverageCounts,
-  exposureShares,
-  type Outlet,
-  reportingOutletIds,
-  type Story,
-} from '@prisme/domain';
+import { type Outlet, type Story, storyOverview } from '@prisme/domain';
 import { StyleSheet, View } from 'react-native';
 
 import { BlindspotPill, blindspotHint } from '@/cards/BlindspotPill';
@@ -35,10 +28,12 @@ export function StoryCoverage({
 }) {
   // The Outlets in the config — the « sur M » of the spoken label.
   const totalOutlets = outletsById.size;
-  const counts = coverageCounts(story.articles, outletsById);
-  const shares = exposureShares(story.articles, outletsById);
-  const reporting = reportingOutletIds(story.articles).size;
-  const spots = blindspots(counts);
+  const {
+    counts,
+    shares,
+    reporting,
+    blindspots: spots,
+  } = storyOverview(story, outletsById);
   return (
     <View style={hero ? styles.afterHeroTitle : styles.afterTitle}>
       <View

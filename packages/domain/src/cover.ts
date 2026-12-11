@@ -1,5 +1,5 @@
 import { newestFirst } from './coverage.ts';
-import type { Article, Outlet, Story } from './index.ts';
+import type { Article, Story } from './index.ts';
 
 /**
  * Outlets whose feed images are known to be poor covers — TV stills with
@@ -27,10 +27,7 @@ const POOR_IMAGE_OUTLETS = new Set([
  * never stored (ADR-0003).
  */
 export function pickStoryImage(
-  story: Story,
-  // Unused since the leaning-based rules were dropped; kept so call sites
-  // that pass an outlet map don't change.
-  _outletById?: Map<string, Outlet>,
+  story: Pick<Story, 'articles'>,
 ): Article | undefined {
   // News/live only: an editorial never supplies the cover, and neither do
   // not_news or unclassified Articles (ADR-0011).

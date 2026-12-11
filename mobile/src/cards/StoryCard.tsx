@@ -22,15 +22,10 @@
  */
 
 import {
-  blindspots,
-  coverageCounts,
-  exposureShares,
   formatStoryAge,
-  foundingInstant,
   type Outlet,
-  pickStoryImage,
-  reportingOutletIds,
   type Story,
+  storyOverview,
 } from '@prisme/domain';
 import { memo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
@@ -62,12 +57,15 @@ export const StoryCard = memo(function StoryCard({
   trending?: boolean;
 }) {
   const theme = useTheme();
-  const counts = coverageCounts(story.articles, outletsById);
-  const shares = exposureShares(story.articles, outletsById);
-  const reporting = reportingOutletIds(story.articles).size;
-  const spots = blindspots(counts);
-  const age = formatStoryAge(foundingInstant(story));
-  const image = pickStoryImage(story);
+  const {
+    counts,
+    shares,
+    reporting,
+    blindspots: spots,
+    cover,
+    founded,
+  } = storyOverview(story, outletsById);
+  const age = formatStoryAge(founded);
 
   const label = storyLabel({
     title: story.title,
@@ -117,7 +115,7 @@ export const StoryCard = memo(function StoryCard({
           image draws StoryImage's Prisme mark placeholder. */}
         <View testID="story-thumbnail" style={styles.thumbnail}>
           <StoryImage
-            uri={image?.imageUrl}
+            uri={cover?.imageUrl}
             recyclingKey={story.id}
             style={styles.image}
           />

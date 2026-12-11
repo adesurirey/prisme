@@ -10,14 +10,10 @@
  */
 import type { CoverageGroup, Outlet, Story } from '@prisme/domain';
 import {
-  coverageCounts,
   coverageOrder,
-  exposureShares,
   formatStoryAgeLong,
-  foundingInstant,
   LEANING_LABELS,
-  pickStoryImage,
-  reportingOutletIds,
+  storyOverview,
 } from '@prisme/domain';
 import { withBase } from '../data';
 import { storyUrl } from '../story-url';
@@ -28,12 +24,12 @@ interface Props {
   outlets: Outlet[];
 }
 const { story, outlets } = Astro.props;
-const byId = new Map(outlets.map((o) => [o.id, o]));
-const counts = coverageCounts(story.articles, byId);
-const shares = exposureShares(story.articles, byId);
-const reporting = reportingOutletIds(story.articles).size;
-const image = pickStoryImage(story, byId);
-const imageOutlet = image && byId.get(image.outletId);
+// `founded` dates « publié il y a … »: the Story's age, from its founding
+// instant — the same clock as the cards' compact « 1h » (StoryCard),
+// spelled out because the caption has room. The static HTML carries the
+// age as of the last build; story-age-dom.ts refreshes the <time> on load.
+const { counts, shares, reporting, cover, coverOutlet, founded } =
+  storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
 
 const total = coverageOrder.reduce((sum, l) => sum + counts[l], 0);
 const covered = total > 0;
@@ -48,19 +44,13 @@ const expRate = (l: CoverageGroup) => Math.round(shares[l] * 100);
 // one that fits (see the bar below).
 const rateText = (rate: number) => `\u00A0${rate}\u202F%`;
 
-// "publié il y a …" — the Story's age, from its founding instant: the same
-// clock as the cards' compact « 1h » (StoryCard), spelled out because the
-// caption has room. The static HTML carries the age as of the last build;
-// story-age-dom.ts refreshes the <time> on load.
-const founded = foundingInstant(story);
-
 const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} sur ${outlets.length} — ${coverageOrder
   .map((l) => `${counts[l]} ${LEANING_LABELS[l].toLowerCase()}`)
   .join(' | ')}`;
 ---
 
 {
-  image && imageOutlet ? (
+  cover && coverOutlet ? (
     <article class="relative" data-story-id={story.id} data-summarized-at={story.summarizedAt ?? ''}>
       <a href={withBase(storyUrl(story))} class="group/card block">
         <figure class="relative -mx-5 sm:mx-0">
@@ -84,8 +74,8 @@ const ariaLabel = `Couverture : ${reporting} média${reporting > 1 ? 's' : ''} s
               class="empty:hidden absolute top-2 left-2 z-10 flex h-6 items-center rounded-full bg-white/55 px-3 text-[13px] font-normal tracking-normal text-[var(--ink)] backdrop-blur-sm dark:bg-black/35 dark:text-white"
             />
             <StoryImage
-              article={image}
-              outlet={imageOutlet}
+              article={cover}
+              outlet={coverOutlet}
               className="h-full w-full"
               sizes="(max-width: 896px) 100vw, 896px"
               eager

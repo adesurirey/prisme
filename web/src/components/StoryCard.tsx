@@ -1,13 +1,5 @@
 import type { Outlet, Story } from '@prisme/domain';
-import {
-  blindspots,
-  coverageCounts,
-  exposureShares,
-  formatStoryAge,
-  foundingInstant,
-  pickStoryImage,
-  reportingOutletIds,
-} from '@prisme/domain';
+import { formatStoryAge, storyOverview } from '@prisme/domain';
 import { withBase } from '../data';
 import { storyUrl } from '../story-url';
 import BlindspotBadge from './BlindspotBadge';
@@ -46,16 +38,17 @@ export default function StoryCard({
    * load-more.ts flips `data-revealed` to bring it in. */
   tail?: boolean;
 }) {
-  const byId = new Map(outlets.map((o) => [o.id, o]));
-  const counts = coverageCounts(story.articles, byId);
-  const shares = exposureShares(story.articles, byId);
-  const reporting = reportingOutletIds(story.articles).size;
-  const spots = blindspots(counts);
-  const image = pickStoryImage(story, byId);
-  const imageOutlet = image && byId.get(image.outletId);
-  // The founding instant (ADR-0026): the earliest Article's publication —
-  // the timeline anchor every edition's list is read by.
-  const founded = foundingInstant(story);
+  // `founded` is the founding instant (ADR-0026): the earliest Article's
+  // publication — the timeline anchor every edition's list is read by.
+  const {
+    counts,
+    shares,
+    reporting,
+    blindspots: spots,
+    cover,
+    coverOutlet,
+    founded,
+  } = storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
   return (
     <article
       className="group/card relative -mx-5"
@@ -127,8 +120,8 @@ export default function StoryCard({
             never collapses. */}
         <div className="pointer-events-none relative shrink-0 self-start">
           <StoryImage
-            article={image}
-            outlet={imageOutlet}
+            article={cover}
+            outlet={coverOutlet}
             className="h-18 w-32 rounded-2xl [corner-shape:squircle]"
             sizes="128px"
           />

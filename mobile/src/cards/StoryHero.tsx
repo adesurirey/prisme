@@ -24,14 +24,11 @@
  */
 
 import {
-  coverageCounts,
-  exposureShares,
   formatStoryAgeLong,
-  foundingInstant,
   type Outlet,
   pickStoryImage,
-  reportingOutletIds,
   type Story,
+  storyOverview,
 } from '@prisme/domain';
 import { Platform, StyleSheet, Text, View } from 'react-native';
 
@@ -73,15 +70,12 @@ export function StoryHero({
   const theme = useTheme();
   const { mode } = useMode();
 
-  const counts = coverageCounts(story.articles, outletsById);
-  const reading = coverageReading(
-    counts,
-    exposureShares(story.articles, outletsById),
-    mode,
+  const { counts, shares, reporting, cover, founded } = storyOverview(
+    story,
+    outletsById,
   );
-  const reporting = reportingOutletIds(story.articles).size;
-  const age = formatStoryAgeLong(foundingInstant(story));
-  const image = pickStoryImage(story);
+  const reading = coverageReading(counts, shares, mode);
+  const age = formatStoryAgeLong(founded);
 
   const label = `${storyLabel({
     title: story.title,
@@ -101,7 +95,7 @@ export function StoryHero({
     >
       <View testID="hero-photo" style={styles.photo}>
         <StoryImage
-          uri={image?.imageUrl}
+          uri={cover?.imageUrl}
           recyclingKey={story.id}
           style={StyleSheet.absoluteFill}
         />
