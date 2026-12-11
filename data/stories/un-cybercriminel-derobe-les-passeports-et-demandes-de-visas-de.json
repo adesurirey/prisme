@@ -307,5 +307,29 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un pirate informatique affirme avoir infiltré les systèmes d'immigration de six pays différents.",
+      "Des documents de voyage officiels et des demandes de visa concernant Emmanuel Macron, le prince Harry et son épouse Meghan ont été divulgués."
+    ],
+    "centre": [
+      "Un expert en cybersécurité a mis en évidence des failles critiques dans les sites de services d'immigration de six États.",
+      "Les passeports de personnalités telles qu'Emmanuel Macron, Narendra Modi, le prince Harry ou Sam Altman se trouvaient exposés.",
+      "Le chercheur à l'origine de cette découverte met en garde contre l'utilisation de l'intelligence artificielle susceptible de faciliter ce type d'attaques."
+    ],
+    "droite": [
+      "Un chercheur en cybersécurité a présenté à Londres des copies de passeports et de demandes de visas appartenant à Emmanuel Macron, Boris Johnson ou encore au prince Harry.",
+      "Les autorités britanniques ont ouvert une enquête pour vérifier la réalité de cette fuite de données.",
+      "Le chercheur Eaton Zveare, qualifié de hacker éthique, a publié sur son blog une liste de personnalités compromises après avoir exploité des failles en Éthiopie, aux Fidji, au Ghana et au Nigeria."
+    ]
+  },
+  "differences": [
+    "La gauche se focalise sobrement sur l'existence de la fuite de données et l'exposition des documents de personnalités à la suite d'un piratage.",
+    "Le centre met l'accent sur la découverte technique des failles par un expert et sur l'alerte concernant le rôle aggravant de l'intelligence artificielle.",
+    "La droite détaille l'événement de la présentation à Londres, cite nommément l'auteur des révélations Eaton Zveare ainsi que plusieurs pays concernés, et mentionne l'enquête des autorités britanniques."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-11T16:01:40.457Z"
 }

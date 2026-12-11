@@ -6,6 +6,18 @@
   "storyDay": "2026-12-10",
   "articles": [
     {
+      "id": "3bb505a8e985",
+      "outletId": "20-minutes",
+      "headline": "Nord : Après l’incendie criminel du domicile de deux agents pénitentiaires, les syndicats réclament leur anonymisation",
+      "url": "https://www.20minutes.fr/faits_divers/4269459-20261211-nord-apres-incendie-criminel-domicile-deux-agents-penitentiaires-syndicats-reclament-anonymisation?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-11T14:53:33.000Z",
+      "imageUrl": "https://img.20mn.fr/Hiawc_JnR4qtZAC87ecOxSk/1200x768_illustration-photo-au-centre-penitentiaire-de-lille-annoeullin-en-deuil-apres-la-mort-de-deux-de-leurs-collegues-lors-de-l-attaque-d-un-fourgon-dans-l-eure-le-15-mai-2024-greuezfrancois-0g4a0837-credit-francois-greuez-sipa-2405151621",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
+    },
+    {
       "id": "b835f78832bd",
       "outletId": "tf1-info",
       "headline": "\"J'ai reçu des menaces ouvertes d'un détenu\" : un incendie criminel ravage sa maison, un agent pénitentiaire témoigne",
@@ -97,20 +109,10 @@
     }
   ],
   "topicId": "79265c2fda33",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796911200000,
-      "end": 1796914800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796914800000,
       "end": 1796918400000,
@@ -340,31 +342,42 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1796997600000,
+      "end": 1797001200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le domicile d'un couple de surveillants de la prison de Lille-Annœullin a été visé par des hommes cagoulés.",
-      "L'attaque s'est produite à Annœullin, près de Lille, dans le Nord.",
-      "Le couple met en cause des menaces provenant d'un détenu écroué pour trafic de stupéfiants."
+      "Le domicile d'un couple de surveillants de la prison de Lille-Annœullin a été visé par un incendie criminel commis par des hommes cagoulés.",
+      "Le couple évoque des menaces émanant d'un détenu incarcéré pour narcotrafic.",
+      "Les syndicats réclament l'anonymisation des agents pénitentiaires identifiés par un simple matricule."
     ],
     "centre": [
-      "Un incendie criminel a ciblé la maison de deux agents de la prison de Lille-Annœullin, le mercredi 9 décembre.",
-      "L'administration pénitentiaire condamne fermement cette agression et déploie des mesures de protection renforcées.",
-      "Le syndicat UFAP UNSa Justice demande l'anonymat pour tous les personnels dans l'ensemble des établissements."
+      "Deux agents pénitentiaires de la prison de Lille-Annœullin ont été victimes d'un incendie criminel à leur domicile.",
+      "L'administration pénitentiaire condamne cette agression et a mis en place des mesures de protection renforcées pour le couple.",
+      "L'UFAP UNSa Justice réclame l'anonymat pour l'ensemble des personnels dans tous les établissements."
     ],
     "droite": [
-      "Deux agents pénitentiaires du centre de Lille-Annœullin ont été visés par un incendie volontaire à leur domicile.",
-      "L'adolescent de 15 ans du couple, présent à l'intérieur, a été intoxiqué par les fumées et hospitalisé.",
-      "Les images de vidéosurveillance révèlent la présence de deux individus cagoulés, suggérant un acte prémédité selon FO Justice."
+      "La maison d'un couple d'agents pénitentiaires a été ravagée par un incendie volontaire à Annœullin, dans le Nord.",
+      "Le fils de 15 ans du couple, présent à l'intérieur, a été intoxiqué et transporté à l'hôpital.",
+      "Le père de famille avait déjà porté plainte pour des menaces de mort de la part d'un détenu.",
+      "Les syndicats soulignent un acte prémédité par des individus cagoulés et s'interrogent sur de possibles représailles liées à la profession."
     ]
   },
   "differences": [
-    "La gauche, représentée par 20 Minutes, se focalise localement sur le mode opératoire des agresseurs cagoulés et sur la piste directe du narcotrafic.",
-    "Le centre, illustré par BFMTV et TF1, privilégie le point de vue institutionnel en mettant en avant les communiqués de l'administration et les revendications syndicales de protection.",
-    "La droite, à travers Le Figaro et CNews, insiste sur la gravité des faits en braquant les projecteurs sur la mise en danger du fils adolescent et sur le profil prémédité de l'attaque."
+    "La gauche met principalement l'accent sur la revendication syndicale urgente d'anonymisation des agents par matricule à la suite de l'attaque.",
+    "Le centre adopte un angle institutionnel en relayant les condamnations et les mesures de protection immédiates de l'administration pénitentiaire.",
+    "La droite insiste sur le bilan humain traumatisant, notamment l'intoxication de l'adolescent de 15 ans, et sur les antécédents de menaces explicites reçues par le père."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-11T13:01:30.339Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-11T16:01:40.457Z"
 }
