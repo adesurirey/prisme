@@ -7,8 +7,13 @@
  * StoryHero) and trending.ts decides. Lists only read the baseline; the
  * Story page writes it (recordStoryRead).
  */
-import { BASELINE_VERSION, type ReadBaseline } from '@prisme/domain';
-import { installTrending, READ_KEY } from './trending';
+import {
+  BASELINE_VERSION,
+  READ_BASELINE_KEY,
+  type ReadBaseline,
+  serializeBaseline,
+} from '@prisme/domain';
+import { installTrending } from './trending';
 
 export function installTrendingPage(): void {
   // DEV-only mock: ?mock-trending seeds a fake baseline so the per-reader
@@ -34,7 +39,7 @@ export function installTrendingPage(): void {
           : readAt - 3_600_000,
       ).toISOString();
     });
-    localStorage.setItem(READ_KEY, JSON.stringify(blob));
+    localStorage.setItem(READ_BASELINE_KEY, serializeBaseline(blob));
   }
 
   installTrending();

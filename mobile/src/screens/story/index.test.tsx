@@ -1,4 +1,9 @@
-import type { Edition, Outlet, Story as StoryModel } from '@prisme/domain';
+import {
+  type Edition,
+  type Outlet,
+  READ_BASELINE_KEY,
+  type Story as StoryModel,
+} from '@prisme/domain';
 import {
   act,
   fireEvent,
@@ -27,7 +32,6 @@ import { editionCacheDirectory } from '@/data/runtime';
 import { ModeProvider, type ModeStorage } from '@/mode/mode';
 import { collectMarkers, type MarkerNode } from '@/test/tree';
 import {
-  READ_BASELINE_STORAGE_KEY,
   ReadBaselineProvider,
   type ReadBaselineStorage,
 } from '@/trending/read-baseline';
@@ -518,7 +522,7 @@ function baselineStorage() {
       string,
       { readSummarizedAt: number | null; readAt: number }
     > => {
-      const raw = store.get(READ_BASELINE_STORAGE_KEY);
+      const raw = store.get(READ_BASELINE_KEY);
       return raw == null ? {} : JSON.parse(raw).stories;
     },
   };

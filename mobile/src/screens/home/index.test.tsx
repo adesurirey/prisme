@@ -1,4 +1,9 @@
-import type { Edition, Outlet, Story } from '@prisme/domain';
+import {
+  type Edition,
+  type Outlet,
+  READ_BASELINE_KEY,
+  type Story,
+} from '@prisme/domain';
 import {
   act,
   fireEvent,
@@ -19,7 +24,6 @@ import type { EditionClient, EditionSnapshot } from '@/data/edition-client';
 import { editionCacheDirectory } from '@/data/runtime';
 import { ModeProvider } from '@/mode/mode';
 import {
-  READ_BASELINE_STORAGE_KEY,
   ReadBaselineProvider,
   type ReadBaselineStorage,
   useReadBaseline,
@@ -671,7 +675,7 @@ describe('« Faits nouveaux » badges (issue #210, ADR-0045)', () => {
     return {
       getItem: async (key) => {
         await gate;
-        return key === READ_BASELINE_STORAGE_KEY ? blob : null;
+        return key === READ_BASELINE_KEY ? blob : null;
       },
       setItem: async () => undefined,
     };

@@ -1,9 +1,9 @@
 /**
  * The « Faits nouveaux » read baseline as app-level state (issue #210,
  * ADR-0045): one provider at the root, like the mode. The pure core —
- * blob shape, version, write rule, eligibility, retention — is
- * `@prisme/domain`'s trending.ts, shared with the web; this file is the
- * AsyncStorage and React side.
+ * storage key, blob format and version, write rule, eligibility,
+ * retention — is `@prisme/domain`'s trending.ts, shared with the web;
+ * this file is the AsyncStorage and React side.
  *
  * Loaded once at launch; nothing badges until it has. Opening a Story
  * records a read (`recordRead`); lists only read. A read recorded before
@@ -14,10 +14,11 @@
  */
 
 import {
-  BASELINE_VERSION,
+  parseBaseline,
+  READ_BASELINE_KEY,
   type ReadBaseline,
   recordRead as recordReadInto,
-  type Story,
+  serializeBaseline,
   type TrendingStory,
   trendingIds,
 } from '@prisme/domain';
@@ -33,42 +34,18 @@ import {
   useState,
 } from 'react';
 
-/** AsyncStorage key — the web's localStorage key (trending.ts READ_KEY),
- *  so the two clients share one blob shape under one name. */
-export const READ_BASELINE_STORAGE_KEY = 'prisme.seenStories';
-
 /** The storage seam the provider reads and writes through. */
 export interface ReadBaselineStorage {
   getItem(key: string): Promise<string | null>;
   setItem(key: string, value: string): Promise<void>;
 }
 
-/** A Story as the badge core sees it: its `summarizedAt` ISO string as
- *  epoch ms; absent or malformed → null (never badges). */
-export function parseSummarizedAt(value: string | undefined): number | null {
-  if (value == null || value === '') return null;
-  const ms = Date.parse(value);
-  return Number.isNaN(ms) ? null : ms;
-}
-
-export function trendingStory(
-  story: Pick<Story, 'id' | 'summarizedAt'>,
-): TrendingStory {
-  return { id: story.id, summarizedAt: parseSummarizedAt(story.summarizedAt) };
-}
-
-/** Read the stored baseline. Any other version, or a broken storage,
- *  reads as no baseline — POC rule, no migration. */
+/** Read the stored baseline; a broken storage reads as no baseline. */
 async function readBaseline(
   storage: ReadBaselineStorage,
 ): Promise<ReadBaseline | null> {
   try {
-    const raw = await storage.getItem(READ_BASELINE_STORAGE_KEY);
-    if (raw == null) return null;
-    const blob = JSON.parse(raw) as ReadBaseline;
-    if (blob?.version !== BASELINE_VERSION) return null;
-    if (typeof blob.stories !== 'object' || blob.stories == null) return null;
-    return blob;
+    return parseBaseline(await storage.getItem(READ_BASELINE_KEY));
   } catch {
     return null;
   }
@@ -135,7 +112,7 @@ export function ReadBaselineProvider({
         if (active.current) setBaseline(next);
         // Fire-and-forget: a failed write never breaks the screen.
         storage
-          .setItem(READ_BASELINE_STORAGE_KEY, JSON.stringify(next))
+          .setItem(READ_BASELINE_KEY, serializeBaseline(next))
           .catch(() => undefined);
       });
     },

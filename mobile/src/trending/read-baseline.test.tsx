@@ -1,4 +1,8 @@
-import { BASELINE_VERSION, READ_RETENTION_MS } from '@prisme/domain';
+import {
+  BASELINE_VERSION,
+  READ_BASELINE_KEY,
+  READ_RETENTION_MS,
+} from '@prisme/domain';
 import {
   act,
   render,
@@ -8,7 +12,6 @@ import {
 import { type ReactNode, useEffect } from 'react';
 
 import {
-  READ_BASELINE_STORAGE_KEY,
   ReadBaselineProvider,
   type ReadBaselineStorage,
   useReadBaseline,
@@ -23,7 +26,7 @@ function memoryStorage(initial: Record<string, string> = {}) {
       return Promise.resolve();
     },
     stored: () => {
-      const raw = store.get(READ_BASELINE_STORAGE_KEY);
+      const raw = store.get(READ_BASELINE_KEY);
       return raw == null ? null : JSON.parse(raw);
     },
   };
@@ -88,7 +91,7 @@ describe('useReadBaseline (issue #210, ADR-0045)', () => {
 
   test('a blob of another version is dropped unread', async () => {
     const storage = memoryStorage({
-      [READ_BASELINE_STORAGE_KEY]: JSON.stringify({
+      [READ_BASELINE_KEY]: JSON.stringify({
         version: BASELINE_VERSION - 1,
         stories: { a: { readSummarizedAt: 1, readAt: Date.now() } },
       }),
@@ -103,7 +106,7 @@ describe('useReadBaseline (issue #210, ADR-0045)', () => {
 
   test('a recorded read persists the shared blob and clears the badge at once', async () => {
     const storage = memoryStorage({
-      [READ_BASELINE_STORAGE_KEY]: blob({ a: [1, Date.now()] }),
+      [READ_BASELINE_KEY]: blob({ a: [1, Date.now()] }),
     });
     const { result } = await setup(storage);
     await waitFor(() => expect(result.current.ready).toBe(true));
@@ -133,7 +136,7 @@ describe('useReadBaseline (issue #210, ADR-0045)', () => {
 
   test('a read recorded before the baseline has loaded lands on top of it', async () => {
     const storage = memoryStorage({
-      [READ_BASELINE_STORAGE_KEY]: blob({ old: [1, Date.now()] }),
+      [READ_BASELINE_KEY]: blob({ old: [1, Date.now()] }),
     });
     const { result } = await setup(storage);
 
@@ -149,7 +152,7 @@ describe('useReadBaseline (issue #210, ADR-0045)', () => {
 
   test('a read recorded by a child as the provider mounts lands on top of the stored baseline', async () => {
     const storage = memoryStorage({
-      [READ_BASELINE_STORAGE_KEY]: blob({ old: [1, Date.now()] }),
+      [READ_BASELINE_KEY]: blob({ old: [1, Date.now()] }),
     });
     function RecordOnMount() {
       const { recordRead } = useReadBaseline();
@@ -172,7 +175,7 @@ describe('useReadBaseline (issue #210, ADR-0045)', () => {
 
   test('prunes entries read more than 7 days ago on write', async () => {
     const storage = memoryStorage({
-      [READ_BASELINE_STORAGE_KEY]: blob({
+      [READ_BASELINE_KEY]: blob({
         stale: [1, Date.now() - READ_RETENTION_MS - 60_000],
         kept: [1, Date.now()],
       }),

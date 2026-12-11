@@ -31,7 +31,7 @@
  * from the first frame and on the dead-end states alike.
  */
 
-import type { Story as StoryModel } from '@prisme/domain';
+import { parseSummarizedAt, type Story as StoryModel } from '@prisme/domain';
 import { useRouter } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
@@ -40,7 +40,7 @@ import { ScreenHeader } from '@/chrome/ScreenHeader';
 import { useEdition } from '@/data/edition';
 import { findStory, storyWebUrl } from '@/data/story';
 import { useTheme } from '@/theme';
-import { parseSummarizedAt, useReadBaseline } from '@/trending/read-baseline';
+import { useReadBaseline } from '@/trending/read-baseline';
 
 import { StoryBody } from './StoryBody';
 

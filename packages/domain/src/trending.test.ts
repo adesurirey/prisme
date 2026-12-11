@@ -1,10 +1,15 @@
 import { describe, expect, it } from 'vitest';
 
 import {
+  BASELINE_VERSION,
+  parseBaseline,
+  parseSummarizedAt,
   READ_RETENTION_MS,
   type ReadBaseline,
   recordRead,
+  serializeBaseline,
   trendingIds,
+  trendingStory,
 } from './trending.ts';
 
 const HOUR = 3_600_000;
@@ -161,5 +166,64 @@ describe('trendingIds', () => {
       baseline(Object.fromEntries(order.map((id) => [id, NOW - HOUR]))),
     );
     expect(ids).toEqual(order);
+  });
+});
+
+describe('the stored blob', () => {
+  it('round-trips a baseline', () => {
+    const baseline = recordRead(null, 'a', NOW - HOUR, NOW);
+    expect(parseBaseline(serializeBaseline(baseline))).toEqual(baseline);
+  });
+
+  it('reads nothing stored as no baseline', () => {
+    expect(parseBaseline(null)).toBeNull();
+  });
+
+  it('drops a corrupt blob unread', () => {
+    expect(parseBaseline('{not json')).toBeNull();
+    expect(parseBaseline('null')).toBeNull();
+    expect(
+      parseBaseline(JSON.stringify({ version: BASELINE_VERSION })),
+    ).toBeNull();
+    expect(
+      parseBaseline(
+        JSON.stringify({ version: BASELINE_VERSION, stories: null }),
+      ),
+    ).toBeNull();
+  });
+
+  it('drops a blob of another version unread', () => {
+    const old = { version: BASELINE_VERSION - 1, stories: {} };
+    expect(parseBaseline(JSON.stringify(old))).toBeNull();
+  });
+});
+
+describe('parseSummarizedAt', () => {
+  it('reads an ISO instant as epoch ms', () => {
+    expect(parseSummarizedAt('2026-12-11T10:00:00.000Z')).toBe(
+      Date.parse('2026-12-11T10:00:00.000Z'),
+    );
+  });
+
+  it('reads missing, empty or malformed as no pass', () => {
+    for (const value of [undefined, null, '', 'not a date']) {
+      expect(parseSummarizedAt(value)).toBeNull();
+    }
+  });
+});
+
+describe('trendingStory', () => {
+  it('badges a listed Story only once the reader saw an older résumé', () => {
+    const listed = [
+      trendingStory({ id: 'a', summarizedAt: new Date(NOW).toISOString() }),
+      trendingStory({ id: 'b', summarizedAt: '' }),
+    ];
+    const baseline = recordRead(
+      recordRead(null, 'a', NOW - HOUR, NOW),
+      'b',
+      null,
+      NOW,
+    );
+    expect(trendingIds(listed, baseline)).toEqual(['a']);
   });
 });

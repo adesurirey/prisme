@@ -1,8 +1,9 @@
 /**
  * « Faits nouveaux » web wiring (ADR-0045, amending ADR-0029 and
  * ADR-0031): the pure core — baseline, write rule, eligibility,
- * retention — lives in `@prisme/domain` (trending.ts), shared with the
- * app. This file is the localStorage and DOM side.
+ * retention, the stored blob's key and format — lives in
+ * `@prisme/domain` (trending.ts), shared with the app. This file is the
+ * localStorage and DOM side.
  *
  * - The Story page records a read: any arrival (card, hero, deep link,
  *   shared link, another Story's link) writes the Story's id and the
@@ -16,36 +17,27 @@
  * data attributes; the Story page carries the same two on its article.
  */
 import {
-  BASELINE_VERSION,
+  parseBaseline,
+  READ_BASELINE_KEY,
   type ReadBaseline,
   recordRead,
-  type TrendingStory,
+  serializeBaseline,
   trendingIds,
+  trendingStory,
 } from '@prisme/domain';
-
-/** The baseline's localStorage key. Unchanged since ADR-0029 (the name
- *  predates the read rule): the version bump drops the old blob, and the
- *  first read overwrites it in place. */
-export const READ_KEY = 'prisme.seenStories';
 
 export function readBaseline(storage: Storage): ReadBaseline | null {
   try {
-    const raw = storage.getItem(READ_KEY);
-    if (raw == null) return null;
-    const blob = JSON.parse(raw) as ReadBaseline;
-    // Any other version (the list-visit seen-ats of ADR-0029 included) is
-    // dropped unread — POC rule, no migration.
-    if (blob?.version !== BASELINE_VERSION) return null;
-    if (typeof blob.stories !== 'object' || blob.stories == null) return null;
-    return blob;
+    return parseBaseline(storage.getItem(READ_BASELINE_KEY));
   } catch {
+    // Storage disabled: no baseline, no badge.
     return null;
   }
 }
 
 export function writeBaseline(storage: Storage, blob: ReadBaseline): void {
   try {
-    storage.setItem(READ_KEY, JSON.stringify(blob));
+    storage.setItem(READ_BASELINE_KEY, serializeBaseline(blob));
   } catch {
     // Private mode or full quota: the badge silently degrades to nothing.
   }
@@ -68,17 +60,6 @@ function trendingBadge(doc: Document): HTMLElement {
   return span;
 }
 
-/** A data-summarized-at as epoch ms; missing/empty → null (never badges)
- *  — the attribute is '' for every Story not re-summarized since
- *  ADR-0031. Malformed values are browser-hardening only: our own build
- *  stamps now.toISOString(), but a NaN slipping through must read as
- *  "no pass", never as a badge. */
-function parseSummarizedAt(value: string | undefined): number | null {
-  if (value == null || value === '') return null;
-  const ms = Date.parse(value);
-  return Number.isNaN(ms) ? null : ms;
-}
-
 /**
  * Story page: record that the reader opened this Story, with the
  * `summarizedAt` of the Story as rendered (null when it has none). A
@@ -92,14 +73,13 @@ export function recordStoryRead(
   const el = doc.querySelector<HTMLElement>('[data-story-id]');
   const id = el?.dataset.storyId;
   if (el == null || id == null) return;
+  const { summarizedAt } = trendingStory({
+    id,
+    summarizedAt: el.dataset.summarizedAt,
+  });
   writeBaseline(
     storage,
-    recordRead(
-      readBaseline(storage),
-      id,
-      parseSummarizedAt(el.dataset.summarizedAt),
-      now.getTime(),
-    ),
+    recordRead(readBaseline(storage), id, summarizedAt, now.getTime()),
   );
 }
 
@@ -117,10 +97,13 @@ export function renderTrending(
     badge.remove();
   }
   const cards = doc.querySelectorAll<HTMLElement>('[data-story-id]');
-  const stories: TrendingStory[] = [...cards].map((el) => ({
-    id: el.dataset.storyId!,
-    summarizedAt: parseSummarizedAt(el.dataset.summarizedAt),
-  }));
+  // The cards carry data-summarized-at as '' when the Story has none.
+  const stories = [...cards].map((el) =>
+    trendingStory({
+      id: el.dataset.storyId!,
+      summarizedAt: el.dataset.summarizedAt,
+    }),
+  );
   const trending = new Set(trendingIds(stories, readBaseline(storage)));
   for (const el of cards) {
     if (!trending.has(el.dataset.storyId!)) continue;

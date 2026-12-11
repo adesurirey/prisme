@@ -1,4 +1,4 @@
-import type { Story } from '@prisme/domain';
+import { type Story, trendingStory } from '@prisme/domain';
 import { useRouter } from 'expo-router';
 import {
   type ReactNode,
@@ -56,7 +56,7 @@ import { SortSwitcher } from '@/chrome/SortSwitcher';
 import { useEdition } from '@/data/edition';
 import { DEFAULT_SORT_INDEX, SORTS, type Sort, sortLists } from '@/sorts';
 import { useTheme } from '@/theme';
-import { trendingStory, useReadBaseline } from '@/trending/read-baseline';
+import { useReadBaseline } from '@/trending/read-baseline';
 
 import { visibleCount } from './batches';
 

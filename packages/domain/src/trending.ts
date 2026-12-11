@@ -1,13 +1,21 @@
 /**
  * The pure core of « Faits nouveaux » (ADR-0045, amending ADR-0029 and
  * ADR-0031): the read baseline, the write rule, eligibility and
- * retention. Shared by the web (localStorage) and the mobile app
- * (AsyncStorage); each client keeps its own storage wiring.
+ * retention, and the stored blob's key and format. Shared by the web
+ * (localStorage) and the mobile app (AsyncStorage); each client keeps
+ * only its storage I/O.
  *
  * A sighting is *opening* the Story. The baseline records the version of
  * the résumé read — its `summarizedAt` — not the clock, so reading a
  * stale cached copy after a fresher one cannot resurrect a badge.
  */
+
+import type { Story } from './index.ts';
+
+/** The storage key of the baseline blob, the same on both clients. The
+ *  name predates the read rule (ADR-0029): the version bump drops the old
+ *  blob, and the first read overwrites it in place. */
+export const READ_BASELINE_KEY = 'prisme.seenStories';
 
 /** Baseline blob version. A client drops any blob of another version
  *  unread (POC rule: no migration). */
@@ -31,6 +39,28 @@ export interface ReadEntry {
 export interface ReadBaseline {
   version: typeof BASELINE_VERSION;
   stories: Record<string, ReadEntry>;
+}
+
+/**
+ * The stored blob as a baseline. Absent, unparseable, of another version
+ * or of the wrong shape: no baseline — dropped unread, POC rule, no
+ * migration.
+ */
+export function parseBaseline(raw: string | null): ReadBaseline | null {
+  if (raw == null) return null;
+  try {
+    const blob = JSON.parse(raw) as ReadBaseline | null;
+    if (blob?.version !== BASELINE_VERSION) return null;
+    if (typeof blob.stories !== 'object' || blob.stories == null) return null;
+    return blob;
+  } catch {
+    return null;
+  }
+}
+
+/** The baseline as the blob stored under READ_BASELINE_KEY. */
+export function serializeBaseline(baseline: ReadBaseline): string {
+  return JSON.stringify(baseline);
 }
 
 /** null counts as older than any number. */
@@ -70,6 +100,26 @@ export function recordRead(
 export interface TrendingStory {
   id: string;
   summarizedAt: number | null;
+}
+
+/**
+ * A `summarizedAt` ISO string as epoch ms. Missing or empty (every Story
+ * not re-summarized since ADR-0031) or malformed: null, which never
+ * badges — a NaN must read as "no pass", never as a badge.
+ */
+export function parseSummarizedAt(
+  value: string | null | undefined,
+): number | null {
+  if (value == null || value === '') return null;
+  const ms = Date.parse(value);
+  return Number.isNaN(ms) ? null : ms;
+}
+
+/** A Story, or a card's data attributes, as the badge rule sees it. */
+export function trendingStory(
+  story: Pick<Story, 'id' | 'summarizedAt'>,
+): TrendingStory {
+  return { id: story.id, summarizedAt: parseSummarizedAt(story.summarizedAt) };
 }
 
 /**
