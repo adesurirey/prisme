@@ -6,6 +6,28 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "29b1b229e1bc",
+      "outletId": "le-figaro",
+      "headline": "Les Maldives touchées par un cyclone historique, une première en près d’un siècle et demi",
+      "url": "https://www.lefigaro.fr/flash-actu/les-maldives-touchees-par-un-cyclone-historique-une-premiere-en-pres-d-un-siecle-et-demi-20261211",
+      "publishedAt": "2026-12-11T07:26:58.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/11/302849f8f3cc40aa5d0d48d7a385f74fd1e99c097f14d1d84fe97dd46b98a148.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "006ca6082dec",
+      "outletId": "le-monde",
+      "headline": "Aux Maldives, un cyclone touche terre, une première depuis 1878",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/aux-maldives-un-cyclone-touche-terre-une-premiere-depuis-1878_6820666_3210.html",
+      "publishedAt": "2026-12-11T07:09:48.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/11/475/0/5700/2850/644/322/60/0/bb89f56_ftp-1-cpddhq56fqdu-afp-e27q7g9.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "c09f9cde22a0",
       "outletId": "le-parisien",
       "headline": "Pour la première fois en 150 ans, un cyclone a frappé les Maldives, 5000 habitants évacués",
@@ -30,30 +52,10 @@
     }
   ],
   "topicId": "2a8854729de6",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796882400000,
-      "end": 1796886000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796886000000,
-      "end": 1796889600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796889600000,
       "end": 1796893200000,
@@ -273,6 +275,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1796968800000,
+      "end": 1796972400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1796972400000,
+      "end": 1796976000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le cyclone Kaani a touché terre aux Maldives, ce qui ne s'était pas produit depuis 1878.",
+      "Cinq mille résidents répartis sur trente îlots ont été mis à l'abri par anticipation.",
+      "Aucun bilan faisant état de victimes n'a été communiqué pour l'instant par les autorités."
+    ],
+    "centre": [
+      "La perturbation baptisée Kaani a atteint l'archipel de l'océan Indien durant la nuit de vendredi, provoquant une houle importante et des précipitations diluviennes.",
+      "Il s'agit d'un phénomène météorologique inédit depuis un siècle et demi dans cette région.",
+      "Cinq mille personnes ont dû quitter leur foyer en raison de l'intempérie."
+    ],
+    "droite": [
+      "Le cyclone baptisé Kaani a frappé les Maldives ce vendredi, constituant une occurrence inédite depuis 1878.",
+      "Des rafales atteignant 128 km/h et des trombes d'eau ont accompagné l'événement climatique.",
+      "Cette situation critique a conduit à l'évacuation de milliers d'habitants ainsi qu'à la proclamation de l'état de catastrophe nationale."
+    ]
+  },
+  "differences": [
+    "Le camp gauche privilégie une approche sobre centrée sur l'absence de victimes et la localisation précise des évacuations sur trente îlots.",
+    "Le camp centre insiste sur la chronologie exacte de l'événement nocturne et qualifie la tempête de perturbation atmosphérique tout en reprenant le bilan humain.",
+    "Le camp droite accentue la dramaturgie en mettant en avant la vitesse des vents à 128 km/h et la reconnaissance officielle de l'état de catastrophe nationale."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-11T08:01:35.723Z"
 }
