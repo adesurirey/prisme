@@ -6,6 +6,39 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "fb9acc6bad2c",
+      "outletId": "huffpost",
+      "headline": "GTA 6 a presque tout raflé aux « Game Awards », mais un record français lui échappe",
+      "url": "https://www.huffingtonpost.fr/culture/article/gta-6-a-presque-tout-rafle-aux-game-awards-mais-un-record-francais-lui-echappe_372440.html",
+      "publishedAt": "2026-12-11T05:42:31.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/11/62/0/1200/675/0/0/60/0/cdff734_upload-1-wegvnnr3sfxs-afp-20261211-e27n9h3-v2-midres-13thgameawards.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
+      "id": "2998abfdaefb",
+      "outletId": "europe-1",
+      "headline": "GTA VI : le dernier opus de Rockstar Games remporte le prix du jeu vidéo de l'année",
+      "url": "https://www.europe1.fr/culture/gta-vi-le-dernier-opus-de-rockstar-games-remporte-le-prix-du-jeu-video-de-lannee-1255709?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-11T05:23:58.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/11/06/afp_20261127_campbell-notitle261127_npuev_v1_highres_grandtheftautovireportedly_1_6b1b88ac72ff2.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
+      "id": "2bcfd6262c75",
+      "outletId": "franceinfo",
+      "headline": "\"GTA VI\" sacré jeu vidéo de l'année aux Game Awards, la cérémonie la plus prestigieuse du secteur",
+      "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/gta-vi-sacre-jeu-video-de-l-annee-aux-game-awards-la-ceremonie-la-plus-prestigieuse-du-secteur_8324457.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-11T05:16:47.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/RYzOfoNPIHas-FajxzFL4q7vr2s/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/11/6b1b84e78bbf6996056320.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "9f3ac8457d83",
       "outletId": "le-parisien",
       "headline": "« Vous nous motivez et nous terrifiez un peu ! » : GTA VI sacré jeu de l’année aux Game Awards à Los Angeles",
@@ -30,7 +63,7 @@
     }
   ],
   "topicId": "c3a86770fcc4",
-  "titledArticleCount": 2,
+  "titledArticleCount": 5,
   "section": "culture",
   "everInEdition": true,
   "activity": [
@@ -268,11 +301,34 @@
       "start": 1796965200000,
       "end": 1796968800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 4
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Grand Theft Auto VI a obtenu le titre de jeu de l'année aux Game Awards à Los Angeles, tout en ratant un record français.",
+      "Le jeu français Clair Obscur: Expedition 33 avait décroché cette même récompense lors de l'édition précédente en 2025."
+    ],
+    "centre": [
+      "Grand Theft Auto VI a triomphé lors de la cérémonie des Game Awards organisée à Los Angeles.",
+      "Les représentants de Rockstar Games ont déclaré sur scène : Vous nous motivez et nous terrifiez un peu."
+    ],
+    "droite": [
+      "Grand Theft Auto VI a remporté le prix du jeu de l'année et plusieurs autres récompenses lors des Game Awards à Los Angeles.",
+      "L'actrice Manni L. Perez a reçu le prix de la meilleure performance et Rob Nelson a salué la patience des joueurs.",
+      "L'événement a également été marqué par une perturbation pro-Palestine et la présence de nombreuses personnalités artistiques."
+    ]
+  },
+  "differences": [
+    "La gauche met en avant l'actualité du jeu français Clair Obscur: Expedition 33 pour relativiser le triomphe de Rockstar Games.",
+    "Le centre livre un compte-rendu synthétique et direct du sacre de Grand Theft Auto VI à Los Angeles en citant brièvement l'équipe.",
+    "La droite propose un récit très détaillé de la cérémonie, mentionnant les différentes récompenses individuelles, les déclarations des équipes et les faits marquants comme la perturbation pro-Palestine."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-11T06:01:33.571Z"
 }
