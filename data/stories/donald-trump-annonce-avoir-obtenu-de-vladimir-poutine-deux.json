@@ -6,6 +6,17 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "c86e5fcac890",
+      "outletId": "france-24",
+      "headline": "Guerre en Ukraine : trêves de Noël en discussion",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-tr%C3%AAves-de-no%C3%ABl-en-discussion",
+      "publishedAt": "2026-12-12T10:20:32.000Z",
+      "imageUrl": "https://s.france24.com/media/display/0b4f0ad2-f611-11f1-bfaf-af8654021c81/w:1024/p:16x9/FR-20261212-100811-101007-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "76857a18deeb",
       "outletId": "lexpress",
       "headline": "Guerre en Ukraine : Donald Trump affirme que Vladimir Poutine a accepté une trêve pour les fêtes",
@@ -242,20 +253,10 @@
     }
   ],
   "topicId": "107355f4eb9a",
-  "titledArticleCount": 17,
+  "titledArticleCount": 22,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796983200000,
-      "end": 1796986800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796986800000,
       "end": 1796990400000,
@@ -485,31 +486,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797069600000,
+      "end": 1797073200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Donald Trump a annoncé que Vladimir Poutine avait accepté deux courtes trêves en Ukraine pour le Nouvel An et le Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers.",
-      "Le HuffPost et Libération précisent que Washington a également demandé une pause supplémentaire autour du 25 décembre.",
-      "Volodymyr Zelensky s'est déclaré prêt à accepter ces propositions de cessez-le-feu selon les publications de gauche."
+      "Donald Trump se positionne au centre du jeu diplomatique en annonçant que Vladimir Poutine est prêt à respecter de courtes trêves.",
+      "Le président russe a proposé deux périodes de cessez-le-feu en Ukraine, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
+      "Volodymyr Zelensky s'est déclaré prêt à accepter ces pauses dans les combats, tandis qu'un échange important de prisonniers est prévu."
     ],
     "centre": [
-      "Donald Trump affirme avoir obtenu de Vladimir Poutine deux cessez-le-feu temporaires en Ukraine pour le Nouvel An et le Noël orthodoxe, au terme d'un entretien téléphonique.",
-      "Un échange de 3 404 prisonniers entre Kiev et Moscou a également été annoncé par le président américain.",
-      "Volodymyr Zelensky a exprimé son soutien à ces trêves, espérant pouvoir négocier une paix durable, tandis qu'une troisième pause autour du 25 décembre reste à l'étude."
+      "Donald Trump a affirmé vendredi avoir obtenu de Vladimir Poutine deux cessez-le-feu en Ukraine pour les fêtes de fin d'année.",
+      "Les trêves envisagées s'étendraient du 31 décembre au 2 janvier et du 6 au 8 janvier, avec une autre période possible autour du 25 décembre.",
+      "Volodymyr Zelensky a apporté son soutien à ces projets de trêve afin d'espérer négocier une paix durable, malgré des frappes russes persistantes."
     ],
     "droite": [
-      "Donald Trump a assuré que Vladimir Poutine avait accepté deux trêves de courte durée en Ukraine, du 31 décembre au 2 janvier puis du 6 janvier au 8 janvier.",
-      "Un échange de 3 404 prisonniers est prévu entre les deux belligérants selon l'administration américaine.",
-      "Emmanuel Macron a indiqué que Volodymyr Zelensky était prêt à respecter une trêve à Noël et a appelé à son invitation au sommet du G20 en Floride."
+      "Donald Trump annonce avoir obtenu de Vladimir Poutine deux cessez-le-feu de courte durée en Ukraine pour les fêtes.",
+      "Les trêves sont prévues du 31 décembre au 2 janvier et du 6 au 8 janvier, en plus d'un échange de 3 404 prisonniers entre Kiev et Moscou.",
+      "Emmanuel Macron a affirmé que Volodymyr Zelensky était prêt à respecter ces trêves et a appelé à son invitation au sommet du G20 en Floride."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le rôle central de Donald Trump dans la diplomatie tout en détaillant le calendrier précis des trêves proposées par Moscou et Washington.",
-    "Le centre adopte un angle factuel centré sur l'annonce présidentielle américaine et la réaction d'espoir exprimée par Volodymyr Zelensky face à ces opportunités de paix.",
-    "La droite insiste sur le détail chronologique des trêves négociées et intègre les déclarations d'Emmanuel Macron sur l'implication de Kiev et le sommet du G20."
+    "La gauche met en avant l'initiative russe et la centralité de Donald Trump dans l'annonce diplomatique, tout en soulignant la disposition de Kiev à accepter ces pauses.",
+    "Le centre détaille les aspects techniques et chronologiques des trêves négociées par les États-Unis tout en rappelant le contexte des frappes sur le terrain.",
+    "La droite met l'accent sur les déclarations d'Emmanuel Macron concernant la disposition de Volodymyr Zelensky à respecter ces cessez-le-feu et l'implication diplomatique internationale."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 17,
-  "summarizedAt": "2026-12-11T23:01:31.018Z"
+  "summarizedArticleCount": 22,
+  "summarizedAt": "2026-12-12T15:01:27.363Z"
 }

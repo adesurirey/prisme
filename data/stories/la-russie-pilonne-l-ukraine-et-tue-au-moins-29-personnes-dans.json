@@ -6,15 +6,49 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "88c5e984d1d8",
+      "outletId": "bfmtv",
+      "headline": "Ukraine : 29 morts dans de nouvelles frappes sur Kiev et Zaporijia",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-ukraine-29-morts-dans-de-nouvelles-frappes-sur-kiev-et-zaporijia_VN-202612120262.html",
+      "publishedAt": "2026-12-12T14:28:18.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/YMEB3tuVGE3DnhznbouSXS5okTs=/0x0:1280x720/800x0/images/Ukraine-29-morts-dans-de-nouvelles-frappes-sur-Kiev-et-Zaporijia-2400535.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "e7152ede64ff",
+      "outletId": "tf1-info",
+      "headline": "\"Ces attaques vont s'intensifier\" : 25 civils tués après une frappe russe sur un bus municipal à Zaporijia, en Ukraine",
+      "url": "https://www.tf1info.fr/international/video-guerre-en-ukraine-ces-attaques-vont-s-intensifier-25-civils-tues-apres-une-frappe-russe-sur-un-bus-municipal-a-zaporijia-2481526.html",
+      "publishedAt": "2026-12-12T14:25:39.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/guerre-en-ukraine-ces-attaques-vont-s-intensifier-25-civils-tues-apres-une-frappe-russe-sur-un-bus-municipal-a-zaporijia-caeb49-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "cc04d8eb617b",
+      "outletId": "tf1-info",
+      "headline": "Guerre en Ukraine : \"Ces attaques vont s'intensifier\", 25 civils tués après une frappe russe sur un bus municipal à Zaporijia",
+      "url": "https://www.tf1info.fr/international/videos/video-guerre-en-ukraine-ces-attaques-vont-s-intensifier-25-civils-tues-apres-une-frappe-russe-sur-un-bus-municipal-a-zaporijia-64668-2481527.html",
+      "publishedAt": "2026-12-12T13:10:06.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/guerre-en-ukraine-ces-attaques-vont-s-intensifier-25-civils-tues-apres-une-frappe-russe-sur-un-bus-municipal-a-zaporijia-caeb49-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "f7de7cbc8657",
       "outletId": "le-monde",
       "headline": "EN DIRECT, guerre en Ukraine : à Zaporijia, le bilan s’alourdit avec 27 personnes tuées, dont un enfant, après le bombardement d’un car et d’un minibus",
       "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-a-zaporijia-le-bilan-s-alourdit-avec-27-personnes-tuees-dont-un-enfant-apres-le-bombardement-d-un-car-et-d-un-minibus_6818765_3210.html",
       "publishedAt": "2026-12-12T10:31:19.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/11/440/0/3039/1519/644/322/60/0/48811de_ftp-1-aqocnon9lwbv-2026-12-11t184525z-1042016654-rc2s5pagwo1k-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia-bus.JPG",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "live",
-      "section": "world"
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "3b14d619335a",
@@ -198,7 +232,7 @@
     }
   ],
   "topicId": "f40ed8685777",
-  "titledArticleCount": 16,
+  "titledArticleCount": 20,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -491,32 +525,73 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797073200000,
+      "end": 1797076800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797076800000,
+      "end": 1797080400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797080400000,
+      "end": 1797084000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1797084000000,
+      "end": 1797087600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Près de 30 personnes ont péri dans des bombardements russes à Zaporijjia et un attentat à la voiture piégée à Kiev.",
-      "À Zaporijjia, au moins 25 civils ont été tués par des missiles sur des transports publics.",
-      "Dans la capitale ukrainienne, une attaque à la voiture piégée a coûté la vie à quatre militaires, dont des hauts gradés.",
-      "Le président ukrainien Volodymyr Zelensky a imputé l'attentat à des liens avec la Russie."
+      "Une série de bombardements russes a frappé le pays, faisant au moins vingt-cinq morts à Zaporijjia dans des transports publics.",
+      "Un attentat à la voiture piégée a tué quatre militaires ukrainiens, dont un haut gradé, dans le centre-ville de Kiev.",
+      "L'Humanité souligne que Zaporijjia subit de plein fouet ces attaques en raison de sa proximité avec le front.",
+      "Libération rappelle que la France maintient son soutien à l'Ukraine face à des offensives russes jugées incontrôlées."
     ],
     "centre": [
-      "Une double frappe russe sur des transports publics a fait au moins 25 morts civils à Zaporijjia.",
-      "Un attentat à la voiture piégée a tué quatre militaires ukrainiens, dont un général, en plein centre de Kiev.",
-      "Vladimir Poutine a accepté deux trêves de fin d'année, suscitant le scepticisme des autorités ukrainiennes."
+      "Vingt-cinq civils ont péri dans des frappes russes visant des bus et des taxis à Zaporijjia.",
+      "Quatre militaires, dont un général, ont été tués lors d'un attentat à la voiture piégée dans la capitale.",
+      "Donald Trump a annoncé un accord de Vladimir Poutine portant sur de courtes trêves de cessez-le-feu pour les fêtes de fin d'année.",
+      "Le président ukrainien Volodymyr Zelensky qualifie ces attaques d'insensées et de sauvages tout en scepticisme face aux annonces de trêve."
     ],
     "droite": [
-      "Une frappe russe contre des transports municipaux a fait au moins 20 morts et onze blessés à Zaporijjia.",
-      "Un attentat à la voiture piégée a tué le général Serhiy Sirchenko et trois autres militaires à Kiev.",
-      "Le Figaro précise que le général Sirchenko est le plus haut gradé ukrainien tué depuis plus de dix ans dans le conflit."
+      "Des frappes russes ont touché des transports collectifs et un bus municipal, tuant au moins vingt personnes dans le sud du pays.",
+      "Le général de brigade Serhiy Sirchenko, considéré comme un héros national, figure parmi les victimes de l'attentat à la voiture piégée de Kiev.",
+      "Le Figaro précise que l'attentat de la capitale survient au lendemain de la conférence de presse annuelle du président russe."
     ]
   },
   "differences": [
-    "La gauche insiste globalement sur le bilan humain lourd combinant les frappes de Zaporijjia et l'attentat de Kiev tout en soulignant la gravité des bombardements russes.",
-    "Le centre adopte un angle factuel et institutionnel en détaillant séparément le drame de Zaporijjia et la mort des officiers supérieurs à Kiev sur fond d'annonces de trêve.",
-    "La droite met particulièrement en avant la perte symbolique et militaire du général Serhiy Sirchenko, tout en détaillant le bilan précis des victimes des transports visés."
+    "La gauche met l'accent sur le lourd bilan humanitaire des bombardements et le contexte de l'enlisement militaire russe, tout en insistant sur le soutien diplomatique français.",
+    "Le centre privilégie le suivi en direct des bilans macabres tout en accordant une place notable aux annonces diplomatiques de Donald Trump concernant de potentielles trêves.",
+    "La droite se concentre sur l'aspect tactique et militaire des frappes ciblées, en mettant particulièrement en avant la perte de figures haut gradées de la hiérarchie ukrainienne."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 16,
-  "summarizedAt": "2026-12-12T06:01:20.255Z"
+  "summarizedArticleCount": 20,
+  "summarizedAt": "2026-12-12T15:01:27.363Z"
 }
