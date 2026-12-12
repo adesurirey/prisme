@@ -83,6 +83,8 @@ export default function PrismTabs(props: {
       </div>
       {(['gauche', 'centre', 'droite', 'comparaison'] as const).map((key) => {
         const selected = active === key;
+        const bullets =
+          key === 'comparaison' ? undefined : summaryBullets(summaries, key);
         return (
           <div key={key} role="tabpanel" hidden={!selected} className="pt-4">
             {key === 'comparaison' ? (
@@ -109,9 +111,9 @@ export default function PrismTabs(props: {
               <p className="text-[13px] text-muted">
                 {NOT_COVERED_LABELS[key]}
               </p>
-            ) : summaryBullets(summaries, key) ? (
+            ) : bullets ? (
               <ul className="flex list-disc flex-col gap-1.5 pl-5 text-[16px] leading-relaxed text-ink">
-                {summaryBullets(summaries, key)!.map((bullet) => (
+                {bullets.map((bullet) => (
                   <li key={bullet}>{bullet}</li>
                 ))}
               </ul>

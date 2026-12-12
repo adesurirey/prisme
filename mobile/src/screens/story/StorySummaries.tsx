@@ -73,7 +73,8 @@ export function StorySummaries({
   const counts = coverageCounts(story.articles, outletsById);
   // The reader's pick wins; until then the default follows the Story.
   const [picked, setPicked] = useState<Tab | null>(null);
-  const active = picked ?? defaultSummaryGroup(counts, summaries);
+  const defaultGroup = defaultSummaryGroup(counts, summaries);
+  const active = picked ?? defaultGroup;
   const ripple = useRipple();
   // The web's `sm:` breakpoint: control and button share a row.
   const wide = isWideLayout(useWindowDimensions().width);
@@ -124,9 +125,7 @@ export function StorySummaries({
                 : undefined
             }
             backgroundColor="transparent"
-            tintColor={
-              theme[comparing ? defaultSummaryGroup(counts, summaries) : active]
-            }
+            tintColor={theme[comparing ? defaultGroup : active]}
             fontStyle={{ color: theme.muted, fontSize: 14 }}
             activeFontStyle={{
               color: theme.onLeaning,
