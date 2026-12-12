@@ -48,8 +48,8 @@ export interface ArtifactCache {
 
 /**
  * The disk-cache port for Stories opened by path (issue #208): one
- * last-good artifact per Story address key (`storyAddress(story).key`), beside — never inside —
- * the Edition pair. The recency order (least recently opened first) is
+ * last-good artifact per Story address key (`storyAddress(story).key`),
+ * beside — never inside — the Edition pair. The recency order (least recently opened first) is
  * kept through the port too, so the eviction policy stays in the client.
  */
 export interface StoryCache {

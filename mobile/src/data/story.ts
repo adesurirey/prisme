@@ -8,7 +8,7 @@
 
 import type { Edition, Story } from '@prisme/domain';
 
-/** Resolve one Story by its web path across the ranked lists — the same
+/** Resolve one Story by its Story day and slug across the ranked lists — the same
  *  Story rides Top, Brûlant and Nouveau; any hit is the same object. */
 export function findStory(
   storyDay: string,

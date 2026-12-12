@@ -2,6 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
+import { storyAddress } from '@prisme/domain';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
 
@@ -56,7 +57,7 @@ try {
         typeof story.storyDay === 'string' &&
         typeof story.slug === 'string'
       ) {
-        indexableStoryPaths.add(`/${story.storyDay}/${story.slug}`);
+        indexableStoryPaths.add(storyAddress(story).page);
       }
     } catch {
       // Unreadable file: skip, like loadAllStoryFiles (web/src/data.ts).
@@ -87,7 +88,7 @@ export default defineConfig({
         // once-in-Edition set; every other page ships, minus the
         // noindexed alternate sorts.
         if (/^\/\d{4}-\d{2}-\d{2}\//.test(pathname))
-          return indexableStoryPaths.has(pathname);
+          return indexableStoryPaths.has(`${pathname}/`);
         return !['/nouveau', '/top'].includes(pathname);
       },
     }),

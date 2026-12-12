@@ -2,8 +2,9 @@
  * The story screen (issues #199, #204, #208, #221): the chrome — back,
  * mode, share — over the scrolling body (StoryBody; its header — hero,
  * title, coverage, published line — is #221, the rest is #182). The
- * Story is addressed by its web path, `/<storyDay>/<slug>`, and resolves through
- * the same `useEdition` door every screen reads (issue #179): the Edition
+ * Story is opened by its Story address (`storyAddress`, @prisme/domain:
+ * the page path `/<storyDay>/<slug>/`), and resolves through the same
+ * `useEdition` door every screen reads (issue #179): the Edition
  * snapshot first, then the Story's own artifact (any Story the site
  * publishes opens, not only the Edition's ~70).
  *
