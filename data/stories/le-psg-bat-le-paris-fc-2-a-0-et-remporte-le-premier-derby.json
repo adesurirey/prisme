@@ -6,6 +6,29 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "d4fd869e3c16",
+      "outletId": "le-parisien",
+      "headline": "« On arrive dans un très bon moment » : face au Paris FC, le PSG s’est mis sur les bons rails avant la finale Intercontinentale",
+      "url": "https://www.leparisien.fr/sports/football/ligue-1/on-arrive-dans-un-tres-bon-moment-face-au-paris-fc-le-psg-sest-mis-sur-les-bons-rails-avant-la-finale-intercontinentale-12-12-2026-B2THUD6UJRFF7G5VE33IIKAI6A.php",
+      "publishedAt": "2026-12-12T21:01:21.633Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
+      "id": "3559f77c9c89",
+      "outletId": "le-figaro",
+      "headline": "PSG-Paris FC : «On jouait contre la meilleure équipe du monde», pas de regret pour Liam Rosenior",
+      "url": "https://www.lefigaro.fr/sports/football/ligue-1/psg-paris-fc-on-jouait-contre-la-meilleure-equipe-du-monde-pas-de-regret-pour-liam-rosenior-20261212",
+      "publishedAt": "2026-12-12T20:57:38.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/2842x1598_crop/2026/12/12/eb309a81002c09e51d44748b265043b85973b0e66a8ed58fe1b081cabe70d2ef.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
       "id": "57548ab8fc0f",
       "outletId": "le-parisien",
       "headline": "« Tous les joueurs sur le terrain ont été bons » : Luis Enrique se réjouit d’un « boulot bien fait » face au Paris FC",
@@ -46,7 +69,7 @@
       "url": "https://www.lefigaro.fr/sports/football/ligue-1/psg-paris-fc-l-equipe-arrive-dans-un-tres-bon-moment-luis-enrique-confiant-avant-la-coupe-intercontinentale-20261212",
       "publishedAt": "2026-12-12T19:44:06.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2296x1291_crop/2026/12/12/bc2c14090f54a18c6f6efd8162560cec985c4b8db7b302cfc63a62b8631e792c.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -103,7 +126,7 @@
       "url": "https://www.lefigaro.fr/sports/football/ligue-1/les-notes-de-psg-paris-fc-ndjantou-comme-un-grand-godts-en-echec-trapp-a-fait-ce-qu-il-a-pu-20261212",
       "publishedAt": "2026-12-12T18:25:02.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1560x624_crop/2026/12/12/35f0205f4bb5d09978d3101fc9ec5b6a0c32bcdd018e62ebd958373f76615ffa.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -137,7 +160,7 @@
       "url": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-le-psg-fait-la-loi-face-au-paris-fc-et-assomme-le-championnat-20261212",
       "publishedAt": "2026-12-12T18:14:47.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2992x1683_crop/2026/12/12/9ae94f8086cdbbf5bb5b7d59fa6db08abcd5cc193fa66393f97f3bb373b5646d.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -171,16 +194,6 @@
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797022800000,
-      "end": 1797026400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797026400000,
       "end": 1797030000000,
@@ -407,9 +420,19 @@
       "counts": {
         "gauche": 0,
         "centre": 2,
+        "droite": 1
+      },
+      "total": 3
+    },
+    {
+      "start": 1797109200000,
+      "end": 1797112800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 2
+      "total": 1
     }
   ],
   "summaries": {

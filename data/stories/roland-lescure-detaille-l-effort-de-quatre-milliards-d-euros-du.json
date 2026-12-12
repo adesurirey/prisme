@@ -6,6 +6,29 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "c8d10e1ff044",
+      "outletId": "tf1-info",
+      "headline": "Budget : \"plus de la moitié\" de l'effort supplémentaire de quatre milliards d'euros reposera sur l'État et ses opérateurs",
+      "url": "https://www.tf1info.fr/politique/budget-plus-de-la-moitie-de-l-effort-supplementaire-de-quatre-milliards-d-euros-reposera-sur-l-etat-et-ses-operateurs-2481565.html",
+      "publishedAt": "2026-12-12T20:48:26.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/682/roland-lescure-mars-2026-db1daf-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "e7f354047077",
+      "outletId": "le-monde",
+      "headline": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+      "publishedAt": "2026-12-12T20:05:45.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/11/212/0/8000/4000/644/322/60/0/e916ffa_upload-1-wkyy0rxsnrs5-jmug261211091.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "economy",
+      "everFrontPage": true
+    },
+    {
       "id": "7895430d7543",
       "outletId": "le-parisien",
       "headline": "Déficit à 5 %, fiscalité des retraités, pouvoir d’achat… Roland Lescure défend les compromis du budget 2027",
@@ -29,8 +52,8 @@
     }
   ],
   "topicId": "5cdfcbe80840",
-  "titledArticleCount": 2,
-  "section": "politics",
+  "titledArticleCount": 4,
+  "section": "economy",
   "everInEdition": true,
   "activity": [
     {
@@ -267,11 +290,36 @@
       "start": 1797105600000,
       "end": 1797109200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le ministre de l'Économie Roland Lescure a annoncé que l'effort budgétaire supplémentaire de 4 milliards d'euros pour 2027 reposera majoritairement sur l'État et ses opérateurs.",
+      "L'enseignement supérieur, l'éducation nationale et l'agriculture seront préservés de ces coupes en raison des crises structurelles traversées cette année, selon les précisions apportées au Parisien.",
+      "Ces mesures d'économies additionnelles s'inscrivent dans l'objectif de maintenir le déficit public à 5 % du PIB.",
+      "Le plan prévoit concrètement la suppression de 1 800 postes au sein de l'administration centrale et de 3 000 postes chez les opérateurs publics."
+    ],
+    "centre": [
+      "Le ministre de l'Économie Roland Lescure défend les compromis retenus pour le budget 2027.",
+      "Les arbitrages budgétaires abordent des sujets sensibles tels que le déficit public fixé à 5 %, la fiscalité des retraités et le pouvoir d'achat."
+    ],
+    "droite": [
+      "Sébastien Lecornu avait initialement formulé l'intention de rehausser l'effort budgétaire pour 2027 de 54 milliards d'euros à 58 milliards d'euros.",
+      "Roland Lescure a indiqué que plus de la moitié de cette augmentation de 4 milliards d'euros pèserait directement sur l'État et ses opérateurs.",
+      "Le programme détaillé par le ministre de l'Économie comprend la suppression de 1 800 postes en administration centrale ainsi que de 3 000 postes auprès des opérateurs."
+    ]
+  },
+  "differences": [
+    "Le camp gauche privilégie l'analyse concrète des arbitrages ministériels en détaillant les secteurs préservés des restrictions budgétaires et l'ampleur des suppressions de postes.",
+    "Le camp centre se focalise sur une approche politique globale en soulignant la défense des compromis gouvernementaux et les arbitrages sur le déficit et le pouvoir d'achat.",
+    "Le camp droite met en avant les annonces chiffrées de l'exécutif en retraçant l'évolution de la trajectoire budgétaire globale fixée par Sébastien Lecornu et reprise par Roland Lescure."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-12T21:01:21.633Z"
 }
