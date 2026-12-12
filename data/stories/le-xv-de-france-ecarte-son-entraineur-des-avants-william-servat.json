@@ -6,6 +6,17 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "faf31a373319",
+      "outletId": "franceinfo",
+      "headline": "L'entraîneur des avants William Servat \"écarté\" du staff du XV de France deux semaines après le sacre en Championnat des nations",
+      "url": "https://www.franceinfo.fr/sports/rugby/xv-de-france/l-entraineur-des-avants-william-servat-ecarte-du-staff-du-xv-de-france-deux-semaines-apres-le-sacre-en-championnat-des-nations_8325996.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-11T22:43:25.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/Or4pEnOC6RjnWzep9KnDKJa57M4/0x0:4500x2531/432x243/filters:format(jpg)/2026/12/11/6b1c7ac765bfb981994922.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "497fa5545c84",
       "outletId": "le-parisien",
       "headline": "Le XV de France se sépare de son entraîneur des avants William Servat à dix mois de la Coupe du monde",
@@ -52,7 +63,7 @@
     }
   ],
   "topicId": "76fa7128fcdc",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "sport",
   "everInEdition": true,
   "activity": [
@@ -290,11 +301,33 @@
       "start": 1797026400000,
       "end": 1797030000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "William Servat a été écarté du staff du XV de France après sept années de présence.",
+      "Cette décision intervient deux semaines après la victoire lors du Championnat des nations."
+    ],
+    "centre": [
+      "Fabien Galthié a décidé de se séparer de William Servat, entraîneur des avants des Bleus, à dix mois de la Coupe du monde.",
+      "La Fédération française de rugby a officialisé cette éviction soudaine sans en expliquer les motifs précis."
+    ],
+    "droite": [
+      "William Servat a été écarté de son poste par Fabien Galthié à moins d'un an du Mondial.",
+      "TF1 Info précise que William Servat occupait la fonction d'entraîneur de la défense."
+    ]
+  },
+  "differences": [
+    "Le camp gauche insiste sur le contraste entre la récente réussite sportive au Championnat des nations et cette décision inattendue.",
+    "Le camp centre met en avant le calendrier en soulignant l'échéance de la Coupe du monde et le caractère surprenant de l'éviction sans explications officielles.",
+    "Le camp droite emploie un champ lexical dramatique avec des termes comme coup de tonnerre et rebondissement pour qualifier la décision de Fabien Galthié."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-12T00:02:20.789Z"
 }
