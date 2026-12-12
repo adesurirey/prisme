@@ -6,6 +6,29 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "ed2c5808b7c8",
+      "outletId": "cnews",
+      "headline": "Belgique : le pays se retrouve sans gouvernement après l’echec des négociations sur le budget",
+      "url": "https://www.cnews.fr/monde/2026-12-12/belgique-le-pays-se-retrouve-sans-gouvernement-apres-lechec-des-negociations-sur",
+      "publishedAt": "2026-12-12T16:15:08.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261209_195200073_v1_highres_belgiumpoliticsfederalgovernmentbudgetconclav-3_6b1d6df1860b5.jpg?itok=ho5LaZ32",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "4ada508a505f",
+      "outletId": "ouest-france",
+      "headline": "Chute du gouvernement belge : pourquoi le Premier ministre Bart De Wever a démissionné",
+      "url": "https://www.ouest-france.fr/europe/belgique/chute-du-gouvernement-belge-pourquoi-le-premier-ministre-bart-de-wever-a-demissionne-979aec92-f63c-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-12T16:04:00.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWYzNWNiOTQxZTZmODlmMDc5MDdhNTI2MzBhMTdjMzY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6b64a932cac86e788d45c625ac3b233d30a396a81f3e965a37b1a66f03e4bdc8",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "cfa6cff2c521",
       "outletId": "le-parisien",
       "headline": "Crise budgétaire en Belgique : la démission du gouvernement De Wever acceptée par le roi Philippe",
@@ -436,10 +459,10 @@
       "end": 1797094800000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "centre": 2,
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
