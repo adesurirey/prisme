@@ -16,6 +16,7 @@ import {
   type Article,
   countedArticles,
   coverageGroup,
+  groupArticlesByOutlet,
   mediaCount,
   type Outlet,
   reportingOutletIds,
@@ -31,8 +32,6 @@ import { META_MAX_FONT_SCALE } from '@/cards/metrics';
 import { StoryImage } from '@/cards/StoryImage';
 import { openInBrowser } from '@/chrome/open-in-browser';
 import { useTheme } from '@/theme';
-
-import { groupArticles } from './article-groups';
 
 const REVEAL = FadeIn.duration(150).reduceMotion(ReduceMotion.System);
 
@@ -63,7 +62,7 @@ export function ArticleList({
 }) {
   return (
     <View testID="article-list">
-      {groupArticles(articles).map(({ article, followUps }) => (
+      {groupArticlesByOutlet(articles).map(({ article, followUps }) => (
         <Fragment key={article.id}>
           <ArticleRow
             article={article}
