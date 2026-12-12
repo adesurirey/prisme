@@ -21,10 +21,10 @@ import {
   formatStoryAgeLong,
   LEANING_LABELS,
   mediaCount,
+  storyAddress,
   storyOverview,
 } from '@prisme/domain';
 import { withBase } from '../data';
-import { storyUrl } from '../story-url';
 import StoryImage from './StoryImage';
 
 interface Props {
@@ -61,7 +61,7 @@ const ariaLabel = coverageLabel(counts, reporting, outlets.length);
 {
   cover && coverOutlet ? (
     <article class="relative" data-story-id={story.id} data-summarized-at={story.summarizedAt ?? ''}>
-      <a href={withBase(storyUrl(story))} class="group/card block">
+      <a href={withBase(storyAddress(story).page)} class="group/card block">
         <figure class="relative -mx-5 sm:mx-0">
           {/* The photo is the first-class citizen — nothing is written on
               it. Phones: full-bleed, no radius (-mx-5; the text below returns

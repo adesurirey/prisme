@@ -18,10 +18,15 @@
  * `useEdition`.
  */
 
-import type { Edition, Outlet, Story } from '@prisme/domain';
+import {
+  type Edition,
+  type Outlet,
+  type Story,
+  storyAddress,
+} from '@prisme/domain';
 
 import { ARTIFACT_BASE_URL } from './site';
-import { findStory, storyDataUrl } from './story';
+import { findStory } from './story';
 
 export { ARTIFACT_BASE_URL };
 
@@ -43,8 +48,8 @@ export interface ArtifactCache {
 
 /**
  * The disk-cache port for Stories opened by path (issue #208): one
- * last-good artifact per `<storyDay>/<slug>` key, beside — never inside —
- * the Edition pair. The recency order (least recently opened first) is
+ * last-good artifact per Story address key (`storyAddress(story).key`),
+ * beside — never inside — the Edition pair. The recency order (least recently opened first) is
  * kept through the port too, so the eviction policy stays in the client.
  */
 export interface StoryCache {
@@ -295,7 +300,9 @@ export function createEditionClient(ports: {
   ): Promise<Story | null> {
     if (!PATH_SEGMENT.test(storyDay) || !PATH_SEGMENT.test(slug)) return null;
     try {
-      const cached = await storyCache.read(`${storyDay}/${slug}`);
+      const cached = await storyCache.read(
+        storyAddress({ storyDay, slug }).key,
+      );
       return cached == null ? null : parseStory(cached.body, storyDay, slug);
     } catch {
       return null;
@@ -316,7 +323,7 @@ export function createEditionClient(ports: {
     if (!PATH_SEGMENT.test(storyDay) || !PATH_SEGMENT.test(slug)) {
       return { kind: 'gone' };
     }
-    const key = `${storyDay}/${slug}`;
+    const { key, data } = storyAddress({ storyDay, slug });
     let cached: CachedArtifact | null = null;
     try {
       cached = await storyCache.read(key);
@@ -334,7 +341,7 @@ export function createEditionClient(ports: {
     let response: FetchResponse;
     try {
       response = await ports.fetchText(
-        storyDataUrl({ storyDay, slug }, baseUrl),
+        `${baseUrl}${data}`,
         cachedStory != null ? (cached?.etag ?? null) : null,
       );
     } catch (error) {

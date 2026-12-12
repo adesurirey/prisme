@@ -3,6 +3,7 @@ import {
   type Outlet,
   READ_BASELINE_KEY,
   type Story as StoryModel,
+  storyAddress,
 } from '@prisme/domain';
 import {
   act,
@@ -102,7 +103,11 @@ function storyTree(
           }}
         >
           <EditionProvider {...(client != null && { client })}>
-            <Story key={`${day}/${slug}`} day={day} slug={slug} />
+            <Story
+              key={storyAddress({ storyDay: day, slug }).key}
+              day={day}
+              slug={slug}
+            />
           </EditionProvider>
         </SafeAreaProvider>
       </ReadBaselineProvider>

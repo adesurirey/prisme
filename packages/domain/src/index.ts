@@ -301,6 +301,9 @@ export * from './prism.ts';
 export * from './ranking.ts';
 // Redirects between Story URLs, written by the manual-merge CLI.
 export * from './redirect.ts';
+// Where a Story is published: its page, its data and its key — the one
+// address the web build emits and the app fetches (ADR-0043, ADR-0044).
+export * from './story-address.ts';
 // A Story's relative age (« 5 min », « 1h »; spelled out for the web hero).
 export * from './story-age.ts';
 export * from './story-file.ts';

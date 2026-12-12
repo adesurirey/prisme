@@ -1,7 +1,6 @@
 import type { Outlet, Story } from '@prisme/domain';
-import { formatStoryAge, storyOverview } from '@prisme/domain';
+import { formatStoryAge, storyAddress, storyOverview } from '@prisme/domain';
 import { withBase } from '../data';
-import { storyUrl } from '../story-url';
 import BlindspotBadge from './BlindspotBadge';
 import CoverageMeta from './CoverageMeta';
 import StoryImage from './StoryImage';
@@ -61,7 +60,7 @@ export default function StoryCard({
           click surface; the accessible name comes from the story title
           the card displays right next to it. */}
       <a
-        href={withBase(storyUrl(story))}
+        href={withBase(storyAddress(story).page)}
         aria-label={story.title}
         className="absolute inset-0 rounded-2xl"
       />
