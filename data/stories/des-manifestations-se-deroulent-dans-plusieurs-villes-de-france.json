@@ -6,6 +6,28 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "4962fc2352cf",
+      "outletId": "mediapart",
+      "headline": "À Paris, une manifestation pour «débrancher» l’empire Bolloré",
+      "url": "https://www.mediapart.fr/journal/france/121226/paris-une-manifestation-pour-debrancher-l-empire-bollore",
+      "publishedAt": "2026-12-12T18:28:20.000Z",
+      "imageUrl": "https://static.mediapart.fr/etmagine/default/files/2026/12/12/afp-20261212-e2bt7jg-v1-midres-francemediapoliticsprotest.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "ff01c1dba488",
+      "outletId": "le-jdd",
+      "headline": "Slogans hostiles, feux de poubelles : des milliers de manifestants défilent à Paris pour réclamer la fermeture de CNews",
+      "url": "https://www.lejdd.fr/Societe/slogans-hostiles-feux-de-poubelles-des-milliers-de-manifestants-defilent-a-paris-pour-reclamer-la-fermeture-de-cnews-191193",
+      "publishedAt": "2026-12-12T17:42:38.000Z",
+      "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/12/17/sipa_01320409_000026.jpg?VersionId=wf5nCEPAcUFGALHUIQThg29qDEx03yfA",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "d795a2542da8",
       "outletId": "le-monde",
       "headline": "Manifestation contre CNews : à Paris, plusieurs milliers de personnes demandent à l’Arcom de « débrancher » la chaîne de Vincent Bolloré",
@@ -52,20 +74,10 @@
     }
   ],
   "topicId": "11f623b5ff2f",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797012000000,
-      "end": 1797015600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797015600000,
       "end": 1797019200000,
@@ -292,23 +304,38 @@
       "counts": {
         "gauche": 2,
         "centre": 0,
+        "droite": 1
+      },
+      "total": 3
+    },
+    {
+      "start": 1797098400000,
+      "end": 1797102000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
         "droite": 0
       },
-      "total": 2
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Une coalition baptisée « CMort » a rassemblé plusieurs milliers de manifestants à Paris ainsi que dans plusieurs grandes villes, dont Marseille, Lyon et Nice.",
-      "Les participants réclament auprès de l'Arcom le « débranchement » de la chaîne d'information en continu du groupe Bolloré.",
-      "Les cortèges décrient la ligne éditoriale du média en affirmant qu'« ils attisent la haine pour vendre ».",
-      "Libération relève que la mobilisation intervient dans un climat d'hostilité accrue envers la chaîne depuis l'attentat de Trappes."
+      "Plusieurs milliers de manifestants se sont rassemblés samedi 12 décembre à Paris et dans plusieurs villes de France, à l'appel de la coalition « CMort », pour réclamer le débranchement de la chaîne CNews.",
+      "Les participants ont dénoncé la concentration des médias autour de l'empire Bolloré, la progression des discours d'extrême droite et une ligne éditoriale accusée d'attiser la haine.",
+      "Les cortèges ont réuni des profils variés dans une ambiance voulue solennelle et festive pour honorer les victimes du racisme."
+    ],
+    "droite": [
+      "Des milliers de manifestants ont défilé samedi 12 décembre à Paris pour réclamer la fermeture de CNews à l'appel d'une coalition d'associations et de mouvements d'extrême gauche.",
+      "Le cortège a été émaillé d'incidents, comprenant des slogans hostiles et des feux de poubelles.",
+      "Un important dispositif policier a été déployé pour protéger les locaux de la chaîne visée."
     ]
   },
   "differences": [
-    "Les médias de gauche adoptent un ton militant en reprenant les slogans de la coalition « CMort » et en insistant sur la contestation du modèle économique et éditorial de la chaîne de Vincent Bolloré."
+    "La gauche met l'accent sur les motivations militantes des manifestants contre l'empire Bolloré et la haine médiatique, en reprenant les mots d'ordre de la coalition.",
+    "La droite insiste sur les débordements urbains et les tensions en soulignant l'origine politique des organisateurs du rassemblement."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-12T18:01:36.450Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-12T19:01:25.935Z"
 }

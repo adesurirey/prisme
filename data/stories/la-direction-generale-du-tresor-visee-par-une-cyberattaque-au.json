@@ -6,6 +6,27 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "e4fda2d4b96a",
+      "outletId": "challenges",
+      "headline": "Ce que l’on sait de la nouvelle cyberattaque à Bercy, à la direction générale du Trésor",
+      "url": " https://www.challenges.fr/economie/ce-que-lon-sait-de-la-nouvelle-cyberattaque-a-bercy-a-la-direction-generale-du-tresor_647560 ",
+      "publishedAt": "2026-12-12T18:54:00.000Z",
+      "imageUrl": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66374.HR_1.jpg%3FVersionId%3Dydrm4xx_nXhXBwGJMyaKxiEcaP7YSTjT",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "5b3a8d0fbecd",
+      "outletId": "liberation",
+      "headline": "Bercy de nouveau victime d’une cyberattaque, après un vol de données massif cet été",
+      "url": "https://www.liberation.fr/economie/economie-numerique/bercy-de-nouveau-victime-dune-cyberattaque-apres-un-vol-de-donnees-massif-cet-ete-20261212_5WH2IPLJXRBQ5EM2EMGK4FDIWE/",
+      "publishedAt": "2026-12-12T18:20:15.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "61302839cfba",
       "outletId": "franceinfo",
       "headline": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
@@ -113,16 +134,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797012000000,
-      "end": 1797015600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797015600000,
       "end": 1797019200000,
@@ -352,6 +363,43 @@
         "droite": 4
       },
       "total": 7
+    },
+    {
+      "start": 1797098400000,
+      "end": 1797102000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le ministère de l'Économie et des Finances a subi une nouvelle intrusion informatique ciblant la direction générale du Trésor.",
+      "Plusieurs services de l'institution ont été mis « hors ligne » par précaution à la suite de cette attaque.",
+      "Ce nouvel incident s'inscrit dans un contexte délicat pour les services informatiques de Bercy, déjà touchés par un vol massif de données cet été.",
+      "La Commission nationale de l'informatique et des libertés venait de mettre en demeure la direction générale des finances publiques pour de nombreux manquements."
+    ],
+    "centre": [
+      "Une nouvelle cyberattaque a touché la direction générale du Trésor au ministère de l'Économie.",
+      "Plusieurs services ont été placés hors ligne de manière préventive après cet incident informatique.",
+      "Cette attaque survient après des intrusions survenues cet été qui avaient compromis les données de 700 000 contribuables."
+    ],
+    "droite": [
+      "La direction générale du Trésor a été visée par une cyberattaque dans la nuit du 9 au 10 décembre.",
+      "Des pirates ont exploité une faille critique liée à un logiciel Microsoft, selon un communiqué de Bercy.",
+      "Plusieurs services ont été mis hors ligne de manière préventive pour la durée des investigations.",
+      "TF1 Info précise que le ministère n'évoque pas de vol de données, tandis que Le JDD rappelle de précédentes intrusions à l'Éducation nationale."
+    ]
+  },
+  "differences": [
+    "La gauche insiste lourdement sur la récurrence des défaillances de sécurité à Bercy et replace immédiatement l'attaque dans le fil des mises en demeure de la Cnil.",
+    "Le centre livre un compte-rendu factuel et synthétique de l'incident et de ses conséquences immédiates sur la mise hors ligne des services.",
+    "La droite détaille précisément le mode opératoire des pirates et la faille Microsoft en s'appuyant sur le communiqué de Bercy, le centre droit veillant à préciser l'absence de vol de données documenté."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 11,
+  "summarizedAt": "2026-12-12T19:01:25.935Z"
 }
