@@ -6,15 +6,27 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "6744c57bd875",
+      "outletId": "bfmtv",
+      "headline": "Emmanuel Macron fait son mea culpa lors d'une tournée-bilan aux Antilles",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-emmanuel-macron-fait-son-mea-culpa-lors-d-une-tournee-bilan-aux-antilles_VN-202612120084.html",
+      "publishedAt": "2026-12-12T05:44:43.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JM3unh27eeobF7bPf7cxaaL5v0U=/0x0:1280x720/800x0/images/Emmanuel-Macron-fait-son-mea-culpa-lors-d-une-tournee-bilan-aux-Antilles-2400380.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "36522447ba3c",
       "outletId": "le-figaro",
       "headline": "«Pas à la hauteur» : aux Antilles, Emmanuel Macron fait son mea culpa",
       "url": "https://www.lefigaro.fr/politique/pas-a-la-hauteur-aux-antilles-emmanuel-macron-fait-son-mea-culpa-20261212",
       "publishedAt": "2026-12-12T03:48:46.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/12/d9a18e93d32a7051b74c78241c36ec7d5ad1bee31d28a61cfeeba81d944d3f1a.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "politics"
+      "section": "politics",
+      "everFrontPage": true
     },
     {
       "id": "a74dee1c0914",
@@ -187,16 +199,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796961600000,
-      "end": 1796965200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796965200000,
       "end": 1796968800000,
@@ -424,6 +426,26 @@
         "gauche": 0,
         "centre": 0,
         "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1797048000000,
+      "end": 1797051600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797051600000,
+      "end": 1797055200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
       },
       "total": 1
     }

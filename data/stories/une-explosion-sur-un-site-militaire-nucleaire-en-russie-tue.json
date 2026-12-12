@@ -307,5 +307,28 @@
       },
       "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Les États-Unis ont dépêché un avion renifleur en Europe pour collecter des gaz et résidus radioactifs.",
+      "Cette mission aérienne américaine intervient dans le sillage direct de l'explosion survenue sur un site nucléaire en Russie."
+    ],
+    "centre": [
+      "Un accident survenu dans un centre de recherche nucléaire russe a coûté la vie à plusieurs personnes.",
+      "Parmi les victimes de cette explosion figurent deux scientifiques qui participaient à une expérimentation militaire."
+    ],
+    "droite": [
+      "L'explosion du site Rosatom à Sarov a fait au moins six morts, selon des avis de décès examinés par Reuters.",
+      "Deux scientifiques réputés, Dmitri Gorkaïev et Ilia Gaïn, ont péri dans ce drame alors qu'ils planchaient sur des systèmes militaires expérimentaux.",
+      "Le centre de recherche dépend directement du ministère russe de la Défense."
+    ]
+  },
+  "differences": [
+    "Le camp gauche focalise son attention sur le plan géopolitique et technique en relayant le déploiement de l'avion renifleur américain.",
+    "Le camp centre opte pour une synthèse factuelle globale associant le centre de recherche nucléaire russe aux expérimentations militaires.",
+    "Le camp droite entre dans le détail de l'enquête menée par Reuters, nomme les scientifiques disparus et précise l'implication du ministère de la Défense."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-12T06:01:20.255Z"
 }
