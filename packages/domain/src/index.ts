@@ -293,12 +293,14 @@ export * from './instants.ts';
 // The sourced Outlet config (issue #2): Leanings with citations, readership,
 // verified feeds and TDM reservations. See docs/research/outlet-leanings.md.
 export * from './outlets.ts';
+// The Prism's reading rules on the Story page: Articles grouped per Outlet,
+// the default Summary tab and « Non couvert par … » — shared by both clients.
+export * from './prism.ts';
 // The Edition ranking key (issue #37, ADR-0009): shared by the Edition cut
 // and the archive pages (issue #99, ADR-0017).
 export * from './ranking.ts';
 // Redirects between Story URLs, written by the manual-merge CLI.
 export * from './redirect.ts';
-export * from './split-per-outlet.ts';
 // A Story's relative age (« 5 min », « 1h »; spelled out for the web hero).
 export * from './story-age.ts';
 export * from './story-file.ts';

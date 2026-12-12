@@ -134,7 +134,7 @@ _Avoid_: Rising story, hot story, viral
 ### Reading a story
 
 **Prism**:
-A Story seen through every Leaning at once: its Coverage, its Articles grouped by Coverage group, its Summaries and its Differences.
+A Story seen through every Leaning at once: its Coverage, its Articles (one group per Outlet, newest first), its Summaries per Coverage group and its Differences. Its reading rules — the Article grouping, the Summary tab that opens first, « Non couvert par … » — live in `packages/domain` (`prism.ts`); the web and the app lay them out, never re-derive them.
 _Avoid_: Analysis, breakdown
 
 **Story overview**:

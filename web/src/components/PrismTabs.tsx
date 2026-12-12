@@ -1,5 +1,11 @@
 import type { CoverageGroup, StorySummaries } from '@prisme/domain';
-import { coverageOrder, LEANING_LABELS } from '@prisme/domain';
+import {
+  coverageOrder,
+  defaultSummaryGroup,
+  LEANING_LABELS,
+  NOT_COVERED_LABELS,
+  summaryBullets,
+} from '@prisme/domain';
 import { useState } from 'react';
 import PrismeMark from './PrismeMark';
 
@@ -19,28 +25,9 @@ export default function PrismTabs(props: {
   differences: string[] | undefined;
 }) {
   const { counts, summaries, differences } = props;
-  // Default tab: Centre when it has a summary, else the first Leaning that
-  // covers the Story, else Gauche.
-  const hasSummary = (l: CoverageGroup): boolean =>
-    (summaries?.[l]?.length ?? 0) > 0;
-  const defaultTab = hasSummary('centre')
-    ? 'centre'
-    : (coverageOrder.find((l) => counts[l] > 0) ?? 'gauche');
-  const [active, setActive] = useState<CoverageGroup | 'comparaison'>(
-    defaultTab,
+  const [active, setActive] = useState<CoverageGroup | 'comparaison'>(() =>
+    defaultSummaryGroup(counts, summaries),
   );
-
-  /** French articles for the "Non couvert par …" line (issue #7 wording). */
-  const LEANING_ARTICLES: Record<CoverageGroup, string> = {
-    gauche: 'la gauche',
-    centre: 'le centre',
-    droite: 'la droite',
-  };
-
-  const bullets = (leaning: CoverageGroup): string[] | undefined => {
-    const stored = summaries?.[leaning];
-    return stored && stored.length > 0 ? stored : undefined;
-  };
 
   return (
     <div>
@@ -120,11 +107,11 @@ export default function PrismTabs(props: {
               )
             ) : counts[key] === 0 ? (
               <p className="text-[13px] text-muted">
-                Non couvert par {LEANING_ARTICLES[key]}
+                {NOT_COVERED_LABELS[key]}
               </p>
-            ) : bullets(key) ? (
+            ) : summaryBullets(summaries, key) ? (
               <ul className="flex list-disc flex-col gap-1.5 pl-5 text-[16px] leading-relaxed text-ink">
-                {bullets(key)!.map((bullet) => (
+                {summaryBullets(summaries, key)!.map((bullet) => (
                   <li key={bullet}>{bullet}</li>
                 ))}
               </ul>

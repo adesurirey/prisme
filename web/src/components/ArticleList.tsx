@@ -1,4 +1,8 @@
-import { type Article, newestFirst, type Outlet } from '@prisme/domain';
+import {
+  type Article,
+  groupArticlesByOutlet,
+  type Outlet,
+} from '@prisme/domain';
 import { Fragment, useId, useState } from 'react';
 import ArticleRow from './ArticleRow';
 import PaywallBadge from './PaywallBadge';
@@ -10,7 +14,8 @@ import StoryImage from './StoryImage';
  * articles after its freshest one are prerendered into the HTML but hidden
  * behind a disclosure row placed right after that Outlet’s head row (the
  * skills.sh "+N more from …" pattern; indexable without JavaScript). The
- * Leaning dot travels on each row — see ArticleRow.
+ * Leaning dot travels on each row — see ArticleRow. The grouping is the
+ * Prism's rule, groupArticlesByOutlet in @prisme/domain, shared with the app.
  *
  * The toggle is a plain disclosure row: muted text — the follow-up count
  * plus the Outlet’s name — with a chevron that flips when open, and no
@@ -25,26 +30,9 @@ export default function ArticleList({
   outlets: Outlet[];
 }) {
   const byId = new Map(outlets.map((o) => [o.id, o]));
-  const sorted = [...articles].sort(newestFirst);
-  // One group per Outlet: its freshest Article keeps its place in the
-  // recency order and carries the Outlet’s remaining Articles as hidden
-  // follow-ups; follow-up rows never appear in the top-level flow.
-  const seen = new Set<string>();
-  const rows = sorted
-    .filter((article) => {
-      const first = !seen.has(article.outletId);
-      if (first) seen.add(article.outletId);
-      return first;
-    })
-    .map((article) => ({
-      article,
-      followUps: sorted.filter(
-        (a) => a.outletId === article.outletId && a !== article,
-      ),
-    }));
   return (
     <ul>
-      {rows.map(({ article, followUps }) => (
+      {groupArticlesByOutlet(articles).map(({ article, followUps }) => (
         <Fragment key={article.id}>
           <Row article={article} byId={byId} />
           {followUps.length > 0 && (

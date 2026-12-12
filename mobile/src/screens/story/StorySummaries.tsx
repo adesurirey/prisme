@@ -18,9 +18,12 @@ import {
   type CoverageGroup,
   coverageCounts,
   coverageOrder,
+  defaultSummaryGroup,
   LEANING_LABELS,
+  NOT_COVERED_LABELS,
   type Outlet,
   type Story,
+  summaryBullets,
 } from '@prisme/domain';
 import type { SegmentedControlProps } from '@react-native-segmented-control/segmented-control';
 import SegmentedControlPkg from '@react-native-segmented-control/segmented-control';
@@ -40,13 +43,7 @@ import { PrismeMark } from '@/chrome/PrismeMark';
 import { useRipple, useTheme } from '@/theme';
 
 import { BulletList, Paragraph } from './BulletList';
-import {
-  CONTROL_HEIGHT,
-  defaultGroup,
-  isWideLayout,
-  NOT_COVERED,
-  summaryBullets,
-} from './prism';
+import { CONTROL_HEIGHT, isWideLayout } from './prism-layout';
 
 // The lib declares its class through a NativeMethods mixin that TS 6's
 // JSX element typing rejects; the runtime value is the real component
@@ -76,7 +73,7 @@ export function StorySummaries({
   const counts = coverageCounts(story.articles, outletsById);
   // The reader's pick wins; until then the default follows the Story.
   const [picked, setPicked] = useState<Tab | null>(null);
-  const active = picked ?? defaultGroup(counts, summaries);
+  const active = picked ?? defaultSummaryGroup(counts, summaries);
   const ripple = useRipple();
   // The web's `sm:` breakpoint: control and button share a row.
   const wide = isWideLayout(useWindowDimensions().width);
@@ -128,7 +125,7 @@ export function StorySummaries({
             }
             backgroundColor="transparent"
             tintColor={
-              theme[comparing ? defaultGroup(counts, summaries) : active]
+              theme[comparing ? defaultSummaryGroup(counts, summaries) : active]
             }
             fontStyle={{ color: theme.muted, fontSize: 14 }}
             activeFontStyle={{
@@ -229,7 +226,7 @@ function GroupPanel({
   covered: boolean;
   bullets: string[] | undefined;
 }) {
-  if (!covered) return <Muted>{NOT_COVERED[group]}</Muted>;
+  if (!covered) return <Muted>{NOT_COVERED_LABELS[group]}</Muted>;
   if (bullets == null) return <Muted>Résumé indisponible.</Muted>;
   return <BulletList bullets={bullets} />;
 }
