@@ -6,6 +6,41 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "32bd0bcb84f5",
+      "outletId": "ouest-france",
+      "headline": "Des manifestations pour « débrancher CNews : point d’orgue, ce samedi, d’une semaine d’actions contre « l’empire Bolloré »",
+      "url": "https://www.ouest-france.fr/medias/des-manifestations-pour-debrancher-cnews-point-dorgue-ce-samedi-dune-semaine-dactions-contre-lempire-bollore-51d6aa64-f639-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-12T19:53:19.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDE2M2I2Nzg4YmRlYTQ5MzVkOTlkZDA3YzQ1NWNkZjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f876f1ed941b4ad92bb35a2b615947526d05365cf264fd93c306930d84c12932",
+      "frontPage": true,
+      "kind": "news",
+      "section": "culture",
+      "everFrontPage": true
+    },
+    {
+      "id": "efd6813c4940",
+      "outletId": "ouest-france",
+      "headline": "Deux manifestations sous haute surveillance au Mans : sans défilé, antifascistes et collectif du Souvenir vendéen ne se sont pas croisés",
+      "url": "https://www.ouest-france.fr/societe/manifestation/deux-manifestations-sous-haute-surveillance-au-mans-sans-defile-antifascistes-et-collectif-du-souvenir-vendeen-ne-se-sont-pas-croises-51adeb2e-f643-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-12T19:46:49.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTljYjhjZTc0OTNmZTEwMzMzNGMyZWVlN2RkYmUwOTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b96bcb34618069d85196f3e490060661f5f13578a7738930bfe984eb481750da",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
+      "id": "df520f6c2fbe",
+      "outletId": "huffpost",
+      "headline": "« C News C Nul » : ils ont manifesté pour demander à l’Arcom de « débrancher » la chaîne de télévision",
+      "url": "https://www.huffingtonpost.fr/france/article/c-news-c-nul-ils-ont-manifeste-pour-demander-a-l-arcom-de-debrancher-la-chaine-de-television_373364.html",
+      "publishedAt": "2026-12-12T19:13:35.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/12/440/0/8457/4757/0/0/60/0/c2fc02f_upload-1-hht4to1ah57u-afp-20261212-e2bu77a-v1-highres-francemediapoliticsprotest.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "4962fc2352cf",
       "outletId": "mediapart",
       "headline": "À Paris, une manifestation pour «débrancher» l’empire Bolloré",
@@ -74,20 +109,10 @@
     }
   ],
   "topicId": "11f623b5ff2f",
-  "titledArticleCount": 6,
+  "titledArticleCount": 9,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797015600000,
-      "end": 1797019200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797019200000,
       "end": 1797022800000,
@@ -317,25 +342,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797102000000,
+      "end": 1797105600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 2,
+        "droite": 0
+      },
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Plusieurs milliers de manifestants se sont rassemblés samedi 12 décembre à Paris et dans plusieurs villes de France, à l'appel de la coalition « CMort », pour réclamer le débranchement de la chaîne CNews.",
-      "Les participants ont dénoncé la concentration des médias autour de l'empire Bolloré, la progression des discours d'extrême droite et une ligne éditoriale accusée d'attiser la haine.",
-      "Les cortèges ont réuni des profils variés dans une ambiance voulue solennelle et festive pour honorer les victimes du racisme."
+      "Plusieurs milliers de personnes ont manifesté dans différentes villes pour exhorter l'Arcom à retirer l'autorisation d'émettre de CNews.",
+      "Le collectif « C Mort » était à l'origine de cette mobilisation d'une semaine contre l'influence de Vincent Bolloré.",
+      "Les participants ont dénoncé la concentration des médias, la progression des discours d'extrême droite et une chaîne qui « attise la haine pour vendre ».",
+      "À Paris, le cortège s'est rassemblé près du siège de la chaîne dans une ambiance à la fois solennelle et festive."
+    ],
+    "centre": [
+      "Le collectif « C Mort » a mobilisé plusieurs milliers de manifestants pour réclamer le retrait de la fréquence TNT de CNews.",
+      "Ces rassemblements constituent le point d'orgue d'une semaine d'actions menée contre l'empire du milliardaire Vincent Bolloré.",
+      "Des cortèges ont convergé à Paris ainsi que dans d'autres villes comme Marseille, Lyon et Nice.",
+      "Au Mans, la préfecture a encadré sous haute surveillance deux manifestations distinctes et opposées qui se sont déroulées sans heurts."
     ],
     "droite": [
-      "Des milliers de manifestants ont défilé samedi 12 décembre à Paris pour réclamer la fermeture de CNews à l'appel d'une coalition d'associations et de mouvements d'extrême gauche.",
-      "Le cortège a été émaillé d'incidents, comprenant des slogans hostiles et des feux de poubelles.",
-      "Un important dispositif policier a été déployé pour protéger les locaux de la chaîne visée."
+      "Une coalition d'associations et de mouvements d'extrême gauche a rassemblé plusieurs milliers de personnes à Paris.",
+      "Le cortège a défilé pour réclamer la fermeture de CNews sous des slogans hostiles.",
+      "Le rassemblement a été marqué par des incidents, notamment des feux de poubelles.",
+      "Un important dispositif policier a été déployé pour protéger les locaux de la chaîne."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur les motivations militantes des manifestants contre l'empire Bolloré et la haine médiatique, en reprenant les mots d'ordre de la coalition.",
-    "La droite insiste sur les débordements urbains et les tensions en soulignant l'origine politique des organisateurs du rassemblement."
+    "La gauche met l'accent sur la légitimité de la contestation citoyenne contre les dérives médiatiques et l'extrême droite, en soulignant le caractère festif et solennel du mouvement.",
+    "Le centre adopte un ton factuel et institutionnel, décrivant l'ampleur nationale du mouvement contre l'empire Bolloré tout en soulignant les mesures de sécurité prises par les autorités.",
+    "La droite se focalise sur l'origine politique des organisateurs, qualifiés de mouvement d'extrême gauche, et insiste sur les tensions, les slogans hostiles et les incidents urbains."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-12T19:01:25.935Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-12T20:01:26.923Z"
 }

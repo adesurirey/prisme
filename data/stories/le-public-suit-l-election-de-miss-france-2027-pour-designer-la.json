@@ -6,6 +6,18 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "ba9ccab3b640",
+      "outletId": "le-figaro",
+      "headline": "EN DIRECT - Suivez l’élection de Miss France 2027 sur TF1 pour la succession à Hinaupoko Devèze",
+      "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212",
+      "publishedAt": "2026-12-12T19:57:12.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/12/0e01f954ebb8267af02beed14cf6a7537354e710fab8443ce4be7ee838e60d01.jpg",
+      "frontPage": true,
+      "kind": "live",
+      "section": "culture",
+      "everFrontPage": true
+    },
+    {
       "id": "aa501079e409",
       "outletId": "le-parisien",
       "headline": "DIRECT. Miss France 2027 : qui succédera à Hinaupoko Devèze ? Suivez l’élection avec nous",
@@ -29,7 +41,7 @@
     }
   ],
   "topicId": "4ecaba84fc33",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "culture",
   "everInEdition": true,
   "activity": [
@@ -269,9 +281,26 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Le public est invité à suivre le déroulement de la cérémonie et la succession d'Hinaupoko Devèze en direct.",
+      "L'événement se déroule à la Futuroscope Arena de Poitiers le samedi 12 décembre, avec les favorites Miss Nord-pas-de-Calais et Miss Île-de-France."
+    ],
+    "droite": [
+      "Le concours de beauté est retransmis en direct sur TF1 le samedi 12 décembre depuis le Futuroscope à Poitiers.",
+      "Le Figaro TV Magazine commente la soirée pour désigner la successeure d'Hinaupoko Devèze."
+    ]
+  },
+  "differences": [
+    "Le centre mise sur un format de suivi direct interactif en soulignant les favorites régionales en compétition.",
+    "La droite adopte un angle médiatique traditionnel en se focalisant sur la retransmission télévisée par TF1 et la couverture de sa rédaction."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-12T20:01:26.923Z"
 }

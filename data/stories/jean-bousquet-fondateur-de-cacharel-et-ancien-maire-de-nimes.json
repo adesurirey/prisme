@@ -6,6 +6,17 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "e0f087e39771",
+      "outletId": "tf1-info",
+      "headline": "\"Il nous a appris à oser\" : Cacharel rend hommage à son fondateur, Jean Bousquet, mort à 94 ans",
+      "url": "https://www.tf1info.fr/culture/il-nous-a-appris-a-oser-cacharel-rend-hommage-a-son-fondateur-jean-bousquet-mort-a-94-ans-2481562.html",
+      "publishedAt": "2026-12-12T19:03:21.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/720/480/jean-bousquet-cacharel-nimes-septembre-2016-06da8c-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "7f736dea8976",
       "outletId": "le-parisien",
       "headline": "Disparition de Jean Bousquet, fondateur de Cacharel et ex-maire de Nîmes, à 94 ans",
@@ -23,7 +34,7 @@
       "url": "https://www.lefigaro.fr/politique/mort-de-jean-bousquet-le-fondateur-de-cacharel-et-ancien-maire-de-nimes-20261212",
       "publishedAt": "2026-12-12T18:41:18.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1200x800_crop/2026/12/12/aa960fdc2f9af7622bdf6776b284a1756e15ca1b7edfce91924600cc8f94f1ca.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
@@ -41,7 +52,7 @@
     }
   ],
   "topicId": "23621cfd5075",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -281,26 +292,28 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "centre": [
-      "Le créateur de la marque Cacharel et ex-édile de Nîmes est décédé à l'âge de 94 ans.",
-      "L'ancien dirigeant a également présidé le club de football Nîmes Olympique de 1982 à 1995."
+      "Le créateur de mode et ancien maire de Nîmes Jean Bousquet est décédé à l'âge de 94 ans.",
+      "La maison Cacharel salue la mémoire d'un entrepreneur qualifié de « visionnaire infatigable ».",
+      "L'ancien élu a également présidé le club de football Nîmes Olympique de 1982 à 1995."
     ],
     "droite": [
-      "Le fondateur de Cacharel et ancien maire de Nîmes est mort à l'âge de 94 ans.",
-      "Il laisse derrière lui une double carrière d'entrepreneur de mode, marquée par le succès du parfum Anaïs Anaïs, et d'homme politique local qu'il a exercée durant douze ans."
+      "Jean Bousquet s'est éteint à l'âge de 94 ans après avoir mené de front une carrière d'entrepreneur et d'élu local.",
+      "Le fondateur de la marque Cacharel a marqué l'industrie textile grâce au succès mondial de ses imprimés fleuris et de ses parfums.",
+      "Il a exercé les fonctions de premier édile de la ville de Nîmes pendant une période de douze années consécutives."
     ]
   },
   "differences": [
-    "Le camp centre met en avant sa dimension de dirigeant sportif en le qualifiant de figure historique du club de football nîmois.",
-    "Le camp droite insiste sur sa double réussite d'entrepreneur mondialement connu dans la mode et de responsable politique local."
+    "Le camp du centre met particulièrement en lumière l'ensemble des facettes de la personnalité disparue, en insistant sur son rôle à la tête du club de football local pour illustrer son empreinte dans la vie de la cité.",
+    "La droite privilégie une approche biographique classique qui met en valeur la double réussite professionnelle de l'entrepreneur, depuis le succès international de sa maison de couture jusqu'à ses mandats politiques locaux."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-12T19:01:25.935Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-12T20:01:26.923Z"
 }

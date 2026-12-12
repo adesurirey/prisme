@@ -23,7 +23,7 @@
       "url": "https://www.lefigaro.fr/faits-divers/alcoolemie-mobile-passe-judiciaire-de-la-victime-le-point-sur-l-enquete-sur-la-mort-de-valentin-20261212",
       "publishedAt": "2026-12-12T14:03:27.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/12/2c6992d09484dcfeb9d788433872c79c3db05d1ae324b376447534f8f6720392.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -46,7 +46,7 @@
       "url": "https://www.lefigaro.fr/faits-divers/gard-un-rassemblement-non-declare-en-hommage-a-valentin-interdit-dimanche-20261212",
       "publishedAt": "2026-12-12T11:43:16.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/12/5da0dadd038af53e5beee2711a58423914825e8438d520ff114a106647f39a20.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "society",
       "everFrontPage": true
@@ -297,5 +297,22 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Le Parisien indique que Valentin avait un casier judiciaire et précise que la piste du mobile raciste a été écartée par les enquêteurs."
+    ],
+    "droite": [
+      "Le Figaro précise que la victime faisait l'objet d'une plainte pour des faits de viol commis lors de fêtes votives en 2024 et détaille l'état de l'enquête concernant l'alcoolémie et le mobile.",
+      "CNews et Le Figaro rapportent que la préfète du Gard a interdit la marche prévue dimanche pour Valentin à la suite d'appels lancés par des groupuscules d'extrême droite.",
+      "La presse de droite souligne que l'événement n'avait pas fait l'objet d'une déclaration préalable auprès des services préfectoraux."
+    ]
+  },
+  "differences": [
+    "Le centre se focalise sur les antécédents judiciaires de la victime et l'infirmation du mobile raciste par l'enquête.",
+    "La droite met en avant les détails de l'enquête policière, notamment le passé judiciaire et les accusations visant la victime, ainsi que l'interdiction préfectorale motivée par les risques de troubles à l'ordre public liés à des appels d'extrême droite."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-12T20:01:26.923Z"
 }
