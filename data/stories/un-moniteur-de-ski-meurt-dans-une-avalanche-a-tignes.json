@@ -1,10 +1,32 @@
 {
   "id": "e75d489cbea3",
   "slug": "un-moniteur-de-ski-meurt-dans-une-avalanche-a-tignes",
-  "title": "Un moniteur de ski meurt dans une avalanche à Tignes",
+  "title": "Un moniteur de ski de 30 ans retrouvé mort à Tignes après une possible avalanche",
   "createdAt": "2026-12-12T11:01:24.554Z",
   "storyDay": "2026-12-12",
   "articles": [
+    {
+      "id": "f2f5b7d517c9",
+      "outletId": "le-parisien",
+      "headline": "Un moniteur de ski âgé de 30 ans parti seul en hors-piste retrouvé mort à Tignes",
+      "url": "https://www.leparisien.fr/faits-divers/un-moniteur-de-ski-age-de-30-ans-parti-seul-en-hors-piste-retrouve-mort-a-tignes-12-12-2026-KMNSKDU2MNC7VMK3EXXYESIQSI.php",
+      "publishedAt": "2026-12-12T12:01:24.153Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "cb6a968dcfa8",
+      "outletId": "tf1-info",
+      "headline": "Savoie : un moniteur de ski âgé de 30 ans retrouvé mort à Tignes",
+      "url": "https://www.tf1info.fr/justice-faits-divers/savoie-un-moniteur-de-ski-age-de-30-ans-retrouve-mort-a-tignes-2481503.html",
+      "publishedAt": "2026-12-12T11:44:55.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/682/insigne-gendarmerie-sauvetage-montagne-2026-f478a4-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "d11f1839e91a",
       "outletId": "le-figaro",
@@ -24,7 +46,7 @@
       "url": "https://www.ouest-france.fr/meteo/avalanche/un-moniteur-de-ski-age-de-30-ans-retrouve-mort-a-tignes-victime-possible-dune-avalanche-lors-dune-sortie-en-hors-piste-675c0b3c-f615-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-12T10:32:59.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2E1ZDkwNGQyNTZlZWVmNjE2NzEzYjE1ZDgyZGMxMjU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c6f9ac6fb8efe6d94f4a73dc693ad24eadea82d35ef2abba3d5d51f74fa448cc",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -53,30 +75,10 @@
     }
   ],
   "topicId": "e75d489cbea3",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1796986800000,
-      "end": 1796990400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1796990400000,
-      "end": 1796994000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1796994000000,
       "end": 1796997600000,
@@ -296,6 +298,45 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1797073200000,
+      "end": 1797076800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1797076800000,
+      "end": 1797080400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Un moniteur de ski de 30 ans a été retrouvé sans vie à Tignes dans la nuit de vendredi à samedi.",
+      "Le professionnel était parti seul pour une session de hors-piste.",
+      "L'accident fait suite à d'importantes chutes de neige survenues récemment dans les Alpes."
+    ],
+    "droite": [
+      "Un moniteur de l'école de ski âgé de 30 ans est mort à Tignes après une sortie en hors-piste en fin d'après-midi.",
+      "Le corps a été découvert vers 3 heures du matin par le service des pistes à la suite de l'alerte donnée par ses collègues.",
+      "Les autorités privilégient la piste d'une avalanche pour expliquer le décès."
+    ]
+  },
+  "differences": [
+    "La presse du centre se concentre sur les conditions nivologiques générales des dernières semaines pour contextualiser le drame.",
+    "La presse de droite détaille davantage le déroulement des recherches menées avec le service des pistes et précise l'école d'origine de la victime."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-12T12:01:24.153Z"
 }
