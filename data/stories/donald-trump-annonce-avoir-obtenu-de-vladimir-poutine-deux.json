@@ -6,6 +6,29 @@
   "storyDay": "2026-12-11",
   "articles": [
     {
+      "id": "2a627c6885ae",
+      "outletId": "le-parisien",
+      "headline": "Guerre en Ukraine : Trump se dit confiant dans le fait que Poutine va cesser d’intensifier son offensive",
+      "url": "https://www.leparisien.fr/international/guerre-en-ukraine-trump-se-dit-confiant-dans-le-fait-que-poutine-va-cesser-dintensifier-son-offensive-12-12-2026-CYQ7JHY7UJGBRDVGAHFNEGZQMI.php",
+      "publishedAt": "2026-12-12T22:01:25.403Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "dd717bebbdcf",
+      "outletId": "ouest-france",
+      "headline": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d’intensifier la guerre en Ukraine",
+      "url": "https://www.ouest-france.fr/europe/ukraine/donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-dintensifier-la-guerre-en-ukraine-b6c40dae-f66b-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-12T21:11:43.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDIyNWI4MTExYzhlNzRmYjdhNTBmZjc0MjJmYzVlZGY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5d714d6f9b65c71c6d3e2695ebbf534bac98068f903b666867e02b0534e4306b",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "9858cc265a17",
       "outletId": "bfmtv",
       "headline": "\"Il va arrêter\": Donald Trump affirme être confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine",
@@ -34,9 +57,10 @@
       "url": "https://www.lefigaro.fr/international/il-va-arreter-donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-d-intensifier-la-guerre-en-ukraine-20261212",
       "publishedAt": "2026-12-12T18:55:31.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/12/8c2670a32f3f7764c029c8758dae9be25377f832394a4fb2200d81320750ff29.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "world"
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "2e418773cbaa",
@@ -593,6 +617,36 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1797105600000,
+      "end": 1797109200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797109200000,
+      "end": 1797112800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1797112800000,
+      "end": 1797116400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
