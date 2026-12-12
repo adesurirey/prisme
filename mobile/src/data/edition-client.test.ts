@@ -1,4 +1,4 @@
-import type { Edition, Story } from '@prisme/domain';
+import { type Edition, type Story, storyAddress } from '@prisme/domain';
 import fixtureEdition from './__fixtures__/edition.json';
 import fixtureOutlets from './__fixtures__/outlets.json';
 import {
@@ -349,7 +349,12 @@ describe('EditionClient.revalidate', () => {
 
 const DAY = '2026-11-09';
 const SLUG = 'vieux-sujet';
-const URL_JSON = `https://example.test/${DAY}/${SLUG}.json`;
+/** The app's half of the address contract (ADR-0043): it caches under the
+ *  Story's address key and fetches its data path — the very path the web
+ *  build is pinned to emit (web/src/build-output.test.ts). */
+const keyOf = (slug: string) => storyAddress({ storyDay: DAY, slug }).key;
+const KEY = keyOf(SLUG);
+const URL_JSON = `https://example.test${storyAddress({ storyDay: DAY, slug: SLUG }).data}`;
 
 function aStory(slug = SLUG, extra: Partial<Story> = {}): Story {
   return {
@@ -400,7 +405,7 @@ describe('EditionClient.resolveStory', () => {
     // One request, to the page's path plus .json, unconditional.
     expect(fetchText).toHaveBeenCalledTimes(1);
     expect(fetchText).toHaveBeenCalledWith(URL_JSON, null);
-    expect(storyCache.entries.get(`${DAY}/${SLUG}`)).toEqual({
+    expect(storyCache.entries.get(KEY)).toEqual({
       etag: '"s1"',
       body: JSON.stringify(aStory()),
     });
@@ -415,7 +420,7 @@ describe('EditionClient.resolveStory', () => {
 
   it('a cached Story reads without the network, then a 304 keeps it', async () => {
     const { storyCache, client, fetchText } = setup();
-    storyCache.entries.set(`${DAY}/${SLUG}`, {
+    storyCache.entries.set(KEY, {
       etag: '"s1"',
       body: JSON.stringify(aStory()),
     });
@@ -435,13 +440,13 @@ describe('EditionClient.resolveStory', () => {
     const { storyCache, client } = setup();
     expect(await client.readStoryCache(DAY, SLUG)).toBeNull();
 
-    storyCache.entries.set(`${DAY}/${SLUG}`, { etag: null, body: '{nope' });
+    storyCache.entries.set(KEY, { etag: null, body: '{nope' });
     expect(await client.readStoryCache(DAY, SLUG)).toBeNull();
   });
 
   it('a 200 replaces the cached Story', async () => {
     const { storyCache, client, fetchText } = setup();
-    storyCache.entries.set(`${DAY}/${SLUG}`, {
+    storyCache.entries.set(KEY, {
       etag: '"s1"',
       body: JSON.stringify(aStory()),
     });
@@ -451,7 +456,7 @@ describe('EditionClient.resolveStory', () => {
     const result = await client.resolveStory(DAY, SLUG, null);
 
     expect(result).toEqual({ kind: 'found', story: grown });
-    expect(storyCache.entries.get(`${DAY}/${SLUG}`)).toEqual({
+    expect(storyCache.entries.get(KEY)).toEqual({
       etag: '"s2"',
       body: JSON.stringify(grown),
     });
@@ -459,11 +464,11 @@ describe('EditionClient.resolveStory', () => {
 
   it('a 404 is gone, and the cache entry is dropped', async () => {
     const { storyCache, client, fetchText } = setup();
-    storyCache.entries.set(`${DAY}/${SLUG}`, {
+    storyCache.entries.set(KEY, {
       etag: '"s1"',
       body: JSON.stringify(aStory()),
     });
-    storyCache.order = [`${DAY}/${SLUG}`];
+    storyCache.order = [KEY];
     fetchText.mockResolvedValue({ status: 404, etag: null, body: null });
 
     const result = await client.resolveStory(DAY, SLUG, null);
@@ -476,7 +481,7 @@ describe('EditionClient.resolveStory', () => {
 
   it('a network failure keeps the cached Story', async () => {
     const { storyCache, client, fetchText } = setup();
-    storyCache.entries.set(`${DAY}/${SLUG}`, {
+    storyCache.entries.set(KEY, {
       etag: '"s1"',
       body: JSON.stringify(aStory()),
     });
@@ -490,7 +495,7 @@ describe('EditionClient.resolveStory', () => {
 
   it('a server error keeps the cached Story', async () => {
     const { storyCache, client, fetchText } = setup();
-    storyCache.entries.set(`${DAY}/${SLUG}`, {
+    storyCache.entries.set(KEY, {
       etag: '"s1"',
       body: JSON.stringify(aStory()),
     });
@@ -533,7 +538,7 @@ describe('EditionClient.resolveStory', () => {
 
   it('a malformed body keeps the cached Story', async () => {
     const { storyCache, client, fetchText } = setup();
-    storyCache.entries.set(`${DAY}/${SLUG}`, {
+    storyCache.entries.set(KEY, {
       etag: '"s1"',
       body: JSON.stringify(aStory()),
     });
@@ -543,7 +548,7 @@ describe('EditionClient.resolveStory', () => {
       kind: 'found',
       story: aStory(),
     });
-    expect(storyCache.entries.get(`${DAY}/${SLUG}`)?.etag).toBe('"s1"');
+    expect(storyCache.entries.get(KEY)?.etag).toBe('"s1"');
   });
 
   it('passes the activity bins through untouched — and their absence too', async () => {
@@ -593,9 +598,9 @@ describe('EditionClient.resolveStory', () => {
     await open('trois');
 
     expect([...storyCache.entries.keys()].sort()).toEqual([
-      `${DAY}/trois`,
-      `${DAY}/un`,
+      keyOf('trois'),
+      keyOf('un'),
     ]);
-    expect(storyCache.order).toEqual([`${DAY}/un`, `${DAY}/trois`]);
+    expect(storyCache.order).toEqual([keyOf('un'), keyOf('trois')]);
   });
 });

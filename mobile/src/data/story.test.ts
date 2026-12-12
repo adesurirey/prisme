@@ -1,14 +1,14 @@
 import type { Edition, Story } from '@prisme/domain';
 import fixtureEdition from './__fixtures__/edition.json';
 
-import { findStory, storyWebUrl } from './story';
+import { findStory } from './story';
 
 /** The #179 fixture Edition — the same artifact shape the app fetches. */
 function theEdition(): Edition {
   return fixtureEdition as unknown as Edition;
 }
 
-/** A minimal Story — the fields findStory/storyWebUrl read, fully typed. */
+/** A minimal Story — the fields findStory reads, fully typed. */
 function aStory(id: string, slug: string): Story {
   return {
     id,
@@ -50,14 +50,5 @@ describe('the story seam (issues #199, #204)', () => {
 
   test('findStory misses a path the Edition does not carry', () => {
     expect(findStory('2026-11-10', 'inconnu', theEdition())).toBeNull();
-  });
-
-  test('storyWebUrl builds the story page URL — the share target', () => {
-    expect(
-      storyWebUrl({
-        storyDay: '2026-11-10',
-        slug: 'budget-2027-en-commission',
-      }),
-    ).toBe('https://leprisme.info/2026-11-10/budget-2027-en-commission/');
   });
 });

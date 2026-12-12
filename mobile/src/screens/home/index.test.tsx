@@ -154,7 +154,7 @@ describe('Home', () => {
       })[0],
     );
     expect(mockPush).toHaveBeenCalledWith(
-      '/2026-11-10/budget-2027-en-commission',
+      '/2026-11-10/budget-2027-en-commission/',
     );
   });
 
@@ -641,7 +641,7 @@ describe('Home', () => {
       );
 
       expect(mockPush).toHaveBeenCalledWith(
-        '/2026-11-10/budget-2027-en-commission',
+        '/2026-11-10/budget-2027-en-commission/',
       );
     });
   });

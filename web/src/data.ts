@@ -99,9 +99,10 @@ export async function loadAllStoryFiles(): Promise<Story[]> {
  * single list, so the page and the JSON appear and disappear together — the
  * never-in-Edition deletion (issue #75) and merges prune both.
  *
- * The URL is the Story's own day (fixed at creation, ADR-0017), never the
- * day the reader is browsing; a backfill Story shown on the home today
- * links under its own day.
+ * The paths are the Story's address (`storyAddress`, @prisme/domain): the
+ * route files `[date]/[slug]` turn these params into its `page` and `data`,
+ * and build-output.test.ts pins that the build emits exactly there — the
+ * paths the app fetches (ADR-0043).
  */
 export async function storyStaticPaths() {
   const stories = await loadAllStoryFiles();

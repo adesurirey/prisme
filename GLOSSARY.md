@@ -111,6 +111,10 @@ _Avoid_: Ranking, leaderboard, most-read
 The one Publication day (Europe/Paris) a Story belongs to — the day of its founding Article, fixed when the Story is created. It keys the Story's URL, its archive page and the Episode age window; which Articles may join is governed by the Ingestion window, not by the day (ADR-0026, ADR-0027).
 _Avoid_: Story date, day of the story
 
+**Story address**:
+Where a Story is published, from its Story day and slug: its page `/<storyDay>/<slug>/`, its data `/<storyDay>/<slug>.json` (the page's sibling, ADR-0044), and the bare `<storyDay>/<slug>` key the app caches it under. The contract between the web build and the app (ADR-0043): `storyAddress` in `packages/domain` is its only source, and a build test pins that the site emits there. Fixed for life, like the slug and the Story day.
+_Avoid_: Story URL (only for the absolute `https://leprisme.info/…` form), story path
+
 **Ingestion window**:
 The period, from a Story's founding, during which the Story still accepts Articles: `[founding, min(max(founding + 24h, newest + 12h), founding + 72h)]` in instant arithmetic, where the founding instant is the earliest `publishedAt` among its Articles and the newest its latest (ADR-0027, ADR-0033). Every Story gets at least one full day; while coverage continues, each new Article extends the Story by 12 hours — but no Story ingests past 72 hours from its founding, however continuous the coverage. A silence longer than the extension, or the ceiling, closes the Story, permanently.
 _Avoid_: Grace period, closing time, 06:00 rule

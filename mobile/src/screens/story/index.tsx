@@ -31,14 +31,19 @@
  * from the first frame and on the dead-end states alike.
  */
 
-import { parseSummarizedAt, type Story as StoryModel } from '@prisme/domain';
+import {
+  parseSummarizedAt,
+  type Story as StoryModel,
+  storyAddress,
+} from '@prisme/domain';
 import { useRouter } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { ScreenHeader } from '@/chrome/ScreenHeader';
 import { useEdition } from '@/data/edition';
-import { findStory, storyWebUrl } from '@/data/story';
+import { ARTIFACT_BASE_URL } from '@/data/site';
+import { findStory } from '@/data/story';
 import { useTheme } from '@/theme';
 import { useReadBaseline } from '@/trending/read-baseline';
 
@@ -164,7 +169,9 @@ export function Story({ day, slug }: { day: string; slug: string }) {
   // The page has left its top — Android's bar shows its hairline.
   const [scrolled, setScrolled] = useState(false);
 
-  const webUrl = storyWebUrl({ storyDay: day, slug });
+  // The Story page on the static site — what the share sheet offers
+  // (issue #199) and what « Lire sur leprisme.info » opens (issue #204).
+  const webUrl = `${ARTIFACT_BASE_URL}${storyAddress({ storyDay: day, slug }).page}`;
 
   return (
     <View style={[styles.container, { backgroundColor: theme.canvas }]}>

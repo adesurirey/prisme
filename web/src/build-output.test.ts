@@ -46,7 +46,11 @@ import {
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import type { Story } from '@prisme/domain';
-import { foundingInstant, OUTLETS_CHECKED_AT } from '@prisme/domain';
+import {
+  foundingInstant,
+  OUTLETS_CHECKED_AT,
+  storyAddress,
+} from '@prisme/domain';
 import { formatParisDate } from '@prisme/format';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { loadEdition } from './data';
@@ -490,7 +494,7 @@ describe('card founding time (issue #136, ADR-0029)', () => {
 describe('coverage chronology (ADR-0032)', () => {
   it("ships the Story's life chart on the Story page — and only there", async () => {
     const story = edition.stories[0]!;
-    const page = await readDist(`${story.storyDay}/${story.slug}/index.html`);
+    const page = await readDist(`${storyAddress(story).page}index.html`);
     // The chart: a stacked SVG with a native <title> per bin and the
     // span aria line — prerendered, no client script.
     expect(page).toContain('<svg');
@@ -532,19 +536,19 @@ describe('SEO head tags (robots, sitemap, canonical, OG/Twitter, JSON-LD)', () =
     expect(doomed).toBeDefined();
     const sitemap = await readDist('sitemap-0.xml');
     expect(sitemap).not.toContain(
-      `<loc>https://leprisme.info/${doomed.storyDay}/${doomed.slug}/</loc>`,
+      `<loc>https://leprisme.info${storyAddress(doomed).page}</loc>`,
     );
-    expect(
-      await readDist(`${doomed.storyDay}/${doomed.slug}/index.html`),
-    ).toContain('<meta name="robots" content="noindex"');
+    expect(await readDist(`${storyAddress(doomed).page}index.html`)).toContain(
+      '<meta name="robots" content="noindex"',
+    );
     // A once-in-Edition Story: permanent page (ADR-0005), sitemapped and
     // indexable.
     const ranked = edition.stories[0]!;
     expect(sitemap).toContain(
-      `<loc>https://leprisme.info/${ranked.storyDay}/${ranked.slug}/</loc>`,
+      `<loc>https://leprisme.info${storyAddress(ranked).page}</loc>`,
     );
     expect(
-      await readDist(`${ranked.storyDay}/${ranked.slug}/index.html`),
+      await readDist(`${storyAddress(ranked).page}index.html`),
     ).not.toContain('name="robots"');
   });
 
@@ -785,9 +789,7 @@ describe('the per-Story artifact (ADR-0044, issue #208)', () => {
     const stories = await storyFiles();
     expect(stories.length).toBeGreaterThan(0);
     for (const story of stories) {
-      const shipped = JSON.parse(
-        await readDist(`${story.storyDay}/${story.slug}.json`),
-      );
+      const shipped = JSON.parse(await readDist(storyAddress(story).data));
       expect(shipped).toEqual(story);
     }
   });
@@ -805,9 +807,9 @@ describe('the per-Story artifact (ADR-0044, issue #208)', () => {
     const offEdition = (await storyFiles()).filter((s) => !carried.has(s.id));
     expect(offEdition.length).toBeGreaterThan(0);
     for (const story of offEdition) {
-      expect(
-        JSON.parse(await readDist(`${story.storyDay}/${story.slug}.json`)).id,
-      ).toBe(story.id);
+      expect(JSON.parse(await readDist(storyAddress(story).data)).id).toBe(
+        story.id,
+      );
     }
   });
 
@@ -816,18 +818,28 @@ describe('the per-Story artifact (ADR-0044, issue #208)', () => {
     // the HTML page share one path set. And ADR-0003: nothing but Story
     // files — no classifications, topics or teaser text — ships there.
     const stories = await storyFiles();
-    const expected = stories.map((s) => `${s.storyDay}/${s.slug}.json`).sort();
+    const expected = stories.map((s) => storyAddress(s).data).sort();
     const shipped: string[] = [];
     for (const dir of await readdir(fixtureDist)) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(dir)) continue;
       for (const name of await readdir(path.join(fixtureDist, dir))) {
-        if (name.endsWith('.json')) shipped.push(`${dir}/${name}`);
+        if (name.endsWith('.json')) shipped.push(`/${dir}/${name}`);
       }
     }
     expect(shipped.sort()).toEqual(expected);
-    for (const relative of expected) {
-      const page = relative.replace(/\.json$/, '/index.html');
-      expect((await stat(path.join(fixtureDist, page))).isFile()).toBe(true);
+  });
+
+  it('publishes each Story at its domain address — the page and the data the app fetches', async () => {
+    // The web half of the address contract (ADR-0043): the app fetches
+    // storyAddress(story).data and opens storyAddress(story).page, so
+    // the Astro routes ([date]/[slug].astro, [date]/[slug].json.ts) must
+    // emit exactly there. A route rename that drifts from the domain
+    // address fails here, not in the app.
+    for (const story of await storyFiles()) {
+      const { page, data } = storyAddress(story);
+      const pageFile = path.join(fixtureDist, page, 'index.html');
+      expect((await stat(pageFile)).isFile()).toBe(true);
+      expect(JSON.parse(await readDist(data)).id).toBe(story.id);
     }
   });
 });

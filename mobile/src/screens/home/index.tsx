@@ -1,4 +1,4 @@
-import { type Story, trendingStory } from '@prisme/domain';
+import { type Story, storyAddress, trendingStory } from '@prisme/domain';
 import { useRouter } from 'expo-router';
 import {
   type ReactNode,
@@ -253,9 +253,11 @@ export function Home() {
           ),
     [snapshotEdition, trending],
   );
-  // Stable, so the memoised cards skip re-rendering on every batch.
+  // Stable, so the memoised cards skip re-rendering on every batch. The
+  // route is the Story page's own path (`[day]/[slug]` mirrors the site;
+  // Expo Router ignores the trailing slash).
   const openStory = useCallback(
-    (story: Story) => router.push(`/${story.storyDay}/${story.slug}`),
+    (story: Story) => router.push(storyAddress(story).page),
     [router],
   );
 
