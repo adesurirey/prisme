@@ -6,6 +6,39 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "e84b22609b37",
+      "outletId": "france-24",
+      "headline": "Ce que l'on sait de la déflagration meurtrière dans une usine d'explosifs en Serbie",
+      "url": "https://www.france24.com/fr/europe/20261212-ce-que-l-on-sait-d%C3%A9flagration-meurtri%C3%A8re-dans-usine-explosifs-serbie-baric",
+      "publishedAt": "2026-12-12T15:33:58.000Z",
+      "imageUrl": "https://s.france24.com/media/display/03de9b9a-f630-11f1-b067-af8654021c81/w:1024/p:16x9/AFP-20261212-E2BB6G7-v1-HighRes-SerbiaExplosionFactoryWeaponry.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "bff4cef3ad9d",
+      "outletId": "tf1-info",
+      "headline": "Explosion en Serbie : des destructions sur plusieurs kilomètres, l'état d'urgence déclaré",
+      "url": "https://www.tf1info.fr/international/videos/video-explosion-en-serbie-des-destructions-sur-plusieurs-kilometres-l-etat-d-urgence-declare-22856-2481550.html",
+      "publishedAt": "2026-12-12T15:30:10.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/explosion-en-serbie-des-destructions-sur-plusieurs-kilometres-l-etat-d-urgence-declare-b54d0b-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "95fc7ed19aaa",
+      "outletId": "france-24",
+      "headline": "Serbie : Onze morts, 1624 blessés dans l'explosion d'un site industriel près de Belgrade",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-onze-morts-1624-bless%C3%A9s-dans-l-explosion-d-un-site-industriel-pr%C3%A8s-de-belgrade",
+      "publishedAt": "2026-12-12T14:56:51.000Z",
+      "imageUrl": "https://s.france24.com/media/display/37005266-f63a-11f1-836f-af8654021c81/w:1024/p:16x9/FR-20261212-131239-131421-CS-01.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "7e2fe1ef4802",
       "outletId": "tf1-info",
       "headline": "\"Comme un tremblement de terre sur la région\" : le bilan porté à 11 morts et 1.600 blessés après l'explosion en Serbie",
@@ -23,7 +56,7 @@
       "url": "https://www.ouest-france.fr/europe/serbie/enquete-lourd-bilan-humain-maisons-extremement-endommagees-ce-quil-faut-savoir-des-explosions-dans-une-usine-en-serbie-b08d56d2-f62c-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-12T14:41:11.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTE1MzIzM2M1ZjJlZTZhMTBkZWY3Mjg0ZTcyYjdlOTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c803fde111613c3f88eb541b950dd9eb4a1c4c19a7e5f6e7c00988e2859174a3",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -101,6 +134,17 @@
       "url": "https://www.tf1info.fr/international/videos/video-explosion-en-serbie-des-destructions-sur-plusieurs-kilometres-80039-2481518.html",
       "publishedAt": "2026-12-12T13:00:17.000Z",
       "imageUrl": "https://photos.tf1info.fr/images/1024/576/explosion-en-serbie-des-destructions-sur-plusieurs-kilometres-7264cf-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "50326b6575b5",
+      "outletId": "france-24",
+      "headline": "Serbie : des morts et 700 blessés après une déflagration dans une usine d'explosifs",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-700-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs-1",
+      "publishedAt": "2026-12-12T12:01:51.000Z",
+      "imageUrl": "https://s.france24.com/media/display/a3a3f14c-f622-11f1-9c12-efe0e62d6892/w:1024/p:16x9/FR-20261212-120112-120726-CS.jpg",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -589,16 +633,6 @@
   "everInEdition": true,
   "activity": [
     {
-      "start": 1797001200000,
-      "end": 1797004800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
       "start": 1797004800000,
       "end": 1797008400000,
       "counts": {
@@ -803,10 +837,10 @@
       "end": 1797080400000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1797080400000,
@@ -823,10 +857,20 @@
       "end": 1797087600000,
       "counts": {
         "gauche": 4,
+        "centre": 2,
+        "droite": 1
+      },
+      "total": 7
+    },
+    {
+      "start": 1797087600000,
+      "end": 1797091200000,
+      "counts": {
+        "gauche": 0,
         "centre": 1,
         "droite": 1
       },
-      "total": 6
+      "total": 2
     }
   ],
   "summaries": {
