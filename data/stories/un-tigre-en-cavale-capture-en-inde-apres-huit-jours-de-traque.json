@@ -6,6 +6,29 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "87a134bb7767",
+      "outletId": "ouest-france",
+      "headline": "Le tigre qui semait la psychose depuis huit jours en Inde a été capturé après une traque sans merci",
+      "url": "https://www.ouest-france.fr/monde/inde/le-tigre-qui-semait-la-psychose-depuis-huit-jours-en-inde-a-ete-capture-apres-une-traque-sans-merci-2224ea82-f6f3-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-13T13:47:05.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTFhMzE1ZTA3NDg4MDAxZWUyYTc3YmZiNzY3ZGE2NGU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0ed60d3a4df053521681b891ada347d4da394d5253511df5b36d114d846b4494",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "7b6246a7201e",
+      "outletId": "tf1-info",
+      "headline": "Après huit jours de traque, le tigre évadé enfin capturé",
+      "url": "https://www.tf1info.fr/international/videos/video-apres-huit-jours-de-traque-le-tigre-evade-enfin-capture-18924-2481670.html",
+      "publishedAt": "2026-12-13T13:30:15.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/apres-huit-jours-de-traque-le-tigre-evade-enfin-capture-65775b-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "57ab9e73bc7e",
       "outletId": "bfmtv",
       "headline": "Inde: un tigre évadé d'un zoo finalement capturé après huit jours de cavale",
@@ -73,40 +96,10 @@
     }
   ],
   "topicId": "3b636e7dff9f",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797073200000,
-      "end": 1797076800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797076800000,
-      "end": 1797080400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797080400000,
-      "end": 1797084000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797084000000,
       "end": 1797087600000,
@@ -316,24 +309,54 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1797159600000,
+      "end": 1797163200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797163200000,
+      "end": 1797166800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797166800000,
+      "end": 1797170400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "centre": [
-      "Un tigre de douze ans évadé d'un zoo dans le sud du pays a été capturé vivant le dimanche matin après une cavale de huit jours.",
-      "Les recherches ont nécessité un dispositif d'envergure mobilisant des centaines d'hommes, des chiens pisteurs, des drones et deux éléphants.",
-      "Les autorités locales ont annoncé qu'une enquête rigoureuse serait ouverte pour déterminer les causes exactes de cette évasion."
+      "Un tigre évadé d'un zoo dans le sud de l'Inde a été capturé ce dimanche matin après huit jours de cavale.",
+      "L'animal a nargué des centaines de chasseurs, des chiens, des drones et des éléphants mobilisés pour sa recherche.",
+      "Le félin de douze ans a été capturé vivant et les autorités ont promis une enquête sur son évasion."
     ],
     "droite": [
-      "Un félin échappé d'un parc zoologique a été neutralisé à l'issue d'une semaine de recherches intensives.",
-      "L'animal représentait une menace permanente pour les habitants en raison de sa présence prolongée dans les zones habitées de la région."
+      "Un tigre insaisissable s'est échappé d'un zoo avant d'être capturé après huit jours de recherches intensives.",
+      "L'animal avait semé la terreur dans la région après avoir faussé compagnie à ses gardiens."
     ]
   },
   "differences": [
-    "Le camp du centre livre un compte rendu détaillé de l'opération en insistant sur l'ampleur des moyens déployés et l'annonce d'une enquête administrative.",
-    "Le camp de la droite adopte une narration plus dramatisée en se focalisant sur la menace que l'animal faisait peser sur la population locale."
+    "La presse du centre insiste longuement sur le dispositif d'envergure déployé, incluant drones et éléphants, et précise les conditions de la capture.",
+    "La presse de droite livre un récit plus concis axé sur la menace que représentait le fauve échappé dans la région."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-13T11:01:31.905Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-13T14:01:28.852Z"
 }

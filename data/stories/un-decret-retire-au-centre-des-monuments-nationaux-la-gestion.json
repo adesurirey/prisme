@@ -6,13 +6,24 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "fe47f990dce4",
+      "outletId": "franceinfo",
+      "headline": "Le Mont-Saint-Michel change officiellement de gouvernance",
+      "url": "https://www.franceinfo.fr/culture/patrimoine/le-mont-saint-michel-change-officiellement-de-gouvernance_8327679.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-13T13:01:13.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/8U7ff8AgCRA8T43B5PfZ4QSla48/0x125:1200x800/432x243/filters:format(jpg)/2026/12/13/6b1e95ca9b065271157971.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "1437a0a918cc",
       "outletId": "le-figaro",
       "headline": "Mont-Saint-Michel : les dessous d’une réforme qui bouscule la gestion du joyau normand",
       "url": "https://www.lefigaro.fr/conjoncture/mont-saint-michel-les-dessous-d-une-reforme-qui-bouscule-la-gestion-du-joyau-normand-20261213",
       "publishedAt": "2026-12-13T12:56:10.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/13/c0ea5107d6ff9fe5ab8f6e4e4ffd10c6ed163c6b6b34a6d1b1c0de7d1a1cfa79.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -54,20 +65,10 @@
     }
   ],
   "topicId": "e4d7c47adfe0",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797080400000,
-      "end": 1797084000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797084000000,
       "end": 1797087600000,
@@ -297,31 +298,41 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1797166800000,
+      "end": 1797170400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Monde formalise par décret la fin d'une gouvernance bicéphale au Mont-Saint-Michel dès le 1er janvier 2027.",
-      "L'établissement public du Mont-Saint-Michel absorbe l'abbaye et les remparts jusqu'alors administrés par le Centre des monuments nationaux.",
-      "Cette restructuration administrative élargit les compétences de l'établissement public, qui gérait auparavant seulement les abords du site."
+      "Un décret officialise la fin de la gestion de l'abbaye et des remparts du Mont-Saint-Michel par le Centre des monuments nationaux.",
+      "L'Établissement public du Mont-Saint-Michel, qui gérait uniquement les abords, récupère l'ensemble du site dès le 1er janvier 2027.",
+      "Cette décision met un terme à une période marquée par une gestion bicéphale entre deux structures."
     ],
     "centre": [
-      "Un décret publié au Journal officiel officialise le transfert de gestion du Mont-Saint-Michel au profit de l'Établissement public.",
-      "L'abbaye et les remparts du rocher de la Manche échappent au Centre des monuments nationaux pour viser une meilleure gestion au quotidien.",
-      "Le transfert effectif des responsabilités est programmé pour le 1er janvier 2027 selon les articles de BFMTV et Ouest-France."
+      "Un décret publié au Journal officiel acte le transfert de la gestion du Mont-Saint-Michel à l'établissement public dédié.",
+      "À compter du 1er janvier 2027, l'abbaye et les remparts quittent le périmètre du Centre des monuments nationaux.",
+      "Cette réforme vise à garantir une meilleure gestion au quotidien du site normand."
     ],
     "droite": [
-      "Le Figaro dévoile les coulisses d'une réforme administrative qui redistribue la gestion du patrimoine normand.",
-      "L'abbaye et les remparts quittent le giron du Centre des monuments nationaux pour intégrer l'établissement public du Mont-Saint-Michel.",
-      "La nouvelle structure unique récupère la tutelle des monuments historiques pour fusionner sa mission avec celle des abords."
+      "Le Centre des monuments nationaux est dessaisi de la tutelle exercée sur l'abbaye et les remparts du Mont-Saint-Michel.",
+      "La responsabilité de ces monuments historiques est transférée à l'établissement public du Mont-Saint-Michel.",
+      "La structure gestionnaire des abords élargit ainsi son périmètre d'action sur le joyau normand."
     ]
   },
   "differences": [
-    "Le Monde contextualise la réforme institutionnelle en insistant sur la fin de la période de gestion bicéphale du site normand.",
-    "BFMTV et Ouest-France privilégient une information institutionnelle directe basée sur la publication du décret au Journal officiel et l'argument d'efficacité quotidienne.",
-    "Le Figaro adopte un angle d'investigation sur les coulisses de la réforme pour analyser le basculement des responsabilités du joyau normand."
+    "La gauche insiste sur la fin de la gestion bicéphale en soulignant la transition entre les deux structures administratives.",
+    "Le centre privilégie une approche institutionnelle et administrative en détaillant le calendrier et l'objectif affiché d'efficacité opérationnelle.",
+    "La droite met l'accent sur les bouleversements de la gouvernance et qualifie explicitement le site de joyau normand."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-13T13:01:38.840Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-13T14:01:28.852Z"
 }
