@@ -1,10 +1,21 @@
 {
   "id": "a7c5cde42527",
   "slug": "plus-de-170-ecrivains-publient-un-manifeste-pour-defendre-la",
-  "title": "Plus de 170 écrivains publient un manifeste pour défendre la création littéraire face à l'intelligence artificielle",
+  "title": "Plus de 170 écrivains publient un manifeste pour affirmer que les contenus générés par IA ne sont pas des livres",
   "createdAt": "2026-12-13T17:01:33.545Z",
   "storyDay": "2026-12-13",
   "articles": [
+    {
+      "id": "016373879e1d",
+      "outletId": "huffpost",
+      "headline": "Plus de 170 écrivains tracent des lignes rouges entre littérature et livres à l’IA",
+      "url": "https://www.huffingtonpost.fr/tech-futurs/article/plus-de-170-ecrivains-tracent-des-lignes-rouges-entre-litterature-et-livres-a-l-ia_373958.html",
+      "publishedAt": "2026-12-13T19:05:03.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/10/27/32/0/6240/3510/0/0/60/0/56cf8ba_upload-1-8votwpfzwazy-afp-20260902-hl-jmdelage-3273972-v1-highres-prixgoncourt2026unepartiedesselecti.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
     {
       "id": "61db43ec7733",
       "outletId": "ouest-france",
@@ -51,30 +62,10 @@
     }
   ],
   "topicId": "a7c5cde42527",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797098400000,
-      "end": 1797102000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797102000000,
-      "end": 1797105600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797105600000,
       "end": 1797109200000,
@@ -294,25 +285,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797184800000,
+      "end": 1797188400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797188400000,
+      "end": 1797192000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Plus de 170 écrivains et traducteurs publient une tribune pour s'opposer à la marchandisation du savoir par l'intelligence artificielle.",
-      "Le collectif demande que les contenus générés par machine soient clairement identifiés sur les plateformes numériques.",
-      "Des auteurs comme Philippe Jaenada et Virginie Despentes réclament la défense de la liberté de création littéraire."
+      "Plus de 170 écrivains, dont Virginie Despentes et Hervé Le Tellier, publient une tribune dans Le Monde pour exiger que les textes générés par intelligence artificielle ne soient plus assimilés à des livres.",
+      "Les signataires réclament que ces contenus produits par des machines soient clairement identifiés sur les plateformes numériques.",
+      "Le collectif dénonce une marchandisation du savoir et une menace pour la liberté de création littéraire."
     ],
     "centre": [
-      "Une tribune signée par plus de 170 personnalités littéraires plaide pour que le terme de « livres » soit retiré aux productions d'intelligence artificielle.",
-      "Les signataires soulignent que les textes automatiques se nourrissent du travail d'autrui au lieu d'offrir une véritable permanence culturelle.",
-      "Le prix Goncourt Philippe Jaenada et la romancière Virginie Despentes figurent parmi les principaux signataires de ce texte publié dans Le Monde."
+      "Un collectif de plus de 170 écrivains, traducteurs et auteurs de romans dessinés, incluant le prix Goncourt Philippe Jaenada, demande que le terme de livre soit retiré aux productions d'intelligence artificielle.",
+      "Les auteurs soulignent dans leur tribune au Monde que les textes générés par machine se nourrissent de la création d'autrui et manquent de la permanence propre aux véritables œuvres littéraires."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la lutte contre la marchandisation et la transparence des plateformes.",
-    "Le centre insiste sur la protection de la définition même du livre face aux menaces d'absorption de la création."
+    "La gauche met l'accent sur la défense de la liberté de création et la dénonciation de la marchandisation du savoir face à l'intelligence artificielle.",
+    "Le centre se focalise sur la définition même de l'objet livre et sur le contraste entre la permanence des œuvres et le caractère destructeur des textes produits par machine."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-13T18:01:27.777Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-13T20:01:28.963Z"
 }
