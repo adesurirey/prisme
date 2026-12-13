@@ -6,6 +6,18 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "2f900c73911b",
+      "outletId": "ouest-france",
+      "headline": "Une pluie d’étoiles filantes, les Géminides, sera visible dans la nuit ce dimanche",
+      "url": "https://www.ouest-france.fr/sciences/espace/une-pluie-detoiles-filantes-les-geminides-sera-visible-ce-dimanche-soir-89b76950-f63e-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-13T22:04:04.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTNlY2Q0MjZmY2ZlOTYyNjViODhkMzQ1MTcxYTAzNGQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=25c880dc81b08d8fe56bb5e609b2c486aa42dcbc6d3ffc640c9bfea4666b7e5b",
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
+    },
+    {
       "id": "210830a88029",
       "outletId": "huffpost",
       "headline": "Pluie d’étoiles filantes des Géminides : À quoi faut-il s’attendre ce dimanche soir et cette nuit ?",
@@ -40,40 +52,10 @@
     }
   ],
   "topicId": "eb49650639e1",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797105600000,
-      "end": 1797109200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797109200000,
-      "end": 1797112800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797112800000,
-      "end": 1797116400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797116400000,
       "end": 1797120000000,
@@ -283,6 +265,59 @@
         "droite": 2
       },
       "total": 3
+    },
+    {
+      "start": 1797192000000,
+      "end": 1797195600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797195600000,
+      "end": 1797199200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797199200000,
+      "end": 1797202800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le pic d'activité des Géminides se produit cette nuit après avoir débuté le 4 décembre.",
+      "Le phénomène offre la possibilité d'observer jusqu'à 150 étoiles filantes par heure."
+    ],
+    "centre": [
+      "Une pluie d'étoiles filantes traverse le ciel nocturne de ce dimanche.",
+      "Le pic du phénomène astronomique est attendu dans la nuit de dimanche à lundi.",
+      "TF1 Info précise qu'aucun matériel n'est requis pour l'observation et conseille de s'équiper d'un manteau chaud selon la météo."
+    ],
+    "droite": [
+      "La Terre traverse en décembre un nuage de particules provoquant une pluie d'étoiles filantes.",
+      "L'événement astronomique est qualifié par Le Figaro comme l'une des plus belles pluies de l'année."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les données chiffrées précises et l'intensité maximale de l'événement.",
+    "Le centre adopte un format pratique et grand public en insistant sur les conseils d'observation à l'œil nu.",
+    "La droite contextualise l'origine cosmique du phénomène et le qualifie parmi les plus remarquables de l'année."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-13T23:01:30.570Z"
 }

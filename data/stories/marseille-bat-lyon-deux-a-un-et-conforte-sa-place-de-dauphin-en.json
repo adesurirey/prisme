@@ -6,6 +6,18 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "7b139fd6f977",
+      "outletId": "le-figaro",
+      "headline": "Lyon-Marseille : l’efficacité diabolique de Gouiri, Athekame le canon lyonnais, Tagliafico au bout du rouleau... Les tops et flops",
+      "url": "https://www.lefigaro.fr/sports/football/ligue-1/lyon-marseille-l-efficacite-diabolique-de-gouiri-athekame-le-canon-lyonnais-tagliafico-au-bout-du-rouleau-les-tops-et-flops-20261213",
+      "publishedAt": "2026-12-13T22:54:09.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/13/1bacadf40e1f47215a79643bceab97722677bd170365b82ef436197b049d1edd.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
       "id": "501a58dcacfa",
       "outletId": "le-parisien",
       "headline": "Lyon-Marseille (1-2) : l’OM s’offre l’Olympico et conforte sa place de dauphin du PSG en Ligue 1",
@@ -34,7 +46,7 @@
       "url": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-marseille-s-offre-lyon-dans-l-olympico-et-conforte-sa-place-de-dauphin-du-psg-20261213",
       "publishedAt": "2026-12-13T21:53:42.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2900x1631_crop/2026/12/13/58bb5ef2879404133dd0b53ce6c53780ebe6a5b8fb26cad61c35f31b5e495530.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -326,9 +338,9 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
