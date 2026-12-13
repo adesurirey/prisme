@@ -1,7 +1,7 @@
 {
   "id": "beeb362c95ca",
   "slug": "deux-personnes-meurent-et-trois-autres-se-trouvent-dans-un-etat",
-  "title": "Deux personnes meurent et trois autres se trouvent dans un état critique lors d'un festival de musique à Sydney en Australie",
+  "title": "Australie : deux personnes meurent et trois autres se trouvent dans un état critique lors d'un festival de musique à Sydney",
   "createdAt": "2026-12-13T08:01:21.639Z",
   "storyDay": "2026-12-13",
   "articles": [
@@ -28,6 +28,17 @@
       "section": "misc"
     },
     {
+      "id": "1d10f1d83c7a",
+      "outletId": "cnews",
+      "headline": "Australie : deux jeunes meurent lors d'un festival de musique électronique, la piste de la drogue au cœur des interrogations",
+      "url": "https://www.cnews.fr/monde/2026-12-13/australie-deux-jeunes-meurent-lors-dun-festival-de-musique-electronique-la-piste",
+      "publishedAt": "2026-12-13T06:20:30.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20190428_1145561237_v1_highres_festivalgoersattendgroovinthemooincanberra-taille1200_6b1e33498c9f7.jpg?h=0a4a3533&itok=P9UHs0Ol",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "3fe53fa9633b",
       "outletId": "le-figaro",
       "headline": "Australie : deux personnes mortes, trois dans un état critique lors d'un festival de musique",
@@ -40,7 +51,7 @@
     }
   ],
   "topicId": "beeb362c95ca",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -260,9 +271,9 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 0
+        "droite": 1
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1797145200000,
@@ -284,5 +295,22 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Deux hommes de 22 et 27 ans sont décédés à l'hôpital de Sydney à la suite du festival Epik.",
+      "Trois autres festivaliers, deux femmes de 18 et 20 ans ainsi qu'un homme de 22 ans, sont pris en charge dans un état grave."
+    ],
+    "droite": [
+      "Le festival de musique électronique et hardstyle organisé au Parc olympique de Sydney est endeuillé par la mort de deux jeunes hommes et l'hospitalisation de trois autres festivaliers en état critique.",
+      "Une enquête policière est ouverte pour déterminer les causes des malaises, la piste de la drogue étant particulièrement explorée."
+    ]
+  },
+  "differences": [
+    "Le camp du centre se limite à relater sobrement le bilan humain des décès et des hospitalisations critiques lors de l'événement.",
+    "Le camp de droite met l'accent sur la nature électronique du festival et souligne d'emblée l'ouverture d'une enquête orientée vers la piste des stupéfiants."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-13T10:01:28.909Z"
 }
