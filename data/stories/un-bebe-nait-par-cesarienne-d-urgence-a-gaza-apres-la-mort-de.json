@@ -295,5 +295,22 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un nouveau-né a été sauvé in extremis par une césarienne d'urgence pratiquée par un médecin dans un hôpital du sud de Gaza.",
+      "Le nourrisson est né après que ses parents ont péri dans une frappe survenue dans l'enclave palestinienne."
+    ],
+    "centre": [
+      "Une frappe militaire israélienne menée ce samedi à Gaza a tué des civils, dont une femme enceinte et son conjoint, malgré l'élimination officielle de huit combattants du Hamas.",
+      "Le bébé a été extrait vivant de sa mère par une césarienne d'urgence réalisée à l'hôpital, le chef de la maternité précisant que le nourrisson est blessé et placé sous ventilation artificielle dans un état très critique."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur le drame humain et familial en mentionnant la mort des deux parents.",
+    "Le centre contextualise l'événement en précisant l'origine militaire israélienne de la frappe et détaille l'état de santé critique du nouveau-né blessé in utero."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-13T18:01:27.777Z"
 }
