@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-13T03:01:30.557Z",
+  "builtAt": "2026-12-13T04:01:25.345Z",
   "latestStories": [
     {
       "id": "0044339ab46c",
@@ -39,7 +39,7 @@
           "url": "https://www.ouest-france.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans-annonce-lafp-22a871a8-f67c-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-12T22:50:17.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyN2ZlZDBjNWVhMTYyOGNjZTQwOWY2ODk5YTRkZWMxYjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=072ea9cd36e35f7a2ce5bbbb2f55217c9f17a8381bba82e625066b33a164fbb3",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
@@ -2244,6 +2244,42 @@
       "storyDay": "2026-12-12",
       "articles": [
         {
+          "id": "caf529294dcd",
+          "outletId": "ouest-france",
+          "headline": "« Miss France 2027 » : qui est Shana Mendes, la gagnante du concours qui a été diffusé ce samedi soir sur TF1 ?",
+          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-qui-est-shana-mendes-la-gagnante-du-concours-qui-a-ete-diffuse-ce-samedi-soir-sur-tf1-e8f5f38e-f687-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-13T04:00:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWY2N2JlNjE5NDk2NDU3YjgwZGQ4YjU0ZTA0YWE0YWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cab52b96b79f20b851c02e3fb3b8663b0ed108b46bdb0fc4d33419cff0282f5e",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "27c51468c453",
+          "outletId": "le-monde",
+          "headline": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html",
+          "publishedAt": "2026-12-13T03:42:44.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/13/402/0/3847/1923/644/322/60/0/5bb44ed_ftp-1-tmwcholjshl2-afp-e2cu4l8.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "1c0aa8c4b34c",
+          "outletId": "le-figaro",
+          "headline": "Shana Mendès, Miss France 2027 : «Je suis montée sur scène avec l’idée de décrocher cette couronne»",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/shana-mendes-miss-france-2027-je-suis-montee-sur-scene-avec-l-idee-de-decrocher-cette-couronne-20261213",
+          "publishedAt": "2026-12-13T02:53:40.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/13/ee522ec597374500b917098a9b3403b2531a500ad9bfd13b48a1898b4e6f408c.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
           "id": "a8763080b82e",
           "outletId": "le-figaro",
           "headline": "Miss France 2027 : Shana Mendes, une grande timide à la tête bien faite",
@@ -2406,40 +2442,10 @@
         }
       ],
       "topicId": "4ecaba84fc33",
-      "titledArticleCount": 12,
+      "titledArticleCount": 17,
       "section": "culture",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1797040800000,
-          "end": 1797044400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797044400000,
-          "end": 1797048000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797048000000,
-          "end": 1797051600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1797051600000,
           "end": 1797055200000,
@@ -2649,33 +2655,65 @@
             "droite": 1
           },
           "total": 2
+        },
+        {
+          "start": 1797127200000,
+          "end": 1797130800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1797130800000,
+          "end": 1797134400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797134400000,
+          "end": 1797138000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
       ],
       "summaries": {
         "gauche": [
-          "La cérémonie de la 97e édition s'est tenue à l'Arena Futuroscope ce samedi 12 décembre.",
-          "Shana Mendes, âgée de 19 ans, a reçu la couronne en succédant à Hinaupoko Devèze."
+          "Le HuffPost note le sacre de Shana Mendes, Miss Nord-Pas-de-Calais, âgée de 19 ans.",
+          "Le Monde et 20 Minutes précisent que l'élection s'est déroulée à l'Arena Futuroscope de Poitiers et rappellent le parcours de la lauréate qui succède à Hinaupoko Devèze.",
+          "Le Monde souligne la participation historique d'une candidate mariée et mère de famille de 38 ans.",
+          "20 Minutes propose une couverture visuelle mettant en valeur les robes des candidates et les tableaux du spectacle."
         ],
         "centre": [
-          "La 97e élection de Miss France s'est déroulée à l'Arena Futuroscope près de Poitiers ce samedi 12 décembre 2026.",
-          "Trente et une candidates étaient en lice pour la succession de la lauréate précédente, Hinaupoko Devèze.",
-          "Shana Mendès, Miss Nord-Pas-de-Calais, a remporté la victoire et la couronne, tandis que Miss Bretagne est devenue deuxième dauphine.",
-          "Les différents territoires de France et leurs tenues ont été mis à l'honneur au cours de cette soirée axée sur la mode."
+          "Shana Mendes, étudiante en langues de 19 ans et originaire du Nord-Pas-de-Calais, a remporté la 97e édition du concours.",
+          "L'événement s'est tenu le samedi 12 décembre 2026 en direct sur TF1 depuis l'Arena Futuroscope de Poitiers.",
+          "Trente et une candidates étaient en lice pour succéder à Hinaupoko Devèze, Miss Bretagne terminant deuxième dauphine."
         ],
         "droite": [
-          "La 97e cérémonie du concours Miss France s'est déroulée en direct sur TF1 depuis le Futuroscope de Poitiers dans la nuit du samedi 12 décembre 2026.",
-          "Shana Mendès, étudiante en langues étrangères appliquées âgée de 18 ans et représentant le Nord-Pas-de-Calais, a été sacrée Miss France 2027.",
-          "Le JDD mentionne son âge de 18 ans tandis que Le HuffPost indique 19 ans pour la nouvelle reine de beauté."
+          "Le Figaro, Le JDD, Le Point et Europe 1 relatent la victoire de Shana Mendès, élue Miss France 2027 à l'issue de la cérémonie au Futuroscope.",
+          "Le JDD mentionne un âge de 18 ans pour la gagnante, tandis que Le Figaro et Le Point retiennent l'âge de 19 ans.",
+          "Les articles mettent en avant le profil de la lauréate, ses origines portugaises ainsi que ses premières réactions en conférence de presse.",
+          "Le Figaro consacre plusieurs contenus aux moments marquants de la soirée, incluant les temps forts, les discours et une bourde de Jean-Pierre Foucault."
         ]
       },
       "differences": [
-        "La gauche se concentre exclusivement sur l'annonce factuelle du sacre de la candidate lauréate.",
-        "Le centre privilégie un suivi en direct de l'événement et met l'accent sur la dimension visuelle, les tableaux et les robes des différentes candidates régionales.",
-        "La droite propose un résumé illustré et imagé de la soirée en soulignant les moments forts du spectacle ainsi que les péripéties de l'animateur Jean-Pierre Foucault."
+        "La gauche privilégie une couverture événementielle et sociétale, relevant la participation inédite d'une candidate mère de famille et soulignant le grand spectacle visuel des tableaux.",
+        "Le centre livre un compte-rendu factuel et direct de la compétition, insistant sur le déroulement de la soirée sur TF1, les classements et l'identité des finalistes.",
+        "La droite adopte un traitement exhaustif et personnalisé, multipliant les formats entre portraits psychologiques, entretiens à chaud et retours en images sur les faits marquants de la cérémonie."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 12,
-      "summarizedAt": "2026-12-13T01:01:25.072Z"
+      "summarizedArticleCount": 17,
+      "summarizedAt": "2026-12-13T04:01:25.345Z"
     },
     {
       "id": "8a83bc04c935",
@@ -3623,7 +3661,7 @@
           "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
           "publishedAt": "2026-12-12T18:02:56.000Z",
           "imageUrl": "https://img.lemde.fr/2026/11/25/308/0/8000/4000/644/322/60/0/d8b5fe6_upload-1-1c1jskntpsjf-jmug261125069.jpg",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
@@ -8929,7 +8967,7 @@
           "headline": "Explosion en Serbie : les images des impressionnants dégâts après de violentes déflagrations dans une usine d’armement",
           "url": "https://www.lefigaro.fr/international/explosion-en-serbie-les-images-des-impressionnants-degats-apres-de-violentes-deflagrations-dans-une-usine-d-armement-20261212",
           "publishedAt": "2026-12-12T08:47:35.000Z",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -10348,6 +10386,485 @@
   ],
   "feedStories": [
     {
+      "id": "19f893fa7e9f",
+      "slug": "le-public-suit-l-election-de-miss-france-2027-pour-designer-la",
+      "title": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, remporte la couronne",
+      "createdAt": "2026-12-12T19:01:25.935Z",
+      "storyDay": "2026-12-12",
+      "articles": [
+        {
+          "id": "caf529294dcd",
+          "outletId": "ouest-france",
+          "headline": "« Miss France 2027 » : qui est Shana Mendes, la gagnante du concours qui a été diffusé ce samedi soir sur TF1 ?",
+          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-qui-est-shana-mendes-la-gagnante-du-concours-qui-a-ete-diffuse-ce-samedi-soir-sur-tf1-e8f5f38e-f687-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-13T04:00:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWY2N2JlNjE5NDk2NDU3YjgwZGQ4YjU0ZTA0YWE0YWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cab52b96b79f20b851c02e3fb3b8663b0ed108b46bdb0fc4d33419cff0282f5e",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "27c51468c453",
+          "outletId": "le-monde",
+          "headline": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html",
+          "publishedAt": "2026-12-13T03:42:44.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/13/402/0/3847/1923/644/322/60/0/5bb44ed_ftp-1-tmwcholjshl2-afp-e2cu4l8.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "1c0aa8c4b34c",
+          "outletId": "le-figaro",
+          "headline": "Shana Mendès, Miss France 2027 : «Je suis montée sur scène avec l’idée de décrocher cette couronne»",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/shana-mendes-miss-france-2027-je-suis-montee-sur-scene-avec-l-idee-de-decrocher-cette-couronne-20261213",
+          "publishedAt": "2026-12-13T02:53:40.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/13/ee522ec597374500b917098a9b3403b2531a500ad9bfd13b48a1898b4e6f408c.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "a8763080b82e",
+          "outletId": "le-figaro",
+          "headline": "Miss France 2027 : Shana Mendes, une grande timide à la tête bien faite",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-une-grande-timide-a-la-tete-bien-faite-20261213",
+          "publishedAt": "2026-12-13T01:34:31.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/13/1e394bdc0c5b2fe7b50fe2501a00125a252cb234ded81947d275ef80bb975984.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "29f841720342",
+          "outletId": "bfmtv",
+          "headline": "Shana Mendes, Miss Nord-Pas-de-Calais devient Miss France 2027 à 19 ans",
+          "url": "https://www.bfmtv.com/people/shana-mendes-miss-nord-pas-de-calais-est-sacree-miss-france-2027_AN-202612130061.html",
+          "publishedAt": "2026-12-13T01:12:25.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/i9QGMh-N7zs7Kv-axzWipLBx-ok=/0x106:2048x1258/800x0/images/Miss-France-2027-2400677.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "a9936ffb4455",
+          "outletId": "le-figaro",
+          "headline": "La bourde de Jean-Pierre Foucault, les tops et flops des discours, le sacre de Shana Mendes : ce qu’il faut retenir de la cérémonie Miss France 2027",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/le-sacre-de-shana-mendes-la-bourde-de-jean-pierre-foucault-les-tops-et-flops-des-discours-ce-qu-il-faut-retenir-de-la-ceremonie-miss-france-2027-20261213",
+          "publishedAt": "2026-12-13T00:44:04.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1918x1079_crop/2026/12/13/9a713f85f80061b1190b87a1102b8cb14751d1ef8d9cc55c294ff8bec48c96b5.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "0a7ecab6fa2e",
+          "outletId": "le-jdd",
+          "headline": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, sacrée à seulement 18 ans",
+          "url": "https://www.lejdd.fr/culture/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-sacree-a-seulement-18-ans-191256",
+          "publishedAt": "2026-12-13T00:37:23.000Z",
+          "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/13/01/sipa_01327142_000001.jpg?VersionId=H4YUMD6zPA1pkf4w_uq32DY19hs9k66n",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "3b45ac4004f9",
+          "outletId": "huffpost",
+          "headline": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, remporte la couronne",
+          "url": "https://www.huffingtonpost.fr/divertissement/video/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne_373331.html",
+          "publishedAt": "2026-12-13T00:00:45.000Z",
+          "imageUrl": "https://focus.huffingtonpost.fr/2026/12/13/85/0/2342/1317/0/0/60/0/924a666_upload-1-sxufkygxwf4w-afp-20261212-e2ct8xj-v2-highres-topshotfrancemissbeautycontest2027.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "9daa7812aff5",
+          "outletId": "ouest-france",
+          "headline": "Miss Nord-Pas-de-Calais, Shana Mendes est élue « Miss France 2027 »",
+          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-nord-pas-de-calais-est-elue-miss-france-2027-67d51e12-f67b-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-13T00:00:07.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWY2N2JlNjE5NDk2NDU3YjgwZGQ4YjU0ZTA0YWE0YWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cab52b96b79f20b851c02e3fb3b8663b0ed108b46bdb0fc4d33419cff0282f5e",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "e6604cc5445c",
+          "outletId": "le-figaro",
+          "headline": "Miss France 2027 : Shana Mendès, Miss Nord Pas-de-Calais, couronnée au Futuroscope",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee-20261213",
+          "publishedAt": "2026-12-12T23:57:32.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1604x900_crop/2026/12/13/d02f367f43c189d0d8369a05ec3a91ede1ce5fff3e40b01abf6e6c548eb9ce22.png",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "67ae173384d6",
+          "outletId": "le-point",
+          "headline": "Shana Mendès, Miss Nord-Pas-de-Calais, est élue Miss France 2027",
+          "url": "https://www.lepoint.fr/societe/shana-mendes-miss-nord-pas-de-calais-est-elue-miss-france-2027-V3W3AV4WVJDUNK7MBIVHRL53VY/",
+          "publishedAt": "2026-12-12T23:54:54.000Z",
+          "imageUrl": "https://www.lepoint.fr/resizer/v2/2A7JGFILDFDHJFACQ4DDZCKP2M.jpg?auth=854e9938bf3d44ff73b704f483285af6eabce80a9b616ffc7c26232603600578&smart=true&width=1200&height=900",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "62b91527d0c4",
+          "outletId": "europe-1",
+          "headline": "Miss France 2027 : Shana Mendes, miss Nord-Pas-de-Calais, remporte la couronne",
+          "url": "https://www.europe1.fr/societe/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne-1256915?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-12T23:52:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/13/00/afp_20261212_e2cr4ve_v1_highres_francemissbeautycontest2027_1_6b1dde12d87c5.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "41af4c3f32e0",
+          "outletId": "20-minutes",
+          "headline": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
+          "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-12T23:25:33.000Z",
+          "imageUrl": "https://img.20mn.fr/4j3W0DKwQq6gEDlUIDY7gSk/1200x768_miss-languedoc-en-flamingo-pas-pratique-au-restaurant",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "66f245d7c8a3",
+          "outletId": "20-minutes",
+          "headline": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
+          "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-12T21:52:52.000Z",
+          "imageUrl": "https://img.20mn.fr/ASD4H14KTjeJqnclIjbwmik/1200x768_tableau-disney-chroniques-de-bridgerton-mais-les-macarons-ne-sont-pas-vrais-par-contre",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "ba9ccab3b640",
+          "outletId": "le-figaro",
+          "headline": "EN DIRECT - Suivez l’élection de Miss France 2027 sur TF1 pour la succession à Hinaupoko Devèze",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212",
+          "publishedAt": "2026-12-12T19:57:12.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/12/0e01f954ebb8267af02beed14cf6a7537354e710fab8443ce4be7ee838e60d01.jpg",
+          "frontPage": true,
+          "kind": "live",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "aa501079e409",
+          "outletId": "le-parisien",
+          "headline": "DIRECT. Miss France 2027 : qui succédera à Hinaupoko Devèze ? Suivez l’élection avec nous",
+          "url": "https://www.leparisien.fr/culture-loisirs/miss-france/direct-miss-france-2027-qui-succedera-a-hinaupoko-deveze-suivez-lelection-avec-nous-12-12-2026-XABDPTGHSVGLNJRQ4KMCEP7UPA.php",
+          "publishedAt": "2026-12-12T19:01:25.935Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "live",
+          "section": "culture"
+        },
+        {
+          "id": "35aea43233ce",
+          "outletId": "bfmtv",
+          "headline": "DIRECT. Miss France 2027: Miss Nord-pas-de-Calais et Miss Île-de France favorites... qui succédera à Hinaupoko Devèze?",
+          "url": "https://www.bfmtv.com/people/direct-miss-france-2027-miss-nord-pas-de-calais-et-miss-ile-de-france-favorites-qui-succedera-a-hinaupoko-deveze_LN-202612120343.html",
+          "publishedAt": "2026-12-12T18:53:16.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Sgf_IdtZuU9SkSL4ho12nbqkJPE=/0x106:2048x1258/800x0/images/Les-12-finalistes-au-concours-Miss-France-2026-le-6-decembre-2025-2196386.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        }
+      ],
+      "topicId": "4ecaba84fc33",
+      "titledArticleCount": 17,
+      "section": "culture",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1797051600000,
+          "end": 1797055200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797055200000,
+          "end": 1797058800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797058800000,
+          "end": 1797062400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797062400000,
+          "end": 1797066000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797066000000,
+          "end": 1797069600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797069600000,
+          "end": 1797073200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797073200000,
+          "end": 1797076800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797076800000,
+          "end": 1797080400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797080400000,
+          "end": 1797084000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797084000000,
+          "end": 1797087600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797087600000,
+          "end": 1797091200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797091200000,
+          "end": 1797094800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797094800000,
+          "end": 1797098400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797098400000,
+          "end": 1797102000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797102000000,
+          "end": 1797105600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1797105600000,
+          "end": 1797109200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797109200000,
+          "end": 1797112800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797112800000,
+          "end": 1797116400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797116400000,
+          "end": 1797120000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 3
+          },
+          "total": 4
+        },
+        {
+          "start": 1797120000000,
+          "end": 1797123600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 2
+          },
+          "total": 4
+        },
+        {
+          "start": 1797123600000,
+          "end": 1797127200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1797127200000,
+          "end": 1797130800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1797130800000,
+          "end": 1797134400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797134400000,
+          "end": 1797138000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le HuffPost note le sacre de Shana Mendes, Miss Nord-Pas-de-Calais, âgée de 19 ans.",
+          "Le Monde et 20 Minutes précisent que l'élection s'est déroulée à l'Arena Futuroscope de Poitiers et rappellent le parcours de la lauréate qui succède à Hinaupoko Devèze.",
+          "Le Monde souligne la participation historique d'une candidate mariée et mère de famille de 38 ans.",
+          "20 Minutes propose une couverture visuelle mettant en valeur les robes des candidates et les tableaux du spectacle."
+        ],
+        "centre": [
+          "Shana Mendes, étudiante en langues de 19 ans et originaire du Nord-Pas-de-Calais, a remporté la 97e édition du concours.",
+          "L'événement s'est tenu le samedi 12 décembre 2026 en direct sur TF1 depuis l'Arena Futuroscope de Poitiers.",
+          "Trente et une candidates étaient en lice pour succéder à Hinaupoko Devèze, Miss Bretagne terminant deuxième dauphine."
+        ],
+        "droite": [
+          "Le Figaro, Le JDD, Le Point et Europe 1 relatent la victoire de Shana Mendès, élue Miss France 2027 à l'issue de la cérémonie au Futuroscope.",
+          "Le JDD mentionne un âge de 18 ans pour la gagnante, tandis que Le Figaro et Le Point retiennent l'âge de 19 ans.",
+          "Les articles mettent en avant le profil de la lauréate, ses origines portugaises ainsi que ses premières réactions en conférence de presse.",
+          "Le Figaro consacre plusieurs contenus aux moments marquants de la soirée, incluant les temps forts, les discours et une bourde de Jean-Pierre Foucault."
+        ]
+      },
+      "differences": [
+        "La gauche privilégie une couverture événementielle et sociétale, relevant la participation inédite d'une candidate mère de famille et soulignant le grand spectacle visuel des tableaux.",
+        "Le centre livre un compte-rendu factuel et direct de la compétition, insistant sur le déroulement de la soirée sur TF1, les classements et l'identité des finalistes.",
+        "La droite adopte un traitement exhaustif et personnalisé, multipliant les formats entre portraits psychologiques, entretiens à chaud et retours en images sur les faits marquants de la cérémonie."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 17,
+      "summarizedAt": "2026-12-13T04:01:25.345Z"
+    },
+    {
       "id": "cecbc9b9e330",
       "slug": "plusieurs-fortes-explosions-retentissent-dans-une-usine-d",
       "title": "Explosions dans une usine d'explosifs en Serbie : le bilan s'élève à 11 morts et 1 600 blessés",
@@ -10916,7 +11433,7 @@
           "headline": "Explosion en Serbie : les images des impressionnants dégâts après de violentes déflagrations dans une usine d’armement",
           "url": "https://www.lefigaro.fr/international/explosion-en-serbie-les-images-des-impressionnants-degats-apres-de-violentes-deflagrations-dans-une-usine-d-armement-20261212",
           "publishedAt": "2026-12-12T08:47:35.000Z",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -11461,447 +11978,6 @@
       "summarizedAt": "2026-12-12T18:01:36.450Z"
     },
     {
-      "id": "19f893fa7e9f",
-      "slug": "le-public-suit-l-election-de-miss-france-2027-pour-designer-la",
-      "title": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, remporte la couronne",
-      "createdAt": "2026-12-12T19:01:25.935Z",
-      "storyDay": "2026-12-12",
-      "articles": [
-        {
-          "id": "a8763080b82e",
-          "outletId": "le-figaro",
-          "headline": "Miss France 2027 : Shana Mendes, une grande timide à la tête bien faite",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-une-grande-timide-a-la-tete-bien-faite-20261213",
-          "publishedAt": "2026-12-13T01:34:31.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/13/1e394bdc0c5b2fe7b50fe2501a00125a252cb234ded81947d275ef80bb975984.jpg",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "29f841720342",
-          "outletId": "bfmtv",
-          "headline": "Shana Mendes, Miss Nord-Pas-de-Calais devient Miss France 2027 à 19 ans",
-          "url": "https://www.bfmtv.com/people/shana-mendes-miss-nord-pas-de-calais-est-sacree-miss-france-2027_AN-202612130061.html",
-          "publishedAt": "2026-12-13T01:12:25.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/i9QGMh-N7zs7Kv-axzWipLBx-ok=/0x106:2048x1258/800x0/images/Miss-France-2027-2400677.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "a9936ffb4455",
-          "outletId": "le-figaro",
-          "headline": "La bourde de Jean-Pierre Foucault, les tops et flops des discours, le sacre de Shana Mendes : ce qu’il faut retenir de la cérémonie Miss France 2027",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/le-sacre-de-shana-mendes-la-bourde-de-jean-pierre-foucault-les-tops-et-flops-des-discours-ce-qu-il-faut-retenir-de-la-ceremonie-miss-france-2027-20261213",
-          "publishedAt": "2026-12-13T00:44:04.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/1918x1079_crop/2026/12/13/9a713f85f80061b1190b87a1102b8cb14751d1ef8d9cc55c294ff8bec48c96b5.jpg",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "0a7ecab6fa2e",
-          "outletId": "le-jdd",
-          "headline": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, sacrée à seulement 18 ans",
-          "url": "https://www.lejdd.fr/culture/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-sacree-a-seulement-18-ans-191256",
-          "publishedAt": "2026-12-13T00:37:23.000Z",
-          "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/13/01/sipa_01327142_000001.jpg?VersionId=H4YUMD6zPA1pkf4w_uq32DY19hs9k66n",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "3b45ac4004f9",
-          "outletId": "huffpost",
-          "headline": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, remporte la couronne",
-          "url": "https://www.huffingtonpost.fr/divertissement/video/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne_373331.html",
-          "publishedAt": "2026-12-13T00:00:45.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2026/12/13/85/0/2342/1317/0/0/60/0/924a666_upload-1-sxufkygxwf4w-afp-20261212-e2ct8xj-v2-highres-topshotfrancemissbeautycontest2027.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "9daa7812aff5",
-          "outletId": "ouest-france",
-          "headline": "Miss Nord-Pas-de-Calais, Shana Mendes est élue « Miss France 2027 »",
-          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-nord-pas-de-calais-est-elue-miss-france-2027-67d51e12-f67b-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-13T00:00:07.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWY2N2JlNjE5NDk2NDU3YjgwZGQ4YjU0ZTA0YWE0YWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cab52b96b79f20b851c02e3fb3b8663b0ed108b46bdb0fc4d33419cff0282f5e",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "e6604cc5445c",
-          "outletId": "le-figaro",
-          "headline": "Miss France 2027 : Shana Mendès, Miss Nord Pas-de-Calais, couronnée au Futuroscope",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee-20261213",
-          "publishedAt": "2026-12-12T23:57:32.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/1604x900_crop/2026/12/13/d02f367f43c189d0d8369a05ec3a91ede1ce5fff3e40b01abf6e6c548eb9ce22.png",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "67ae173384d6",
-          "outletId": "le-point",
-          "headline": "Shana Mendès, Miss Nord-Pas-de-Calais, est élue Miss France 2027",
-          "url": "https://www.lepoint.fr/societe/shana-mendes-miss-nord-pas-de-calais-est-elue-miss-france-2027-V3W3AV4WVJDUNK7MBIVHRL53VY/",
-          "publishedAt": "2026-12-12T23:54:54.000Z",
-          "imageUrl": "https://www.lepoint.fr/resizer/v2/2A7JGFILDFDHJFACQ4DDZCKP2M.jpg?auth=854e9938bf3d44ff73b704f483285af6eabce80a9b616ffc7c26232603600578&smart=true&width=1200&height=900",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "62b91527d0c4",
-          "outletId": "europe-1",
-          "headline": "Miss France 2027 : Shana Mendes, miss Nord-Pas-de-Calais, remporte la couronne",
-          "url": "https://www.europe1.fr/societe/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne-1256915?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-12T23:52:00.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/13/00/afp_20261212_e2cr4ve_v1_highres_francemissbeautycontest2027_1_6b1dde12d87c5.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "41af4c3f32e0",
-          "outletId": "20-minutes",
-          "headline": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
-          "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-12T23:25:33.000Z",
-          "imageUrl": "https://img.20mn.fr/4j3W0DKwQq6gEDlUIDY7gSk/1200x768_miss-languedoc-en-flamingo-pas-pratique-au-restaurant",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "66f245d7c8a3",
-          "outletId": "20-minutes",
-          "headline": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
-          "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-12T21:52:52.000Z",
-          "imageUrl": "https://img.20mn.fr/ASD4H14KTjeJqnclIjbwmik/1200x768_tableau-disney-chroniques-de-bridgerton-mais-les-macarons-ne-sont-pas-vrais-par-contre",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "ba9ccab3b640",
-          "outletId": "le-figaro",
-          "headline": "EN DIRECT - Suivez l’élection de Miss France 2027 sur TF1 pour la succession à Hinaupoko Devèze",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212",
-          "publishedAt": "2026-12-12T19:57:12.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/12/0e01f954ebb8267af02beed14cf6a7537354e710fab8443ce4be7ee838e60d01.jpg",
-          "frontPage": true,
-          "kind": "live",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "aa501079e409",
-          "outletId": "le-parisien",
-          "headline": "DIRECT. Miss France 2027 : qui succédera à Hinaupoko Devèze ? Suivez l’élection avec nous",
-          "url": "https://www.leparisien.fr/culture-loisirs/miss-france/direct-miss-france-2027-qui-succedera-a-hinaupoko-deveze-suivez-lelection-avec-nous-12-12-2026-XABDPTGHSVGLNJRQ4KMCEP7UPA.php",
-          "publishedAt": "2026-12-12T19:01:25.935Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "live",
-          "section": "culture"
-        },
-        {
-          "id": "35aea43233ce",
-          "outletId": "bfmtv",
-          "headline": "DIRECT. Miss France 2027: Miss Nord-pas-de-Calais et Miss Île-de France favorites... qui succédera à Hinaupoko Devèze?",
-          "url": "https://www.bfmtv.com/people/direct-miss-france-2027-miss-nord-pas-de-calais-et-miss-ile-de-france-favorites-qui-succedera-a-hinaupoko-deveze_LN-202612120343.html",
-          "publishedAt": "2026-12-12T18:53:16.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Sgf_IdtZuU9SkSL4ho12nbqkJPE=/0x106:2048x1258/800x0/images/Les-12-finalistes-au-concours-Miss-France-2026-le-6-decembre-2025-2196386.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        }
-      ],
-      "topicId": "4ecaba84fc33",
-      "titledArticleCount": 12,
-      "section": "culture",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1797040800000,
-          "end": 1797044400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797044400000,
-          "end": 1797048000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797048000000,
-          "end": 1797051600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797051600000,
-          "end": 1797055200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797055200000,
-          "end": 1797058800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797058800000,
-          "end": 1797062400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797062400000,
-          "end": 1797066000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797066000000,
-          "end": 1797069600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797069600000,
-          "end": 1797073200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797073200000,
-          "end": 1797076800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797076800000,
-          "end": 1797080400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797080400000,
-          "end": 1797084000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797084000000,
-          "end": 1797087600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797087600000,
-          "end": 1797091200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797091200000,
-          "end": 1797094800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797094800000,
-          "end": 1797098400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797098400000,
-          "end": 1797102000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797102000000,
-          "end": 1797105600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1797105600000,
-          "end": 1797109200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797109200000,
-          "end": 1797112800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797112800000,
-          "end": 1797116400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797116400000,
-          "end": 1797120000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 3
-          },
-          "total": 4
-        },
-        {
-          "start": 1797120000000,
-          "end": 1797123600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 2
-          },
-          "total": 4
-        },
-        {
-          "start": 1797123600000,
-          "end": 1797127200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "La cérémonie de la 97e édition s'est tenue à l'Arena Futuroscope ce samedi 12 décembre.",
-          "Shana Mendes, âgée de 19 ans, a reçu la couronne en succédant à Hinaupoko Devèze."
-        ],
-        "centre": [
-          "La 97e élection de Miss France s'est déroulée à l'Arena Futuroscope près de Poitiers ce samedi 12 décembre 2026.",
-          "Trente et une candidates étaient en lice pour la succession de la lauréate précédente, Hinaupoko Devèze.",
-          "Shana Mendès, Miss Nord-Pas-de-Calais, a remporté la victoire et la couronne, tandis que Miss Bretagne est devenue deuxième dauphine.",
-          "Les différents territoires de France et leurs tenues ont été mis à l'honneur au cours de cette soirée axée sur la mode."
-        ],
-        "droite": [
-          "La 97e cérémonie du concours Miss France s'est déroulée en direct sur TF1 depuis le Futuroscope de Poitiers dans la nuit du samedi 12 décembre 2026.",
-          "Shana Mendès, étudiante en langues étrangères appliquées âgée de 18 ans et représentant le Nord-Pas-de-Calais, a été sacrée Miss France 2027.",
-          "Le JDD mentionne son âge de 18 ans tandis que Le HuffPost indique 19 ans pour la nouvelle reine de beauté."
-        ]
-      },
-      "differences": [
-        "La gauche se concentre exclusivement sur l'annonce factuelle du sacre de la candidate lauréate.",
-        "Le centre privilégie un suivi en direct de l'événement et met l'accent sur la dimension visuelle, les tableaux et les robes des différentes candidates régionales.",
-        "La droite propose un résumé illustré et imagé de la soirée en soulignant les moments forts du spectacle ainsi que les péripéties de l'animateur Jean-Pierre Foucault."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 12,
-      "summarizedAt": "2026-12-13T01:01:25.072Z"
-    },
-    {
       "id": "0fcb849bf578",
       "slug": "le-roi-des-belges-accepte-la-demission-du-premier-ministre-bart",
       "title": "Belgique : le roi Philippe accepte la démission du gouvernement de Bart De Wever après l'échec des négociations budgétaires",
@@ -12440,7 +12516,7 @@
           "url": "https://www.ouest-france.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans-annonce-lafp-22a871a8-f67c-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-12T22:50:17.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyN2ZlZDBjNWVhMTYyOGNjZTQwOWY2ODk5YTRkZWMxYjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=072ea9cd36e35f7a2ce5bbbb2f55217c9f17a8381bba82e625066b33a164fbb3",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
@@ -22181,7 +22257,7 @@
           "headline": "Explosion en Serbie : les images des impressionnants dégâts après de violentes déflagrations dans une usine d’armement",
           "url": "https://www.lefigaro.fr/international/explosion-en-serbie-les-images-des-impressionnants-degats-apres-de-violentes-deflagrations-dans-une-usine-d-armement-20261212",
           "publishedAt": "2026-12-12T08:47:35.000Z",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -25993,6 +26069,485 @@
       "summarizedAt": "2026-12-12T19:01:25.935Z"
     },
     {
+      "id": "19f893fa7e9f",
+      "slug": "le-public-suit-l-election-de-miss-france-2027-pour-designer-la",
+      "title": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, remporte la couronne",
+      "createdAt": "2026-12-12T19:01:25.935Z",
+      "storyDay": "2026-12-12",
+      "articles": [
+        {
+          "id": "caf529294dcd",
+          "outletId": "ouest-france",
+          "headline": "« Miss France 2027 » : qui est Shana Mendes, la gagnante du concours qui a été diffusé ce samedi soir sur TF1 ?",
+          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-qui-est-shana-mendes-la-gagnante-du-concours-qui-a-ete-diffuse-ce-samedi-soir-sur-tf1-e8f5f38e-f687-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-13T04:00:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWY2N2JlNjE5NDk2NDU3YjgwZGQ4YjU0ZTA0YWE0YWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cab52b96b79f20b851c02e3fb3b8663b0ed108b46bdb0fc4d33419cff0282f5e",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "27c51468c453",
+          "outletId": "le-monde",
+          "headline": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html",
+          "publishedAt": "2026-12-13T03:42:44.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/13/402/0/3847/1923/644/322/60/0/5bb44ed_ftp-1-tmwcholjshl2-afp-e2cu4l8.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "1c0aa8c4b34c",
+          "outletId": "le-figaro",
+          "headline": "Shana Mendès, Miss France 2027 : «Je suis montée sur scène avec l’idée de décrocher cette couronne»",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/shana-mendes-miss-france-2027-je-suis-montee-sur-scene-avec-l-idee-de-decrocher-cette-couronne-20261213",
+          "publishedAt": "2026-12-13T02:53:40.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/13/ee522ec597374500b917098a9b3403b2531a500ad9bfd13b48a1898b4e6f408c.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "a8763080b82e",
+          "outletId": "le-figaro",
+          "headline": "Miss France 2027 : Shana Mendes, une grande timide à la tête bien faite",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-une-grande-timide-a-la-tete-bien-faite-20261213",
+          "publishedAt": "2026-12-13T01:34:31.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/13/1e394bdc0c5b2fe7b50fe2501a00125a252cb234ded81947d275ef80bb975984.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "29f841720342",
+          "outletId": "bfmtv",
+          "headline": "Shana Mendes, Miss Nord-Pas-de-Calais devient Miss France 2027 à 19 ans",
+          "url": "https://www.bfmtv.com/people/shana-mendes-miss-nord-pas-de-calais-est-sacree-miss-france-2027_AN-202612130061.html",
+          "publishedAt": "2026-12-13T01:12:25.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/i9QGMh-N7zs7Kv-axzWipLBx-ok=/0x106:2048x1258/800x0/images/Miss-France-2027-2400677.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "a9936ffb4455",
+          "outletId": "le-figaro",
+          "headline": "La bourde de Jean-Pierre Foucault, les tops et flops des discours, le sacre de Shana Mendes : ce qu’il faut retenir de la cérémonie Miss France 2027",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/le-sacre-de-shana-mendes-la-bourde-de-jean-pierre-foucault-les-tops-et-flops-des-discours-ce-qu-il-faut-retenir-de-la-ceremonie-miss-france-2027-20261213",
+          "publishedAt": "2026-12-13T00:44:04.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1918x1079_crop/2026/12/13/9a713f85f80061b1190b87a1102b8cb14751d1ef8d9cc55c294ff8bec48c96b5.jpg",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "0a7ecab6fa2e",
+          "outletId": "le-jdd",
+          "headline": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, sacrée à seulement 18 ans",
+          "url": "https://www.lejdd.fr/culture/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-sacree-a-seulement-18-ans-191256",
+          "publishedAt": "2026-12-13T00:37:23.000Z",
+          "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/13/01/sipa_01327142_000001.jpg?VersionId=H4YUMD6zPA1pkf4w_uq32DY19hs9k66n",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "3b45ac4004f9",
+          "outletId": "huffpost",
+          "headline": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, remporte la couronne",
+          "url": "https://www.huffingtonpost.fr/divertissement/video/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne_373331.html",
+          "publishedAt": "2026-12-13T00:00:45.000Z",
+          "imageUrl": "https://focus.huffingtonpost.fr/2026/12/13/85/0/2342/1317/0/0/60/0/924a666_upload-1-sxufkygxwf4w-afp-20261212-e2ct8xj-v2-highres-topshotfrancemissbeautycontest2027.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "9daa7812aff5",
+          "outletId": "ouest-france",
+          "headline": "Miss Nord-Pas-de-Calais, Shana Mendes est élue « Miss France 2027 »",
+          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-nord-pas-de-calais-est-elue-miss-france-2027-67d51e12-f67b-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-13T00:00:07.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWY2N2JlNjE5NDk2NDU3YjgwZGQ4YjU0ZTA0YWE0YWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cab52b96b79f20b851c02e3fb3b8663b0ed108b46bdb0fc4d33419cff0282f5e",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "e6604cc5445c",
+          "outletId": "le-figaro",
+          "headline": "Miss France 2027 : Shana Mendès, Miss Nord Pas-de-Calais, couronnée au Futuroscope",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee-20261213",
+          "publishedAt": "2026-12-12T23:57:32.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1604x900_crop/2026/12/13/d02f367f43c189d0d8369a05ec3a91ede1ce5fff3e40b01abf6e6c548eb9ce22.png",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "67ae173384d6",
+          "outletId": "le-point",
+          "headline": "Shana Mendès, Miss Nord-Pas-de-Calais, est élue Miss France 2027",
+          "url": "https://www.lepoint.fr/societe/shana-mendes-miss-nord-pas-de-calais-est-elue-miss-france-2027-V3W3AV4WVJDUNK7MBIVHRL53VY/",
+          "publishedAt": "2026-12-12T23:54:54.000Z",
+          "imageUrl": "https://www.lepoint.fr/resizer/v2/2A7JGFILDFDHJFACQ4DDZCKP2M.jpg?auth=854e9938bf3d44ff73b704f483285af6eabce80a9b616ffc7c26232603600578&smart=true&width=1200&height=900",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "62b91527d0c4",
+          "outletId": "europe-1",
+          "headline": "Miss France 2027 : Shana Mendes, miss Nord-Pas-de-Calais, remporte la couronne",
+          "url": "https://www.europe1.fr/societe/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne-1256915?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-12T23:52:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/13/00/afp_20261212_e2cr4ve_v1_highres_francemissbeautycontest2027_1_6b1dde12d87c5.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        },
+        {
+          "id": "41af4c3f32e0",
+          "outletId": "20-minutes",
+          "headline": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
+          "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-12T23:25:33.000Z",
+          "imageUrl": "https://img.20mn.fr/4j3W0DKwQq6gEDlUIDY7gSk/1200x768_miss-languedoc-en-flamingo-pas-pratique-au-restaurant",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "66f245d7c8a3",
+          "outletId": "20-minutes",
+          "headline": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
+          "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-12T21:52:52.000Z",
+          "imageUrl": "https://img.20mn.fr/ASD4H14KTjeJqnclIjbwmik/1200x768_tableau-disney-chroniques-de-bridgerton-mais-les-macarons-ne-sont-pas-vrais-par-contre",
+          "frontPage": true,
+          "kind": "news",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "ba9ccab3b640",
+          "outletId": "le-figaro",
+          "headline": "EN DIRECT - Suivez l’élection de Miss France 2027 sur TF1 pour la succession à Hinaupoko Devèze",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212",
+          "publishedAt": "2026-12-12T19:57:12.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/12/0e01f954ebb8267af02beed14cf6a7537354e710fab8443ce4be7ee838e60d01.jpg",
+          "frontPage": true,
+          "kind": "live",
+          "section": "culture",
+          "everFrontPage": true
+        },
+        {
+          "id": "aa501079e409",
+          "outletId": "le-parisien",
+          "headline": "DIRECT. Miss France 2027 : qui succédera à Hinaupoko Devèze ? Suivez l’élection avec nous",
+          "url": "https://www.leparisien.fr/culture-loisirs/miss-france/direct-miss-france-2027-qui-succedera-a-hinaupoko-deveze-suivez-lelection-avec-nous-12-12-2026-XABDPTGHSVGLNJRQ4KMCEP7UPA.php",
+          "publishedAt": "2026-12-12T19:01:25.935Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "live",
+          "section": "culture"
+        },
+        {
+          "id": "35aea43233ce",
+          "outletId": "bfmtv",
+          "headline": "DIRECT. Miss France 2027: Miss Nord-pas-de-Calais et Miss Île-de France favorites... qui succédera à Hinaupoko Devèze?",
+          "url": "https://www.bfmtv.com/people/direct-miss-france-2027-miss-nord-pas-de-calais-et-miss-ile-de-france-favorites-qui-succedera-a-hinaupoko-deveze_LN-202612120343.html",
+          "publishedAt": "2026-12-12T18:53:16.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Sgf_IdtZuU9SkSL4ho12nbqkJPE=/0x106:2048x1258/800x0/images/Les-12-finalistes-au-concours-Miss-France-2026-le-6-decembre-2025-2196386.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "culture"
+        }
+      ],
+      "topicId": "4ecaba84fc33",
+      "titledArticleCount": 17,
+      "section": "culture",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1797051600000,
+          "end": 1797055200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797055200000,
+          "end": 1797058800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797058800000,
+          "end": 1797062400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797062400000,
+          "end": 1797066000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797066000000,
+          "end": 1797069600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797069600000,
+          "end": 1797073200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797073200000,
+          "end": 1797076800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797076800000,
+          "end": 1797080400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797080400000,
+          "end": 1797084000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797084000000,
+          "end": 1797087600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797087600000,
+          "end": 1797091200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797091200000,
+          "end": 1797094800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797094800000,
+          "end": 1797098400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797098400000,
+          "end": 1797102000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797102000000,
+          "end": 1797105600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1797105600000,
+          "end": 1797109200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797109200000,
+          "end": 1797112800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797112800000,
+          "end": 1797116400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797116400000,
+          "end": 1797120000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 3
+          },
+          "total": 4
+        },
+        {
+          "start": 1797120000000,
+          "end": 1797123600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 2
+          },
+          "total": 4
+        },
+        {
+          "start": 1797123600000,
+          "end": 1797127200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1797127200000,
+          "end": 1797130800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1797130800000,
+          "end": 1797134400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797134400000,
+          "end": 1797138000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le HuffPost note le sacre de Shana Mendes, Miss Nord-Pas-de-Calais, âgée de 19 ans.",
+          "Le Monde et 20 Minutes précisent que l'élection s'est déroulée à l'Arena Futuroscope de Poitiers et rappellent le parcours de la lauréate qui succède à Hinaupoko Devèze.",
+          "Le Monde souligne la participation historique d'une candidate mariée et mère de famille de 38 ans.",
+          "20 Minutes propose une couverture visuelle mettant en valeur les robes des candidates et les tableaux du spectacle."
+        ],
+        "centre": [
+          "Shana Mendes, étudiante en langues de 19 ans et originaire du Nord-Pas-de-Calais, a remporté la 97e édition du concours.",
+          "L'événement s'est tenu le samedi 12 décembre 2026 en direct sur TF1 depuis l'Arena Futuroscope de Poitiers.",
+          "Trente et une candidates étaient en lice pour succéder à Hinaupoko Devèze, Miss Bretagne terminant deuxième dauphine."
+        ],
+        "droite": [
+          "Le Figaro, Le JDD, Le Point et Europe 1 relatent la victoire de Shana Mendès, élue Miss France 2027 à l'issue de la cérémonie au Futuroscope.",
+          "Le JDD mentionne un âge de 18 ans pour la gagnante, tandis que Le Figaro et Le Point retiennent l'âge de 19 ans.",
+          "Les articles mettent en avant le profil de la lauréate, ses origines portugaises ainsi que ses premières réactions en conférence de presse.",
+          "Le Figaro consacre plusieurs contenus aux moments marquants de la soirée, incluant les temps forts, les discours et une bourde de Jean-Pierre Foucault."
+        ]
+      },
+      "differences": [
+        "La gauche privilégie une couverture événementielle et sociétale, relevant la participation inédite d'une candidate mère de famille et soulignant le grand spectacle visuel des tableaux.",
+        "Le centre livre un compte-rendu factuel et direct de la compétition, insistant sur le déroulement de la soirée sur TF1, les classements et l'identité des finalistes.",
+        "La droite adopte un traitement exhaustif et personnalisé, multipliant les formats entre portraits psychologiques, entretiens à chaud et retours en images sur les faits marquants de la cérémonie."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 17,
+      "summarizedAt": "2026-12-13T04:01:25.345Z"
+    },
+    {
       "id": "36d81c3c83c0",
       "slug": "l-ancienne-figure-du-parti-socialiste-et-syndicaliste-gerard",
       "title": "Gérard Filoche, figure de l'aile gauche du Parti socialiste, meurt à l'âge de 80 ans",
@@ -26384,447 +26939,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 10,
       "summarizedAt": "2026-12-12T22:01:25.403Z"
-    },
-    {
-      "id": "19f893fa7e9f",
-      "slug": "le-public-suit-l-election-de-miss-france-2027-pour-designer-la",
-      "title": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, remporte la couronne",
-      "createdAt": "2026-12-12T19:01:25.935Z",
-      "storyDay": "2026-12-12",
-      "articles": [
-        {
-          "id": "a8763080b82e",
-          "outletId": "le-figaro",
-          "headline": "Miss France 2027 : Shana Mendes, une grande timide à la tête bien faite",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-une-grande-timide-a-la-tete-bien-faite-20261213",
-          "publishedAt": "2026-12-13T01:34:31.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/13/1e394bdc0c5b2fe7b50fe2501a00125a252cb234ded81947d275ef80bb975984.jpg",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "29f841720342",
-          "outletId": "bfmtv",
-          "headline": "Shana Mendes, Miss Nord-Pas-de-Calais devient Miss France 2027 à 19 ans",
-          "url": "https://www.bfmtv.com/people/shana-mendes-miss-nord-pas-de-calais-est-sacree-miss-france-2027_AN-202612130061.html",
-          "publishedAt": "2026-12-13T01:12:25.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/i9QGMh-N7zs7Kv-axzWipLBx-ok=/0x106:2048x1258/800x0/images/Miss-France-2027-2400677.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "a9936ffb4455",
-          "outletId": "le-figaro",
-          "headline": "La bourde de Jean-Pierre Foucault, les tops et flops des discours, le sacre de Shana Mendes : ce qu’il faut retenir de la cérémonie Miss France 2027",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/le-sacre-de-shana-mendes-la-bourde-de-jean-pierre-foucault-les-tops-et-flops-des-discours-ce-qu-il-faut-retenir-de-la-ceremonie-miss-france-2027-20261213",
-          "publishedAt": "2026-12-13T00:44:04.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/1918x1079_crop/2026/12/13/9a713f85f80061b1190b87a1102b8cb14751d1ef8d9cc55c294ff8bec48c96b5.jpg",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "0a7ecab6fa2e",
-          "outletId": "le-jdd",
-          "headline": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, sacrée à seulement 18 ans",
-          "url": "https://www.lejdd.fr/culture/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-sacree-a-seulement-18-ans-191256",
-          "publishedAt": "2026-12-13T00:37:23.000Z",
-          "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/13/01/sipa_01327142_000001.jpg?VersionId=H4YUMD6zPA1pkf4w_uq32DY19hs9k66n",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "3b45ac4004f9",
-          "outletId": "huffpost",
-          "headline": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, remporte la couronne",
-          "url": "https://www.huffingtonpost.fr/divertissement/video/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne_373331.html",
-          "publishedAt": "2026-12-13T00:00:45.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2026/12/13/85/0/2342/1317/0/0/60/0/924a666_upload-1-sxufkygxwf4w-afp-20261212-e2ct8xj-v2-highres-topshotfrancemissbeautycontest2027.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "9daa7812aff5",
-          "outletId": "ouest-france",
-          "headline": "Miss Nord-Pas-de-Calais, Shana Mendes est élue « Miss France 2027 »",
-          "url": "https://www.ouest-france.fr/culture/people/miss-france/miss-nord-pas-de-calais-est-elue-miss-france-2027-67d51e12-f67b-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-13T00:00:07.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWY2N2JlNjE5NDk2NDU3YjgwZGQ4YjU0ZTA0YWE0YWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cab52b96b79f20b851c02e3fb3b8663b0ed108b46bdb0fc4d33419cff0282f5e",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "e6604cc5445c",
-          "outletId": "le-figaro",
-          "headline": "Miss France 2027 : Shana Mendès, Miss Nord Pas-de-Calais, couronnée au Futuroscope",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee-20261213",
-          "publishedAt": "2026-12-12T23:57:32.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/1604x900_crop/2026/12/13/d02f367f43c189d0d8369a05ec3a91ede1ce5fff3e40b01abf6e6c548eb9ce22.png",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "67ae173384d6",
-          "outletId": "le-point",
-          "headline": "Shana Mendès, Miss Nord-Pas-de-Calais, est élue Miss France 2027",
-          "url": "https://www.lepoint.fr/societe/shana-mendes-miss-nord-pas-de-calais-est-elue-miss-france-2027-V3W3AV4WVJDUNK7MBIVHRL53VY/",
-          "publishedAt": "2026-12-12T23:54:54.000Z",
-          "imageUrl": "https://www.lepoint.fr/resizer/v2/2A7JGFILDFDHJFACQ4DDZCKP2M.jpg?auth=854e9938bf3d44ff73b704f483285af6eabce80a9b616ffc7c26232603600578&smart=true&width=1200&height=900",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "62b91527d0c4",
-          "outletId": "europe-1",
-          "headline": "Miss France 2027 : Shana Mendes, miss Nord-Pas-de-Calais, remporte la couronne",
-          "url": "https://www.europe1.fr/societe/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne-1256915?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-12T23:52:00.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/13/00/afp_20261212_e2cr4ve_v1_highres_francemissbeautycontest2027_1_6b1dde12d87c5.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        },
-        {
-          "id": "41af4c3f32e0",
-          "outletId": "20-minutes",
-          "headline": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
-          "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-12T23:25:33.000Z",
-          "imageUrl": "https://img.20mn.fr/4j3W0DKwQq6gEDlUIDY7gSk/1200x768_miss-languedoc-en-flamingo-pas-pratique-au-restaurant",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "66f245d7c8a3",
-          "outletId": "20-minutes",
-          "headline": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
-          "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-12T21:52:52.000Z",
-          "imageUrl": "https://img.20mn.fr/ASD4H14KTjeJqnclIjbwmik/1200x768_tableau-disney-chroniques-de-bridgerton-mais-les-macarons-ne-sont-pas-vrais-par-contre",
-          "frontPage": true,
-          "kind": "news",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "ba9ccab3b640",
-          "outletId": "le-figaro",
-          "headline": "EN DIRECT - Suivez l’élection de Miss France 2027 sur TF1 pour la succession à Hinaupoko Devèze",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212",
-          "publishedAt": "2026-12-12T19:57:12.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/12/0e01f954ebb8267af02beed14cf6a7537354e710fab8443ce4be7ee838e60d01.jpg",
-          "frontPage": true,
-          "kind": "live",
-          "section": "culture",
-          "everFrontPage": true
-        },
-        {
-          "id": "aa501079e409",
-          "outletId": "le-parisien",
-          "headline": "DIRECT. Miss France 2027 : qui succédera à Hinaupoko Devèze ? Suivez l’élection avec nous",
-          "url": "https://www.leparisien.fr/culture-loisirs/miss-france/direct-miss-france-2027-qui-succedera-a-hinaupoko-deveze-suivez-lelection-avec-nous-12-12-2026-XABDPTGHSVGLNJRQ4KMCEP7UPA.php",
-          "publishedAt": "2026-12-12T19:01:25.935Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "live",
-          "section": "culture"
-        },
-        {
-          "id": "35aea43233ce",
-          "outletId": "bfmtv",
-          "headline": "DIRECT. Miss France 2027: Miss Nord-pas-de-Calais et Miss Île-de France favorites... qui succédera à Hinaupoko Devèze?",
-          "url": "https://www.bfmtv.com/people/direct-miss-france-2027-miss-nord-pas-de-calais-et-miss-ile-de-france-favorites-qui-succedera-a-hinaupoko-deveze_LN-202612120343.html",
-          "publishedAt": "2026-12-12T18:53:16.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Sgf_IdtZuU9SkSL4ho12nbqkJPE=/0x106:2048x1258/800x0/images/Les-12-finalistes-au-concours-Miss-France-2026-le-6-decembre-2025-2196386.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "culture"
-        }
-      ],
-      "topicId": "4ecaba84fc33",
-      "titledArticleCount": 12,
-      "section": "culture",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1797040800000,
-          "end": 1797044400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797044400000,
-          "end": 1797048000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797048000000,
-          "end": 1797051600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797051600000,
-          "end": 1797055200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797055200000,
-          "end": 1797058800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797058800000,
-          "end": 1797062400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797062400000,
-          "end": 1797066000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797066000000,
-          "end": 1797069600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797069600000,
-          "end": 1797073200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797073200000,
-          "end": 1797076800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797076800000,
-          "end": 1797080400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797080400000,
-          "end": 1797084000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797084000000,
-          "end": 1797087600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797087600000,
-          "end": 1797091200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797091200000,
-          "end": 1797094800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797094800000,
-          "end": 1797098400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797098400000,
-          "end": 1797102000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797102000000,
-          "end": 1797105600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1797105600000,
-          "end": 1797109200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797109200000,
-          "end": 1797112800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797112800000,
-          "end": 1797116400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797116400000,
-          "end": 1797120000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 3
-          },
-          "total": 4
-        },
-        {
-          "start": 1797120000000,
-          "end": 1797123600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 2
-          },
-          "total": 4
-        },
-        {
-          "start": 1797123600000,
-          "end": 1797127200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "La cérémonie de la 97e édition s'est tenue à l'Arena Futuroscope ce samedi 12 décembre.",
-          "Shana Mendes, âgée de 19 ans, a reçu la couronne en succédant à Hinaupoko Devèze."
-        ],
-        "centre": [
-          "La 97e élection de Miss France s'est déroulée à l'Arena Futuroscope près de Poitiers ce samedi 12 décembre 2026.",
-          "Trente et une candidates étaient en lice pour la succession de la lauréate précédente, Hinaupoko Devèze.",
-          "Shana Mendès, Miss Nord-Pas-de-Calais, a remporté la victoire et la couronne, tandis que Miss Bretagne est devenue deuxième dauphine.",
-          "Les différents territoires de France et leurs tenues ont été mis à l'honneur au cours de cette soirée axée sur la mode."
-        ],
-        "droite": [
-          "La 97e cérémonie du concours Miss France s'est déroulée en direct sur TF1 depuis le Futuroscope de Poitiers dans la nuit du samedi 12 décembre 2026.",
-          "Shana Mendès, étudiante en langues étrangères appliquées âgée de 18 ans et représentant le Nord-Pas-de-Calais, a été sacrée Miss France 2027.",
-          "Le JDD mentionne son âge de 18 ans tandis que Le HuffPost indique 19 ans pour la nouvelle reine de beauté."
-        ]
-      },
-      "differences": [
-        "La gauche se concentre exclusivement sur l'annonce factuelle du sacre de la candidate lauréate.",
-        "Le centre privilégie un suivi en direct de l'événement et met l'accent sur la dimension visuelle, les tableaux et les robes des différentes candidates régionales.",
-        "La droite propose un résumé illustré et imagé de la soirée en soulignant les moments forts du spectacle ainsi que les péripéties de l'animateur Jean-Pierre Foucault."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 12,
-      "summarizedAt": "2026-12-13T01:01:25.072Z"
     },
     {
       "id": "83e79e6ccf7d",
@@ -31252,7 +31366,7 @@
           "url": "https://www.ouest-france.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans-annonce-lafp-22a871a8-f67c-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-12T22:50:17.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyN2ZlZDBjNWVhMTYyOGNjZTQwOWY2ODk5YTRkZWMxYjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=072ea9cd36e35f7a2ce5bbbb2f55217c9f17a8381bba82e625066b33a164fbb3",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
