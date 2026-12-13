@@ -6,6 +6,41 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "c8a2b80805c7",
+      "outletId": "huffpost",
+      "headline": "Après les explosions dans une usine, la Serbie enquête sur un « sabotage »",
+      "url": "https://www.huffingtonpost.fr/international/article/apres-les-explosions-dans-une-usine-la-serbie-enquete-sur-un-sabotage_373695.html",
+      "publishedAt": "2026-12-13T10:53:53.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/13/53/0/1024/576/0/0/60/0/fd77b99_upload-1-loernvvkv6cs-afp-20261213-jovicic-blastdam261213-npiwn-v1-midres-blastdamageinbaricandobreno.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "6807f0f9fddd",
+      "outletId": "le-figaro",
+      "headline": "Dans une Serbie en pleine transition politique, l’explosion d’une usine d’armement nourrit les soupçons de sabotage",
+      "url": "https://www.lefigaro.fr/international/dans-une-serbie-en-pleine-transition-politique-l-explosion-d-une-usine-d-armement-nourrit-les-soupcons-de-sabotage-20261213",
+      "publishedAt": "2026-12-13T10:42:06.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/13/118c932b50fcddf536bb58ef51c1c2aeeab581b93a6f7862c05b0bb5117d0e4b.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "c2cab938a79b",
+      "outletId": "le-monde",
+      "headline": "Explosion dans une usine en Serbie : le bilan passe à 13 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+      "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-13-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+      "publishedAt": "2026-12-13T10:16:59.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/12/112/0/5116/2558/644/322/60/0/e715bb4_ftp-1-47kdfx9apnqb-75f6f50c25ea47229fc26246eb853b2b-0-3a86937d2cea4905b7f1ff1984fb58fa.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "59fcd564f910",
       "outletId": "tf1-info",
       "headline": "LCI en Serbie après l'explosion qui a fait 11 morts et 1.800 blessés : trois jours de deuil national décrétés",
@@ -56,7 +91,7 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html",
       "publishedAt": "2026-12-13T06:40:33.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/12/59/0/1896/948/644/322/60/0/3a726eb_ftp-1-jisxapqlckws-afp-e2b8866.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -855,7 +890,7 @@
       "url": "https://www.lefigaro.fr/flash-actu/plusieurs-victimes-apres-d-enormes-explosions-dans-une-usine-de-serbie-20261212",
       "publishedAt": "2026-12-12T06:48:29.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/12/bea087a76a0287297e66748b202060187a78fec8e48678aaee2f4eb86ecd77dd.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -1244,6 +1279,16 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797156000000,
+      "end": 1797159600000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 3
     }
   ],
   "summaries": {
