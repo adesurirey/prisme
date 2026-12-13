@@ -6,6 +6,17 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "1aaea3075439",
+      "outletId": "le-parisien",
+      "headline": "David Lisnard, le trouble-fête",
+      "url": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
+      "publishedAt": "2026-12-13T06:01:28.170Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "opinion",
+      "section": "politics"
+    },
+    {
       "id": "68dc419eacfd",
       "outletId": "le-jdd",
       "headline": "Éric Ciotti au JDD : «La candidature de David Lisnard est l’assurance-vie du système macroniste»",
@@ -79,16 +90,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797055200000,
-      "end": 1797058800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797058800000,
       "end": 1797062400000,
@@ -318,6 +319,39 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797141600000,
+      "end": 1797145200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un sondage Elabe pour BFMTV et La Tribune Dimanche place David Lisnard en position de concurrencer Jean-Luc Mélenchon pour la deuxième place au premier tour de l'élection présidentielle de 2027.",
+      "Le maire de Cannes apparaît comme le seul à pouvoir tenir tête à Marine Le Pen au second tour, tandis que Raphaël Glucksmann reste en embuscade dans les intentions de vote."
+    ],
+    "centre": [
+      "D'après une enquête d'opinion réalisée par Elabe pour BFMTV et La Tribune Dimanche, Marine Le Pen conserve la tête des intentions de vote pour le scrutin présidentiel de 2027.",
+      "David Lisnard progresse régulièrement dans les sondages, au point de menacer Jean-Luc Mélenchon dans la course à la deuxième place et de pouvoir se qualifier au second tour s'il devient le candidat unique de sa famille politique.",
+      "Le Parisien qualifie le maire de Cannes de « trouble-fête » face à cette dynamique électorale."
+    ],
+    "droite": [
+      "Le Figaro analyse la progression de David Lisnard, qui talonne Jean-Luc Mélenchon dans les sondages Elabe pour se qualifier au second tour de la présidentielle derrière Marine Le Pen.",
+      "À l'inverse, Éric Ciotti qualifie sur Le JDD la candidature du maire de Cannes d'« assurance-vie du système macroniste » et dénonce ses ambiguïtés sur la fiscalité, l'immigration et les alliances."
+    ]
+  },
+  "differences": [
+    "La gauche se focalise sur la menace électorale immédiate que représente la percée de David Lisnard face à Jean-Luc Mélenchon pour accéder au second tour face à Marine Le Pen.",
+    "Le centre expose de manière descriptive la progression du maire de Cannes dans le sondage Elabe tout en soulignant sa capacité potentielle à rassembler son camp pour le second tour.",
+    "La droite se fracture entre l'analyse distanciée de sa dynamique par Le Figaro et le réquisitoire virulent d'Éric Ciotti dans Le JDD qui attaque frontalement ses positions et son positionnement politique."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-13T06:01:28.170Z"
 }
