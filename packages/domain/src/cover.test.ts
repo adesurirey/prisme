@@ -16,6 +16,7 @@ function outlet(id: string): Outlet {
     site: `https://${id}.fr`,
     feeds: { latest: `https://${id}.fr/rss` },
     reach: { value: 100, unit: 'visits', source: 'test', asOf: '2026-08' },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   };
 }
 
@@ -23,6 +24,14 @@ function outlet(id: string): Outlet {
 const byId = new Map(
   ['lemonde', 'lefigaro', 'bfmtv'].map((id) => [id, outlet(id)]),
 );
+
+/** The same config, with one Outlet's image policy changed. */
+function withPolicy(
+  id: string,
+  imagePolicy: Outlet['imagePolicy'],
+): Map<string, Outlet> {
+  return new Map([...byId, [id, { ...outlet(id), imagePolicy }]]);
+}
 
 function article(id: string, overrides: Partial<Article> = {}): Article {
   return {
@@ -140,6 +149,66 @@ describe('pickStoryImage', () => {
       }),
     ];
     expect(pickStoryImage(story(articles), byId)?.id).toBe('known-old');
+  });
+
+  it("skips a hidden Outlet's image and falls to the next candidate", () => {
+    const articles = [
+      article('hidden-new', {
+        outletId: 'lefigaro',
+        imageUrl: 'https://x.fr/hidden.jpg',
+        publishedAt: at(14),
+      }),
+      article('shown-old', {
+        imageUrl: 'https://x.fr/shown.jpg',
+        publishedAt: at(9),
+      }),
+    ];
+    const hidden = withPolicy('lefigaro', { display: 'hidden', withdrawn: [] });
+    expect(pickStoryImage(story(articles), hidden)?.id).toBe('shown-old');
+  });
+
+  it('skips a Withdrawn image and falls to the next candidate', () => {
+    const articles = [
+      article('withdrawn-new', {
+        imageUrl: 'https://x.fr/withdrawn.jpg',
+        publishedAt: at(14),
+      }),
+      article('kept-old', {
+        imageUrl: 'https://x.fr/kept.jpg',
+        publishedAt: at(9),
+      }),
+    ];
+    const withdrawing = withPolicy('lemonde', {
+      display: 'shown',
+      withdrawn: ['https://x.fr/withdrawn.jpg'],
+    });
+    expect(pickStoryImage(story(articles), withdrawing)?.id).toBe('kept-old');
+  });
+
+  it('returns undefined when every image is hidden or withdrawn', () => {
+    const articles = [
+      article('hidden', {
+        outletId: 'lefigaro',
+        imageUrl: 'https://x.fr/hidden.jpg',
+        publishedAt: at(14),
+      }),
+      article('withdrawn', {
+        imageUrl: 'https://x.fr/withdrawn.jpg',
+        publishedAt: at(9),
+      }),
+    ];
+    const policies = withPolicy('lefigaro', {
+      display: 'hidden',
+      withdrawn: [],
+    });
+    policies.set('lemonde', {
+      ...outlet('lemonde'),
+      imagePolicy: {
+        display: 'shown',
+        withdrawn: ['https://x.fr/withdrawn.jpg'],
+      },
+    });
+    expect(pickStoryImage(story(articles), policies)).toBeUndefined();
   });
 
   it('returns undefined when no image is displayable', () => {

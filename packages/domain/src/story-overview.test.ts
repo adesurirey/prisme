@@ -16,6 +16,7 @@ function outlet(id: string, leaning: Leaning, reach: number): Outlet {
     site: `https://${id}.fr`,
     feeds: { latest: `https://${id}.fr/rss` },
     reach: { value: reach, unit: 'visits', source: 'test', asOf: '2026-08' },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   };
 }
 
@@ -136,6 +137,39 @@ describe('storyOverview', () => {
     expect(overview.cover?.id).toBe('known');
     expect(overview.coverOutlet?.id).toBe('liberation');
     expect(overview.coverImage?.url).toBe('https://x/old.jpg');
+  });
+
+  it("skips a hidden Outlet's and a withdrawn cover, and falls to the next candidate", () => {
+    const policies = new Map(byId);
+    policies.set('lefigaro', {
+      ...byId.get('lefigaro')!,
+      imagePolicy: { display: 'hidden', withdrawn: [] },
+    });
+    policies.set('lemonde', {
+      ...byId.get('lemonde')!,
+      imagePolicy: { display: 'shown', withdrawn: ['https://x/withdrawn.jpg'] },
+    });
+    const overview = storyOverview(
+      story([
+        article('hidden', 'lefigaro', {
+          imageUrl: 'https://x/hidden.jpg',
+          publishedAt: '2026-10-06T12:00:00Z',
+        }),
+        article('withdrawn', 'lemonde', {
+          imageUrl: 'https://x/withdrawn.jpg',
+          publishedAt: '2026-10-06T11:00:00Z',
+        }),
+        article('next', 'liberation', {
+          imageUrl: 'https://x/next.jpg',
+          publishedAt: '2026-10-06T08:00:00Z',
+        }),
+      ]),
+      policies,
+    );
+    expect(overview.cover?.id).toBe('next');
+    expect(overview.coverImage?.url).toBe('https://x/next.jpg');
+    // The headlines stay: every Outlet still counts in the Coverage.
+    expect(overview.reporting).toBe(3);
   });
 
   it('has no cover when no image is displayable', () => {

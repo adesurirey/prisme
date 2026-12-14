@@ -9,7 +9,7 @@ import {
 } from '@prisme/domain';
 import { publishedLine as publishedLineOf } from '@prisme/format';
 import ActivityChart from '../../components/ActivityChart';
-import ArticleList from '../../components/ArticleList';
+import ArticleList, { articleListProps } from '../../components/ArticleList';
 import BackToIndex from '../../components/BackToIndex.astro';
 import BlindspotBadge from '../../components/BlindspotBadge';
 import CoverageMeta from '../../components/CoverageMeta';
@@ -29,7 +29,7 @@ import { shareCardAlt } from '../../share-card';
 export const getStaticPaths = storyStaticPaths;
 
 const { story } = Astro.props as { story: Story };
-const outlets = loadOutlets();
+const outlets = await loadOutlets();
 const overview = storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
 const { counts, shares, reporting, blindspots: spots, coverImage } = overview;
 
@@ -246,7 +246,10 @@ const jsonLd = {
         // follow-ups behind "Voir les N autres articles" are all in the
         // HTML at build time — the island only toggles visibility.
       }
-      <ArticleList client:visible articles={story.articles} outlets={outlets} />
+      <ArticleList
+        client:visible
+        {...articleListProps(story.articles, outlets)}
+      />
     </section>
   </article>
 </Base>

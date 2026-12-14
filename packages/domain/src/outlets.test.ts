@@ -279,6 +279,7 @@ describe('outlet config', () => {
       expect(Object.keys(outlet).sort()).toEqual([
         'feeds',
         'id',
+        'imagePolicy',
         'leaning',
         'name',
         'paywall',
@@ -286,6 +287,44 @@ describe('outlet config', () => {
         'site',
       ]);
     }
+  });
+
+  it("publishes each Outlet's image policy as configured (ADR-0046)", () => {
+    // The site and the app apply the policy from the published file, so it
+    // carries the switch and the list exactly as the config sets them.
+    const published = new Map(publicOutlets().map((o) => [o.id, o]));
+    for (const outlet of outlets) {
+      expect(published.get(outlet.id)!.imagePolicy, outlet.id).toEqual(
+        outlet.imagePolicy,
+      );
+      expect(Object.keys(outlet.imagePolicy).sort(), outlet.id).toEqual([
+        'display',
+        'withdrawn',
+      ]);
+      expect(['shown', 'hidden'], outlet.id).toContain(
+        outlet.imagePolicy.display,
+      );
+    }
+  });
+
+  it('withdraws images by exact absolute https URL, each once per Outlet (ADR-0046)', () => {
+    // The rule proves it bites, then holds on the config.
+    expect(
+      withdrawnUrlProblems([
+        'https://img.example.fr/a.jpg',
+        'https://img.example.fr/a.jpg',
+        'http://img.example.fr/b.jpg',
+        '/images/c.jpg',
+        ' https://img.example.fr/d.jpg',
+      ]),
+    ).toEqual([
+      'duplicate: https://img.example.fr/a.jpg',
+      'not an absolute https URL: http://img.example.fr/b.jpg',
+      'not an absolute https URL: /images/c.jpg',
+      'not an absolute https URL:  https://img.example.fr/d.jpg',
+    ]);
+    for (const { id, imagePolicy } of outlets)
+      expect(withdrawnUrlProblems(imagePolicy.withdrawn), id).toEqual([]);
   });
 
   it('gives every public Outlet a positive Reach with unit and source (issue #89)', () => {
@@ -361,3 +400,20 @@ describe('outlet config', () => {
     );
   });
 });
+
+/**
+ * The config evidence rules for withdrawn image URLs (ADR-0046): the image
+ * rule compares URLs byte for byte with the feed's, so a relative, http,
+ * padded or repeated entry is a mistake — at best it withdraws nothing.
+ */
+function withdrawnUrlProblems(withdrawn: string[]): string[] {
+  const problems: string[] = [];
+  const seen = new Set<string>();
+  for (const url of withdrawn) {
+    if (seen.has(url)) problems.push(`duplicate: ${url}`);
+    seen.add(url);
+    if (!/^https:\/\/[^\s/]+\/?\S*$/.test(url))
+      problems.push(`not an absolute https URL: ${url}`);
+  }
+  return problems;
+}

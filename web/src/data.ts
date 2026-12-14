@@ -1,7 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { Edition, Outlet, Story } from '@prisme/domain';
-import { parseStoryFile, publicOutlets } from '@prisme/domain';
+import { parseOutletsFile, parseStoryFile } from '@prisme/domain';
 
 /**
  * data/ lives at the repo root (ADR-0002: the git repo is the database).
@@ -114,11 +114,19 @@ export async function storyStaticPaths() {
 }
 
 /**
- * The Outlet config is a typed module both the pipeline and the site import
- * (issue #2), so the site does not depend on the data/ snapshot for it.
+ * The Outlets the pages render with: the published Outlets file
+ * (`outlets.json`), the very file the app reads (ADR-0043) — so the site and
+ * the app apply one image policy, from one file (ADR-0046). This supersedes
+ * issue #2's choice that the site read the typed config directly and not
+ * depend on the data/ snapshot for Outlets: the pipeline writes the file
+ * from the config on every run, before every build.
+ *
+ * A missing or invalid file fails the build: there is no fallback to the
+ * config. (The config itself still feeds the pages that render its
+ * evidence — the classement and méthode pages import it.)
  */
-export function loadOutlets(): Outlet[] {
-  return publicOutlets();
+export async function loadOutlets(): Promise<Outlet[]> {
+  return parseOutletsFile(JSON.parse(await readDataFile('outlets.json')));
 }
 
 export async function loadStory(slug: string): Promise<Story | undefined> {

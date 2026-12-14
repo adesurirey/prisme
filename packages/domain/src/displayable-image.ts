@@ -26,15 +26,22 @@ export interface DisplayableImage {
  * storyOverview, whose cover only considers what it allows); none reads
  * an Article's raw image URL.
  *
- * Nothing is displayable when the Article has no image, or when its
- * Outlet is not in the config — an Outlet excluded since, whose Articles
- * live on in old Stories: no Outlet, no credit, no image.
+ * Nothing is displayable when:
+ * - the Article has no image;
+ * - its Outlet is not in the config — an Outlet excluded since, whose
+ *   Articles live on in old Stories: no Outlet, no credit, no image;
+ * - the Outlet's images are hidden, or the URL is a Withdrawn image
+ *   (its image policy, ADR-0046). The Article itself stays: only its
+ *   image is not displayed.
  */
 export function displayableImage(
   article: Article,
   outlet: Outlet | undefined,
 ): DisplayableImage | undefined {
   if (!article.imageUrl || outlet == null) return undefined;
+  const { display, withdrawn } = outlet.imagePolicy;
+  if (display === 'hidden' || withdrawn.includes(article.imageUrl))
+    return undefined;
   return {
     url: article.imageUrl,
     credit: creditLine(article.photoCredit, outlet),

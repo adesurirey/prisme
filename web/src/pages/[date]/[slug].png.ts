@@ -16,7 +16,7 @@ export const getStaticPaths = storyStaticPaths;
 
 export const GET: APIRoute = async ({ props }) => {
   const { story } = props as { story: Story };
-  const outlets = loadOutlets();
+  const outlets = await loadOutlets();
   const png = await renderShareCard({
     title: story.title,
     overview: storyOverview(story, new Map(outlets.map((o) => [o.id, o]))),

@@ -24,6 +24,7 @@ const outlets: Outlet[] = [
       source: 'test',
       asOf: '2026-08',
     },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   },
   {
     id: 'franceinfo',
@@ -38,6 +39,7 @@ const outlets: Outlet[] = [
       source: 'test',
       asOf: '2026-08',
     },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   },
   {
     id: 'figaro',
@@ -52,6 +54,7 @@ const outlets: Outlet[] = [
       source: 'test',
       asOf: '2026-08',
     },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   },
   {
     id: 'liberation',
@@ -66,6 +69,7 @@ const outlets: Outlet[] = [
       source: 'test',
       asOf: '2026-08',
     },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   },
 ];
 const outletById = new Map(outlets.map((o) => [o.id, o]));

@@ -29,7 +29,7 @@ import { LOAD_MORE_INITIAL } from '../load-more';
  * (ADR-0028), and it stays out of the sitemap with « Nouveau ».
  */
 const edition = await loadEdition();
-const outlets = loadOutlets();
+const outlets = await loadOutlets();
 
 const built = new Date(edition.builtAt);
 

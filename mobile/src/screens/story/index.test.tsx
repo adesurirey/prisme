@@ -1,5 +1,6 @@
 import {
   type Edition,
+  type ImagePolicy,
   type Outlet,
   READ_BASELINE_KEY,
   type Story as StoryModel,
@@ -632,14 +633,22 @@ const withImage: StoryModel = {
   ),
 };
 
-/** A client whose Edition carries exactly this Story (and one centre Outlet). */
-function clientWith(story: StoryModel) {
+/** A client whose Edition carries exactly this Story (and one centre
+ *  Outlet), its Outlets' image policies as published unless overridden. */
+function clientWith(
+  story: StoryModel,
+  policies: Record<string, ImagePolicy> = {},
+) {
+  const outlets: Outlet[] = [
+    ...cachedSnapshot.outlets,
+    { ...cachedSnapshot.outlets[0], id: 'le-centre', leaning: 'centre' },
+  ];
   const snapshot: EditionSnapshot = {
     ...cachedSnapshot,
-    outlets: [
-      ...cachedSnapshot.outlets,
-      { ...cachedSnapshot.outlets[0], id: 'le-centre', leaning: 'centre' },
-    ],
+    outlets: outlets.map((outlet) => ({
+      ...outlet,
+      imagePolicy: policies[outlet.id] ?? outlet.imagePolicy,
+    })),
     edition: {
       ...cachedSnapshot.edition,
       stories: [story],
@@ -656,12 +665,13 @@ function clientWith(story: StoryModel) {
 async function renderHeader(
   story: StoryModel,
   modeStorage?: ModeStorage,
+  policies?: Record<string, ImagePolicy>,
 ): Promise<void> {
   await render(
     storyTree(
       story.storyDay,
       story.slug,
-      clientWith(story),
+      clientWith(story, policies),
       undefined,
       modeStorage,
     ),
@@ -776,6 +786,47 @@ describe('the story header (issue #221)', () => {
       28,
     );
     expect(screen.queryAllByTestId('story-image')).toHaveLength(0);
+  });
+
+  test("a hidden Outlet's image: no hero, never requested, its row keeps the placeholder (#244)", async () => {
+    await renderHeader(withImage, undefined, {
+      'le-figaro': { display: 'hidden', withdrawn: [] },
+    });
+
+    expect(screen.queryByTestId('story-hero')).toBeNull();
+    expect(screen.queryAllByTestId('story-image')).toHaveLength(0);
+    // The headline stays in the list, over the placeholder mark.
+    const figaro = budget.articles.find((a) => a.outletId === 'le-figaro')!;
+    expect(screen.getByText(figaro.headline)).toBeTruthy();
+    expect(
+      screen.getAllByTestId('image-fallback', { includeHiddenElements: true }),
+    ).toHaveLength(budget.articles.length);
+  });
+
+  test('a Withdrawn image: never requested, the cover falls to the next image (#244)', async () => {
+    const withdrawn = 'https://img.example/budget.jpg';
+    await renderHeader(
+      {
+        ...withImage,
+        articles: withImage.articles.map((article) =>
+          article.outletId === 'le-monde'
+            ? { ...article, imageUrl: 'https://img.example/next.jpg' }
+            : article,
+        ),
+      },
+      undefined,
+      { 'le-figaro': { display: 'shown', withdrawn: [withdrawn] } },
+    );
+
+    const requested = screen
+      .getAllByTestId('story-image')
+      .map((image) => image.props.source[0].uri);
+    expect(requested).not.toContain(withdrawn);
+    expect(
+      within(screen.getByTestId('story-hero')).getByTestId('story-image').props
+        .source[0].uri,
+    ).toBe('https://img.example/next.jpg');
+    expect(screen.getByLabelText('Crédit photo : Le Monde')).toBeTruthy();
   });
 
   test('the title scales with Dynamic Type, uncapped', async () => {

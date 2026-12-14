@@ -32,7 +32,7 @@ import { LOAD_MORE_INITIAL } from '../load-more';
  */
 const stories = await loadFeedStories();
 const edition = await loadEdition();
-const outlets = loadOutlets();
+const outlets = await loadOutlets();
 
 const built = new Date(edition.builtAt);
 

@@ -16,6 +16,7 @@ const lemonde: Outlet = {
   site: 'https://www.lemonde.fr',
   feeds: { une: 'https://www.lemonde.fr/rss/une.xml' },
   reach: { value: 100, unit: 'visits', source: 'test', asOf: '2026-08' },
+  imagePolicy: { display: 'shown', withdrawn: [] },
 };
 
 function article(overrides: Partial<Article> = {}): Article {
@@ -46,6 +47,55 @@ describe('displayableImage', () => {
 
   it('gives nothing when the Article has no image', () => {
     expect(displayableImage(article(), lemonde)).toBeUndefined();
+  });
+
+  it("gives nothing when the Outlet's images are hidden", () => {
+    const hidden: Outlet = {
+      ...lemonde,
+      imagePolicy: { display: 'hidden', withdrawn: [] },
+    };
+    const image = displayableImage(
+      article({ imageUrl: 'https://img.lemonde.fr/photo.jpg' }),
+      hidden,
+    );
+    expect(image).toBeUndefined();
+  });
+
+  it("gives nothing for a Withdrawn image, and still shows the Outlet's others", () => {
+    const withdrawing: Outlet = {
+      ...lemonde,
+      imagePolicy: {
+        display: 'shown',
+        withdrawn: ['https://img.lemonde.fr/withdrawn.jpg'],
+      },
+    };
+    expect(
+      displayableImage(
+        article({ imageUrl: 'https://img.lemonde.fr/withdrawn.jpg' }),
+        withdrawing,
+      ),
+    ).toBeUndefined();
+    expect(
+      displayableImage(
+        article({ imageUrl: 'https://img.lemonde.fr/other.jpg' }),
+        withdrawing,
+      )?.url,
+    ).toBe('https://img.lemonde.fr/other.jpg');
+  });
+
+  it('withdraws the exact URL only: another query string is another image', () => {
+    const withdrawing: Outlet = {
+      ...lemonde,
+      imagePolicy: {
+        display: 'shown',
+        withdrawn: ['https://img.lemonde.fr/photo.jpg?w=1200'],
+      },
+    };
+    const image = displayableImage(
+      article({ imageUrl: 'https://img.lemonde.fr/photo.jpg?w=600' }),
+      withdrawing,
+    );
+    expect(image?.url).toBe('https://img.lemonde.fr/photo.jpg?w=600');
   });
 
   it('gives nothing when the Outlet is not in the config', () => {

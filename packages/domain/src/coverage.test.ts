@@ -35,6 +35,7 @@ function outlet(id: string, leaning: Outlet['leaning']): Outlet {
       source: 'test',
       asOf: '2026-08',
     },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   };
 }
 

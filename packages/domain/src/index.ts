@@ -46,6 +46,25 @@ export interface Outlet {
   /** One raw, sourced Reach figure (issue #87): the Exposition weight the
    * site build computes the shares from (issue #89). */
   reach: Reach;
+  /** What of the Outlet's feed images Prisme may display (ADR-0046):
+   *  set by hand in config, read by the image rule (displayableImage). */
+  imagePolicy: ImagePolicy;
+}
+
+/**
+ * An Outlet's image policy (ADR-0046, issue #244): the editor's lever when
+ * a photographer, an agency or the Outlet objects. Published with the
+ * public Outlet shape, so the site and the app apply it at render time —
+ * no Story file is edited, no app release is needed. Images keep being
+ * collected either way, so lifting the policy shows them again.
+ */
+export interface ImagePolicy {
+  /** `hidden`: none of the Outlet's images is displayed; its headlines
+   *  and links stay in the Edition. */
+  display: 'shown' | 'hidden';
+  /** Withdrawn images: exact absolute feed image URLs never displayed,
+   *  whatever `display` says. */
+  withdrawn: string[];
 }
 
 /**
@@ -304,6 +323,9 @@ export * from './instants.ts';
 // The sourced Outlet config (issue #2): Leanings with citations, readership,
 // verified feeds and TDM reservations. See docs/research/outlet-leanings.md.
 export * from './outlets.ts';
+// The published Outlets file, parsed: the public shape the site and the app
+// read the image policy from (ADR-0046).
+export * from './outlets-file.ts';
 // The Prism's reading rules on the Story page: Articles grouped per Outlet,
 // the default Summary tab and « Non couvert par … » — shared by both clients.
 export * from './prism.ts';

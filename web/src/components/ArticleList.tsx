@@ -1,5 +1,6 @@
 import {
   type Article,
+  type DisplayableImage,
   displayableImage,
   groupArticlesByOutlet,
   type Outlet,
@@ -23,12 +24,48 @@ import StoryImage from './StoryImage';
  * hover surface at all. Revealing the follow-ups fades and slides them in
  * (@starting-style, no JS timing).
  */
+/** An Article as the list renders it: the image rule's answer in place of
+ *  the raw feed image URL. */
+export type ListedArticle = Omit<Article, 'imageUrl'> & {
+  image?: DisplayableImage;
+};
+
+/** What the list shows of an Outlet: no image policy. */
+export type ListedOutlet = Pick<Outlet, 'id' | 'name' | 'leaning' | 'paywall'>;
+
+/**
+ * The list's props, image rule applied (displayableImage). They are the
+ * island's props, serialized into the page's HTML for hydration, so they
+ * carry only what the rows display: no Withdrawn image's URL, no hidden or
+ * unknown Outlet's image, and no image policy (ADR-0046) — a URL the rule
+ * refuses never ships in the page, not even as data.
+ */
+export function articleListProps(
+  articles: Article[],
+  outlets: Outlet[],
+): { articles: ListedArticle[]; outlets: ListedOutlet[] } {
+  const byId = new Map(outlets.map((o) => [o.id, o]));
+  return {
+    articles: articles.map((article) => {
+      const { imageUrl, ...listed } = article;
+      const image = displayableImage(article, byId.get(article.outletId));
+      return image == null ? listed : { ...listed, image };
+    }),
+    outlets: outlets.map(({ id, name, leaning, paywall }) => ({
+      id,
+      name,
+      leaning,
+      paywall,
+    })),
+  };
+}
+
 export default function ArticleList({
   articles,
   outlets,
 }: {
-  articles: Article[];
-  outlets: Outlet[];
+  articles: ListedArticle[];
+  outlets: ListedOutlet[];
 }) {
   const byId = new Map(outlets.map((o) => [o.id, o]));
   return (
@@ -50,8 +87,8 @@ function OutletGroup({
   followUps,
   byId,
 }: {
-  followUps: Article[];
-  byId: Map<string, Outlet>;
+  followUps: ListedArticle[];
+  byId: Map<string, ListedOutlet>;
 }) {
   const [open, setOpen] = useState(false);
   const group = useId();
@@ -112,8 +149,8 @@ function Row({
   reveal = false,
   rowId,
 }: {
-  article: Article;
-  byId: Map<string, Outlet>;
+  article: ListedArticle;
+  byId: Map<string, ListedOutlet>;
   hidden?: boolean;
   /** Opt the row into the reveal animation (follow-ups only). */
   reveal?: boolean;
@@ -137,7 +174,7 @@ function Row({
         <ArticleRow article={article} headline={headline} outlet={outlet} />
         <div className="relative shrink-0 self-start">
           <StoryImage
-            image={displayableImage(article, outlet)}
+            image={article.image}
             className="h-18 w-32 rounded-2xl [corner-shape:squircle]"
             sizes="128px"
           />

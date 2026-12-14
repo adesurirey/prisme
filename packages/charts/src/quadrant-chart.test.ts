@@ -31,6 +31,7 @@ const outlet = (
   site: `https://example.com/${id}`,
   feeds: {},
   reach: { value: reach, unit: 'visits', source: 'test', asOf: '2026-01' },
+  imagePolicy: { display: 'shown', withdrawn: [] },
 });
 
 describe('reachDomain', () => {
