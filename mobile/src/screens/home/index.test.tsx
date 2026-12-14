@@ -610,6 +610,20 @@ describe('Home', () => {
       expect(screen.getAllByTestId('story-thumbnail')).toHaveLength(1);
     });
 
+    it('sends the site origin as Referer with every image, the feed URL untouched (#240)', async () => {
+      await renderHome(client);
+      await screen.findByText('Dernier point à 14h');
+
+      const images = screen.getAllByTestId('story-image');
+      expect(images.length).toBeGreaterThanOrEqual(1);
+      for (const image of images) {
+        expect(image.props.source[0]).toEqual({
+          uri: 'https://img.example/budget.jpg',
+          headers: { Referer: 'https://leprisme.info/' },
+        });
+      }
+    });
+
     it('clears the header above the hero like any list', async () => {
       await renderHome(client);
       await screen.findByText('Dernier point à 14h');

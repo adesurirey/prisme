@@ -18,6 +18,7 @@ import { Image } from 'expo-image';
 import { type StyleProp, StyleSheet, View, type ViewStyle } from 'react-native';
 
 import { PrismeMark } from '@/chrome/PrismeMark';
+import { imageSource } from '@/data/site';
 import { useTheme } from '@/theme';
 
 export function StoryImage({
@@ -43,13 +44,14 @@ export function StoryImage({
       </View>
       {uri != null && (
         <Image
-          source={{ uri }}
+          source={imageSource(uri)}
           style={StyleSheet.absoluteFill}
           contentFit="cover"
           cachePolicy="disk"
           transition={150}
           recyclingKey={recyclingKey}
           accessible={false}
+          testID="story-image"
         />
       )}
     </View>

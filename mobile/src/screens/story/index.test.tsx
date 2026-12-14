@@ -11,6 +11,7 @@ import {
   render,
   screen,
   waitFor,
+  within,
 } from '@testing-library/react-native';
 import { File } from 'expo-file-system';
 import {
@@ -724,6 +725,18 @@ describe('the story header (issue #221)', () => {
     expect(markers.indexOf('Politique')).toBeLessThan(
       markers.indexOf(budget.title),
     );
+  });
+
+  test('the hero photo carries the site origin as Referer, the feed URL untouched (#240)', async () => {
+    await renderHeader(withImage);
+
+    expect(
+      within(screen.getByTestId('story-hero')).getByTestId('story-image').props
+        .source[0],
+    ).toEqual({
+      uri: 'https://img.example/budget.jpg',
+      headers: { Referer: 'https://leprisme.info/' },
+    });
   });
 
   test('the credit unfolds on a tap and folds when the page scrolls', async () => {

@@ -56,6 +56,35 @@ describe('the Article list (issue #223)', () => {
   const list = () =>
     render(<ArticleList articles={articles} outletsById={outletsById} />);
 
+  test('every row photo carries the site origin as Referer, the feed URL untouched (#240)', async () => {
+    const photo = (id: string, outletId: string, at: string) => ({
+      ...article(id, outletId, at),
+      imageUrl: `https://img.example/${id}.jpg`,
+    });
+    await render(
+      <ArticleList
+        articles={[
+          photo('m2', 'le-monde', '2026-11-10T11:00:00Z'),
+          photo('o1', 'lobs', '2026-11-10T10:00:00Z'),
+        ]}
+        outletsById={outletsById}
+      />,
+    );
+
+    expect(
+      screen.getAllByTestId('story-image').map((i) => i.props.source[0]),
+    ).toEqual([
+      {
+        uri: 'https://img.example/m2.jpg',
+        headers: { Referer: 'https://leprisme.info/' },
+      },
+      {
+        uri: 'https://img.example/o1.jpg',
+        headers: { Referer: 'https://leprisme.info/' },
+      },
+    ]);
+  });
+
   test('one row per Outlet, freshest first, the others disclosed', async () => {
     await list();
     expect(
