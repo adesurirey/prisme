@@ -3,7 +3,8 @@
  * <details> badge): an ⓘ in the image's top-right corner; a tap unfolds
  * it into the « Photo : <Outlet> » pill in place of the icon, a second
  * tap or a scroll of the list (credit-dismissal.ts) folds it back. The
- * credit is the Outlet name — feeds carry no photographer field.
+ * credit is the image rule's Photo credit line (displayableImage in
+ * @prisme/domain): « Photo : <Outlet> ».
  *
  * The hit area is 44 pt (Apple HIG) and sits inside the image's own
  * bounds — Android doesn't deliver touches outside a parent — with
@@ -38,10 +39,10 @@ import { META_MAX_FONT_SCALE } from './metrics';
 const HIT_SIZE = 44;
 
 export function ImageCredit({
-  name,
+  credit,
 }: {
-  /** Outlet name, e.g. « Le Figaro ». */
-  name: string;
+  /** The Photo credit line, e.g. « Photo : Le Figaro ». */
+  credit: string;
 }) {
   const theme = useTheme();
   const dark = useColorScheme() === 'dark';
@@ -60,7 +61,7 @@ export function ImageCredit({
     <Pressable
       testID="image-credit"
       accessibilityRole="button"
-      accessibilityLabel={`Crédit photo : ${name}`}
+      accessibilityLabel={creditLabel(credit)}
       accessibilityState={{ expanded: open }}
       onPress={() => setOpen((current) => !current)}
       style={[styles.hit, { padding: SIZE.inset }]}
@@ -90,12 +91,18 @@ export function ImageCredit({
               paddingRight: SIZE.textPad,
             }}
           >
-            Photo : {name}
+            {credit}
           </Text>
         )}
       </FrostedPill>
     </Pressable>
   );
+}
+
+/** The ⓘ's spoken name: « Crédit photo : Le Figaro » for the credit
+ *  line « Photo : Le Figaro ». */
+function creditLabel(credit: string): string {
+  return `Crédit ${credit.charAt(0).toLowerCase()}${credit.slice(1)}`;
 }
 
 // The web's hero size: a 24 pt pill.

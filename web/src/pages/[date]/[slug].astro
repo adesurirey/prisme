@@ -32,8 +32,7 @@ const {
   shares,
   reporting,
   blindspots: spots,
-  cover,
-  coverOutlet,
+  coverImage,
 } = storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
 
 // One mixed list, all Leanings together, newest first (ArticleList sorts): // each Outlet's extra Articles collapse behind their own "+N autres" row.
@@ -81,7 +80,7 @@ const jsonLd = {
   datePublished: published.toISOString(),
   dateModified: updated.toISOString(),
   inLanguage: 'fr',
-  image: cover?.imageUrl ? [cover.imageUrl] : undefined,
+  image: coverImage ? [coverImage.url] : undefined,
   isBasedOn: story.articles.map((a) => a.url),
   mainEntityOfPage: Astro.url,
   publisher: { '@type': 'Organization', name: 'Prisme', url: Astro.site?.href },
@@ -100,7 +99,7 @@ const jsonLd = {
 <Base
   title={story.title}
   description={description}
-  ogImage={cover?.imageUrl}
+  ogImage={coverImage?.url}
   ogType="article"
   publishedTime={published.toISOString()}
   jsonLd={jsonLd}
@@ -113,7 +112,7 @@ const jsonLd = {
   >
     <BackToIndex backLink />
     {
-      cover && coverOutlet ? (
+      coverImage ? (
         // Hero header: the photo is the first-class citizen, no text on it.
         // Phones: full-bleed, no radius (-mx-5; the text below returns to
         // the gutter with px-5), like the mobile app. From sm up: the photo
@@ -127,13 +126,12 @@ const jsonLd = {
               meta and the start of the content stay on screen: 260–440px. */}
           <div class="relative aspect-video sm:aspect-auto sm:h-[clamp(260px,calc(100svh_-_520px),440px)] sm:overflow-hidden sm:rounded-2xl">
             <StoryImage
-              article={cover}
-              outlet={coverOutlet}
+              image={coverImage}
               className="h-full w-full"
               sizes="(max-width: 896px) 100vw, 896px"
               eager
             />
-            <ImageCredit name={coverOutlet.name} />
+            <ImageCredit credit={coverImage.credit} />
           </div>
           <div class="px-5 pt-4 sm:px-0">
             {story.section && (
@@ -163,7 +161,7 @@ const jsonLd = {
             )}
             <p class="mt-2 text-[13px] text-faint">{publishedLine}</p>
           </div>
-          <figcaption class="sr-only">Photo : {coverOutlet.name}</figcaption>
+          <figcaption class="sr-only">{coverImage.credit}</figcaption>
         </figure>
       ) : (
         <>

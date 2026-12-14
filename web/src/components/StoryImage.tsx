@@ -1,30 +1,30 @@
-import type { Article, Outlet } from '@prisme/domain';
+import type { DisplayableImage } from '@prisme/domain';
 import PrismeMark from './PrismeMark';
 
 /**
  * The Story image: hotlinked from the Outlet's feed — never stored (ADR-0003).
- * Which Article supplies it is decided by pickStoryImage (@prisme/domain).
+ * It draws only what the image rule allows (displayableImage, or a Story's
+ * cover through storyOverview — @prisme/domain), with its Photo credit
+ * line as the hover title; nothing displayable draws the placeholder.
  *
  * Static fallback (issue #6): the page is never hydrated, so a dead hotlink
  * cannot be handled in JS. The placeholder shape sits behind the image and
  * shows through when it fails to load — the row keeps its form.
  */
 export default function StoryImage({
-  article,
-  outlet,
+  image,
   className,
   sizes,
   eager,
 }: {
-  article?: Article;
-  outlet?: Outlet;
+  image?: DisplayableImage;
   className?: string;
   sizes?: string;
   /** Hero usage: load without lazy-loading (above the fold). */
   eager?: boolean;
 }) {
   const frame = className ?? '';
-  if (!article?.imageUrl) {
+  if (image == null) {
     return (
       <span
         className={`@container flex items-center justify-center bg-line ${frame}`}
@@ -33,7 +33,6 @@ export default function StoryImage({
       </span>
     );
   }
-  const caption = outlet ? `Photo : ${outlet.name}` : undefined;
   return (
     <span
       className={`@container relative block overflow-hidden bg-line ${frame}`}
@@ -45,9 +44,9 @@ export default function StoryImage({
         <PlaceholderMark />
       </span>
       <img
-        src={article.imageUrl}
+        src={image.url}
         alt=""
-        title={caption}
+        title={image.credit}
         sizes={sizes}
         className="relative h-full w-full object-cover"
         loading={eager ? 'eager' : 'lazy'}

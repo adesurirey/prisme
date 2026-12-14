@@ -63,7 +63,8 @@ export interface Article {
    * exact collection instant — the feed carries no clock time.
    */
   publishedAt: string;
-  /** Image URL from the feed, hotlinked — never stored (ADR-0003). */
+  /** Image URL from the feed, hotlinked — never stored (ADR-0003).
+   *  Surfaces never read it: they display what displayableImage allows. */
   imageUrl?: string;
   /**
    * True for an Undated Article (ADR-0007): the feed carries no clock
@@ -272,13 +273,16 @@ export interface Edition {
 // The coverage-chronology bin shape (ADR-0032) — pipeline-computed, embedded
 // on the Story (issue #186).
 export * from './activity.ts';
-// The Story cover rule: which Article's image represents the Story, scored
-// on URL quality and freshness — no Leaning involved.
+// The Story cover rule: which Article's displayable image represents the
+// Story, by freshness, poor-image Outlets last — no Leaning involved.
 export * from './cover.ts';
 export * from './coverage.ts';
 // The coverage bar's two readings, Couverture and Exposition (ADR-0016):
 // segments, the leading group, and the bar's words — drawn by both clients.
 export * from './coverage-reading.ts';
+// The one image rule: what image, if any, an Article may display, with
+// its Photo credit line and its Article URL — read by every surface.
+export * from './displayable-image.ts';
 // The Exposure rule: Reach-weighted shares per Coverage group (issue #88).
 export * from './exposure.ts';
 // French typography for Story titles: no-break spaces around punctuation, « », digit groups and %.

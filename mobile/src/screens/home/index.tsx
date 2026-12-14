@@ -378,7 +378,7 @@ export function Home() {
         {SORTS.map((sort, index) => {
           const all = lists[sort.key];
           const shown = visibleCount(all.length, batches[sort.key]);
-          const hasHero = all.length > 0 && hasHeroImage(all[0]);
+          const hasHero = all.length > 0 && hasHeroImage(all[0], outletsById);
           const contentTop = homeContentTop(insets.top, headerBlock);
           const clearance = headerClearance(contentTop);
           return (

@@ -44,8 +44,7 @@ export default function StoryCard({
     shares,
     reporting,
     blindspots: spots,
-    cover,
-    coverOutlet,
+    coverImage,
     founded,
   } = storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
   return (
@@ -119,8 +118,7 @@ export default function StoryCard({
             never collapses. */}
         <div className="pointer-events-none relative shrink-0 self-start">
           <StoryImage
-            article={cover}
-            outlet={coverOutlet}
+            image={coverImage}
             className="h-18 w-32 rounded-2xl [corner-shape:squircle]"
             sizes="128px"
           />

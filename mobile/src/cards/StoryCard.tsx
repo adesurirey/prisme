@@ -62,7 +62,7 @@ export const StoryCard = memo(function StoryCard({
     shares,
     reporting,
     blindspots: spots,
-    cover,
+    coverImage,
     founded,
   } = storyOverview(story, outletsById);
   const age = formatStoryAge(founded);
@@ -115,7 +115,7 @@ export const StoryCard = memo(function StoryCard({
           image draws StoryImage's Prisme mark placeholder. */}
         <View testID="story-thumbnail" style={styles.thumbnail}>
           <StoryImage
-            uri={cover?.imageUrl}
+            image={coverImage}
             recyclingKey={story.id}
             style={styles.image}
           />

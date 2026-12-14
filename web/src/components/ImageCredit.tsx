@@ -4,7 +4,8 @@
  * Closed: a small frosted "i" glyph in the top-right corner. Open: the
  * badge unfolds into the credit pill.
  *
- * The credit is the Outlet name — feeds carry no photographer field.
+ * The credit is the Photo credit line of the image rule
+ * (displayableImage in @prisme/domain): « Photo : <Outlet> ».
  *
  * Used by the Story page hero only (ImageCredit.astro wraps this): the
  * Edition's lists — hero and cards — carry no credit.
@@ -22,16 +23,16 @@ const PILL =
   'flex items-center gap-0.5 rounded-full bg-white/55 text-current backdrop-blur-sm transition-colors hover:bg-white/80 dark:bg-black/35 dark:hover:bg-black/50';
 
 export default function ImageCredit({
-  name,
+  credit,
 }: {
-  /** Outlet name, e.g. "Reuters". */
-  name: string;
+  /** The Photo credit line, e.g. « Photo : Le Monde ». */
+  credit: string;
 }) {
   return (
     <details className="group pointer-events-auto absolute top-2 right-2 z-10">
       <summary
         className="flex max-w-[calc(100vw-2.5rem)] cursor-pointer list-none items-center rounded-full p-2.5 -m-2.5 text-[var(--ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--ink)] dark:text-white dark:focus-visible:outline-white [&::-webkit-details-marker]:hidden"
-        aria-label={`Crédit photo : ${name}`}
+        aria-label={creditLabel(credit)}
       >
         <span className={PILL}>
           <span className="flex h-6 w-6 shrink-0 items-center justify-center text-current">
@@ -50,10 +51,16 @@ export default function ImageCredit({
             </svg>
           </span>
           <span className="hidden whitespace-nowrap pr-3 text-[13px] font-normal tracking-normal text-current group-open:block">
-            Photo : {name}
+            {credit}
           </span>
         </span>
       </summary>
     </details>
   );
+}
+
+/** The badge's spoken name: « Crédit photo : Le Monde » for the credit
+ *  line « Photo : Le Monde ». */
+function creditLabel(credit: string): string {
+  return `Crédit ${credit.charAt(0).toLowerCase()}${credit.slice(1)}`;
 }

@@ -758,6 +758,25 @@ describe('the story header (issue #221)', () => {
     expect(fontSize(title)).toBe(28);
   });
 
+  test('an image from an Outlet not in the config: no hero, never requested', async () => {
+    // Le Figaro's Article, its Outlet since excluded from the config.
+    await renderHeader({
+      ...withImage,
+      articles: withImage.articles.map((article) =>
+        article.outletId === 'le-figaro'
+          ? { ...article, outletId: 'excluded' }
+          : article,
+      ),
+    });
+
+    expect(screen.queryByTestId('story-hero')).toBeNull();
+    expect(screen.queryByTestId('image-credit')).toBeNull();
+    expect(fontSize(screen.getByRole('header', { name: budget.title }))).toBe(
+      28,
+    );
+    expect(screen.queryAllByTestId('story-image')).toHaveLength(0);
+  });
+
   test('the title scales with Dynamic Type, uncapped', async () => {
     await renderHeader(budget);
 
