@@ -34,7 +34,7 @@
       "url": "https://www.lefigaro.fr/secteur/high-tech/bruxelles-donne-son-feu-vert-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-20261214",
       "publishedAt": "2026-12-14T12:56:57.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2003_crop/2026/12/14/ca276bef8192ef0b908da7d203f30f3c39cdcf97af6ea9746398fc19cdfb3aa2.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -341,5 +341,29 @@
       },
       "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La Commission européenne autorise la France à appliquer son texte visant les mineurs.",
+      "Le projet avait été déposé avant le gel d'un an décidé par Bruxelles en octobre."
+    ],
+    "centre": [
+      "Bruxelles valide le projet de loi du gouvernement français pour les mineurs.",
+      "L'exécutif français échappe au moratoire européen sur les réglementations nationales similaires.",
+      "La mesure portée par Emmanuel Macron peut poursuivre son parcours législatif."
+    ],
+    "droite": [
+      "L'Union européenne donne son accord au texte pour interdire les réseaux aux moins de quinze ans.",
+      "La France évite le gel des initiatives nationales décrété en octobre par Bruxelles.",
+      "Le dispositif soutenu par le président de la République pourra être mis en place."
+    ]
+  },
+  "differences": [
+    "La gauche met en avant la chronologie administrative du dépôt du texte face au gel européen.",
+    "Le centre insiste sur l'exemption de la France par rapport au moratoire général de Bruxelles.",
+    "La droite souligne la concrétisation rapide de l'initiative présidentielle validée par l'UE."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-14T15:01:32.826Z"
 }

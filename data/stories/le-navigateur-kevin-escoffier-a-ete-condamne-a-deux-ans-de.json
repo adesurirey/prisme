@@ -56,7 +56,7 @@
       "url": "https://www.lefigaro.fr/faits-divers/le-navigateur-kevin-escoffier-condamne-a-2-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214",
       "publishedAt": "2026-12-14T13:31:42.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2742x1542_crop/2026/12/14/1dded88974124eb390e1f735eb2cf22e19471d6ae5e2c12b7a82e2102ab3e5e4.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -91,9 +91,10 @@
       "url": "https://www.lemonde.fr/societe/article/2026/12/14/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles_6821564_3224.html",
       "publishedAt": "2026-12-14T13:00:39.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/09/585/0/7028/3514/644/322/60/0/6736129_ftp-1-xfsopcvaxn7n-afp-d6vq7az.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "c40cbc002eea",
@@ -362,5 +363,30 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le navigateur Kevin Escoffier a été condamné par le tribunal correctionnel de Lorient à deux ans de prison avec sursis pour agressions sexuelles sur deux victimes.",
+      "Le skipper breton était initialement poursuivi par quatre femmes pour des faits commis lors d'escales entre 2017 et 2023.",
+      "La sanction prononcée correspond aux réquisitions formulées par le ministère public lors du procès."
+    ],
+    "centre": [
+      "Le tribunal correctionnel de Lorient a condamné lundi Kevin Escoffier à deux ans de prison avec sursis pour des agressions sexuelles commises lors d'escales à l'étranger.",
+      "Le skipper est également frappé d'une interdiction de participer à des compétitions nautiques sportives pendant deux ans.",
+      "Son avocate a annoncé qu'il allait faire appel de ce jugement conforme aux réquisitions du parquet."
+    ],
+    "droite": [
+      "Le navigateur Kevin Escoffier a écopé de deux ans de prison avec sursis et d'une interdiction de deux ans de compétition nautique pour agressions sexuelles sur deux femmes.",
+      "Le skipper breton conteste l'intégralité des faits qui lui étaient reprochés par quatre plaignantes entre 2017 et 2023 lors d'escales.",
+      "Le tribunal s'est déclaré incompétent pour l'un des signalements et la procureure n'avait pas demandé de condamnation pour un autre."
+    ]
+  },
+  "differences": [
+    "La gauche insiste principalement sur le volume global des plaintes examinées et sur le respect strict des réquisitions du parquet lors de la condamnation.",
+    "Le centre adopte un traitement factuel centré sur le détail des peines prononcées par le tribunal et sur l'annonce immédiate de l'appel par la défense.",
+    "La droite met en avant la contestation systématique des faits par le skipper ainsi que la complexité procédurale liée aux dossiers non retenus par la justice."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-14T15:01:32.826Z"
 }

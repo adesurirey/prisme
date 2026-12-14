@@ -46,7 +46,7 @@
       "url": "https://www.ouest-france.fr/cinema/omar-sy/omar-sy-condamne-a-1-000-euros-pour-outrage-contre-un-controleur-sncf-lacteur-relaxe-des-faits-de-menaces-et-de-violences-6d667c20-f79f-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-14T13:40:31.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWU5YjUwODIwNmVjN2NmNDNkNjA1MmExMDBlM2ExNjk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b099dc1a9e1bb060d5d0c8e4191c13224f1eba1bd3e01cf8eadbcd6460b3ddee",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -308,5 +308,27 @@
       },
       "total": 5
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'acteur a écopé d'une amende de mille euros prononcée pour outrage envers un agent ferroviaire à la suite d'un différend survenu en mai dernier.",
+      "Le litige est né d'une exigence concernant le chien de la star, qui devait porter une muselière avant d'embarquer à bord d'une rame reliant Paris à Avignon."
+    ],
+    "centre": [
+      "Le tribunal correctionnel de Paris a reconnu le comédien coupable d'outrage et l'a condamné à verser une amende de mille euros.",
+      "L'incident s'est déroulé à la gare de Lyon lors d'un trajet en TGV, mais les juges ont prononcé une relaxe concernant les accusations de menaces et de violences."
+    ],
+    "droite": [
+      "La juridiction parisienne a condamné l'interprète de la série « Lupin » à une amende de mille euros pour des injures proférées envers un employé de la compagnie ferroviaire.",
+      "Le tribunal a toutefois disculpé l'intéressé des chefs de prévention pour violences et menaces que le contrôleur formulait à son encontre."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur le motif initial de l'altercation lié au chien de l'acteur et passe sous silence l'issue des poursuites pour violences.",
+    "Le centre livre un compte-rendu factuel et synthétique des décisions du tribunal correctionnel en mentionnant l'amende et les relaxes.",
+    "La droite met en exergue la relaxe partielle de la star en rappelant la gravité des accusations initiales portées par l'agent."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-14T15:01:32.826Z"
 }
