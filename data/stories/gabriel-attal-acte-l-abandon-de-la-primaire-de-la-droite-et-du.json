@@ -6,6 +6,39 @@
   "storyDay": "2026-12-14",
   "articles": [
     {
+      "id": "b76d3991c133",
+      "outletId": "bfmtv",
+      "headline": "Gabriel Attal prend acte que la primaire de la droite et du centre n’aura “pas lieu” et maintient sa candidature",
+      "url": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-gabriel-attal-prend-acte-que-la-primaire-de-la-droite-et-du-centre-n-aura-pas-lieu-et-maintient-sa-candidature_VN-202612140763.html",
+      "publishedAt": "2026-12-14T18:39:53.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4S6v5YM73f6Ni5PlV6q2qkkOCk8=/0x0:1280x720/800x0/images/Gabriel-Attal-prend-acte-que-la-primaire-de-la-droite-et-du-centre-n-aura-pas-lieu-et-maintient-sa-candidature-2401605.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "dc90c9032f7f",
+      "outletId": "lopinion",
+      "headline": "« Les egos ont tué la primaire » : pourquoi Gabriel Attal maintient sa candidature",
+      "url": "https://www.lopinion.fr/politique/les-egos-ont-tue-la-primaire-pourquoi-gabriel-attal-maintient-sa-candidature",
+      "publishedAt": "2026-12-14T18:27:02.000Z",
+      "imageUrl": "https://beymedias.brightspotcdn.com/df/2a/42cbf6594768a952aff7ab531b64/sipa-01323245-000014.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "cb468323e76d",
+      "outletId": "tf1-info",
+      "headline": "Gabriel Attal maintient sa candidature, faute de primaire de la droite et du centre",
+      "url": "https://www.tf1info.fr/politique/elections/presidentielle/primaire-de-la-droite-et-du-centre-gabriel-attal-prend-acte-qu-elle-n-aura-pas-lieu-et-ecarte-tout-ralliement-a-edouard-philippe-2481945.html",
+      "publishedAt": "2026-12-14T18:05:59.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/683/edouard-philippe-gabriel-attal-fevrier-2026-62941b-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "3e2d6d7ad24d",
       "outletId": "huffpost",
       "headline": "Gabriel Attal reconnaît que la primaire de la droite et du centre n’aura pas lieu",
@@ -62,20 +95,10 @@
     }
   ],
   "topicId": "abfa6f71aba1",
-  "titledArticleCount": 5,
+  "titledArticleCount": 8,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797184800000,
-      "end": 1797188400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797188400000,
       "end": 1797192000000,
@@ -305,6 +328,41 @@
         "droite": 0
       },
       "total": 5
+    },
+    {
+      "start": 1797271200000,
+      "end": 1797274800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 2
+      },
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Gabriel Attal a admis dans un entretien au Figaro que la primaire de la droite et du centre n'aura pas lieu en vue de la présidentielle 2027.",
+      "Le candidat de Renaissance incrimine directement Édouard Philippe pour l'échec de l'organisation de ce scrutin.",
+      "L'ancien Premier ministre a confirmé qu'il poursuivra sa campagne présidentielle en solo."
+    ],
+    "centre": [
+      "Gabriel Attal a acté l'abandon de la primaire de la droite et du centre, estimant que les egos ont tué cette perspective.",
+      "Le candidat de Renaissance a décidé de maintenir sa candidature à l'élection présidentielle de 2027.",
+      "L'ancien Premier ministre a indiqué s'affranchir de son accord initial avec Édouard Philippe pour retrouver une liberté totale de campagne."
+    ],
+    "droite": [
+      "Gabriel Attal a reconnu l'échec de la primaire de la droite et du centre et a choisi de maintenir sa candidature.",
+      "Le candidat de Renaissance a pointé le comportement des autres acteurs politiques et le rôle des egos dans cet abandon.",
+      "L'ancien chef du gouvernement a annoncé son intention de mener campagne jusqu'au bout avec son propre projet."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les accusations formulées par le candidat de Renaissance envers Édouard Philippe pour expliquer l'effondrement de la primaire.",
+    "Le centre insiste sur la rupture des accords initiaux et la reconquête d'une liberté totale de campagne pour justifier le maintien de la candidature.",
+    "Le centre droit focalise son analyse sur l'échec global du processus de rassemblement et la décision du candidat de poursuivre sa course en solo."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-14T19:01:41.011Z"
 }
