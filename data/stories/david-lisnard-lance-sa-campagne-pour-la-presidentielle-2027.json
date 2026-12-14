@@ -6,6 +6,40 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "bdb1a9668223",
+      "outletId": "le-figaro",
+      "headline": "EN DIRECT - Présidentielle 2027 : Jean-Luc Mélenchon adresse un «0/20» à David Lisnard et l’accuse de vouloir «tout détruire autour de lui»",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-david-lisnard-meeting-lyon-marine-tondelier-20261214",
+      "publishedAt": "2026-12-14T07:36:02.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/14/866939139425af1e3502ca2ce306edd5c895fdc6658d0f08bf093ed58549e11f.jpg",
+      "frontPage": true,
+      "kind": "live",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
+      "id": "7e14ecea1ab9",
+      "outletId": "valeurs-actuelles",
+      "headline": "Présidentielle 2027 : à Lyon, David Lisnard fait une démonstration de force et revendique son statut de candidat antisystème",
+      "url": "https://www.valeursactuelles.com/clubvaleurs/politique/presidentielle-2027-a-lyon-david-lisnard-fait-une-demonstration-de-force-et-revendique-son-statut-de-candidat-antisysteme",
+      "publishedAt": "2026-12-14T06:59:02.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "cd03a0d17cc7",
+      "outletId": "20-minutes",
+      "headline": "EN DIRECT Présidentielle 2027 : Mélenchon adresse un « 0 sur 20 » à Lisnard…",
+      "url": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-14T05:04:32.000Z",
+      "imageUrl": "https://img.20mn.fr/NiVUqZCWTPGRoyN0aouEHSk/1200x768_jean-luc-melenchon-eric-coquerel-des-manifestants-defilent-a-l-appel-des-syndicats-entre-la-place-d-italie-et-la-place-de-la-republique-a-la-suite-des-remarques-de-sophie-binet-secretaire-generale-de-la-cgt-avant-le-depart-du-cortege-a-paris-en-france-le-1er-decembre-2026-sipa-s0834-credit-nolan-gueffier-sipa-2612011834",
+      "frontPage": true,
+      "kind": "live",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "2e266fe1048f",
       "outletId": "le-monde",
       "headline": "Présidentielle 2027 : à Lyon, la « vague » David Lisnard a déferlé avec un discours de droite affirmé",
@@ -544,7 +578,7 @@
       "url": "https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213",
       "publishedAt": "2026-12-13T16:47:41.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1600x1200_crop/2026/12/13/20f255f0ec04306661ad435e8f4ea2319d125f11983430c1b0000311e86b9cf5.jpg",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -1221,6 +1255,36 @@
         "gauche": 1,
         "centre": 0,
         "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1797224400000,
+      "end": 1797228000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1797228000000,
+      "end": 1797231600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1797231600000,
+      "end": 1797235200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
       },
       "total": 1
     }

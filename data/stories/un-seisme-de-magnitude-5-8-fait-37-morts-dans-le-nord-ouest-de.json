@@ -6,6 +6,38 @@
   "storyDay": "2026-12-14",
   "articles": [
     {
+      "id": "21afaf8c6de9",
+      "outletId": "cnews",
+      "headline": "Chine : au moins 61 morts après un séisme dans le nord-ouest du pays",
+      "url": "https://www.cnews.fr/monde/2026-12-14/chine-au-moins-61-morts-apres-un-seisme-dans-le-nord-ouest-du-pays-1972058",
+      "publishedAt": "2026-12-14T07:28:25.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261214_xxjpbee000124_20261214_pepfn0a001_v1_highres_spotnewschinaningxiag-taille1200_6b1f91de72010.jpg?itok=attIGm2o",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "37bc673544fb",
+      "outletId": "liberation",
+      "headline": "En Chine, un séisme fait au moins 61 morts et des dizaines de blessés",
+      "url": "https://www.liberation.fr/international/asie-pacifique/en-chine-un-seisme-fait-au-moins-61-morts-et-des-dizaines-de-blesses-20261214_UNRCORRKVVHF7LKQOW77FTH22E/",
+      "publishedAt": "2026-12-14T07:17:35.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "c873ba300777",
+      "outletId": "rfi",
+      "headline": "Chine: un séisme fait 61 morts dans le nord-ouest du pays, annoncent les médias d'État",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261214-chine-un-s%C3%A9isme-fait-61-morts-dans-le-nord-ouest-du-pays-annoncent-les-m%C3%A9dias-d-%C3%A9tat",
+      "publishedAt": "2026-12-14T07:06:49.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/a9ca3fbc-f78b-11f1-becf-af8654021c81/w:1024/p:16x9/AP26348098880608.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "634174c9d60a",
       "outletId": "humanite",
       "headline": "Israël tue sept Palestiniens à Gaza, Trump lance le sommet du G20 à Miami, au moins 61 morts dans un séisme en Chine… Notre récap de l’actualité internationale",
@@ -45,7 +77,7 @@
       "url": "https://www.lefigaro.fr/international/chine-un-seisme-fait-61-morts-dans-le-nord-ouest-du-pays-les-secours-compliques-par-la-neige-et-le-froid-20261214",
       "publishedAt": "2026-12-14T05:59:03.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/14/1c471660462d5351fbd944d76e45a753321220a1cfa667ca045cc4039d98d212.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -113,7 +145,7 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
       "publishedAt": "2026-12-14T03:48:48.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/14/263/0/3554/1777/644/322/60/0/051529f_ftp-1-olq1a1rlq7ih-143f75f6c4df48989b57253a695c9850-0-fd432967c9e742babe3f1ff08e464ef0.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -143,20 +175,10 @@
     }
   ],
   "topicId": "e9ae67dad627",
-  "titledArticleCount": 12,
+  "titledArticleCount": 15,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797145200000,
-      "end": 1797148800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797148800000,
       "end": 1797152400000,
@@ -386,25 +408,43 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1797231600000,
+      "end": 1797235200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Un séisme de magnitude 5,8 a frappé le nord-ouest de la Chine, faisant au moins 61 morts selon un bilan global."
+      "Un séisme de magnitude 5,8 a frappé le nord-ouest de la Chine, faisant au moins 61 morts et des dizaines de blessés selon les médias d'État.",
+      "Les provinces du Gansu et du Ningxia ont été touchées par cette catastrophe survenue un lundi à l'aube.",
+      "Le journal L'Humanité a intégré ce séisme dans son récapitulatif de l'actualité internationale aux côtés des événements à Gaza et du sommet du G20."
     ],
     "centre": [
-      "Un tremblement de terre d'une magnitude de 5,8 a secoué le nord-ouest du pays, faisant 61 morts et une centaine de blessés."
+      "Un séisme de magnitude 5,8 a fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine, principalement dans les provinces du Gansu et du Ningxia.",
+      "L'agence officielle Chine Nouvelle a indiqué que les opérations de recherche et de secours étaient pratiquement terminées.",
+      "Des difficultés liées à la neige, au froid et à des glissements de terrain ont compliqué l'intervention des secours sur place.",
+      "Le président Xi Jinping, alors aux États-Unis pour le G20, a ordonné que tout soit mis en œuvre pour venir en aide aux sinistrés."
     ],
     "droite": [
-      "Le séisme a touché les provinces du Gansu et du Ningxia, entraînant l'intervention de secouristes et de chiens de recherche dans des conditions de froid et de neige."
+      "Un puissant séisme de magnitude 5,8 a provoqué la mort d'au moins 61 personnes et fait plus de 120 blessés dans le nord-ouest de la Chine.",
+      "Le gros des victimes et des dégâts se concentre dans la province du Gansu, tandis que deux décès ont été recensés dans la région autonome voisine du Ningxia.",
+      "Les autorités sanitaires ont dépêché en urgence des centaines de secouristes, des équipes cynophiles et des spécialistes en soins intensifs.",
+      "Les conditions météorologiques hivernales, marquées par la neige et le froid, ont rendu les recherches particulièrement difficiles."
     ]
   },
   "differences": [
-    "La gauche intègre l'événement dans un flux d'actualité internationale varié tout en reprenant le bilan lourd de 61 morts.",
-    "Le centre se focalise sur le bilan humain précis et l'avancée des opérations de secours dans la région touchée.",
-    "La droite détaille l'impact géographique précis et insiste sur les difficultés logistiques et météorologiques rencontrées par les sauveteurs."
+    "La gauche traite le séisme de manière synthétique et brève, en l'intégrant parfois dans des flux d'actualité internationale plus larges sans s'attarder sur les détails logistiques.",
+    "Le centre livre un suivi factuel et détaillé du bilan humain et des déclarations des autorités, tout en mentionnant les difficultés d'intervention liées aux conditions climatiques.",
+    "La droite insiste particulièrement sur les difficultés opérationnelles des secours face au froid et à la neige, tout en détaillant le déploiement massif de personnel médical et canin par les autorités."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 12,
-  "summarizedAt": "2026-12-14T07:01:37.877Z"
+  "summarizedArticleCount": 15,
+  "summarizedAt": "2026-12-14T08:01:32.266Z"
 }
