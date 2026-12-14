@@ -14,6 +14,13 @@ export interface ParsedItem {
   teaser: string;
   imageUrl?: string;
   /**
+   * The photographer or agency the feed credits for the image, cleaned
+   * (`<media:credit>`). The one extra feed field Prisme stores with the
+   * image URL; captions, descriptions and titles of the media are never
+   * read (ADR-0003, ADR-0046). Absent when the feed names no author.
+   */
+  photoCredit?: string;
+  /**
    * True for an Undated Article (ADR-0007): the feed carries no clock
    * time, so publishedAt is the collection instant. Provenance marker
    * only; the UI shows the date as received.
@@ -185,6 +192,7 @@ function parseRssItem(item: any, now: Date): ParsedItem | undefined {
     suffix && headline.endsWith(suffix)
       ? headline.slice(0, -suffix.length)
       : headline;
+  const image = rssImage(item);
   return withPublicationDay(
     {
       headline: bareHeadline,
@@ -193,7 +201,7 @@ function parseRssItem(item: any, now: Date): ParsedItem | undefined {
       // pubDate wins when both exist.
       publishedAt: isoDate(item.pubDate ?? item['dc:date']),
       teaser: teaserFrom(item.description, bareHeadline, source),
-      imageUrl: rssImageUrl(item),
+      ...(image ?? {}),
     },
     now,
   );
@@ -239,7 +247,16 @@ function stripEmojis(value: string): string {
     .trim();
 }
 
-function rssImageUrl(item: any): string | undefined {
+/**
+ * The item's image and the author its feed credits for it. The credit is
+ * the `<media:credit>` inside the same media element as the chosen image
+ * (or its `media:group`), otherwise the item-level one. Only that element's
+ * text is read: media descriptions, titles and captions never are
+ * (ADR-0003).
+ */
+function rssImage(
+  item: any,
+): { imageUrl: string; photoCredit?: string } | undefined {
   const enclosure =
     item.enclosure &&
     (item.enclosure.type == null ||
@@ -248,13 +265,38 @@ function rssImageUrl(item: any): string | undefined {
       : undefined;
   // Blast (and others) wrap media:content inside media:group.
   const group = item['media:group'];
+  const direct = item['media:content'] ?? item['media:thumbnail'];
   const media =
-    item['media:content'] ??
-    item['media:thumbnail'] ??
-    group?.['media:content'] ??
-    group?.['media:thumbnail'];
+    direct ?? group?.['media:content'] ?? group?.['media:thumbnail'];
   const url = enclosure?.url ?? media?.url;
-  return url ? String(url) : undefined;
+  if (!url) return undefined;
+  // An enclosure carries no credit of its own: only the item-level one fits.
+  const own = enclosure?.url ? undefined : media?.['media:credit'];
+  const groupLevel =
+    enclosure?.url || direct != null ? undefined : group?.['media:credit'];
+  const photoCredit = cleanCredit(own ?? groupLevel ?? item['media:credit']);
+  return { imageUrl: String(url), ...(photoCredit ? { photoCredit } : {}) };
+}
+
+/** Longest credit kept: past it the feed is giving a caption or a list of
+ *  agencies, not an author line. The longest real author line seen across
+ *  the six feeds is 56 characters. */
+const MAX_CREDIT_LENGTH = 80;
+
+/**
+ * A feed credit made displayable: entities decoded, markup stripped,
+ * whitespace collapsed, trimmed. Dropped when it names nobody (empty, or
+ * only a dash as Le Point sometimes sends) or is too long to be a credit
+ * line. Never changes the case — the credit is the feed's own words.
+ */
+function cleanCredit(value: unknown): string | undefined {
+  const credit = decodeEntities(text(toArray(value)[0]))
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return /[\p{L}\p{N}]/u.test(credit) && credit.length <= MAX_CREDIT_LENGTH
+    ? credit
+    : undefined;
 }
 
 /**

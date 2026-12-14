@@ -237,3 +237,52 @@ describe('collect — teaser accumulation, never overwrite (ADR-0027)', () => {
     expect([...teasers.values()][0]).toMatch(/001$/);
   });
 });
+
+describe('collect — the photo credit travels with the image (ADR-0046)', () => {
+  const photoFeed = `<?xml version="1.0"?>
+  <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
+    <item>
+      <title>Avec crédit</title>
+      <link>${parisienUrl('07-10-2026', 1)}</link>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0200</pubDate>
+      <description>TEASER-SECRET</description>
+      <media:content url="https://img.exemple.fr/1.jpg">
+        <media:description type="plain">LEGENDE-SECRETE</media:description>
+        <media:title>TITRE-MEDIA-SECRET</media:title>
+        <media:credit scheme="urn:ebu">KENZO TRIBOUILLARD/AFP</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title>Sans crédit</title>
+      <link>${parisienUrl('07-10-2026', 2)}</link>
+      <pubDate>Wed, 07 Oct 2026 11:00:00 +0200</pubDate>
+      <media:content url="https://img.exemple.fr/2.jpg"/>
+    </item>
+  </channel></rss>`;
+
+  it('stores the credit on the Article beside its image URL, and only when the feed has one', async () => {
+    const { articles } = await collect(
+      [outlet({ latest: LATEST })],
+      fetcher({ [LATEST]: photoFeed }),
+      NOW,
+    );
+    const credited = articles.find((a) => a.headline === 'Avec crédit')!;
+    const plain = articles.find((a) => a.headline === 'Sans crédit')!;
+    expect(credited.imageUrl).toBe('https://img.exemple.fr/1.jpg');
+    expect(credited.photoCredit).toBe('KENZO TRIBOUILLARD/AFP');
+    expect(plain.imageUrl).toBe('https://img.exemple.fr/2.jpg');
+    expect('photoCredit' in plain).toBe(false);
+  });
+
+  it('keeps no caption, description or teaser text anywhere in the collected Articles', async () => {
+    const { articles } = await collect(
+      [outlet({ latest: LATEST })],
+      fetcher({ [LATEST]: photoFeed }),
+      NOW,
+    );
+    const serialized = JSON.stringify(articles);
+    expect(serialized).not.toContain('LEGENDE-SECRETE');
+    expect(serialized).not.toContain('TITRE-MEDIA-SECRET');
+    expect(serialized).not.toContain('TEASER-SECRET');
+  });
+});

@@ -1,5 +1,11 @@
 # AI reads only RSS headlines and teasers, and outlet text is never published or stored
 
+> **Amended by ADR-0046** (2026-12-14): the cleaned `<media:credit>` of an
+> Article's image — the photographer or agency, a name — is stored and
+> published beside the image URL, so the photo is credited to its author.
+> It is the one extra feed field kept. Media captions, descriptions and
+> titles are still never read.
+
 > **Amended by ADR-0027** (2026-10-21): teasers are no longer strictly
 > transient — the collector accumulates them into a gitignored private
 > cache (`.cache/teasers.json`, round-tripped through CI cache) so that

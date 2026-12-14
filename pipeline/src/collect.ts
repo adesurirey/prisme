@@ -192,6 +192,7 @@ function toArticle(
     url: item.url,
     publishedAt: item.publishedAt,
     imageUrl: item.imageUrl,
+    ...(item.photoCredit ? { photoCredit: item.photoCredit } : {}),
     frontPage,
     ...(item.datedAtCollection ? { datedAtCollection: true as const } : {}),
   };

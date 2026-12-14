@@ -113,7 +113,7 @@ describe('storyOverview', () => {
     );
     expect(overview.coverImage).toEqual({
       url: 'https://x/a.jpg',
-      credit: 'Photo : lefigaro',
+      credit: 'Photo\u00A0: lefigaro',
       articleUrl: 'https://lefigaro.fr/article-a',
     });
     expect(overview.coverImage?.articleUrl).toBe(overview.cover?.url);
