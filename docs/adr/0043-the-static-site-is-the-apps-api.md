@@ -1,7 +1,9 @@
 # The static site is the app's API
 
 Decided 2026-11-09 (issue #171). Amended by ADR-0044: Story files are
-now published, one per Story page.
+now published, one per Story page. Amended by ADR-0046: the public
+Outlet shape carries the image policy, and the site reads its Outlets
+from the published `outlets.json` too.
 
 ## Context
 

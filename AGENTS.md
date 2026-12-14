@@ -14,6 +14,8 @@ single-context. See `docs/agents/domain.md`.
 
 Adding an Outlet to the Edition (élargissement issue, `prd` + `ready-for-agent`): follow the `add-outlet` skill (`.agents/skills/add-outlet/SKILL.md`) — dossier, typed config, tests, verification and PR in one pass.
 
+Withdrawing an Outlet image or hiding an Outlet's images (a photographer, agency or Outlet objects): follow `docs/runbooks/outlet-images.md`.
+
 Brand (name, catch line, mission, voice): `docs/brand.md`. Read it before writing or changing any user-facing copy — taglines, page titles, meta descriptions, badges, legal pages.
 
 Outlet Leanings and their sources: `docs/research/outlet-leanings.md` (the research behind the typed config in `packages/domain/src/outlets.ts`). Read it before changing an Outlet's Leaning, adding or removing an Outlet, or answering "why is this media classed there?".
