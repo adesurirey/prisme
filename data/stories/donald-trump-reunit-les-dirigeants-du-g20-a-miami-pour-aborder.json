@@ -6,12 +6,47 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "be135b82f604",
+      "outletId": "france-24",
+      "headline": "G20 : face à l'intransigeance de Vladimir Poutine sur l'Ukraine, les Européens font front",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump",
+      "publishedAt": "2026-12-14T22:51:05.000Z",
+      "imageUrl": "https://s.france24.com/media/display/9f5f6c84-f810-11f1-b75b-63c20a147f40/w:1024/p:16x9/AP26348613850797.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "c46903e015fe",
       "outletId": "bfmtv",
       "headline": "Guerre en Ukraine: Donald Trump riposte face aux critiques visant Vladimir Poutine lors du G20",
       "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-donald-trump-riposte-face-aux-critiques-visant-vladimir-poutine-lors-du-g20_VN-202612140910.html",
       "publishedAt": "2026-12-14T21:52:43.000Z",
       "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2QmCxvyetwyCSfUzXoMLQ5XAOF0=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-Donald-Trump-riposte-face-aux-critiques-visant-Vladimir-Poutine-lors-du-G20-2401724.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "f4fefa8fb39f",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
+      "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html",
+      "publishedAt": "2026-12-14T21:43:20.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/10/476/0/5710/2855/644/322/60/0/a0e506f_ftp-1-o3z8vkqlauwg-afp-e26w3nq.jpg",
+      "photoCredit": "TETIANA DZHAFAROVA/AFP",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "46af3c63ea06",
+      "outletId": "tf1-info",
+      "headline": "Guerre en Ukraine : que sait-on des trêves prévues lors des fêtes de fin d'année et confirmées par l'armée russe ?",
+      "url": "https://www.tf1info.fr/international/guerre-en-ukraine-que-sait-on-des-treves-prevues-lors-des-fetes-de-fin-d-annee-confirmees-par-l-armee-russe-2481966.html",
+      "publishedAt": "2026-12-14T21:23:08.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/682/soldat-russe-afp-324323-95d90e-0@1x.jpeg",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -57,6 +92,17 @@
       "headline": "Au G20, l’Europe fait front contre Poutine après son discours niant l’invasion de l’Ukraine",
       "url": "https://www.liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4/",
       "publishedAt": "2026-12-14T20:53:43.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "9120e7e64e34",
+      "outletId": "franceinfo",
+      "headline": "Au sommet du G20, Vladimir Poutine défend son offensive militaire contre l'Ukraine, plusieurs dirigeants occidentaux l'appellent à nouveau à mettre fin au conflit",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vladimir-poutine-defend-son-offensive-militaire-contre-l-ukraine-devant-le-g20-plusieurs-dirigeants-occidentaux-l-appellent-a-mettre-fin-au-conflit_8329305.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-14T20:43:37.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/I_dkmlxTHpSVMpTleGqABrhw9kY/0x38:1200x713/432x243/filters:format(jpg)/2026/12/14/6b204b5488f3c310346368.jpg",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -1265,21 +1311,31 @@
       "start": 1797278400000,
       "end": 1797282000000,
       "counts": {
-        "gauche": 2,
+        "gauche": 3,
         "centre": 0,
         "droite": 1
       },
-      "total": 3
+      "total": 4
     },
     {
       "start": 1797282000000,
       "end": 1797285600000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 2,
-        "droite": 1
+        "droite": 2
       },
-      "total": 4
+      "total": 6
+    },
+    {
+      "start": 1797285600000,
+      "end": 1797289200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
