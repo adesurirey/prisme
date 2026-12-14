@@ -6,6 +6,40 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "00a341e883aa",
+      "outletId": "le-parisien",
+      "headline": "« Je lui ai redit nos priorités » : Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le « soutien » à l’Ukraine à la veille du G20",
+      "url": "https://www.leparisien.fr/politique/je-lui-ai-redit-nos-priorites-emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-lukraine-a-la-veille-du-g20-14-12-2026-CSXE7ZCPN5DVNKX5DIGTBZSMFY.php",
+      "publishedAt": "2026-12-14T05:01:34.403Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "47d23afa7a2f",
+      "outletId": "le-figaro",
+      "headline": "Xi dit que la Chine «n'est pas la source des problèmes» de l'UE et prône «le dialogue»",
+      "url": "https://www.lefigaro.fr/international/xi-dit-que-la-chine-n-est-pas-la-source-des-problemes-de-l-ue-et-prone-le-dialogue-20261214",
+      "publishedAt": "2026-12-14T04:52:25.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2005_crop/2026/12/14/ba3abc1dde8b1f48975a98dba0cf8ff27317a45eaa2dac4522e54484ec204f6b.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "94428801a052",
+      "outletId": "20-minutes",
+      "headline": "EN DIRECT Guerre en Ukraine : Avant le G20, Macron insiste auprès de Trump sur le « soutien à apporter » à Kiev…",
+      "url": "https://www.20minutes.fr/monde/ukraine/4269855-20261214-direct-guerre-ukraine-avant-g20-macron-insiste-aupres-trump-soutien-apporter-kiev?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-14T04:13:42.000Z",
+      "imageUrl": "https://img.20mn.fr/O44OaPvsTHO-yYpnQ92Zbik/1200x768_les-abymes-guadeloupe-france-samedi-12-decembre-2026-le-president-francais-emmanuel-macron-accompagne-de-son-epouse-la-premiere-dame-brigitte-macron-a-officiellement-inaugure-le-nouvel-hopital-universitaire-de-guadeloupe-chu-cet-etablissement-medical-ultramoderne-entierement-finance-par-le-gouvernement-francais-represente-un-investissement-majeur-dans-la-modernisation-des-infrastructures-de-sante-dans-les-caraibes-francaises-morel-giles-sipa-01765-credit-gilles-morel-sipa-2612131040",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "f6c304875064",
       "outletId": "ouest-france",
       "headline": "Au G20, Xi Jinping assure que la Chine « n’est pas la source des problèmes » de l’UE et prône « le dialogue »",
@@ -128,7 +162,7 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html",
       "publishedAt": "2026-12-13T19:30:08.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/01/0/0/6151/3075/644/322/60/0/3675852_ftp-1-3y1llquc2vsj-2026-12-01t192115z-689446977-rc27zoa2xcre-rtrmadp-3-ukraine-crisis-usa-congress.JPG",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "opinion",
       "section": "world",
       "everFrontPage": true
@@ -315,7 +349,7 @@
     }
   ],
   "topicId": "107355f4eb9a",
-  "titledArticleCount": 22,
+  "titledArticleCount": 30,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -568,31 +602,53 @@
         "droite": 2
       },
       "total": 3
+    },
+    {
+      "start": 1797220800000,
+      "end": 1797224400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
+    },
+    {
+      "start": 1797224400000,
+      "end": 1797228000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Donald Trump accueille le sommet du G20 à Miami dans son complexe privé, un choix qualifié de « mélange des genres » et de « fiascos stratégiques ».",
-      "Vladimir Poutine participera au sommet par visioconférence tandis que Volodymyr Zelensky, exclu de l'événement, appelle les participants à ne pas oublier l'agresseur.",
-      "L'Humanité pointe l'échec de Donald Trump face aux droits de douane, aux conflits en Ukraine et en Iran, ainsi qu'à l'affaire Nvidia."
+      "Donald Trump accueille à Miami un sommet du G20 marqué par la présence de Vladimir Poutine en visioconférence et l'absence de Volodymyr Zelensky, non invité.",
+      "Les discussions à Doral portent sur le conflit en Ukraine, les tensions avec l'Iran, le dossier Nvidia et les relations commerciales avec la Chine.",
+      "L'Humanité qualifie ce dernier G20 à domicile de Donald Trump de « fiascos stratégiques » sur le plan international."
     ],
     "centre": [
-      "Le sommet du G20 s'ouvre à Miami sous la présidence de Donald Trump, avec au programme la guerre en Ukraine, l'Iran et l'affaire Nvidia.",
-      "Vladimir Poutine est attendu en visioconférence pour participer aux discussions, tandis que Volodymyr Zelensky n'a pas été convié et demande du soutien pour Kiev.",
-      "Le premier ministre britannique Andy Burnham annonce son intention d'interpeller Vladimir Poutine lors de son intervention en visio."
+      "Emmanuel Macron a insisté auprès de Donald Trump sur le « soutien » à l'Ukraine et la régulation de l'intelligence artificielle en amont du sommet.",
+      "Le sommet du G20 s'ouvre à Miami sous haute sécurité et dans les complexes de golf de Donald Trump, tandis que la Maison-Blanche tempère les attentes d'annonces majeures.",
+      "Le président chinois Xi Jinping a assuré aux dirigeants européens que son pays n'était pas la source des problèmes de l'UE et a prôné le dialogue.",
+      "Vladimir Poutine participera au sommet par visioconférence et Volodymyr Zelensky a demandé de ne pas oublier que la Russie est l'agresseur."
     ],
     "droite": [
-      "Donald Trump reçoit les dirigeants du G20 dans ses propriétés de Floride pour un sommet axé sur sa personne et marqué par le rejet du multilatéralisme.",
-      "Le Point analyse les limites de la diplomatie « du deal » de Donald Trump avec Vladimir Poutine, qui interviendra par visioconférence.",
-      "Le Figaro souligne les efforts de Donald Trump et de Xi Jinping pour maintenir la détente sino-américaine malgré l'affaire Nvidia."
+      "Donald Trump reçoit les dirigeants du G20 à Miami et dans ses propriétés de Floride pour un sommet articulé autour de sa personne et du rejet du multilatéralisme.",
+      "Xi Jinping s'est entretenu avec l'UE en amont du sommet et a affirmé que la Chine n'était pas la source de ses problèmes commerciaux.",
+      "Le Premier ministre britannique Andy Burnham s'engage à interpeller Vladimir Poutine si celui-ci participe au sommet via Zoom.",
+      "Le Point analyse les limites de la diplomatie du deal de Trump avec Poutine, qui n'a arraché que de simples trêves."
     ]
   },
   "differences": [
-    "La gauche insiste sur les échecs diplomatiques de Donald Trump, qualifiant le sommet de fiasco et dénonçant l'absence d'invitation pour Volodymyr Zelensky.",
-    "Le centre adopte un ton factuel et institutionnel, décrivant les arrivées des dirigeants à Miami et les thèmes géopolitiques à l'ordre du jour sans porter de jugement sur le lieu du sommet.",
-    "La droite analyse le sommet à travers le prisme de la diplomatie personnelle de Donald Trump et de ses rapports de force géopolitiques avec la Russie et la Chine."
+    "La gauche met l'accent sur les échecs et les controverses géopolitiques du mandat de Donald Trump, qualifiant le sommet de G20 des « fiascos ».",
+    "Le centre livre un suivi factuel et direct des interventions diplomatiques d'Emmanuel Macron, de Xi Jinping et des déclarations de Volodymyr Zelensky.",
+    "La droite insiste sur la mise en scène du sommet autour de la personnalité de Donald Trump et sur le décryptage des relations sino-américaines, tout en accueillant des tribunes critiques sur la diplomatie du deal."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 22,
-  "summarizedAt": "2026-12-14T00:01:43.968Z"
+  "summarizedArticleCount": 30,
+  "summarizedAt": "2026-12-14T05:01:34.403Z"
 }
