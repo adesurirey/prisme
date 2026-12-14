@@ -31,6 +31,13 @@
  * /<storyDay>/<slug>.json out of `astro build` itself, from the page's own
  * path set — asserted as the Story file unchanged, and as the only JSON
  * under the day paths.
+ *
+ * So do the Share cards (ADR-0046, issue #239): /<storyDay>/<slug>.png
+ * from the same path set, declared by each Story page instead of any
+ * Outlet photo. The never-copy rules are asserted on the whole output: no
+ * third-party image in any page's head metadata, no referrer stripping,
+ * no optimized remote image — Outlet images load from their exact feed
+ * URLs.
  */
 import { execSync } from 'node:child_process';
 import {
@@ -50,11 +57,14 @@ import {
   foundingInstant,
   OUTLETS_CHECKED_AT,
   storyAddress,
+  storyOverview,
 } from '@prisme/domain';
 import { formatParisDate } from '@prisme/format';
+import sharp from 'sharp';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { loadEdition } from './data';
+import { loadEdition, loadOutlets } from './data';
 import { latestEmptyLine } from './latest';
+import { shareCardAlt } from './share-card';
 
 const WEB_DIR = path.resolve(import.meta.dirname, '..');
 const FIXTURE_DIR = path.join(WEB_DIR, 'test-data');
@@ -132,6 +142,59 @@ const builtAt = new Date(edition.builtAt);
 
 const readDist = (relative: string, root: string = fixtureDist) =>
   readFile(path.join(root, relative), 'utf8');
+
+/** The fixture's Story files — every one of them has a page. */
+const storyFiles = async (): Promise<Story[]> =>
+  Promise.all(
+    (await readdir(path.join(FIXTURE_DIR, 'stories')))
+      .filter((name) => name.endsWith('.json'))
+      .map(
+        async (name) =>
+          JSON.parse(
+            await readFile(path.join(FIXTURE_DIR, 'stories', name), 'utf8'),
+          ) as Story,
+      ),
+  );
+
+/** Every file of the build output, as site paths (`/a/b.html`). */
+async function distFiles(root: string = fixtureDist): Promise<string[]> {
+  const entries = await readdir(root, { recursive: true, withFileTypes: true });
+  return entries
+    .filter((entry) => entry.isFile())
+    .map(
+      (entry) =>
+        `/${path.relative(root, path.join(entry.parentPath, entry.name)).split(path.sep).join('/')}`,
+    );
+}
+
+/** An HTML attribute value as the browser reads it. */
+const decodeAttr = (value: string) =>
+  value
+    .replaceAll('&quot;', '"')
+    .replaceAll('&#39;', "'")
+    .replaceAll('&#x27;', "'")
+    .replaceAll('&lt;', '<')
+    .replaceAll('&gt;', '>')
+    .replaceAll('&amp;', '&');
+
+/** A head <meta>'s content, by its property or name. */
+function metaContent(html: string, key: string): string | undefined {
+  const head = html.slice(0, html.indexOf('</head>'));
+  for (const [tag] of head.matchAll(/<meta\s[^>]*>/g)) {
+    if (!new RegExp(`(?:property|name)="${key}"`).test(tag)) continue;
+    const content = /content="([^"]*)"/.exec(tag)?.[1];
+    return content == null ? undefined : decodeAttr(content);
+  }
+  return undefined;
+}
+
+/** The parsed JSON-LD blocks of a page. */
+const jsonLdBlocks = (html: string): unknown[] =>
+  [
+    ...html.matchAll(
+      /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,
+    ),
+  ].map((m) => JSON.parse(m[1]));
 
 /** The windowed editions' temporal anchor, as a per-page assertion: the
  * anchor's <p> ships on every screen size (ADR-0029 lifted the
@@ -827,18 +890,6 @@ describe('the app data artifact (ADR-0043, issue #176)', () => {
 });
 
 describe('the per-Story artifact (ADR-0044, issue #208)', () => {
-  const storyFiles = async (): Promise<Story[]> =>
-    Promise.all(
-      (await readdir(path.join(FIXTURE_DIR, 'stories')))
-        .filter((name) => name.endsWith('.json'))
-        .map(
-          async (name) =>
-            JSON.parse(
-              await readFile(path.join(FIXTURE_DIR, 'stories', name), 'utf8'),
-            ) as Story,
-        ),
-    );
-
   it('ships every Story file at its page path, unchanged', async () => {
     const stories = await storyFiles();
     expect(stories.length).toBeGreaterThan(0);
@@ -867,17 +918,22 @@ describe('the per-Story artifact (ADR-0044, issue #208)', () => {
     }
   });
 
-  it('publishes a JSON exactly where it publishes a page — and nothing else under the day paths', async () => {
-    // One publication rule (issue #75's deletion, merges): the JSON and
-    // the HTML page share one path set. And ADR-0003: nothing but Story
-    // files — no classifications, topics or teaser text — ships there.
+  it('publishes a JSON and a Share card exactly where it publishes a page — and nothing else under the day paths', async () => {
+    // One publication rule (issue #75's deletion, merges): the JSON, the
+    // Share card (ADR-0046) and the HTML page share one path set. And
+    // ADR-0003: nothing but Story files and Prisme's own cards — no
+    // classifications, topics or teaser text — ships there.
     const stories = await storyFiles();
-    const expected = stories.map((s) => storyAddress(s).data).sort();
+    const expected = stories
+      .flatMap((s) => [storyAddress(s).data, storyAddress(s).card])
+      .sort();
     const shipped: string[] = [];
     for (const dir of await readdir(fixtureDist)) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(dir)) continue;
-      for (const name of await readdir(path.join(fixtureDist, dir))) {
-        if (name.endsWith('.json')) shipped.push(`/${dir}/${name}`);
+      for (const entry of await readdir(path.join(fixtureDist, dir), {
+        withFileTypes: true,
+      })) {
+        if (entry.isFile()) shipped.push(`/${dir}/${entry.name}`);
       }
     }
     expect(shipped.sort()).toEqual(expected);
@@ -895,5 +951,156 @@ describe('the per-Story artifact (ADR-0044, issue #208)', () => {
       expect((await stat(pageFile)).isFile()).toBe(true);
       expect(JSON.parse(await readDist(data)).id).toBe(story.id);
     }
+  });
+});
+
+describe('the Share card (ADR-0046, issue #239)', () => {
+  const site = 'https://leprisme.info';
+
+  it("declares each Story's own card on its page: og:image, twitter:image and the JSON-LD image, sized and described", async () => {
+    const outlets = loadOutlets();
+    const outletById = new Map(outlets.map((o) => [o.id, o]));
+    const stories = await storyFiles();
+    expect(stories.length).toBeGreaterThan(0);
+    for (const story of stories) {
+      const { page, card } = storyAddress(story);
+      const html = await readDist(`${page}index.html`);
+      const cardUrl = `${site}${card}`;
+      expect(metaContent(html, 'og:image')).toBe(cardUrl);
+      expect(metaContent(html, 'og:image:width')).toBe('1200');
+      expect(metaContent(html, 'og:image:height')).toBe('630');
+      const alt = shareCardAlt({
+        title: story.title,
+        overview: storyOverview(story, outletById),
+        totalOutlets: outlets.length,
+      });
+      expect(alt).toContain('Couverture : ');
+      expect(metaContent(html, 'og:image:alt')).toBe(alt);
+      expect(metaContent(html, 'twitter:card')).toBe('summary_large_image');
+      expect(metaContent(html, 'twitter:image')).toBe(cardUrl);
+      expect(metaContent(html, 'twitter:image:alt')).toBe(alt);
+      const article = jsonLdBlocks(html).find(
+        (block) => (block as { '@type'?: string })['@type'] === 'NewsArticle',
+      ) as { image?: unknown };
+      expect(article.image).toEqual([cardUrl]);
+    }
+  });
+
+  it('ships every card as a valid 1200×630 PNG', async () => {
+    for (const story of await storyFiles()) {
+      const png = await readFile(
+        path.join(fixtureDist, storyAddress(story).card),
+      );
+      const meta = await sharp(png).metadata();
+      expect(meta.format).toBe('png');
+      expect(meta.width).toBe(1200);
+      expect(meta.height).toBe(630);
+      // Decodes whole: a truncated file fails here.
+      await sharp(png).raw().toBuffer();
+    }
+  });
+
+  it('ships the cards nowhere else: no PNG outside the public assets and the bundled ones', async () => {
+    const cards = (await storyFiles()).map((s) => storyAddress(s).card);
+    const assets = (
+      await readdir(path.join(WEB_DIR, 'public'), {
+        recursive: true,
+      })
+    )
+      .filter((name) => name.endsWith('.png'))
+      .map((name) => `/${name.split(path.sep).join('/')}`);
+    // _astro/ holds the bundled source assets (the Outlet logos of the
+    // classement page), committed files Vite fingerprints — not cards.
+    const pngs = (await distFiles()).filter(
+      (f) => f.endsWith('.png') && !f.startsWith('/_astro/'),
+    );
+    expect(pngs.sort()).toEqual([...cards, ...assets].sort());
+  });
+});
+
+describe('never copy an Outlet image (ADR-0046, issue #239)', () => {
+  const site = 'https://leprisme.info';
+  const htmlPages = async () =>
+    (await distFiles()).filter((f) => f.endsWith('.html'));
+
+  /** Every image URL a value of a JSON-LD block names. */
+  function jsonLdImages(value: unknown): string[] {
+    if (Array.isArray(value)) return value.flatMap(jsonLdImages);
+    if (value == null || typeof value !== 'object') return [];
+    return Object.entries(value).flatMap(([key, v]) => {
+      if (['image', 'logo', 'thumbnailUrl'].includes(key)) {
+        const urls = (Array.isArray(v) ? v : [v]).map((u) =>
+          typeof u === 'string' ? u : (u as { url?: string })?.url,
+        );
+        return [...urls.filter((u): u is string => !!u), ...jsonLdImages(v)];
+      }
+      return jsonLdImages(v);
+    });
+  }
+
+  it('declares no third-party image in any page head — share or search metadata', async () => {
+    const pages = await htmlPages();
+    expect(pages.length).toBeGreaterThan(0);
+    let declared = 0;
+    for (const page of pages) {
+      const html = await readDist(page);
+      const head = html.slice(0, html.indexOf('</head>'));
+      const metaImages = [...head.matchAll(/<meta\s[^>]*>/g)]
+        .map(([tag]) => tag)
+        .filter((tag) =>
+          /(?:property|name)="[^"]*image(?!:(?:width|height|alt|type))[^"]*"/.test(
+            tag,
+          ),
+        )
+        .map((tag) => decodeAttr(/content="([^"]*)"/.exec(tag)?.[1] ?? ''));
+      const linkImages = [...head.matchAll(/<link\s[^>]*>/g)]
+        .map(([tag]) => tag)
+        .filter((tag) => /rel="(?:image_src|preload)"/.test(tag))
+        .map((tag) => decodeAttr(/href="([^"]*)"/.exec(tag)?.[1] ?? ''));
+      const urls = [
+        ...metaImages,
+        ...linkImages,
+        ...jsonLdBlocks(head).flatMap(jsonLdImages),
+      ];
+      for (const url of urls) {
+        expect(new URL(url, site).origin, `${page}: ${url}`).toBe(site);
+      }
+      declared += urls.length;
+    }
+    expect(declared).toBeGreaterThan(0);
+  });
+
+  it('never strips the referrer: no referrerpolicy attribute, no referrer meta', async () => {
+    for (const page of await htmlPages()) {
+      const html = (await readDist(page)).toLowerCase();
+      expect(html, page).not.toContain('referrerpolicy');
+      expect(html, page).not.toMatch(/<meta[^>]*name="referrer"/);
+    }
+  });
+
+  it('loads Outlet images from their exact feed URLs — never through an optimizer', async () => {
+    const feedImages = new Set(
+      (await storyFiles())
+        .flatMap((s) => s.articles)
+        .map((a) => a.imageUrl)
+        .filter((url): url is string => !!url),
+    );
+    expect(feedImages.size).toBeGreaterThan(0);
+    const seen = new Set<string>();
+    for (const page of await htmlPages()) {
+      const html = await readDist(page);
+      expect(html, page).not.toContain('/_image');
+      for (const [tag] of html.matchAll(/<img\s[^>]*>/g)) {
+        expect(tag, page).not.toMatch(/\ssrcset=/);
+        const src = decodeAttr(/\ssrc="([^"]*)"/.exec(tag)?.[1] ?? '');
+        const url = new URL(src, site);
+        if (url.origin === site || url.protocol === 'data:') continue;
+        // Remote: an Article's own feed image URL, byte for byte.
+        expect(feedImages, `${page}: ${src}`).toContain(src);
+        seen.add(src);
+      }
+    }
+    // The fixture's photo does show — the rules hold on a real hotlink.
+    expect(seen.size).toBeGreaterThan(0);
   });
 });

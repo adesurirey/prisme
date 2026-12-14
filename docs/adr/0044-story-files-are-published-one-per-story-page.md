@@ -1,7 +1,9 @@
 # Story files are published, one per Story page
 
 Decided 2026-12-01 (issue #208). Amends ADR-0043: its "never published"
-list no longer holds `data/stories/*.json`.
+list no longer holds `data/stories/*.json`. Amended by ADR-0046: the
+Story's Share card, `/<storyDay>/<slug>.png`, ships from the same path
+set, and the build test allows it beside the JSON.
 
 ## Context
 

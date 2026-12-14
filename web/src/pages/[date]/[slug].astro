@@ -4,6 +4,7 @@ import {
   countedArticles,
   mediaCount,
   SECTION_LABELS,
+  storyAddress,
   storyOverview,
 } from '@prisme/domain';
 import { publishedLine as publishedLineOf } from '@prisme/format';
@@ -17,23 +18,34 @@ import PrismTabs from '../../components/PrismTabs';
 import StoryImage from '../../components/StoryImage';
 import { loadOutlets, storyStaticPaths, withBase } from '../../data';
 import Base from '../../layouts/Base.astro';
+import { shareCardAlt } from '../../share-card';
 
 // Every Story file gets its page: live Stories in the Edition, live Stories
 // below the top-20 cut, and frozen Stories (issue #6, ADR-0005), under the
 // Story's own /<storyDay>/<slug>/ (ADR-0017). The path set is shared with
-// the sibling /<storyDay>/<slug>.json (issue #208) — storyStaticPaths, so
-// the everInEdition-deletion rule (issue #75) prunes both.
+// the sibling /<storyDay>/<slug>.json (issue #208) and the Share card
+// /<storyDay>/<slug>.png (ADR-0046) — storyStaticPaths, so the
+// everInEdition-deletion rule (issue #75) prunes all three.
 export const getStaticPaths = storyStaticPaths;
 
 const { story } = Astro.props as { story: Story };
 const outlets = loadOutlets();
-const {
-  counts,
-  shares,
-  reporting,
-  blindspots: spots,
-  coverImage,
-} = storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
+const overview = storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
+const { counts, shares, reporting, blindspots: spots, coverImage } = overview;
+
+// The Share card (ADR-0046): the one image this page declares — og:image,
+// twitter:image and the JSON-LD image — Prisme's own title-and-Coverage
+// card, never the cover photo, so no platform copies an Outlet photo
+// because of Prisme. Its alt says the Coverage the bar below says.
+const card = {
+  path: storyAddress(story).card,
+  alt: shareCardAlt({
+    title: story.title,
+    overview,
+    totalOutlets: outlets.length,
+  }),
+};
+const cardUrl = new URL(withBase(card.path), Astro.site).href;
 
 // One mixed list, all Leanings together, newest first (ArticleList sorts): // each Outlet's extra Articles collapse behind their own "+N autres" row.
 const articleCount = countedArticles(story.articles);
@@ -80,7 +92,7 @@ const jsonLd = {
   datePublished: published.toISOString(),
   dateModified: updated.toISOString(),
   inLanguage: 'fr',
-  image: coverImage ? [coverImage.url] : undefined,
+  image: [cardUrl],
   isBasedOn: story.articles.map((a) => a.url),
   mainEntityOfPage: Astro.url,
   publisher: { '@type': 'Organization', name: 'Prisme', url: Astro.site?.href },
@@ -99,7 +111,7 @@ const jsonLd = {
 <Base
   title={story.title}
   description={description}
-  ogImage={coverImage?.url}
+  ogImage={card}
   ogType="article"
   publishedTime={published.toISOString()}
   jsonLd={jsonLd}

@@ -112,7 +112,7 @@ The one Publication day (Europe/Paris) a Story belongs to — the day of its fou
 _Avoid_: Story date, day of the story
 
 **Story address**:
-Where a Story is published, from its Story day and slug: its page `/<storyDay>/<slug>/`, its data `/<storyDay>/<slug>.json` (the page's sibling, ADR-0044), and the bare `<storyDay>/<slug>` key the app caches it under. The contract between the web build and the app (ADR-0043): both read it from `storyAddress` in `packages/domain`, never from a template, and a build test pins that the site emits there. One exception: merge redirects (`RedirectPath`) spell the address of a dead Story by hand. Fixed for life, like the slug and the Story day.
+Where a Story is published, from its Story day and slug: its page `/<storyDay>/<slug>/`, its data `/<storyDay>/<slug>.json` (the page's sibling, ADR-0044), its **Share card** `/<storyDay>/<slug>.png` (ADR-0046), and the bare `<storyDay>/<slug>` key the app caches it under. The contract between the web build and the app (ADR-0043): both read it from `storyAddress` in `packages/domain`, never from a template, and a build test pins that the site emits there. One exception: merge redirects (`RedirectPath`) spell the address of a dead Story by hand. Fixed for life, like the slug and the Story day.
 _Avoid_: Story URL (only for the absolute `https://leprisme.info/…` form), story path
 
 **Ingestion window**:
@@ -172,3 +172,9 @@ _Avoid_: Digest, recap, abstract
 **Differences**:
 A comparison of how the Leanings treat a Story: exactly one treatment bullet per covered Leaning — its media's angle, vocabulary, emphasis, and what it leaves out — read side by side.
 _Avoid_: Contrast, comparison, diff
+
+### Images
+
+**Share card**:
+The Prisme-made image a Story page offers to link previews and search results: the **Story** title and its **Coverage** bar with the wordmark, in place of any Outlet photo, so no platform copies an **Outlet**'s image because of Prisme (ADR-0046). One per Story page, made only from Prisme's own data.
+_Avoid_: OG image, preview image, social card, thumbnail
