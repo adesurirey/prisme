@@ -23,6 +23,7 @@ function outlet(id: string, leaning: Leaning, reach: number): OutletConfig {
     leaningNote: '',
     readership: { evidence: '' },
     reach: { value: reach, unit: 'visits', source: 'test', asOf: '2026-08' },
+    imagePolicy: { display: 'shown', withdrawn: [] },
     feedChecks: [],
     tdm: { reserved: false, checkedAt: '2026-08-01' },
   };

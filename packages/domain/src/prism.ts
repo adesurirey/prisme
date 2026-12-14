@@ -10,20 +10,23 @@ import type { Article, StorySummaries } from './index.ts';
 
 /** One Outlet's Articles on the Story page: its freshest Article, and
  *  the rest as follow-ups behind a disclosure row. */
-export interface OutletArticles {
+export interface OutletArticles<A extends Article = Article> {
   /** The Outlet's freshest Article — its place in the recency order. */
-  article: Article;
+  article: A;
   /** The Outlet's other Articles, newest first; never top-level rows. */
-  followUps: Article[];
+  followUps: A[];
 }
 
 /**
  * The Story page's Article list (issues #27, #223): newest first, ties by
  * id (newestFirst), one group per Outlet in the order of its freshest
- * Article.
+ * Article. Generic so a surface can group Articles it has already
+ * prepared for display (the web list's, image rule applied).
  */
-export function groupArticlesByOutlet(articles: Article[]): OutletArticles[] {
-  const groups = new Map<string, OutletArticles>();
+export function groupArticlesByOutlet<A extends Article>(
+  articles: A[],
+): OutletArticles<A>[] {
+  const groups = new Map<string, OutletArticles<A>>();
   for (const article of [...articles].sort(newestFirst)) {
     const group = groups.get(article.outletId);
     if (group == null) groups.set(article.outletId, { article, followUps: [] });

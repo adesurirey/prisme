@@ -39,6 +39,7 @@ const outlet = (id: string, leaning: Outlet['leaning']): Outlet =>
     site: '',
     feeds: {},
     reach: { value: 1, unit: 'visits', source: 'ACPM', asOf: '2026-08' },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   }) as Outlet;
 
 const BY_ID = new Map(

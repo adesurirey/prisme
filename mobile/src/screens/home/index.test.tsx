@@ -675,6 +675,42 @@ describe('Home', () => {
       expect(screen.queryAllByTestId('story-image')).toHaveLength(0);
     });
 
+    it("shows no hero when the first Story's images are hidden or withdrawn, never requesting them (#244)", async () => {
+      // The published image policies: L'Obs and Le Monde hide their
+      // images, Le Figaro withdraws this one.
+      const policies: Record<string, Outlet['imagePolicy']> = {
+        lobs: { display: 'hidden', withdrawn: [] },
+        'le-monde': { display: 'hidden', withdrawn: [] },
+        'le-figaro': {
+          display: 'shown',
+          withdrawn: ['https://img.example/budget.jpg'],
+        },
+      };
+      const refused: EditionSnapshot = {
+        ...snapshot,
+        outlets: snapshot.outlets.map((outlet) => ({
+          ...outlet,
+          imagePolicy: policies[outlet.id] ?? outlet.imagePolicy,
+        })),
+      };
+      await renderHome({
+        ...client,
+        readCache: async () => refused,
+        revalidate: async () => ({ kind: 'unchanged', snapshot: refused }),
+      });
+      await screen.findByText('Dernier point à 14h');
+
+      // Both Stories stay cards, their thumbnails the placeholder.
+      expect(screen.queryByTestId('hero-badge-slot')).toBeNull();
+      expect(screen.getAllByTestId('story-thumbnail')).toHaveLength(2);
+      expect(screen.queryAllByTestId('story-image')).toHaveLength(0);
+      expect(
+        screen.getAllByTestId('image-fallback', {
+          includeHiddenElements: true,
+        }),
+      ).toHaveLength(2);
+    });
+
     it('a tap on the hero pushes the story route', async () => {
       mockPush.mockClear();
       await renderHome(client);

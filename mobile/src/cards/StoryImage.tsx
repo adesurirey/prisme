@@ -40,6 +40,7 @@ export function StoryImage({
     <View style={[styles.frame, { backgroundColor: theme.line }, style]}>
       <View
         style={styles.fallback}
+        testID="image-fallback"
         accessibilityElementsHidden
         importantForAccessibility="no-hide-descendants"
       >

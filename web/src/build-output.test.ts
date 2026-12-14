@@ -38,6 +38,11 @@
  * third-party image in any page's head metadata, no referrer stripping,
  * no optimized remote image — Outlet images load from their exact feed
  * URLs.
+ *
+ * The pages render with the fixture's outlets.json, the file the app
+ * reads too (data.ts, ADR-0046). It hides La Croix's images and
+ * withdraws one Ouest-France photo (issue #244): neither URL may ship
+ * anywhere but the published data artifacts.
  */
 import { execSync } from 'node:child_process';
 import {
@@ -52,7 +57,7 @@ import {
 } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import type { Story } from '@prisme/domain';
+import type { Outlet, Story } from '@prisme/domain';
 import {
   foundingInstant,
   OUTLETS_CHECKED_AT,
@@ -590,13 +595,12 @@ describe('the displayable-image rule (issue #241)', () => {
         (a) => a.outletId === 'lesechos' && a.imageUrl === UNKNOWN_IMAGE,
       ),
     ).toBe(true);
-    // No attribute carries it — no <img src>, no og:image, no JSON-LD
-    // image. (The hydrated Article list's props still serialize the raw
-    // Article, HTML-escaped: data, never displayed.)
+    // No page carries it — no <img src>, no og:image, no JSON-LD image,
+    // and not the hydrated Article list's props either: the island gets
+    // the image rule's answer, never the raw feed URL.
     for (const file of await htmlFiles(fixtureDist)) {
       const html = await readFile(file, 'utf8');
-      expect(html).not.toContain(`="${UNKNOWN_IMAGE}"`);
-      expect(html).not.toContain(`["${UNKNOWN_IMAGE}"]`);
+      expect(html).not.toContain(UNKNOWN_IMAGE);
     }
   });
 
@@ -642,6 +646,132 @@ describe('the displayable-image rule (issue #241)', () => {
     const row = page.slice(at, page.indexOf('</a>', at));
     expect(row).not.toContain('<img');
     expect(row).toContain('<svg');
+  });
+});
+
+describe('withdrawing images (ADR-0046, issue #244)', () => {
+  // The fixture's outlets.json hides La Croix's images and withdraws one
+  // Ouest-France photo. Both are the newest images of the « gouvernement »
+  // Story, whose cover falls to Le Monde's. In the « assemblée » Story,
+  // La Croix's newer photo gives way to Le Figaro's credited one. The same
+  // withdrawn photo is the only image of the « banque » Story, which keeps
+  // the placeholder.
+  const WITHDRAWN = 'https://www.exemple.fr/ouest-france/photo-retiree.jpg';
+  const gouvernement = edition.feedStories[0]!;
+  const banque = edition.stories.find(
+    (s) => s.slug === 'banque-france-abaisse-prevision-croissance',
+  )!;
+
+  /** Every image URL the rule refuses in the fixture: La Croix's, hidden,
+   *  and the withdrawn one. */
+  async function refusedUrls(): Promise<string[]> {
+    const hidden = (await storyFiles())
+      .flatMap((s) => s.articles)
+      .filter((a) => a.outletId === 'la-croix' && a.imageUrl)
+      .map((a) => a.imageUrl!);
+    return [...new Set([...hidden, WITHDRAWN])];
+  }
+
+  it('the fixture carries a hidden Outlet image and a withdrawn one, both newer than the cover', async () => {
+    const outlets = await loadOutlets();
+    const policy = (id: string) =>
+      outlets.find((o) => o.id === id)!.imagePolicy;
+    expect(policy('la-croix').display).toBe('hidden');
+    expect(policy('ouest-france').withdrawn).toEqual([WITHDRAWN]);
+    expect(await refusedUrls()).toHaveLength(3);
+    const byOutlet = (id: string) =>
+      gouvernement.articles.find((a) => a.outletId === id)!;
+    expect(byOutlet('ouest-france').imageUrl).toBe(WITHDRAWN);
+    for (const id of ['la-croix', 'ouest-france'])
+      expect(byOutlet(id).publishedAt > byOutlet('le-monde').publishedAt).toBe(
+        true,
+      );
+  });
+
+  it('ships no refused image URL anywhere but the published data artifacts', async () => {
+    // Withdrawal is a display rule: the URL stays in the record —
+    // edition.json, outlets.json and the Story files, published unchanged
+    // (ADR-0043, ADR-0044) — and nowhere else: no page, script, style,
+    // card, sitemap or feed carries it, not even as island data.
+    const artifacts = new Set([
+      '/edition.json',
+      '/outlets.json',
+      ...(await storyFiles()).map((s) => storyAddress(s).data),
+    ]);
+    const urls = await refusedUrls();
+    let scanned = 0;
+    for (const file of await distFiles()) {
+      if (artifacts.has(file)) continue;
+      const text = (await readFile(path.join(fixtureDist, file))).toString(
+        'latin1',
+      );
+      for (const url of urls) {
+        expect(text, `${file}: ${url}`).not.toContain(url);
+        expect(text, `${file}: ${url}`).not.toContain(
+          url.replaceAll('/', '\\/'),
+        );
+      }
+      scanned++;
+    }
+    expect(scanned).toBeGreaterThan(artifacts.size);
+    // The record keeps them, unchanged.
+    const published = await readDist('edition.json');
+    for (const url of urls) expect(published).toContain(url);
+  });
+
+  it('covers the Story with the next displayable image', async () => {
+    const cover = 'https://www.exemple.fr/le-monde/illustration.jpg';
+    const page = await readDist(`${storyAddress(gouvernement).page}index.html`);
+    const hero = page.slice(0, page.indexOf('<h1'));
+    expect(hero).toContain(`src="${cover}"`);
+    const home = await readDist('index.html');
+    const at = home.indexOf(`data-story-id="${gouvernement.id}"`);
+    expect(home.slice(at, home.indexOf('</article>', at))).toContain(
+      `src="${cover}"`,
+    );
+  });
+
+  it('keeps the placeholder when no image of the Story is displayable', async () => {
+    expect(banque.articles.some((a) => a.imageUrl === WITHDRAWN)).toBe(true);
+    const page = await readDist(`${storyAddress(banque).page}index.html`);
+    // No hero: the page opens on its title, with no remote image at all.
+    expect(page).not.toMatch(/<img\s[^>]*src="https:\/\/www\.exemple\.fr/);
+    const home = await readDist('index.html');
+    const at = home.indexOf(`data-story-id="${banque.id}"`);
+    expect(at).toBeGreaterThan(-1);
+    const card = home.slice(at, home.indexOf('</article>', at));
+    expect(card).not.toContain('<img');
+    expect(card).toContain('<svg');
+  });
+
+  it("keeps the hidden and withdrawn Articles' headlines and links, with the placeholder", async () => {
+    const page = await readDist(`${storyAddress(gouvernement).page}index.html`);
+    for (const id of ['la-croix', 'ouest-france']) {
+      const article = gouvernement.articles.find((a) => a.outletId === id)!;
+      const at = page.indexOf(`href="${article.url}"`);
+      expect(at, id).toBeGreaterThan(-1);
+      const row = page.slice(at, page.indexOf('</a>', at));
+      expect(row, id).toContain('Budget');
+      expect(row, id).not.toContain('<img');
+      expect(row, id).toContain('<svg');
+    }
+  });
+});
+
+describe('the legal page (mentions légales)', () => {
+  it('carries the images-and-removals section (ADR-0046, issue #244)', async () => {
+    const html = await readDist('mentions-legales/index.html');
+    const at = html.indexOf('Images et demandes de retrait');
+    expect(at).toBeGreaterThan(-1);
+    const section = html
+      .slice(at, html.indexOf('</div>', at))
+      .replace(/\s+/g, ' ');
+    expect(section).toContain('serveurs des médias');
+    expect(section).toContain('jamais copiée');
+    expect(section).toContain('crédit');
+    expect(section).toContain('lien vers l’article');
+    expect(section).toContain('mailto:salves.panache.8i@icloud.com');
+    expect(section).toContain('48 heures');
   });
 });
 
@@ -869,14 +999,15 @@ describe('the app data artifact (ADR-0043, issue #176)', () => {
 
   it('ships outlets.json in the public Outlet shape — nothing more', async () => {
     // The app types the files with @prisme/domain unchanged (ADR-0043):
-    // identity, feeds and the sourced Reach figure — sources, notes and
-    // checks stay in the domain module.
+    // identity, feeds, the sourced Reach figure and the image policy —
+    // sources, notes and checks stay in the domain module.
     const outlets = JSON.parse(await readDist('outlets.json'));
     expect(outlets.length).toBeGreaterThan(0);
     for (const outlet of outlets) {
       expect(Object.keys(outlet).sort()).toEqual([
         'feeds',
         'id',
+        'imagePolicy',
         'leaning',
         'name',
         'paywall',
@@ -884,6 +1015,19 @@ describe('the app data artifact (ADR-0043, issue #176)', () => {
         'site',
       ]);
     }
+  });
+
+  it('ships the image policy in outlets.json — the switch and the withdrawn list (ADR-0046)', async () => {
+    const outlets = JSON.parse(await readDist('outlets.json')) as Outlet[];
+    const byId = new Map(outlets.map((o) => [o.id, o]));
+    expect(byId.get('la-croix')!.imagePolicy).toEqual({
+      display: 'hidden',
+      withdrawn: [],
+    });
+    expect(byId.get('ouest-france')!.imagePolicy).toEqual({
+      display: 'shown',
+      withdrawn: ['https://www.exemple.fr/ouest-france/photo-retiree.jpg'],
+    });
   });
 
   it('never publishes the rest of data/ (issue #176)', async () => {
@@ -979,7 +1123,7 @@ describe('the Share card (ADR-0046, issue #239)', () => {
   const site = 'https://leprisme.info';
 
   it("declares each Story's own card on its page: og:image, twitter:image and the JSON-LD image, sized and described", async () => {
-    const outlets = loadOutlets();
+    const outlets = await loadOutlets();
     const outletById = new Map(outlets.map((o) => [o.id, o]));
     const stories = await storyFiles();
     expect(stories.length).toBeGreaterThan(0);

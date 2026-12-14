@@ -11,12 +11,14 @@ const outlets = [
     name: 'Le Parisien',
     leaning: 'centre',
     reach: { value: 1_000_000 },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   },
   {
     id: 'liberation',
     name: 'Libération',
     leaning: 'gauche',
     reach: { value: 1_000_000 },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   },
 ] as unknown as Outlet[];
 

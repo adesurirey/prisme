@@ -12,6 +12,7 @@ const outlet = (feeds: Outlet['feeds']): Outlet => ({
   site: 'https://www.leparisien.fr',
   feeds,
   reach: { value: 1000000, unit: 'visits', source: 'test', asOf: '2026-08' },
+  imagePolicy: { display: 'shown', withdrawn: [] },
 });
 
 const fetcher =

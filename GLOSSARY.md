@@ -182,3 +182,7 @@ _Avoid_: OG image, preview image, social card, thumbnail
 **Photo credit**:
 The photographer or agency a feed names for an **Article**'s image (« KENZO TRIBOUILLARD/AFP »), kept verbatim after cleaning and absent when the feed names no author. The line shown on the photo is « <Photo credit>, via <Outlet> », or « <Outlet> » without one (ADR-0046).
 _Avoid_: Caption, legend, image source
+
+**Withdrawn image**:
+An **Outlet** image Prisme no longer displays because a rights holder (the photographer, the agency or the Outlet) objected. Withdrawal is a display decision: the **Article**, its headline and its link stay in the **Story**, and the Story's cover falls to its next image or to the placeholder mark. An image is withdrawn by its exact URL. When an Outlet objects to all its images, they are hidden, not withdrawn one by one. Lifting a withdrawal shows the image again (ADR-0046).
+_Avoid_: Takedown, removed image, deleted image, blocked image

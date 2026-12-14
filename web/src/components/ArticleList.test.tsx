@@ -3,7 +3,7 @@
 import type { Article, Outlet } from '@prisme/domain';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
-import ArticleList from './ArticleList';
+import ArticleList, { articleListProps } from './ArticleList';
 
 afterEach(cleanup);
 
@@ -21,6 +21,7 @@ const OUTLETS: Outlet[] = [
       source: 'test',
       asOf: '2026-08',
     },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   },
   {
     id: 'monde',
@@ -35,6 +36,7 @@ const OUTLETS: Outlet[] = [
       source: 'test',
       asOf: '2026-08',
     },
+    imagePolicy: { display: 'shown', withdrawn: [] },
   },
 ];
 
@@ -149,5 +151,91 @@ describe('ArticleList', () => {
       />,
     );
     expect(screen.getByText('Le sujet')).toBeTruthy();
+  });
+
+  it("draws the image rule's answer: a Withdrawn image or a hidden Outlet's shows the placeholder", () => {
+    const outlets: Outlet[] = [
+      { ...OUTLETS[0]!, imagePolicy: { display: 'hidden', withdrawn: [] } },
+      {
+        ...OUTLETS[1]!,
+        imagePolicy: {
+          display: 'shown',
+          withdrawn: ['https://img.example/withdrawn.jpg'],
+        },
+      },
+    ];
+    const { container } = render(
+      <ArticleList
+        {...articleListProps(
+          [
+            {
+              ...article('a1', 'libe', '2026-10-07T14:00:00Z'),
+              imageUrl: 'https://img.example/hidden.jpg',
+            },
+            {
+              ...article('b1', 'monde', '2026-10-07T13:00:00Z'),
+              imageUrl: 'https://img.example/withdrawn.jpg',
+            },
+            {
+              ...article('c1', 'monde', '2026-10-07T15:00:00Z'),
+              imageUrl: 'https://img.example/shown.jpg',
+            },
+          ],
+          outlets,
+        )}
+      />,
+    );
+    // Every headline stays; only Le Monde's other photo is requested.
+    expect(screen.getByText('Titre a1')).toBeTruthy();
+    expect(screen.getByText('Titre b1')).toBeTruthy();
+    expect(
+      [...container.querySelectorAll('img')].map((img) => img.src),
+    ).toEqual(['https://img.example/shown.jpg']);
+  });
+});
+
+describe('articleListProps', () => {
+  it('ships no refused image URL and no image policy in the island props', () => {
+    const outlets: Outlet[] = [
+      { ...OUTLETS[0]!, imagePolicy: { display: 'hidden', withdrawn: [] } },
+      {
+        ...OUTLETS[1]!,
+        imagePolicy: {
+          display: 'shown',
+          withdrawn: ['https://img.example/withdrawn.jpg'],
+        },
+      },
+    ];
+    const props = articleListProps(
+      [
+        {
+          ...article('a1', 'libe', '2026-10-07T14:00:00Z'),
+          imageUrl: 'https://img.example/hidden.jpg',
+        },
+        {
+          ...article('b1', 'monde', '2026-10-07T13:00:00Z'),
+          imageUrl: 'https://img.example/withdrawn.jpg',
+        },
+        {
+          ...article('c1', 'monde', '2026-10-07T15:00:00Z'),
+          imageUrl: 'https://img.example/shown.jpg',
+        },
+        {
+          ...article('d1', 'gone', '2026-10-07T15:00:00Z'),
+          imageUrl: 'https://img.example/unknown.jpg',
+        },
+      ],
+      outlets,
+    );
+    const serialized = JSON.stringify(props);
+    for (const refused of ['hidden', 'withdrawn', 'unknown'])
+      expect(serialized).not.toContain(`img.example/${refused}.jpg`);
+    expect(serialized).not.toContain('imagePolicy');
+    expect(props.articles.map((a) => a.image?.url)).toEqual([
+      undefined,
+      undefined,
+      'https://img.example/shown.jpg',
+      undefined,
+    ]);
   });
 });

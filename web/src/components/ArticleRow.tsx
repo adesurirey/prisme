@@ -16,7 +16,7 @@ export default function ArticleRow({
   headline,
 }: {
   article: Article;
-  outlet?: Outlet;
+  outlet?: Pick<Outlet, 'name' | 'leaning'>;
   /** The headline shown as the card's title. */
   headline?: string;
 }) {
