@@ -90,6 +90,27 @@ describe('displayableImage', () => {
       );
     });
 
+    it('drops the « Photo » a feed already puts in front of its credit', () => {
+      expect(photo('Photo Jorge Silva/REUTERS')).toBe(
+        'Photo\u00A0: Jorge Silva/REUTERS, via Le Monde',
+      );
+      expect(photo('PHOTO GENYA SAVILOV/AFP')).toBe(
+        'Photo\u00A0: GENYA SAVILOV/AFP, via Le Monde',
+      );
+      expect(photo('photo : Marko Djurica/REUTERS')).toBe(
+        'Photo\u00A0: Marko Djurica/REUTERS, via Le Monde',
+      );
+    });
+
+    it('keeps credits that merely start with the letters', () => {
+      expect(photo('PHOTO12/Alamy')).toBe(
+        'Photo\u00A0: PHOTO12/Alamy, via Le Monde',
+      );
+      expect(photo('Photographe Jean Dupont')).toBe(
+        'Photo\u00A0: Photographe Jean Dupont, via Le Monde',
+      );
+    });
+
     it('falls back to the Outlet alone for a blank credit', () => {
       expect(photo('  ')).toBe('Photo\u00A0: Le Monde');
     });

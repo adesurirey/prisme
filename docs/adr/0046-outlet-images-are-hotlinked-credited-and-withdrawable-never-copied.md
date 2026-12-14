@@ -142,8 +142,11 @@ names for its image: its **Photo credit**.
   image rule (`displayableImage`): « Photo : <credit>, via <Outlet> »,
   or « Photo : <Outlet> » without a credit, and « , via <Outlet> »
   dropped when the credit already names the Outlet, case-insensitively
-  (« JULIEN MUGUET POUR « LE MONDE » »). French typography is set on the
-  whole line, so every surface shows the same words.
+  (« JULIEN MUGUET POUR « LE MONDE » »). A leading « Photo » inside the
+  credit (Courrier international sends « Photo Jorge Silva/REUTERS ») is
+  left off the line, which already says « Photo : »; the stored credit
+  stays the feed's. French typography is set on the whole line, so every
+  surface shows the same words.
 - **Where the line goes** is not decided here: heroes, thumbnails and
   the app read the same `credit`.
 
