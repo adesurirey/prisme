@@ -610,6 +610,19 @@ describe('Home', () => {
       expect(screen.getAllByTestId('story-thumbnail')).toHaveLength(1);
     });
 
+    it('captions the hero photo with its visible Photo credit line, no ⓘ (#242)', async () => {
+      await renderHome(client);
+      await screen.findByText('Dernier point à 14h');
+
+      const captions = screen.getAllByTestId('photo-caption');
+      expect(captions).toHaveLength(1);
+      expect(captions[0]).toHaveTextContent(/\S/);
+      expect(screen.queryByTestId('image-credit')).toBeNull();
+      expect(
+        screen.getByRole('button', { name: /Crédit photo : \S[^.]*\.$/ }),
+      ).toBeTruthy();
+    });
+
     it('sends the site origin as Referer with every image, the feed URL untouched (#240)', async () => {
       await renderHome(client);
       await screen.findByText('Dernier point à 14h');

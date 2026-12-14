@@ -1,8 +1,9 @@
 /**
  * A pill over a photo (issue #210): a real blur on iOS, the
- * translucent fill elsewhere. The list hero's « Faits nouveaux » badge
- * and the story page's ⓘ credit (ImageCredit) are the only ones: one
- * hero per sort page, so the cost is bounded. A blur per list card is
+ * translucent fill elsewhere. The list hero's « Faits nouveaux » badge,
+ * the heroes' Photo credit pill (PhotoCaption) and the Article rows'
+ * paywall chip: one hero per page, one chip per paywalled row, so the
+ * cost is bounded. A blur per list card is
  * not (each one is a GPU pass over whatever scrolls beneath it).
  * Android takes the fill — BlurView is unreliable there (it rendered
  * nothing inside the old header's melt mask).

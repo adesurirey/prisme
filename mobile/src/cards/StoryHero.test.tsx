@@ -1,5 +1,11 @@
 import type { Outlet, Story } from '@prisme/domain';
-import { act, fireEvent, render, screen } from '@testing-library/react-native';
+import {
+  act,
+  fireEvent,
+  render,
+  screen,
+  within,
+} from '@testing-library/react-native';
 import { Platform, StyleSheet } from 'react-native';
 
 import { FROST_CLEARANCE } from '@/chrome/metrics';
@@ -151,7 +157,7 @@ describe('StoryHero', () => {
     });
   });
 
-  it('speaks the title, the age, the coverage and each Blindspot hint as one label', async () => {
+  it('speaks the title, the age, the coverage, each Blindspot hint and the credit as one label', async () => {
     fakeNow('2026-11-10T12:20:00Z');
     await renderHero();
 
@@ -161,7 +167,8 @@ describe('StoryHero', () => {
           "Le budget 2027 arrive en commission à l'Assemblée. " +
           'il y a 3 heures. ' +
           'Couverture : 3 médias sur 3 — 2 gauche, 0 centre, 1 droite. ' +
-          'Aucun média centre ne semble couvrir ce sujet.',
+          'Aucun média centre ne semble couvrir ce sujet. ' +
+          'Crédit photo : Le Figaro.',
       }),
     ).toBeTruthy();
   });
@@ -174,10 +181,21 @@ describe('StoryHero', () => {
     expect(onPress).toHaveBeenCalledWith(illustrated);
   });
 
-  it('draws no photo credit on the list hero', async () => {
+  it('pins the Photo credit line on the photo, plain text inside the one button (#242)', async () => {
     await renderHero();
 
+    // On the photo's corner: inside its box, no height of its own.
+    expect(
+      within(screen.getByTestId('hero-photo')).getByTestId('photo-caption'),
+    ).toHaveTextContent('Le Figaro');
+    // No link of its own, no ⓘ: the hero stays one button…
+    expect(screen.queryByRole('link')).toBeNull();
+    expect(screen.getAllByRole('button')).toHaveLength(1);
     expect(screen.queryByTestId('image-credit')).toBeNull();
+    // …whose spoken name ends with the credit.
+    expect(
+      screen.getByRole('button', { name: /\. Crédit photo : Le Figaro\.$/ }),
+    ).toBeTruthy();
   });
 
   it('holds the « Faits nouveaux » slot over the image, empty when the Story is not trending', async () => {

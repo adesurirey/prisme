@@ -614,7 +614,7 @@ describe('the displayable-image rule (issue #241)', () => {
     }
     const page = await readDist(`${storyAddress(story).page}index.html`);
     expect(page).toContain(`src="${COVER_IMAGE}"`);
-    expect(page).toContain('Le Monde</figcaption>');
+    expect(page).toMatch(/>Le Monde<\/span><\/a>\s*<\/figcaption>/);
   });
 
   it('credits a feed-named photographer: « <credit>, via <Outlet> » (issue #243)', async () => {
@@ -633,7 +633,7 @@ describe('the displayable-image rule (issue #241)', () => {
     expect(card).toContain(`title="${line}"`);
     const page = await readDist(`${storyAddress(credited).page}index.html`);
     expect(page).toContain(`src="${CREDITED_IMAGE}"`);
-    expect(page).toContain(`${line}</figcaption>`);
+    expect(page).toContain(`${line}</span></a>`);
     // The Story whose feed named no author keeps crediting the Outlet.
     expect(home).not.toContain('NICOLAS TUCAT / AFP, via Le Monde');
   });
@@ -772,6 +772,105 @@ describe('the legal page (mentions légales)', () => {
     expect(section).toContain('lien vers l’article');
     expect(section).toContain('mailto:salves.panache.8i@icloud.com');
     expect(section).toContain('48 heures');
+  });
+});
+
+describe('hero credits (issue #242)', () => {
+  // The fixture's « gouvernement » Story, every sort's hero: Le Monde's
+  // photo covers it (see the image-rule suite above).
+  const story = edition.feedStories[0]!;
+  const COVER_IMAGE = 'https://www.exemple.fr/le-monde/illustration.jpg';
+  const coverArticle = story.articles.find((a) => a.imageUrl === COVER_IMAGE)!;
+  const storyPage = () => readDist(`${storyAddress(story).page}index.html`);
+  const figcaption = (html: string) => {
+    const at = html.indexOf('<figcaption');
+    expect(at).toBeGreaterThan(-1);
+    return html.slice(at, html.indexOf('</figcaption>', at));
+  };
+  const text = (html: string) => html.replace(/<[^>]+>/g, '').trim();
+  // The pill rides the photo's corner: positioned over the figure, whose
+  // only other child is the photo band.
+  const overlaid = (html: string, caption: string) => {
+    expect(caption).toMatch(/^<figcaption class="absolute /);
+    const figure = html.lastIndexOf('<figure', html.indexOf(caption));
+    expect(html.slice(figure, html.indexOf('>', figure))).toContain(
+      'class="relative"',
+    );
+  };
+
+  it('pins the home heroes’ Photo credit line on the photo, plain text inside the one link', async () => {
+    for (const page of ['index.html', 'nouveau/index.html', 'top/index.html']) {
+      const html = await readDist(page);
+      const at = html.indexOf(`data-story-id="${story.id}"`);
+      const hero = html.slice(at, html.indexOf('</article>', at));
+      const caption = figcaption(hero);
+      expect(text(caption)).toBe('Crédit photo : Le Monde');
+      expect(caption).toContain(
+        '<span class="sr-only">Crédit photo : </span>Le Monde',
+      );
+      // Never cut: a cut credit names the wrong author (ADR-0046).
+      expect(caption).not.toContain('truncate');
+      overlaid(hero, caption);
+      expect(caption).not.toContain('<a');
+      // The whole hero stays one link to the Story.
+      expect(hero.match(/<a\s/g)).toHaveLength(1);
+    }
+  });
+
+  it('links the Story page’s credit pill to the photo’s Article, in a new tab, noopener', async () => {
+    const page = await storyPage();
+    const caption = figcaption(page);
+    // Only the label is hidden; the credit itself shows.
+    expect(caption).toContain(
+      '<span class="sr-only">Crédit photo : </span>Le Monde',
+    );
+    overlaid(page, caption);
+    const link = caption.match(/<a\s[^>]*>(.*?)<\/a>/);
+    expect(text(link?.[1] ?? '')).toBe('Crédit photo : Le Monde');
+    expect(link?.[0]).toContain(`href="${coverArticle.url}"`);
+    expect(link?.[0]).toContain('target="_blank"');
+    expect(link?.[0]).toContain('rel="noopener"');
+  });
+
+  it('folds no ⓘ credit away: no <details> on the Story page', async () => {
+    expect(await storyPage()).not.toContain('<details');
+  });
+
+  it('keeps noopener and drops noreferrer on every Article link', async () => {
+    const page = await storyPage();
+    expect(page).not.toContain('noreferrer');
+    for (const article of story.articles) {
+      const at = page.indexOf(`href="${article.url}"`);
+      expect(at).toBeGreaterThan(-1);
+      const tag = page.slice(page.lastIndexOf('<a', at), page.indexOf('>', at));
+      expect(tag).toContain('rel="noopener"');
+    }
+  });
+
+  it('gives every thumbnail its Photo credit line as hover title', async () => {
+    const page = await storyPage();
+    const at = page.indexOf(
+      `href="${coverArticle.url}"`,
+      page.indexOf('</figure>'),
+    );
+    const row = page.slice(at, page.indexOf('</a>', at));
+    expect(row).toContain(`src="${COVER_IMAGE}"`);
+    expect(row).toContain('title="Le Monde"');
+    for (const page of ['index.html', 'nouveau/index.html', 'top/index.html']) {
+      for (const img of (await readDist(page)).match(/<img\s[^>]*>/g) ?? []) {
+        expect(img).toMatch(/title="[^"]+"/);
+      }
+    }
+  });
+
+  it('says where the photos come from, on the Méthode and legal pages', async () => {
+    expect(await readDist('methode/index.html')).toContain(
+      'n’héberge aucune image',
+    );
+    const legal = await readDist('mentions-legales/index.html');
+    expect(legal).toContain('sans copie, chacune avec son');
+    expect(legal).not.toContain('chapôs');
+    expect(legal).not.toContain('déjà publics');
   });
 });
 

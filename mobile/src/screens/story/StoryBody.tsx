@@ -6,20 +6,12 @@
  * published line. After them the Résumés and Comparaison (#222). Each block is its
  * own component here. Then the Articles (#223): their heading, the
  * coverage chronology (#224) when the Story carries its bins, the list.
- *
- * One credit dismissal for the page: a drag folds the unfolded
- * « <credit>, via <Outlet> » pill (credit-dismissal.ts).
  */
 
 import { type Outlet, type Story, storyOverview } from '@prisme/domain';
-import { useMemo } from 'react';
 import { RefreshControl, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import {
-  CreditDismissalContext,
-  createCreditDismissal,
-} from '@/cards/credit-dismissal';
 import {
   headerClearance,
   screenContentTop,
@@ -51,63 +43,59 @@ export function StoryBody({
   onRefresh: () => void;
 }) {
   const insets = useSafeAreaInsets();
-  const dismissal = useMemo(createCreditDismissal, []);
   const { coverImage } = storyOverview(story, outletsById);
   const hero = coverImage != null;
   const top = screenContentTop(insets.top);
   const clearance = headerClearance(top);
 
   return (
-    <CreditDismissalContext.Provider value={dismissal}>
-      <ScrollView
-        testID="story-body"
-        refreshControl={
-          <RefreshControl
-            refreshing={refreshing}
-            onRefresh={onRefresh}
-            // Android's spinner starts behind the fixed header: drop it
-            // to where the content starts (the home's offset).
-            progressViewOffset={top}
-          />
-        }
-        {...clearance.scrollProps}
-        onScroll={(event) =>
-          onScrolledChange(
-            event.nativeEvent.contentOffset.y > clearance.restOffset,
-          )
-        }
-        onScrollBeginDrag={dismissal.dismiss}
-        scrollEventThrottle={16}
-        contentContainerStyle={{
-          // Below the pills (iOS), at the bar's edge (Android).
-          paddingTop: clearance.paddingTop,
-          paddingBottom: insets.bottom + 32,
-        }}
-      >
-        {coverImage != null && (
-          <HeroImage storyId={story.id} image={coverImage} />
-        )}
-        {/* The text gutter. Android's bar edge leaves a plain title
+    <ScrollView
+      testID="story-body"
+      refreshControl={
+        <RefreshControl
+          refreshing={refreshing}
+          onRefresh={onRefresh}
+          // Android's spinner starts behind the fixed header: drop it
+          // to where the content starts (the home's offset).
+          progressViewOffset={top}
+        />
+      }
+      {...clearance.scrollProps}
+      onScroll={(event) =>
+        onScrolledChange(
+          event.nativeEvent.contentOffset.y > clearance.restOffset,
+        )
+      }
+      scrollEventThrottle={16}
+      contentContainerStyle={{
+        // Below the pills (iOS), at the bar's edge (Android).
+        paddingTop: clearance.paddingTop,
+        paddingBottom: insets.bottom + 32,
+      }}
+    >
+      {coverImage != null && (
+        <HeroImage storyId={story.id} image={coverImage} />
+      )}
+      {/* The text gutter. Android's bar edge leaves a plain title
             no room of its own: it breathes here. */}
-        <View style={[styles.text, { paddingTop: screenTitleGap(hero) }]}>
-          <StoryTitle story={story} hero={hero} />
-          <StoryCoverage story={story} outletsById={outletsById} hero={hero} />
-          <PublishedLine story={story} hero={hero} />
-          <StorySummaries story={story} outletsById={outletsById} />
-        </View>
-        {/* The Articles: rows run edge to edge so a press covers the
+      <View style={[styles.text, { paddingTop: screenTitleGap(hero) }]}>
+        <StoryTitle story={story} hero={hero} />
+        <StoryCoverage story={story} outletsById={outletsById} hero={hero} />
+        <PublishedLine story={story} hero={hero} />
+        <StorySummaries story={story} outletsById={outletsById} />
+      </View>
+      {/* The Articles: rows run edge to edge so a press covers the
             row; the heading and rows carry the gutter themselves. */}
-        <View style={styles.articles}>
-          <ArticleHeading articles={story.articles} />
-          {story.activity && (
-            <View style={styles.chart}>
-              <ActivityChart bins={story.activity} />
-            </View>
-          )}
-          <ArticleList articles={story.articles} outletsById={outletsById} />
-        </View>
-      </ScrollView>
-    </CreditDismissalContext.Provider>
+      <View style={styles.articles}>
+        <ArticleHeading articles={story.articles} />
+        {story.activity && (
+          <View style={styles.chart}>
+            <ActivityChart bins={story.activity} />
+          </View>
+        )}
+        <ArticleList articles={story.articles} outletsById={outletsById} />
+      </View>
+    </ScrollView>
   );
 }
 

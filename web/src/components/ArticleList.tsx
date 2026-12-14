@@ -165,9 +165,11 @@ function Row({
       hidden={hidden}
       className={reveal ? 'reveal -mx-5' : '-mx-5'}
     >
+      {/* noopener, never noreferrer: the browser's default policy sends
+          the site's origin, so Outlets see Prisme's referrals (#242). */}
       <a
         href={article.url}
-        rel="noopener noreferrer"
+        rel="noopener"
         target="_blank"
         className="group/article flex items-start gap-3 rounded-2xl px-5 py-5"
       >

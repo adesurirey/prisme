@@ -174,13 +174,13 @@ describe('StoryCard', () => {
     await renderCard(illustrated);
 
     expect(screen.getByTestId('story-thumbnail')).toBeTruthy();
-    expect(screen.queryByTestId('image-credit')).toBeNull();
+    expect(screen.queryByTestId('photo-caption')).toBeNull();
   });
 
   it('keeps the thumbnail with the placeholder when the Story has no image', async () => {
     await renderCard(budget);
 
     expect(screen.getByTestId('story-thumbnail')).toBeTruthy();
-    expect(screen.queryByTestId('image-credit')).toBeNull();
+    expect(screen.queryByTestId('photo-caption')).toBeNull();
   });
 });

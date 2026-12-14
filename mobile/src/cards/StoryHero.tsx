@@ -14,8 +14,9 @@
  * title grows it rather than truncate.
  * The « Faits nouveaux » badge (issue #210, a pill) rides the image's
  * top corner; the label then starts with « Faits nouveaux, » and the
- * badge's explanation is the accessibility hint. No photo credit on the
- * lists: the ⓘ (ImageCredit) belongs to the story page's hero.
+ * badge's explanation is the accessibility hint. The image's bottom
+ * corner carries the Photo credit pill (PhotoCaption, issue #242), plain
+ * text: the label ends with it, so a screen reader reads it too.
  *
  * The whole hero is one button. No press animation, no haptics, no
  * background highlight (it could not show over the image): iOS pushes
@@ -40,6 +41,7 @@ import { useTheme } from '@/theme';
 import { CardPressable } from './CardPressable';
 import { CoverageBar } from './CoverageBar';
 import { HERO_PHOTO_RATIO, META_MAX_FONT_SCALE } from './metrics';
+import { creditLabel, PhotoCaption } from './PhotoCaption';
 import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';
 import { TRENDING_HINT, TrendingBadge, trendingLabel } from './TrendingBadge';
@@ -85,7 +87,7 @@ export function StoryHero({
     counts,
     reporting,
     totalOutlets,
-  })}.`;
+  })}.${coverImage != null ? ` ${creditLabel(coverImage.credit)}.` : ''}`;
 
   return (
     <CardPressable
@@ -107,6 +109,7 @@ export function StoryHero({
             {trending && <TrendingBadge onImage />}
           </View>
         </View>
+        {coverImage != null && <PhotoCaption credit={coverImage.credit} />}
       </View>
 
       <View style={styles.text}>
@@ -175,7 +178,7 @@ const styles = StyleSheet.create({
     fontSize: 13,
     lineHeight: 18,
   },
-  // 44 pt tall: the credit's touch target.
+  // 44 pt tall, the badge's band.
   corners: {
     position: 'absolute',
     top: 0,

@@ -1,0 +1,50 @@
+---
+/**
+ * The heroes' visible Photo credit (#242): the image rule's credit line
+ * (displayableImage in @prisme/domain) in a small frosted pill pinned to
+ * the photo's bottom-right corner, the press's own convention — always
+ * visible, no tap reveals it, and it costs the hero no height. The
+ * frost is the « Faits nouveaux » badge's (StoryHero), so it reads on
+ * any photo, light or dark.
+ *
+ * Rendered as the photo's <figcaption>: the caller's <figure> is the
+ * positioned box. The line has no « Photo : » label (ADR-0046) — the
+ * placement says it — so a visually hidden « Crédit photo : » gives
+ * screen readers what the eye gets from the corner. A long credit wraps
+ * onto a second line, never cut: a cut credit names the wrong author
+ * (ADR-0046).
+ *
+ * With `href` (the Story page hero) the pill links to the Article the
+ * photo comes from, in a new tab: noopener, never noreferrer, so the
+ * Outlet sees the referral. Padding around the pill stretches its
+ * tappable zone without moving it. Without `href` (the home hero, one
+ * link to the Story already) it is plain text.
+ */
+interface Props {
+  /** The Photo credit line, e.g. « KENZO TRIBOUILLARD/AFP, via Le Monde ». */
+  credit: string;
+  /** The photo's Article. */
+  href?: string;
+}
+const { credit, href } = Astro.props;
+
+const pill =
+  'block rounded-[10px] bg-white/55 px-2 py-0.5 text-[11px] leading-4 font-normal tracking-normal text-[var(--ink)] backdrop-blur-sm dark:bg-black/35 dark:text-white';
+---
+
+<figcaption class="absolute right-0 bottom-0 z-10 flex max-w-full justify-end text-right">
+  {
+    href ? (
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener"
+        class="group/credit block max-w-full min-w-0 p-2 focus-visible:outline-none"
+      ><span class={`${pill} transition-colors group-hover/credit:bg-white/80 group-hover/credit:underline group-focus-visible/credit:outline-2 group-focus-visible/credit:outline-[var(--ink)] dark:group-hover/credit:bg-black/50 dark:group-focus-visible/credit:outline-white`}><span class="sr-only">Crédit photo : </span>{credit}</span></a>
+    ) : (
+      <span class="block max-w-full min-w-0 p-2">
+        <span class={pill}><span class="sr-only">Crédit photo : </span>{credit}</span>
+      </span>
+    )
+  }
+</figcaption>

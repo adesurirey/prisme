@@ -15,6 +15,7 @@ import {
   within,
 } from '@testing-library/react-native';
 import { File } from 'expo-file-system';
+import * as WebBrowser from 'expo-web-browser';
 import {
   AppState,
   type AppStateStatus,
@@ -54,6 +55,11 @@ jest.mock('expo-router', () => ({
 // The mode pill pulls the native sheet and haptics (issue #196).
 jest.mock('@lodev09/react-native-true-sheet', () => ({
   TrueSheet: require('@/chrome/true-sheet.mock').MockTrueSheet,
+}));
+
+// The hero caption opens the photo's Article in the in-app browser.
+jest.mock('expo-web-browser', () => ({
+  openBrowserAsync: jest.fn(async () => ({ type: 'cancel' })),
 }));
 
 // The flip animation is Reanimated; Jest gets its mock (issue #196).
@@ -711,7 +717,7 @@ const fontSize = (element: { props: { style?: unknown } }) =>
 describe('the story header (issue #221)', () => {
   afterEach(() => jest.useRealTimers());
 
-  test('with an image: the full-bleed hero, then the section, the title and the credit', async () => {
+  test('with an image: the full-bleed hero and its credit, then the section and the title', async () => {
     await renderHeader(withImage);
 
     const hero = screen.getByTestId('story-hero');
@@ -724,8 +730,12 @@ describe('the story header (issue #221)', () => {
     const title = screen.getByRole('header', { name: budget.title });
     expect(fontSize(title)).toBe(24);
 
-    // The credit names the Outlet that supplied the photo.
-    expect(screen.getByLabelText('Crédit photo : Le Figaro')).toBeTruthy();
+    // The credit names the Outlet that supplied the photo, pinned on
+    // its corner, and reads as a link.
+    expect(
+      screen.getByRole('link', { name: 'Crédit photo : Le Figaro' }),
+    ).toHaveTextContent('Le Figaro');
+    expect(within(hero).getByTestId('photo-caption')).toBeTruthy();
 
     // Hero first, then the section, then the title.
     const markers = collectMarkers(screen.toJSON() as MarkerNode);
@@ -749,22 +759,34 @@ describe('the story header (issue #221)', () => {
     });
   });
 
-  test('the credit unfolds on a tap and folds when the page scrolls', async () => {
+  test('a press on the caption opens the photo’s Article in the in-app browser (#242)', async () => {
+    (WebBrowser.openBrowserAsync as jest.Mock).mockClear();
     await renderHeader(withImage);
 
-    await fireEvent.press(screen.getByTestId('image-credit'));
-    const pill = () => within(screen.getByTestId('image-credit'));
-    expect(pill().getByText('Le Figaro')).toBeTruthy();
+    await fireEvent.press(
+      screen.getByRole('link', { name: 'Crédit photo : Le Figaro' }),
+    );
 
+    const figaro = withImage.articles.find((a) => a.outletId === 'le-figaro')!;
+    expect(WebBrowser.openBrowserAsync).toHaveBeenCalledWith(
+      figaro.url,
+      expect.objectContaining({ toolbarColor: expect.any(String) }),
+    );
+  });
+
+  test('no ⓘ: the credit stays visible as the page scrolls', async () => {
+    await renderHeader(withImage);
+
+    expect(screen.queryByTestId('image-credit')).toBeNull();
     await fireEvent(screen.getByTestId('story-body'), 'scrollBeginDrag');
-    expect(pill().queryByText('Le Figaro')).toBeNull();
+    expect(screen.getByTestId('photo-caption')).toHaveTextContent('Le Figaro');
   });
 
   test('without an image: no hero, the page starts at the title, 28 pt', async () => {
     await renderHeader(budget);
 
     expect(screen.queryByTestId('story-hero')).toBeNull();
-    expect(screen.queryByTestId('image-credit')).toBeNull();
+    expect(screen.queryByTestId('photo-caption')).toBeNull();
     const title = screen.getByRole('header', { name: budget.title });
     expect(fontSize(title)).toBe(28);
   });
@@ -781,7 +803,7 @@ describe('the story header (issue #221)', () => {
     });
 
     expect(screen.queryByTestId('story-hero')).toBeNull();
-    expect(screen.queryByTestId('image-credit')).toBeNull();
+    expect(screen.queryByTestId('photo-caption')).toBeNull();
     expect(fontSize(screen.getByRole('header', { name: budget.title }))).toBe(
       28,
     );

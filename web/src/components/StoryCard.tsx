@@ -21,9 +21,9 @@ import StoryImage from './StoryImage';
  * browser.
  *
  * Link structure: a stretched link (<a> absolute inset-0) makes the
- * whole card navigate, the image column included (click-through). No
- * photo credit on the thumbnail: the badge lives on the Story page's
- * hero only (ImageCredit).
+ * whole card navigate, the image column included (click-through). The
+ * thumbnail's Photo credit line is its hover title (StoryImage); the
+ * visible caption belongs to the heroes.
  */
 export default function StoryCard({
   story,

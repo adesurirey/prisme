@@ -8,8 +8,9 @@
  *
  * The native fixes over the web card: the whole card is one button,
  * pushing at once on iOS and rippling on Android (CardPressable); the
- * thumbnail carries no photo credit — the ⓘ lives on the hero only,
- * where a blur under it is affordable (issue #211); the Blindspot sentence — a hover tooltip on the web —
+ * thumbnail carries no visible photo credit — the caption belongs to
+ * the heroes (issue #242), and an app has no hover title; the Blindspot
+ * sentence — a hover tooltip on the web —
  * is spoken in the card's accessibility label. The thumbnail's corners
  * are the web's rounded-xl (12), continuous on iOS. Titles scale with
  * Dynamic Type uncapped, the meta line and pills stop at 1.3×;

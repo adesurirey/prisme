@@ -13,7 +13,7 @@ import ArticleList, { articleListProps } from '../../components/ArticleList';
 import BackToIndex from '../../components/BackToIndex.astro';
 import BlindspotBadge from '../../components/BlindspotBadge';
 import CoverageMeta from '../../components/CoverageMeta';
-import ImageCredit from '../../components/ImageCredit.astro';
+import PhotoCredit from '../../components/PhotoCredit.astro';
 import PrismTabs from '../../components/PrismTabs';
 import StoryImage from '../../components/StoryImage';
 import { loadOutlets, storyStaticPaths, withBase } from '../../data';
@@ -125,26 +125,26 @@ const jsonLd = {
     <BackToIndex backLink />
     {
       coverImage ? (
-        // Hero header: the photo is the first-class citizen, no text on it.
+        // Hero header: the photo is the first-class citizen.
         // Phones: full-bleed, no radius (-mx-5; the text below returns to
         // the gutter with px-5), like the mobile app. From sm up: the photo
         // stays in the text column (sm:mx-0), softly rounded.
-        // Credit: the unfolding "i" badge (ImageCredit) for click and
-        // touch, plus a visually-hidden figcaption so the attribution
-        // stays in the DOM (screen readers, view-source) regardless of
-        // interaction.
-        <figure class="relative -mx-5 mt-6 sm:mx-0">
-          {/* From sm up the band follows the viewport height, so the title,
-              meta and the start of the content stay on screen: 260–440px. */}
-          <div class="relative aspect-video sm:aspect-auto sm:h-[clamp(260px,calc(100svh_-_520px),440px)] sm:overflow-hidden sm:rounded-2xl">
-            <StoryImage
-              image={coverImage}
-              className="h-full w-full"
-              sizes="(max-width: 896px) 100vw, 896px"
-              eager
-            />
-            <ImageCredit credit={coverImage.credit} />
-          </div>
+        // The one thing on it: the Photo credit pill in its bottom-right
+        // corner (PhotoCredit, #242), a link to the photo's Article.
+        <div class="relative -mx-5 mt-6 sm:mx-0">
+          <figure class="relative">
+            {/* From sm up the band follows the viewport height, so the title,
+                meta and the start of the content stay on screen: 260–440px. */}
+            <div class="relative aspect-video sm:aspect-auto sm:h-[clamp(260px,calc(100svh_-_520px),440px)] sm:overflow-hidden sm:rounded-2xl">
+              <StoryImage
+                image={coverImage}
+                className="h-full w-full"
+                sizes="(max-width: 896px) 100vw, 896px"
+                eager
+              />
+            </div>
+            <PhotoCredit credit={coverImage.credit} href={coverImage.articleUrl} />
+          </figure>
           <div class="px-5 pt-4 sm:px-0">
             {story.section && (
               <p class="mb-1 text-[11px] uppercase tracking-[0.08em] text-muted sm:text-[13px]">
@@ -173,8 +173,7 @@ const jsonLd = {
             )}
             <p class="mt-2 text-[13px] text-faint">{publishedLine}</p>
           </div>
-          <figcaption class="sr-only">{coverImage.credit}</figcaption>
-        </figure>
+        </div>
       ) : (
         <>
           {story.section && (
