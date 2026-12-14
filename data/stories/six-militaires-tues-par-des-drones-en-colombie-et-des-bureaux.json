@@ -1,10 +1,22 @@
 {
   "id": "cf8fbc511bee",
   "slug": "six-militaires-tues-par-des-drones-en-colombie-et-des-bureaux",
-  "title": "Six militaires tués par des drones en Colombie et des bureaux de l’État fermés",
+  "title": "Six militaires tués par des drones en Colombie et bureaux de l'État fermés dans le nord du pays",
   "createdAt": "2026-12-14T00:01:43.968Z",
   "storyDay": "2026-12-13",
   "articles": [
+    {
+      "id": "0041cc8577ee",
+      "outletId": "le-monde",
+      "headline": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs",
+      "url": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html",
+      "publishedAt": "2026-12-14T00:05:29.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/13/777/0/5472/2736/644/322/60/0/4b6a304_upload-1-scr4ntc9sa4q-afp-20260922-c93b8ay-v1-highres-colombianatomilitary.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "f98567d94776",
       "outletId": "le-parisien",
@@ -15,6 +27,17 @@
       "datedAtCollection": true,
       "kind": "news",
       "section": "world"
+    },
+    {
+      "id": "2b57d1e6afa5",
+      "outletId": "bfmtv",
+      "headline": "Colombie: un Français, soupçonné de diriger un trafic de drogue, arrêté à Medellin",
+      "url": "https://www.bfmtv.com/international/amerique-latine/colombie-un-francais-soupconne-de-diriger-un-trafic-de-drogue-arrete-a-medellin_AD-202612130455.html",
+      "publishedAt": "2026-12-13T21:30:51.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/opbHf0Jrqm65TbEHx0oQwfQkqDE=/0x101:2048x1253/800x0/images/Le-drapeau-de-la-Colombie-a-Bogota-le-5-mars-2026-2276134.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
     },
     {
       "id": "995aa61d2a16",
@@ -29,8 +52,8 @@
     }
   ],
   "topicId": "cf8fbc511bee",
-  "titledArticleCount": 2,
-  "section": "misc",
+  "titledArticleCount": 4,
+  "section": "world",
   "everInEdition": true,
   "activity": [
     {
@@ -238,10 +261,10 @@
       "end": 1797199200000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1797199200000,
@@ -267,11 +290,36 @@
       "start": 1797206400000,
       "end": 1797210000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Six militaires colombiens ont péri dans une offensive de drones armés d'explosifs.",
+      "Le chef de l'État qualifie ces engins piégés de défi majeur pour la sécurité nationale.",
+      "Le gouvernement promet de mobiliser les technologies indispensables pour neutraliser ces attaques."
+    ],
+    "centre": [
+      "Une attaque de drones menée par des rebelles a causé la mort de six militaires en Colombie.",
+      "La détérioration de la situation sécuritaire entraîne la fermeture de bureaux étatiques dans le nord du territoire.",
+      "Un ressortissant français visé par une notice rouge d'Interpol a été interpellé à Medellín pour son implication présumée dans un réseau de trafic de stupéfiants."
+    ],
+    "droite": [
+      "Un citoyen français soupçonné de piloter une organisation criminelle transnationale de cocaïne a été arrêté à Medellín.",
+      "L'opération menée par la police colombienne avec l'appui de l'armée de l'air est intervenue vingt-quatre heures après l'émission d'une notice rouge d'Interpol.",
+      "Le suspect coordonnait l'acheminement de plusieurs tonnes de cocaïne par mois vers la Martinique, Saint-Martin et l'Europe."
+    ]
+  },
+  "differences": [
+    "Le camp gauche se focalise exclusivement sur le bilan humain de l'attaque de drones et la réponse technologique annoncée par l'exécutif face à cette menace.",
+    "Le camp centre élargit son compte-rendu aux deux actualités en juxtaposant le drame militaire dans le nord du pays et l'arrestation du suspect français à Medellín.",
+    "Le camp droite délaisse les affrontements armés pour se consacrer entièrement à l'arrestation du trafiquant français, en reprenant les déclarations triomphantes du président colombien."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-14T01:01:26.283Z"
 }
