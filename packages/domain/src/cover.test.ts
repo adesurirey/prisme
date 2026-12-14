@@ -1,11 +1,28 @@
 import { describe, expect, it } from 'vitest';
 import { pickStoryImage } from './cover.ts';
-import type { Article, Story } from './index.ts';
+import type { Article, Outlet, Story } from './index.ts';
 
 /**
- * The cover rule (cover.ts): the freshest news/live Article with an image
- * wins, ties by id. No Leaning, no quality rating.
+ * The cover rule (cover.ts): the freshest news/live Article with a
+ * displayable image wins, ties by id. No Leaning, no quality rating.
  */
+
+function outlet(id: string): Outlet {
+  return {
+    id,
+    name: id,
+    leaning: 'centre',
+    paywall: 'none',
+    site: `https://${id}.fr`,
+    feeds: { latest: `https://${id}.fr/rss` },
+    reach: { value: 100, unit: 'visits', source: 'test', asOf: '2026-08' },
+  };
+}
+
+/** The config: every Outlet these cases use, except `gone`. */
+const byId = new Map(
+  ['lemonde', 'lefigaro', 'bfmtv'].map((id) => [id, outlet(id)]),
+);
 
 function article(id: string, overrides: Partial<Article> = {}): Article {
   return {
@@ -46,7 +63,7 @@ describe('pickStoryImage', () => {
         publishedAt: at(14),
       }),
     ];
-    expect(pickStoryImage(story(articles))?.id).toBe('new');
+    expect(pickStoryImage(story(articles), byId)?.id).toBe('new');
   });
 
   it('a poor-image Outlet is last resort, whatever its freshness', () => {
@@ -61,7 +78,7 @@ describe('pickStoryImage', () => {
         publishedAt: at(2),
       }),
     ];
-    expect(pickStoryImage(story(articles))?.id).toBe('print-old');
+    expect(pickStoryImage(story(articles), byId)?.id).toBe('print-old');
   });
 
   it('a poor-image Outlet wins when nothing else offers an image', () => {
@@ -72,7 +89,7 @@ describe('pickStoryImage', () => {
         publishedAt: at(14),
       }),
     ];
-    expect(pickStoryImage(story(articles))?.id).toBe('tv-only');
+    expect(pickStoryImage(story(articles), byId)?.id).toBe('tv-only');
   });
 
   it('an editorial never supplies the image (ADR-0011)', () => {
@@ -87,7 +104,7 @@ describe('pickStoryImage', () => {
         publishedAt: at(10),
       }),
     ];
-    expect(pickStoryImage(story(articles))?.id).toBe('news');
+    expect(pickStoryImage(story(articles), byId)?.id).toBe('news');
   });
 
   it('not_news Articles are never candidates', () => {
@@ -102,11 +119,38 @@ describe('pickStoryImage', () => {
         publishedAt: at(12),
       }),
     ];
-    expect(pickStoryImage(story(articles))?.id).toBe('plain');
+    expect(pickStoryImage(story(articles), byId)?.id).toBe('plain');
   });
 
   it('returns undefined when no Article has an image', () => {
-    expect(pickStoryImage(story([article('a')]))).toBeUndefined();
+    expect(pickStoryImage(story([article('a')]), byId)).toBeUndefined();
+  });
+
+  it('skips an image whose Outlet is not in the config', () => {
+    const articles = [
+      article('unknown-new', {
+        outletId: 'gone',
+        imageUrl: 'https://gone.fr/a.jpg',
+        publishedAt: at(14),
+      }),
+      article('known-old', {
+        outletId: 'lefigaro',
+        imageUrl: 'https://x.fr/b.jpg',
+        publishedAt: at(9),
+      }),
+    ];
+    expect(pickStoryImage(story(articles), byId)?.id).toBe('known-old');
+  });
+
+  it('returns undefined when no image is displayable', () => {
+    const articles = [
+      article('unknown', {
+        outletId: 'gone',
+        imageUrl: 'https://gone.fr/a.jpg',
+      }),
+      article('imageless'),
+    ];
+    expect(pickStoryImage(story(articles), byId)).toBeUndefined();
   });
 
   it('same-time ties break by id', () => {
@@ -114,6 +158,6 @@ describe('pickStoryImage', () => {
       article('zz', { imageUrl: 'https://x.fr/z.jpg', publishedAt: at(10) }),
       article('aa', { imageUrl: 'https://x.fr/a.jpg', publishedAt: at(10) }),
     ];
-    expect(pickStoryImage(story(articles))?.id).toBe('aa');
+    expect(pickStoryImage(story(articles), byId)?.id).toBe('aa');
   });
 });

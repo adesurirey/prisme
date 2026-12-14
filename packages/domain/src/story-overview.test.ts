@@ -101,6 +101,78 @@ describe('storyOverview', () => {
     expect(overview.coverOutlet?.id).toBe('lefigaro');
   });
 
+  it("exposes the cover's displayable image, linked to the cover Article", () => {
+    const overview = storyOverview(
+      story([
+        article('a', 'lefigaro', {
+          imageUrl: 'https://x/a.jpg',
+          url: 'https://lefigaro.fr/article-a',
+        }),
+      ]),
+      byId,
+    );
+    expect(overview.coverImage).toEqual({
+      url: 'https://x/a.jpg',
+      credit: 'Photo : lefigaro',
+      articleUrl: 'https://lefigaro.fr/article-a',
+    });
+    expect(overview.coverImage?.articleUrl).toBe(overview.cover?.url);
+  });
+
+  it('skips a cover whose Outlet is unknown and falls to the next candidate', () => {
+    const overview = storyOverview(
+      story([
+        article('excluded', 'gone', {
+          imageUrl: 'https://gone/new.jpg',
+          publishedAt: '2026-10-06T11:00:00Z',
+        }),
+        article('known', 'liberation', {
+          imageUrl: 'https://x/old.jpg',
+          publishedAt: '2026-10-06T08:00:00Z',
+        }),
+      ]),
+      byId,
+    );
+    expect(overview.cover?.id).toBe('known');
+    expect(overview.coverOutlet?.id).toBe('liberation');
+    expect(overview.coverImage?.url).toBe('https://x/old.jpg');
+  });
+
+  it('has no cover when no image is displayable', () => {
+    const overview = storyOverview(
+      story([
+        article('excluded', 'gone', { imageUrl: 'https://gone/a.jpg' }),
+        article('imageless', 'lemonde'),
+      ]),
+      byId,
+    );
+    expect(overview.cover).toBeUndefined();
+    expect(overview.coverOutlet).toBeUndefined();
+    expect(overview.coverImage).toBeUndefined();
+  });
+
+  it('keeps the editorial and poor-image rules', () => {
+    const overview = storyOverview(
+      story([
+        article('opinion', 'lemonde', {
+          kind: 'opinion',
+          imageUrl: 'https://x/op.jpg',
+          publishedAt: '2026-10-06T12:00:00Z',
+        }),
+        article('tv', 'cnews', {
+          imageUrl: 'https://x/still.jpg',
+          publishedAt: '2026-10-06T11:00:00Z',
+        }),
+        article('print', 'liberation', {
+          imageUrl: 'https://x/print.jpg',
+          publishedAt: '2026-10-06T08:00:00Z',
+        }),
+      ]),
+      byId,
+    );
+    expect(overview.cover?.id).toBe('print');
+  });
+
   it('dates the Story from its founding Article', () => {
     const overview = storyOverview(
       story([
@@ -120,6 +192,7 @@ describe('storyOverview', () => {
       blindspots: [],
       cover: undefined,
       coverOutlet: undefined,
+      coverImage: undefined,
       founded: undefined,
     });
   });

@@ -150,4 +150,27 @@ describe('the Article list (issue #223)', () => {
       open.mockRestore();
     }
   });
+
+  test('a row whose Outlet is not in the config draws the placeholder, never its image', async () => {
+    await render(
+      <ArticleList
+        articles={[
+          {
+            ...article('k1', 'lobs', '2026-11-10T09:00:00Z'),
+            imageUrl: 'https://img.example/known.jpg',
+          },
+          {
+            ...article('g1', 'gone', '2026-11-10T10:00:00Z'),
+            imageUrl: 'https://img.example/unknown.jpg',
+          },
+        ]}
+        outletsById={outletsById}
+      />,
+    );
+    expect(screen.getByText('Titre g1')).toBeTruthy();
+    // Only the known Outlet's image is requested.
+    expect(
+      screen.getAllByTestId('story-image').map((i) => i.props.source[0].uri),
+    ).toEqual(['https://img.example/known.jpg']);
+  });
 });

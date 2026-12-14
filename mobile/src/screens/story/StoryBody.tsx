@@ -11,7 +11,7 @@
  * « Photo : <Outlet> » pill (credit-dismissal.ts).
  */
 
-import { type Outlet, pickStoryImage, type Story } from '@prisme/domain';
+import { type Outlet, type Story, storyOverview } from '@prisme/domain';
 import { useMemo } from 'react';
 import { RefreshControl, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -52,8 +52,8 @@ export function StoryBody({
 }) {
   const insets = useSafeAreaInsets();
   const dismissal = useMemo(createCreditDismissal, []);
-  const image = pickStoryImage(story);
-  const hero = image != null;
+  const { coverImage } = storyOverview(story, outletsById);
+  const hero = coverImage != null;
   const top = screenContentTop(insets.top);
   const clearance = headerClearance(top);
 
@@ -84,12 +84,8 @@ export function StoryBody({
           paddingBottom: insets.bottom + 32,
         }}
       >
-        {image?.imageUrl != null && (
-          <HeroImage
-            storyId={story.id}
-            uri={image.imageUrl}
-            creditName={outletsById.get(image.outletId)?.name}
-          />
+        {coverImage != null && (
+          <HeroImage storyId={story.id} image={coverImage} />
         )}
         {/* The text gutter. Android's bar edge leaves a plain title
             no room of its own: it breathes here. */}

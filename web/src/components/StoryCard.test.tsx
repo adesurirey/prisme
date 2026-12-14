@@ -66,4 +66,19 @@ describe('StoryCard', () => {
     expect(container.querySelector('img')).not.toBeNull();
     expect(screen.queryByLabelText(/Crédit photo/)).toBeNull();
   });
+
+  it('draws the placeholder when the only image comes from an Outlet not in the config', () => {
+    const excluded = {
+      ...illustrated,
+      articles: illustrated.articles.map((article, index) =>
+        index === 0 ? { ...article, outletId: 'excluded' } : article,
+      ),
+    } as unknown as Story;
+    const { container } = render(
+      <StoryCard story={excluded} outlets={outlets} />,
+    );
+
+    expect(container.querySelector('img')).toBeNull();
+    expect(container.querySelector('svg')).not.toBeNull();
+  });
 });

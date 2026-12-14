@@ -645,6 +645,36 @@ describe('Home', () => {
       );
     });
 
+    it("shows no hero when the first Story's image comes from an Outlet not in the config", async () => {
+      const excluded: Story = {
+        ...illustrated,
+        articles: illustrated.articles.map((article) => ({
+          ...article,
+          outletId: 'excluded',
+        })),
+      };
+      const unknown: EditionSnapshot = {
+        ...snapshot,
+        edition: {
+          ...snapshot.edition,
+          stories: [excluded, cyclone],
+          feedStories: [excluded, cyclone],
+          latestStories: [cyclone, excluded],
+        },
+      };
+      await renderHome({
+        ...client,
+        readCache: async () => unknown,
+        revalidate: async () => ({ kind: 'unchanged', snapshot: unknown }),
+      });
+      await screen.findByText('Dernier point à 14h');
+
+      // Both Stories stay cards, their thumbnails the placeholder.
+      expect(screen.queryByTestId('hero-badge-slot')).toBeNull();
+      expect(screen.getAllByTestId('story-thumbnail')).toHaveLength(2);
+      expect(screen.queryAllByTestId('story-image')).toHaveLength(0);
+    });
+
     it('a tap on the hero pushes the story route', async () => {
       mockPush.mockClear();
       await renderHome(client);

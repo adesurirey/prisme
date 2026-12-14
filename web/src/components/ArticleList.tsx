@@ -1,5 +1,6 @@
 import {
   type Article,
+  displayableImage,
   groupArticlesByOutlet,
   type Outlet,
 } from '@prisme/domain';
@@ -136,8 +137,7 @@ function Row({
         <ArticleRow article={article} headline={headline} outlet={outlet} />
         <div className="relative shrink-0 self-start">
           <StoryImage
-            article={article}
-            outlet={outlet}
+            image={displayableImage(article, outlet)}
             className="h-18 w-32 rounded-2xl [corner-shape:squircle]"
             sizes="128px"
           />

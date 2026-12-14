@@ -507,6 +507,60 @@ describe('coverage chronology (ADR-0032)', () => {
   });
 });
 
+describe('the displayable-image rule (issue #241)', () => {
+  // The fixture's « gouvernement » Story — every sort's hero — carries an
+  // image on its newest news Article, from Les Échos: an Outlet not in
+  // the config, so its image is never displayable. Le Monde's older one
+  // covers the Story instead.
+  const UNKNOWN_IMAGE = 'https://www.exemple.fr/lesechos/illustration.jpg';
+  const COVER_IMAGE = 'https://www.exemple.fr/le-monde/illustration.jpg';
+  const story = edition.feedStories[0]!;
+
+  const htmlFiles = async (dir: string): Promise<string[]> =>
+    (await readdir(dir, { recursive: true }))
+      .filter((name) => name.endsWith('.html'))
+      .map((name) => path.join(dir, name));
+
+  it('never displays an unknown Outlet’s image, on any page', async () => {
+    expect(
+      story.articles.some(
+        (a) => a.outletId === 'lesechos' && a.imageUrl === UNKNOWN_IMAGE,
+      ),
+    ).toBe(true);
+    // No attribute carries it — no <img src>, no og:image, no JSON-LD
+    // image. (The hydrated Article list's props still serialize the raw
+    // Article, HTML-escaped: data, never displayed.)
+    for (const file of await htmlFiles(fixtureDist)) {
+      const html = await readFile(file, 'utf8');
+      expect(html).not.toContain(`="${UNKNOWN_IMAGE}"`);
+      expect(html).not.toContain(`["${UNKNOWN_IMAGE}"]`);
+    }
+  });
+
+  it('covers the heroes with the next displayable image, credited', async () => {
+    for (const page of ['index.html', 'nouveau/index.html', 'top/index.html']) {
+      const html = await readDist(page);
+      const at = html.indexOf(`data-story-id="${story.id}"`);
+      const hero = html.slice(at, html.indexOf('</article>', at));
+      expect(hero).toContain(`src="${COVER_IMAGE}"`);
+      expect(hero).toContain('title="Photo : Le Monde"');
+    }
+    const page = await readDist(`${storyAddress(story).page}index.html`);
+    expect(page).toContain(`src="${COVER_IMAGE}"`);
+    expect(page).toContain('Photo : Le Monde</figcaption>');
+  });
+
+  it('draws the placeholder mark on the unknown Outlet’s Article row', async () => {
+    const article = story.articles.find((a) => a.outletId === 'lesechos')!;
+    const page = await readDist(`${storyAddress(story).page}index.html`);
+    const at = page.indexOf(`href="${article.url}"`);
+    expect(at).toBeGreaterThan(-1);
+    const row = page.slice(at, page.indexOf('</a>', at));
+    expect(row).not.toContain('<img');
+    expect(row).toContain('<svg');
+  });
+});
+
 describe('SEO head tags (robots, sitemap, canonical, OG/Twitter, JSON-LD)', () => {
   it('ships robots.txt pointing at the sitemap', async () => {
     const robots = await readDist('robots.txt');

@@ -8,10 +8,10 @@
 import ImageCredit from './ImageCredit';
 
 interface Props {
-  /** Outlet name, e.g. "Reuters". */
-  name: string;
+  /** The Photo credit line, e.g. « Photo : Le Monde ». */
+  credit: string;
 }
-const { name } = Astro.props;
+const { credit } = Astro.props;
 ---
 
-<ImageCredit name={name} />
+<ImageCredit credit={credit} />

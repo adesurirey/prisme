@@ -36,8 +36,10 @@ const { story, outlets } = Astro.props;
 // instant — the same clock as the cards' compact « 1h » (StoryCard),
 // spelled out because the caption has room. The static HTML carries the
 // age as of the last build; story-age-dom.ts refreshes the <time> on load.
-const { counts, shares, reporting, cover, coverOutlet, founded } =
-  storyOverview(story, new Map(outlets.map((o) => [o.id, o])));
+const { counts, shares, reporting, coverImage, founded } = storyOverview(
+  story,
+  new Map(outlets.map((o) => [o.id, o])),
+);
 
 // Both readings render at once; CSS shows the one <html data-mode> picks.
 const couverture = coverageReading(counts, shares, 'coverage');
@@ -59,7 +61,7 @@ const ariaLabel = coverageLabel(counts, reporting, outlets.length);
 ---
 
 {
-  cover && coverOutlet ? (
+  coverImage ? (
     <article class="relative" data-story-id={story.id} data-summarized-at={story.summarizedAt ?? ''}>
       <a href={withBase(storyAddress(story).page)} class="group/card block">
         <figure class="relative -mx-5 sm:mx-0">
@@ -83,8 +85,7 @@ const ariaLabel = coverageLabel(counts, reporting, outlets.length);
               class="empty:hidden absolute top-2 left-2 z-10 flex h-6 items-center rounded-full bg-white/55 px-3 text-[13px] font-normal tracking-normal text-[var(--ink)] backdrop-blur-sm dark:bg-black/35 dark:text-white"
             />
             <StoryImage
-              article={cover}
-              outlet={coverOutlet}
+              image={coverImage}
               className="h-full w-full"
               sizes="(max-width: 896px) 100vw, 896px"
               eager

@@ -16,6 +16,7 @@ import {
   type Article,
   countedArticles,
   coverageGroup,
+  displayableImage,
   groupArticlesByOutlet,
   mediaCount,
   type Outlet,
@@ -174,7 +175,7 @@ function ArticleRow({
       </View>
       <View style={styles.thumbnail}>
         <StoryImage
-          uri={article.imageUrl}
+          image={displayableImage(article, outlet)}
           recyclingKey={article.id}
           style={styles.image}
         />

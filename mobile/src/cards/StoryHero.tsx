@@ -28,7 +28,6 @@ import {
   formatStoryAgeLong,
   mediaCount,
   type Outlet,
-  pickStoryImage,
   type Story,
   storyOverview,
 } from '@prisme/domain';
@@ -45,10 +44,13 @@ import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';
 import { TRENDING_HINT, TrendingBadge, trendingLabel } from './TrendingBadge';
 
-/** A hero needs an image: a Story without one stays a regular card
- *  (web parity). */
-export function hasHeroImage(story: Story): boolean {
-  return pickStoryImage(story) != null;
+/** A hero needs a displayable cover image: a Story without one stays
+ *  a regular card (web parity). */
+export function hasHeroImage(
+  story: Story,
+  outletsById: Map<string, Outlet>,
+): boolean {
+  return storyOverview(story, outletsById).coverImage != null;
 }
 
 export function StoryHero({
@@ -70,7 +72,7 @@ export function StoryHero({
   const theme = useTheme();
   const { mode } = useMode();
 
-  const { counts, shares, reporting, cover, founded } = storyOverview(
+  const { counts, shares, reporting, coverImage, founded } = storyOverview(
     story,
     outletsById,
   );
@@ -95,7 +97,7 @@ export function StoryHero({
     >
       <View testID="hero-photo" style={styles.photo}>
         <StoryImage
-          uri={cover?.imageUrl}
+          image={coverImage}
           recyclingKey={story.id}
           style={StyleSheet.absoluteFill}
         />

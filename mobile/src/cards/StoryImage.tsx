@@ -1,12 +1,14 @@
 /**
  * The Story image (issue #211, ported from the web's StoryImage):
  * hotlinked from the Outlet's feed — never stored by Prisme (ADR-0003);
- * expo-image keeps the device's own disk cache. Which Article supplies
- * it is pickStoryImage's call (@prisme/domain).
+ * expo-image keeps the device's own disk cache. It draws only what the
+ * image rule allows (displayableImage, or a Story's cover through
+ * storyOverview — @prisme/domain); nothing displayable draws the
+ * fallback alone.
  *
  * The fallback is the web's: the Prisme mark on the `line` token, in
  * the faint ink at 45 % — drawn behind the image, so it shows while the
- * hotlink loads, when it fails, and when the Story has no image at all.
+ * hotlink loads, when it fails, and when nothing is displayable.
  * The mark is a quarter of the frame's height — the web's 14 % of the
  * width on the 16:9 frames both the thumbnail and the hero use.
  *
@@ -14,6 +16,7 @@
  * previous Story's picture while the next one loads.
  */
 
+import type { DisplayableImage } from '@prisme/domain';
 import { Image } from 'expo-image';
 import { type StyleProp, StyleSheet, View, type ViewStyle } from 'react-native';
 
@@ -22,12 +25,12 @@ import { imageSource } from '@/data/site';
 import { useTheme } from '@/theme';
 
 export function StoryImage({
-  uri,
+  image,
   recyclingKey,
   style,
 }: {
-  /** The hotlink; none draws the fallback alone. */
-  uri?: string;
+  /** The image rule's answer; none draws the fallback alone. */
+  image?: DisplayableImage;
   recyclingKey: string;
   /** The frame: size and corner radius. */
   style?: StyleProp<ViewStyle>;
@@ -42,9 +45,9 @@ export function StoryImage({
       >
         <PrismeMark color={theme.faint} style={styles.mark} />
       </View>
-      {uri != null && (
+      {image != null && (
         <Image
-          source={imageSource(uri)}
+          source={imageSource(image.url)}
           style={StyleSheet.absoluteFill}
           contentFit="cover"
           cachePolicy="disk"
