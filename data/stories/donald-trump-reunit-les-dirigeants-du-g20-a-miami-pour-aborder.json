@@ -6,6 +6,17 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "e7cd53225509",
+      "outletId": "huffpost",
+      "headline": "Le sommet du G20, nouvelle occasion pour Donald Trump d’utiliser ses fonctions pour s’enrichir",
+      "url": "https://www.huffingtonpost.fr/international/article/le-sommet-du-g20-nouvelle-occasion-pour-donald-trump-d-utiliser-ses-fonctions-pour-s-enrichir_373661.html",
+      "publishedAt": "2026-12-14T07:00:09.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/10/09/125/0/7463/4198/0/0/60/0/5f8d7ee_upload-1-x2xlx92jmgge-afp-20261006-d2br296-v4-highres-topshotuspoliticstrump.jpg",
+      "frontPage": false,
+      "kind": "opinion",
+      "section": "world"
+    },
+    {
       "id": "d5ace4ee9026",
       "outletId": "bfmtv",
       "headline": "À la veille du G20, auquel Volodymyr Zelensky n'a pas été convié, Emmanuel Macron presse Donald Trump d'apporter son soutien à l'Ukraine",
@@ -72,6 +83,18 @@
       "section": "world"
     },
     {
+      "id": "e14faf470f4c",
+      "outletId": "le-monde",
+      "headline": "Au G20 de Miami, les Européens spectateurs du « show » de Donald Trump",
+      "url": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html",
+      "publishedAt": "2026-12-14T04:30:46.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/08/500/0/6000/3000/644/322/60/0/df7ba2d_ftp-1-47k1jy78jq2x-2308894974.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "94428801a052",
       "outletId": "20-minutes",
       "headline": "EN DIRECT Guerre en Ukraine : Avant le G20, Macron insiste auprès de Trump sur le « soutien à apporter » à Kiev…",
@@ -82,6 +105,17 @@
       "kind": "live",
       "section": "world",
       "everFrontPage": true
+    },
+    {
+      "id": "a35dc188829a",
+      "outletId": "rfi",
+      "headline": "Sommet du G20 aux États-Unis: Donald Trump accueille chez lui les grandes puissances et leur impose ses règles",
+      "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261214-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-accueille-chez-lui-les-grandes-puissances-et-leur-impose-ses-r%C3%A8gles",
+      "publishedAt": "2026-12-14T04:02:17.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/b212d280-f770-11f1-8ebb-2733bb4eb9ba/w:1024/p:16x9/AP26348020637142.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
     },
     {
       "id": "f6c304875064",
@@ -651,11 +685,11 @@
       "start": 1797220800000,
       "end": 1797224400000,
       "counts": {
-        "gauche": 1,
-        "centre": 0,
+        "gauche": 2,
+        "centre": 1,
         "droite": 1
       },
-      "total": 2
+      "total": 4
     },
     {
       "start": 1797224400000,
@@ -666,6 +700,26 @@
         "droite": 1
       },
       "total": 5
+    },
+    {
+      "start": 1797228000000,
+      "end": 1797231600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797231600000,
+      "end": 1797235200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
