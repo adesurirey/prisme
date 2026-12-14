@@ -11,8 +11,9 @@ export interface DisplayableImage {
   /** The feed image URL, exactly as the feed gives it. */
   url: string;
   /**
-   * The Photo credit line shown with the photo: « Photo : <credit>, via
-   * <Outlet> », or « Photo : <Outlet> » when the feed names no author.
+   * The Photo credit line shown with the photo: « <credit>, via <Outlet> »,
+   * or « <Outlet> » when the feed names no author. No « Photo : » label:
+   * the line sits on the photo, which already says what it credits.
    */
   credit: string;
   /** The URL of the Article the photo comes from. */
@@ -43,17 +44,17 @@ export function displayableImage(
 
 /**
  * The Photo credit line, French-typeset. The feed's credit comes verbatim
- * (no case change) with the Outlet it came through: « Photo : <credit>,
- * via <Outlet> ». The Outlet is the whole credit when the feed names no
+ * (no case change) with the Outlet it came through: « <credit>, via
+ * <Outlet> ». The Outlet is the whole credit when the feed names no
  * author, and « , via <Outlet> » is dropped when the credit already names
  * it (« POUR « LE MONDE » »).
  */
 function creditLine(photoCredit: string | undefined, outlet: Outlet): string {
   const credit = photoCredit?.trim();
-  if (!credit) return frenchTypography(`Photo : ${outlet.name}`);
+  if (!credit) return frenchTypography(outlet.name);
   const line = namesOutlet(credit, outlet)
-    ? `Photo : ${credit}`
-    : `Photo : ${credit}, via ${outlet.name}`;
+    ? credit
+    : `${credit}, via ${outlet.name}`;
   return frenchTypography(line);
 }
 

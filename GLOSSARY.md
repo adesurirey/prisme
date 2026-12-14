@@ -180,5 +180,5 @@ The Prisme-made image a Story page offers to link previews and search results: t
 _Avoid_: OG image, preview image, social card, thumbnail
 
 **Photo credit**:
-The photographer or agency a feed names for an **Article**'s image (« KENZO TRIBOUILLARD/AFP »), kept verbatim after cleaning and absent when the feed names no author. The line shown with the photo is « Photo : <Photo credit>, via <Outlet> », or « Photo : <Outlet> » without one (ADR-0046).
+The photographer or agency a feed names for an **Article**'s image (« KENZO TRIBOUILLARD/AFP »), kept verbatim after cleaning and absent when the feed names no author. The line shown on the photo is « <Photo credit>, via <Outlet> », or « <Outlet> » without one (ADR-0046).
 _Avoid_: Caption, legend, image source

@@ -8,7 +8,7 @@
  * coverage chronology (#224) when the Story carries its bins, the list.
  *
  * One credit dismissal for the page: a drag folds the unfolded
- * « Photo : <Outlet> » pill (credit-dismissal.ts).
+ * « <credit>, via <Outlet> » pill (credit-dismissal.ts).
  */
 
 import { type Outlet, type Story, storyOverview } from '@prisme/domain';

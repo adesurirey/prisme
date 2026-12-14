@@ -743,10 +743,11 @@ describe('the story header (issue #221)', () => {
     await renderHeader(withImage);
 
     await fireEvent.press(screen.getByTestId('image-credit'));
-    expect(screen.getByText('Photo\u00A0: Le Figaro')).toBeTruthy();
+    const pill = () => within(screen.getByTestId('image-credit'));
+    expect(pill().getByText('Le Figaro')).toBeTruthy();
 
     await fireEvent(screen.getByTestId('story-body'), 'scrollBeginDrag');
-    expect(screen.queryByText('Photo\u00A0: Le Figaro')).toBeNull();
+    expect(pill().queryByText('Le Figaro')).toBeNull();
   });
 
   test('without an image: no hero, the page starts at the title, 28 pt', async () => {
