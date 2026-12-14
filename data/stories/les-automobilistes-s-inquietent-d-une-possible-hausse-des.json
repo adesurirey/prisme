@@ -6,6 +6,28 @@
   "storyDay": "2026-12-12",
   "articles": [
     {
+      "id": "edba0665ea17",
+      "outletId": "humanite",
+      "headline": "Augmentation des péages des autoroutes : Vinci en veut toujours plus",
+      "url": "https://www.humanite.fr/en-debat/autoroutes/augmentation-des-peages-des-autoroutes-vinci-en-veut-toujours-plus",
+      "publishedAt": "2026-12-14T12:28:41.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2024/02/Vignette_2024_editorial_stephane.png?w=1200",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "f74a44ecf37d",
+      "outletId": "lopinion",
+      "headline": "+ 60 % sur les péages : le coup de pression de Vinci sur le gouvernement",
+      "url": "https://www.lopinion.fr/economie/60-sur-les-peages-le-coup-de-pression-de-vinci-sur-le-gouvernement",
+      "publishedAt": "2026-12-14T12:18:30.000Z",
+      "imageUrl": "https://beymedias.brightspotcdn.com/e6/30/ba3afd684d939fef25b12e72136a/sipa-01285766-000004.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "76561d2b01af",
       "outletId": "le-point",
       "headline": "« Il ne faut pas mentir aux gens » : le bras de fer entre Vinci et l’État sur le prix des péages en 2027",
@@ -167,7 +189,7 @@
       "url": "https://www.20minutes.fr/societe/4269714-20261213-automobilistes-vaches-lait-bras-fer-entre-etat-gestionnaires-autoroutes?at_medium=display&at_campaign=149",
       "publishedAt": "2026-12-13T21:09:52.000Z",
       "imageUrl": "https://img.20mn.fr/CBa9Z5E9SG2YlC_xtkDt8ik/1200x768_police-aux-frontieres-controle-sur-l-aire-de-peage-de-l-autoroute-a8-lutte-contre-l-immigration-la-turbie-france-04-05-2023-syspeo-sys-d002-credit-syspeo-sipa-2305091934",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
@@ -642,6 +664,16 @@
         "droite": 2
       },
       "total": 4
+    },
+    {
+      "start": 1797249600000,
+      "end": 1797253200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
