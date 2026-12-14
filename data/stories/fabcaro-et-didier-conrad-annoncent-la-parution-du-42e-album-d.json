@@ -307,5 +307,29 @@
       },
       "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le 42e album des aventures d'Astérix sortira en octobre 2027.",
+      "Le scénariste Fabcaro et le dessinateur Didier Conrad imagineront ce tome pour la troisième fois consécutive, selon les éditions Albert René."
+    ],
+    "centre": [
+      "Le 42e album de la série Astérix paraîtra le 28 octobre 2027 aux éditions Albert René.",
+      "Le duo composé de Fabcaro au scénario et de Didier Conrad au dessin rempile pour ce nouveau tome qui se déroulera dans le célèbre village gaulois.",
+      "Une première planche inédite a été dévoilée, révélant des indices sur l'intrigue et l'arrivée d'un nouveau personnage après les aventures au Portugal."
+    ],
+    "droite": [
+      "Les éditions Albert René ont officialisé la sortie du 42e album d'Astérix pour le 28 octobre 2027.",
+      "L'ouvrage, toujours réalisé par Fabcaro et Didier Conrad, mettra en scène un mystérieux personnage au sein du village gaulois.",
+      "Le tirage mondial est prévu à environ cinq millions d'exemplaires, dont deux millions pour la France et les pays francophones."
+    ]
+  },
+  "differences": [
+    "La gauche se limite à l'annonce factuelle de la sortie du livre et de ses auteurs.",
+    "Le centre détaille le contenu de la planche inédite et l'intrigue du retour au village.",
+    "La droite insiste particulièrement sur les chiffres de tirage prévisionnels de l'album."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-14T12:01:35.708Z"
 }
