@@ -2,10 +2,12 @@ import type { DisplayableImage } from '@prisme/domain';
 import PrismeMark from './PrismeMark';
 
 /**
- * The Story image: hotlinked from the Outlet's feed — never stored (ADR-0003).
- * It draws only what the image rule allows (displayableImage, or a Story's
- * cover through storyOverview — @prisme/domain), with its Photo credit
- * line as the hover title; nothing displayable draws the placeholder.
+ * The Story image: hotlinked from the Outlet's feed — never stored (ADR-0003),
+ * never proxied, optimized or stripped of its referrer (ADR-0046): the exact
+ * feed URL, as a plain <img>. It draws only what the image rule allows
+ * (displayableImage, or a Story's cover through storyOverview —
+ * @prisme/domain), with its Photo credit line as the hover title; nothing
+ * displayable draws the placeholder.
  *
  * Static fallback (issue #6): the page is never hydrated, so a dead hotlink
  * cannot be handled in JS. The placeholder shape sits behind the image and

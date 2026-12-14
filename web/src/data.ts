@@ -94,14 +94,15 @@ export async function loadAllStoryFiles(): Promise<Story[]> {
 
 /**
  * The one publication rule for Story files (issue #208, ADR-0044): every
- * Story file yields a page at /<storyDay>/<slug>/ and a sibling
- * /<storyDay>/<slug>.json. Both routes build their static paths from this
- * single list, so the page and the JSON appear and disappear together — the
- * never-in-Edition deletion (issue #75) and merges prune both.
+ * Story file yields a page at /<storyDay>/<slug>/, a sibling
+ * /<storyDay>/<slug>.json and its Share card /<storyDay>/<slug>.png
+ * (ADR-0046). The three routes build their static paths from this single
+ * list, so the page, the JSON and the card appear and disappear together —
+ * the never-in-Edition deletion (issue #75) and merges prune all three.
  *
  * The paths are the Story's address (`storyAddress`, @prisme/domain): the
- * route files `[date]/[slug]` turn these params into its `page` and `data`,
- * and build-output.test.ts pins that the build emits exactly there — the
+ * route files `[date]/[slug]` turn these params into its `page`, `data`
+ * and `card`, and build-output.test.ts pins that the build emits exactly there — the
  * paths the app fetches (ADR-0043).
  */
 export async function storyStaticPaths() {

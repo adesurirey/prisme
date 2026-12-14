@@ -66,10 +66,10 @@ const jsonLd = {
 <Base
   title={'Classement politique des médias français\u00a0: de gauche à droite'}
   description={description}
-  ogImage={new URL(
-    withBase('/og-classement.png'),
-    Astro.site ?? new URL('https://leprisme.info'),
-  ).href}
+  ogImage={{
+    path: '/og-classement.png',
+    alt: 'Classement politique des médias français, de gauche à droite',
+  }}
   jsonLd={jsonLd}
 >
   <article class="pt-10">
