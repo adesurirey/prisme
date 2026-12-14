@@ -46,14 +46,10 @@ export function displayableImage(
  * (no case change) with the Outlet it came through: « Photo : <credit>,
  * via <Outlet> ». The Outlet is the whole credit when the feed names no
  * author, and « , via <Outlet> » is dropped when the credit already names
- * it (« POUR « LE MONDE » »). A leading « Photo » the feed puts in its
- * own credit (Courrier international: « Photo Jorge Silva/REUTERS ») is
- * dropped: the line already says « Photo : ».
+ * it (« POUR « LE MONDE » »).
  */
-const LEADING_PHOTO = /^photos?(?:\s*:\s*|\s+)(?=\S)/i;
-
 function creditLine(photoCredit: string | undefined, outlet: Outlet): string {
-  const credit = photoCredit?.trim().replace(LEADING_PHOTO, '');
+  const credit = photoCredit?.trim();
   if (!credit) return frenchTypography(`Photo : ${outlet.name}`);
   const line = namesOutlet(credit, outlet)
     ? `Photo : ${credit}`
