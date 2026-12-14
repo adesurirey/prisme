@@ -6,6 +6,39 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "8c8e05508e4b",
+      "outletId": "lexpress",
+      "headline": "Sommet du G20 de Miami : Vladimir Poutine absent mais au centre du jeu",
+      "url": "https://www.lexpress.fr/monde/sommet-du-g20-de-miami-vladimir-poutine-absent-mais-au-centre-du-jeu-2JFOFG43XFBBLCSLPHHQCNCX64/",
+      "publishedAt": "2026-12-14T09:32:30.000Z",
+      "imageUrl": "https://www.lexpress.fr/resizer/v2/WUK3P45L7NE2LOC4QT4CIDHS3Y.JPG?auth=94e22eb1a3aeec046f92ef7a48c32957fdee8a3a6e4a4c74530af586f99ec403&smart=true&width=5123&height=3338",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "f68a3c3807a4",
+      "outletId": "lopinion",
+      "headline": "Ukraine, IA : avant le G20 de Miami, Emmanuel Macron redit ses priorités à Donald Trump",
+      "url": "https://www.lopinion.fr/international/ukraine-ia-avant-le-g20-de-miami-emmanuel-macron-redit-ses-priorites-a-donald-trump",
+      "publishedAt": "2026-12-14T08:52:27.000Z",
+      "imageUrl": "https://beymedias.brightspotcdn.com/cc/69/8559dd9342da989cd503397b08ee/sipa-01276046-000016.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "f2ea23a68719",
+      "outletId": "europe-1",
+      "headline": "Sommet du G20 à Miami : Emmanuel Macron, un président fragilisé face à Donald Trump",
+      "url": "https://www.europe1.fr/international/sommet-du-g20-a-miami-emmanuel-macron-un-president-fragilise-face-a-donald-trump-1257389?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-14T08:49:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Macron/emmanuel_macron_en_colere_xose_bouzas_hans_lucas_hans_lucas_via_afp_6a025405778f5.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "307e5bb817d4",
       "outletId": "franceinfo",
       "headline": "Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le \"soutien\" à l'Ukraine en amont du G20",
@@ -261,7 +294,7 @@
       "url": "https://www.lefigaro.fr/international/a-miami-donald-trump-recoit-le-g20-dans-le-rejet-du-multilateralisme-20261213",
       "publishedAt": "2026-12-13T19:45:00.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/13/ab38b918a1144f7c45e71dbb1c811cd793ee1d759d9dab8615b2762fbe975cff.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -362,7 +395,7 @@
       "url": "https://www.lefigaro.fr/international/a-miami-xi-jinping-et-donald-trump-tentent-de-maintenir-a-flot-la-fragile-detente-sino-americaine-20261213",
       "publishedAt": "2026-12-13T13:30:00.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/13/8d3eaace01ecb61b648f03f26e2867f8f64079cb4336a8b800e8a48379cb5f31.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -760,6 +793,16 @@
       "counts": {
         "gauche": 1,
         "centre": 0,
+        "droite": 2
+      },
+      "total": 3
+    },
+    {
+      "start": 1797238800000,
+      "end": 1797242400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
         "droite": 0
       },
       "total": 1
