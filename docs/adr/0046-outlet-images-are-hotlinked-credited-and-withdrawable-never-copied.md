@@ -114,3 +114,60 @@ group legends and the media count, the wordmark and the site name.
 - Previews already cached by the platforms keep the old photo until
   they expire or are re-scraped. Nothing in the repository can purge
   them.
+
+## Photo credit
+
+Amends ADR-0003 (issue #243). A photographer's right to be named applies
+however the image is loaded, so the Article keeps the author the feed
+names for its image: its **Photo credit**.
+
+- **One extra feed field, and only that one.** Six feeds carry
+  `<media:credit>` (Le Monde, Le Figaro, L'Express, Le Point, HuffPost,
+  Courrier international). The cleaned credit is stored on the Article
+  beside the image URL, in `data/`. It is attribution, not Outlet prose:
+  a name or an agency, « KENZO TRIBOUILLARD/AFP ».
+- **Captions never are.** `<media:description>`, `<media:title>` and
+  every other media text stay unread, like teasers (ADR-0003). A credit
+  that reads as a caption is dropped by the length cap below, not stored
+  truncated.
+- **Which credit.** The one inside the same media element as the chosen
+  image (or its `media:group`), otherwise the item-level one. An
+  enclosure image takes the item-level credit.
+- **Cleaned, never rewritten.** Entities decoded, markup stripped,
+  whitespace collapsed, trimmed. Dropped when empty, when it holds no
+  letter or digit (Le Point sends « - »), or past 80 characters (the
+  longest real author line across the six feeds is 56). The case is the
+  feed's own: Prisme does not tidy « KENZO TRIBOUILLARD/AFP ».
+- **One rule says the line.** The credit line stays in the displayable
+  image rule (`displayableImage`): « <credit>, via <Outlet> », or
+  « <Outlet> » without a credit, and « , via <Outlet> »
+  dropped when the credit already names the Outlet, case-insensitively
+  (« JULIEN MUGUET POUR « LE MONDE » »). There is no « Photo : » label:
+  the line is shown on the photo, which already says what it credits.
+  French typography is set on the whole line, so every surface shows the
+  same words.
+- **Where the line goes** is not decided here: heroes, thumbnails and
+  the app read the same `credit`.
+
+### Considered options
+
+- **Credit the Outlet alone, as before.** Rejected: AFP, Reuters or
+  Getty work would carry the Outlet's name, which is wrong and misses
+  the author the feed already names.
+- **Prefix the line with « Photo : ».** Tried first, dropped in review:
+  on the photo itself it only repeats what the placement says.
+- **Store the caption too, to show it.** Rejected: it is Outlet prose,
+  and ADR-0003 stops at the line between attribution and text.
+- **Truncate a long credit.** Rejected: a cut credit names the wrong
+  author. A credit too long to be one is dropped, and the Outlet is
+  credited alone.
+
+### Consequences
+
+- Only Articles collected from now on carry a credit. No wipe: the
+  Story files already published keep showing the Outlet alone, and
+  Frozen Stories never change (ADR-0005).
+- Whether an Outlet's own words (here, its photographers' names) may
+  sit in `data/` is a judgment call, not a proof: the credit is a
+  name, the image rights holder's due. Revisit it if an Outlet or an
+  agency objects (withdrawal, issue #244).

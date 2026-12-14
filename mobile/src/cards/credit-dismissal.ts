@@ -1,6 +1,6 @@
 /**
  * The scroll that folds the photo credits (issue #211): an open
- * « Photo : <Outlet> » pill collapses when its list scrolls. The list
+ * « <credit>, via <Outlet> » pill collapses when its list scrolls. The list
  * owns one dismissal and calls `dismiss` as a drag begins; every
  * ImageCredit beneath subscribes. An emitter, not a state: a scroll
  * re-renders only the credits that were open, never the whole list.

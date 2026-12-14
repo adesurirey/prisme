@@ -5,7 +5,7 @@
  * badge unfolds into the credit pill.
  *
  * The credit is the Photo credit line of the image rule
- * (displayableImage in @prisme/domain): « Photo : <Outlet> ».
+ * (displayableImage in @prisme/domain): « <credit>, via <Outlet> ».
  *
  * Used by the Story page hero only (ImageCredit.astro wraps this): the
  * Edition's lists — hero and cards — carry no credit.
@@ -25,7 +25,7 @@ const PILL =
 export default function ImageCredit({
   credit,
 }: {
-  /** The Photo credit line, e.g. « Photo : Le Monde ». */
+  /** The Photo credit line, e.g. « Le Monde ». */
   credit: string;
 }) {
   return (
@@ -59,8 +59,8 @@ export default function ImageCredit({
   );
 }
 
-/** The badge's spoken name: « Crédit photo : Le Monde » for the credit
- *  line « Photo : Le Monde ». */
+/** The spoken name: « Crédit photo : Le Monde » for the credit line
+ *  « Le Monde » — the line shows no label, the screen reader needs one. */
 function creditLabel(credit: string): string {
-  return `Crédit ${credit.charAt(0).toLowerCase()}${credit.slice(1)}`;
+  return `Crédit photo : ${credit}`;
 }

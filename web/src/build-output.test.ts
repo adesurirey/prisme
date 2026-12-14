@@ -606,11 +606,32 @@ describe('the displayable-image rule (issue #241)', () => {
       const at = html.indexOf(`data-story-id="${story.id}"`);
       const hero = html.slice(at, html.indexOf('</article>', at));
       expect(hero).toContain(`src="${COVER_IMAGE}"`);
-      expect(hero).toContain('title="Photo : Le Monde"');
+      expect(hero).toContain('title="Le Monde"');
     }
     const page = await readDist(`${storyAddress(story).page}index.html`);
     expect(page).toContain(`src="${COVER_IMAGE}"`);
-    expect(page).toContain('Photo : Le Monde</figcaption>');
+    expect(page).toContain('Le Monde</figcaption>');
+  });
+
+  it('credits a feed-named photographer: « <credit>, via <Outlet> » (issue #243)', async () => {
+    // The fixture's « assemblee » Story carries one image, from Le Figaro,
+    // whose feed named an author. Its card thumbnail and its Story page
+    // hero show the author, then the Outlet it came through.
+    const credited = edition.feedStories.find(
+      (s) => s.slug === 'assemblee-rejette-motion-censure',
+    )!;
+    const CREDITED_IMAGE = 'https://www.exemple.fr/le-figaro/illustration.jpg';
+    const line = 'NICOLAS TUCAT / AFP, via Le Figaro';
+    const home = await readDist('index.html');
+    const at = home.indexOf(`data-story-id="${credited.id}"`);
+    const card = home.slice(at, home.indexOf('</article>', at));
+    expect(card).toContain(`src="${CREDITED_IMAGE}"`);
+    expect(card).toContain(`title="${line}"`);
+    const page = await readDist(`${storyAddress(credited).page}index.html`);
+    expect(page).toContain(`src="${CREDITED_IMAGE}"`);
+    expect(page).toContain(`${line}</figcaption>`);
+    // The Story whose feed named no author keeps crediting the Outlet.
+    expect(home).not.toContain('NICOLAS TUCAT / AFP, via Le Monde');
   });
 
   it('draws the placeholder mark on the unknown Outlet’s Article row', async () => {

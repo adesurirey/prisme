@@ -178,3 +178,7 @@ _Avoid_: Contrast, comparison, diff
 **Share card**:
 The Prisme-made image a Story page offers to link previews and search results: the **Story** title and its **Coverage** bar with the wordmark, in place of any Outlet photo, so no platform copies an **Outlet**'s image because of Prisme (ADR-0046). One per Story page, made only from Prisme's own data.
 _Avoid_: OG image, preview image, social card, thumbnail
+
+**Photo credit**:
+The photographer or agency a feed names for an **Article**'s image (« KENZO TRIBOUILLARD/AFP »), kept verbatim after cleaning and absent when the feed names no author. The line shown on the photo is « <Photo credit>, via <Outlet> », or « <Outlet> » without one (ADR-0046).
+_Avoid_: Caption, legend, image source

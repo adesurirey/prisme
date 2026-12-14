@@ -32,14 +32,14 @@ function article(overrides: Partial<Article> = {}): Article {
 }
 
 describe('displayableImage', () => {
-  it('gives the feed URL, « Photo : <Outlet> » and the Article URL', () => {
+  it('gives the feed URL, the Outlet name and the Article URL when the feed names no author', () => {
     const image = displayableImage(
       article({ imageUrl: 'https://img.lemonde.fr/photo.jpg?w=1200' }),
       lemonde,
     );
     expect(image).toEqual({
       url: 'https://img.lemonde.fr/photo.jpg?w=1200',
-      credit: 'Photo : Le Monde',
+      credit: 'Le Monde',
       articleUrl: 'https://www.lemonde.fr/a/1.html',
     });
   });
@@ -54,5 +54,42 @@ describe('displayableImage', () => {
       undefined,
     );
     expect(image).toBeUndefined();
+  });
+
+  describe('the credit line', () => {
+    const photo = (photoCredit: string | undefined) =>
+      displayableImage(
+        article({ imageUrl: 'https://img.lemonde.fr/p.jpg', photoCredit }),
+        lemonde,
+      )?.credit;
+
+    it('names the feed’s credit, then the Outlet it came through', () => {
+      expect(photo('KENZO TRIBOUILLARD/AFP')).toBe(
+        'KENZO TRIBOUILLARD/AFP, via Le Monde',
+      );
+    });
+
+    it('keeps the credit’s case as the feed gives it', () => {
+      expect(photo('Jorge Silva/REUTERS')).toBe(
+        'Jorge Silva/REUTERS, via Le Monde',
+      );
+    });
+
+    it('drops « , via <Outlet> » when the credit already names the Outlet, in any case', () => {
+      expect(photo('JULIEN MUGUET POUR « LE MONDE »')).toBe(
+        'JULIEN MUGUET POUR «\u00A0LE MONDE\u00A0»',
+      );
+      expect(photo('Service photo le monde')).toBe('Service photo le monde');
+    });
+
+    it('sets French typography on the whole line, credit included', () => {
+      expect(photo('Libre de droits : AFP')).toBe(
+        'Libre de droits\u00A0: AFP, via Le Monde',
+      );
+    });
+
+    it('falls back to the Outlet alone for a blank credit', () => {
+      expect(photo('  ')).toBe('Le Monde');
+    });
   });
 });

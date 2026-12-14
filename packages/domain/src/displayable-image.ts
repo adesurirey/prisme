@@ -1,3 +1,4 @@
+import { frenchTypography } from './french-typography.ts';
 import type { Article, Outlet } from './index.ts';
 
 /**
@@ -9,7 +10,11 @@ import type { Article, Outlet } from './index.ts';
 export interface DisplayableImage {
   /** The feed image URL, exactly as the feed gives it. */
   url: string;
-  /** The Photo credit line shown with the photo: « Photo : <Outlet> ». */
+  /**
+   * The Photo credit line shown with the photo: « <credit>, via <Outlet> »,
+   * or « <Outlet> » when the feed names no author. No « Photo : » label:
+   * the line sits on the photo, which already says what it credits.
+   */
   credit: string;
   /** The URL of the Article the photo comes from. */
   articleUrl: string;
@@ -32,7 +37,32 @@ export function displayableImage(
   if (!article.imageUrl || outlet == null) return undefined;
   return {
     url: article.imageUrl,
-    credit: `Photo : ${outlet.name}`,
+    credit: creditLine(article.photoCredit, outlet),
     articleUrl: article.url,
   };
+}
+
+/**
+ * The Photo credit line, French-typeset. The feed's credit comes verbatim
+ * (no case change) with the Outlet it came through: « <credit>, via
+ * <Outlet> ». The Outlet is the whole credit when the feed names no
+ * author, and « , via <Outlet> » is dropped when the credit already names
+ * it (« POUR « LE MONDE » »).
+ */
+function creditLine(photoCredit: string | undefined, outlet: Outlet): string {
+  const credit = photoCredit?.trim();
+  if (!credit) return frenchTypography(outlet.name);
+  const line = namesOutlet(credit, outlet)
+    ? credit
+    : `${credit}, via ${outlet.name}`;
+  return frenchTypography(line);
+}
+
+/** Case-insensitive, blind to curly apostrophes and spacing. */
+function namesOutlet(credit: string, outlet: Outlet): boolean {
+  return comparable(credit).includes(comparable(outlet.name));
+}
+
+function comparable(value: string): string {
+  return value.toLowerCase().replace(/’/g, "'").replace(/\s+/g, ' ');
 }

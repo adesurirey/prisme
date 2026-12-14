@@ -88,6 +88,149 @@ describe('parseFeed', () => {
     expect(items[2].imageUrl).toBe('https://exemple.fr/thumb.jpg');
     expect(items[3].imageUrl).toBe('https://exemple.fr/group.jpg');
     expect(items[4].imageUrl).toBeUndefined();
+    // No credit in the feed, none invented.
+    for (const item of items) expect(item.photoCredit).toBeUndefined();
+  });
+
+  describe('the photo credit (<media:credit>, ADR-0046)', () => {
+    const rss = (item: string) => `<?xml version="1.0" encoding="UTF-8"?>
+      <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
+        <item><title>Titre</title><link>https://exemple.fr/a</link>${item}</item>
+      </channel></rss>`;
+    const first = (item: string) => parseFeed(rss(item)).items[0];
+
+    it('reads the credit inside the media:content of the chosen image', () => {
+      const item = first(`
+        <media:content url="https://exemple.fr/m.jpg" medium="image">
+          <media:credit scheme="urn:ebu">KENZO TRIBOUILLARD/AFP</media:credit>
+        </media:content>`);
+      expect(item.imageUrl).toBe('https://exemple.fr/m.jpg');
+      expect(item.photoCredit).toBe('KENZO TRIBOUILLARD/AFP');
+    });
+
+    it('reads a bare credit with no attributes', () => {
+      const item = first(`
+        <media:content url="https://exemple.fr/m.jpg">
+          <media:credit>evannovostro / ADOBE STOCK</media:credit>
+        </media:content>`);
+      expect(item.photoCredit).toBe('evannovostro / ADOBE STOCK');
+    });
+
+    it('reads the credit inside a media:group, on the content or on the group', () => {
+      const onContent = first(`
+        <media:group>
+          <media:content url="https://exemple.fr/g.jpg">
+            <media:credit>Sipa Press</media:credit>
+          </media:content>
+        </media:group>`);
+      expect(onContent.imageUrl).toBe('https://exemple.fr/g.jpg');
+      expect(onContent.photoCredit).toBe('Sipa Press');
+
+      const onGroup = first(`
+        <media:group>
+          <media:content url="https://exemple.fr/g.jpg"/>
+          <media:credit>Hans Lucas via AFP</media:credit>
+        </media:group>`);
+      expect(onGroup.imageUrl).toBe('https://exemple.fr/g.jpg');
+      expect(onGroup.photoCredit).toBe('Hans Lucas via AFP');
+    });
+
+    it('falls back to the item-level credit for an enclosure image', () => {
+      const item = first(`
+        <enclosure url="https://exemple.fr/e.jpg" type="image/jpeg" length="1"/>
+        <media:credit>Philippe Wojazer / Reuters</media:credit>`);
+      expect(item.imageUrl).toBe('https://exemple.fr/e.jpg');
+      expect(item.photoCredit).toBe('Philippe Wojazer / Reuters');
+    });
+
+    it('falls back to the item-level credit when the media element names none', () => {
+      const item = first(`
+        <media:content url="https://exemple.fr/m.jpg"/>
+        <media:credit>REUTERS</media:credit>`);
+      expect(item.photoCredit).toBe('REUTERS');
+    });
+
+    it('prefers the media element’s own credit to the item-level one', () => {
+      const item = first(`
+        <media:content url="https://exemple.fr/m.jpg">
+          <media:credit>Photographe</media:credit>
+        </media:content>
+        <media:credit>Autre</media:credit>`);
+      expect(item.photoCredit).toBe('Photographe');
+    });
+
+    it('has no credit when the feed names no author', () => {
+      const item = first(
+        '<media:content url="https://exemple.fr/m.jpg" medium="image"/>',
+      );
+      expect(item.imageUrl).toBe('https://exemple.fr/m.jpg');
+      expect(item.photoCredit).toBeUndefined();
+    });
+
+    it('credits no image that is not there', () => {
+      expect(first('<media:credit>AFP</media:credit>').photoCredit).toBe(
+        undefined,
+      );
+    });
+
+    it('cleans entities, markup and whitespace, keeping the case', () => {
+      const item = first(`
+        <media:content url="https://exemple.fr/m.jpg">
+          <media:credit><![CDATA[  <b>Jean  Dupont</b>
+            / D&#233;p&#234;ches &amp; Co  ]]></media:credit>
+        </media:content>`);
+      expect(item.photoCredit).toBe('Jean Dupont / Dépêches & Co');
+
+      const encoded = first(`
+        <media:content url="https://exemple.fr/m.jpg">
+          <media:credit>&lt;a href="https://x.fr"&gt;Jean&lt;/a&gt; / AFP</media:credit>
+        </media:content>`);
+      expect(encoded.photoCredit).toBe('Jean / AFP');
+    });
+
+    it('drops an empty credit', () => {
+      const item = first(`
+        <media:content url="https://exemple.fr/m.jpg">
+          <media:credit>  <![CDATA[ <br/> ]]>  </media:credit>
+        </media:content>`);
+      expect(item.photoCredit).toBeUndefined();
+    });
+
+    it('drops a credit that names nobody, like a lone dash', () => {
+      const item = first(`
+        <media:content url="https://exemple.fr/m.jpg">
+          <media:credit>-</media:credit>
+        </media:content>`);
+      expect(item.imageUrl).toBe('https://exemple.fr/m.jpg');
+      expect(item.photoCredit).toBeUndefined();
+    });
+
+    it('drops a credit too long to be an author line', () => {
+      const long = `IMAGO/piemags via Reuters Connect - Mini Onion - F. Legrand - COMEO - Q. Jun/Shutterstock - ${'x'.repeat(20)}`;
+      expect(long.length).toBeGreaterThan(80);
+      const item = first(`
+        <media:content url="https://exemple.fr/m.jpg">
+          <media:credit>${long}</media:credit>
+        </media:content>`);
+      expect(item.imageUrl).toBe('https://exemple.fr/m.jpg');
+      expect(item.photoCredit).toBeUndefined();
+    });
+
+    it('never reads the media description, title or caption (ADR-0003)', () => {
+      const item = first(`
+        <media:content url="https://exemple.fr/m.jpg">
+          <media:title>LEGENDE-TITRE</media:title>
+          <media:description type="plain">LEGENDE-DESCRIPTION</media:description>
+          <media:credit>AFP</media:credit>
+        </media:content>`);
+      expect(JSON.stringify(item)).not.toContain('LEGENDE');
+      const noCredit = first(`
+        <media:content url="https://exemple.fr/m.jpg">
+          <media:description>LEGENDE-DESCRIPTION</media:description>
+        </media:content>`);
+      expect(noCredit.photoCredit).toBeUndefined();
+      expect(JSON.stringify(noCredit)).not.toContain('LEGENDE');
+    });
   });
 
   it('gives an empty publishedAt when neither the item nor its URL carries a date', () => {

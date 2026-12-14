@@ -67,6 +67,13 @@ export interface Article {
    *  Surfaces never read it: they display what displayableImage allows. */
   imageUrl?: string;
   /**
+   * The photographer or agency the feed credits for the image, verbatim
+   * after cleaning — « KENZO TRIBOUILLARD/AFP » (Photo credit). The one
+   * extra feed field stored beside the image URL (ADR-0046); absent when
+   * the feed names no author, and on Stories collected before it existed.
+   */
+  photoCredit?: string;
+  /**
    * True for an Undated Article (ADR-0007): the feed carries no clock
    * time, so publishedAt is the collection instant — an arbitrary time
    * assigned at collection. Provenance marker only; the UI shows the

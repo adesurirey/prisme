@@ -1,10 +1,10 @@
 /**
  * The photo credit (issue #211, a recorded deviation from the web's
  * <details> badge): an ⓘ in the image's top-right corner; a tap unfolds
- * it into the « Photo : <Outlet> » pill in place of the icon, a second
+ * it into the « <credit>, via <Outlet> » pill in place of the icon, a second
  * tap or a scroll of the list (credit-dismissal.ts) folds it back. The
  * credit is the image rule's Photo credit line (displayableImage in
- * @prisme/domain): « Photo : <Outlet> ».
+ * @prisme/domain): « <credit>, via <Outlet> ».
  *
  * The hit area is 44 pt (Apple HIG) and sits inside the image's own
  * bounds — Android doesn't deliver touches outside a parent — with
@@ -41,7 +41,7 @@ const HIT_SIZE = 44;
 export function ImageCredit({
   credit,
 }: {
-  /** The Photo credit line, e.g. « Photo : Le Figaro ». */
+  /** The Photo credit line, e.g. « Le Figaro ». */
   credit: string;
 }) {
   const theme = useTheme();
@@ -99,10 +99,10 @@ export function ImageCredit({
   );
 }
 
-/** The ⓘ's spoken name: « Crédit photo : Le Figaro » for the credit
- *  line « Photo : Le Figaro ». */
+/** The spoken name: « Crédit photo : Le Figaro » for the credit line
+ *  « Le Figaro » — the line shows no label, the screen reader needs one. */
 function creditLabel(credit: string): string {
-  return `Crédit ${credit.charAt(0).toLowerCase()}${credit.slice(1)}`;
+  return `Crédit photo : ${credit}`;
 }
 
 // The web's hero size: a 24 pt pill.
