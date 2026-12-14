@@ -6,13 +6,23 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "a47e779f90cf",
+      "outletId": "liberation",
+      "headline": "Dans le Pas-de-Calais, six moines de la communauté traditionaliste de Riaumont en procès pour violences sur mineurs",
+      "url": "https://www.liberation.fr/societe/police-justice/dans-le-pas-de-calais-six-moines-de-la-communaute-traditionaliste-de-riaumont-en-proces-pour-violences-sur-mineurs-20261214_LKZSDQKS7FCS7I26FLOUR5J65I/",
+      "publishedAt": "2026-12-14T05:02:00.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "326d4af2b017",
       "outletId": "ouest-france",
       "headline": "Justice : le procès de six religieux de la communauté de Riaumon accusés de violences sur mineurs s’ouvre lundi",
       "url": "https://www.ouest-france.fr/faits-divers/pedocriminalite/le-proces-de-six-religieux-de-la-communaute-de-riaumont-accuses-de-violences-sur-mineurs-souvre-lundi-17d6c1d4-f75e-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-14T01:49:51.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmU2ZmQ5MGJkN2E4NmJlZGM5YTk0ODdhY2M4ODBhMDY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c170be90d648b0151870b3ea093ee14cc4b0ea3bbcbcd5e3960a18cc4c2522b3",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -42,50 +52,10 @@
     }
   ],
   "topicId": "0d79468d0543",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797127200000,
-      "end": 1797130800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797130800000,
-      "end": 1797134400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797134400000,
-      "end": 1797138000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797138000000,
-      "end": 1797141600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797141600000,
       "end": 1797145200000,
@@ -285,6 +255,66 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797213600000,
+      "end": 1797217200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797217200000,
+      "end": 1797220800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797220800000,
+      "end": 1797224400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797224400000,
+      "end": 1797228000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Six membres de la communauté traditionaliste de Riaumont comparaissent devant le tribunal correctionnel de Béthune.",
+      "Le procès qui se tient les 14 et 15 décembre concerne des maltraitances subies par des élèves d'une école hors contrat entre 2007 et 2019.",
+      "Libération qualifie la structure de communauté intégriste située à Liévin, dans le Pas-de-Calais."
+    ],
+    "centre": [
+      "Six religieux de la communauté traditionaliste de Riaumont sont jugés les 14 et 15 décembre 2026 à Béthune.",
+      "Les prévenus doivent répondre d'accusations de violences commises sur des adolescents placés sous leur garde.",
+      "L'institution concernée a été fermée en 2019 à la suite d'une décision administrative, selon Ouest-France.",
+      "Le Monde évoque l'ombre d'un demi-siècle de violences subies par des enfants sans recours."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur le caractère intégriste de la structure et qualifie la communauté de traditionaliste tout en soulignant le contexte d'une école hors contrat.",
+    "Le centre met l'accent sur la dimension historique des maltraitances et la décision administrative de fermeture de l'établissement intervenue en 2019."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-14T06:01:31.090Z"
 }
