@@ -6,6 +6,28 @@
   "storyDay": "2026-12-14",
   "articles": [
     {
+      "id": "f717251538c8",
+      "outletId": "le-parisien",
+      "headline": "Londres accuse Moscou d’une cyberattaque « offensive » contre son secteur énergétique en juin",
+      "url": "https://www.leparisien.fr/international/londres-accuse-moscou-dune-cyberattaque-offensive-contre-son-secteur-energetique-en-juin-14-12-2026-W6OF2RI7CVBDDLQSPUFO5MIBNQ.php",
+      "publishedAt": "2026-12-14T09:01:29.730Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "48f56f2b22c2",
+      "outletId": "france-24",
+      "headline": "Le Royaume-Uni accuse la Russie d'une cyberattaque contre son secteur énergétique en juin",
+      "url": "https://www.france24.com/fr/europe/20261214-royaume-uni-accuse-russie-cyberattaque-contre-secteur-%C3%A9nerg%C3%A9tique-juin",
+      "publishedAt": "2026-12-14T08:24:14.000Z",
+      "imageUrl": "https://s.france24.com/media/display/1b60b488-f793-11f1-9531-efe0e62d6892/w:1024/p:16x9/AP26345428099165.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "ad96d679ec23",
       "outletId": "ouest-france",
       "headline": "Le Royaume-Uni accuse la Russie d’une cyberattaque contre son secteur énergétique au mois de juin",
@@ -63,30 +85,10 @@
     }
   ],
   "topicId": "0e77da4cdad6",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797148800000,
-      "end": 1797152400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797152400000,
-      "end": 1797156000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797156000000,
       "end": 1797159600000,
@@ -306,29 +308,51 @@
         "droite": 1
       },
       "total": 5
+    },
+    {
+      "start": 1797235200000,
+      "end": 1797238800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1797238800000,
+      "end": 1797242400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Royaume-Uni accuse officiellement la Russie d'une cyberattaque perpétrée en juin contre son infrastructure énergétique.",
-      "Le chef du gouvernement britannique Andy Burnham annonce de nouvelles sanctions visant les services secrets russes tout en appelant à éviter une escalade.",
-      "Une branche spécifique du FSB est désignée comme responsable de cette opération de piratage informatique."
+      "Le gouvernement impute à Moscou une cyberattaque survenue en juin contre les infrastructures énergétiques nationales.",
+      "De nouvelles sanctions ont été adoptées à l'encontre des services de renseignement russes par l'exécutif.",
+      "L'exécutif appelle à la prudence afin d'éviter toute escalade des tensions diplomatiques et militaires avec le Kremlin.",
+      "Le service secret intérieur russe, le FSB, est directement pointé du doigt comme l'auteur de cette incursion informatique."
     ],
     "centre": [
-      "Londres impute formellement à Moscou une cyberoffensive menée en juin contre le réseau d'énergie britannique.",
-      "Les autorités affirment avoir formellement établi le lien entre l'attaque informatique et la Russie."
+      "Le chef du gouvernement impute officiellement à Moscou la responsabilité d'une incursion informatique menée en juin contre l'infrastructure énergétique.",
+      "Les autorités affirment disposer d'éléments probants établissant un lien formel entre le Kremlin et cette opération.",
+      "Cet incident est qualifié par l'exécutif de première agression caractérisée d'origine étatique russe visant ce secteur stratégique."
     ],
     "droite": [
-      "Le Premier ministre britannique Andy Burnham affirme que la Russie a orchestré une cyberattaque contre le secteur de l'énergie en juin.",
-      "Le dirigeant déclare dans un communiqué que « l'agression russe ne s'arrête pas aux frontières de l'Ukraine » et illustre la détermination du Kremlin."
+      "Le Premier ministre affirme que le secteur énergétique national a été la cible d'une incursion informatique attribuée à Moscou en juin.",
+      "Le dirigeant souligne que cette action malveillante démontre la volonté agressive persistante du Kremlin au-delà du théâtre ukrainien."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la riposte diplomatique et financière en détaillant les sanctions prises contre les services russes et l'appel à la désescalade.",
-    "Le centre livre un compte-rendu factuel axé sur l'officialisation de l'attribution de l'attaque par les autorités britanniques.",
-    "La droite privilégie une mise en perspective géopolitique en citant les déclarations du Premier ministre liant cette attaque aux agressions du Kremlin au-delà de l'Ukraine."
+    "La gauche met l'accent sur la riposte diplomatique en insistant sur l'adoption de sanctions et la nécessité d'éviter l'escalade.",
+    "Le centre livre un compte-rendu strictement factuel axé sur l'officialisation des accusations et la nature inédite de l'attaque.",
+    "La droite insiste sur la dimension géopolitique globale en reliant l'attaque aux agissements continus du Kremlin."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-14T08:01:32.266Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-14T09:01:29.730Z"
 }

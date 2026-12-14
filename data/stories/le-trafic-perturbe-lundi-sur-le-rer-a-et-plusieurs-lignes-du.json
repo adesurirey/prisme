@@ -6,6 +6,29 @@
   "storyDay": "2026-12-13",
   "articles": [
     {
+      "id": "79d4e54ccbf5",
+      "outletId": "le-monde",
+      "headline": "Ile-de-France : trois lignes de RER et trains régionaux perturbées par une grève contre la concurrence",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/14/ile-de-france-trois-lignes-de-rer-et-trains-regionaux-perturbees-par-une-greve-contre-la-concurrence_6821535_3234.html",
+      "publishedAt": "2026-12-14T08:38:26.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/14/583/0/7920/3960/644/322/60/0/0d197f0_upload-1-ockyrr26aiy8-afp-20260310-a2pk2t6-v1-highres-francetransportcommutingeconomy.jpg",
+      "frontPage": true,
+      "kind": "news",
+      "section": "economy",
+      "everFrontPage": true
+    },
+    {
+      "id": "240fd707f6a1",
+      "outletId": "bfmtv",
+      "headline": "Seulement un train par heure sur la ligne L lundi: grève massive dans les Transilien de la SNCF et sur le RER A contre l'ouverture à la concurrence",
+      "url": "https://www.bfmtv.com/economie/entreprises/transports/seulement-un-train-par-heure-sur-la-ligne-l-lundi-greve-massive-dans-les-transilien-de-la-sncf-et-sur-le-rer-a-contre-l-ouverture-a-la-concurrence_AD-202612140308.html",
+      "publishedAt": "2026-12-14T08:36:45.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-9N6aEAyhCIx7J4H9lEuRqkxy-I=/0x0:1920x1080/800x0/images/La-ligne-P-du-Transilien-1802039.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "57f12acaa5fa",
       "outletId": "le-figaro",
       "headline": "SNCF : une grève monstre perturbe les premiers jours de l’ouverture à la concurrence de la ligne L en Île-de-France",
@@ -23,7 +46,7 @@
       "url": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html",
       "publishedAt": "2026-12-13T20:03:04.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/23/500/0/6000/3000/644/322/60/0/ddbc251_upload-1-ymfadphijgyf-cbi1359033.jpg",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
@@ -54,7 +77,7 @@
     }
   ],
   "topicId": "675f6788261d",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -292,11 +315,11 @@
       "start": 1797235200000,
       "end": 1797238800000,
       "counts": {
-        "gauche": 0,
-        "centre": 0,
+        "gauche": 1,
+        "centre": 1,
         "droite": 1
       },
-      "total": 1
+      "total": 3
     }
   ]
 }
