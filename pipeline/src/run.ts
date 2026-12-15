@@ -181,8 +181,8 @@ export async function runEdition(): Promise<Edition> {
   // re-ranks that pool by the double-decay key — in-window Coverage
   // halved every 6 h of silence, then every 18 h of founding age — and
   // Top ranks it by in-window Coverage, both capped at 25: the Summaries
-  // budget below takes its top-20 in this ranked order. A Story leaves la Une by decay — no Outlet
-  // reporting it inside the window — never at a clock edge; overnight
+  // budget below takes its top-20 in Top's order. A Story leaves la Une
+  // by decay — no Outlet reporting it inside the window — never at a clock edge; overnight
   // coverage is still on la Une in the morning.
   const outletById = new Map(outlets.map((o) => [o.id, o]));
   const ranked = assembleEdition(frontpage.stories, now);
@@ -236,7 +236,7 @@ export async function runEdition(): Promise<Edition> {
     ...editionHistory.changed,
   ]);
 
-  // Summaries & Differences (issue #7, ADR-0006, budgeted by ADR-0022):
+  // Summaries & Differences (issue #7, ADR-0006):
   // one Flash-Lite call per Story that gained Articles since its last
   // Summaries run — unchanged Stories make zero calls — capped at the top
   // SUMMARIES_BUDGET ranked Stories per build, in the 24-hour window's

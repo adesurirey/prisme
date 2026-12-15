@@ -37,7 +37,7 @@ import { isLive } from './liveness.ts';
 export const SUMMARIES_PROMPT_VERSION = 'sum-7';
 
 /**
- * The per-build Summaries budget (ADR-0022): at most the top-20 ranked
+ * The per-build Summaries budget (ADR-0006): at most the top-20 ranked
  * Stories among those that gained Articles gain a model call. Derived from
  * the measured Gemini free-tier quotas (2026-10-17): RPD 500 is the binding
  * constraint, Grouping makes ~24 calls/day, leaving ~476 calls for Summaries
@@ -219,7 +219,7 @@ export async function updateSummaries(input: {
   model?: SummaryModel;
   promptVersion: string;
   /**
-   * Maximum Stories summarized this build (ADR-0022). Input order is rank
+   * Maximum Stories summarized this build (ADR-0006). Input order is rank
    * order — `run.ts` passes the ranked Edition. Undefined/omitted means no
    * budget (the benchmark and side-by-side scripts rely on that).
    */
@@ -237,7 +237,7 @@ export async function updateSummaries(input: {
     // isolate-and-retry-later path). Liveness, the same check as
     // frontpage.ts/edition-history.ts, gates the loop.
     if (!isLive(story, now)) continue;
-    // ADR-0027: a Story re-enters the Summaries budget only when it has
+    // ADR-0006: a Story re-enters the Summaries budget only when it has
     // never been summarized or grew at least 25% since its last pass —
     // the shared growth gate (grewAtLeast, domain package) carries the
     // watermark, same arithmetic as the retitle gate. When it fires, the
@@ -252,7 +252,7 @@ export async function updateSummaries(input: {
     const coveredLeanings = LEANINGS.filter((l) => counts[l] > 0);
     if (coveredLeanings.length === 0) continue;
 
-    // The budget (ADR-0022) counts actual model calls: Stories below the
+    // The budget (ADR-0006) counts actual model calls: Stories below the
     // growth gate or with no Coverage cost zero and never consume it.
     if (budget != null && calls >= budget) continue;
 

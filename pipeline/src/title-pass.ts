@@ -17,7 +17,7 @@ import { RATE_LIMIT_BACKOFF_MS, type Sleep } from './gemini.ts';
 import { RETRYABLE_STATUS } from './http.ts';
 
 /** The production Title pass model, pinned for traceability. Shares the
- * free-tier quota with Grouping and Summaries (RPD 500 — ADR-0022). */
+ * free-tier quota with Grouping and Summaries (RPD 500 — ADR-0006). */
 export const TITLE_PASS = {
   gateway: 'google',
   model: 'gemini-3.5-flash-lite',

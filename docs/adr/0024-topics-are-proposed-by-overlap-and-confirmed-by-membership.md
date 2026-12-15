@@ -118,7 +118,7 @@ rebuild, not migration code (ADR-0002, POC).
   observation period measures.
 - Every build spends at most one extra Membership check per birth with a match
   (bounded by the births of one build, typically a handful — noise against the
-  ADR-0022 budget).
+  ADR-0006 budget).
 - Whether recurring-format events (sports, budget votes) belong in one Topic is
   a product question, not a pipeline question — left open on purpose.
 - Topic assignment happens once per Story, at birth, before the file is written;

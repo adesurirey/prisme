@@ -13,8 +13,7 @@ import {
  * pieces included — then by the newest Article, then deterministically.
  * The Editions rank inside rolling windows (rankStoriesInWindow,
  * assembleEdition, ADR-0028); rankStories is the whole-life
- * key. The ranked sorts are capped at 25 (spec #158, ending ADR-0022's
- * uncapped rule).
+ * key. The ranked sorts are capped at 25 (ADR-0028).
  */
 
 function article(id: string, overrides: Partial<Article> = {}): Article {

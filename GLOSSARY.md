@@ -56,7 +56,7 @@ The neutral French name of a Story, written by the Title pass (ADR-0023) — nev
 _Avoid_: Story headline
 
 **Episode**:
-A later Story covering the same news event as an earlier one — the day-by-day continuation the reader follows from titles alone. A Story's Ingestion window closed, or the new development is a distinct fact: a new Episode is born (ADR-0027, ADR-0018), and the Title pass is shown the previous Episode's title — when its thread is confirmed, with the Topic's label — so the new one carries what changed (ADR-0023, ADR-0024).
+A later Story covering the same news event as an earlier one — the day-by-day continuation the reader follows from titles alone. A Story's Ingestion window closed, or the new development is a distinct fact: a new Episode is born (ADR-0018, ADR-0027), and the Title pass is shown the previous Episode's title — when its thread is confirmed, with the Topic's label — so the new one carries what changed (ADR-0023, ADR-0024).
 _Avoid_: Follow-up, part 2, sequel
 
 **Live Story**:
@@ -80,7 +80,7 @@ A yes/no check that decides whether an Article joins the Story the Grouping mode
 _Avoid_: Verification, noul check
 
 **Unassigned Article**:
-An Article this build matched with no Story: refused by a Membership check, mis-targeted, or left unmatched by the Grouping model. It is written to no Story file, so the next build presents it again as fresh. No Story is ever born from fewer than two Articles or fewer than two Outlets (ADR-0015, ADR-0027).
+An Article this build matched with no Story: refused by a Membership check, mis-targeted, or left unmatched by the Grouping model. It is written to no Story file, so the next build presents it again as fresh. No Story is ever born from fewer than two Articles or fewer than two Outlets (ADR-0015).
 _Avoid_: Orphan (use unassigned), rejected article, floating article
 
 **Section**:
@@ -120,7 +120,7 @@ The period, from a Story's founding, during which the Story still accepts Articl
 _Avoid_: Grace period, closing time, 06:00 rule
 
 **Summaries budget**:
-The at-most-20 top-ranked Stories per build that gain a Summaries call — and only when a Story grew at least 25 % since its last pass, or has never been summarized (ADR-0022, ADR-0027; derived from the Gemini free tier's daily quota). A Story outside the budget, or below the growth gate, keeps its existing summary as-is.
+The at-most-20 top-ranked Stories per build that gain a Summaries call — and only when a Story grew at least 25 % since its last pass, or has never been summarized (ADR-0006; derived from the Gemini free tier's daily quota). A Story outside the budget, or below the growth gate, keeps its existing summary as-is.
 _Avoid_: Edition size, story cap
 
 **Archive**:

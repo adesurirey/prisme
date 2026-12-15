@@ -9,7 +9,7 @@ Oregon-episode title of 2026-10-17 dropped every shared fact of its
 Grouping model only groups — keys and assignments — and a dedicated **Title
 pass** (one structured-output call per build, after resolution, before any
 file is written) writes every title. Considered and rejected: piggybacking
-titles on the Summaries call — its budget (top-20 Stories, ADR-0022) would
+titles on the Summaries call — its budget (top-20 Stories, ADR-0006) would
 leave out-of-budget Stories untitled, its input sees only unseen Articles so
 the title could not be framed from the whole group (ADR-0013), and its
 silent-failure posture is wrong for the homepage's main entry.
@@ -43,7 +43,7 @@ group's headlines) live here and nowhere else: `pipeline/src/title-pass.ts`.
   `titleUpdates` field; the grouping benchmark harness's schema copy is
   synced.
 - One more call per build (~24/day) against the shared Gemini free tier —
-  well inside the RPD 500 budget that ADR-0022 derived; a from-empty rebuild
+  well inside the RPD 500 budget that ADR-0006 derived; a from-empty rebuild
   makes the pass input as large as the Grouping call itself, so the output
   cap and retry posture match.
 - The pass input is headlines only (ADR-0003): teasers never leave memory

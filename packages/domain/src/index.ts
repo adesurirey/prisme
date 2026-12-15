@@ -289,8 +289,7 @@ export interface Edition {
    * 25. */
   feedStories: Story[];
   /** Top — the last-24-hours pool, ranked by Coverage counted inside
-   * the window (ADR-0027), capped at 25 (spec #158, ending
-   * ADR-0022's uncapped rule). */
+   * the window, capped at 25 (ADR-0028). */
   stories: Story[];
 }
 
