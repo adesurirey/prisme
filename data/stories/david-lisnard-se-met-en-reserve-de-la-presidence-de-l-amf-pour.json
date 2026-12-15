@@ -37,7 +37,7 @@
       "publishedAt": "2026-12-15T16:21:41.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1712x1141_crop/2026/12/15/b4d1a64090c56c7726aaf2cc6bb2c96b6bac0969f3f127d809315360614825ea.jpg",
       "photoCredit": "Manon Cruz / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -299,5 +299,30 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "David Lisnard quittera la présidence de l'Association des maires de France le 15 janvier pour se consacrer à la course présidentielle de 2027.",
+      "Le bureau de l'AMF a acté cette décision le 15 décembre, après une annonce initiale faite lors du congrès du mois de novembre.",
+      "Cette mise en retrait répond aux critiques des opposants qui dénonçaient un mélange des genres entre ses fonctions associatives et sa campagne."
+    ],
+    "centre": [
+      "David Lisnard cédera la présidence de l'Association des maires de France le 15 janvier en vue de l'élection présidentielle de 2027.",
+      "Le bureau de l'AMF a entériné le 15 décembre cette transition, qui avait été initialement dévoilée lors du congrès de novembre.",
+      "Des élus centristes et de gauche avaient contesté sa réélection récente, pointant une politisation contraire à l'indépendance statutaire de l'association."
+    ],
+    "droite": [
+      "David Lisnard a officialisé sa mise en réserve de la présidence de l'AMF à compter du 15 janvier pour mener sa campagne présidentielle.",
+      "Le bureau politique réuni mardi a désigné une collégialité paritaire de quatre élus pour assurer l'intérim à la tête de l'association.",
+      "Le maire de Cannes a choisi de se mettre en retrait afin de se consacrer pleinement à sa candidature pour 2027."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les pressions des opposants qui dénonçaient un mélange des genres pour exiger le retrait de David Lisnard.",
+    "Le centre insiste sur la contestation politique et le débat autour de l'indépendance de l'AMF qui a suivi la récente réélection de son président.",
+    "La droite se focalise sur l'organisation technique de la transition en mentionnant la désignation d'une collégialité paritaire pour assurer l'intérim."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-15T19:01:38.705Z"
 }
