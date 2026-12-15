@@ -8,8 +8,8 @@ import { isLive } from './liveness.ts';
  * Nouveau, never the uncapped pool tail: only capped members are linked,
  * so only they are protected from the cleanup), never unset, so the flag
  * survives the Story's freezing and the never-entered deletion rule
- * (cleanup.ts) keeps working. A missing flag counts as false (no backward
- * compatibility; no migration). Frozen Stories are stamped only when they
+ * (cleanup.ts) keeps working. A missing flag counts as false (Stories written
+ * before the flag existed). Frozen Stories are stamped only when they
  * rank into a capped sort this build — the windows span frozen Stories
  * (ADR-0027), and an unstamped capped member would be deleted by the
  * cleanup while still linked on a page. Otherwise frozen Stories are

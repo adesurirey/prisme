@@ -1,5 +1,7 @@
 # Only once-in-Edition Story pages are indexed
 
+Amended by ADR-0047: the « POC rule » it cites (no backward compatibility, wipe and rebuild) no longer holds; data shapes change by forward migration.
+
 Decided 2026-11-03. Amends the issue #75 amendment of ADR-0005: the
 deletion rule stands, but its "no published URL breaks" premise had
 already expired when the sitemap shipped — indexation now follows

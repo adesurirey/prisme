@@ -1,5 +1,7 @@
 # « En direct » is a latest-first edition; « En hausse » marks Article growth; « Nouveau » is gone
 
+Amended by ADR-0047: the « POC rule » it cites (no backward compatibility, wipe and rebuild) no longer holds; data shapes change by forward migration.
+
 Decided 2026-10-24. Owns the third Edition window, the per-reader « En
 hausse » signal's new trigger, and the removal of the « Nouveau » marker.
 Supersedes ADR-0020; amends ADR-0019, ADR-0027 and ADR-0028.

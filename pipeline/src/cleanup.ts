@@ -7,9 +7,9 @@ import { isLive } from './liveness.ts';
  * amended by ADR-0033 — silence past max(founding + 24h, newest + 12h)
  * or the founding + 72h ceiling, whichever is earlier; a Story frozen
  * with a 13-hour-old Article exists) and never entered the Edition
- * (`everInEdition` false or absent — treated as false, no backward
- * compatibility; a frozen Story that ranks into a capped sort is
- * stamped, see edition-history.ts). Under spec #158 "entered the
+ * (`everInEdition` false or absent — treated as false: Stories written
+ * before the flag existed; a frozen Story that ranks into a capped sort
+ * is stamped, see edition-history.ts). Under spec #158 "entered the
  * Edition" means ranked into capped Brûlant or Top — never Nouveau, so
  * a frozen Story below both caps is deleted even as a pool member: only
  * capped members are linked, and only linked Stories are protected.

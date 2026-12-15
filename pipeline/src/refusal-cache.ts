@@ -13,7 +13,7 @@ import { dirname } from 'node:path';
  * pattern (ADR-0027's private-cache precedent). Ids and instants only —
  * never headline or teaser text (ADR-0003 holds trivially). Entries expire
  * 48 h after the refusal instant, pruned at load and at save, so the ledger
- * is bounded to ~2 days of pairs and stays disposable POC state. A missing
+ * is bounded to ~2 days of pairs and stays disposable cache state, not Archive data. A missing
  * or corrupt file degrades to an empty ledger with a warning and never
  * fails a build — cache philosophy, not database philosophy: the truth
  * stays in the Story files.

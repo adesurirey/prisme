@@ -222,7 +222,7 @@ export async function runEdition(): Promise<Edition> {
   // be the same objects that get written to disk, or fresh Summaries
   // would be lost. The artifact's field names are its stable published
   // keys — spec #158 keeps them as they are: no rename pending, no
-  // data-shape change, no wipe. The Summaries budget below draws its
+  // data-shape change, so no migration. The Summaries budget below draws its
   // top-20 from the capped Top window — behaviorally identical (the cap
   // slices the ranked order; the budget 20 ≤ cap 25).
   const reconciledById = new Map(editionHistory.stories.map((s) => [s.id, s]));
