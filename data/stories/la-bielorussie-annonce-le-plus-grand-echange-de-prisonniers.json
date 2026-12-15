@@ -59,7 +59,7 @@
       "publishedAt": "2026-12-15T05:58:52.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/14/358/0/6078/3039/644/322/60/0/18c5b3f_ftp-1-g7yegwdft78g-2026-12-14t083754z-716159148-rc2z6pav1r3z-rtrmadp-3-ukraine-crisis-weather.JPG",
       "photoCredit": "STRINGER/REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "world",
       "everFrontPage": true
@@ -310,5 +310,27 @@
       },
       "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La Biélorussie annonce le début ce mardi d'un échange massif de prisonniers entre l'Ukraine et la Russie.",
+      "Cette opération découle des pourparlers d'Abou Dhabi conclus en novembre et doit concerner 3404 détenus selon Donald Trump."
+    ],
+    "centre": [
+      "Un échange de 3404 détenus entre Moscou et Kiev est prévu ces mardi et mercredi en Biélorussie.",
+      "L'accord provient des négociations directes de novembre à Abou Dhabi et s'accompagne de trêves de fin d'année confirmées par les belligérants."
+    ],
+    "droite": [
+      "La Biélorussie accueille mardi et mercredi un échange massif de 3404 prisonniers entre l'Ukraine et la Russie.",
+      "Cet accord sous médiation américaine à Abou Dhabi illustre l'un des rares secteurs de coopération bilatérale depuis 2022."
+    ]
+  },
+  "differences": [
+    "Le camp gauche privilégie un format de suivi en direct via son unique représentant pour relayer l'annonce de l'agence officielle biélorusse.",
+    "Le camp centre livre l'information la plus large en associant l'échange de prisonniers aux trêves de fin d'année confirmées pour les fêtes.",
+    "Le camp droite insiste sur le rôle de la médiation américaine et qualifie l'événement de domaine persistant de coopération bilatérale."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-15T11:01:48.628Z"
 }
