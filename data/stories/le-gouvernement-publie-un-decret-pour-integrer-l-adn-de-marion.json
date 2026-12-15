@@ -6,6 +6,17 @@
   "storyDay": "2026-12-14",
   "articles": [
     {
+      "id": "7d98f4acd76e",
+      "outletId": "bfmtv",
+      "headline": "Affaire Marion Wagon: le décret permettant de comparer l'ADN de la jeune fille disparue à un fichier national publié après l'appel de son père",
+      "url": "https://www.bfmtv.com/police-justice/affaire-marion-wagon-le-decret-permettant-de-comparer-l-adn-de-la-jeune-fille-disparue-a-un-fichier-national-publie-apres-l-appel-de-son-pere_AD-202612150103.html",
+      "publishedAt": "2026-12-15T05:44:15.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZJUiun2Xr3i2Dsf-HNWOsotZIgE=/0x180:1808x1197/800x0/images/Marion-Wagon-disparue-le-14-novembre-1996-a-Agen-1419306.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "5e5e599614f3",
       "outletId": "le-monde",
       "headline": "Affaire Marion Wagon : publication du décret permettant d’intégrer l’ADN de l’enfant disparue à une base de données nationale des empreintes génétiques",
@@ -13,9 +24,10 @@
       "publishedAt": "2026-12-15T04:41:59.000Z",
       "imageUrl": "https://img.lemde.fr/2026/11/30/1376/0/8256/4128/644/322/60/0/6fffb7d_ftp-1-c6b9is7cxew3-afp-d92z4xu.jpg",
       "photoCredit": "CHRISTOPHE ARCHAMBAULT/AFP",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "e4ab88bcc16a",
@@ -107,20 +119,10 @@
     }
   ],
   "topicId": "b90e96134c24",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797224400000,
-      "end": 1797228000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797228000000,
       "end": 1797231600000,
@@ -350,31 +352,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797310800000,
+      "end": 1797314400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le gouvernement va publier un décret dans les prochains jours pour intégrer l'ADN de Marion Wagon au fichier national des empreintes génétiques.",
-      "Emmanuel Macron a réagi à l'appel de Michel Wagon en demandant un point d'étape aux ministères concernés.",
-      "Cette démarche administrative vise à faire progresser l'enquête sur la disparition de la fillette survenue en 1996."
+      "Le père de Marion Wagon, disparue en 1996, a sollicité directement Emmanuel Macron pour obtenir la publication d'un décret.",
+      "Le texte réglementaire permet d'intégrer l'ADN de la fillette au Fichier national automatisé des empreintes génétiques.",
+      "Le gouvernement a annoncé la signature prochaine de ce décret à la suite de l'appel public."
     ],
     "centre": [
-      "Le père de Marion Wagon a interpellé directement Emmanuel Macron pour débloquer l'utilisation de l'ADN de sa fille.",
-      "Un décret d'application manquant, non publié depuis le vote d'une loi en 2021, bloquait l'intégration des données génétiques au FNAEG.",
-      "L'exécutif s'engage à finaliser la publication de ce décret dans les tout prochains jours pour relancer les investigations."
+      "Un décret très attendu a été publié au Journal officiel pour intégrer l'ADN de Marion Wagon dans le fichier national.",
+      "La publication fait suite à l'appel lancé par le père de la victime au chef de l'État pour faire progresser l'enquête ouverte après la disparition de la fillette en 1996.",
+      "L'absence de ce texte d'application bloquait l'exploitation de l'ADN de l'enfant malgré une loi votée en 2021."
     ],
     "droite": [
-      "Le gouvernement s'apprête à publier un décret pour inscrire l'ADN de Marion Wagon au fichier national automatisé des empreintes génétiques.",
-      "Cette décision fait suite à l'appel public lancé à Emmanuel Macron par le père de la victime.",
-      "Un décret d'application resté en suspens empêchait jusqu'alors la comparaison du profil génétique de la fillette disparue."
+      "Le gouvernement s'est engagé à publier un décret dans les prochains jours pour répondre à la demande du père de Marion Wagon.",
+      "La famille réclamait l'intégration de l'ADN de la fillette disparue en 1996 dans le fichier national des empreintes génétiques.",
+      "Un décret non publié empêchait jusqu'alors les comparaisons ADN malgré les dispositions législatives existantes."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la réponse politique immédiate d'Emmanuel Macron face à la détresse de la famille de Marion Wagon.",
-    "Le centre détaille les aspects techniques et législatifs de l'affaire, en insistant sur le blocage juridique lié au décret d'application non publié depuis 2021.",
-    "La droite privilégie le récit factuel de l'intervention ministérielle et présidentielle consécutive à l'appel direct du père de la victime."
+    "La gauche insiste en premier lieu sur la démarche du père et l'intervention directe du chef de l'État pour débloquer la situation.",
+    "Le centre détaille l'imbroglio juridique entre la loi votée en 2021 et l'absence prolongée de décret d'application désormais résolue par la publication officielle.",
+    "La droite met l'accent sur le calendrier de l'exécutif et l'annonce de la parution prochaine du texte suite aux interpellations publiques."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-14T19:01:41.011Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-15T06:01:27.842Z"
 }
