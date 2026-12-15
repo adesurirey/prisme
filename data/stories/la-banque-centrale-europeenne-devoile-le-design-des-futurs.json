@@ -6,6 +6,17 @@
   "storyDay": "2026-12-14",
   "articles": [
     {
+      "id": "b02f5685bad8",
+      "outletId": "rfi",
+      "headline": "La Banque centrale européenne dévoile les nouveaux billets en euros arborant oiseaux et rivières",
+      "url": "https://www.rfi.fr/fr/europe/20261215-la-banque-centrale-europ%C3%A9enne-d%C3%A9voile-les-nouveaux-billets-en-euros-arborant-oiseaux-et-rivi%C3%A8res",
+      "publishedAt": "2026-12-15T07:26:27.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/b6e991a0-f850-11f1-bed2-67d163873a02/w:1024/p:16x9/2026-12-14T164650Z-1704634821-RC2S7PA80ATY-RTRMADP-3-ECB-POLICY-BANKNOTE.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "5b6ebb24aaa7",
       "outletId": "bfmtv",
       "headline": "Voici les nouveaux billets !",
@@ -197,20 +208,10 @@
     }
   ],
   "topicId": "f9c15ba91d22",
-  "titledArticleCount": 14,
+  "titledArticleCount": 18,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797231600000,
-      "end": 1797235200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797235200000,
       "end": 1797238800000,
@@ -440,31 +441,43 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797318000000,
+      "end": 1797321600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La Banque centrale européenne a officialisé le graphisme des nouveaux billets en euros retenu à l'issue d'une consultation publique estivale.",
-      "Les coupures représenteront des oiseaux, des cours d'eau et des institutions européennes, écartant l'option de figures humaines.",
-      "Cette première refonte depuis 2002 vise à proposer des billets plus proches des citoyens, renforcés contre la contrefaçon et fabriqués dans des matériaux durables pour une diffusion vers 2030."
+      "La Banque centrale européenne a officialisé le graphisme des futurs billets en euros, qui intégreront des oiseaux et des cours d'eau.",
+      "Le choix final fait suite à des consultations publiques menées auprès de millions de citoyens et écarte l'hypothèse de figures historiques.",
+      "La mise en circulation progressive de ces nouvelles coupures est programmée pour le début des années 2030."
     ],
     "centre": [
-      "La Banque centrale européenne a dévoilé les futurs billets en euros qui entreront en circulation au début des années 2030.",
-      "Le thème retenu associe des oiseaux et des fleuves, plébiscité par des millions de citoyens européens lors d'une vaste consultation.",
-      "Le graphisme, conçu par un atelier allemand, mettra également en valeur des bâtiments et des institutions de l'Union européenne."
+      "La Banque centrale européenne a présenté le design retenu pour la troisième génération de billets en euros, marquant une rupture avec l'architecture imaginaire en vigueur depuis 2001.",
+      "Le recto des coupures affichera des oiseaux et des rivières tandis que le verso représentera des bâtiments institutionnels européens.",
+      "Le projet issu de l'Atelier Goppel-Toperngpong a été plébiscité par dix millions d'Européens lors de consultations estivales.",
+      "Les billets intègreront des dispositifs de sécurité renforcés et des matériaux durables avant leur déploiement vers 2030."
     ],
     "droite": [
-      "Le Conseil des gouverneurs de la Banque centrale européenne a validé la proposition intitulée Fleuves et oiseaux : force et diversité pour les futurs billets.",
-      "La consultation menée auprès de dix millions de participants a nettement favorisé la nature et les cours d'eau au détriment des grands personnages et des lieux culturels.",
-      "Le graphisme provisoire, signé par l'Atelier Goppel-Toperngpong, sera soumis à des tests techniques pour garantir sa sécurité et sa durabilité avant une introduction prévue en 2030."
+      "La Banque centrale européenne a dévoilé le graphisme lauréat de la consultation publique pour la prochaine série de billets en euros.",
+      "Le Conseil des gouverneurs a validé la proposition intitulée Fleuves et oiseaux : force et diversité, conçue par l'Atelier Goppel-Toperngpong.",
+      "Le projet l'emporte face à l'alternative qui proposait des personnages historiques et des sites culturels européens.",
+      "Le public est invité à donner son avis sur ces visuels en attendant une fabrication sécurisée et une mise en circulation en 2030."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la dimension citoyenne de la consultation et sur les innovations écologiques et sécuritaires des nouvelles coupures.",
-    "Le centre livre une description factuelle du calendrier de déploiement et des choix esthétiques validés par la Banque centrale européenne.",
-    "La droite détaille la genèse du projet en opposant les thématiques en lice et en insistant sur le choix technique du Conseil des gouverneurs."
+    "La gauche met l'accent sur le rejet des figures historiques et la participation citoyenne à travers les consultations.",
+    "Le centre détaille les aspects techniques, artistiques et pratiques de la refonte graphique ainsi que les étapes de fabrication.",
+    "La droite insiste sur la validation institutionnelle par le Conseil des gouverneurs et propose des tribunes pour recueillir l'avis du public."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 14,
-  "summarizedAt": "2026-12-14T21:01:34.846Z"
+  "summarizedArticleCount": 18,
+  "summarizedAt": "2026-12-15T08:01:36.182Z"
 }

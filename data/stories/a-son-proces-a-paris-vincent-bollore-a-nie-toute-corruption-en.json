@@ -1,10 +1,34 @@
 {
   "id": "ed518998982e",
   "slug": "a-son-proces-a-paris-vincent-bollore-a-nie-toute-corruption-en",
-  "title": "À son procès à Paris, Vincent Bolloré réfute toute corruption en lien avec le Togo",
+  "title": "Procès Bolloré : le milliardaire réfute toute corruption en lien avec le Togo",
   "createdAt": "2026-12-14T21:01:34.846Z",
   "storyDay": "2026-12-14",
   "articles": [
+    {
+      "id": "be308ec942ba",
+      "outletId": "bfmtv",
+      "headline": "Procès Bolloré : le milliardaire nie tout favoritisme",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-proces-bollore-le-milliardaire-nie-tout-favoritisme_VN-202612150236.html",
+      "publishedAt": "2026-12-15T07:36:47.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/jXPfFu97ew4_0qnm9_GfMqTz_jQ=/0x0:1280x720/800x0/images/Proces-Bollore-le-milliardaire-nie-tout-favoritisme-2401892.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "5ea13c422fab",
+      "outletId": "le-monde",
+      "headline": "A son procès pour « corruption », Vincent Bolloré campe sur ses positions de patron « pas informé »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/15/a-son-proces-pour-corruption-vincent-bollore-campe-sur-ses-positions-de-patron-pas-informe_6821794_3224.html",
+      "publishedAt": "2026-12-15T07:02:29.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/09/0/0/8256/4128/644/322/60/0/75393c4_ftp-1-0trugq41pcey-afp-d9y668v.jpg",
+      "photoCredit": "JULIEN DE ROSA/AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
     {
       "id": "6c7420ac4e2e",
       "outletId": "mediapart",
@@ -62,20 +86,10 @@
     }
   ],
   "topicId": "4cfde7dd9760",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797231600000,
-      "end": 1797235200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797235200000,
       "end": 1797238800000,
@@ -305,6 +319,36 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797318000000,
+      "end": 1797321600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Vincent Bolloré conteste tout pacte de corruption et toute interférence politique devant le tribunal correctionnel de Paris.",
+      "L'homme d'affaires défend le recrutement lucratif du demi-frère du président togolais Faure Gnassingbé au poste de directeur d'Havas Media Togo en 2011.",
+      "Mediapart relève que ses agendas personnels contredisent sa défense et attestent d'un suivi très attentif du dossier togolais.",
+      "L'Humanité souligne les difficultés des prévenus à convaincre face aux questions des juges lors de ce procès lié aux concessions portuaires africaines."
+    ],
+    "centre": [
+      "Vincent Bolloré comparaît devant la justice pour répondre de soupçons de corruption d'agent public étranger et de complicité d'abus de confiance au Togo et en Guinée.",
+      "Le milliardaire affirme n'avoir bénéficié d'aucun avantage indu et assure ne pas s'impliquer dans la vie politique.",
+      "Les audiences se concentrent sur les contreparties supposées des campagnes électorales de 2010, incluant l'embauche du demi-frère du chef de l'État togolais."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur les contradictions entre les déclarations de l'homme d'affaires et le contenu compromettant de ses agendas personnels.",
+    "Le centre livre un compte rendu factuel et neutre des audiences en se focalisant sur les déclarations de défense du prévenu face au tribunal."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-15T08:01:36.182Z"
 }

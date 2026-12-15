@@ -6,6 +6,17 @@
   "storyDay": "2026-12-15",
   "articles": [
     {
+      "id": "8b7bc390a574",
+      "outletId": "franceinfo",
+      "headline": "Le réseau mobile 2G s'éteint définitivement mardi sur le territoire français",
+      "url": "https://www.franceinfo.fr/internet/telephonie/le-reseau-mobile-2g-s-eteint-definitivement-mardi-sur-le-territoire-francais_8329722.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-15T07:32:11.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/RPSjjOPARwfXxVPvwDVu8-EIQuQ/0x53:1024x629/432x243/filters:format(jpg)/2026/12/15/6b20ece5b53fe616172301.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "fbe92a54513d",
       "outletId": "liberation",
       "headline": "«Obsolète» mais encore utilisé, le réseau 2G s’éteint définitivement en France ce mardi",
@@ -58,7 +69,7 @@
       "publishedAt": "2026-12-15T03:15:16.000Z",
       "imageUrl": "https://img.lemde.fr/2016/11/21/962/0/5759/2877/644/322/60/0/7db7267_23182-1jwl192.7eb19n3ik9.jpg",
       "photoCredit": "THOMAS COEX/AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
@@ -81,16 +92,6 @@
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797231600000,
-      "end": 1797235200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797235200000,
       "end": 1797238800000,
@@ -320,6 +321,35 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1797318000000,
+      "end": 1797321600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le réseau mobile 2G cesse définitivement de fonctionner ce mardi sur l'ensemble du territoire français.",
+      "Bien que qualifiée d'obsolète, la technologie était encore utilisée notamment dans les systèmes d'alerte des ascenseurs.",
+      "Le réseau mis en place dans les années 1990 présentait l'inconvénient d'être plus énergivore et vulnérable aux cyberattaques que les générations suivantes."
+    ],
+    "droite": [
+      "La technologie 2G s'éteint définitivement ce mardi en France, ouvrant la voie à une extinction progressive de la 3G.",
+      "L'Arcep confirme qu'une seule exception subsistera à Mayotte où un opérateur maintiendra le service.",
+      "L'arrêt de ce réseau, qualifié d'obsolète, pose des difficultés pour des milliers de téléalarmes d'ascenseurs qui se retrouvent inopérantes."
+    ]
+  },
+  "differences": [
+    "Les médias de gauche insistent sur l'obsolescence et la vulnérabilité technique de la 2G tout en soulignant son usage persistant dans les dispositifs de sécurité des ascenseurs.",
+    "Les médias de droite mettent l'accent sur les conséquences pratiques de cette extinction, notamment la mise hors service des téléalarmes d'ascenseurs, tout en détaillant le calendrier des opérateurs."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-15T08:01:36.182Z"
 }
