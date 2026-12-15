@@ -14,8 +14,8 @@
  * title grows it rather than truncate.
  * The « Faits nouveaux » badge (issue #210, a pill) rides the image's
  * top corner; the label then starts with « Faits nouveaux, » and the
- * badge's explanation is the accessibility hint. No photo credit on the
- * lists: the ⓘ (ImageCredit) belongs to the story page's hero.
+ * badge's explanation is the accessibility hint. The photo credit ⓘ
+ * (ImageCredit) rides its top-right corner, as on the story page's hero.
  *
  * The whole hero is one button. No press animation, no haptics, no
  * background highlight (it could not show over the image): iOS pushes
@@ -39,6 +39,7 @@ import { useTheme } from '@/theme';
 
 import { CardPressable } from './CardPressable';
 import { CoverageBar } from './CoverageBar';
+import { ImageCredit } from './ImageCredit';
 import { HERO_PHOTO_RATIO, META_MAX_FONT_SCALE } from './metrics';
 import { StoryImage } from './StoryImage';
 import { storyLabel } from './spoken';
@@ -107,6 +108,7 @@ export function StoryHero({
             {trending && <TrendingBadge onImage />}
           </View>
         </View>
+        {coverImage && <ImageCredit credit={coverImage.credit} />}
       </View>
 
       <View style={styles.text}>

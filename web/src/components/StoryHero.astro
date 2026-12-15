@@ -25,6 +25,7 @@ import {
   storyOverview,
 } from '@prisme/domain';
 import { withBase } from '../data';
+import ImageCredit from './ImageCredit.astro';
 import StoryImage from './StoryImage';
 
 interface Props {
@@ -156,6 +157,12 @@ const ariaLabel = coverageLabel(counts, reporting, outlets.length);
           </div>
         </figure>
       </a>
+      {/* The credit sits beside the card's link, never inside it, so
+          toggling it does not navigate. Zero-size anchor on the image's
+          top-right corner (the figure is full-bleed on phones). */}
+      <div class="pointer-events-none absolute top-0 -right-5 h-0 w-0 sm:right-0">
+        <ImageCredit credit={coverImage.credit} />
+      </div>
     </article>
   ) : null
 }

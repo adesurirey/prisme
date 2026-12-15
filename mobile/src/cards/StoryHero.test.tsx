@@ -174,10 +174,10 @@ describe('StoryHero', () => {
     expect(onPress).toHaveBeenCalledWith(illustrated);
   });
 
-  it('draws no photo credit on the list hero', async () => {
+  it('draws the photo credit on the list hero', async () => {
     await renderHero();
 
-    expect(screen.queryByTestId('image-credit')).toBeNull();
+    expect(screen.getByTestId('image-credit')).toBeTruthy();
   });
 
   it('holds the « Faits nouveaux » slot over the image, empty when the Story is not trending', async () => {
