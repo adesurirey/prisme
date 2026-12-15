@@ -1,13 +1,19 @@
 /**
  * Re-checks the evidence recorded in the Outlet config: feed status, item
  * count, time covered and image presence, plus TDM reservations
- * (/.well-known/tdmrep.json), all with a normal browser User-Agent.
+ * (/.well-known/tdmrep.json), all with a normal browser User-Agent. Next to
+ * each Outlet's feed image presence it prints its Image permission status
+ * (read from the config: no extra request, ADR-0046).
  * Prints stats only — feed text (teasers) is never written anywhere (ADR-0003).
  *
  * Usage: pnpm --filter @prisme/pipeline verify
  */
 import { pathToFileURL } from 'node:url';
-import type { FeedKind, OutletConfig } from '@prisme/domain';
+import type {
+  FeedKind,
+  ImagePermissionStatus,
+  OutletConfig,
+} from '@prisme/domain';
 import { outlets } from '@prisme/domain';
 import { parseFeed } from './feeds.ts';
 
@@ -37,6 +43,42 @@ interface TdmReport {
   /** True when a tdm-reservation flag was read. */
   reserved: boolean | null;
   error?: string;
+}
+
+/** One Outlet's image line: what its feeds show next to what Prisme may do
+ *  with the images (issue #245). */
+interface ImageReport {
+  outletId: string;
+  /** Items with a feed image over all items, across the Outlet's feeds. */
+  feedImages: string;
+  /** The Outlet's Image permission, as recorded in the config. */
+  permission: ImagePermissionStatus;
+  /** ISO date of that status, absent while `not-asked`. */
+  permissionDate?: string;
+  /** What the image policy does today: `shown` or `hidden`. */
+  display: 'shown' | 'hidden';
+}
+
+/** Joins each Outlet's feed image presence to its Image permission. Pure:
+ *  the permission comes from the config, the presence from the feed reports
+ *  already fetched. An Outlet whose feeds returned nothing says so. */
+export function imageReports(
+  configured: OutletConfig[],
+  feeds: FeedReport[],
+): ImageReport[] {
+  return configured.map((outlet) => {
+    const own = feeds.filter((feed) => feed.outletId === outlet.id);
+    const items = own.reduce((sum, feed) => sum + feed.items, 0);
+    const withImage = own.reduce((sum, feed) => sum + feed.withImage, 0);
+    const { status, date } = outlet.imagePermission;
+    return {
+      outletId: outlet.id,
+      feedImages: items === 0 ? 'no items' : `${withImage}/${items}`,
+      permission: status,
+      ...(date ? { permissionDate: date } : {}),
+      display: outlet.imagePolicy.display,
+    };
+  });
 }
 
 export async function reportFeed(
@@ -141,6 +183,7 @@ function unreadReport(
 export async function reportOutlets(): Promise<{
   feeds: FeedReport[];
   tdm: TdmReport[];
+  images: ImageReport[];
 }> {
   const checks: { outletId: string; kind: FeedKind; url: string }[] = [];
   for (const outlet of outlets) {
@@ -159,7 +202,7 @@ export async function reportOutlets(): Promise<{
     ),
     Promise.all(outlets.map((outlet) => reportTdm(outlet))),
   ]);
-  return { feeds, tdm };
+  return { feeds, tdm, images: imageReports(outlets, feeds) };
 }
 
 if (

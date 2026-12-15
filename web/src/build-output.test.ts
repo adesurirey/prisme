@@ -61,6 +61,7 @@ import type { Outlet, Story } from '@prisme/domain';
 import {
   foundingInstant,
   OUTLETS_CHECKED_AT,
+  outlets as outletConfig,
   storyAddress,
   storyOverview,
 } from '@prisme/domain';
@@ -1028,6 +1029,30 @@ describe('the app data artifact (ADR-0043, issue #176)', () => {
       display: 'shown',
       withdrawn: ['https://www.exemple.fr/ouest-france/photo-retiree.jpg'],
     });
+  });
+
+  it('never publishes the Image permission record, in the app artifact or anywhere in the build (ADR-0046, issue #245)', async () => {
+    // The record is internal: a negotiation is not made public. The pages
+    // that render the config's evidence (classement, méthode) import the
+    // typed config, which carries the record on all 30 Outlets — so a page
+    // serializing a config Outlet into its HTML or its island props would
+    // show the key. Same for the Outlets file the app downloads.
+    const record = outletConfig.map((o) => o.imagePermission);
+    expect(record).toHaveLength(outletConfig.length);
+    const published = JSON.parse(await readDist('outlets.json')) as object[];
+    for (const outlet of published)
+      expect(outlet).not.toHaveProperty('imagePermission');
+    const notes = record.flatMap((r) => (r.note ? [r.note] : []));
+    let scanned = 0;
+    for (const file of await distFiles()) {
+      const text = (await readFile(path.join(fixtureDist, file))).toString(
+        'latin1',
+      );
+      expect(text, file).not.toContain('imagePermission');
+      for (const note of notes) expect(text, file).not.toContain(note);
+      scanned++;
+    }
+    expect(scanned).toBeGreaterThan(10);
   });
 
   it('never publishes the rest of data/ (issue #176)', async () => {

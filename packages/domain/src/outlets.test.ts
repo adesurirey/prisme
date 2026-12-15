@@ -1,7 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import type { ImagePolicy } from './index.ts';
 import {
   excludedOutlets,
+  type ImagePermission,
   OUTLETS_CHECKED_AT,
   type OutletConfig,
   outlets,
@@ -327,6 +329,112 @@ describe('outlet config', () => {
       expect(withdrawnUrlProblems(imagePolicy.withdrawn), id).toEqual([]);
   });
 
+  it('hides the images of a refusing Outlet and never those of a negotiating one (ADR-0046, L.218-4-2)', () => {
+    // The rules prove they bite on synthetic records, then hold on the config.
+    const record = (
+      status: ImagePermission['status'],
+      display: ImagePolicy['display'],
+      date: string | undefined = '2026-12-15',
+    ) => ({
+      imagePermission: { status, date },
+      imagePolicy: { display, withdrawn: [] },
+    });
+    expect(permissionProblems(record('refused', 'shown'))).toEqual([
+      'refused: the Outlet images must be hidden',
+    ]);
+    expect(permissionProblems(record('refused', 'hidden'))).toEqual([]);
+    expect(permissionProblems(record('negotiating', 'hidden'))).toEqual([
+      'negotiating: the Outlet images must not be hidden (L.218-4-2)',
+    ]);
+    expect(permissionProblems(record('negotiating', 'shown'))).toEqual([]);
+    // Withdrawing a single URL stays allowed while negotiating: it is the
+    // photographer's own claim, not a reduction aimed at the Outlet.
+    expect(
+      permissionProblems({
+        imagePermission: { status: 'negotiating', date: '2026-12-15' },
+        imagePolicy: {
+          display: 'shown',
+          withdrawn: ['https://img.example.fr/a.jpg'],
+        },
+      }),
+    ).toEqual([]);
+    for (const status of ['requested', 'granted'] as const)
+      for (const display of ['shown', 'hidden'] as const)
+        expect(permissionProblems(record(status, display))).toEqual([]);
+
+    for (const outlet of outlets)
+      expect(permissionProblems(outlet), outlet.id).toEqual([]);
+  });
+
+  it('dates every Image permission status but not-asked, with a real ISO date (ADR-0046)', () => {
+    const undated = permissionProblems({
+      imagePermission: { status: 'requested' },
+      imagePolicy: { display: 'shown', withdrawn: [] },
+    });
+    expect(undated).toEqual(['requested: no ISO date']);
+    for (const date of ['15/12/2026', '2026-12-5', '2026-13-01', '2026-02-30'])
+      expect(
+        permissionProblems({
+          imagePermission: { status: 'granted', date },
+          imagePolicy: { display: 'shown', withdrawn: [] },
+        }),
+        date,
+      ).toEqual(['granted: no ISO date']);
+    expect(
+      permissionProblems({
+        imagePermission: { status: 'not-asked' },
+        imagePolicy: { display: 'shown', withdrawn: [] },
+      }),
+    ).toEqual([]);
+
+    for (const outlet of outlets) {
+      const { status, date } = outlet.imagePermission;
+      expect(
+        ['not-asked', 'requested', 'negotiating', 'granted', 'refused'],
+        outlet.id,
+      ).toContain(status);
+      if (status !== 'not-asked')
+        expect(date, `${outlet.id} (${status})`).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
+  });
+
+  it('keeps the Image permission note a short reference, not correspondence (ADR-0046)', () => {
+    for (const { id, imagePermission } of outlets)
+      if (imagePermission.note !== undefined) {
+        expect(imagePermission.note, id).not.toBe('');
+        expect(imagePermission.note!.length, id).toBeLessThanOrEqual(120);
+        expect(imagePermission.note, id).not.toMatch(/[\n@]/);
+      }
+  });
+
+  it('never publishes the Image permission record in the public Outlet shape (ADR-0046)', () => {
+    // Every status and a note, on a copy of the config: whatever the editor
+    // records, none of it reaches the published shape or its JSON.
+    const secret = 'échange avec la direction juridique, réf. SECRET-245';
+    const statuses = [
+      'not-asked',
+      'requested',
+      'negotiating',
+      'granted',
+      'refused',
+    ] as const;
+    const recorded = outlets.map((outlet, i) => ({
+      ...outlet,
+      imagePermission: {
+        status: statuses[i % statuses.length]!,
+        date: '2026-12-15',
+        note: secret,
+      },
+    }));
+    for (const outlet of publicOutlets(recorded)) {
+      expect('imagePermission' in outlet).toBe(false);
+    }
+    const json = JSON.stringify(publicOutlets(recorded));
+    expect(json).not.toContain('imagePermission');
+    expect(json).not.toContain('SECRET-245');
+    expect(JSON.stringify(publicOutlets())).not.toContain('imagePermission');
+  });
+
   it('gives every public Outlet a positive Reach with unit and source (issue #89)', () => {
     for (const outlet of publicOutlets()) {
       expect(outlet.reach.value, outlet.id).toBeGreaterThan(0);
@@ -416,4 +524,32 @@ function withdrawnUrlProblems(withdrawn: string[]): string[] {
       problems.push(`not an absolute https URL: ${url}`);
   }
   return problems;
+}
+
+/** The evidence rules tying an Outlet's Image permission to its image policy
+ *  (issue #245): a refusal hides the images, a negotiation must not
+ *  (art. L.218-4-2 CPI), and every status but `not-asked` is dated. */
+function permissionProblems(
+  outlet: Pick<OutletConfig, 'imagePermission' | 'imagePolicy'>,
+): string[] {
+  const { status, date } = outlet.imagePermission;
+  const problems: string[] = [];
+  if (status === 'refused' && outlet.imagePolicy.display !== 'hidden')
+    problems.push('refused: the Outlet images must be hidden');
+  if (status === 'negotiating' && outlet.imagePolicy.display === 'hidden')
+    problems.push(
+      'negotiating: the Outlet images must not be hidden (L.218-4-2)',
+    );
+  if (status !== 'not-asked' && !isIsoDate(date))
+    problems.push(`${status}: no ISO date`);
+  return problems;
+}
+
+function isIsoDate(value: string | undefined): boolean {
+  if (value === undefined || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const parsed = new Date(`${value}T00:00:00Z`);
+  return (
+    !Number.isNaN(parsed.getTime()) &&
+    parsed.toISOString().slice(0, 10) === value
+  );
 }

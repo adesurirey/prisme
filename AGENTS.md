@@ -14,7 +14,7 @@ single-context. See `docs/agents/domain.md`.
 
 Adding an Outlet to the Edition (élargissement issue, `prd` + `ready-for-agent`): follow the `add-outlet` skill (`.agents/skills/add-outlet/SKILL.md`) — dossier, typed config, tests, verification and PR in one pass.
 
-Withdrawing an Outlet image or hiding an Outlet's images (a photographer, agency or Outlet objects): follow `docs/runbooks/outlet-images.md`.
+Withdrawing an Outlet image or hiding an Outlet's images (a photographer, agency or Outlet objects), and asking Outlets for image permission (request template, outreach order, correspondence archived outside the repo): follow `docs/runbooks/outlet-images.md`.
 
 Brand (name, catch line, mission, voice): `docs/brand.md`. Read it before writing or changing any user-facing copy — taglines, page titles, meta descriptions, badges, legal pages.
 
@@ -45,7 +45,7 @@ Every commit message uses the [Conventional Commits](https://www.conventionalcom
 pnpm monorepo. Run everything from the repo root:
 
 - `pnpm edition` — run the pipeline: fetch all Outlet feeds and write the archive under `data/` (see ADR-0002). Same command locally and in CI. In CI, the hourly trigger is an external cron-job.org job POSTing to the `workflow_dispatch` API (`.github/workflows/edition.yml`, `schedule:` kept commented out as fallback — GitHub's scheduler dropped most hourly slots).
-- `pnpm verify` — re-check the Outlet config evidence: feed status, item count, time covered, image presence, TDM reservations (feeds and TDM probes only; prints stats).
+- `pnpm verify` — re-check the Outlet config evidence: feed status, item count, time covered, image presence next to each Outlet's Image permission status, TDM reservations (feeds and TDM probes only; prints stats).
 - `pnpm test` — all packages (vitest for domain/charts/format/pipeline/web, jest-expo for `mobile`).
 - `pnpm typecheck` — all packages (tsc + astro check).
 - `pnpm --filter @prisme/web build` — build the static site (needs `data/` to exist; run `pnpm edition` first).

@@ -2,7 +2,7 @@ import { randomBytes } from 'node:crypto';
 import { mkdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import type { Edition, TopicRegistry } from '@prisme/domain';
-import { outlets, publicOutlets } from '@prisme/domain';
+import { outlets } from '@prisme/domain';
 import {
   type ClassificationCache,
   classifyNewArticles,
@@ -17,6 +17,7 @@ import { updateEditionHistory } from './edition-history.ts';
 import { updateFrontPageHistory } from './frontpage.ts';
 import { groupStories, loadStories } from './grouping.ts';
 import { fetchFeed } from './http.ts';
+import { writeOutletsFile } from './outlets-file.ts';
 import {
   CLASSIFICATIONS_PATH,
   DATA_DIR,
@@ -308,10 +309,7 @@ export async function runEdition(): Promise<Edition> {
   // Outlet config snapshot (identity, feeds and the Reach figure — issue #89):
   // the sourced config lives in @prisme/domain and is imported by the
   // pipeline and the site.
-  await writeFile(
-    new URL('outlets.json', DATA_DIR),
-    `${JSON.stringify(publicOutlets(), null, 2)}\n`,
-  );
+  await writeOutletsFile(DATA_DIR);
   await writeFile(
     new URL('edition.json', DATA_DIR),
     `${JSON.stringify(edition, null, 2)}\n`,
