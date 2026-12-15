@@ -26,8 +26,8 @@ import { foundingInstant, newestInstant, parseInstant } from '@prisme/domain';
  * births an Episode that threads the Story's Topic (ADR-0018, ADR-0024).
  * No civil-date logic remains in the window rule, so DST transitions
  * cannot mis-time it; the Story day itself stays a Europe/Paris day
- * (paris-day.ts), fixed at creation for URLs, archive pages and the
- * Episode age window.
+ * (paris-day.ts), fixed at creation for URLs and the Episode age
+ * window.
  */
 
 /**

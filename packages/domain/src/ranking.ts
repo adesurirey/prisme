@@ -3,12 +3,13 @@ import type { Article, Story } from './index.ts';
 import { foundingInstant, newestInstant, parseInstant } from './instants.ts';
 
 /**
- * The whole-life Edition ranking key (issue #37, ADR-0028, ADR-0011): Stories order by Coverage — distinct Outlets with any Article
- * on the Story, Opinion pieces included — then by the newest Article, then
- * by creation time and id — fully deterministic across builds. The Editions
- * themselves rank inside rolling windows (rankStoriesInWindow, ADR-0028); this whole-life key remains the manual merge
- * tooling's in-place re-rank. The archive pages (issue #99, ADR-0027)
- * reuse it per Story day, with no cut. Front-page flags never participate
+ * The whole-life Coverage ranking key (issue #37, ADR-0028, ADR-0011):
+ * Stories order by Coverage — distinct Outlets with any Article on the
+ * Story, Opinion pieces included — then by the newest Article, then by
+ * creation time and id — fully deterministic across builds. The Editions
+ * themselves rank inside rolling windows (rankStoriesInWindow, ADR-0028);
+ * this whole-life key remains the manual merge tooling's in-place
+ * re-rank. Front-page flags never participate
  * in ranking; ADR-0008 keeps them as display metadata only.
  */
 function latestPublished(story: Story): number {

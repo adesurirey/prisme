@@ -2,7 +2,8 @@
  * The three sorts of « À la une » (issue #195, ADR-0028): the
  * artifact ships each pool precomputed — the app maps, never re-derives
  * (the Edition is a render contract, ADR-0043). Fixed order Top | Brûlant
- * | Nouveau; Brûlant stays the default (ADR-0028). Coverage-first
+ * | Nouveau, which diverges from ADR-0028's Tout, Brûlant, Top: a known
+ * bug (#280). Brûlant stays the default (ADR-0028). Coverage-first
  * order: Top (pure Coverage), Brûlant (chronology weighted by Coverage
  * on two decay clocks), Nouveau (pure chronology — the documented
  * vocabulary: GLOSSARY, brand, web).

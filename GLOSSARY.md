@@ -108,7 +108,7 @@ The coverage sort of À la une: the last-24-hours pool ranked by in-window Cover
 _Avoid_: Ranking, leaderboard, most-read
 
 **Story day**:
-The one Publication day (Europe/Paris) a Story belongs to — the day of its founding Article, fixed when the Story is created. It keys the Story's address, its archive page and the Episode age window; which Articles may join is governed by the Ingestion window, not by the day (ADR-0027).
+The one Publication day (Europe/Paris) a Story belongs to — the day of its founding Article, fixed when the Story is created. It keys the Story's address and the Episode age window; which Articles may join is governed by the Ingestion window, not by the day (ADR-0027).
 _Avoid_: Story date, day of the story
 
 **Story address**:

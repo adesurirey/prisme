@@ -62,7 +62,8 @@ have to fit one page header on a 360 px screen.
   wheel or sheet, with no ARIA to get wrong. Changing the select
   navigates. `<noscript>` links stand in without JS. The order is
   Tout, Brûlant, Top: pure chronology, then chronology weighted by
-  Coverage, then pure Coverage.
+  Coverage, then pure Coverage. The app's control doesn't follow it yet
+  (#280).
 - **Only Brûlant, the home, is indexed.** `/nouveau/` and `/top/` ship
   `noindex`, stay out of the sitemap and stay crawlable. robots.txt is
   untouched, because a disallow would hide the page from the crawler
@@ -70,6 +71,11 @@ have to fit one page header on a 360 px screen.
 - Each sort is a complete static page under its own URL. There are no
   query strings and no client-side re-sort. The load-more batch equals
   the cap, so the capped sorts render whole and only Tout paginates.
+- Each sort page shows a temporal anchor on every screen size: Brûlant
+  « 24 dernières heures », Top its build date, Tout its founding
+  window. Tout's empty state names the window and the last collection
+  time, because an hourly static site must be honest about its
+  freshness.
 - Cards show the Story's age, counted from the founding instant
   (« 5 min », « 1h », « 2j »).
 
@@ -84,9 +90,16 @@ have to fit one page header on a 360 px screen.
 - **Front-page presence as the first ranking tier**: it measured feed
   rotation, not editorial weight. Ouest-France and Le Figaro took 19 of
   20 slots, and the day's widest Story fell below the cut.
-- **Calendar-day editions and a backfill of previous days**: a thin
-  morning edition that drops overnight international coverage at
-  midnight.
+- **Counting `everFrontPage` alongside the snapshot**: it softens the
+  feed-rotation erasure, but keeps front-page presence (a property of
+  5 of 21 Outlets) as a ranking input. That reintroduces the same
+  concentration at a lower magnitude.
+- **Calendar-day editions**: a thin morning edition that drops overnight
+  international coverage at midnight.
+- **A backfill of previous days' Stories below today's**: with 21–43
+  Stories a day, the live pool alone covers the start of a day, and an
+  uncapped backfill would grow the Edition forever with old Frozen
+  Stories.
 - **Brûlant with only the silence clock** (the « Le fil » key): the clock
   reset with every Article, so a loud Story held the top for up to 85 h.
   The founding clock's bracket was 12–24 h. 12 h cut still-covered Stories
@@ -118,6 +131,11 @@ have to fit one page header on a 360 px screen.
   preselected option.
 - The ranked pages drop their tail. It stays reachable on Tout, and every
   Story keeps its own page.
+- The select replaced the last crawlable link between sorts. That's
+  fine only while the other sorts stay unindexed. Re-indexing one means
+  putting it back in the sitemap and giving it real links (footer or
+  desktop) at the same time. The `noindex` itself is one meta tag per
+  page, so it's easy to reverse.
 - The Edition artifact keeps its original field names: `latestStories`
   (Tout), `feedStories` (Brûlant) and `stories` (Top). The web and the
   app read them as the `new`, `hot` and `top` sorts.

@@ -34,9 +34,8 @@ in one of these two directions (see Considered Options).
   The birth guard checks only live Stories (ADR-0030), so a closed Story
   never absorbs a birth.
 - **The Story day** is the Europe/Paris day of the founding Article,
-  fixed at creation. It keys the Story address (`/<storyDay>/<slug>/`),
-  the archive pages and the Episode age window. It never decides which
-  Articles may join.
+  fixed at creation. It keys the Story address (`/<storyDay>/<slug>/`)
+  and the Episode age window. It never decides which Articles may join.
 - **The collection window** (`COLLECTION_WINDOW_MS`, 24 h) is a
   different thing: it is what the feeds bring each build. It is
   decoupled from the Ingestion window.
@@ -69,8 +68,22 @@ in one of these two directions (see Considered Options).
 - Large Stories are the feature: one place per event. The Story page
   groups its Articles by Outlet, so it reads the same at 40 or 400
   Articles.
-- Measured over 541 Stories (2026-10-27): median lifetime 17 h, p90 30 h.
-  The ceiling fired twice in ten days.
+- Lifetimes, in a replay of 339 Stories (2026-10-21, day fragments
+  merged through Topic links): median 17 h, p90 30 h, max 103 h. Over
+  the 541 Stories on disk on 2026-10-27, 24 lived past 24 h, 10 past
+  36 h and 2 past 60 h. The ceiling would have bound only those two. The
+  next longest was 56 h. At deploy it froze one live Story (Trappes).
+- Model inputs stay bounded. The grouping prompt shows each Story as its
+  title, founding anchor and three latest headlines, whatever its size,
+  and merging fragments shrinks the live pool. Whole-Story passes
+  (ADR-0006, ADR-0023) see every headline, but the ceiling caps a Story
+  at what 60 hours of continuous coverage brings (Trappes: ~350
+  Articles), and the 25 % growth gate limits how often they fire.
+- Every consumer of liveness (grouping, cleanup, Summaries, front page,
+  Edition history) treats a ceiling freeze like a silence freeze. None
+  assumes a Frozen Story ran to `newest + 12h`.
+- `EPISODE_MAX_AGE_DAYS` (7) must stay well above the 72 h ceiling, so
+  an Episode born after a ceiling freeze still finds its Topic.
 - Silences longer than 12 hours (weekends, slow sagas) and events that
   outlive the ceiling continue as Episodes, threaded by their Topic.
 - An Article published before every open window's founding is lost if no

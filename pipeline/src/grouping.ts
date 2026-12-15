@@ -483,7 +483,9 @@ export const EPISODE_MIN_OVERLAP = 0.25;
  * match compounds into a permanent wrong thread. Generous against the
  * observed 0–3 day range of true links, so sagas that breathe (weekend
  * pauses) keep their thread; revised by the episode backtest as the archive
- * grows. An event resuming after the window founds a new Topic. */
+ * grows. An event resuming after the window founds a new Topic. Must stay well
+ * above the 72 h Ingestion ceiling (ADR-0027): an Episode born after a
+ * ceiling freeze has to find its Topic. */
 export const EPISODE_MAX_AGE_DAYS = 7;
 
 /** The oldest storyDay an episode may have for a birth of `day`. */
@@ -1222,7 +1224,7 @@ export async function groupStories(
     // instant — the earliest publishedAt among claimed members, taken
     // before any Membership verdict — so a claimed-then-refused member can
     // precede every admitted one and ghost-anchor the Story's public day
-    // (its URL and archive page) on an Article that never joined. Nothing
+    // (its URL) on an Article that never joined. Nothing
     // downstream has read the day yet (Topics resolve next, the Title pass
     // after), so re-fixing it from the final member set is still "fixed at
     // creation" (ADR-0027).

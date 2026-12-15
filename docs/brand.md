@@ -105,6 +105,7 @@ The UI already embodies the brand; these rules keep it that way.
   color.
 - **Color means something.** If a pixel is colored, it encodes a Leaning —
   or, as the single exception (ADR-0045), the Trending Story badge: sarcelle
-  (`--trending`) means "this Story is climbing", nothing else.
+  (`--trending`) means "this Story changed since you read it", nothing
+  else.
   Monochrome chrome, hairlines, generous whitespace (Linear-like).
 

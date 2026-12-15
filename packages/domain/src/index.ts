@@ -207,8 +207,8 @@ export interface Story {
   /** ISO 8601 creation time, fixed at creation. */
   createdAt: string;
   /** Publication day 'YYYY-MM-DD' (Europe/Paris) of the founding Article,
-   * fixed at creation — an Article may only join a Story of its own day
-   * (ADR-0027). */
+   * fixed at creation. It keys the Story address; it never decides which
+   * Articles may join (ADR-0027). */
   storyDay: string;
   articles: Article[];
   /** From the majority of its Articles' Sections; absent when none is classified. */
@@ -310,9 +310,8 @@ export * from './displayable-image.ts';
 export * from './exposure.ts';
 // French typography for Story titles: no-break spaces around punctuation, « », digit groups and %.
 export * from './french-typography.ts';
-// The ADR-0027 growth gate: one function, one meaning — the pipeline's AI
-// passes today, the web's « Faits nouveaux » badge from here as it ships
-// (ADR-0028).
+// The growth gate: one function, one meaning — the pipeline's Summaries
+// and retitle passes (ADR-0006, ADR-0023).
 export * from './growth.ts';
 // Story instant derivations (ADR-0027): founding and newest instants,
 // computed on demand, never stored.
@@ -326,8 +325,8 @@ export * from './outlets-file.ts';
 // The Prism's reading rules on the Story page: Articles grouped per Outlet,
 // the default Summary tab and « Non couvert par … » — shared by both clients.
 export * from './prism.ts';
-// The whole-life Coverage ranking key (issue #37, ADR-0028): shared by the Edition cut
-// and the archive pages (issue #99, ADR-0027).
+// The ranking keys (ADR-0028): the three sorts' keys, plus the whole-life
+// Coverage key the manual merge tooling re-ranks with.
 export * from './ranking.ts';
 // Redirects between Story URLs, written by the manual-merge CLI.
 export * from './redirect.ts';

@@ -64,7 +64,7 @@ Add tests for changes to `packages/domain` (typed config, domain types) and `pip
 
 ### Hard rules from the ADRs
 
-- **Never write teaser or outlet text to disk.** Teasers exist only in memory inside the collector (ADR-0003). Nothing in `data/` may contain feed description text; if a diff shows teaser-like content in `data/`, stop and fix before committing. The one feed field stored beside the image URL is the cleaned `<media:credit>` (Photo credit, ADR-0046); media captions, descriptions and titles are never read.
+- **Never commit or publish teaser or outlet text.** Teasers exist only in memory and in the private, gitignored teaser cache (`.cache/teasers.json`, ADR-0003). Nothing in `data/`, the site or the app may contain feed description text; if a diff shows teaser-like content in `data/`, stop and fix before committing. The one feed field stored beside the image URL is the cleaned `<media:credit>` (Photo credit, ADR-0046); media captions, descriptions and titles are never read.
 - **Never run paid commands without the user's explicit consent.** Paid: `pnpm edition` (classification and summary APIs, real money), `pnpm benchmark:grade` (OpenRouter). Free, no consent needed: `pnpm verify` (feeds and TDM probes only), `pnpm test`, `pnpm typecheck`.
 - **Leaning belongs to Outlets, set by hand** in config, backed by sources (ADR-0001). Never classify Articles by Leaning.
 - **The UI is French; code, data keys and domain names are English** (GLOSSARY.md).

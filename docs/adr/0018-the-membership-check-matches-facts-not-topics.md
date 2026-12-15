@@ -35,7 +35,12 @@ sides of grouping.
   earliest member headline and its Paris day, labelled « Événement
   fondateur »), up to five member headlines picked by token overlap with
   the candidate (Jaccard, then recency, then order, with no model call),
-  and the candidate's headline and teaser. The birth guard (ADR-0030)
+  and the candidate's headline and teaser. Each view does a job the
+  others can't. The anchor fixes what the Story is. The overlap-ranked
+  digest answers whether the Story already reports this fact; recency
+  alone would hide sub-facts older than the newest five headlines. For a
+  proposed new Story, the seed is the anchor and the digest is the key's
+  claimed members. The birth guard (ADR-0030)
   asks the same judgement of a whole proposed Story.
 - **What the Grouping model sees.** Each open Story's title, Section,
   founding anchor and three latest member headlines. Fresh Articles are
@@ -65,8 +70,9 @@ sides of grouping.
 - **Teasers in the grouping prompt**: redundant with the check, costly in
   tokens, and they made production inputs differ from the benchmark
   fixtures, so a failure couldn't be reproduced.
-- **A blended ranking key to surface sub-facts**: granularity reaches
-  the Edition through Stories, not through the ranking (ADR-0028).
+- **Reshaping the ranking to surface sub-facts**: granularity reaches
+  the Edition through Stories. No sort (ADR-0028) tries to surface
+  sub-facts inside a Story.
 
 ## Consequences
 

@@ -25,9 +25,12 @@ rationed.
 - **The budget**: at most `SUMMARIES_BUDGET` = 20 calls per build, given
   to the highest-ranked eligible Stories among Top's 25 (ADR-0028). A
   Story outside Top waits until it ranks there. It
-  comes from the measured free-tier quota (2026-10-17): RPD 500, of which
-  Grouping and the Title pass take about 48 a day, leaving about 20 per
-  hourly build. A Story outside the budget keeps its Summaries as they
+  comes from the measured free-tier quota (2026-10-17). RPD 500 is the
+  binding limit. Grouping and the Title pass take about 48 calls a day,
+  which leaves about 450, or about 19 per hourly build, rounded to 20.
+  RPM 15 doesn't bind: calls are sequential, and the 45 s 429 backoff
+  absorbs the occasional collision (peak observed 17/15). TPM 250K
+  doesn't bind either (peak observed ~120K). A Story outside the budget keeps its Summaries as they
   are until a later build reaches it. **The budget rations Summaries,
   never visibility**: no Story is hidden because it has no Summary.
 - **What is written**: `summaries` (bullets per Coverage group, only for
@@ -69,6 +72,17 @@ rationed.
   last day, not the Story.
 - **Re-summarize on every new Article**: a 100-Article Story was
   re-summarized hourly for +1 Article. The 25 % gate cut calls by 22 %.
+- **A higher budget**: typical days use only ~162 of the 500 daily
+  requests, but busy days would trip RPD 500, and the per-build retries
+  would then waste quota on failures. Raising it means re-measuring the
+  quota first.
+- **Drop teasers for every Article, so all inputs look alike**: recent
+  Articles carry teasers and old ones may not, so the input is uneven by
+  design. Dropping teasers everywhere would trade framing detail for
+  uniformity. The full Article set anchors each synthesis, which bounds
+  the weight of the richer recent slice. Fairness between camps (ADR-0003)
+  is about every Outlet getting the same kind of input, not every
+  Article.
 - **Hide Stories that can't be summarized** (the original cap of 20
   Stories): let an AI budget decide what readers see.
 - **Grouped contrast bullets for Differences** (sum-5), or extra

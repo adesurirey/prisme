@@ -40,8 +40,8 @@ export const SUMMARIES_PROMPT_VERSION = 'sum-7';
  * The per-build Summaries budget (ADR-0006): at most the top-20 ranked
  * Stories among those that gained Articles gain a model call. Derived from
  * the measured Gemini free-tier quotas (2026-10-17): RPD 500 is the binding
- * constraint, Grouping makes ~24 calls/day, leaving ~476 calls for Summaries
- * across ~24 hourly builds — ~20 per build. Stories beyond the budget keep
+ * constraint, Grouping and the Title pass make ~48 calls/day, leaving ~450
+ * calls for Summaries across ~24 hourly builds — ~19, rounded to 20. Stories beyond the budget keep
  * their existing summary until a later build re-ranks them into the top-20;
  * nothing is hidden from readers for budget reasons.
  */
