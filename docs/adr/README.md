@@ -5,6 +5,11 @@ plus the alternatives that were rejected. The code and `GLOSSARY.md` say
 *what* the system does; an ADR says *why*. Read every ADR as current. If
 one disagrees with the code, one of them is a bug. Fix it in the same PR.
 
+**These rules are authoritative in this repository.** They override any
+generic ADR guidance an installed skill brings (for example
+`domain-modeling`'s `ADR-FORMAT.md`), on numbering and amendments in
+particular. Where the two disagree, follow this file.
+
 ## Rules
 
 1. **Refinement: edit in place.** When the decision stands but a value, a
