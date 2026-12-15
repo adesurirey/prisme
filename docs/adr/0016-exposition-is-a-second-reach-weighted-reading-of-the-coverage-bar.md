@@ -1,7 +1,5 @@
 # Exposition is a second, Reach-weighted reading of the coverage bar
 
-Amended by ADR-0047: the « POC rule » it cites (no backward compatibility, wipe and rebuild) no longer holds; data shapes change by forward migration.
-
 Date: 2026-10-12 · Spec: issue #86 · Tickets: #87, #88, #89
 
 ## Context
@@ -32,7 +30,7 @@ Exposition is a **second reading of the same coverage bar**, chosen by the reade
 
 ## Consequences
 
-- Every configured Outlet must carry a `reach` figure (enforced by domain tests): no missing-weight code path exists, per the POC rule.
+- Every configured Outlet must carry a `reach` figure (enforced by domain tests), so no missing-weight code path exists.
 - The Exposition reading is only as good as the figures: estimate staleness (Slate, Causeur) and the certified-vs-estimated mix are visible in the config, not smoothed over.
 - The bar-width animation is pure CSS driven by `flex-grow`; no hydration, no per-card script, and the Story page header and index cards can never disagree.
 - Removing the « x % » changes the meta line's information content on every card; the coverage share of the config remains available in the bar's aria-label.

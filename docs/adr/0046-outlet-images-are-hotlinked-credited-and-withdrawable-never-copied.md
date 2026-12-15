@@ -2,8 +2,8 @@
 
 Decided 2026-12-14 (issue #239, PRD #238). Builds on ADR-0003 (Outlet
 material is never stored) and ADR-0043 (the static site is the app's
-API). Amends ADR-0044: the Story's Share card ships beside its page and
-JSON.
+API). The Story's Share card ships beside its page and JSON
+(ADR-0044).
 
 This ADR grows with PRD #238. Each of its layers adds its own section
 below: never copy and the Share card (issue #239), the Photo credit
@@ -116,7 +116,7 @@ group legends and the media count, the wordmark and the site name.
 
 ## Photo credit
 
-Amends ADR-0003 (issue #243). A photographer's right to be named applies
+Issue #243. A photographer's right to be named applies
 however the image is loaded, so the Article keeps the author the feed
 names for its image: its **Photo credit**.
 
@@ -173,9 +173,9 @@ names for its image: its **Photo credit**.
 
 ## Withdrawal
 
-Added 2026-12-14 (issue #244). Amends ADR-0043: the public Outlet
-shape carries the image policy, and the site reads its Outlets from
-the published `outlets.json`.
+Added 2026-12-14 (issue #244). The public Outlet shape carries the
+image policy, and the site reads its Outlets from the published
+`outlets.json` (ADR-0043).
 
 When a photographer, an agency or an Outlet objects, the editor
 withdraws one image, or hides all of an Outlet's images, with a

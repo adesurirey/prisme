@@ -1,11 +1,7 @@
 # The static site is the app's API
 
-Amended by ADR-0047: the « POC rule » it cites (no backward compatibility, wipe and rebuild) no longer holds; data shapes change by forward migration.
-
-Decided 2026-11-09 (issue #171). Amended by ADR-0044: Story files are
-now published, one per Story page. Amended by ADR-0046: the public
-Outlet shape carries the image policy, and the site reads its Outlets
-from the published `outlets.json` too.
+Decided 2026-11-09 (issue #171). To be replaced by the versioned API of
+the Supabase and Cloudflare move (#256, #266).
 
 ## Context
 
@@ -28,7 +24,10 @@ committed JSON never disagree.
   gzip). A CI step in `edition.yml` copies both from `data/` into the
   site output dir after `astro build`, before the pages-artifact
   upload: the HTML a reader loads and the JSON the app fetches always
-  come from the same commit.
+  come from the same commit. Each Story also ships as its own JSON
+  beside its page (ADR-0044). The site itself reads its Outlets from
+  the published `outlets.json`, so site and app apply one image policy
+  (ADR-0046).
 - **No transformation, no second shape**: the app types the files
   with `@prisme/domain` unchanged; nothing is trimmed or re-bundled.
   Both files contain only what the HTML already renders, so exposure
@@ -36,14 +35,12 @@ committed JSON never disagree.
   stored).
 - **Never published**: `classifications.json` (internal cache),
   `topics.json` (no UI reads it, ADR-0024), `redirects.json` (no deep
-  links in the app's v1), `data/stories/*.json` (superseded by the
-  embedded lists — amended by ADR-0044: Story files now ship, one per
-  Story page).
+  links in the app's v1), and the raw `data/stories/` directory.
 - **The app fetches with `If-None-Match` and disk-caches the last
   good artifact** — render instantly, revalidate in the background,
   keep the old artifact on failure; `builtAt` is the honesty stamp.
-  No contract versioning: app and site change in lockstep from one
-  repo (POC, AGENTS.md).
+  Changes to the files are additive: installed app versions must keep
+  reading them (ADR-0047).
 
 ## Consequences
 
