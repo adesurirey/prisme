@@ -1,6 +1,8 @@
 ## Start here
 
-New to the repo? Read in order: `GLOSSARY.md` (terminology), `docs/adr/` (why the rules below exist), then the domain doc matching your task. The rest of this file tells you how to work.
+New to the repo? Read in order: `GLOSSARY.md` (terminology), then the ADRs in `docs/adr/` for the area you're working in (why the rules below exist; list the folder, the filenames say what each one decides), then the domain doc matching your task. The rest of this file tells you how to work.
+
+Recording or changing a decision: follow `docs/adr/README.md`. Every ADR describes a decision that's true today: edit it in place when the decision is refined; write a new ADR and delete the old one when the decision is replaced. Never add "Amended by" notes.
 
 ## Workflows
 
