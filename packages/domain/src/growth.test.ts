@@ -2,10 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { grewAtLeast } from './growth.ts';
 
 /**
- * The shared growth gate (ADR-0027, moved to the domain by ADR-0006): the
+ * The shared growth gate (ADR-0006, ADR-0023): the
  * one arithmetic behind the pipeline's two watermark gates — Summaries
- * (summarize.ts) and retitles (grouping.ts). The web's « En hausse » badge
- * imported it until ADR-0031 moved it to the recorded summarizedAt.
+ * (summarize.ts) and retitles (grouping.ts).
  */
 describe('grewAtLeast', () => {
   it('passes a Story the pass has never seen (births always pass)', () => {

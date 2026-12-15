@@ -60,7 +60,7 @@ export const light: Palette = {
   onLeaning: '#ffffff',
   /** The reading toggle's track (issue #89, Primer SegmentedControl): a flat, solid gray — quiet, but enough for the knob to read against. */
   toggleTrack: '#f0f0f2',
-  /** The one color outside the Leaning palette: the Trending Story badge (« Faits nouveaux », ADR-0014). Sarcelle is calm but unmistakably set apart from rouge, or and droite. Light theme darkens it for readability on the near-white canvas. */
+  /** The one color outside the Leaning palette: the Trending Story badge (« Faits nouveaux », ADR-0045). Sarcelle is calm but unmistakably set apart from rouge, or and droite. Light theme darkens it for readability on the near-white canvas. */
   trending: '#0d9488',
   /** Hover wash. */
   hover: 'rgba(17, 17, 20, 0.02)',
@@ -94,7 +94,7 @@ export const dark: Palette = {
   onLeaning: '#1b1b1f',
   /** Reading toggle track, dark-theme value. */
   toggleTrack: '#26262b',
-  /** Trending Story badge (ADR-0014), vivid on the dark canvas. */
+  /** Trending Story badge (ADR-0045), vivid on the dark canvas. */
   trending: '#2dd4bf',
   /** Hover wash. */
   hover: 'rgba(255, 255, 255, 0.025)',

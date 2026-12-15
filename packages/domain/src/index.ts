@@ -224,7 +224,7 @@ export interface Story {
   /** Version of the Summaries prompt that wrote these fields (ADR-0006). */
   promptVersion?: string;
   /** ISO instant the last Summaries pass that wrote these fields ran —
-   *  the recorded fact behind the « Faits nouveaux » badge (ADR-0031): stamped
+   *  the recorded fact behind the « Faits nouveaux » badge (ADR-0045): stamped
    *  on every actual rewrite, first summarization included; absent on
    *  Stories not (re-)summarized since the field exists. */
   summarizedAt?: string;

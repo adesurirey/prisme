@@ -132,7 +132,7 @@ The stacked chart on the Story page (reader-facing: « chronologie de couverture
 _Avoid_: Activity sparkline, histogram, chronologie
 
 **Trending Story**:
-A Story in the Edition that the returning reader is shown as « Faits nouveaux » because the Summaries pass re-synthesized it after the version that reader last read — the recorded fact (`summarizedAt`), however long the absence (ADR-0045 as amended by ADR-0031 and ADR-0045). Reading means opening the Story; seeing it in a list does not count. Uncapped; a Story the reader has never opened never trends, and opening it again clears the mark.
+A Story in the Edition that the returning reader is shown as « Faits nouveaux » because the Summaries pass re-synthesized it after the version that reader last read — the recorded fact (`summarizedAt`), however long the absence (ADR-0045). Reading means opening the Story; seeing it in a list does not count. Uncapped; a Story the reader has never opened never trends, and opening it again clears the mark.
 _Avoid_: Rising story, hot story, viral
 
 ### Reading a story

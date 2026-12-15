@@ -1,6 +1,5 @@
 /**
- * The pure core of « Faits nouveaux » (ADR-0045 and
- * ADR-0031): the read baseline, the write rule, eligibility and
+ * The pure core of « Faits nouveaux » (ADR-0045): the read baseline, the write rule, eligibility and
  * retention, and the stored blob's key and format. Shared by the web
  * (localStorage) and the mobile app (AsyncStorage); each client keeps
  * only its storage I/O.
@@ -25,7 +24,7 @@ export const BASELINE_VERSION = 4;
 /**
  * Retention horizon: entries whose `readAt` is older than this are pruned
  * on write. A bound on storage growth, never an eligibility rule
- * (ADR-0031, ADR-0045).
+ * (ADR-0045).
  */
 export const READ_RETENTION_MS = 7 * 24 * 3_600_000;
 
@@ -105,7 +104,7 @@ export interface TrendingStory {
 
 /**
  * A `summarizedAt` ISO string as epoch ms. Missing or empty (every Story
- * not re-summarized since ADR-0031) or malformed: null, which never
+ * not re-summarized since `summarizedAt` shipped) or malformed: null, which never
  * badges — a NaN must read as "no pass", never as a badge.
  */
 export function parseSummarizedAt(

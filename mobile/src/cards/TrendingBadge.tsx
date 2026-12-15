@@ -1,7 +1,7 @@
 /**
  * The « Faits nouveaux » badge (issue #210, ADR-0045, ported from the
  * web's trending.ts): the Story's résumé was rewritten since the reader
- * opened it. A leading dot in the `trending` token (sarcelle, ADR-0014)
+ * opened it. A leading dot in the `trending` token (sarcelle, ADR-0045)
  * and the label, capped at 1.3× Dynamic Type like the meta line.
  *
  * Two looks, one content: bare text on top of a list card, and a pill

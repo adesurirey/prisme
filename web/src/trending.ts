@@ -1,6 +1,5 @@
 /**
- * « Faits nouveaux » web wiring (ADR-0045 and
- * ADR-0031): the pure core — baseline, write rule, eligibility,
+ * « Faits nouveaux » web wiring (ADR-0045): the pure core — baseline, write rule, eligibility,
  * retention, the stored blob's key and format — lives in
  * `@prisme/domain` (trending.ts), shared with the app. This file is the
  * localStorage and DOM side.
@@ -43,7 +42,7 @@ export function writeBaseline(storage: Storage, blob: ReadBaseline): void {
   }
 }
 
-/** The per-reader badge: sarcelle (ADR-0014) means one thing — "its
+/** The per-reader badge: sarcelle (ADR-0045) means one thing — "its
  *  résumé was rewritten since you read it". The meta line's own span
  *  carries a -1px optical nudge (CoverageMeta) — the badge takes the
  *  same one, or it reads a pixel low next to "x articles". */
