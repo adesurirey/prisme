@@ -2,8 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { LATEST_WINDOW_LABEL, latestEmptyLine } from './latest';
 
 /**
- * The « Nouveau » sort's shared copy (issue #137, ADR-0029, widened by
- * ADR-0040): the temporal anchor and the empty-state line, pinned as
+ * The « Nouveau » sort's shared copy (issue #137, ADR-0028): the temporal anchor and the empty-state line, pinned as
  * strings so the page cannot drift from the spec. The build-output
  * tests assert the rendered page against the fixture dataset; this
  * pins the words themselves.

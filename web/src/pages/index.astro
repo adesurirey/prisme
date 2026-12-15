@@ -9,18 +9,18 @@ import Base from '../layouts/Base.astro';
 import { LOAD_MORE_INITIAL } from '../load-more';
 
 /**
- * Brûlant (spec #158, ADR-0039/0041) — the home and the default sort of
+ * Brûlant (spec #158, ADR-0028) — the home and the default sort of
  * « À la une », the only indexed page: the 24-hour pool (every Story
  * with an Article in the rolling last 24 hours) re-ranked by the
  * domain's double-decay feed key — a Story weighs the Outlets covering
  * it in the window, halved every six hours since its newest Article and
  * every eighteen hours since its founding — so coverage makes a Story
  * last, silence and age sink it, and none squats the top for days. The
- * pipeline caps the window at 25 Stories (RANKED_CAP, ADR-0038); the
+ * pipeline caps the window at 25 Stories (RANKED_CAP, ADR-0028); the
  * count line renders the artifact's length — the web layer never
  * re-caps.
  *
- * Per-reader signal (ADR-0029, as amended by ADR-0045): the trending
+ * Per-reader signal (ADR-0045): the trending
  * script runs here through the same code path as every sort page
  * (trending-page.ts) — the badge means "the résumé you read was rewritten
  * since"; lists only read the baseline, the Story page writes it.
@@ -53,7 +53,7 @@ const description =
     {/* The sorts header: « À la une » is the h1, the select arrives
         preselected on « Brûlant » — the default sort. The temporal
         anchor names the pool's window and shows on every screen size
-        (ADR-0029 lifted the small-screen hiding). */}
+        (ADR-0028). */}
     <EditionHeader edition="hot">
       <p class="text-[13px] text-muted" slot="aside">24 dernières heures</p>
     </EditionHeader>
@@ -96,7 +96,7 @@ const description =
   </section>
 
 </Base>
-{/* "Faits nouveaux" (per-visitor trending, ADR-0029): the shared page
+{/* "Faits nouveaux" (per-visitor trending, ADR-0045): the shared page
    wiring — same code path as « Nouveau » and « Top ». */}
 <script>
   import { installTrendingPage } from '../trending-page';

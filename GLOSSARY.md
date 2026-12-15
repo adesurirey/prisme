@@ -60,7 +60,7 @@ A later Story covering the same news event as an earlier one — the day-by-day 
 _Avoid_: Follow-up, part 2, sequel
 
 **Live Story**:
-A Story whose Ingestion window is open — at most 12 hours have passed since its newest Article, once that is later than 24 hours from the founding, and never more than 72 hours from the founding (ADR-0027). Live Stories can gain Articles and appear in the Editions' windows (ADR-0022).
+A Story whose Ingestion window is open — at most 12 hours have passed since its newest Article, once that is later than 24 hours from the founding, and never more than 72 hours from the founding (ADR-0027). Live Stories can gain Articles and appear in the Edition (ADR-0028).
 _Avoid_: Active story, open story
 
 **Frozen Story**:
@@ -88,23 +88,23 @@ The part of the news a Story belongs to: Politique, International, Économie, So
 _Avoid_: Category, rubric, topic
 
 **Edition**:
-A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0041): Tout (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page, ADR-0039) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories (ADR-0038); Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock (ADR-0027). Summaries are rationed to the top-ranked Stories, never visibility (ADR-0022).
+A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0028): Tout (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories; Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock. Summaries are rationed to the top-ranked Stories, never visibility (ADR-0006).
 _Avoid_: Issue, digest, daily, run
 
 **À la une**:
-The page the Editions live on — the h1 on every sort page, whatever the select is set to. The sort (Tout, Brûlant, Top) is a setting of that one page, never a second page name; back links always say « À la une » (ADR-0028, amended by ADR-0039).
+The page the Editions live on — the h1 on every sort page, whatever the select is set to. The sort (Tout, Brûlant, Top) is a setting of that one page, never a second page name; back links always say « À la une » (ADR-0028).
 _Avoid_: Home page, dashboard, the window names as page titles
 
 **Tout**:
-The chronological sort of À la une: every Story whose founding Article falls within the last 24 hours, newest first, uncapped — the window is the cap, the one list where scrolling to the end means having missed nothing (ADR-0029, widened to 24 h by ADR-0040; renamed Nouveau by ADR-0041, then Tout by its amendment). Successor of « En direct » and of the per-reader « Nouveau » marker (ADR-0020).
+The chronological sort of À la une: every Story whose founding Article falls within the last 24 hours, newest first, uncapped — the window is the cap, the one list where scrolling to the end means having missed nothing (ADR-0028). Its URL and code keys still say `nouveau`/`new`.
 _Avoid_: Live feed, newsfeed, breaking news
 
 **Brûlant**:
-The default sort of À la une and the home page: the last-24-hours pool — every Story with an Article in the window — re-ranked by in-window Coverage halved every six hours since the Story's newest in-window Article, then halved every eighteen hours since its founding (ADR-0036, its key extended and its name « Le fil » retired by ADR-0041), capped at the 25 best-ranked Stories (ADR-0038). Coverage makes a Story last, silence and age sink it.
+The default sort of À la une and the home page: the last-24-hours pool — every Story with an Article in the window — re-ranked by in-window Coverage halved every six hours since the Story's newest in-window Article, then halved every eighteen hours since its founding, capped at the 25 best-ranked Stories (ADR-0028). Coverage makes a Story last, silence and age sink it.
 _Avoid_: newsfeed, personalized feed, algo feed, hot list
 
 **Top**:
-The coverage sort of À la une: the last-24-hours pool ranked by in-window Coverage alone — how many Outlets treat each Story — capped at 25 (ADR-0038; renamed by ADR-0041 as the successor of « Aujourd'hui »). Where the press's weight lies, independent of recency inside the window.
+The coverage sort of À la une: the last-24-hours pool ranked by in-window Coverage alone — how many Outlets treat each Story — capped at 25 (ADR-0028). Where the press's weight lies, independent of recency inside the window.
 _Avoid_: Ranking, leaderboard, most-read
 
 **Story day**:
@@ -132,7 +132,7 @@ The stacked chart on the Story page (reader-facing: « chronologie de couverture
 _Avoid_: Activity sparkline, histogram, chronologie
 
 **Trending Story**:
-A Story in the Edition that the returning reader is shown as « Faits nouveaux » because the Summaries pass re-synthesized it after the version that reader last read — the recorded fact (`summarizedAt`), however long the absence (ADR-0029 as amended by ADR-0031 and ADR-0045). Reading means opening the Story; seeing it in a list does not count. Uncapped; a Story the reader has never opened never trends, and opening it again clears the mark.
+A Story in the Edition that the returning reader is shown as « Faits nouveaux » because the Summaries pass re-synthesized it after the version that reader last read — the recorded fact (`summarizedAt`), however long the absence (ADR-0045 as amended by ADR-0031 and ADR-0045). Reading means opening the Story; seeing it in a list does not count. Uncapped; a Story the reader has never opened never trends, and opening it again clears the mark.
 _Avoid_: Rising story, hot story, viral
 
 ### Reading a story

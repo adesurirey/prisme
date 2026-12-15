@@ -80,7 +80,7 @@ export function parseHomeUrls(raw: string | undefined): string[] {
  * history.back() — the browser restores the index scroll position itself;
  * anything else follows the href.
  *
- * Edition-aware (issue #128, ADR-0029): the link carries every home URL
+ * Edition-aware (issue #128, ADR-0028): the link carries every home URL
  * it could have come from (data-home-urls, JSON array — the home,
  * « Nouveau », « Top"). When the referrer matches one, the link
  * retargets itself — href and back target become that home — so both the

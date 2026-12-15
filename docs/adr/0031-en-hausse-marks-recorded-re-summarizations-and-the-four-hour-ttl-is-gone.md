@@ -1,11 +1,11 @@
 # « En hausse » marks recorded re-summarizations, and the 4 h baseline TTL is gone
 
-Decided 2026-10-25. Amends ADR-0029 (the badge's trigger); retires
+Decided 2026-10-25. Amends ADR-0045 (the badge's trigger); retires
 ADR-0020's 4 h TTL, its last remnant.
 
 ## Context
 
-ADR-0029 made « En hausse » an approximation: the client guesses
+ADR-0045 made « En hausse » an approximation: the client guesses
 "re-summarized since your visit" from Article-count growth ≥ 25 % — the
 ADR-0027 gate — over baseline entries that expire after 4 h. Three
 failure modes follow. A reader gone longer than 4 h sees nothing at all;
@@ -30,7 +30,7 @@ should see.
   re-summarizes ~60 % of the window, so the signal warms up in ~a day.
 - **The badge fires exactly when `summarizedAt` is newer than the
   reader's recorded last sight of that Story.** Seen-before still
-  required (ADR-0029's "never new" stands — newness is En direct's
+  required (ADR-0028's "never new" stands — newness is En direct's
   job); uncapped; every gap length eligible. The 4 h TTL is removed:
   comparing two recorded instants has no staleness. The baseline's
   entry shrinks to the seen-at instant (storage version bumps; the old

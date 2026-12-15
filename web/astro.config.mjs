@@ -78,7 +78,7 @@ export default defineConfig({
   // is a transient the cleanup deletes (ADR-0042); old day pages have
   // no inlinks once they roll off the homepage. The alternate sorts
   // stay out: they are noindexed near-duplicates of the home (ADR-0028,
-  // ADR-0039) — append each new sort's path here when it ships.
+  // ADR-0028) — append each new sort's path here when it ships.
   integrations: [
     react(),
     sitemap({

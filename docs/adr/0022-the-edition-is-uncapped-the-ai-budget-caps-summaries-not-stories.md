@@ -26,7 +26,7 @@ removed; the budget moves to where it belongs.
 
 The Edition is every live Story — today's, and yesterday's until 06:00
 Paris (the ingestion window of ADR-0027 is untouched) — ranked by the
-ADR-0009 key, with no cut. Backfill (previous days' frozen
+ADR-0028 key, with no cut. Backfill (previous days' frozen
 `everInEdition` Stories) is deleted: with 21–43 Stories observed per day,
 the live pool alone covers the start of a new day, and uncapped backfill
 would make the Edition grow forever with old frozen Stories. A Story born
@@ -89,8 +89,8 @@ Stories 21+ from search engines (no sitemap exists).
   archive is still pruned only by the never-in-Edition rule.
 - Reaching the free tier's ceiling requires raising the budget number
   from a re-measured dashboard, not a code rework.
-- Amended by ADR-0037: the « 7 jours » significance floor is gone with
+- Amended by ADR-0028: the « 7 jours » significance floor is gone with
   the edition that carried it — the Edition stays uncapped, as decided.
-- Amended by ADR-0038: the ranked sorts (Brûlant, Top) are capped at 25
+- Amended by ADR-0028: the ranked sorts (Brûlant, Top) are capped at 25
   again — a scannability decision, not a budget one; Nouveau carries
   everything, and the Summaries budget above is untouched.

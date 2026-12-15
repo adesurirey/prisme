@@ -3,7 +3,7 @@
 Decided 2026-10-24. Owns the Story page's coverage chronology (reader-facing: « chronologie de couverture ») — a stacked
 prerendered chart of the Story's Articles over its whole life, split per
 bord. Leaves the per-card surfaces untouched: « En hausse » stays what
-ADR-0029 made it (as ADR-0031 records it), and the cards carry no chart.
+ADR-0028 made it (as ADR-0031 records it), and the cards carry no chart.
 
 ## Context
 
@@ -41,11 +41,11 @@ it at build time with zero client JS, identical for every reader.
 
 - `web/src/story-activity.ts` holds the binning math; `ActivityChart.tsx`
   renders it. Both pure build-time code — no script ships to the reader.
-- The card surfaces keep ADR-0029's per-reader badge unchanged; the two
+- The card surfaces keep ADR-0045's per-reader badge unchanged; the two
   mechanisms coexist (the badge answers "what moved since you last
   looked", the chart answers "how did this Story unfold").
 - Every Story page carries the chart; the badge's growth gate (ADR-0027
-  pipeline, ADR-0029 client) is untouched.
+  pipeline, ADR-0028 client) is untouched.
 - Amended by issue #186 (2026-11-10, ADR-0043 era): the binning math moved
   from `web/src/story-activity.ts` to `pipeline/src/story-activity.ts` —
   the pipeline computes each Story's bins at edition time and embeds them

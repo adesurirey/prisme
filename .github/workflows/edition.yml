@@ -2,7 +2,7 @@ name: Edition
 
 # Hourly, all 24 hours — feeds roll continuously and every build gives fresh
 # Articles another chance to be grouped while still inside the 24h live window
-# (ADR-0009), with only ~1 h of tail lost on a failed build (ADR-0005).
+# (ADR-0027), with only ~1 h of tail lost on a failed build (ADR-0005).
 #
 # The minute is offset to :23 on purpose, not top of the hour: GitHub Actions
 # runs cron slots on 00/15/30/45 past the hour and almost every repo fires

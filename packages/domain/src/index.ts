@@ -269,8 +269,7 @@ export interface TopicRegistry {
 }
 
 /** The current selection of top Stories Prisme publishes: the three
- * rolling windows of ADR-0027 (as amended by ADR-0029, 0036, 0037 and
- * the À la une re-sort of spec #158), re-derived at every build over all
+ * sorts of À la une (ADR-0028), re-derived at every build over all
  * Stories — frozen ones included. The field names predate spec #158's
  * Nouveau / Brûlant / Top vocabulary and stay until the surface rename. */
 export interface Edition {
@@ -278,17 +277,16 @@ export interface Edition {
   builtAt: string;
   /** Nouveau — every Story whose founding instant (ADR-0027, the
    * earliest Article publication time) falls within the rolling last
-   * 24 hours before builtAt (spec #158, widening ADR-0029/0035's 12
-   * hours), ranked latest-first (rankStoriesLatestFirst), uncapped —
+   * 24 hours before builtAt (ADR-0028), ranked latest-first (rankStoriesLatestFirst), uncapped —
    * the window is the cap. Always a subset of `stories`' pool by
-   * construction (ADR-0029). */
+   * construction (ADR-0028). */
   latestStories: Story[];
   /** Brûlant — the 24-hour pool re-ranked by the coverage-weighted key
    * (rankStoriesFeed): in-window Coverage halved every
    * FEED_HALF_LIFE_MS since the newest in-window Article, then halved
    * every FEED_FOUNDING_HALF_LIFE_MS since the founding instant — a
-   * clock that never resets (spec #158, extending ADR-0036). Capped at
-   * 25 (spec #158). */
+   * clock that never resets (ADR-0028). Capped at
+   * 25. */
   feedStories: Story[];
   /** Top — the last-24-hours pool, ranked by Coverage counted inside
    * the window (ADR-0027), capped at 25 (spec #158, ending
@@ -315,7 +313,7 @@ export * from './exposure.ts';
 export * from './french-typography.ts';
 // The ADR-0027 growth gate: one function, one meaning — the pipeline's AI
 // passes today, the web's « Faits nouveaux » badge from here as it ships
-// (ADR-0029).
+// (ADR-0028).
 export * from './growth.ts';
 // Story instant derivations (ADR-0027): founding and newest instants,
 // computed on demand, never stored.
@@ -329,7 +327,7 @@ export * from './outlets-file.ts';
 // The Prism's reading rules on the Story page: Articles grouped per Outlet,
 // the default Summary tab and « Non couvert par … » — shared by both clients.
 export * from './prism.ts';
-// The Edition ranking key (issue #37, ADR-0009): shared by the Edition cut
+// The whole-life Coverage ranking key (issue #37, ADR-0028): shared by the Edition cut
 // and the archive pages (issue #99, ADR-0027).
 export * from './ranking.ts';
 // Redirects between Story URLs, written by the manual-merge CLI.

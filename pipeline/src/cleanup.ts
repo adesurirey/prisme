@@ -21,7 +21,7 @@ import { isLive } from './liveness.ts';
  * Safe because indexation follows everInEdition (ADR-0042): a
  * not-yet-in-Edition Story page ships noindex and stays out of the
  * sitemap, and no indexed page links it — the home links only capped
- * Brûlant/Top members (spec #158), Nouveau is noindexed (ADR-0039) —
+ * Brûlant/Top members (spec #158), Nouveau is noindexed (ADR-0028) —
  * so deleting the file 404s a URL that was never indexed.
  */
 export function slugsToDelete(stories: Story[], now: Date): Set<string> {

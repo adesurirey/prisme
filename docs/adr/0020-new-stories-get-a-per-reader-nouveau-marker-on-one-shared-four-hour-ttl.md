@@ -1,6 +1,6 @@
 # New Stories get a per-reader « Nouveau » marker on one shared four-hour TTL
 
-> **Superseded by ADR-0029** (2026-10-24): the « Nouveau » badge and
+> **Superseded by ADR-0045** (2026-10-24): the « Nouveau » badge and
 > count pill are removed — newness becomes the En direct page's job, not
 > a marker. The shared 4 h baseline TTL and the visit-session re-render
 > guard survive, now serving « En hausse » alone.

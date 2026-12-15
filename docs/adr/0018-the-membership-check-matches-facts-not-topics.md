@@ -142,7 +142,7 @@ is why the test leans split.
   change once, while live, by the splitter) and its own failure policy.
   Parent Story keeps id and slug, children get fresh ids; live Stories
   only, frozen files untouched.
-- Weighted ranking keys (coverage × freshness × …): rejected — ADR-0009's
+- Weighted ranking keys (coverage × freshness × …): rejected — ADR-0028's
   doctrine stands; granularity reaches the Edition through Stories, not
   through a blended score.
 - Wipe and rebuild the current archive under the new prompt: rejected —
@@ -157,7 +157,7 @@ is why the test leans split.
   90-Article Story; more Stories carry their own Coverage into the
   Edition (a hand replay of the 2026-10-14 build with the split applied
   put two children in the top-20 at 11 Outlets each and pushed two
-  7-Outlet tail Stories out — the cut stays coverage-ruled, ADR-0009).
+  7-Outlet tail Stories out — the cut stays coverage-ruled, ADR-0028).
 - The Story unit is sharpened in the Glossary: a Story holds a fact,
   never a theme; the operative test is that two reasonable readers agree
   the Articles report the same news.

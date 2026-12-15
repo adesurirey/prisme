@@ -1,5 +1,5 @@
 /**
- * « Faits nouveaux » web wiring (ADR-0045, amending ADR-0029 and
+ * « Faits nouveaux » web wiring (ADR-0045 and
  * ADR-0031): the pure core — baseline, write rule, eligibility,
  * retention, the stored blob's key and format — lives in
  * `@prisme/domain` (trending.ts), shared with the app. This file is the

@@ -41,10 +41,9 @@ export async function loadEdition(): Promise<Edition> {
 }
 
 /**
- * The Brûlant window of the Edition artifact (ADR-0036, extended and
- * renamed by ADR-0041): every Story with an Article in the rolling
+ * The Brûlant window of the Edition artifact (ADR-0028): every Story with an Article in the rolling
  * last 24 hours, re-ranked by the double-decay feed key
- * (rankStoriesFeed) and capped at 25 by the pipeline (ADR-0038). The
+ * (rankStoriesFeed) and capped at 25 by the pipeline (ADR-0028). The
  * pipeline always writes the key; the reader requires it.
  */
 export async function loadFeedStories(): Promise<Story[]> {
@@ -53,8 +52,7 @@ export async function loadFeedStories(): Promise<Story[]> {
 }
 
 /**
- * The Nouveau window of the Edition artifact (ADR-0029, widened by
- * ADR-0040): every Story founded within the rolling last 24 hours,
+ * The Nouveau window of the Edition artifact (ADR-0028): every Story founded within the rolling last 24 hours,
  * ranked latest-first, uncapped. The pipeline always writes the key;
  * the reader requires it.
  */

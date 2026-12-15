@@ -174,16 +174,14 @@ export async function runEdition(): Promise<Edition> {
   const liveIds = new Set(outcome.live.map((s) => s.id));
   const frontpage = updateFrontPageHistory(outcome.stories, kept, now);
 
-  // The Edition (ADR-0027, amended by ADR-0029's and ADR-0036's windows,
-  // re-sorted by spec #158; superseding the old live pool):
+  // The Edition (ADR-0028):
   // rolling windows over ALL Stories — frozen ones included. Nouveau
   // (the last 24 hours by founding instant, ranked latest-first,
   // uncapped) is by construction a subset of the 24-hour pool; Brûlant
   // re-ranks that pool by the double-decay key — in-window Coverage
   // halved every 6 h of silence, then every 18 h of founding age — and
   // Top ranks it by in-window Coverage, both capped at 25: the Summaries
-  // budget below takes its top-20 in this ranked order. The week window
-  // is gone (ADR-0037). A Story leaves la Une by decay — no Outlet
+  // budget below takes its top-20 in this ranked order. A Story leaves la Une by decay — no Outlet
   // reporting it inside the window — never at a clock edge; overnight
   // coverage is still on la Une in the morning.
   const outletById = new Map(outlets.map((o) => [o.id, o]));
@@ -191,7 +189,7 @@ export async function runEdition(): Promise<Edition> {
 
   // Edition history (issue #75): `everInEdition` is sticky — set the
   // moment a Story ranks into a capped Edition sort (Brûlant or Top —
-  // never Nouveau, spec #158), frozen members included (ADR-0027: the
+  // never Nouveau, spec #158), frozen members included (ADR-0028: the
   // windows span frozen Stories, and an unstamped capped member would be
   // deleted by the cleanup below while still linked on a page) — so the
   // flag survives its freezing and the never-entered deletion rule below

@@ -46,7 +46,7 @@ structurally, not by prompt:
    retry-ability the old split path destroyed (membership was sticky).
    The same ceiling as before applies: the orphan re-enters only while
    under 24 hours old and still present in its feed (LIVE_WINDOW_MS,
-   ADR-0009 — unchanged). With singletons the ceiling was identical (a
+   ADR-0028 — unchanged). With singletons the ceiling was identical (a
    singleton freezes at the same 24h mark and is closed to merges), so
    nothing is lost against the old behavior.
 2. A proposed `newStory` reduced to fewer than two joined members (its

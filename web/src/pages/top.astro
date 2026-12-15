@@ -10,19 +10,19 @@ import Base from '../layouts/Base.astro';
 import { LOAD_MORE_INITIAL } from '../load-more';
 
 /**
- * Top (spec #158, ADR-0041) — the coverage sort, « Aujourd'hui »'s
+ * Top (spec #158, ADR-0028) — the coverage sort, « Aujourd'hui »'s
  * mechanism under the new vocabulary: the last 24 hours over all
  * Stories (frozen included), ranked by the in-window Coverage key —
  * how many Outlets treat each Story. The pipeline caps the window at
- * 25 Stories (RANKED_CAP, ADR-0038); the count line renders the
+ * 25 Stories (RANKED_CAP, ADR-0028); the count line renders the
  * artifact's length — the web layer never re-caps.
  *
- * Per-reader signal (ADR-0029, as amended by ADR-0045): the trending
+ * Per-reader signal (ADR-0045): the trending
  * script runs here through the same code path as every sort page
  * (trending-page.ts) — the badge means "the résumé you read was rewritten
  * since"; lists only read the baseline, the Story page writes it.
  *
- * Header and indexation (ADR-0028 as amended by ADR-0039): the shared
+ * Header and indexation (ADR-0028): the shared
  * sorts header — h1 « À la une », select preselected on « Top », last
  * entry of the chronology-first picker — and a meta noindex: the
  * near-duplicate ordering must never compete with the home in search
@@ -37,7 +37,7 @@ const built = new Date(edition.builtAt);
 // header row above the hero card: the Edition is a day's reading, and the
 // date names the day the pipeline last ran (same formatter as every
 // build-time date, paris-date.ts). The anchor shows on every screen size
-// (ADR-0029 lifted the small-screen hiding).
+// (ADR-0028).
 const dayLabel = formatParisDate(built, {
   weekday: 'long',
   day: 'numeric',
@@ -72,7 +72,7 @@ const description =
     {/* The sorts header (ADR-0028): « À la une » names the surface as
         the h1 on every page; the sort is the select's setting, with
         « Top » preselected here. The day label anchors the edition to
-        its build day and shows on every screen size (ADR-0029). */}
+        its build day and shows on every screen size (ADR-0028). */}
     <EditionHeader edition="top">
       <p class="text-[13px] text-muted first-letter:uppercase" slot="aside">{`${dayLabel} ${yearLabel}`}</p>
     </EditionHeader>
@@ -122,7 +122,7 @@ const description =
   </section>
 
 </Base>
-{/* "Faits nouveaux" (per-visitor trending, ADR-0029): the shared page
+{/* "Faits nouveaux" (per-visitor trending, ADR-0045): the shared page
    wiring — same code path as the home and « Nouveau ». */}
 <script>
   import { installTrendingPage } from '../trending-page';

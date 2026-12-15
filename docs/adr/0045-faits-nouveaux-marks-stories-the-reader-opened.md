@@ -1,12 +1,12 @@
 # « Faits nouveaux » marks Stories the reader opened, not Stories they scrolled past
 
-Decided 2026-12-03 (grilling on issue #210). Amends ADR-0029 (what
+Decided 2026-12-03 (grilling on issue #210). Amends ADR-0028 (what
 counts as a sighting, the merge, the session window) and ADR-0031 (what
 the baseline records). Applies to the web and the mobile app alike.
 
 ## Context
 
-Since ADR-0029 a sighting is being *on a page that lists the Story*:
+Since ADR-0045 a sighting is being *on a page that lists the Story*:
 every card of a visited sort page — hidden load-more tail included —
 records the reader's seen-at, and the badge fires when the Story's
 `summarizedAt` (ADR-0031) is later. In use, most badges land on Stories

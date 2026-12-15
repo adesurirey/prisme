@@ -1,5 +1,5 @@
 /**
- * The per-reader badge page wiring (ADR-0029, ADR-0031, ADR-0045): one
+ * The per-reader badge page wiring (ADR-0045, ADR-0031, ADR-0045): one
  * code path for every sort page that carries it — the home (Brûlant),
  * « Nouveau » and « Top » (pages without it stay badge-free). Pages ship
  * a one-line module script calling installTrendingPage(); the cards

@@ -1,9 +1,9 @@
 /**
- * The ADR-0027 growth gate (moved to the shared domain by ADR-0029):
+ * The ADR-0027 growth gate (moved to the shared domain by ADR-0006):
  * the one arithmetic behind everything that means "this Story
  * materially changed" — the pipeline's two watermark-gated AI passes,
  * Summaries (summarize.ts) and retitles (grouping.ts). (The web's
- * « En hausse » badge imported it too between ADR-0029 and ADR-0031;
+ * « En hausse » badge imported it too between ADR-0045 and ADR-0031;
  * since ADR-0031 the badge compares the pass's recorded instant
  * instead.) A pass re-fires on a
  * Story only when its Article count grew at least 25 % since that pass's

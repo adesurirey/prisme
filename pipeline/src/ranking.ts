@@ -15,27 +15,25 @@ export {
   rankStoriesLatestFirst,
 };
 
-/** The « Aujourd'hui » window (ADR-0027): the last 24 hours, rolling — not
+/** The pool window (ADR-0028): the last 24 hours, rolling — not
  * calendar-day, so the morning edition still carries the overnight
  * international coverage. */
 export const DAY_WINDOW_MS = 24 * 60 * 60 * 1000;
 
-/** The Nouveau founding window (spec #158, widening ADR-0029's twelve
- * hours — kept by ADR-0035 — to a full day): the rolling last 24 hours.
+/** The Tout founding window (ADR-0028): the rolling last 24 hours.
  * The window holds a median of 36 Stories (25–65 over 19 days of
  * archive) and stays uncapped — the window is the cap: the one page
  * where scrolling to the end means having missed nothing. */
 export const LATEST_WINDOW_MS = 24 * 60 * 60 * 1000;
 
-/** The ranked-sorts cap (spec #158, ending ADR-0022's uncapped rule):
+/** The ranked-sorts cap (ADR-0028):
  * Brûlant and Top slice at RANKED_CAP Stories — the page a visitor
  * lands on stays scannable (median pool 56 → 25), and Nouveau carries
  * the tail. Always active: the pool never fell below 31 Stories over
  * 19 days of archive. */
 export const RANKED_CAP = 25;
 
-/** The three Edition windows a build assembles (ADR-0027, ADR-0029,
- * ADR-0036, re-sorted by spec #158; the week window is gone, ADR-0037).
+/** The three Edition windows a build assembles (ADR-0028).
  * Internal keys carry the #158 sort names; the published artifact keeps
  * its pre-#158 field names until the surface rename. */
 export interface EditionWindows {

@@ -212,7 +212,7 @@ export function summariesPrompt(input: SummaryInput): string {
 export async function updateSummaries(input: {
   /** Edition Stories as working copies — mutated in place on success. */
   stories: Story[];
-  /** Build instant — the liveness check (ADR-0009): frozen Stories are skipped. */
+  /** Build instant — the liveness check (ADR-0027): frozen Stories are skipped. */
   now: Date;
   teasers: Map<string, string>;
   outletById: Map<string, Outlet>;

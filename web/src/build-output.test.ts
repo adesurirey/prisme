@@ -12,8 +12,8 @@
  * ranked list, unstamped: the 26th Story of a 26-Story pool, a state
  * the under-cap fixture cannot show faithfully), feedStories (Brûlant)
  * the day pool re-ranked by the double-decay feed key, stories (Top) the
- * Coverage key (ADR-0036, re-sorted by spec #158 — both ranked sorts
- * capped at 25 in production, ADR-0038; the fixture holds 3 Stories, so
+ * Coverage key (ADR-0028 — both ranked sorts
+ * capped at 25 in production; the fixture holds 3 Stories, so
  * its pages render under the cap and the count lines tell the artifact's
  * truth).
  *
@@ -203,8 +203,8 @@ const jsonLdBlocks = (html: string): unknown[] =>
   ].map((m) => JSON.parse(m[1]));
 
 /** The windowed editions' temporal anchor, as a per-page assertion: the
- * anchor's <p> ships on every screen size (ADR-0029 lifted the
- * small-screen hiding — it only ever existed to make room for the
+ * anchor's <p> ships on every screen size (ADR-0028 —
+ * the small-screen hiding — it only ever existed to make room for the
  * « Nouveau » pill), so its class carries neither `hidden` nor a
  * small-screen display switch. */
 function expectAnchorVisible(html: string, label: string): void {
@@ -216,9 +216,8 @@ function expectAnchorVisible(html: string, label: string): void {
   expect(klass!).not.toContain('sm:block');
 }
 
-/** The sorts select's options, in shipped order (ADR-0028/0029 as
- * re-sorted by spec #158 / ADR-0041: chronology-first — Nouveau, Brûlant,
- * Top; Brûlant is the home and the preselected sort on it). */
+/** The sorts select's options, in shipped order (ADR-0028:
+ * chronology-first — Tout, Brûlant, Top; Brûlant is the home and the preselected sort on it). */
 function optionsOf(html: string): {
   value: string;
   selected: boolean;
@@ -365,7 +364,7 @@ describe('page head tags', () => {
   });
 });
 
-describe('the sorts picker (ADR-0028, as re-sorted by ADR-0041)', () => {
+describe('the sorts picker (ADR-0028)', () => {
   it('reads chronology-first on every page: Tout, Brûlant, Top', async () => {
     for (const page of ['index.html', 'nouveau/index.html', 'top/index.html']) {
       expectPickerOrder(await readDist(page));
@@ -384,7 +383,7 @@ describe('the sorts picker (ADR-0028, as re-sorted by ADR-0041)', () => {
     expect(noscriptHrefs(top)).toEqual(['/nouveau/', '/']);
   });
 
-  it('shows the temporal anchors on every screen size (ADR-0029)', async () => {
+  it('shows the temporal anchors on every screen size (ADR-0028)', async () => {
     const topAnchor = `${formatParisDate(builtAt, {
       weekday: 'long',
       day: 'numeric',
@@ -392,7 +391,7 @@ describe('the sorts picker (ADR-0028, as re-sorted by ADR-0041)', () => {
     })} ${formatParisDate(builtAt, { year: 'numeric' })}`;
     // Brûlant carries the pool's anchor (the same 24 hours as Top and
     // Nouveau: what differs is the order); Top keeps the day-date
-    // anchor; Nouveau names its founding window (ADR-0040).
+    // anchor; Nouveau names its founding window (ADR-0028).
     expectAnchorVisible(await readDist('index.html'), '24 dernières heures');
     expectAnchorVisible(
       await readDist('nouveau/index.html'),
@@ -402,7 +401,7 @@ describe('the sorts picker (ADR-0028, as re-sorted by ADR-0041)', () => {
   });
 });
 
-describe('« Nouveau » sort (issue #137, ADR-0029, widened by ADR-0040)', () => {
+describe('« Nouveau » sort (issue #137, ADR-0028)', () => {
   it("prerenders latest-first with la Une's anatomy: hero, cards, load-more, count line", async () => {
     const html = await readDist('nouveau/index.html');
     // One h1 naming the surface; the sort is the select's setting.
@@ -442,7 +441,7 @@ describe('« Nouveau » sort (issue #137, ADR-0029, widened by ADR-0040)', () =>
     const top = await readDist('top/index.html');
     // The shared glue: a chunk hash home, Nouveau and Top all ship and
     // the Méthode page doesn't — identical bundled code, not a copy
-    // (ADR-0029, extended to every sort page by ADR-0036/0041).
+    // (ADR-0028).
     const homeHashes = new Set(chunkHashes(home));
     const nouveauHashes = new Set(chunkHashes(nouveau));
     const topHashes = new Set(chunkHashes(top));
@@ -476,7 +475,7 @@ describe('« Nouveau » sort (issue #137, ADR-0029, widened by ADR-0040)', () =>
   });
 });
 
-describe('« Top » sort (ADR-0041)', () => {
+describe('« Top » sort (ADR-0028)', () => {
   it("prerenders the Coverage key's order with la Une's anatomy: hero, cards, load-more, count line", async () => {
     const html = await readDist('top/index.html');
     // One h1 naming the surface; the sort is the select's setting.
@@ -507,7 +506,7 @@ describe('« Top » sort (ADR-0041)', () => {
   });
 });
 
-describe('« En direct » and « Le fil » are gone (ADR-0041)', () => {
+describe('« En direct » and « Le fil » are gone (ADR-0028)', () => {
   it('builds no /en-direct/, /le-fil/ or /7-jours/ page', async () => {
     await expect(readDist('en-direct/index.html')).rejects.toThrow();
     await expect(readDist('le-fil/index.html')).rejects.toThrow();
@@ -524,7 +523,7 @@ describe('« En direct » and « Le fil » are gone (ADR-0041)', () => {
   });
 });
 
-describe('the home is Brûlant (spec #158, ADR-0039)', () => {
+describe('the home is Brûlant (spec #158, ADR-0028)', () => {
   it('opens on « À la une » with the select on « Brûlant » (ADR-0028)', async () => {
     const home = await readDist('index.html');
     // The h1 names the surface on every sort; the sort is the select's
@@ -532,7 +531,7 @@ describe('the home is Brûlant (spec #158, ADR-0039)', () => {
     expect(home).toMatch(/<h1[^>]*>\s*À la une\s*<\/h1>/);
     expect(home).not.toMatch(/<h1[^>]*>\s*Brûlant\s*<\/h1>/);
     expect(home).toContain('data-edition-switcher');
-    // The per-reader pill is gone entirely (ADR-0029): no hook anywhere.
+    // The per-reader pill is gone entirely (ADR-0045): no hook anywhere.
     expect(home).not.toContain('data-new-pill');
   });
 
@@ -548,7 +547,7 @@ describe('the home is Brûlant (spec #158, ADR-0039)', () => {
   });
 });
 
-describe('card founding time (issue #136, ADR-0029)', () => {
+describe('card founding time (issue #136, ADR-0028)', () => {
   it('ships the founding time after the Coverage count on the home cards', async () => {
     const home = await readDist('index.html');
     await expectCardFoundingTime(home, edition.feedStories);
@@ -570,7 +569,7 @@ describe('coverage chronology (ADR-0032)', () => {
     expect(page).toContain('Chronologie des publications : ');
     expect(page).toMatch(/\d+ articles? sur \d+ (heures?|jours?)/);
     expect(page).toContain('<title>');
-    // The cards keep the per-reader badge (ADR-0029) and carry no chart.
+    // The cards keep the per-reader badge (ADR-0045) and carry no chart.
     const home = await readDist('index.html');
     expect(home).not.toContain('Chronologie des publications');
   });

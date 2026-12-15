@@ -1,5 +1,5 @@
 /**
- * The pure core of « Faits nouveaux » (ADR-0045, amending ADR-0029 and
+ * The pure core of « Faits nouveaux » (ADR-0045 and
  * ADR-0031): the read baseline, the write rule, eligibility and
  * retention, and the stored blob's key and format. Shared by the web
  * (localStorage) and the mobile app (AsyncStorage); each client keeps
@@ -13,7 +13,7 @@
 import type { Story } from './index.ts';
 
 /** The storage key of the baseline blob, the same on both clients. The
- *  name predates the read rule (ADR-0029): the version bump drops the old
+ *  name predates the read rule (ADR-0045): the version bump drops the old
  *  blob, and the first read overwrites it in place. */
 export const READ_BASELINE_KEY = 'prisme.seenStories';
 

@@ -1,10 +1,10 @@
 # Opinion pieces count toward Coverage and the ranking
 
-Date: 2026-10-09 · Amends ADR-0009 · Spec: issue #54
+Date: 2026-10-09 · Amends ADR-0028 · Spec: issue #54
 
 ## Context
 
-ADR-0009 keyed the Edition ranking on Coverage defined as distinct **reporting** Outlets, with Opinion pieces excluded: only `news` and `live` Articles counted. The rationale was that Coverage answers *"who investigates this story?"* — an editorial is an Outlet reacting to a story, not covering it, so letting it count would inflate perceived coverage and could erase a Blindspot badge on the strength of a single column.
+ADR-0028 keyed the Edition ranking on Coverage defined as distinct **reporting** Outlets, with Opinion pieces excluded: only `news` and `live` Articles counted. The rationale was that Coverage answers *"who investigates this story?"* — an editorial is an Outlet reacting to a story, not covering it, so letting it count would inflate perceived coverage and could erase a Blindspot badge on the strength of a single column.
 
 That rationale answers a different question than the product's mission. Prisme exists to show how media shape the way their audience sees events (issue #52-era framing: the reader's lens, not the newsroom's). For a reader who consumes a single outlet, an editorial may be the **only** piece they ever see on a story — it frames the event, picks the culprits, and forms opinion as much as, sometimes more than, a straight report. Under the old rule, a group whose readers were being actively fed a framing through editorials could still wear the "tout le monde en parle sauf eux" badge. The badge accused the group of silence while its editors were speaking — loudly — to their audience.
 
@@ -28,7 +28,7 @@ The benchmark (`docs/research/decision-model-benchmark.md`) shows the Decision m
 
 ## Considered Options
 
-- Keep ADR-0009's exclusion (status quo): rejected — it answers "who investigates?" when the product's question is "what do these readers see?".
+- Keep ADR-0028's exclusion (status quo): rejected — it answers "who investigates?" when the product's question is "what do these readers see?".
 - Count Opinion toward Coverage but rank on news-only Coverage: rejected — two Coverage notions invite drift; the mission statement covers the ranking too.
 - Asymmetric Blindspots (editorial erases but never creates): rejected — complexity in the UI story, and the symmetric rule already makes classification errors fail safe.
 

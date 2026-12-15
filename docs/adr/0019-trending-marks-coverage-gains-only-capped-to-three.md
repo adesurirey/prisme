@@ -10,8 +10,8 @@ The per-visitor "En hausse" badge — born in an issue-less design session, colo
 
 ## Consequences
 
-- A Story the reader has never seen gets no visual signal at all; new Stories stay discoverable by position (Coverage ranking, ADR-0009). If that proves blind, a separate, quieter "new" marker is a new decision — not a reuse of the Trending badge.
+- A Story the reader has never seen gets no visual signal at all; new Stories stay discoverable by position (Coverage ranking, ADR-0028). If that proves blind, a separate, quieter "new" marker is a new decision — not a reuse of the Trending badge.
 - Quiet hours can show zero badges to a returning reader; that is the signal being honest, not a defect.
 - Calibration knobs (`TRENDING_COVERAGE_DELTA_MIN`, `TRENDING_COVERAGE_RATIO`, `TRENDING_CAP`, `RECOMPUTE_WINDOW_MS`, `BASELINE_TTL_MS`) live in `web/src/trending.ts`. Review after observation with real reader habits; if the wrong Stories badge, tighten the gate first.
 - Amended by ADR-0020: the deferred "quieter 'new' marker" exists as the « Nouveau » badge and count pill, on a baseline TTL shared with this badge and lowered to four hours. The cap survives the shorter window — the eligible pool shrinks, the tail does not (replay in ADR-0020).
-- Amended by ADR-0029: the trigger becomes Article-count growth ≥ 25 % (the ADR-0027 Summaries gate, shared from the domain) instead of a Coverage gain, the max(2, …) floor and this ADR's cap of three are gone, and the badge is uncapped on every page that runs the signal.
+- Amended by ADR-0045: the trigger becomes Article-count growth ≥ 25 % (the ADR-0027 Summaries gate, shared from the domain) instead of a Coverage gain, the max(2, …) floor and this ADR's cap of three are gone, and the badge is uncapped on every page that runs the signal.

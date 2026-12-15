@@ -8,11 +8,11 @@ import {
 } from './ranking.ts';
 
 /**
- * The Edition ranking (issue #37, ADR-0009 as amended by ADR-0011): Stories
+ * The Edition ranking (issue #37, ADR-0028, ADR-0011): Stories
  * order by Coverage — distinct Outlets with any Article on the Story, Opinion
  * pieces included — then by the newest Article, then deterministically.
- * Since ADR-0027 the Editions rank inside rolling windows
- * (rankStoriesInWindow, assembleEdition); rankStories is the whole-life
+ * The Editions rank inside rolling windows (rankStoriesInWindow,
+ * assembleEdition, ADR-0028); rankStories is the whole-life
  * key. The ranked sorts are capped at 25 (spec #158, ending ADR-0022's
  * uncapped rule).
  */
@@ -124,7 +124,7 @@ describe('rankStories', () => {
 });
 
 /**
- * The rolling-window ranking (ADR-0027, amending ADR-0009): the Coverage
+ * The rolling-window ranking, Top's key (ADR-0028): the Coverage
  * key counted over the Articles published inside the window only — the
  * whole-life key above stays the archive and merge tooling's.
  */
@@ -224,8 +224,7 @@ describe('rankStoriesInWindow', () => {
 });
 
 /**
- * The rolling-window Edition assembly (ADR-0027, amended by ADR-0029
- * and ADR-0036, re-sorted by spec #158): windows over ALL Stories —
+ * The rolling-window Edition assembly (ADR-0028): windows over ALL Stories —
  * frozen ones included. The pool admits a Story iff at least one of its
  * Articles was published inside the last 24 hours; Brûlant re-ranks the
  * pool by the double-decay key, Top by in-window Coverage, and both
@@ -286,7 +285,7 @@ describe('assembleEdition', () => {
 
   it('excludes a Story with no Article in the window, however covered it was', () => {
     // Ten Outlets, eight days ago: past every window — the Story
-    // left by decay, never by a clock (ADR-0027).
+    // left by decay, never by a clock (ADR-0028).
     const decayed = {
       ...story(
         'decayed',
@@ -378,7 +377,7 @@ describe('assembleEdition', () => {
     // Founded 21:00Z of day D by ten Outlets: at 20:59:59Z of D+1 its
     // Articles are one second short of 24h of age — still on la Une; one
     // second later they have aged out of every sort, however important
-    // the Story (ADR-0027: decay, never a clock).
+    // the Story (ADR-0028: decay, never a clock).
     const evening = {
       ...story(
         'evening',
@@ -463,7 +462,7 @@ describe('assembleEdition', () => {
 });
 
 /**
- * The Nouveau window (spec #158, widening ADR-0029's twelve hours):
+ * The Tout window (ADR-0028):
  * every Story whose founding instant (ADR-0027) falls within the rolling
  * last 24 hours, ranked latest-first, uncapped — the window is the cap.
  * Members are by construction always a subset of the 24-hour pool
@@ -543,7 +542,7 @@ describe('assembleEdition — Nouveau (spec #158)', () => {
     expect(windows.new.map((s) => s.id)).toEqual(['scoop', 'wide']);
   });
 
-  it('is always a subset of the pool — the tested invariant (ADR-0029, founding-bounded)', () => {
+  it('is always a subset of the pool — the tested invariant (ADR-0028, founding-bounded)', () => {
     // A mixed archive under the cap, so the capped slices equal the
     // pool: a frozen day-old Story, an old-founded Story still growing,
     // one founded 25 hours ago — just outside the founding window, its
@@ -704,8 +703,7 @@ describe('assembleEdition — Brûlant and Top caps (spec #158)', () => {
   it('admits an old-founded Story still covered into Brûlant and Top — no founding bound, unlike Nouveau', () => {
     // Founded three days ago, reported again this morning: a pool
     // member in both ranked sorts, but not Nouveau — the pages carry
-    // the previous days' still-covered Stories (ADR-0036's premise,
-    // kept by spec #158).
+    // the previous days' still-covered Stories (ADR-0028).
     const carried = story(
       'carried',
       [
