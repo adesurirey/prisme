@@ -96,6 +96,33 @@ export interface TdmReservation {
   note?: string;
 }
 
+/** Where an Outlet's permission to display its images stands (ADR-0046). */
+export type ImagePermissionStatus =
+  | 'not-asked'
+  | 'requested'
+  | 'negotiating'
+  | 'granted'
+  | 'refused';
+
+/**
+ * An Outlet's **Image permission** (GLOSSARY, ADR-0046, issue #245): the
+ * editor's record of where the request stands, kept for Apple's guideline
+ * 5.2.2 (authorization "provided upon request"). Internal on purpose:
+ * `publicOutlets()` never carries it, so neither the site nor the app
+ * artifact publishes a negotiation. The config tests tie it to the image
+ * policy: a refusal hides the Outlet's images, a negotiation must not.
+ */
+export interface ImagePermission {
+  status: ImagePermissionStatus;
+  /** ISO date (YYYY-MM-DD) of the latest status. Required for every status
+   * but `not-asked` (enforced by tests). */
+  date?: string;
+  /** A short reference to the private correspondence (« échange du 12/01
+   * avec la direction juridique »). Never the correspondence itself: that
+   * is archived outside the repository (docs/runbooks/outlet-images.md). */
+  note?: string;
+}
+
 export interface OutletConfig extends Outlet {
   // `site` (the Outlet website) is inherited from Outlet; it is what the TDM
   // probe and the site's outlet links use.
@@ -115,6 +142,9 @@ export interface OutletConfig extends Outlet {
    * here: docs/runbooks/outlet-images.md. Withdrawn URLs are exact absolute
    * https URLs, unique per Outlet (enforced by tests). */
   imagePolicy: ImagePolicy;
+  /** Internal, never published (publicOutlets drops it): where the Outlet's
+   * image permission stands. All Outlets start `not-asked`. */
+  imagePermission: ImagePermission;
 }
 
 /** An Outlet kept out of the Edition, with the reason and the date checked. */
@@ -196,6 +226,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -255,6 +286,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -332,6 +364,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404, la page répond depuis le serveur de Libération malgré DataDome).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -391,6 +424,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -451,6 +485,7 @@ export const outlets: OutletConfig[] = [
       note: 'Robots.txt entièrement ouvert, pas de tdmrep.json, aucun en-tête tdm-reservation.',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -510,6 +545,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -585,6 +621,7 @@ export const outlets: OutletConfig[] = [
       note: "Pas de tdmrep.json (404), pas d'ai.txt.",
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   // ——— Centre gauche ———
@@ -674,6 +711,7 @@ export const outlets: OutletConfig[] = [
       note: "Indéterminé : lemonde.fr/.well-known/tdmrep.json répond 402 « Accès restreint » ; aucune réservation n'a pu être lue.",
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -742,6 +780,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -800,6 +839,7 @@ export const outlets: OutletConfig[] = [
       note: 'Réservation publiée (tdm-reservation: 1, tdm-policy sur franceinfo.fr).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -867,6 +907,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   // ——— Centre ———
@@ -940,6 +981,7 @@ export const outlets: OutletConfig[] = [
       note: 'Réservation publiée pour « / » (tdm-reservation: 1) ; « /shopping/ » et « /tourisme/ » ne sont pas réservés.',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1006,6 +1048,7 @@ export const outlets: OutletConfig[] = [
       note: 'Indéterminé : la sonde sur bfmtv.com est bloquée par un pare-feu (403).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1073,6 +1116,7 @@ export const outlets: OutletConfig[] = [
       note: 'Réservation publiée (tdm-reservation: 1) avec une politique par agent (GPTBot, ClaudeBot…).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1139,6 +1183,7 @@ export const outlets: OutletConfig[] = [
       note: 'Réservation publiée (tdm-reservation: 1) ; une sonde de contrôle peut être filtrée par le pare-feu du site (403 observé une fois).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1205,6 +1250,7 @@ export const outlets: OutletConfig[] = [
       note: 'Réservation publiée (tdm-reservation: 1) ; une sonde de contrôle peut être filtrée par le pare-feu du site (403 observé une fois).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1271,6 +1317,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1331,6 +1378,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1398,6 +1446,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1466,6 +1515,7 @@ export const outlets: OutletConfig[] = [
       note: 'Réservation publiée : /.well-known/tdmrep.json redirige vers /tdmrep.json, qui publie tdm-reservation: 1 pour tout le site. Le site bloque par ailleurs GPTBot, CCBot et PerplexityBot (vérifié le 2026-10-10) : un blocage anti-IA, distinct de la réservation TDM.',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   // ——— Centre droit ———
@@ -1527,6 +1577,7 @@ export const outlets: OutletConfig[] = [
       note: 'Réservation publiée (tdm-reservation: 1, tdm-policy sur tf1info.fr).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1596,6 +1647,7 @@ export const outlets: OutletConfig[] = [
       note: 'Indéterminé : la sonde sur lepoint.fr est bloquée par un anti-bot (403), le flux de syndication seul répond.',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1664,6 +1716,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404). Le site bloque GPTBot, CCBot et PerplexityBot (vérifié le 2026-10-10) : un blocage anti-IA, pas une réservation TDM.',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   // ——— Droite ———
@@ -1755,6 +1808,7 @@ export const outlets: OutletConfig[] = [
       note: 'Réservation publiée (tdm-reservation: 1).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1823,6 +1877,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1899,6 +1954,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -1981,6 +2037,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -2042,6 +2099,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -2111,6 +2169,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404, redirections suivies).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 
   {
@@ -2179,6 +2238,7 @@ export const outlets: OutletConfig[] = [
       note: 'Pas de tdmrep.json (404).',
     },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
   },
 ];
 
@@ -2218,10 +2278,11 @@ export const excludedOutlets: ExcludedOutlet[] = [
  * the sourced Reach figure (issue #89 — the site build computes the
  * Exposition shares from it) and the image policy (ADR-0046 — the site and
  * the app apply it at render time). Sources, notes and checks stay in this
- * module and on the site.
+ * module and on the site, and so does the Image permission record: it is
+ * listed nowhere below, on purpose, so a new internal field can never leak.
  */
-export function publicOutlets(): Outlet[] {
-  return outlets.map(
+export function publicOutlets(source: OutletConfig[] = outlets): Outlet[] {
+  return source.map(
     ({ id, name, leaning, paywall, site, feeds, reach, imagePolicy }) => ({
       id,
       name,

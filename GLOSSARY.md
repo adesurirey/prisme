@@ -186,3 +186,7 @@ _Avoid_: Caption, legend, image source
 **Withdrawn image**:
 An **Outlet** image Prisme no longer displays because a rights holder (the photographer, the agency or the Outlet) objected. Withdrawal is a display decision: the **Article**, its headline and its link stay in the **Story**, and the Story's cover falls to its next image or to the placeholder mark. An image is withdrawn by its exact URL. When an Outlet objects to all its images, they are hidden, not withdrawn one by one. Lifting a withdrawal shows the image again (ADR-0046).
 _Avoid_: Takedown, removed image, deleted image, blocked image
+
+**Image permission**:
+Where an **Outlet**'s authorization to display its images stands: not asked, requested, negotiating, granted or refused, with the date of the latest status. The editor's own record, kept for App Review and never published. A refusal hides the Outlet's images; a negotiation must not (ADR-0046).
+_Avoid_: Image license, image rights, consent

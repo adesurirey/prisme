@@ -6,9 +6,8 @@ API). Amends ADR-0044: the Story's Share card ships beside its page and
 JSON.
 
 This ADR grows with PRD #238. Each of its layers adds its own section
-below: never copy and the Share card (issue #239) come first. Photo
-credits, withdrawal and the permission record are appended by later
-tickets.
+below: never copy and the Share card (issue #239), the Photo credit
+(#243), withdrawal (#244) and the Image permission record (#245).
 
 ## Context
 
@@ -253,3 +252,80 @@ replies live in `docs/runbooks/outlet-images.md`.
   store release must include it (#234).
 - Hiding many Outlets thins the heroes: a sort whose first Story has
   nothing displayable opens with a card, as it already does.
+
+## Image permission
+
+Added 2026-12-15 (issue #245). Layer 4 of PRD #238.
+
+Hotlinking is legally sound on its own (see Context), but two things
+sit outside that reasoning. Apple's guideline 5.2.2 requires that the
+authorization to display third-party content "be provided upon
+request": Le Monde's and Le Figaro's feed terms, for one, restrict the
+feed to personal use. And since loi n° 2026-1086 (in force 28 November
+2026), an Outlet negotiating remuneration must not see its display
+reduced during the negotiation (art. L.218-4-2 CPI). Without a record,
+the editor cannot say which Outlets were asked, agreed or refused, and
+nothing ties a refusal to what the site shows.
+
+Each Outlet in the config carries an **Image permission**:
+`imagePermission`, a `status` (`not-asked`, `requested`, `negotiating`,
+`granted` or `refused`), the ISO `date` of the latest status, and an
+optional short `note`. All 30 Outlets start `not-asked`. The request
+template, the outreach order and the archiving rule live in
+`docs/runbooks/outlet-images.md`.
+
+- **Internal, never published.** `publicOutlets()` lists the public
+  fields one by one and has no spread, so a field added to the config
+  stays internal until someone publishes it on purpose. Neither
+  `outlets.json`, nor the site, nor the app artifact carries the record:
+  a negotiation is not made public. Tests assert it on the public shape,
+  on the file the pipeline writes, and on every file of the fixture
+  build.
+- **A record, not a gate.** The status never decides by itself whether
+  an image shows: an Outlet that was never asked keeps displaying its
+  images, as before. The one lever stays the image policy of the
+  Withdrawal section. The record only has to agree with it.
+- **Config tests tie the record to the policy.**
+  - `refused` ⇒ `display: 'hidden'`: a "no" can never coexist with
+    displayed images.
+  - `negotiating` ⇒ not hidden, to honor art. L.218-4-2. Withdrawing
+    single URLs stays allowed: that is a photographer's or an agency's
+    own claim, not a reduction aimed at the Outlet.
+  - Every status other than `not-asked` carries a real ISO date.
+  - The note stays one short line.
+
+  The rules do not flip the policy: a refusal is a commit that records
+  it and hides the images together, and CI fails if one half is
+  missing.
+- **Correspondence stays outside the repository.** The repository is
+  public. The config holds status, date and a reference in the note
+  (never the exchange itself, never a name or an email), and the
+  emails, letters and written authorizations are archived privately.
+  Prisme produces them on request for App Review (5.2.2).
+- **`pnpm verify`** prints each Outlet's permission status next to its
+  feed image presence. It reads the config: no new request.
+
+### Considered options
+
+- **Derive the policy from the status** (`refused` hides, others show).
+  Rejected: a second way to change what the site shows, invisible in
+  the policy's diff, and one that could hide an Outlet at the wrong
+  moment (a negotiation) without a person deciding it. Two explicit
+  facts that a test forces to agree are easier to review.
+- **Gate display on a grant** (show images only for `granted` Outlets).
+  Rejected: it would remove the images the product is built around
+  while the legal base for hotlinking holds. The record exists to prove
+  what was asked and answered, and to prevent the two legal mistakes.
+- **Publish the statuses**, for transparency. Rejected: it would make a
+  negotiation public (PRD #238, out of scope).
+- **Keep the correspondence in the repository.** Rejected: the
+  repository is public.
+
+### Consequences
+
+- Changing a status is a config edit like any other: `not-asked` to
+  `requested` is one dated line, with no effect on the site.
+- An Outlet that refuses needs two edits in one commit (its status and
+  its policy). A forgotten half fails `pnpm test` rather than shipping.
+- Statuses are the editor's own record. Nothing checks that an
+  authorization exists in the archive: that is the runbook's rule.

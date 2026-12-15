@@ -24,6 +24,7 @@ function outlet(id: string, leaning: Leaning, reach: number): OutletConfig {
     readership: { evidence: '' },
     reach: { value: reach, unit: 'visits', source: 'test', asOf: '2026-08' },
     imagePolicy: { display: 'shown', withdrawn: [] },
+    imagePermission: { status: 'not-asked' },
     feedChecks: [],
     tdm: { reserved: false, checkedAt: '2026-08-01' },
   };
