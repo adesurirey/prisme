@@ -20,7 +20,7 @@ const story = (articles: Article[], id = 's1'): Story => ({
   articles,
 });
 
-describe('foundingInstant (ADR-0026)', () => {
+describe('foundingInstant (ADR-0027)', () => {
   it('is the earliest publishedAt among the Story’s Articles', () => {
     expect(
       foundingInstant(

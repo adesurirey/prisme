@@ -96,7 +96,7 @@ changes: no new phase, no new model, no ranking change.
    retry-ability).
 
 4. Nothing else changes. No splitter pass, no EDITION_SIZE or ranking
-   change, no wipe of the current archive — the daily cycle (ADR-0017)
+   change, no wipe of the current archive — the daily cycle (ADR-0027)
    already re-opens granularity on fresh days, and the current
    mega-Stories freeze at 06:00 the next day and remain as published POC
    artifacts. The seed guard inherits the reformulated question unchanged

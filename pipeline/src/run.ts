@@ -175,7 +175,7 @@ export async function runEdition(): Promise<Edition> {
   const frontpage = updateFrontPageHistory(outcome.stories, kept, now);
 
   // The Edition (ADR-0027, amended by ADR-0029's and ADR-0036's windows,
-  // re-sorted by spec #158; superseding ADR-0022/0026's live pool):
+  // re-sorted by spec #158; superseding the old live pool):
   // rolling windows over ALL Stories — frozen ones included. Nouveau
   // (the last 24 hours by founding instant, ranked latest-first,
   // uncapped) is by construction a subset of the 24-hour pool; Brûlant

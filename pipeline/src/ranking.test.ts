@@ -430,8 +430,7 @@ describe('assembleEdition', () => {
   it('keeps a future-dated Article out of every window (defensive)', () => {
     // Membership follows Article instants, not storyDay: a hand-edited
     // file from a future day with a future-dated Article ranks nowhere —
-    // the window's upper bound does the guard ADR-0026's storyDay check
-    // used to do.
+    // the window's upper bound is the guard.
     const future = story(
       'future',
       [article('1', { publishedAt: '2026-10-06T11:00:00Z' })],
@@ -465,7 +464,7 @@ describe('assembleEdition', () => {
 
 /**
  * The Nouveau window (spec #158, widening ADR-0029's twelve hours):
- * every Story whose founding instant (ADR-0026) falls within the rolling
+ * every Story whose founding instant (ADR-0027) falls within the rolling
  * last 24 hours, ranked latest-first, uncapped — the window is the cap.
  * Members are by construction always a subset of the 24-hour pool
  * (founding-bounded membership: a Story founded inside 24 h has its

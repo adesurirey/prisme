@@ -27,7 +27,7 @@ describe('parseStoryFile', () => {
     expect(parseStoryFile([valid], 'x.json')).toBeNull();
   });
 
-  it('rejects a storyDay that is not an ISO YYYY-MM-DD key (ADR-0017)', () => {
+  it('rejects a storyDay that is not an ISO YYYY-MM-DD key (ADR-0027)', () => {
     for (const broken of [
       { ...valid, storyDay: '13/10/2026' },
       { ...valid, storyDay: '2026-10' },

@@ -9,7 +9,7 @@ import { foundingInstant, newestInstant, parseInstant } from './instants.ts';
  * by creation time and id — fully deterministic across builds. Since
  * ADR-0027 the Editions themselves rank inside rolling windows
  * (rankStoriesInWindow); this whole-life key remains the manual merge
- * tooling's in-place re-rank. The archive pages (issue #99, ADR-0017)
+ * tooling's in-place re-rank. The archive pages (issue #99, ADR-0027)
  * reuse it per Story day, with no cut. Front-page flags never participate
  * in ranking; ADR-0008 keeps them as display metadata only.
  */
@@ -96,7 +96,7 @@ export const FEED_HALF_LIFE_MS = 6 * 60 * 60 * 1000;
 
 /** The founding half-life (spec #158, Brûlant's second clock): every
  * FEED_FOUNDING_HALF_LIFE_MS since the Story's founding instant
- * (ADR-0026) halves its weight, whatever the coverage flow — the
+ * (ADR-0027) halves its weight, whatever the coverage flow — the
  * Hacker-News gravity clock, and unlike FEED_HALF_LIFE_MS it never
  * resets. Measured over 18 days of archive (backtest:feed): it cuts the
  * max top-3 residence from 85 h to 44 h while coverage keeps flowing;
@@ -113,7 +113,7 @@ export const FEED_FOUNDING_HALF_LIFE_MS = 18 * 60 * 60 * 1000;
  * exponential silence decay, halved every FEED_HALF_LIFE_MS since the
  * Story's newest in-window Article, times an exponential founding
  * decay, halved every FEED_FOUNDING_HALF_LIFE_MS since the founding
- * instant (ADR-0026) — a clock that never resets, so however loud the
+ * instant (ADR-0027) — a clock that never resets, so however loud the
  * coverage, a Story's weight decays with its age and none squats the
  * top for days. Ties fall to the newest in-window Article desc, then
  * the founding instant desc, then id asc — fully deterministic across
@@ -165,7 +165,7 @@ export function rankStoriesFeed(
 
 /**
  * The « En direct » ranking key (ADR-0029) — the one window whose question
- * is "when", not "how much": founding instant desc (ADR-0026, the earliest
+ * is "when", not "how much": founding instant desc (ADR-0027, the earliest
  * Article publication time), then the newest Article desc, then the
  * whole-life Coverage desc — distinct reporting Outlets, Opinion included
  * (ADR-0011); for window members the whole-life and in-window Coverage

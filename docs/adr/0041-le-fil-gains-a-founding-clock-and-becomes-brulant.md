@@ -35,7 +35,7 @@ measurement graded the founding half-lives:
 - **The key (domain, `rankStoriesFeed`) gains a founding clock**: the
   in-window Coverage × silence decay of ADR-0036, times an exponential
   founding decay — halved every `FEED_FOUNDING_HALF_LIFE_MS` = 18 h
-  since the Story's founding instant (ADR-0026), never resetting. The
+  since the Story's founding instant (ADR-0027), never resetting. The
   measured bracket is 12–24 h: 12 h turns over fastest but cuts
   still-covered Stories harder (max residence 30 h), 24 h leaves the
   tail longer (48 h); 18 h halves the max top-3 residence to 44 h while

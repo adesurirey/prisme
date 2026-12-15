@@ -25,7 +25,7 @@ ceiling set for this feature; 8 h holds a median of 12 (p75 17, max 41).
 
 - **A third Edition window, « En direct »** (`/en-direct/`,
   `latestStories` in the Edition artifact): every Story whose founding
-  instant (ADR-0026) falls within the rolling last **8 hours** before
+  instant (ADR-0027) falls within the rolling last **8 hours** before
   build time. No cap, no floor — the window is the cap. Members are by
   construction always ingestion-live (the 24 h floor) and always a
   subset of « Aujourd'hui », so `everInEdition` stamping and the

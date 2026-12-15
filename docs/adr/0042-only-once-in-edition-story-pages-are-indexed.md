@@ -15,7 +15,7 @@ sitemap exists. Ten days later the sitemap shipped (ADR-0028 era) and
 lists every built page — including the transients: a never-in-Edition
 Story page is born into the sitemap and into `/nouveau/`'s links
 (noindexed but crawlable, ADR-0039/0040), lives at most ~72 h
-(ADR-0027/0033), then 404s with no redirect. Steady state measured over
+(ADR-0027), then 404s with no redirect. Steady state measured over
 the first 35 cleanup runs: ~4–5 dead URLs per run (~157 total), each one
 a URL the site itself had advertised to crawlers.
 

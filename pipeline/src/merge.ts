@@ -18,7 +18,7 @@ const outletById = new Map(outlets.map((o) => [o.id, o]));
 
 export interface MergeStoriesOptions {
   now: Date;
-  /** Allow merging Stories of different storyDays (ADR-0017's rule is for
+  /** Allow merging Stories of different storyDays (the Ingestion window, ADR-0027, is for
    * the Grouping model's future assignments, not a human's judged merge). */
   allowCrossDay?: boolean;
   /** Allow merging into a frozen Base — the Articles join the file but no

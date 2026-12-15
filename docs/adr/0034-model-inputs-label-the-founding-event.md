@@ -1,7 +1,7 @@
 # Model inputs label the founding event
 
 Extends ADR-0018 (the member digest) and ADR-0023 (the Title pass);
-companion to ADR-0033 (the 72 h ceiling). Decided 2026-10-27.
+companion to ADR-0027 (the 72 h ceiling). Decided 2026-10-27.
 
 ## Context
 
@@ -25,7 +25,7 @@ days) both views drifted with the Story's latest sub-thread:
   of coverage birthed separately on 10-26 — same kind of fact, opposite
   treatment, decided by what the drifted digest happened to contain.
 
-The mega-Story itself is ADR-0027's design and ADR-0033 bounds it; what
+The mega-Story itself is ADR-0027's design and ADR-0027 bounds it; what
 was broken here is the *reference frame* of the judgements inside the
 window. Changing the yes/no criteria was considered and rejected: the
 judgements follow the rule as written (« a suite du même fait »), and

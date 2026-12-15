@@ -758,8 +758,8 @@ describe('summariesPrompt', () => {
 describe('updateSummaries — frozen Stories (ADR-0005/ADR-0006)', () => {
   it('makes zero calls and never mutates a frozen Story with a stale count', async () => {
     // A Story whose Summaries call once failed freezes with
-    // summarizedArticleCount < articles.length; since ADR-0017 it sits in
-    // the Edition input as backfill — every later build must leave its
+    // summarizedArticleCount < articles.length; it can still sit in
+    // the Edition's windows (ADR-0028) — every later build must leave its
     // file (and its Summaries fields) byte-identical.
     const s = story(
       's1',

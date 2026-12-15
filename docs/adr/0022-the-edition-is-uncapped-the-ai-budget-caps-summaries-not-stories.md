@@ -1,9 +1,9 @@
 # The Edition is uncapped; the AI budget caps Summaries, not stories
 
-Supersedes the backfill tier of ADR-0017 and the `EDITION_SIZE = 20` cut.
+Supersedes the backfill tier of ADR-0027 and the `EDITION_SIZE = 20` cut.
 Decided 2026-10-17.
 
-> **Partially superseded by ADR-0026** (2026-10-19): the live pool's
+> **Partially superseded by ADR-0027** (2026-10-19): the live pool's
 > definition below (« today's, and yesterday's until 06:00 Paris ») is gone
 > — the Edition is every Story whose Ingestion window `[founding,
 > founding + 24h]` is open, with a sharp exit at the close. The uncapped
@@ -25,7 +25,7 @@ removed; the budget moves to where it belongs.
 ## The Edition is uncapped
 
 The Edition is every live Story — today's, and yesterday's until 06:00
-Paris (the ingestion window of ADR-0017 is untouched) — ranked by the
+Paris (the ingestion window of ADR-0027 is untouched) — ranked by the
 ADR-0009 key, with no cut. Backfill (previous days' frozen
 `everInEdition` Stories) is deleted: with 21–43 Stories observed per day,
 the live pool alone covers the start of a new day, and uncapped backfill

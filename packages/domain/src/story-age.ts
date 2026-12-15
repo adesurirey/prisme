@@ -1,6 +1,6 @@
 /**
  * A Story's age as a relative label, counted from the founding instant
- * (ADR-0026) — the same clock on every sort and every surface, so the
+ * (ADR-0027) — the same clock on every sort and every surface, so the
  * label never changes meaning from one place to the next.
  *
  * `formatStoryAge` is the compact form for the cards' meta line:

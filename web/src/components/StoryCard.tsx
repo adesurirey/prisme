@@ -37,7 +37,7 @@ export default function StoryCard({
    * load-more.ts flips `data-revealed` to bring it in. */
   tail?: boolean;
 }) {
-  // `founded` is the founding instant (ADR-0026): the earliest Article's
+  // `founded` is the founding instant (ADR-0027): the earliest Article's
   // publication — the timeline anchor every edition's list is read by.
   const {
     counts,

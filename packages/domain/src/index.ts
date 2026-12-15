@@ -208,7 +208,7 @@ export interface Story {
   createdAt: string;
   /** Publication day 'YYYY-MM-DD' (Europe/Paris) of the founding Article,
    * fixed at creation — an Article may only join a Story of its own day
-   * (ADR-0017). */
+   * (ADR-0027). */
   storyDay: string;
   articles: Article[];
   /** From the majority of its Articles' Sections; absent when none is classified. */
@@ -276,7 +276,7 @@ export interface TopicRegistry {
 export interface Edition {
   /** ISO 8601 build time. */
   builtAt: string;
-  /** Nouveau — every Story whose founding instant (ADR-0026, the
+  /** Nouveau — every Story whose founding instant (ADR-0027, the
    * earliest Article publication time) falls within the rolling last
    * 24 hours before builtAt (spec #158, widening ADR-0029/0035's 12
    * hours), ranked latest-first (rankStoriesLatestFirst), uncapped —
@@ -317,7 +317,7 @@ export * from './french-typography.ts';
 // passes today, the web's « Faits nouveaux » badge from here as it ships
 // (ADR-0029).
 export * from './growth.ts';
-// Story instant derivations (ADR-0026/0027): founding and newest instants,
+// Story instant derivations (ADR-0027): founding and newest instants,
 // computed on demand, never stored.
 export * from './instants.ts';
 // The sourced Outlet config (issue #2): Leanings with citations, readership,
@@ -330,7 +330,7 @@ export * from './outlets-file.ts';
 // the default Summary tab and « Non couvert par … » — shared by both clients.
 export * from './prism.ts';
 // The Edition ranking key (issue #37, ADR-0009): shared by the Edition cut
-// and the archive pages (issue #99, ADR-0017).
+// and the archive pages (issue #99, ADR-0027).
 export * from './ranking.ts';
 // Redirects between Story URLs, written by the manual-merge CLI.
 export * from './redirect.ts';
