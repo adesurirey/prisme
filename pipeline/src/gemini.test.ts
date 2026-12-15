@@ -74,7 +74,7 @@ describe('groupingPrompt (ADR-0018)', () => {
   it('the grouping prompt names no title: titles are written by the Title pass (ADR-0023)', () => {
     const prompt = groupingPrompt({ stories: [], articles: [] });
     expect(prompt).toContain("N'écris aucun titre");
-    // No title rule left behind — they live in title-pass.ts (ADR-0013).
+    // No title rule left behind — they live in title-pass.ts (ADR-0023).
     expect(prompt).not.toContain('titre neutre');
     expect(prompt).not.toContain('titleUpdates');
   });

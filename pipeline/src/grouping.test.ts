@@ -2952,7 +2952,7 @@ describe('Title pass (ADR-0023)', () => {
   });
 });
 
-describe('Title pass — 25% growth gate (ADR-0027)', () => {
+describe('Title pass — 25% growth gate (ADR-0023)', () => {
   it('a Story that grew less than 25% since its last title pass stays out of the retitle list', async () => {
     // 10 Articles seen at the last pass, 11 now: +1 = 10% growth — the
     // Story gained Articles but stays under the gate.
@@ -3035,7 +3035,7 @@ describe('Title pass — 25% growth gate (ADR-0027)', () => {
     ]);
   });
 
-  it('a 100-Article Story that gains one Article is not re-titled — titles stop re-firing hourly (ADR-0027)', async () => {
+  it('a 100-Article Story that gains one Article is not re-titled — titles stop re-firing hourly (ADR-0023)', async () => {
     const articles = Array.from({ length: 100 }, (_, i) => article(`a${i}`));
     const passCalls: { input?: import('./title-pass.ts').TitlePassInput }[] =
       [];
@@ -3061,7 +3061,7 @@ describe('Title pass — 25% growth gate (ADR-0027)', () => {
     expect(s1.titledArticleCount).toBe(100);
   });
 
-  it('a Story with no watermark yet is re-titled once, then stamped — Stories born before ADR-0027 transition in one build', async () => {
+  it('a Story with no watermark yet is re-titled once, then stamped — Stories born before the gate transition in one build', async () => {
     const articles = Array.from({ length: 4 }, (_, i) =>
       article(`a${i}`, { publishedAt: `2026-10-06T0${i + 4}:00:00Z` }),
     );
@@ -3148,7 +3148,7 @@ describe('Title pass — 25% growth gate (ADR-0027)', () => {
       }),
     );
     const born = outcome.stories.find((s) => s.id === '000000000001')!;
-    // Births always reach the pass with all their headlines (ADR-0027).
+    // Births always reach the pass with all their headlines (ADR-0023).
     expect(birthCalls[0]?.input?.births[0]?.headlines).toEqual([
       'Le budget adopté cette nuit',
       'Le Sénat adopte le budget',

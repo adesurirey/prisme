@@ -18,7 +18,7 @@ the Story title verbatim. Two failure modes follow:
 - **The outlet-styled title is permanent.** The slug is fixed at creation
   and the title rarely gets a `titleUpdate` (the instruction is optional),
   so a Story that grows from a singleton keeps one outlet's own
-  formulation as its title — against the title style of ADR-0013, and
+  formulation as its title — against the title style of ADR-0023, and
   giving one outlet undue credit. Observed: the
   `emeutes-lyceennes-ceux-qui-cassent…` Story, whose title was a single
   outlet's headline.
@@ -63,7 +63,7 @@ structurally, not by prompt:
 4. The Grouping prompt is aligned: an unmatched Article is left
    unassigned, never given its own Story; a new Story requires at least
    two Articles and a title synthesized from the group's headlines
-   (ADR-0013 style), which the two-member minimum now guarantees.
+   (ADR-0023 style), which the two-member minimum now guarantees.
 
 The 24h window, the Membership gate's one-check-per-pair ledger
 (ADR-0012), and the frozen-Story permanence rules (ADR-0005) are

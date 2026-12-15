@@ -1244,7 +1244,7 @@ export async function groupStories(
 
     // The Title pass (ADR-0023): one call per build, after resolution —
     // births are titled at creation (the slug will derive from the title),
-    // and live Stories that grew enough may be re-titled. ADR-0027 gates
+    // and live Stories that grew enough may be re-titled. ADR-0023 gates
     // the retitle list on ≥ 25% growth since the Story's last title pass,
     // so titles of long-running Stories stop re-firing hourly; a gated
     // retitle, when it fires, still sees the Story's whole headline set —
@@ -1258,9 +1258,9 @@ export async function groupStories(
         headlines: story.articles.map((a) => a.headline),
         episode: episodeOf.get(story),
       }));
-    // The retitle gate (ADR-0027): the shared growth gate (grewAtLeast,
+    // The retitle gate (ADR-0023): the shared growth gate (grewAtLeast,
     // domain package) — the same arithmetic as the Summaries gate — a Story with
-    // no watermark yet (born before ADR-0027) passes once and is stamped
+    // no watermark yet (born before the gate existed) passes once and is stamped
     // below. Only the frequency is gated: the payload built below is the
     // whole headline set, never windowed or truncated.
     const retitled = [...changedStories]
@@ -1292,7 +1292,7 @@ export async function groupStories(
             `Title pass failed: no title for new Story key ${key} — a Story is never written untitled.`,
           );
         story.title = frenchTypography(title);
-        // The retitle watermark (ADR-0027): the pass titled this birth
+        // The retitle watermark (ADR-0023): the pass titled this birth
         // over its whole Article set — later retitles fire only on ≥ 25%
         // further growth from here.
         story.titledArticleCount = story.articles.length;
@@ -1312,7 +1312,7 @@ export async function groupStories(
       // The watermark is stamped for every Story the pass saw — a declined
       // retitle (the model kept the current title) passed over the whole
       // headline set too, so it re-enters only on ≥ 25% further growth,
-      // not next build (ADR-0027). Every stamped Story is in
+      // not next build (ADR-0023). Every stamped Story is in
       // changedStories, so the watermark rides the Story file out.
       for (const story of retitled)
         story.titledArticleCount = story.articles.length;
