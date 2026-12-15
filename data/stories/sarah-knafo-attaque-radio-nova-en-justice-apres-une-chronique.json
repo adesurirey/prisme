@@ -6,6 +6,16 @@
   "storyDay": "2026-12-15",
   "articles": [
     {
+      "id": "61849d6614d4",
+      "outletId": "liberation",
+      "headline": "Sarah Knafo porte plainte contre Radio Nova après une chronique de Pierre-Emmanuel Barré",
+      "url": "https://www.liberation.fr/societe/police-justice/imaginez-la-meme-phrase-dite-par-un-humoriste-de-droite-sarah-knafo-porte-plainte-contre-radio-nova-apres-une-chronique-de-pierre-emmanuel-barre-20261215_NCHHIVHSNFBKHJQKEIPUZU2PDY/",
+      "publishedAt": "2026-12-15T19:08:49.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "7825c4938216",
       "outletId": "le-parisien",
       "headline": "« Rendez-vous au tribunal » : Sarah Knafo attaque Radio Nova en justice après une blague de Pierre-Emmanuel Barré",
@@ -53,20 +63,10 @@
     }
   ],
   "topicId": "e16352f58bfc",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797274800000,
-      "end": 1797278400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797278400000,
       "end": 1797282000000,
@@ -296,23 +296,40 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797361200000,
+      "end": 1797364800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Libération rapporte que l'eurodéputée Sarah Knafo saisit la justice à la suite du sketch de l'humoriste Pierre-Emmanuel Barré.",
+      "Le passage incriminé a été diffusé le dimanche 15 décembre dans le cadre de l'émission «la Dernière» sur Radio Nova.",
+      "L'artiste visait explicitement la vie privée de l'élue et son compagnon Eric Zemmour au moyen d'une formule polémique."
+    ],
     "centre": [
-      "L'eurodéputée Sarah Knafo assigne Radio Nova en justice à la suite de la diffusion d'une chronique.",
-      "Le texte visé est une blague formulée par l'humoriste Pierre-Emmanuel Barré."
+      "Le Parisien indique que Sarah Knafo assigne Radio Nova en justice après une plaisanterie de l'humoriste Pierre-Emmanuel Barré.",
+      "L'eurodéputée Reconquête a formalisé son action en lançant un «Rendez-vous au tribunal» sur les réseaux sociaux."
     ],
     "droite": [
-      "Sarah Knafo annonce son intention de poursuivre Radio Nova devant les tribunaux après une chronique signée Pierre-Emmanuel Barré.",
-      "L'élue du parti Reconquête qualifie la prestation d'« obscène » en raison d'allusions à sa vie privée destinées à critiquer ses positions politiques sur l'immigration."
+      "Le Figaro, le JDD et Valeurs actuelles soulignent que Sarah Knafo engage des poursuites judiciaires contre Radio Nova.",
+      "Les médias conservateurs qualifient la chronique de Pierre-Emmanuel Barré d'«obscène» en raison de ses attaques ciblant l'intimité de l'élue pour railler sa politique migratoire.",
+      "Le Figaro met en avant une interrogation de Sarah Knafo sur la dissymétrie du traitement médiatique selon l'orientation politique de l'humoriste."
     ]
   },
   "differences": [
-    "Le camp centre adopte une formulation factuelle et minimale en se contentant d'annoncer la démarche judiciaire sans qualifier la chronique.",
-    "Le camp droite insiste lourdement sur la nature « obscène » de la chronique et relaie la contre-attaque rhétorique de Sarah Knafo sur le traitement médiatique."
+    "La gauche se limite à relater les faits bruts de la plainte et à citer textuellement les propos de l'humoriste.",
+    "Le centre adopte un ton neutre et factuel en se focalisant sur l'annonce judiciaire de l'élue sans qualifier le sketch.",
+    "La droite qualifie systématiquement la chronique d'«obscène», insiste sur l'atteinte à la vie privée de l'eurodéputée et relaie sa dénonciation d'un deux poids, deux mesures idéologique."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-15T19:01:38.705Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-15T20:01:40.922Z"
 }
