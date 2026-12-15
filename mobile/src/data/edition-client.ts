@@ -5,8 +5,9 @@
  * published as-is at the site root. This module owns the whole contract:
  * render the disk cache instantly, revalidate with `If-None-Match` in the
  * background (`304` keeps, `200` replaces), keep the last good artifact on
- * failure, and surface `builtAt` as the honesty stamp. No contract
- * versioning: app and site change in lockstep from this repo (POC).
+ * failure, and surface `builtAt` as the honesty stamp. The
+ * contract is unversioned for now, so artifact changes stay additive
+ * (ADR-0047): an installed app must keep reading what the site serves.
  *
  * Everything the stories carry — `articles`, summaries, `differences`, the
  * pipeline-computed `activity` bins (issue #186) — passes through untouched:

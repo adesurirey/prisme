@@ -63,27 +63,16 @@ Add tests for changes to `packages/domain` (typed config, domain types) and `pip
 ### Hard rules from the ADRs
 
 - **Never write teaser or outlet text to disk.** Teasers exist only in memory inside the collector (ADR-0003). Nothing in `data/` may contain feed description text; if a diff shows teaser-like content in `data/`, stop and fix before committing. The one feed field stored beside the image URL is the cleaned `<media:credit>` (Photo credit, ADR-0046); media captions, descriptions and titles are never read.
-- **Never run paid commands without the user's explicit consent.** Paid: `pnpm edition`, `pnpm edition:wipe` (classification and summary APIs, real money), `pnpm benchmark:grade` (OpenRouter). Free, no consent needed: `pnpm verify` (feeds and TDM probes only), `pnpm test`, `pnpm typecheck`.
+- **Never run paid commands without the user's explicit consent.** Paid: `pnpm edition` (classification and summary APIs, real money), `pnpm benchmark:grade` (OpenRouter). Free, no consent needed: `pnpm verify` (feeds and TDM probes only), `pnpm test`, `pnpm typecheck`.
 - **Leaning belongs to Outlets, set by hand** in config, backed by sources (ADR-0001). Never classify Articles by Leaning.
 - **The UI is French; code, data keys and domain names are English** (GLOSSARY.md).
 
-### No backward compatibility (POC)
+### Data is durable
 
-The archive (`data/`) is disposable, not a contract — this is a POC.
+The Archive is the product's memory: every Story page that ever entered the Edition must stay reachable (ADR-0005, ADR-0042), so `data/` is never wiped or rebuilt from scratch (ADR-0047).
 
-- **Never add migration, versioning, or compat shims** for `data/` shapes — no schema
-  versions, no "handle legacy field", no tolerant readers of old files, no code paths
-  that exist only to keep past runs readable.
-- **When the pipeline algorithm or a domain type changes, wipe and rebuild instead of
-  translating**: `pnpm edition:wipe` deletes `data/stories/` + `data/edition.json` and
-  reruns from scratch. Prefer that over writing compatibility code. It runs `pnpm
-  edition`, so it costs API money — get the user's explicit consent first, same rule
-  as above.
-- One deliberate exception: `data/classifications.json` survives a wipe. Article ids
-  are content-based, so the classification cache stays valid across algorithm changes
-  **unless the id scheme itself changed** — then delete it too and say so.
-- Frozen-Story permanence (ADR-0005) is a product guarantee, not a compat concern: it
-  governs what the edition promises readers, not how `data/` evolves internally. Don't
-  cite it to justify keeping old data formats around.
-- When reviewing, treat any fallback/optional handling for a `data/` shape that no
-  current pipeline run can produce as dead compat code — prefer deleting it.
+- **A data-shape change ships as a forward migration**, in the same PR as the change — a domain type, a stored field, a Story file, a published artifact. While the data is files: a reviewed one-off transform script, dry-run first, run on the real archive only after the user has read it. Once the data is in the database: a schema migration.
+- **Never wipe.** A changed algorithm applies from the next build on; past data keeps the shape and values it was written with, unless a migration says otherwise.
+- **A tolerant reader is allowed only while its migration is in progress** — the window between shipping the reader and finishing the migration. Delete it in the PR that completes the migration.
+- **API changes are additive within a version**: new fields and endpoints only. A removal or a change of meaning needs a new version, and installed app versions keep working against the old one.
+- **`data/classifications.json` is part of the Archive.** Article ids are content-based; changing the id scheme is a data-shape change, so it ships with a migration that re-keys the cache.

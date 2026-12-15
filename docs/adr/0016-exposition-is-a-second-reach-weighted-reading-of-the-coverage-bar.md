@@ -1,5 +1,7 @@
 # Exposition is a second, Reach-weighted reading of the coverage bar
 
+Amended by ADR-0047: the « POC rule » it cites (no backward compatibility, wipe and rebuild) no longer holds; data shapes change by forward migration.
+
 Date: 2026-10-12 · Spec: issue #86 · Tickets: #87, #88, #89
 
 ## Context

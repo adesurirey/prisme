@@ -18,7 +18,8 @@ import type { Story } from './index.ts';
 export const READ_BASELINE_KEY = 'prisme.seenStories';
 
 /** Baseline blob version. A client drops any blob of another version
- *  unread (POC rule: no migration). */
+ *  unread: client-local storage with no server copy, so a drop loses nothing
+ *  the Archive holds (ADR-0047). */
 export const BASELINE_VERSION = 4;
 
 /**
@@ -43,8 +44,8 @@ export interface ReadBaseline {
 
 /**
  * The stored blob as a baseline. Absent, unparseable, of another version
- * or of the wrong shape: no baseline — dropped unread, POC rule, no
- * migration.
+ * or of the wrong shape: no baseline — dropped unread (client-local
+ * storage, nothing server-side to migrate; ADR-0047).
  */
 export function parseBaseline(raw: string | null): ReadBaseline | null {
   if (raw == null) return null;

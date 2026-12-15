@@ -1,5 +1,7 @@
 # The home is Brûlant; the alternate sorts are noindexed
 
+Amended by ADR-0047: the « POC rule » it cites (no backward compatibility, wipe and rebuild) no longer holds; data shapes change by forward migration.
+
 Decided 2026-11-01. Amends ADR-0028 (issue #158): the select keeps
 switching one page's setting, but the setting is now a sort — Nouveau,
 Brûlant, Top — and Brûlant is what the home renders.

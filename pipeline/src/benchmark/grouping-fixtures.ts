@@ -177,9 +177,9 @@ export async function fixturesFromData(): Promise<FixtureSet> {
  * - ground truth: each fresh Article → the march Story it eventually
  *   founded.
  *
- * The pinned Story ids are archive facts; a wipe-and-rebuild of data/
- * re-rolls them, and this builder then throws — re-pin deliberately
- * (the no-compat rule: prefer an explicit update over tolerant readers).
+ * The pinned Story ids are archive facts; if the archive ever re-rolls
+ * them (ADR-0047: it is never wiped, so only a migration could), this
+ * builder throws — re-pin deliberately rather than tolerate both ids.
  */
 export const DEADLOCK_INSTANT = '2026-10-24T23:01:20.223Z';
 /** The magnet: the administrative-court ruling on the Paris march route,

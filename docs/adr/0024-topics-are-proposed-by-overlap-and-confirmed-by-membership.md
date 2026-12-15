@@ -1,5 +1,7 @@
 # Topics are proposed by headline overlap and confirmed by Membership
 
+Amended by ADR-0047: the « POC rule » it cites (no backward compatibility, wipe and rebuild) no longer holds; data shapes change by forward migration.
+
 The Title pass (ADR-0023) needs, for every new Story, the previous
 **Episode**: the most headline-similar Story on disk (token overlap ≥ 0.25).
 A backtest of that mechanism over the whole archive — 5 days,
