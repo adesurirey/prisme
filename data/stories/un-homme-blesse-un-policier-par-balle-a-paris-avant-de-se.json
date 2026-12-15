@@ -6,6 +6,18 @@
   "storyDay": "2026-12-14",
   "articles": [
     {
+      "id": "89480b62e75c",
+      "outletId": "20-minutes",
+      "headline": "Paris : Un policier blessé dans une fusillade en plein Paris, le tireur s’est suicidé",
+      "url": "https://www.20minutes.fr/faits_divers/faits-divers-paris/4270084-20261215-paris-policier-blesse-fusillade-plein-paris-tireur-suicide?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-14T23:02:04.000Z",
+      "imageUrl": "https://img.20mn.fr/mKA9KNpMQEuDS9UXGLZqbCk/1200x768_des-policiers-securisent-le-perimetre-suite-a-une-fusillade-a-paris-le-lundi-14-decembre-2026-ap-photo-teresa-suarez-ena111-26348814996207-2612142351",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "aca029474cb4",
       "outletId": "le-figaro",
       "headline": "Paris : un homme tire sur un policier avant de se suicider, sur fond de différend familial",
@@ -37,9 +49,10 @@
       "publishedAt": "2026-12-14T22:45:58.000Z",
       "imageUrl": "https://img.lemde.fr/2021/01/28/290/0/3799/1899/644/322/60/0/3af8014_5109267-01-06.jpg",
       "photoCredit": "PHILIPPE DESMAZES / AFP",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "d88b24919452",
@@ -125,16 +138,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797202800000,
-      "end": 1797206400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797206400000,
       "end": 1797210000000,
@@ -364,6 +367,41 @@
         "droite": 2
       },
       "total": 8
+    },
+    {
+      "start": 1797289200000,
+      "end": 1797292800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un homme a blessé par balle un policier dans le 10e arrondissement de Paris lundi soir avant de se suicider dans son véhicule.",
+      "L'enquête privilégie la piste d'un différend conjugal et écarte pour l'instant toute motivation terroriste.",
+      "Le tireur avait auparavant cherché à s'en prendre à sa compagne."
+    ],
+    "centre": [
+      "Une fusillade a éclaté dans le secteur de Strasbourg-Saint-Denis, au cœur du 10e arrondissement de la capitale.",
+      "Un policier a été touché par balle à la suite d'un différend familial impliquant le suspect.",
+      "L'assaillant a retourné son arme contre lui et est décédé après ces tirs."
+    ],
+    "droite": [
+      "Un important dispositif policier a été déployé dans le 10e arrondissement de Paris après des coups de feu.",
+      "Un agent de police a été blessé à la main et au visage lors de cette intervention.",
+      "L'individu s'est suicidé après avoir menacé sa compagne dans un appartement et tiré sur les forces de l'ordre en fuyant."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur l'exclusion rapide de la piste terroriste au profit d'un contexte de violences conjugales.",
+    "Le centre livre un récit factuel et centré sur le déroulement géographique et temporel des tirs dans le quartier de Strasbourg-Saint-Denis.",
+    "La droite insiste particulièrement sur la dangerosité de la fuite du suspect et sur la description précise des blessures subies par le policier."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 11,
+  "summarizedAt": "2026-12-15T00:01:40.366Z"
 }
