@@ -124,7 +124,7 @@ The at-most-20 top-ranked Stories per build that gain a Summaries call — and o
 _Avoid_: Edition size, story cap
 
 **Archive**:
-A dated page (`/archives/<date>/`) rendered at build time from the permanent Story files of that day — the day's record, not a snapshot of the Edition.
+Every Story that ever entered the Edition, with its page and its record, kept reachable forever (ADR-0005, ADR-0042, ADR-0047). The product's memory, not a snapshot of the Edition.
 _Avoid_: Snapshot, backup
 
 **Coverage chronology**:

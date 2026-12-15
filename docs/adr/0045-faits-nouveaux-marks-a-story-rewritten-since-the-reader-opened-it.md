@@ -43,12 +43,12 @@ reader, so that per-reader answer has to be computed on the device.
 
 - **Coverage gains since the last visit, capped to three**: the first
   rule. Uncapped, the first visit of a day badged nearly every Story (81 %
-  at worst). Its floor of two Outlets silenced exactly the young Stories
-  where most happens, and a scaled threshold is a better scarcity
+  at worst). Its floor of two Outlets silenced young Stories, and a scaled threshold is a better scarcity
   mechanism than a cap.
 - **A « Nouveau » badge and a count pill for Stories absent from the last
   visit**: newness belongs in a list, not a marker. The chronological
-  sort Tout does that job (ADR-0028).
+  sort Tout does that job (ADR-0028). The research behind the marker is
+  in `docs/research/new-stories-benchmark.md`.
 - **Article growth of at least 25 % as a client-side guess**: only an
   approximation of "re-summarized". A rewrite without that growth went
   unmarked, and growth whose rewrite missed the budget badged falsely.
@@ -56,8 +56,6 @@ reader, so that per-reader answer has to be computed on the device.
   within any 24 h, yet the count rule showed 1 badge after a 4 h absence
   and 0 after 24 h, the inverse of what a returning reader should see.
   The recorded `summarizedAt` replaced it.
-- **A per-reader « Nouveau » marker**: the research behind it is in
-  `docs/research/new-stories-benchmark.md`.
 - **A 4-hour baseline TTL**: a reader gone longer saw nothing. Comparing
   two recorded instants never goes stale.
 - **Every card on a visited list counts as a sighting**: most badges
