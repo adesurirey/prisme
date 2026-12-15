@@ -232,7 +232,7 @@ export const RATE_LIMIT_BACKOFF_MS = 45_000;
  * plain 1 s retry, so 503 gets its own exponential schedule — one wait per
  * retry, ~2.6 min worst case across three retries (2026-11-05 mitigation).
  * Still bounded: a sustained outage exhausts the schedule and fails the
- * build (ADR-0005, as amended). */
+ * build (ADR-0005). */
 export const UNAVAILABLE_BACKOFF_MS = [5_000, 30_000, 120_000] as const;
 /** Other retryable hiccups (5xx besides 503, network) keep the short retry
  * pause. */
@@ -326,7 +326,7 @@ export function geminiGroupingModel(
             }
             // 401/403 and the like are config errors: fail fast, no retry.
             // Anything still failing after its retries throws: a failed
-            // Grouping call fails the build (ADR-0005, as amended).
+            // Grouping call fails the build (ADR-0005).
             const error = new Error(
               `${label} HTTP ${response.status}: ${text.slice(0, 200)}`,
             );
@@ -416,7 +416,7 @@ export function geminiGroupingModel(
 
 /**
  * The production grouping model, from GEMINI_API_KEY. Null when the key is
- * absent — the caller fails the build (ADR-0005, as amended: a degraded
+ * absent — the caller fails the build (ADR-0005: a degraded
  * grouping corrupts the archive with singletons that never re-merge).
  */
 export function groupingModelFromEnv(): GroupingModel | null {

@@ -95,7 +95,7 @@ const CONCURRENCY = 4;
  * failed feed: never dropped because the model hiccupped). A thrown error is
  * handled exactly like an invalid answer: logged, article unclassified. But
  * when every fresh classification fails — the model is down, not one answer
- * came back — the build fails (ADR-0005, as amended in issue #40): a silent
+ * came back — the build fails (ADR-0005, issue #40): a silent
  * total failure looks exactly like a slow day and is never retried.
  */
 export async function classifyNewArticles(
@@ -134,7 +134,7 @@ export async function classifyNewArticles(
       console.warn(`Classification failed: ${article.id} — kept without kind.`);
     }
   });
-  // Total failure (ADR-0005, as amended): not one fresh Article got an
+  // Total failure (ADR-0005): not one fresh Article got an
   // answer. Isolated failures (some succeeded) never reach this path.
   if (isTotalFailure(attempts, failures))
     throw new Error(

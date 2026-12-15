@@ -37,7 +37,7 @@ try {
 // The once-in-Edition Story URLs (ADR-0042): a Story page is indexed —
 // here in the sitemap, on the page itself via noindex
 // ([date]/[slug].astro) — only once the Story has entered the Edition
-// (`everInEdition`, sticky, ADR-0005 as amended by issue #75). Those
+// (`everInEdition`, sticky, ADR-0005, issue #75). Those
 // pages are permanent; every other Story page is a transient the
 // end-of-run cleanup deletes within ~72 h of birth, and the sitemap
 // must not advertise URLs we plan to 404. Merge-redirect stubs (dead

@@ -12,7 +12,7 @@ afterEach(() => {
 });
 
 describe('resolveModels', () => {
-  it('fails the build up front when GEMINI_API_KEY is missing (ADR-0005, as amended)', () => {
+  it('fails the build up front when GEMINI_API_KEY is missing (ADR-0005)', () => {
     vi.stubEnv('GEMINI_API_KEY', '');
     vi.stubEnv('OPENROUTER_API_KEY', 'o');
     expect(() => resolveModels()).toThrow(/GEMINI_API_KEY is not set/);

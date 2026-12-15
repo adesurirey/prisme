@@ -53,7 +53,7 @@ function section(emoji: string, title: string): void {
 }
 
 export async function runEdition(): Promise<Edition> {
-  // Model policy (ADR-0005, as amended in issue #40): resolveModels decides
+  // Model policy (ADR-0005, issue #40): resolveModels decides
   // what is live, what degrades, and what fails — see policy.ts. Failing the
   // build up front happens here, before anything is collected or written —
   // the old degrade-to-singletons path corrupted the archive permanently;
@@ -86,7 +86,7 @@ export async function runEdition(): Promise<Edition> {
   // Incremental classification (issue #4): only new ids hit the model; the
   // winner comes from OPENROUTER_API_KEY. Without the key, Articles stay
   // unclassified — a safe, retried degrade. With the key, a build where
-  // every fresh classification fails throws (ADR-0005, as amended).
+  // every fresh classification fails throws (ADR-0005).
   const model = models.decision.model;
   if (model == null) {
     console.warn(models.decision.note);

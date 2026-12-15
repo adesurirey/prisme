@@ -11,7 +11,7 @@ import type { TitlePassModel } from './title-pass.ts';
 import { titlePassModelFromEnv } from './title-pass.ts';
 
 /**
- * The fail-vs-degrade policy (ADR-0005, as amended in issue #40), in one
+ * The fail-vs-degrade policy (ADR-0005, issue #40), in one
  * table. To answer "what happens when a model is unavailable", read this
  * file — nowhere else.
  *
@@ -78,7 +78,7 @@ export interface ModelPolicy {
 export function resolveModels(): ModelPolicy {
   if (!process.env.GEMINI_API_KEY)
     throw new Error(
-      'GEMINI_API_KEY is not set — Grouping would degrade to one-Article Stories; failing the build (ADR-0005, as amended).',
+      'GEMINI_API_KEY is not set — Grouping would degrade to one-Article Stories; failing the build (ADR-0005).',
     );
   const grouping = groupingModelFromEnv()!;
   const summaries = summariesModelFromEnv()!;

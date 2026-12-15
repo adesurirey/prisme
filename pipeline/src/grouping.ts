@@ -18,7 +18,7 @@
  * Article about the same event starts a new Story (its Episode,
  * ADR-0018). Its full Article history is kept forever (ADR-0005).
  *
- * Failure policy (ADR-0005, as amended in issue #40): a failed Grouping
+ * Failure policy (ADR-0005, issue #40): a failed Grouping
  * call — HTTP, unparseable after retries, or a missing key — fails the
  * build: nothing is written, the last committed Edition stays live. A merge
  * into an existing Story is only allowed when a Jev Membership check says
@@ -858,7 +858,7 @@ export async function groupStories(
     // would leave (ADR-0012 removed the budget).
     const absorbedInto = new Map<string, string>();
     // The Membership gate owns the verdict ledger and the
-    // attempt/failure counters (ADR-0005, as amended; the budget is gone,
+    // attempt/failure counters (ADR-0005; the budget is gone,
     // ADR-0012). Which pairs to ask stays here — guard checks first, then
     // merge pairs by headline overlap. A missing OPENROUTER_API_KEY
     // arrives as the declared fail-when-pending adapter (policy.ts): every
@@ -1051,7 +1051,7 @@ export async function groupStories(
       });
     }
 
-    // Total failure (ADR-0005, as amended): when not a single Membership
+    // Total failure (ADR-0005): when not a single Membership
     // check answered — the checker down, or missing with checks pending —
     // the build fails. Nothing has been written yet, and isolated failures
     // (some checks answered) never reach this path.
