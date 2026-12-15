@@ -1,10 +1,33 @@
 {
   "id": "edfb32cdf0ae",
   "slug": "la-presidente-par-interim-du-venezuela-gracie-1-200-personnes",
-  "title": "La présidente par intérim du Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+  "title": "Le Venezuela gracie 1 200 personnes dont des prisonniers politiques",
   "createdAt": "2026-12-15T03:01:37.068Z",
   "storyDay": "2026-12-15",
   "articles": [
+    {
+      "id": "5bedac9aa724",
+      "outletId": "le-parisien",
+      "headline": "« Un système qui confondait pauvreté et délit » : sous pression des États-Unis, le Venezuela gracie 1200 personnes",
+      "url": "https://www.leparisien.fr/international/venezuela/un-systeme-qui-confondait-pauvrete-et-delit-sous-pression-des-etats-unis-le-venezuela-gracie-1200-personnes-15-12-2026-KVAOOV6BWRDBZJE3ZSQBE773SU.php",
+      "publishedAt": "2026-12-15T04:01:31.829Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "6a4c603fbd6b",
+      "outletId": "ouest-france",
+      "headline": "La présidente du Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+      "url": "https://www.ouest-france.fr/monde/venezuela/la-presidente-du-venezuela-gracie-1-200-personnes-dont-des-prisonniers-politiques-0194b326-f822-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-15T03:43:02.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGQ0Yzc1ZDcwOWZjZjZlMGU0YTI1MDE0ZmE2YjdjNmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7b70b515ce90cc4fb30fadb2ec4297aa85795d8f52b7d42cd3a7737022a7b39d",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "d02168300d3b",
       "outletId": "le-monde",
@@ -42,30 +65,10 @@
     }
   ],
   "topicId": "edfb32cdf0ae",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797217200000,
-      "end": 1797220800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797220800000,
-      "end": 1797224400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797224400000,
       "end": 1797228000000,
@@ -285,6 +288,50 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1797303600000,
+      "end": 1797307200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1797307200000,
+      "end": 1797310800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La présidente par intérim Delcy Rodriguez a signé une grâce présidentielle concernant 1 200 personnes, incluant des prisonniers politiques et des militaires.",
+      "Environ 300 personnes détenues vont être libérées, tandis que les autres concernés écopent de mesures de liberté surveillée.",
+      "La liste nominative des individus bénéficiant de cette mesure n'a pas été rendue publique par les autorités."
+    ],
+    "centre": [
+      "La présidente par intérim Delcy Rodriguez a annoncé la grâce de 1 200 personnes, combinant libérations de prisonniers et mesures de liberté surveillée.",
+      "Cette mesure d'envergure, qualifiée de démarche de réconciliation politique, intervient moins d'un an après la capture et la destitution de Nicolás Maduro.",
+      "Le Parisien souligne que cette décision intervient sous la pression des États-Unis et met fin à un système qui confondait pauvreté et délit."
+    ],
+    "droite": [
+      "La présidente par intérim Delcy Rodriguez a annoncé une grâce présidentielle pour 1 200 personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique.",
+      "Le Figaro précise que sur ce total, environ 300 bénéficiaires sont actuellement incarcérés, les autres étant soumis à des peines alternatives à la prison ou à une liberté surveillée."
+    ]
+  },
+  "differences": [
+    "Le camp gauche privilégie un compte-rendu centré sur les modalités d'application de la mesure et l'absence de publication de la liste nominative.",
+    "Le camp centre insiste sur le contexte géopolitique et la volonté affichée de réconciliation politique un an après la chute de Nicolás Maduro.",
+    "Le camp droite adopte un angle strictement factuel et institutionnel en détaillant la nature judiciaire des peines et des mesures alternatives."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-15T04:01:31.829Z"
 }
