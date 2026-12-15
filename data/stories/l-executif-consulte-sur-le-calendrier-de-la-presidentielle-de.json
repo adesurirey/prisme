@@ -1,10 +1,31 @@
 {
   "id": "4cdc2baaa9a8",
   "slug": "l-executif-consulte-sur-le-calendrier-de-la-presidentielle-de",
-  "title": "Présidentielle 2027 : l'exécutif consulte les formations politiques sur un possible changement des dates du scrutin",
+  "title": "Le ministre de l'Intérieur consulte les formations politiques sur un possible changement des dates de la présidentielle 2027",
   "createdAt": "2026-12-15T05:01:41.618Z",
   "storyDay": "2026-12-15",
   "articles": [
+    {
+      "id": "0b147f6dcc5a",
+      "outletId": "le-parisien",
+      "headline": "DIRECT. Présidentielle 2027 : Nuñez consulte les formations politiques sur les dates du scrutin, Marine Tondelier en meeting à Lille avec LFI ce mardi soir",
+      "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
+      "publishedAt": "2026-12-15T07:01:32.810Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "live",
+      "section": "politics"
+    },
+    {
+      "id": "5f29832ca0dc",
+      "outletId": "liberation",
+      "headline": "EN DIRECT – Présidentielle 2027 : les dates de l’élection discutées ce mardi au ministère de l’Intérieur",
+      "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
+      "publishedAt": "2026-12-15T06:10:11.000Z",
+      "frontPage": false,
+      "kind": "live",
+      "section": "politics"
+    },
     {
       "id": "04ed109c253c",
       "outletId": "le-parisien",
@@ -76,20 +97,10 @@
     }
   ],
   "topicId": "ce72308fe832",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797231600000,
-      "end": 1797235200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797235200000,
       "end": 1797238800000,
@@ -314,11 +325,42 @@
       "start": 1797314400000,
       "end": 1797318000000,
       "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1797318000000,
+      "end": 1797321600000,
+      "counts": {
         "gauche": 0,
         "centre": 1,
         "droite": 0
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le ministre de l'Intérieur Laurent Nuñez organise des consultations au ministère pour discuter d'un éventuel report des dates de l'élection présidentielle de 2027.",
+      "Le scrutin est actuellement planifié les 18 avril et 2 mai 2027, ce qui place le second tour au lendemain des défilés syndicaux du 1er-Mai.",
+      "Une grande partie des formations politiques demande d'avancer le calendrier électoral d'une semaine afin d'éviter cette coïncidence calendaire.",
+      "La France insoumise et le Rassemblement national se distinguent en ne réclamant pas cette modification des dates."
+    ],
+    "centre": [
+      "Le ministre de l'Intérieur Laurent Nuñez entame des discussions avec les partis politiques concernant le calendrier du scrutin présidentiel de 2027.",
+      "Les dates initiales fixent le premier tour au 18 avril et le second au 2 mai 2027, tombant juste après la fête du Travail.",
+      "Plusieurs candidats déclarés ainsi que Gérard Larcher, président du Sénat, soutiennent l'idée d'avancer l'élection d'une semaine.",
+      "Les discussions mettent en lumière de fortes contraintes techniques et politiques limitant les options de repli pour modifier le calendrier."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur l'opposition des partis et détaille les divergences stratégiques entre les forces politiques face à la consultation ministérielle.",
+    "Le centre privilégie une approche institutionnelle en insistant sur l'émergence d'un consensus technique et politique autour d'un avancement du calendrier."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-15T07:01:32.810Z"
 }

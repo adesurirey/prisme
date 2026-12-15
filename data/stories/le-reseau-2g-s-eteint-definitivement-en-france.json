@@ -6,6 +6,16 @@
   "storyDay": "2026-12-15",
   "articles": [
     {
+      "id": "fbe92a54513d",
+      "outletId": "liberation",
+      "headline": "«Obsolète» mais encore utilisé, le réseau 2G s’éteint définitivement en France ce mardi",
+      "url": "https://www.liberation.fr/economie/obsolete-mais-encore-utilise-le-reseau-2g-seteint-definitivement-en-france-ce-mardi-20261215_OLIEPRM7VFHVTLCUUK4DOFLMHU/",
+      "publishedAt": "2026-12-15T06:47:05.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "0564f052a156",
       "outletId": "le-figaro",
       "headline": "Encore utilisé dans certains ascenseurs, le réseau mobile 2G définitivement éteint ce mardi",
@@ -13,10 +23,21 @@
       "publishedAt": "2026-12-15T06:00:33.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/orig/2026/12/15/34cace4e5fc7cfbf66df21f980f78ad1d53eb052628d22bb13bbe0c34f72bfd0.JPG",
       "photoCredit": "ADOBE STOCK",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
+    },
+    {
+      "id": "6e9a395edea3",
+      "outletId": "europe-1",
+      "headline": "Le réseau 2G s'éteint définitivement mardi",
+      "url": "https://www.europe1.fr/technologies/le-reseau-2g-seteint-definitivement-mardi-1258175?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-15T05:42:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/15/06/afp_20260413_hl_fmoreau_3128889_v1_highres_francetelephonerelayantenna_2_6b20d39fe2b94.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
     },
     {
       "id": "c571f5ebf928",
@@ -56,7 +77,7 @@
     }
   ],
   "topicId": "81aaea4e84a9",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "science",
   "everInEdition": true,
   "activity": [
@@ -286,19 +307,19 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 1
+        "droite": 2
       },
-      "total": 1
+      "total": 2
     },
     {
       "start": 1797314400000,
       "end": 1797318000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 0,
         "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ]
 }
