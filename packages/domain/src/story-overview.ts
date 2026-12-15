@@ -40,7 +40,7 @@ export interface StoryOverview {
    *  Photo credit line and the cover Article's URL. Present exactly when
    *  there is a cover — what every hero and thumbnail draws. */
   coverImage: DisplayableImage | undefined;
-  /** Founding instant (ADR-0026), the clock of the Story's age;
+  /** Founding instant (ADR-0027), the clock of the Story's age;
    *  undefined without a dated Article. */
   founded: number | undefined;
 }

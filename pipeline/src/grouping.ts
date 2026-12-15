@@ -4,13 +4,13 @@
  * sticky), and only new Articles — under 24 hours old, absent from every
  * Story — are assigned, by the Grouping model, to a live Story or a new one.
  *
- * A Story ingests until silence, bounded by a ceiling (ADR-0027, ADR-0033):
+ * A Story ingests until silence, bounded by a ceiling (ADR-0027):
  * the Ingestion window is
  * `[founding, min(max(founding + 24h, newest + 12h), founding + 72h)]` in
  * instant arithmetic, where the founding instant is the earliest
  * `publishedAt` among the Story's Articles and the newest its latest —
  * both derived on demand, never stored. Every Story keeps at least its
- * full day (ADR-0026's floor); each Article that joins extends it by 12
+ * full day (ADR-0027's floor); each Article that joins extends it by 12
  * hours while that is later than founding + 24h, and no window runs past
  * founding + 72h however continuous the coverage. A Story whose window
  * has closed has frozen:
@@ -18,7 +18,7 @@
  * Article about the same event starts a new Story (its Episode,
  * ADR-0018). Its full Article history is kept forever (ADR-0005).
  *
- * Failure policy (ADR-0005, as amended in issue #40): a failed Grouping
+ * Failure policy (ADR-0005, issue #40): a failed Grouping
  * call — HTTP, unparseable after retries, or a missing key — fails the
  * build: nothing is written, the last committed Edition stays live. A merge
  * into an existing Story is only allowed when a Jev Membership check says
@@ -29,7 +29,7 @@
  * gate's dedup ledger bounds every (Article, Story) pair to one check, so
  * the count is finite by construction (ADR-0012).
  *
- * Birth policy (ADR-0015, amended by ADR-0027): a Story is created only
+ * Birth policy (ADR-0015): a Story is created only
  * with at least two Articles from at least two distinct Outlets (an
  * Opinion piece counts, ADR-0011). An Article that matches nothing, whose
  * Membership check is refused or isolated-failed, or whose target is
@@ -170,7 +170,7 @@ function freshArticles(
   );
 }
 
-/** The birth minimum (ADR-0015, amended by ADR-0027): a Story is born only
+/** The birth minimum (ADR-0015): a Story is born only
  * from at least two Articles from at least two distinct Outlets — an
  * Opinion piece counts toward the birth like any Article (ADR-0011). The
  * Grouping model never sees Outlet ids (ADR-0003), so the Outlet dimension
@@ -346,7 +346,7 @@ export function latestHeadlines(
 }
 
 /** The founding anchor: the earliest member's headline and Paris day,
- * derived on demand like the founding instant (ADR-0026) — the stable
+ * derived on demand like the founding instant (ADR-0027) — the stable
  * event reference every model input labels explicitly. The recency- and
  * overlap-ranked views (latestHeadlines, memberDigest) follow the Story's
  * latest sub-thread, so a multi-day Story presented herself to the models
@@ -483,7 +483,9 @@ export const EPISODE_MIN_OVERLAP = 0.25;
  * match compounds into a permanent wrong thread. Generous against the
  * observed 0–3 day range of true links, so sagas that breathe (weekend
  * pauses) keep their thread; revised by the episode backtest as the archive
- * grows. An event resuming after the window founds a new Topic. */
+ * grows. An event resuming after the window founds a new Topic. Must stay well
+ * above the 72 h Ingestion ceiling (ADR-0027): an Episode born after a
+ * ceiling freeze has to find its Topic. */
 export const EPISODE_MAX_AGE_DAYS = 7;
 
 /** The oldest storyDay an episode may have for a birth of `day`. */
@@ -665,8 +667,7 @@ export async function groupStories(
   const liveSorted = () =>
     stories.filter((s) => isLive(s, now)).sort(byNewestArticle);
 
-  /** The belonging rule (ADR-0026, extended by ADR-0027, bounded by
-   * ADR-0033): an Article joins a Story iff its publishedAt falls inside
+  /** The belonging rule (ADR-0027): an Article joins a Story iff its publishedAt falls inside
    * the Story's Ingestion window
    * `[founding, min(max(founding + 24h, newest + 12h), founding + 72h)]`
    * — strictly, with no pre-founding Articles. */
@@ -704,7 +705,7 @@ export async function groupStories(
   };
 
   // Note: a Story is never born from a single Article or a single Outlet's
-  // Articles (ADR-0015, ADR-0027) — newStory is only called for
+  // Articles (ADR-0015) — newStory is only called for
   // model-proposed keys, and the birth minimum is enforced by the drop pass
   // and invariant below. Title and slug are deferred to the Title pass: the
   // slug derives from the final title (ADR-0023), so a birth carries
@@ -790,13 +791,13 @@ export async function groupStories(
     }
 
     // A Story is born on the Publication day of its founding Article,
-    // fixed at creation (ADR-0017). An Article collected at 00:10 that was
+    // fixed at creation (ADR-0027). An Article collected at 00:10 that was
     // published 23:50 the day before founds a Story of the day before. A
     // key no Article claimed never births a Story at all: the day can only
     // come from a founding Article, so there is nothing to create and
     // nothing to drop later (ADR-0015). Nothing downstream references a
     // founderless key — every lookup is gated on keyMembers having claimed
-    // it. The founding instant (ADR-0026) is the earliest publishedAt
+    // it. The founding instant (ADR-0027) is the earliest publishedAt
     // among the key's claimed Articles — not the first-claimed member:
     // `fresh` is newest-first (collect.ts), so the earliest-published
     // member anchors the window and the Story day, and every later join
@@ -811,7 +812,7 @@ export async function groupStories(
       const members = keyMembers.get(ns.key);
       if (members == null || members.length === 0) continue;
       // The founding instant is THE one computation — the same
-      // foundingInstant the window arithmetic runs on (ADR-0026).
+      // foundingInstant the window arithmetic runs on (ADR-0027).
       const founding = foundingInstant({ articles: members });
       if (founding == null) continue;
       keyStories.set(
@@ -821,7 +822,7 @@ export async function groupStories(
       keyFounding.set(ns.key, founding);
     }
 
-    // The belonging rule (ADR-0026, ADR-0027, ADR-0033) filters each
+    // The belonging rule (ADR-0027) filters each
     // key's members to the founding's Ingestion window at claim time:
     // nothing precedes the founding — it is the earliest member — and the
     // close, min(max(founding + 24h, newest + 12h), founding + 72h), is at
@@ -831,9 +832,8 @@ export async function groupStories(
     // the rule's guard. Against an existing Story the
     // strict lower bound does refuse: an Article published before that
     // Story's founding stays Unassigned — re-presented next build, never
-    // stored into the Story it matched (ADR-0017's 23h50 motivating
-    // example is the accepted cost: it orphans instead of joining a Story
-    // founded after it).
+    // stored into the Story it matched (an Article published 23:50 orphans
+    // instead of joining a Story founded at 23:55: the accepted cost).
     for (const [key, members] of keyMembers) {
       const founding = keyFounding.get(key);
       if (founding == null) continue;
@@ -860,7 +860,7 @@ export async function groupStories(
     // would leave (ADR-0012 removed the budget).
     const absorbedInto = new Map<string, string>();
     // The Membership gate owns the verdict ledger and the
-    // attempt/failure counters (ADR-0005, as amended; the budget is gone,
+    // attempt/failure counters (ADR-0005; the budget is gone,
     // ADR-0012). Which pairs to ask stays here — guard checks first, then
     // merge pairs by headline overlap. A missing OPENROUTER_API_KEY
     // arrives as the declared fail-when-pending adapter (policy.ts): every
@@ -1053,7 +1053,7 @@ export async function groupStories(
       });
     }
 
-    // Total failure (ADR-0005, as amended): when not a single Membership
+    // Total failure (ADR-0005): when not a single Membership
     // check answered — the checker down, or missing with checks pending —
     // the build fails. Nothing has been written yet, and isolated failures
     // (some checks answered) never reach this path.
@@ -1182,7 +1182,7 @@ export async function groupStories(
       );
 
     // Stories below the birth minimum are dropped before they ever
-    // publish (ADR-0015, amended by ADR-0027): no Article claimed (never
+    // publish (ADR-0015): no Article claimed (never
     // proposed), only the seed joined (its members were refused), or all
     // members from one Outlet — the Grouping model never sees Outlet ids,
     // so the Outlet dimension is enforced here. Their Articles are
@@ -1204,10 +1204,10 @@ export async function groupStories(
     // Articles — every unassigned Article retries next build (ADR-0015).
     if (orphans.length > 0)
       console.log(
-        `Grouping: ${orphans.length} article(s) left unassigned — no Story is born from fewer than two Articles or fewer than two Outlets (ADR-0015, ADR-0027); they retry next build.`,
+        `Grouping: ${orphans.length} article(s) left unassigned — no Story is born from fewer than two Articles or fewer than two Outlets (ADR-0015); they retry next build.`,
       );
 
-    // Invariant tripwire (ADR-0015, amended by ADR-0027): a Story born
+    // Invariant tripwire (ADR-0015): a Story born
     // this build always has at least two Articles from at least two
     // distinct Outlets. Unreachable while the drop pass above holds — its
     // job is to fail loudly if a future refactor reintroduces singleton or
@@ -1215,19 +1215,19 @@ export async function groupStories(
     for (const story of created) {
       if (!meetsBirthMinimum(story.articles))
         throw new Error(
-          `Birth minimum violated (ADR-0015, ADR-0027): Story ${story.id} was created with ${story.articles.length} Article(s) from ${new Set(story.articles.map((a) => a.outletId)).size} Outlet(s).`,
+          `Birth minimum violated (ADR-0015): Story ${story.id} was created with ${story.articles.length} Article(s) from ${new Set(story.articles.map((a) => a.outletId)).size} Outlet(s).`,
         );
     }
 
-    // The Story day is re-derived from the admitted Articles (ADR-0017,
+    // The Story day is re-derived from the admitted Articles (ADR-0027,
     // issue #142): newStory anchors the day on the claimed founding
     // instant — the earliest publishedAt among claimed members, taken
     // before any Membership verdict — so a claimed-then-refused member can
     // precede every admitted one and ghost-anchor the Story's public day
-    // (its URL and archive page) on an Article that never joined. Nothing
+    // (its URL) on an Article that never joined. Nothing
     // downstream has read the day yet (Topics resolve next, the Title pass
     // after), so re-fixing it from the final member set is still "fixed at
-    // creation" (ADR-0017).
+    // creation" (ADR-0027).
     for (const story of created) {
       const founding = foundingInstant(story);
       if (founding != null)
@@ -1246,7 +1246,7 @@ export async function groupStories(
 
     // The Title pass (ADR-0023): one call per build, after resolution —
     // births are titled at creation (the slug will derive from the title),
-    // and live Stories that grew enough may be re-titled. ADR-0027 gates
+    // and live Stories that grew enough may be re-titled. ADR-0023 gates
     // the retitle list on ≥ 25% growth since the Story's last title pass,
     // so titles of long-running Stories stop re-firing hourly; a gated
     // retitle, when it fires, still sees the Story's whole headline set —
@@ -1260,9 +1260,9 @@ export async function groupStories(
         headlines: story.articles.map((a) => a.headline),
         episode: episodeOf.get(story),
       }));
-    // The retitle gate (ADR-0027): the shared growth gate (grewAtLeast,
+    // The retitle gate (ADR-0023): the shared growth gate (grewAtLeast,
     // domain package) — the same arithmetic as the Summaries gate — a Story with
-    // no watermark yet (born before ADR-0027) passes once and is stamped
+    // no watermark yet (born before the gate existed) passes once and is stamped
     // below. Only the frequency is gated: the payload built below is the
     // whole headline set, never windowed or truncated.
     const retitled = [...changedStories]
@@ -1294,7 +1294,7 @@ export async function groupStories(
             `Title pass failed: no title for new Story key ${key} — a Story is never written untitled.`,
           );
         story.title = frenchTypography(title);
-        // The retitle watermark (ADR-0027): the pass titled this birth
+        // The retitle watermark (ADR-0023): the pass titled this birth
         // over its whole Article set — later retitles fire only on ≥ 25%
         // further growth from here.
         story.titledArticleCount = story.articles.length;
@@ -1314,7 +1314,7 @@ export async function groupStories(
       // The watermark is stamped for every Story the pass saw — a declined
       // retitle (the model kept the current title) passed over the whole
       // headline set too, so it re-enters only on ≥ 25% further growth,
-      // not next build (ADR-0027). Every stamped Story is in
+      // not next build (ADR-0023). Every stamped Story is in
       // changedStories, so the watermark rides the Story file out.
       for (const story of retitled)
         story.titledArticleCount = story.articles.length;

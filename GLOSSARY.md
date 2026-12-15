@@ -56,11 +56,11 @@ The neutral French name of a Story, written by the Title pass (ADR-0023) — nev
 _Avoid_: Story headline
 
 **Episode**:
-A later Story covering the same news event as an earlier one — the day-by-day continuation the reader follows from titles alone. A Story's Ingestion window closed, or the new development is a distinct fact: a new Episode is born (ADR-0017, ADR-0018), and the Title pass is shown the previous Episode's title — when its thread is confirmed, with the Topic's label — so the new one carries what changed (ADR-0023, ADR-0024).
+A later Story covering the same news event as an earlier one — the day-by-day continuation the reader follows from titles alone. A Story's Ingestion window closed, or the new development is a distinct fact: a new Episode is born (ADR-0018, ADR-0027), and the Title pass is shown the previous Episode's title — when its thread is confirmed, with the Topic's label — so the new one carries what changed (ADR-0023, ADR-0024).
 _Avoid_: Follow-up, part 2, sequel
 
 **Live Story**:
-A Story whose Ingestion window is open — at most 12 hours have passed since its newest Article, once that is later than 24 hours from the founding, and never more than 72 hours from the founding (ADR-0027, ADR-0033). Live Stories can gain Articles and appear in the Editions' windows (ADR-0022).
+A Story whose Ingestion window is open — at most 12 hours have passed since its newest Article, once that is later than 24 hours from the founding, and never more than 72 hours from the founding (ADR-0027). Live Stories can gain Articles and appear in the Edition (ADR-0028).
 _Avoid_: Active story, open story
 
 **Frozen Story**:
@@ -80,7 +80,7 @@ A yes/no check that decides whether an Article joins the Story the Grouping mode
 _Avoid_: Verification, noul check
 
 **Unassigned Article**:
-An Article this build matched with no Story: refused by a Membership check, mis-targeted, or left unmatched by the Grouping model. It is written to no Story file, so the next build presents it again as fresh. No Story is ever born from fewer than two Articles or fewer than two Outlets (ADR-0015, ADR-0027).
+An Article this build matched with no Story: refused by a Membership check, mis-targeted, or left unmatched by the Grouping model. It is written to no Story file, so the next build presents it again as fresh. No Story is ever born from fewer than two Articles or fewer than two Outlets (ADR-0015).
 _Avoid_: Orphan (use unassigned), rejected article, floating article
 
 **Section**:
@@ -88,27 +88,27 @@ The part of the news a Story belongs to: Politique, International, Économie, So
 _Avoid_: Category, rubric, topic
 
 **Edition**:
-A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0041): Tout (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page, ADR-0039) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories (ADR-0038); Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock (ADR-0027). Summaries are rationed to the top-ranked Stories, never visibility (ADR-0022).
+A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0028): Tout (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories; Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock. Summaries are rationed to the top-ranked Stories, never visibility (ADR-0006).
 _Avoid_: Issue, digest, daily, run
 
 **À la une**:
-The page the Editions live on — the h1 on every sort page, whatever the select is set to. The sort (Tout, Brûlant, Top) is a setting of that one page, never a second page name; back links always say « À la une » (ADR-0028, amended by ADR-0039).
+The page the Editions live on — the h1 on every sort page, whatever the select is set to. The sort (Tout, Brûlant, Top) is a setting of that one page, never a second page name; back links always say « À la une » (ADR-0028).
 _Avoid_: Home page, dashboard, the window names as page titles
 
 **Tout**:
-The chronological sort of À la une: every Story whose founding Article falls within the last 24 hours, newest first, uncapped — the window is the cap, the one list where scrolling to the end means having missed nothing (ADR-0029, widened to 24 h by ADR-0040; renamed Nouveau by ADR-0041, then Tout by its amendment). Successor of « En direct » and of the per-reader « Nouveau » marker (ADR-0020).
+The chronological sort of À la une: every Story whose founding Article falls within the last 24 hours, newest first, uncapped — the window is the cap, the one list where scrolling to the end means having missed nothing (ADR-0028). Its URL and code keys still say `nouveau`/`new`.
 _Avoid_: Live feed, newsfeed, breaking news
 
 **Brûlant**:
-The default sort of À la une and the home page: the last-24-hours pool — every Story with an Article in the window — re-ranked by in-window Coverage halved every six hours since the Story's newest in-window Article, then halved every eighteen hours since its founding (ADR-0036, its key extended and its name « Le fil » retired by ADR-0041), capped at the 25 best-ranked Stories (ADR-0038). Coverage makes a Story last, silence and age sink it.
+The default sort of À la une and the home page: the last-24-hours pool — every Story with an Article in the window — re-ranked by in-window Coverage halved every six hours since the Story's newest in-window Article, then halved every eighteen hours since its founding, capped at the 25 best-ranked Stories (ADR-0028). Coverage makes a Story last, silence and age sink it.
 _Avoid_: newsfeed, personalized feed, algo feed, hot list
 
 **Top**:
-The coverage sort of À la une: the last-24-hours pool ranked by in-window Coverage alone — how many Outlets treat each Story — capped at 25 (ADR-0038; renamed by ADR-0041 as the successor of « Aujourd'hui »). Where the press's weight lies, independent of recency inside the window.
+The coverage sort of À la une: the last-24-hours pool ranked by in-window Coverage alone — how many Outlets treat each Story — capped at 25 (ADR-0028). Where the press's weight lies, independent of recency inside the window.
 _Avoid_: Ranking, leaderboard, most-read
 
 **Story day**:
-The one Publication day (Europe/Paris) a Story belongs to — the day of its founding Article, fixed when the Story is created. It keys the Story's address, its archive page and the Episode age window; which Articles may join is governed by the Ingestion window, not by the day (ADR-0026, ADR-0027).
+The one Publication day (Europe/Paris) a Story belongs to — the day of its founding Article, fixed when the Story is created. It keys the Story's address and the Episode age window; which Articles may join is governed by the Ingestion window, not by the day (ADR-0027).
 _Avoid_: Story date, day of the story
 
 **Story address**:
@@ -116,15 +116,15 @@ Where a Story is published, from its Story day and slug: its page `/<storyDay>/<
 _Avoid_: Story URL (only for the absolute `https://leprisme.info/…` form), story path
 
 **Ingestion window**:
-The period, from a Story's founding, during which the Story still accepts Articles: `[founding, min(max(founding + 24h, newest + 12h), founding + 72h)]` in instant arithmetic, where the founding instant is the earliest `publishedAt` among its Articles and the newest its latest (ADR-0027, ADR-0033). Every Story gets at least one full day; while coverage continues, each new Article extends the Story by 12 hours — but no Story ingests past 72 hours from its founding, however continuous the coverage. A silence longer than the extension, or the ceiling, closes the Story, permanently.
+The period, from a Story's founding, during which the Story still accepts Articles: `[founding, min(max(founding + 24h, newest + 12h), founding + 72h)]` in instant arithmetic, where the founding instant is the earliest `publishedAt` among its Articles and the newest its latest (ADR-0027). Every Story gets at least one full day; while coverage continues, each new Article extends the Story by 12 hours — but no Story ingests past 72 hours from its founding, however continuous the coverage. A silence longer than the extension, or the ceiling, closes the Story, permanently.
 _Avoid_: Grace period, closing time, 06:00 rule
 
 **Summaries budget**:
-The at-most-20 top-ranked Stories per build that gain a Summaries call — and only when a Story grew at least 25 % since its last pass, or has never been summarized (ADR-0022, ADR-0027; derived from the Gemini free tier's daily quota). A Story outside the budget, or below the growth gate, keeps its existing summary as-is.
+The at-most-20 top-ranked Stories per build that gain a Summaries call — and only when a Story grew at least 25 % since its last pass, or has never been summarized (ADR-0006; derived from the Gemini free tier's daily quota). A Story outside the budget, or below the growth gate, keeps its existing summary as-is.
 _Avoid_: Edition size, story cap
 
 **Archive**:
-A dated page (`/archives/<date>/`) rendered at build time from the permanent Story files of that day — the day's record, not a snapshot of the Edition.
+Every Story that ever entered the Edition, with its page and its record, kept reachable forever (ADR-0005, ADR-0042, ADR-0047). The product's memory, not a snapshot of the Edition.
 _Avoid_: Snapshot, backup
 
 **Coverage chronology**:
@@ -132,7 +132,7 @@ The stacked chart on the Story page (reader-facing: « chronologie de couverture
 _Avoid_: Activity sparkline, histogram, chronologie
 
 **Trending Story**:
-A Story in the Edition that the returning reader is shown as « Faits nouveaux » because the Summaries pass re-synthesized it after the version that reader last read — the recorded fact (`summarizedAt`), however long the absence (ADR-0029 as amended by ADR-0031 and ADR-0045). Reading means opening the Story; seeing it in a list does not count. Uncapped; a Story the reader has never opened never trends, and opening it again clears the mark.
+A Story in the Edition that the returning reader is shown as « Faits nouveaux » because the Summaries pass re-synthesized it after the version that reader last read — the recorded fact (`summarizedAt`), however long the absence (ADR-0045). Reading means opening the Story; seeing it in a list does not count. Uncapped; a Story the reader has never opened never trends, and opening it again clears the mark.
 _Avoid_: Rising story, hot story, viral
 
 ### Reading a story

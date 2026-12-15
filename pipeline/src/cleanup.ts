@@ -3,8 +3,8 @@ import { isLive } from './liveness.ts';
 
 /**
  * The end-of-run cleanup decision (issue #75): a Story file is deleted iff
- * the Story is frozen (its Ingestion window is closed, ADR-0027 as
- * amended by ADR-0033 — silence past max(founding + 24h, newest + 12h)
+ * the Story is frozen (its Ingestion window is closed, ADR-0027 —
+ * silence past max(founding + 24h, newest + 12h)
  * or the founding + 72h ceiling, whichever is earlier; a Story frozen
  * with a 13-hour-old Article exists) and never entered the Edition
  * (`everInEdition` false or absent — treated as false: Stories written
@@ -21,7 +21,7 @@ import { isLive } from './liveness.ts';
  * Safe because indexation follows everInEdition (ADR-0042): a
  * not-yet-in-Edition Story page ships noindex and stays out of the
  * sitemap, and no indexed page links it — the home links only capped
- * Brûlant/Top members (spec #158), Nouveau is noindexed (ADR-0039) —
+ * Brûlant/Top members (spec #158), Nouveau is noindexed (ADR-0028) —
  * so deleting the file 404s a URL that was never indexed.
  */
 export function slugsToDelete(stories: Story[], now: Date): Set<string> {

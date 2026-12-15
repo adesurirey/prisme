@@ -1,6 +1,5 @@
 /**
- * The « Nouveau » sort's copy (issue #137, ADR-0029, widened by
- * ADR-0040): the window's temporal anchor and the empty-state line.
+ * The « Nouveau » sort's copy (issue #137, ADR-0028): the window's temporal anchor and the empty-state line.
  * One module so the header anchor and the empty state cannot drift
  * apart — the empty state must name the same window the anchor
  * promises, plus the last collection time, because an empty page on

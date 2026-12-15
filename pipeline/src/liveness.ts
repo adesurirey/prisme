@@ -2,36 +2,32 @@ import type { Story } from '@prisme/domain';
 import { foundingInstant, newestInstant, parseInstant } from '@prisme/domain';
 
 /**
- * The windows (ADR-0027, superseding ADR-0026's one-constant rule): what a
- * build collects from the feeds and how long a Story ingests are separate
- * product decisions, each with its own constant — the « one product
- * decision, one constant » equation of ADR-0026's era is gone.
+ * The windows (ADR-0027): what a build collects from the feeds and how
+ * long a Story ingests are separate product decisions, each with its own
+ * constant.
  * `collect.ts`/`feeds.ts` (what a build collects) and `grouping.ts` (what
  * ingests) agree with this module by construction. The Edition's rolling
- * windows (ADR-0027) no longer read liveness: ranking.ts owns their lengths
+ * windows (ADR-0028) don't read liveness: ranking.ts owns their lengths
  * as its own constants.
  *
- * The Ingestion window (ADR-0027, as amended by ADR-0033, superseding
- * ADR-0026's `[founding, founding + 24h]`, itself superseding ADR-0017's
- * Publication-day + 06:00 grace window) is
+ * The Ingestion window (ADR-0027) is
  * `[founding, min(max(founding + 24h, newest + 12h), founding + 72h)]` in
  * instant arithmetic: the founding instant is the earliest `publishedAt`
  * among the Story's Articles and the newest its latest — both derived on
  * demand, never stored (they live in the domain package,
- * `foundingInstant`/`newestInstant`, shared with the Edition's « En
- * direct » key). The floor term keeps ADR-0026's guarantee — every Story
+ * `foundingInstant`/`newestInstant`, shared with the Edition's Tout
+ * key). The floor term guarantees every Story
  * at least one full day, evening Stories their overnight cycle; the
  * silence term extends the Story while coverage continues — each new
  * Article buys INGESTION_SILENCE_MS more hours — and a silence longer
  * than that closes the Story, permanently (ADR-0005): later coverage of
- * the same event births its Episode instead. The ceiling term (ADR-0033)
- * bounds the pathological tail: however continuous the coverage, no
+ * the same event births its Episode instead. The ceiling term bounds the pathological tail: however continuous the coverage, no
  * Story ingests past founding + 72h — later coverage of the same event
  * births an Episode that threads the Story's Topic (ADR-0018, ADR-0024).
  * No civil-date logic remains in the window rule, so DST transitions
  * cannot mis-time it; the Story day itself stays a Europe/Paris day
- * (paris-day.ts), fixed at creation for URLs, archive pages and the
- * Episode age window.
+ * (paris-day.ts), fixed at creation for URLs and the Episode age
+ * window.
  */
 
 /**
@@ -45,10 +41,10 @@ export const COLLECTION_WINDOW_MS = 24 * 60 * 60 * 1000;
 
 /**
  * The Ingestion window's floor (ADR-0027): the window is never shorter
- * than `founding + INGESTION_FLOOR_MS` — ADR-0026's guarantee that every
- * Story keeps at least one full day. The pure-rolling alternative (12h
- * from the newest alone) was measured and rejected: it froze 252 of 339
- * Stories earlier than the capped rule it replaced.
+ * than `founding + INGESTION_FLOOR_MS`, so every Story keeps at least one
+ * full day. The pure-rolling alternative (12h from the newest alone) was
+ * measured and rejected: it froze 252 of 339 Stories earlier than a
+ * fixed 24h window would.
  */
 export const INGESTION_FLOOR_MS = 24 * 60 * 60 * 1000;
 
@@ -60,7 +56,7 @@ export const INGESTION_FLOOR_MS = 24 * 60 * 60 * 1000;
 export const INGESTION_SILENCE_MS = 12 * 60 * 60 * 1000;
 
 /**
- * The ceiling (ADR-0033, amending ADR-0027): however continuous the
+ * The ceiling (ADR-0027): however continuous the
  * coverage, a Story's Ingestion window never runs past
  * `founding + INGESTION_CEILING_MS`. It governs only the pathological
  * tail — it binds only when the newest Article lands past
@@ -71,8 +67,8 @@ export const INGESTION_SILENCE_MS = 12 * 60 * 60 * 1000;
 export const INGESTION_CEILING_MS = 72 * 60 * 60 * 1000;
 
 /**
- * The instant the Ingestion window of `story` closes (ADR-0027, as
- * amended by ADR-0033): `min(max(founding + INGESTION_FLOOR_MS, newest +
+ * The instant the Ingestion window of `story` closes (ADR-0027):
+ * `min(max(founding + INGESTION_FLOOR_MS, newest +
  * INGESTION_SILENCE_MS), founding + INGESTION_CEILING_MS)`, in instant
  * arithmetic — never shorter than founding + 24h, never longer than
  * founding + 72h. undefined when the Story has no founding (no dated
@@ -94,7 +90,7 @@ export function ingestionWindowClosesAt(
 }
 
 /**
- * True while the Story still accepts Articles (ADR-0027, ADR-0033):
+ * True while the Story still accepts Articles (ADR-0027):
  * `founding ≤ now ≤ min(max(founding + 24h, newest + 12h), founding +
  * 72h)` — open at birth, sharp exit at the close.
  */
@@ -110,8 +106,7 @@ export function ingestionIsOpen(
 }
 
 /**
- * The belonging rule (ADR-0026, extended by ADR-0027, bounded by
- * ADR-0033): an Article may join the Story iff its `publishedAt` falls
+ * The belonging rule (ADR-0027): an Article may join the Story iff its `publishedAt` falls
  * inside the Story's Ingestion window — strictly, with no pre-founding
  * Articles, up to the close `min(max(founding + 24h, newest + 12h),
  * founding + 72h)`; an Article that joins in the silence regime extends
@@ -132,7 +127,7 @@ export function joinsIngestionWindow(
  * True when the Story is Live (GLOSSARY): its Ingestion window is open —
  * at most 12 hours since its newest Article, once that is later than 24
  * hours from the founding, and never more than 72 hours from the
- * founding (ADR-0027, ADR-0033).
+ * founding (ADR-0027).
  */
 export function isLive(story: Story, now: Date): boolean {
   return ingestionIsOpen(story, now);

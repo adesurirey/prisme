@@ -11,7 +11,7 @@ import { isLive } from './liveness.ts';
  * (cleanup.ts) keeps working. A missing flag counts as false (Stories written
  * before the flag existed). Frozen Stories are stamped only when they
  * rank into a capped sort this build — the windows span frozen Stories
- * (ADR-0027), and an unstamped capped member would be deleted by the
+ * (ADR-0028), and an unstamped capped member would be deleted by the
  * cleanup while still linked on a page. Otherwise frozen Stories are
  * passed through untouched: the stamp touches only this flag, never the
  * Story's content (ADR-0005) — same shape of reconciliation as

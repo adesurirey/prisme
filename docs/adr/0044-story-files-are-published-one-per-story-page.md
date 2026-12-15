@@ -1,15 +1,11 @@
 # Story files are published, one per Story page
 
-Decided 2026-12-01 (issue #208). Amends ADR-0043: its "never published"
-list no longer holds `data/stories/*.json`. Amended by ADR-0046: the
-Story's Share card, `/<storyDay>/<slug>.png`, ships from the same path
-set, and the build test allows it beside the JSON.
+Decided 2026-12-01 (issue #208).
 
 ## Context
 
-ADR-0043 kept the Story files off the site because the Edition's
-embedded lists "superseded" them. That holds only while the app never
-leaves the home lists. The web publishes a page for every Story file —
+At first the app read only the Stories embedded in `edition.json`
+(ADR-0043). That works only while the app never leaves the home lists. The web publishes a page for every Story file —
 Live Stories in the Edition, Live Stories below the cut, every Frozen
 Story that ever entered the Edition (ADR-0005) — about 1,800 pages,
 while the app could open only the ~70 Stories embedded in
@@ -24,7 +20,8 @@ dead end.
   `/<storyDay>/<slug>.json`: the Story file as-is, no second shape, no
   trimming — the app types it with `@prisme/domain` like the Edition.
 - **It is built by `astro build` itself**, from the same path set as the
-  HTML page (`storyStaticPaths`). The page and the JSON appear and
+  HTML page (`storyStaticPaths`), like the Story's Share card
+  `/<storyDay>/<slug>.png` (ADR-0046). The page and the JSON appear and
   disappear together: the never-in-Edition deletion rule (issue #75) and
   merges prune both. There is no second publication rule and the copy
   allowlist of ADR-0043 is unchanged.

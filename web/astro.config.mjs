@@ -37,7 +37,7 @@ try {
 // The once-in-Edition Story URLs (ADR-0042): a Story page is indexed —
 // here in the sitemap, on the page itself via noindex
 // ([date]/[slug].astro) — only once the Story has entered the Edition
-// (`everInEdition`, sticky, ADR-0005 as amended by issue #75). Those
+// (`everInEdition`, sticky, ADR-0005, issue #75). Those
 // pages are permanent; every other Story page is a transient the
 // end-of-run cleanup deletes within ~72 h of birth, and the sitemap
 // must not advertise URLs we plan to 404. Merge-redirect stubs (dead
@@ -78,7 +78,7 @@ export default defineConfig({
   // is a transient the cleanup deletes (ADR-0042); old day pages have
   // no inlinks once they roll off the homepage. The alternate sorts
   // stay out: they are noindexed near-duplicates of the home (ADR-0028,
-  // ADR-0039) — append each new sort's path here when it ships.
+  // ADR-0028) — append each new sort's path here when it ships.
   integrations: [
     react(),
     sitemap({

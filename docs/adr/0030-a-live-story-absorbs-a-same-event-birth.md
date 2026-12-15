@@ -1,6 +1,6 @@
 # A live Story absorbs a same-event birth
 
-Date: 2026-10-24 · Extends ADR-0015 (birth minimum) and ADR-0018 (fact-matching); amends the seed guard of issue #36
+Decided 2026-10-24 (issue #140). Works with ADR-0015 (birth minimum) and ADR-0018 (fact-matching).
 
 ## Context
 

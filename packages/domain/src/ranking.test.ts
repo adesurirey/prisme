@@ -8,7 +8,7 @@ import {
 } from './ranking.ts';
 
 /**
- * The « En direct » ranking key (ADR-0029): founding instant desc, then the
+ * The Tout ranking key (ADR-0028): founding instant desc, then the
  * newest Article desc, then the whole-life Coverage desc — distinct
  * reporting Outlets, Opinion included (ADR-0011) — then id asc. The one
  * window ordered by "when", not "how much": Coverage never decides before
@@ -150,8 +150,7 @@ describe('rankStoriesLatestFirst', () => {
 });
 
 /**
- * The Brûlant ranking key (spec #158, extending ADR-0036's « Le fil »
- * key): in-window Coverage — distinct reporting Outlets (Opinion
+ * The Brûlant ranking key (ADR-0028): in-window Coverage — distinct reporting Outlets (Opinion
  * included, ADR-0011) — times an exponential silence decay, halved every
  * FEED_HALF_LIFE_MS since the newest in-window Article, times an
  * exponential founding decay, halved every FEED_FOUNDING_HALF_LIFE_MS
@@ -190,7 +189,7 @@ describe('rankStoriesFeed', () => {
   });
 
   it('halves exactly at FEED_HALF_LIFE_MS: the score tie falls to recency', () => {
-    expect(FEED_HALF_LIFE_MS).toBe(6 * 3_600_000); // ADR-0036's one knob
+    expect(FEED_HALF_LIFE_MS).toBe(6 * 3_600_000); // the silence half-life (ADR-0028)
     // 4 Outlets silent for one half-life weigh 2 — exactly the weight of
     // a fresh 2-Outlet Story; the tie-break (newest desc) takes over.
     const quiet = story('quiet', [
@@ -252,7 +251,7 @@ describe('rankStoriesFeed', () => {
   it('adds the founding clock: an old-but-covered Story sinks below a fresh less-covered one', () => {
     // The counter-example of the silence-only key (spec #158): 'squatter'
     // was founded 20 h ago, carries four reporting Outlets and was heard
-    // from again half an hour ago — under ADR-0036's key it outweighs the
+    // from again half an hour ago — under the silence clock alone it outweighs the
     // three-Outlet scoop (3.8 vs 2.7) and squats the top while coverage
     // keeps flowing. The founding clock (× 2^(−20/18) ≈ 0.46) sinks it
     // below the scoop (1.7 vs 2.6): however loud the coverage, weight

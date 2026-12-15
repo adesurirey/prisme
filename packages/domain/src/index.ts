@@ -3,7 +3,7 @@
  * Code and data keys are in English; the UI is in French.
  *
  * Note: teasers (feed "description" text) are deliberately absent from every
- * type here — ADR-0003, as amended by ADR-0027: outlet text lives only in
+ * type here — ADR-0003: outlet text lives only in
  * the pipeline's private, gitignored cache and is never published,
  * committed or rendered. These types never carry it.
  */
@@ -207,8 +207,8 @@ export interface Story {
   /** ISO 8601 creation time, fixed at creation. */
   createdAt: string;
   /** Publication day 'YYYY-MM-DD' (Europe/Paris) of the founding Article,
-   * fixed at creation — an Article may only join a Story of its own day
-   * (ADR-0017). */
+   * fixed at creation. It keys the Story address; it never decides which
+   * Articles may join (ADR-0027). */
   storyDay: string;
   articles: Article[];
   /** From the majority of its Articles' Sections; absent when none is classified. */
@@ -224,7 +224,7 @@ export interface Story {
   /** Version of the Summaries prompt that wrote these fields (ADR-0006). */
   promptVersion?: string;
   /** ISO instant the last Summaries pass that wrote these fields ran —
-   *  the recorded fact behind the « Faits nouveaux » badge (ADR-0031): stamped
+   *  the recorded fact behind the « Faits nouveaux » badge (ADR-0045): stamped
    *  on every actual rewrite, first summarization included; absent on
    *  Stories not (re-)summarized since the field exists. */
   summarizedAt?: string;
@@ -269,30 +269,27 @@ export interface TopicRegistry {
 }
 
 /** The current selection of top Stories Prisme publishes: the three
- * rolling windows of ADR-0027 (as amended by ADR-0029, 0036, 0037 and
- * the À la une re-sort of spec #158), re-derived at every build over all
+ * sorts of À la une (ADR-0028), re-derived at every build over all
  * Stories — frozen ones included. The field names predate spec #158's
  * Nouveau / Brûlant / Top vocabulary and stay until the surface rename. */
 export interface Edition {
   /** ISO 8601 build time. */
   builtAt: string;
-  /** Nouveau — every Story whose founding instant (ADR-0026, the
+  /** Nouveau — every Story whose founding instant (ADR-0027, the
    * earliest Article publication time) falls within the rolling last
-   * 24 hours before builtAt (spec #158, widening ADR-0029/0035's 12
-   * hours), ranked latest-first (rankStoriesLatestFirst), uncapped —
+   * 24 hours before builtAt (ADR-0028), ranked latest-first (rankStoriesLatestFirst), uncapped —
    * the window is the cap. Always a subset of `stories`' pool by
-   * construction (ADR-0029). */
+   * construction (ADR-0028). */
   latestStories: Story[];
   /** Brûlant — the 24-hour pool re-ranked by the coverage-weighted key
    * (rankStoriesFeed): in-window Coverage halved every
    * FEED_HALF_LIFE_MS since the newest in-window Article, then halved
    * every FEED_FOUNDING_HALF_LIFE_MS since the founding instant — a
-   * clock that never resets (spec #158, extending ADR-0036). Capped at
-   * 25 (spec #158). */
+   * clock that never resets (ADR-0028). Capped at
+   * 25. */
   feedStories: Story[];
   /** Top — the last-24-hours pool, ranked by Coverage counted inside
-   * the window (ADR-0027), capped at 25 (spec #158, ending
-   * ADR-0022's uncapped rule). */
+   * the window, capped at 25 (ADR-0028). */
   stories: Story[];
 }
 
@@ -313,11 +310,10 @@ export * from './displayable-image.ts';
 export * from './exposure.ts';
 // French typography for Story titles: no-break spaces around punctuation, « », digit groups and %.
 export * from './french-typography.ts';
-// The ADR-0027 growth gate: one function, one meaning — the pipeline's AI
-// passes today, the web's « Faits nouveaux » badge from here as it ships
-// (ADR-0029).
+// The growth gate: one function, one meaning — the pipeline's Summaries
+// and retitle passes (ADR-0006, ADR-0023).
 export * from './growth.ts';
-// Story instant derivations (ADR-0026/0027): founding and newest instants,
+// Story instant derivations (ADR-0027): founding and newest instants,
 // computed on demand, never stored.
 export * from './instants.ts';
 // The sourced Outlet config (issue #2): Leanings with citations, readership,
@@ -329,8 +325,8 @@ export * from './outlets-file.ts';
 // The Prism's reading rules on the Story page: Articles grouped per Outlet,
 // the default Summary tab and « Non couvert par … » — shared by both clients.
 export * from './prism.ts';
-// The Edition ranking key (issue #37, ADR-0009): shared by the Edition cut
-// and the archive pages (issue #99, ADR-0017).
+// The ranking keys (ADR-0028): the three sorts' keys, plus the whole-life
+// Coverage key the manual merge tooling re-ranks with.
 export * from './ranking.ts';
 // Redirects between Story URLs, written by the manual-merge CLI.
 export * from './redirect.ts';

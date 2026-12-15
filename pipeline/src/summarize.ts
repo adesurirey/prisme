@@ -37,11 +37,11 @@ import { isLive } from './liveness.ts';
 export const SUMMARIES_PROMPT_VERSION = 'sum-7';
 
 /**
- * The per-build Summaries budget (ADR-0022): at most the top-20 ranked
+ * The per-build Summaries budget (ADR-0006): at most the top-20 ranked
  * Stories among those that gained Articles gain a model call. Derived from
  * the measured Gemini free-tier quotas (2026-10-17): RPD 500 is the binding
- * constraint, Grouping makes ~24 calls/day, leaving ~476 calls for Summaries
- * across ~24 hourly builds — ~20 per build. Stories beyond the budget keep
+ * constraint, Grouping and the Title pass make ~48 calls/day, leaving ~450
+ * calls for Summaries across ~24 hourly builds — ~19, rounded to 20. Stories beyond the budget keep
  * their existing summary until a later build re-ranks them into the top-20;
  * nothing is hidden from readers for budget reasons.
  */
@@ -212,14 +212,14 @@ export function summariesPrompt(input: SummaryInput): string {
 export async function updateSummaries(input: {
   /** Edition Stories as working copies — mutated in place on success. */
   stories: Story[];
-  /** Build instant — the liveness check (ADR-0009): frozen Stories are skipped. */
+  /** Build instant — the liveness check (ADR-0027): frozen Stories are skipped. */
   now: Date;
   teasers: Map<string, string>;
   outletById: Map<string, Outlet>;
   model?: SummaryModel;
   promptVersion: string;
   /**
-   * Maximum Stories summarized this build (ADR-0022). Input order is rank
+   * Maximum Stories summarized this build (ADR-0006). Input order is rank
    * order — `run.ts` passes the ranked Edition. Undefined/omitted means no
    * budget (the benchmark and side-by-side scripts rely on that).
    */
@@ -237,7 +237,7 @@ export async function updateSummaries(input: {
     // isolate-and-retry-later path). Liveness, the same check as
     // frontpage.ts/edition-history.ts, gates the loop.
     if (!isLive(story, now)) continue;
-    // ADR-0027: a Story re-enters the Summaries budget only when it has
+    // ADR-0006: a Story re-enters the Summaries budget only when it has
     // never been summarized or grew at least 25% since its last pass —
     // the shared growth gate (grewAtLeast, domain package) carries the
     // watermark, same arithmetic as the retitle gate. When it fires, the
@@ -252,7 +252,7 @@ export async function updateSummaries(input: {
     const coveredLeanings = LEANINGS.filter((l) => counts[l] > 0);
     if (coveredLeanings.length === 0) continue;
 
-    // The budget (ADR-0022) counts actual model calls: Stories below the
+    // The budget (ADR-0006) counts actual model calls: Stories below the
     // growth gate or with no Coverage cost zero and never consume it.
     if (budget != null && calls >= budget) continue;
 
@@ -301,7 +301,7 @@ export async function updateSummaries(input: {
     story.differences = parsed.differences;
     story.promptVersion = promptVersion;
     story.summarizedArticleCount = story.articles.length;
-    // The recorded fact (ADR-0031): this build actually rewrote the
+    // The recorded fact (ADR-0045): this build actually rewrote the
     // Summaries — the instant the « Faits nouveaux » badge compares against
     // the reader's last sight of the Story.
     story.summarizedAt = now.toISOString();

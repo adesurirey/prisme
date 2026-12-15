@@ -41,12 +41,12 @@ describe('the two windows are separate constants (ADR-0027)', () => {
     expect(INGESTION_SILENCE_MS).toBe(12 * 60 * 60 * 1000);
   });
 
-  it('the ceiling is 72 hours (ADR-0033)', () => {
+  it('the ceiling is 72 hours (ADR-0027)', () => {
     expect(INGESTION_CEILING_MS).toBe(72 * 60 * 60 * 1000);
   });
 });
 
-describe('ingestion window (ADR-0027, ADR-0033): [founding, min(max(founding + 24h, newest + 12h), founding + 72h)]', () => {
+describe('ingestion window (ADR-0027): [founding, min(max(founding + 24h, newest + 12h), founding + 72h)]', () => {
   it('is never shorter than founding + 24h: the floor term wins while it is the later', () => {
     // Founded 22:00Z, newest Article five hours later: the pure-rolling
     // 12h-from-newest rule would close the window at founding + 17h —
@@ -206,12 +206,12 @@ describe('ingestion window (ADR-0027, ADR-0033): [founding, min(max(founding + 2
   });
 });
 
-describe('the ceiling (ADR-0033): a chain ingests at most 72 hours', () => {
+describe('the ceiling (ADR-0027): a chain ingests at most 72 hours', () => {
   const F = '2026-10-06T22:00:00Z';
 
   it('never binds while the newest Article is at most founding + 60h — the silence term stays under it', () => {
     // Founded 22:00Z Oct 6, newest Article 00:00Z Oct 9 (founding + 50h):
-    // newest + 12h = founding + 62h, still under the ceiling — ADR-0027's
+    // newest + 12h = founding + 62h, still under the ceiling — the
     // silence rule governs the common case untouched.
     const s = story([article(F, 'a0'), article('2026-10-09T00:00:00Z', 'a2')]);
     expect(ingestionWindowClosesAt(s)).toBe(Date.parse('2026-10-09T12:00:00Z'));
@@ -289,8 +289,8 @@ describe('isLive', () => {
   });
 
   it('is true more than 24h past the founding while the newest Article is less than 12h old (ADR-0027)', () => {
-    // Founded 30h ago, newest Article 2h ago: the ADR-0026 rule froze this
-    // Story (the close at founding + 24h passed 6h ago); the silence rule
+    // Founded 30h ago, newest Article 2h ago: a fixed 24h window would
+    // have frozen this Story 6h ago; the silence rule
     // keeps it open until newest + 12h. This reversal is the feature.
     const founding = new Date(NOW.getTime() - 30 * 3_600_000);
     const newest = new Date(NOW.getTime() - 2 * 3_600_000);

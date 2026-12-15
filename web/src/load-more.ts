@@ -1,5 +1,5 @@
 /**
- * "Afficher plus de sujets" (ADR-0022, its pools capped by spec #158):
+ * "Afficher plus de sujets" (ADR-0028):
  * the batch is the cap — 25, mirroring the pipeline's RANKED_CAP — so
  * Brûlant and Top render whole in the initial batch and the button
  * only ever serves Nouveau, the one uncapped sort (the window is the

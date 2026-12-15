@@ -1,7 +1,7 @@
 ---
 /**
- * The sorts header, shared by every sort page (ADR-0028, amended by
- * ADR-0029 and re-sorted by ADR-0041): « À la une » names the surface
+ * The sorts header, shared by every sort page (ADR-0028):
+ * « À la une » names the surface
  * and is the h1 on all of them — the sort (Nouveau, Brûlant, Top) is a
  * *setting of that one page*, switched by a native <select> rather
  * than a row of links: three labels don't fit a 360px phone next to
@@ -14,18 +14,17 @@
  * list, so it auto-submits on change (edition-switcher.ts); without JS
  * the select is inert and the <noscript> links take over — they exist
  * for humans, not crawlers (the alternate sorts are noindexed,
- * ADR-0028/0039).
+ * ADR-0028).
  *
- * The EDITIONS order is chronology-first (ADR-0029, as re-sorted by
- * ADR-0041): Nouveau (pure chronology), Brûlant (chronology weighted
+ * The EDITIONS order is chronology-first (ADR-0028): Tout (pure chronology), Brûlant (chronology weighted
  * by Coverage and age), Top (pure Coverage) — the gradient from
  * "when" to "how much". Code keys carry the spec #158 sort names
- * (new/hot/top); Brûlant is the home and the default (ADR-0039).
+ * (new/hot/top); Brûlant is the home and the default (ADR-0028).
  *
  * The `aside` slot carries the right side of the row: the sort's
  * temporal anchor. It shows on every screen size — the small-screen
  * hiding was lifted when the « Nouveau » pill it made room for was
- * removed (ADR-0029); the pages style the anchor themselves.
+ * removed (ADR-0045); the pages style the anchor themselves.
  */
 import { withBase } from '../data';
 
@@ -37,7 +36,7 @@ interface Props {
 const { edition } = Astro.props;
 
 /** The shipped sorts — the select's options and the noscript fallback
- *  links, chronology-first (ADR-0029, as re-sorted by ADR-0041: Nouveau
+ *  links, chronology-first (ADR-0028: Tout
  *  is pure chronology, Brûlant mixes chronology and Coverage on two
  *  decay clocks, Top is pure Coverage). */
 const EDITIONS = [

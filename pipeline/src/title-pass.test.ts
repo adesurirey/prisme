@@ -45,7 +45,7 @@ describe('titlePassPrompt', () => {
     expect(prompt).not.toContain('Stories qui ont gagné');
   });
 
-  it('pins symmetric qualification fidelity (ADR-0013)', () => {
+  it('pins symmetric qualification fidelity (ADR-0023)', () => {
     const prompt = titlePassPrompt(input);
     expect(prompt).toContain(
       "n'utilise aucun mot de qualification qu'aucun titre source n'emploie",
@@ -56,7 +56,7 @@ describe('titlePassPrompt', () => {
     );
   });
 
-  it('pins the content rule: facts from the group, structure never (ADR-0013)', () => {
+  it('pins the content rule: facts from the group, structure never (ADR-0023)', () => {
     const prompt = titlePassPrompt(input);
     expect(prompt).toContain(
       'ce que plusieurs titres affirment doit apparaître dans le titre',
@@ -65,7 +65,7 @@ describe('titlePassPrompt', () => {
     expect(prompt).toContain('noms propres compris');
   });
 
-  it('pins the style rule (ADR-0013)', () => {
+  it('pins the style rule (ADR-0023)', () => {
     const prompt = titlePassPrompt(input);
     expect(prompt).toContain('- Style du titre : un acteur nommé');
     expect(prompt).toContain(
@@ -88,7 +88,7 @@ describe('titlePassPrompt', () => {
     expect(prompt).toContain('uniquement si un meilleur titre existe');
   });
 
-  it('pins the founding-anchor rule for retitles (ADR-0027): the title names the event, not its latest development', () => {
+  it('pins the founding-anchor rule for retitles (ADR-0023): the title names the event, not its latest development', () => {
     const prompt = titlePassPrompt(input);
     expect(prompt).toContain(
       "le titre actuel nomme l'événement qui a fondé la story",
@@ -99,7 +99,7 @@ describe('titlePassPrompt', () => {
     expect(prompt).toContain("contredit par l'ensemble des titres");
   });
 
-  it('has no length rule at all (ADR-0013 amendment: absent guidelines, the model infers)', () => {
+  it('has no length rule at all (ADR-0023: absent guidelines, the model infers)', () => {
     const prompt = titlePassPrompt(input);
     expect(prompt).not.toContain('110 caractères');
     expect(prompt).not.toContain('limite de longueur');

@@ -256,7 +256,7 @@ describe('updateSummaries', () => {
     expect(s.differences).toEqual(['La droite insiste sur X.']);
     expect(s.promptVersion).toBe(SUMMARIES_PROMPT_VERSION);
     expect(s.summarizedArticleCount).toBe(2);
-    // The recorded fact (ADR-0031): the stamp is the build instant.
+    // The recorded fact (ADR-0045): the stamp is the build instant.
     expect(s.summarizedAt).toBe('2026-10-06T12:00:00.000Z');
     expect(outcome.changed).toEqual(new Set(['sujet-1']));
     expect(outcome.calls).toBe(1);
@@ -382,7 +382,7 @@ describe('updateSummaries', () => {
     ]);
   });
 
-  it('feeds aged teasers from the cache to the model input (ADR-0027)', async () => {
+  it('feeds aged teasers from the cache to the model input (ADR-0003)', async () => {
     // run.ts passes a teasers map already merged with the private cache:
     // an Article that rotated out of the feeds still carries its teaser.
     const s = story(
@@ -460,7 +460,7 @@ describe('updateSummaries', () => {
   });
 });
 
-describe('updateSummaries — 25% growth gate (ADR-0027)', () => {
+describe('updateSummaries — 25% growth gate (ADR-0006)', () => {
   it('summarizes a first-time Story (no watermark) over its whole Article set', async () => {
     const articles = [
       article('a1', 'lemonde', { publishedAt: '2026-10-06T09:00:00Z' }),
@@ -479,7 +479,7 @@ describe('updateSummaries — 25% growth gate (ADR-0027)', () => {
     expect(calls).toHaveLength(1);
     expect(calls[0].input.articles).toHaveLength(2);
     expect(s.summarizedArticleCount).toBe(2);
-    // First summarization included: a birth stamps too (ADR-0031).
+    // First summarization included: a birth stamps too (ADR-0045).
     expect(s.summarizedAt).toBe('2026-10-06T12:00:00.000Z');
     expect(outcome.changed).toEqual(new Set(['sujet-1']));
   });
@@ -758,8 +758,8 @@ describe('summariesPrompt', () => {
 describe('updateSummaries — frozen Stories (ADR-0005/ADR-0006)', () => {
   it('makes zero calls and never mutates a frozen Story with a stale count', async () => {
     // A Story whose Summaries call once failed freezes with
-    // summarizedArticleCount < articles.length; since ADR-0017 it sits in
-    // the Edition input as backfill — every later build must leave its
+    // summarizedArticleCount < articles.length; it can still sit in
+    // the Edition's windows (ADR-0028) — every later build must leave its
     // file (and its Summaries fields) byte-identical.
     const s = story(
       's1',
@@ -793,7 +793,7 @@ describe('updateSummaries — frozen Stories (ADR-0005/ADR-0006)', () => {
 });
 
 /**
- * The per-build Summaries budget (ADR-0022): at most the top-20 ranked
+ * The per-build Summaries budget (ADR-0006): at most the top-20 ranked
  * Stories among those that gained Articles gain a model call — the Gemini
  * free tier's RPD (500, shared with Grouping's ~24 calls/day) divides into
  * hourly builds as ~20 calls per build. Unchanged Stories cost zero; a
@@ -855,7 +855,7 @@ describe('geminiSummariesModel request body', () => {
   });
 });
 
-describe('updateSummaries — per-build budget (ADR-0022)', () => {
+describe('updateSummaries — per-build budget (ADR-0006)', () => {
   const now = new Date('2026-10-06T12:00:00Z');
 
   /** A live Story with one unseen Article and Coverage. */

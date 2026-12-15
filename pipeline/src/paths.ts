@@ -11,7 +11,7 @@ export const CLASSIFICATIONS_PATH = new URL('classifications.json', DATA_DIR);
 export const STORIES_DIR = new URL('stories/', DATA_DIR);
 
 /**
- * The private teaser cache (ADR-0027, amending ADR-0003): at the repo root,
+ * The private teaser cache (ADR-0003): at the repo root,
  * deliberately OUTSIDE the published data/ — it accumulates Outlet-written
  * teaser text, which must never be committed or rendered. Gitignored from its
  * first commit; CI round-trips it through the Actions cache.

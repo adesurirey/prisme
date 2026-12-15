@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
 
 /**
- * The private teaser cache (ADR-0027, amending ADR-0003): article id → teaser,
+ * The private teaser cache (ADR-0003): article id → teaser,
  * accumulated across builds so a multi-day Story re-Summary still receives the
  * teasers of Articles that rotated out of the feeds. Stored at
  * `.cache/teasers.json` (see TEASER_CACHE_PATH in paths.ts) — outside the
@@ -30,7 +30,7 @@ export async function loadTeaserCache(path: URL): Promise<TeaserCache> {
 }
 
 /**
- * Accumulation, never overwrite (ADR-0027): an entry seen once stays readable
+ * Accumulation, never overwrite (ADR-0003): an entry seen once stays readable
  * for a Story pass days later — the current collection's teaser for an id the
  * cache already holds is discarded. Aged entries the current collection no
  * longer sees are kept. Pure: the inputs are not mutated.

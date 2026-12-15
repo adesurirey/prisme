@@ -22,7 +22,7 @@ import { shareCardAlt } from '../../share-card';
 
 // Every Story file gets its page: live Stories in the Edition, live Stories
 // below the top-20 cut, and frozen Stories (issue #6, ADR-0005), under the
-// Story's own /<storyDay>/<slug>/ (ADR-0017). The path set is shared with
+// Story's own /<storyDay>/<slug>/ (ADR-0027). The path set is shared with
 // the sibling /<storyDay>/<slug>.json (issue #208) and the Share card
 // /<storyDay>/<slug>.png (ADR-0046) — storyStaticPaths, so the
 // everInEdition-deletion rule (issue #75) prunes all three.
@@ -99,7 +99,7 @@ const jsonLd = {
 };
 
 // Indexation follows permanence (ADR-0042): only a Story that entered
-// the Edition (everInEdition, sticky — ADR-0005 as amended by issue #75)
+// the Edition (everInEdition, sticky — ADR-0005, issue #75)
 // keeps its page forever; every other Story page is a transient the
 // end-of-run cleanup deletes, so it ships noindex. The stamp flips the
 // moment the Story ranks into capped Brûlant or Top (spec #158), and

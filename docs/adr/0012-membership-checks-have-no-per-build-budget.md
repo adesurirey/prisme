@@ -1,6 +1,6 @@
 # Membership checks have no per-build budget
 
-Date: 2026-10-09 · Supersedes the ≤ 20 per-build Membership budget of ADR-0005
+Decided 2026-10-09.
 
 ## Context
 
@@ -36,5 +36,4 @@ In its place, one observability guard: a build issuing more than `MEMBERSHIP_CHE
 - Busy-day builds check every pair; the expected order of magnitude is a few hundred checks per build at ≈ 0.006 USD worst-case per build — negligible against the free-tier cost of the Grouping and Summary calls it accompanies.
 - The seed guard keeps its first claim on the checks: with no budget, guards and merges are no longer in competition at all; guard ordering survives purely as determinism (cross-build candidates before within-build twins).
 - The one-check-per-pair invariant is now the tested specification (the former cap test asserts every pair is asked exactly once).
-- Wrong splits remain possible exactly where they were before — a genuine Jev `no` or an isolated `failed` still splits permanently (ADR-0005). What changes is that no split is ever caused by an arbitrary number.
-- GLOSSARY.md's Membership check entry loses its "≤ 20 per build" phrasing.
+- A genuine Jev `no` or an isolated `failed` still keeps an Article out of the Story; the Article stays Unassigned (ADR-0015). A failed check is asked again next build. A `no` is remembered for 48 h (`.cache/refusals.json`), so that (Article, Story) pair is never paid for twice, which also means a wrong refusal is final for that Story. No refusal is ever caused by an arbitrary number.

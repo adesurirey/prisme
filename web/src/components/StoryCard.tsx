@@ -16,7 +16,7 @@ import StoryImage from './StoryImage';
  * The root carries data-story-id/data-summarized-at for the client-side
  * per-visitor badge (trending.ts): "Faits nouveaux" when the pipeline's
  * Summaries pass rewrote the Story after the version the reader opened
- * (ADR-0029 as amended by ADR-0031 and ADR-0045). The prerendered HTML has no
+ * (ADR-0045). The prerendered HTML has no
  * idea who is reading, so the per-visitor signal is decided in the
  * browser.
  *
@@ -37,7 +37,7 @@ export default function StoryCard({
    * load-more.ts flips `data-revealed` to bring it in. */
   tail?: boolean;
 }) {
-  // `founded` is the founding instant (ADR-0026): the earliest Article's
+  // `founded` is the founding instant (ADR-0027): the earliest Article's
   // publication — the timeline anchor every edition's list is read by.
   const {
     counts,
@@ -79,7 +79,7 @@ export default function StoryCard({
           <h2 className="text-[16px] font-semibold sm:text-[18px] leading-snug tracking-[-0.01em] group-hover/card:underline">
             {story.title}
           </h2>
-          {/* The Story's age (issue #136, ADR-0029): after the Coverage
+          {/* The Story's age (issue #136, ADR-0028): after the Coverage
               count, no prefix, on every screen size — « 5 min », « 1h »,
               « 2j », from the founding instant, the same label as the
               app's. The static HTML carries the age at build time; the

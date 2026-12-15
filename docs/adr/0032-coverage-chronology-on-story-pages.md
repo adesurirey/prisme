@@ -1,9 +1,9 @@
 # The coverage chronology charts the Story's life on its page
 
-Decided 2026-10-24. Owns the Story page's coverage chronology (reader-facing: « chronologie de couverture ») — a stacked
-prerendered chart of the Story's Articles over its whole life, split per
-bord. Leaves the per-card surfaces untouched: « En hausse » stays what
-ADR-0029 made it (as ADR-0031 records it), and the cards carry no chart.
+Decided 2026-10-24; bins moved to the pipeline 2026-11-10 (issue #186).
+The Story page's coverage chronology (reader-facing: « chronologie de
+couverture »): a stacked prerendered chart of the Story's Articles over
+its whole life, split per bord. The cards carry no chart.
 
 ## Context
 
@@ -39,18 +39,14 @@ it at build time with zero client JS, identical for every reader.
 
 ## Consequences
 
-- `web/src/story-activity.ts` holds the binning math; `ActivityChart.tsx`
-  renders it. Both pure build-time code — no script ships to the reader.
-- The card surfaces keep ADR-0029's per-reader badge unchanged; the two
-  mechanisms coexist (the badge answers "what moved since you last
-  looked", the chart answers "how did this Story unfold").
-- Every Story page carries the chart; the badge's growth gate (ADR-0027
-  pipeline, ADR-0029 client) is untouched.
-- Amended by issue #186 (2026-11-10, ADR-0043 era): the binning math moved
-  from `web/src/story-activity.ts` to `pipeline/src/story-activity.ts` —
-  the pipeline computes each Story's bins at edition time and embeds them
-  on the Story (`activity`, Story file and edition.json entry alike), and
-  the Story page renders the embedded bins; the render-side labels
-  (stamps, titles, aria lines) stay web-side for now. The chart is
-  unchanged: the binning is clock-free, so the embedded bins equal the
-  build-time ones by construction.
+- The pipeline computes each Story's bins at edition time
+  (`pipeline/src/story-activity.ts`) and embeds them on the Story
+  (`activity`, in the Story record and the Edition alike). The web and
+  the app render the embedded bins and never re-derive the math. The
+  render-side labels (stamps, titles, aria lines) stay on the web side.
+- The binning is clock-free, so the same Articles always give the same
+  bins.
+- A Story frozen before the bins existed carries none and shows no
+  chart.
+- The chart and the « Faits nouveaux » badge (ADR-0045) answer different
+  questions: how the Story unfolded, and what moved since you read it.

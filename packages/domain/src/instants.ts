@@ -8,7 +8,7 @@ export function parseInstant(iso: string): number | undefined {
 }
 
 /**
- * The founding instant of a Story (ADR-0026): the earliest `publishedAt`
+ * The founding instant of a Story (ADR-0027): the earliest `publishedAt`
  * among its Articles. Under the strict membership rule no Article precedes
  * it, so it equals the founding (seed) Article's instant and is stable for
  * the Story's life. Returns undefined when the Story holds no dated Article

@@ -64,7 +64,7 @@ body {
   overflow-x: clip;
 }
 
-/* Load-more tail (ADR-0022): under JS, Story cards beyond the first batch
+/* Load-more tail (ADR-0028): under JS, Story cards beyond the first batch
  * are hidden before first paint — the inline <head> script swaps
  * <html class="no-js"> to `js` — so there is never a reveal flash on load.
  * load-more.ts flips data-revealed on the cards a click brings in; without

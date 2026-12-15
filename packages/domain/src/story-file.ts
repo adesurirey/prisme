@@ -83,7 +83,7 @@ export function reconcileSlugs(created: Story[], taken: Set<string>): void {
 
 /**
  * A Story-day key is exactly ISO YYYY-MM-DD — the day the Story was born
- * (ADR-0017). This is the canonical shape check: the pipeline validates it
+ * (ADR-0027). This is the canonical shape check: the pipeline validates it
  * while parsing Story files, and the site's archive routing (day-key URLs,
  * date picker) reuses it so both sides accept the same keys.
  */

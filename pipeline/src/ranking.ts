@@ -15,27 +15,25 @@ export {
   rankStoriesLatestFirst,
 };
 
-/** The « Aujourd'hui » window (ADR-0027): the last 24 hours, rolling — not
+/** The pool window (ADR-0028): the last 24 hours, rolling — not
  * calendar-day, so the morning edition still carries the overnight
  * international coverage. */
 export const DAY_WINDOW_MS = 24 * 60 * 60 * 1000;
 
-/** The Nouveau founding window (spec #158, widening ADR-0029's twelve
- * hours — kept by ADR-0035 — to a full day): the rolling last 24 hours.
+/** The Tout founding window (ADR-0028): the rolling last 24 hours.
  * The window holds a median of 36 Stories (25–65 over 19 days of
  * archive) and stays uncapped — the window is the cap: the one page
  * where scrolling to the end means having missed nothing. */
 export const LATEST_WINDOW_MS = 24 * 60 * 60 * 1000;
 
-/** The ranked-sorts cap (spec #158, ending ADR-0022's uncapped rule):
+/** The ranked-sorts cap (ADR-0028):
  * Brûlant and Top slice at RANKED_CAP Stories — the page a visitor
  * lands on stays scannable (median pool 56 → 25), and Nouveau carries
  * the tail. Always active: the pool never fell below 31 Stories over
  * 19 days of archive. */
 export const RANKED_CAP = 25;
 
-/** The three Edition windows a build assembles (ADR-0027, ADR-0029,
- * ADR-0036, re-sorted by spec #158; the week window is gone, ADR-0037).
+/** The three Edition windows a build assembles (ADR-0028).
  * Internal keys carry the #158 sort names; the published artifact keeps
  * its pre-#158 field names until the surface rename. */
 export interface EditionWindows {
@@ -54,9 +52,7 @@ export interface EditionWindows {
 }
 
 /**
- * The rolling-window Edition assembly (ADR-0027, amended by ADR-0029's
- * and ADR-0036's windows, re-sorted by spec #158; superseding
- * ADR-0026's open-window pool): windows over ALL Stories — frozen ones
+ * The rolling-window Edition assembly (ADR-0028): windows over ALL Stories — frozen ones
  * included. The pool admits a Story iff at least one of its Articles
  * was published inside the day window; Brûlant re-ranks the pool by the
  * double-decay feed key and Top by the in-window Coverage key, both
@@ -64,14 +60,13 @@ export interface EditionWindows {
  * re-decides membership. A Story leaves la Une by decay — no Outlet
  * reporting it inside the window — never at a clock edge: a Story that
  * just closed keeps sinking until its Articles age out. Nouveau admits
- * a Story iff its founding instant (ADR-0026, the earliest Article
+ * a Story iff its founding instant (ADR-0027, the earliest Article
  * publication time) falls inside the last LATEST_WINDOW_MS — ranked
  * latest-first, uncapped: the window is the cap, and the
  * founding-bounded membership makes every member a pool member by
  * construction — a Story founded inside 24 h has all its Articles
- * inside 24 h (ADR-0029, kept by spec #158). The old pre-0026 day tiers
- * and the ADR-0026 storyDay guard are gone; the window bounds alone
- * decide, and their upper bound keeps a future-dated Article out
+ * inside 24 h. No day tier or storyDay guard exists; the window bounds
+ * alone decide, and their upper bound keeps a future-dated Article out
  * (defensive, hand-edited files).
  */
 export function assembleEdition(stories: Story[], now: Date): EditionWindows {

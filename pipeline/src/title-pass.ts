@@ -17,7 +17,7 @@ import { RATE_LIMIT_BACKOFF_MS, type Sleep } from './gemini.ts';
 import { RETRYABLE_STATUS } from './http.ts';
 
 /** The production Title pass model, pinned for traceability. Shares the
- * free-tier quota with Grouping and Summaries (RPD 500 — ADR-0022). */
+ * free-tier quota with Grouping and Summaries (RPD 500 — ADR-0006). */
 export const TITLE_PASS = {
   gateway: 'google',
   model: 'gemini-3.5-flash-lite',
@@ -36,8 +36,8 @@ export interface TitlePassBirth {
 }
 
 /** An existing Story that grew at least 25% since its last title pass
- * (ADR-0027's retitle gate — the caller holds the watermark): full headline
- * history, so the title is framed from the whole group (ADR-0013). */
+ * (ADR-0023's retitle gate — the caller holds the watermark): full headline
+ * history, so the title is framed from the whole group (ADR-0023). */
 export interface TitlePassUpdate {
   storyId: string;
   title: string;
@@ -126,7 +126,7 @@ export const TITLE_PASS_SCHEMA = {
 
 /** The prompt: birth clusters and gaining Stories with their headlines,
  * nothing else (ADR-0003). The title rules live here and nowhere else —
- * migrated verbatim from the grouping prompt (ADR-0013). */
+ * migrated verbatim from the grouping prompt (ADR-0023). */
 export function titlePassPrompt(input: TitlePassInput): string {
   const lines: string[] = [
     "Tu écris les titres des stories d'une édition de presse : un titre pour chaque story qui naît ce build, et un meilleur titre pour celles qui ont gagné des articles.",

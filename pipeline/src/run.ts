@@ -53,7 +53,7 @@ function section(emoji: string, title: string): void {
 }
 
 export async function runEdition(): Promise<Edition> {
-  // Model policy (ADR-0005, as amended in issue #40): resolveModels decides
+  // Model policy (ADR-0005, issue #40): resolveModels decides
   // what is live, what degrades, and what fails — see policy.ts. Failing the
   // build up front happens here, before anything is collected or written —
   // the old degrade-to-singletons path corrupted the archive permanently;
@@ -62,7 +62,7 @@ export async function runEdition(): Promise<Edition> {
 
   section('📡', 'Collect');
   const now = new Date();
-  // Private teaser cache (ADR-0027, amending ADR-0003): the collector's
+  // Private teaser cache (ADR-0003): the collector's
   // in-memory teasers are merged into the cache — never overwriting an
   // existing entry — so a multi-day Story re-Summary still receives the
   // teasers of Articles that rotated out of the feeds. The cache lives at
@@ -86,7 +86,7 @@ export async function runEdition(): Promise<Edition> {
   // Incremental classification (issue #4): only new ids hit the model; the
   // winner comes from OPENROUTER_API_KEY. Without the key, Articles stay
   // unclassified — a safe, retried degrade. With the key, a build where
-  // every fresh classification fails throws (ADR-0005, as amended).
+  // every fresh classification fails throws (ADR-0005).
   const model = models.decision.model;
   if (model == null) {
     console.warn(models.decision.note);
@@ -174,24 +174,22 @@ export async function runEdition(): Promise<Edition> {
   const liveIds = new Set(outcome.live.map((s) => s.id));
   const frontpage = updateFrontPageHistory(outcome.stories, kept, now);
 
-  // The Edition (ADR-0027, amended by ADR-0029's and ADR-0036's windows,
-  // re-sorted by spec #158; superseding ADR-0022/0026's live pool):
+  // The Edition (ADR-0028):
   // rolling windows over ALL Stories — frozen ones included. Nouveau
   // (the last 24 hours by founding instant, ranked latest-first,
   // uncapped) is by construction a subset of the 24-hour pool; Brûlant
   // re-ranks that pool by the double-decay key — in-window Coverage
   // halved every 6 h of silence, then every 18 h of founding age — and
   // Top ranks it by in-window Coverage, both capped at 25: the Summaries
-  // budget below takes its top-20 in this ranked order. The week window
-  // is gone (ADR-0037). A Story leaves la Une by decay — no Outlet
-  // reporting it inside the window — never at a clock edge; overnight
+  // budget below takes its top-20 in Top's order. A Story leaves la Une
+  // by decay — no Outlet reporting it inside the window — never at a clock edge; overnight
   // coverage is still on la Une in the morning.
   const outletById = new Map(outlets.map((o) => [o.id, o]));
   const ranked = assembleEdition(frontpage.stories, now);
 
   // Edition history (issue #75): `everInEdition` is sticky — set the
   // moment a Story ranks into a capped Edition sort (Brûlant or Top —
-  // never Nouveau, spec #158), frozen members included (ADR-0027: the
+  // never Nouveau, spec #158), frozen members included (ADR-0028: the
   // windows span frozen Stories, and an unstamped capped member would be
   // deleted by the cleanup below while still linked on a page) — so the
   // flag survives its freezing and the never-entered deletion rule below
@@ -238,7 +236,7 @@ export async function runEdition(): Promise<Edition> {
     ...editionHistory.changed,
   ]);
 
-  // Summaries & Differences (issue #7, ADR-0006, budgeted by ADR-0022):
+  // Summaries & Differences (issue #7, ADR-0006):
   // one Flash-Lite call per Story that gained Articles since its last
   // Summaries run — unchanged Stories make zero calls — capped at the top
   // SUMMARIES_BUDGET ranked Stories per build, in the 24-hour window's
@@ -258,7 +256,7 @@ export async function runEdition(): Promise<Edition> {
   });
   for (const slug of summaryOutcome.changed) changed.add(slug);
 
-  // Save the cache with this build's accumulation (ADR-0027): after the
+  // Save the cache with this build's accumulation (ADR-0003): after the
   // model passes so a Story that re-Summarized this build had the aged
   // entries available, and so a clean build persists them for the next one.
   // `teasers` is already the merged map (cache + collection, above); no pass

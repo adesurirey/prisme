@@ -154,7 +154,7 @@ per build 20–40.
 | **Prepaid-only path** (Tier 1, no subscription) | **≈ $11–18/month** |
 | **Google AI Pro path** | €21.99 + ≈ $0–6 Gemini overage + ≈ $0.4 OpenRouter ≈ **€26–32/month**, incl. Veo + mobile app + $10/mo credits drawn first |
 
-Removing `EDITION_SIZE = 20` (ranking.ts, ADR-0009) adds ≈ **$2–4/month**: the bill
+Removing the old `EDITION_SIZE = 20` cap (since dropped; see ADR-0028's Considered Options) adds ≈ **$2–4/month**: the bill
 is article-driven, not edition-size-driven — with the cap, articles are summarized
 deferred (catch-up batches on re-entry, same tokens); without it, immediately. The
 real additions are summaries for the ~14% of Stories that never rank in today

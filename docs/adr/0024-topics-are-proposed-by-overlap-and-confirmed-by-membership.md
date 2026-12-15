@@ -1,7 +1,5 @@
 # Topics are proposed by headline overlap and confirmed by Membership
 
-Amended by ADR-0047: the « POC rule » it cites (no backward compatibility, wipe and rebuild) no longer holds; data shapes change by forward migration.
-
 The Title pass (ADR-0023) needs, for every new Story, the previous
 **Episode**: the most headline-similar Story on disk (token overlap ≥ 0.25).
 A backtest of that mechanism over the whole archive — 5 days,
@@ -104,8 +102,8 @@ nothing is written (same posture as the seed guard, ADR-0005). No
 retro-assignment: the 160 Stories already on disk carry no `topicId`; Topics
 start accumulating from the first build after this decision. There is no
 merge/split reconciliation in this phase — if two Topics turn out to be one
-event, the observation period is meant to reveal it, and the fix is a wipe and
-rebuild, not migration code (ADR-0002, POC).
+event, the observation period is meant to reveal it, and the fix is a reviewed
+migration (ADR-0047).
 
 ## Consequences
 
@@ -117,8 +115,8 @@ rebuild, not migration code (ADR-0002, POC).
   residual risk — a false confirmation that entangles two threads — is what the
   observation period measures.
 - Every build spends at most one extra Membership check per birth with a match
-  (bounded by the births of one build, typically a handful — noise against the
-  ADR-0022 budget).
+  (bounded by the births of one build, typically a handful — noise next to the
+  Membership checks a build already makes, ADR-0012).
 - Whether recurring-format events (sports, budget votes) belong in one Topic is
   a product question, not a pipeline question — left open on purpose.
 - Topic assignment happens once per Story, at birth, before the file is written;

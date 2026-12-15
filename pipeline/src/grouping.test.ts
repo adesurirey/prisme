@@ -812,7 +812,7 @@ describe('groupStories', () => {
     ]);
   });
 
-  it('the same pair plus one Article from a second Outlet births the Story; the earliest Article anchors the founding (ADR-0027)', async () => {
+  it('the same pair plus one Article from a second Outlet births the Story; the earliest Article anchors the founding (ADR-0015)', async () => {
     // The second Outlet's scoop — published 23:50 Paris on Oct 5, collected
     // with the Oct 6 pair — is the earliest member: it anchors the founding
     // instant (and the Story day) even though it was not the seed.
@@ -847,7 +847,7 @@ describe('groupStories', () => {
       'scoop',
     ]);
     // The founding instant is the earliest Article of the member set —
-    // the scoop's Publication day (ADR-0017, ADR-0026).
+    // the scoop's Publication day (ADR-0027).
     expect(outcome.stories[0]!.storyDay).toBe('2026-10-05');
   });
 
@@ -909,7 +909,7 @@ describe('groupStories', () => {
     expect(outcome.stories[0]!.storyDay).toBe('2026-10-06');
   });
 
-  it('a birth from one news Article and one Opinion Article of two different Outlets is valid (ADR-0011, ADR-0027)', async () => {
+  it('a birth from one news Article and one Opinion Article of two different Outlets is valid (ADR-0011, ADR-0015)', async () => {
     // An Opinion piece counts toward the birth like any Article: the
     // minimum counts Articles and Outlets, never Kinds.
     const outcome = await groupStories(
@@ -959,7 +959,7 @@ describe('groupStories', () => {
     );
     // a1 is the seed (fresh order): joins without a check. a2 and a3 are
     // checked — against the seed headline, not the proposed title. a2
-    // carries the second Outlet the birth minimum needs (ADR-0027).
+    // carries the second Outlet the birth minimum needs (ADR-0015).
     expect(outcome.stories).toHaveLength(1);
     expect(outcome.stories[0]!.articles.map((a) => a.id)).toEqual([
       'a1',
@@ -1444,8 +1444,8 @@ describe('groupStories', () => {
   it('an Article published the morning after an evening founding joins the Story (ADR-0027, issue #116)', async () => {
     // The Trump/Zelensky shape: a Story founded 2026-10-17 22:01 UTC
     // (00:01 Paris) absorbs the overnight cycle — here an Article published
-    // 2026-10-18 08:00 UTC (10:00 Paris), which the day rule of ADR-0017
-    // rejected into a duplicate fragment. NOW is the next build, 09:00 UTC:
+    // 2026-10-18 08:00 UTC (10:00 Paris), which the former one-day rule
+    // (ADR-0027, Considered Options) rejected into a duplicate fragment. NOW is the next build, 09:00 UTC:
     // the Story's window is still open (founding + 24h).
     const outcome = await groupStories(
       input({
@@ -1516,8 +1516,8 @@ describe('groupStories', () => {
 
   it('a Story more than 24h past its founding whose newest Article is less than 12h old is still live and absorbs a matching Article (ADR-0027)', async () => {
     // Founded 2026-10-05T10:00Z, newest Article 2026-10-06T10:00Z, NOW
-    // 2026-10-06T12:00Z: 26 hours past the founding — ADR-0026 froze it 2
-    // hours ago; the silence rule keeps it open until newest + 12h. The
+    // 2026-10-06T12:00Z: 26 hours past the founding — a fixed 24h window
+    // would have frozen it 2 hours ago; the silence rule keeps it open until newest + 12h. The
     // model sees it in the live pool and the assignment merges.
     const calls: {
       input?: Parameters<import('./gemini.ts').GroupingModel['group']>[0];
@@ -1606,7 +1606,7 @@ describe('groupStories', () => {
   it('the floor holds: a Story silent 23h past its founding still absorbs (founding + 24h, not founding + 12h) (ADR-0027)', async () => {
     // Founded 2026-10-05T13:00Z with a single Article, NOW 2026-10-06
     // 12:00Z: the close is founding + 24h (2026-10-06T13:00Z) — one hour
-    // of life left. The pure-rolling rule ADR-0027 rejected would have
+    // of life left. The pure-rolling rule (rejected, ADR-0027) would have
     // frozen it 11 hours ago (newest + 12h = 2026-10-06T01:00Z); the floor
     // term keeps every Story a full day.
     const outcome = await groupStories(
@@ -1645,7 +1645,7 @@ describe('groupStories', () => {
     // thread inherits the predecessor's Topic (ADR-0024) — the exit a 24h-
     // frozen Story already had, now also the exit for silences past the
     // extension. The two fresh Articles come from two distinct Outlets —
-    // the birth minimum (ADR-0015, ADR-0027) — the scoop's Outlet plus the
+    // the birth minimum (ADR-0015) — the scoop's Outlet plus the
     // follow-up's.
     // (The proven episode pair of the Topics suite, against a frozen
     // predecessor this time.)
@@ -1722,7 +1722,7 @@ describe('groupStories', () => {
     expect(outcome.changed.size).toBe(0);
   });
 
-  it("a new Story carries the founding Article's Publication day, fixed at creation (ADR-0017)", async () => {
+  it("a new Story carries the founding Article's Publication day, fixed at creation (ADR-0027)", async () => {
     // Seed published 23:50 Paris on Oct 6, collected 00:10 Paris on Oct 7:
     // the Story is born on Oct 6, not on the collection day.
     const outcome = await groupStories(
@@ -1751,7 +1751,7 @@ describe('groupStories', () => {
     expect(outcome.stories[0]!.storyDay).toBe('2026-10-06');
   });
 
-  it("a multi-member birth in collect's newest-first order: the founding is the earliest member (ADR-0026)", async () => {
+  it("a multi-member birth in collect's newest-first order: the founding is the earliest member (ADR-0027)", async () => {
     // Production shape: collect.ts delivers Articles newest-first, so the
     // first-claimed member of a proposed key is its newest one. The founding
     // instant is the earliest publishedAt among the key's Articles — the
@@ -1784,11 +1784,11 @@ describe('groupStories', () => {
       'a-early',
     ]); // newest first
     // The Story day is the founding Article's Publication day — the
-    // earliest member's (ADR-0017, ADR-0026).
+    // earliest member's (ADR-0027).
     expect(outcome.stories[0]!.storyDay).toBe('2026-10-06');
   });
 
-  it("an Article published before an existing Story's founding is refused and orphaned (ADR-0026)", async () => {
+  it("an Article published before an existing Story's founding is refused and orphaned (ADR-0027)", async () => {
     // The Story on disk was founded at 10:00Z; the fresh Article published
     // 10 minutes before that can never join — strict membership admits no
     // pre-founding Article, so the founding instant — and the window —
@@ -1817,7 +1817,7 @@ describe('groupStories', () => {
     expect(outcome.changed.size).toBe(0);
   });
 
-  it('a Story born right after midnight keeps its 24h window across the day split (ADR-0026)', async () => {
+  it('a Story born right after midnight keeps its 24h window across the day split (ADR-0027)', async () => {
     // Seed published 00:01 Paris on Oct 7 (22:01 UTC Oct 6), member 10
     // minutes later: the Story ingests until 22:01 UTC Oct 7 — the member
     // joins even though it is published on a different Paris day (the
@@ -2011,7 +2011,7 @@ describe('groupStories', () => {
       return [
         article('a1', { headline: nobel.a1 }),
         // Two Outlets among the twins: the collapsed birth meets the
-        // two-Outlet minimum (ADR-0027).
+        // two-Outlet minimum (ADR-0015).
         article('a2', { outletId: 'liberation', headline: nobel.a2 }),
         article('a3', { outletId: 'liberation', headline: nobel.a3 }),
       ];
@@ -2507,13 +2507,13 @@ describe('groupStories', () => {
   });
 });
 
-describe('meetsBirthMinimum (ADR-0015, ADR-0027)', () => {
+describe('meetsBirthMinimum (ADR-0015)', () => {
   it('needs at least two Articles: the Article dimension of the birth minimum', () => {
     expect(meetsBirthMinimum([])).toBe(false);
     expect(meetsBirthMinimum([article('a1')])).toBe(false);
   });
 
-  it('needs at least two distinct Outlets: the Outlet dimension (ADR-0027)', () => {
+  it('needs at least two distinct Outlets: the Outlet dimension (ADR-0015)', () => {
     expect(
       meetsBirthMinimum([article('a1'), article('a2'), article('a3')]), // all default to lemonde
     ).toBe(false);
@@ -2952,7 +2952,7 @@ describe('Title pass (ADR-0023)', () => {
   });
 });
 
-describe('Title pass — 25% growth gate (ADR-0027)', () => {
+describe('Title pass — 25% growth gate (ADR-0023)', () => {
   it('a Story that grew less than 25% since its last title pass stays out of the retitle list', async () => {
     // 10 Articles seen at the last pass, 11 now: +1 = 10% growth — the
     // Story gained Articles but stays under the gate.
@@ -3035,7 +3035,7 @@ describe('Title pass — 25% growth gate (ADR-0027)', () => {
     ]);
   });
 
-  it('a 100-Article Story that gains one Article is not re-titled — titles stop re-firing hourly (ADR-0027)', async () => {
+  it('a 100-Article Story that gains one Article is not re-titled — titles stop re-firing hourly (ADR-0023)', async () => {
     const articles = Array.from({ length: 100 }, (_, i) => article(`a${i}`));
     const passCalls: { input?: import('./title-pass.ts').TitlePassInput }[] =
       [];
@@ -3061,7 +3061,7 @@ describe('Title pass — 25% growth gate (ADR-0027)', () => {
     expect(s1.titledArticleCount).toBe(100);
   });
 
-  it('a Story with no watermark yet is re-titled once, then stamped — Stories born before ADR-0027 transition in one build', async () => {
+  it('a Story with no watermark yet is re-titled once, then stamped — Stories born before the gate transition in one build', async () => {
     const articles = Array.from({ length: 4 }, (_, i) =>
       article(`a${i}`, { publishedAt: `2026-10-06T0${i + 4}:00:00Z` }),
     );
@@ -3148,7 +3148,7 @@ describe('Title pass — 25% growth gate (ADR-0027)', () => {
       }),
     );
     const born = outcome.stories.find((s) => s.id === '000000000001')!;
-    // Births always reach the pass with all their headlines (ADR-0027).
+    // Births always reach the pass with all their headlines (ADR-0023).
     expect(birthCalls[0]?.input?.births[0]?.headlines).toEqual([
       'Le budget adopté cette nuit',
       'Le Sénat adopte le budget',

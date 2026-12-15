@@ -72,7 +72,7 @@ accusation.
   *fact-check*, *homepage*. Widely adopted anglicisms stay allowed
   where they aid comprehension and navigation: *Top* names the coverage
   sort beside *Tout* and *Brûlant* because every French reader meets
-  the word daily (ADR-0041) — but an anglicism must still earn its place
+  the word daily (ADR-0028) — but an anglicism must still earn its place
   over the French word, one label at a time; never arrive by default.
 
 Never do: sarcasm, moralizing, "the truth about…", scoring Outlets,
@@ -104,7 +104,8 @@ The UI already embodies the brand; these rules keep it that way.
   Centre droit) lives in the label text only — its dot wears its group's
   color.
 - **Color means something.** If a pixel is colored, it encodes a Leaning —
-  or, as the single exception (ADR-0014), the Trending Story badge: sarcelle
-  (`--trending`) means "this Story is climbing", nothing else.
+  or, as the single exception (ADR-0045), the Trending Story badge: sarcelle
+  (`--trending`) means "this Story changed since you read it", nothing
+  else.
   Monochrome chrome, hairlines, generous whitespace (Linear-like).
 

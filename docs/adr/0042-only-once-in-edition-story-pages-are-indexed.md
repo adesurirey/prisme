@@ -1,21 +1,19 @@
 # Only once-in-Edition Story pages are indexed
 
-Amended by ADR-0047: the « POC rule » it cites (no backward compatibility, wipe and rebuild) no longer holds; data shapes change by forward migration.
-
-Decided 2026-11-03. Amends the issue #75 amendment of ADR-0005: the
-deletion rule stands, but its "no published URL breaks" premise had
-already expired when the sitemap shipped — indexation now follows
-`everInEdition`, so the deletion stays silent for the index.
+Decided 2026-11-03. The never-in-Edition deletion rule (ADR-0005)
+assumed no published URL ever breaks. That stopped being true when
+the sitemap shipped, so indexing now follows `everInEdition` and the
+deletion stays invisible to search engines.
 
 ## Context
 
 Issue #75 made the end-of-run cleanup delete frozen never-in-Edition
 Story files on the recorded premise that nothing links to them and no
-sitemap exists. Ten days later the sitemap shipped (ADR-0028 era) and
+sitemap exists. Ten days later the sitemap shipped and
 lists every built page — including the transients: a never-in-Edition
 Story page is born into the sitemap and into `/nouveau/`'s links
-(noindexed but crawlable, ADR-0039/0040), lives at most ~72 h
-(ADR-0027/0033), then 404s with no redirect. Steady state measured over
+(noindexed but crawlable, ADR-0028), lives at most ~72 h
+(ADR-0027), then 404s with no redirect. Steady state measured over
 the first 35 cleanup runs: ~4–5 dead URLs per run (~157 total), each one
 a URL the site itself had advertised to crawlers.
 
@@ -36,7 +34,7 @@ a URL the site itself had advertised to crawlers.
   break.** Accepted: on GitHub Pages a deleted Story has no honest
   redirect target (no day page exists; the home would make a
   mass-redirect-to-home that reads as soft-404), and the volume does not
-  justify tombstone machinery (the no-compat rule, AGENTS.md).
+  justify tombstone machinery.
 - **Merge-redirect stubs also leave the sitemap**: a sitemap lists
   destinations, not signposts.
 
@@ -63,4 +61,4 @@ a URL the site itself had advertised to crawlers.
   Accepted: the alternative is a URL we plan to kill.
 - Already-dead URLs — indexed before this change, including the ~5,400
   killed by archive wipes — 404 on and deindex on their own; nothing is
-  retrofitted (the no-compat rule, AGENTS.md).
+  retrofitted.

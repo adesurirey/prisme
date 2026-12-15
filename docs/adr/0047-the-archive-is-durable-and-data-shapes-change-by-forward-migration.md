@@ -1,8 +1,7 @@
 # The Archive is durable, and data shapes change by forward migration
 
-Decided 2026-12-15 (issue #257, spec #256). Replaces the « POC rule »
-(no backward compatibility, wipe and rebuild) that ADRs 0016, 0024,
-0029, 0039, 0042 and 0043 cite; those ADRs stay as history.
+Decided 2026-12-15 (issue #257, spec #256). Replaces the « POC rule »:
+no backward compatibility, wipe and rebuild.
 
 ## Context
 
@@ -72,5 +71,5 @@ migration).
   storage with no server copy (the read baseline's version bump) is
   disposable by nature, not by the old rule: dropping an unreadable
   blob there loses nothing the Archive holds.
-- ADR-0017's `edition:wipe` consequence and the other past ADRs that
-  cite the POC rule describe how things were; they are not rewritten.
+- The ADRs that cited the POC rule were rewritten to drop it
+  (docs/adr/README.md: every ADR describes the current decision).

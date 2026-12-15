@@ -12,7 +12,7 @@ const NOW = new Date('2026-10-06T11:00:00Z');
  * (Brûlant or Top — never Nouveau, spec #158), never unset, so the flag
  * survives the Story's freezing and the never-entered deletion rule
  * (cleanup.ts) keeps working. A frozen Story that ranks into a capped
- * sort is stamped too (ADR-0027: windows span frozen Stories); a frozen
+ * sort is stamped too (ADR-0028: windows span frozen Stories); a frozen
  * non-member is passed through untouched — its content is never edited
  * (ADR-0005).
  */
