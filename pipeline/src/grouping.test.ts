@@ -812,7 +812,7 @@ describe('groupStories', () => {
     ]);
   });
 
-  it('the same pair plus one Article from a second Outlet births the Story; the earliest Article anchors the founding (ADR-0027)', async () => {
+  it('the same pair plus one Article from a second Outlet births the Story; the earliest Article anchors the founding (ADR-0015)', async () => {
     // The second Outlet's scoop — published 23:50 Paris on Oct 5, collected
     // with the Oct 6 pair — is the earliest member: it anchors the founding
     // instant (and the Story day) even though it was not the seed.
@@ -909,7 +909,7 @@ describe('groupStories', () => {
     expect(outcome.stories[0]!.storyDay).toBe('2026-10-06');
   });
 
-  it('a birth from one news Article and one Opinion Article of two different Outlets is valid (ADR-0011, ADR-0027)', async () => {
+  it('a birth from one news Article and one Opinion Article of two different Outlets is valid (ADR-0011, ADR-0015)', async () => {
     // An Opinion piece counts toward the birth like any Article: the
     // minimum counts Articles and Outlets, never Kinds.
     const outcome = await groupStories(
@@ -959,7 +959,7 @@ describe('groupStories', () => {
     );
     // a1 is the seed (fresh order): joins without a check. a2 and a3 are
     // checked — against the seed headline, not the proposed title. a2
-    // carries the second Outlet the birth minimum needs (ADR-0027).
+    // carries the second Outlet the birth minimum needs (ADR-0015).
     expect(outcome.stories).toHaveLength(1);
     expect(outcome.stories[0]!.articles.map((a) => a.id)).toEqual([
       'a1',
@@ -1645,7 +1645,7 @@ describe('groupStories', () => {
     // thread inherits the predecessor's Topic (ADR-0024) — the exit a 24h-
     // frozen Story already had, now also the exit for silences past the
     // extension. The two fresh Articles come from two distinct Outlets —
-    // the birth minimum (ADR-0015, ADR-0027) — the scoop's Outlet plus the
+    // the birth minimum (ADR-0015) — the scoop's Outlet plus the
     // follow-up's.
     // (The proven episode pair of the Topics suite, against a frozen
     // predecessor this time.)
@@ -2011,7 +2011,7 @@ describe('groupStories', () => {
       return [
         article('a1', { headline: nobel.a1 }),
         // Two Outlets among the twins: the collapsed birth meets the
-        // two-Outlet minimum (ADR-0027).
+        // two-Outlet minimum (ADR-0015).
         article('a2', { outletId: 'liberation', headline: nobel.a2 }),
         article('a3', { outletId: 'liberation', headline: nobel.a3 }),
       ];
@@ -2507,13 +2507,13 @@ describe('groupStories', () => {
   });
 });
 
-describe('meetsBirthMinimum (ADR-0015, ADR-0027)', () => {
+describe('meetsBirthMinimum (ADR-0015)', () => {
   it('needs at least two Articles: the Article dimension of the birth minimum', () => {
     expect(meetsBirthMinimum([])).toBe(false);
     expect(meetsBirthMinimum([article('a1')])).toBe(false);
   });
 
-  it('needs at least two distinct Outlets: the Outlet dimension (ADR-0027)', () => {
+  it('needs at least two distinct Outlets: the Outlet dimension (ADR-0015)', () => {
     expect(
       meetsBirthMinimum([article('a1'), article('a2'), article('a3')]), // all default to lemonde
     ).toBe(false);

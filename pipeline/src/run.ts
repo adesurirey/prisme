@@ -62,7 +62,7 @@ export async function runEdition(): Promise<Edition> {
 
   section('📡', 'Collect');
   const now = new Date();
-  // Private teaser cache (ADR-0027, amending ADR-0003): the collector's
+  // Private teaser cache (ADR-0003): the collector's
   // in-memory teasers are merged into the cache — never overwriting an
   // existing entry — so a multi-day Story re-Summary still receives the
   // teasers of Articles that rotated out of the feeds. The cache lives at
@@ -256,7 +256,7 @@ export async function runEdition(): Promise<Edition> {
   });
   for (const slug of summaryOutcome.changed) changed.add(slug);
 
-  // Save the cache with this build's accumulation (ADR-0027): after the
+  // Save the cache with this build's accumulation (ADR-0003): after the
   // model passes so a Story that re-Summarized this build had the aged
   // entries available, and so a clean build persists them for the next one.
   // `teasers` is already the merged map (cache + collection, above); no pass

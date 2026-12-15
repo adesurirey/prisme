@@ -212,7 +212,7 @@ describe('collect — Front page is declared, never inferred (ADR-0008)', () => 
   });
 });
 
-describe('collect — teaser accumulation, never overwrite (ADR-0027)', () => {
+describe('collect — teaser accumulation, never overwrite (ADR-0003)', () => {
   const feedWithTeaser = (urls: string[]): string => `<?xml version="1.0"?>
   <rss version="2.0"><channel>
     ${urls

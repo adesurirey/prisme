@@ -29,7 +29,7 @@
  * gate's dedup ledger bounds every (Article, Story) pair to one check, so
  * the count is finite by construction (ADR-0012).
  *
- * Birth policy (ADR-0015, amended by ADR-0027): a Story is created only
+ * Birth policy (ADR-0015): a Story is created only
  * with at least two Articles from at least two distinct Outlets (an
  * Opinion piece counts, ADR-0011). An Article that matches nothing, whose
  * Membership check is refused or isolated-failed, or whose target is
@@ -170,7 +170,7 @@ function freshArticles(
   );
 }
 
-/** The birth minimum (ADR-0015, amended by ADR-0027): a Story is born only
+/** The birth minimum (ADR-0015): a Story is born only
  * from at least two Articles from at least two distinct Outlets — an
  * Opinion piece counts toward the birth like any Article (ADR-0011). The
  * Grouping model never sees Outlet ids (ADR-0003), so the Outlet dimension
@@ -703,7 +703,7 @@ export async function groupStories(
   };
 
   // Note: a Story is never born from a single Article or a single Outlet's
-  // Articles (ADR-0015, ADR-0027) — newStory is only called for
+  // Articles (ADR-0015) — newStory is only called for
   // model-proposed keys, and the birth minimum is enforced by the drop pass
   // and invariant below. Title and slug are deferred to the Title pass: the
   // slug derives from the final title (ADR-0023), so a birth carries
@@ -1180,7 +1180,7 @@ export async function groupStories(
       );
 
     // Stories below the birth minimum are dropped before they ever
-    // publish (ADR-0015, amended by ADR-0027): no Article claimed (never
+    // publish (ADR-0015): no Article claimed (never
     // proposed), only the seed joined (its members were refused), or all
     // members from one Outlet — the Grouping model never sees Outlet ids,
     // so the Outlet dimension is enforced here. Their Articles are
@@ -1202,10 +1202,10 @@ export async function groupStories(
     // Articles — every unassigned Article retries next build (ADR-0015).
     if (orphans.length > 0)
       console.log(
-        `Grouping: ${orphans.length} article(s) left unassigned — no Story is born from fewer than two Articles or fewer than two Outlets (ADR-0015, ADR-0027); they retry next build.`,
+        `Grouping: ${orphans.length} article(s) left unassigned — no Story is born from fewer than two Articles or fewer than two Outlets (ADR-0015); they retry next build.`,
       );
 
-    // Invariant tripwire (ADR-0015, amended by ADR-0027): a Story born
+    // Invariant tripwire (ADR-0015): a Story born
     // this build always has at least two Articles from at least two
     // distinct Outlets. Unreachable while the drop pass above holds — its
     // job is to fail loudly if a future refactor reintroduces singleton or
@@ -1213,7 +1213,7 @@ export async function groupStories(
     for (const story of created) {
       if (!meetsBirthMinimum(story.articles))
         throw new Error(
-          `Birth minimum violated (ADR-0015, ADR-0027): Story ${story.id} was created with ${story.articles.length} Article(s) from ${new Set(story.articles.map((a) => a.outletId)).size} Outlet(s).`,
+          `Birth minimum violated (ADR-0015): Story ${story.id} was created with ${story.articles.length} Article(s) from ${new Set(story.articles.map((a) => a.outletId)).size} Outlet(s).`,
         );
     }
 
