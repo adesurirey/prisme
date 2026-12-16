@@ -3,7 +3,7 @@ import type { CoverageGroup } from './index.ts';
 /** One bin of a Story's coverage chronology (ADR-0032): Articles per
  * Coverage group in `[start, end)`. Computed by the pipeline
  * (pipeline/src/story-activity.ts) and embedded on the Story — Story file
- * and edition.json entry alike (issue #186, ADR-0043) — so every surface
+ * and edition.json entry alike (issue #186, ADR-0049) — so every surface
  * (the web page today, the app next) renders the chart from the artifact
  * and never re-derives the binning math.
  *

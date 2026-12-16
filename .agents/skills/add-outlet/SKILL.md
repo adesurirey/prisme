@@ -118,7 +118,7 @@ every number in the dossier is observed, not copied.
 paid classification and summary APIs (Gemini) and costs real money. If the
 user consents, you may smoke-test the full flow locally, and then **leave
 `data/` out of the PR**: revert any edition output before pushing; `data/`
-updates belong to CI's hourly commits (ADR-0002). Branch as
+updates belong to CI's hourly commits until #267 (ADR-0048). Branch as
 `feat/<issue>-<slug>`, commit as `feat(domain): add <Name> to the Outlets
 config (issue #N)`, put `Closes #N` in the PR body, then run the code-review
 skill and answer its findings before requesting review.

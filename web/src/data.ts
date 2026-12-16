@@ -4,7 +4,7 @@ import type { Edition, Outlet, Story } from '@prisme/domain';
 import { parseOutletsFile, parseStoryFile } from '@prisme/domain';
 
 /**
- * data/ lives at the repo root (ADR-0002: the git repo is the database).
+ * data/ lives at the repo root (the git repo is the database until #267, ADR-0048).
  * The pipeline writes it; Astro reads it at build time. Works both when the
  * build runs from the workspace root and from web/.
  *
@@ -63,7 +63,7 @@ export async function loadLatestStories(): Promise<Story[]> {
 
 /**
  * Every Story file on disk — live, below the Edition cut, and frozen (issue
- * #6 / ADR-0005): the files are the record (ADR-0002), and every one of them
+ * #6 / ADR-0005): the files are the record until #267 (ADR-0048), and every one of them
  * has a page. A malformed or unreadable file is skipped with a warning, never
  * fatal: the rest of the archive stays usable.
  */
@@ -96,12 +96,12 @@ export async function loadAllStoryFiles(): Promise<Story[]> {
  * /<storyDay>/<slug>.json and its Share card /<storyDay>/<slug>.png
  * (ADR-0046). The three routes build their static paths from this single
  * list, so the page, the JSON and the card appear and disappear together —
- * the never-in-Edition deletion (issue #75) and merges prune all three.
+ * a merge prunes all three (every other Story is kept, ADR-0005).
  *
  * The paths are the Story's address (`storyAddress`, @prisme/domain): the
  * route files `[date]/[slug]` turn these params into its `page`, `data`
  * and `card`, and build-output.test.ts pins that the build emits exactly there — the
- * paths the app fetches (ADR-0043).
+ * paths the app fetches (ADR-0049).
  */
 export async function storyStaticPaths() {
   const stories = await loadAllStoryFiles();
@@ -113,7 +113,7 @@ export async function storyStaticPaths() {
 
 /**
  * The Outlets the pages render with: the published Outlets file
- * (`outlets.json`), the very file the app reads (ADR-0043) — so the site and
+ * (`outlets.json`), the very file the app reads (ADR-0049) — so the site and
  * the app apply one image policy, from one file (ADR-0046). This supersedes
  * issue #2's choice that the site read the typed config directly and not
  * depend on the data/ snapshot for Outlets: the pipeline writes the file

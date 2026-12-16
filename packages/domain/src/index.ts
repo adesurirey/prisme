@@ -239,7 +239,7 @@ export interface Story {
    * on Stories born before Topics existed: no retro-assignment. */
   topicId?: string;
   /** The Story's coverage-chronology bins (ADR-0032), pipeline-computed
-   *  each run and embedded in the artifact (issue #186, ADR-0043): the web
+   *  each run and embedded in the artifact (issue #186, ADR-0049): the web
    *  page and the app render them, never re-derive them. Absent on Stories
    *  without datable Articles. */
   activity?: ActivityBin[];
@@ -331,7 +331,7 @@ export * from './ranking.ts';
 // Redirects between Story URLs, written by the manual-merge CLI.
 export * from './redirect.ts';
 // Where a Story is published: its page, its data and its key — the one
-// address the web build emits and the app fetches (ADR-0043, ADR-0044).
+// address the web build emits and the app fetches (ADR-0049, ADR-0044).
 export * from './story-address.ts';
 // A Story's relative age (« 5 min », « 1h »; spelled out for the web hero).
 export * from './story-age.ts';

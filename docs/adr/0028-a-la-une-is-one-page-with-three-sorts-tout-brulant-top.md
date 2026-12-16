@@ -49,8 +49,7 @@ have to fit one page header on a 360 px screen.
   page scannable.** It isn't there to save money. Summaries are the
   only thing the AI budget rations (ADR-0006).
 - **`everInEdition` stamps only Brûlant and Top members**, the Stories a
-  capped page links. The cleanup (ADR-0005) and Story-page indexing
-  (ADR-0042) read that flag.
+  capped page links. Story-page indexing (ADR-0042) reads that flag.
 - Every ranking is deterministic across builds.
 
 ### One page, one select

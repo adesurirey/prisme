@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { storyAddress } from './story-address.ts';
 
-describe('storyAddress (ADR-0027, ADR-0043, ADR-0044, ADR-0046)', () => {
+describe('storyAddress (ADR-0027, ADR-0049, ADR-0044, ADR-0046)', () => {
   const story = { storyDay: '2026-10-12', slug: 'un-sujet' };
 
   it('the page is /<storyDay>/<slug>/ — trailing slash, like the sitemap', () => {

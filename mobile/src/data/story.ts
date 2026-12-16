@@ -2,7 +2,7 @@
  * The story seam for the story screen (issues #199, #204): find one Story
  * in the Edition snapshot by its Story day and slug. The route, the cache
  * key, the share target and the data are one address — `storyAddress`
- * (@prisme/domain), the paths the static site publishes (ADR-0043,
+ * (@prisme/domain), the paths the static site publishes (ADR-0049,
  * ADR-0044).
  */
 

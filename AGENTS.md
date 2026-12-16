@@ -40,13 +40,13 @@ Every commit message uses the [Conventional Commits](https://www.conventionalcom
 
 - Types in use here: `feat`, `fix`, `chore`, `docs`, `test`, `refactor`. Scope is optional; when used, name the package: `pipeline`, `web`, `domain`, `data`, `ci`.
 - Subject line imperative, lowercase first word, no trailing period.
-- Generated files still get real commits — `data/` is the database (ADR-0002), so pipeline runs commit as `data: update edition (<UTC timestamp>)`.
+- Generated files still get real commits — `data/` is the database until #267 (ADR-0048), so pipeline runs commit as `data: update edition (<UTC timestamp>)`.
 
 ### Repo layout & commands
 
 pnpm monorepo. Run everything from the repo root:
 
-- `pnpm edition` — run the pipeline: fetch all Outlet feeds and write the archive under `data/` (see ADR-0002). Same command locally and in CI. In CI, the hourly trigger is an external cron-job.org job POSTing to the `workflow_dispatch` API (`.github/workflows/edition.yml`, `schedule:` kept commented out as fallback — GitHub's scheduler dropped most hourly slots).
+- `pnpm edition` — run the pipeline: fetch all Outlet feeds and write the archive under `data/` (until #267, see ADR-0048). Same command locally and in CI. In CI, the hourly trigger is an external cron-job.org job POSTing to the `workflow_dispatch` API (`.github/workflows/edition.yml`, `schedule:` kept commented out as fallback — GitHub's scheduler dropped most hourly slots).
 - `pnpm verify` — re-check the Outlet config evidence: feed status, item count, time covered, image presence next to each Outlet's Image permission status, TDM reservations (feeds and TDM probes only; prints stats).
 - `pnpm test` — all packages (vitest for domain/charts/format/pipeline/web, jest-expo for `mobile`).
 - `pnpm typecheck` — all packages (tsc + astro check).
@@ -54,7 +54,7 @@ pnpm monorepo. Run everything from the repo root:
 - `pnpm benchmark:export` / `pnpm benchmark:grade` — sample headline+teaser pairs for hand labeling, then grade the decision models against the labels (grade needs `OPENROUTER_API_KEY` in env).
 - `pnpm backtest:episodes` — replay the episode mechanism (`bestEpisodeMatch`) over the `data/` archive and print every proposed episode link with its score; free, no API — the grading tool for episode links and Topics (ADR-0023, ADR-0024).
 - `pnpm replay:topics` — **paid** (live Membership calls): replay the archive through the production topic resolution (`resolveTopics`) and print every check with its verdict; grades the Topic mechanism and compares Membership models (`docs/research/topics-model-comparison.md`), raw transcripts in `.benchmark/topics/`.
-- `pnpm merge-stories <base-slug> <absorbed-slug>` — manual merge when the Grouping model split a Story you judge should be one: the Base (first argument) survives whole — slug, id, title, Summaries, Topic — and the absorbed Story gives it its Articles and dies; the next edition run re-summarizes the merged set. Free, no API. Refuses cross-day and frozen-base merges unless `--force`; writes a redirect entry in `data/redirects.json` for the dead URL when the absorbed Story ever ranked into the Edition; `--dry-run` prints the plan, `--yes` skips the confirm; never commits (prints the git command).
+- `pnpm merge-stories <base-slug> <absorbed-slug>` — manual merge when the Grouping model split a Story you judge should be one: the Base (first argument) survives whole — slug, id, title, Summaries, Topic — and the absorbed Story gives it its Articles and dies; the next edition run re-summarizes the merged set. Free, no API. Refuses cross-day and frozen-base merges unless `--force`; writes a redirect entry in `data/redirects.json` for the dead URL (every Story page is kept, ADR-0005); `--dry-run` prints the plan, `--yes` skips the confirm; never commits (prints the git command).
 
 Packages: `packages/domain` (shared types and the sourced Outlet config), `packages/charts` (pure chart math and labels), `packages/format` (Paris-clock date and headline formatting), `pipeline` (collector, `tsx`), `web` (Astro + React), `mobile` (Expo + React Native app, jest-expo).
 

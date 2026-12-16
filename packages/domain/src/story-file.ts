@@ -2,7 +2,7 @@ import type { Story } from './index.ts';
 
 /**
  * What a valid Story file is, and how Story slugs are minted. The Story file
- * is the database (ADR-0002), so pipeline and site must agree on it — they
+ * is the database until #267 (ADR-0048), so pipeline and site must agree on it — they
  * both parse through this module. Slugs follow the settled rule: the bare
  * slugified title when free, else a Story-id suffix; a within-build
  * collision is resolved deterministically from Story ids (the smallest id

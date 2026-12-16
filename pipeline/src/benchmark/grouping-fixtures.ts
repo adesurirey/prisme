@@ -137,7 +137,7 @@ export function buildFixtures(stories: Story[], builtAt: string): FixtureSet {
   };
 }
 
-/** Read data/ (the repo is the database, ADR-0002) and build the fixture set. */
+/** Read data/ (the repo is the database until #267, ADR-0048) and build the fixture set. */
 export async function fixturesFromData(): Promise<FixtureSet> {
   const edition = JSON.parse(
     await readFile(new URL('edition.json', DATA_DIR), 'utf8'),

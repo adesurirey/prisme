@@ -2,7 +2,7 @@
  * The render-side labels of the Story's coverage chronology (« chronologie
  * de couverture », ADR-0032): reader-clock stamps, hover titles and aria
  * lines drawn over the bins the pipeline embeds on the Story (issue #186,
- * ADR-0043 — pipeline/src/story-activity.ts holds the binning math; the
+ * ADR-0049 — pipeline/src/story-activity.ts holds the binning math; the
  * web page and the app render `Story.activity`, never re-derive it).
  *
  * Day-scale naming follows the bins' Paris-midnight rule (never the build

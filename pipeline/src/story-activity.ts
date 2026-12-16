@@ -11,7 +11,7 @@ import { parisDayKey } from './paris-day.ts';
 /**
  * The binning behind the Story's coverage chronology (« chronologie de
  * couverture », ADR-0032): Articles over time, binned, split per Coverage
- * group. Moved from web/src/story-activity.ts (issue #186, ADR-0043): the
+ * group. Moved from web/src/story-activity.ts (issue #186, ADR-0049): the
  * pipeline computes each Story's bins at edition time and embeds them on
  * the Story, so the web page and the app render the chart from the
  * artifact and never re-derive the math. Everything here is pure and

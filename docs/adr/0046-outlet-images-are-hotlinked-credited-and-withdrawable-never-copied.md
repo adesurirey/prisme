@@ -1,9 +1,13 @@
 # Outlet images are hotlinked, credited and withdrawable — never copied
 
-Decided 2026-12-14 (issue #239, PRD #238). Builds on ADR-0003 (Outlet
-material is never stored) and ADR-0043 (the static site is the app's
-API). The Story's Share card ships beside its page and JSON
-(ADR-0044).
+Decided 2026-12-14 (issue #239, PRD #238). Share cards stored in R2
+since 2026-12-17 (issue #258), rolling out through #264: until it ships,
+every web build renders every card from the page's path set
+(`storyStaticPaths`).
+
+Builds on ADR-0003 (Outlet material is never stored) and ADR-0049 (the
+app's API). The Story's Share card shares its Story address with its
+page and data (ADR-0044).
 
 This ADR grows with PRD #238. Each of its layers adds its own section
 below: never copy and the Share card (issue #239), the Photo credit
@@ -14,7 +18,7 @@ below: never copy and the Share card (issue #239), the Photo credit
 85 % of archived Articles carry an image, most of them press-agency
 work (AFP, Reuters, Getty, SIPA…). Prisme never stores them: the feed's
 image URL is kept and the reader's browser or app loads the photo from
-the Outlet's own server (ADR-0003, ADR-0043).
+the Outlet's own server (ADR-0003, ADR-0049).
 
 That base is legally sound only as long as nothing is copied. EU case
 law treats embedding a freely accessible file, without bypassing a
@@ -69,12 +73,13 @@ group legends and the media count, the wordmark and the site name.
 
 - **Prisme's data only.** No Outlet photo, logo, name or headline, and
   no color but the three Coverage group colors (docs/brand.md).
-- **Published beside the page**, at `/<storyDay>/<slug>.png` (the
-  `card` of the Story address), following the per-Story artifact
-  convention of ADR-0044. It is built from the page's own path set
-  (`storyStaticPaths`), so pruned and merged Stories leave no orphan
-  card.
-- **Rasterized at build time** the way the brand card is: SVG text in
+- **Published at the page's Story address**, `/<storyDay>/<slug>.png`
+  (the `card` of the Story address), like the Story's data (ADR-0044).
+- **Rendered once per change and stored in R2**: when the Story is born
+  and whenever its title or Coverage changes. A Frozen Story's card is
+  final. A merge re-renders the survivor's card and removes the absorbed
+  one's.
+- **Rasterized without font files**, the way the brand card is: SVG text in
   the system sans stack, no font files, rasterized with sharp. The
   rasterizer measures nothing, so the title is wrapped against
   Helvetica Bold widths with a safety margin.
@@ -97,15 +102,18 @@ group legends and the media count, the wordmark and the site name.
   preview loses the Coverage that makes a Prisme link worth sharing.
 - **One generic brand card for every Story.** Rejected: safe, but a
   preview that says nothing about the Story or its Coverage.
-- **Render cards on request.** Rejected: there is no server
-  (ADR-0043). Build-time cards follow the page's lifecycle for free.
+- **Render cards on request.** Rejected: a card changes only with its
+  title or Coverage, so a render per request pays the same work again,
+  against the Worker's 10 ms CPU limit (ADR-0004).
+- **Re-render every card in every build** (the first setup, issue
+  #239): dropped. Cards were a third of the published files and a large
+  part of each build's time (#251), to redraw images that had not
+  changed.
 
 ### Consequences
 
-- Each build renders one card per Story page, as a palette PNG of
-  about 32 KB. Measured on the 2,334-page archive of 14 Dec 2026: the
-  site build grows from about 50 s to about 90 s, and the artifact by
-  about 75 MB.
+- A card is a palette PNG of about 32 KB, so the 2,334 cards of
+  14 Dec 2026 weigh about 75 MB in R2's 10 GB free tier.
 - Search results show the card, not a photo. Prisme gives up
   photo-rich results and stops competing with the Outlet's own photo.
 - CI renders the text with the runner's fonts, so glyphs differ
@@ -175,7 +183,7 @@ names for its image: its **Photo credit**.
 
 Added 2026-12-14 (issue #244). The public Outlet shape carries the
 image policy, and the site reads its Outlets from the published
-`outlets.json` (ADR-0043).
+Outlets (ADR-0049).
 
 When a photographer, an agency or an Outlet objects, the editor
 withdraws one image, or hides all of an Outlet's images, with a
@@ -199,8 +207,8 @@ replies live in `docs/runbooks/outlet-images.md`.
   one listed. An objection to all of an Outlet's photos is a hidden
   Outlet, not a long list.
 - **A display rule, not an erasure.** The URL stays in the record:
-  `edition.json`, the Story files and `outlets.json` (which lists it)
-  are published unchanged (ADR-0043, ADR-0044). A URL string in a data
+  the Edition, the Story data and the Outlets (which list it) are
+  published unchanged (ADR-0044, ADR-0049). A URL string in a data
   record displays nothing. Nothing else in the build carries it: no
   page, script, style, card or sitemap, and no island props either.
   The Story page's Article list receives the rule's answer instead of
@@ -209,7 +217,8 @@ replies live in `docs/runbooks/outlet-images.md`.
   the URL from the record too goes to a lawyer. It is never met by
   stripping the published files ad hoc.
 - **One published file for both surfaces.** The image policy is part of
-  the public Outlet shape, so it ships in `outlets.json` (ADR-0043).
+  the public Outlet shape, so it ships in the published Outlets
+  (`outlets.json`, ADR-0049).
   The site now reads its Outlets from that file too, not from the typed
   config. This supersedes issue #2's choice that the site not depend on
   the `data/` snapshot for Outlets: the site and the app apply one
@@ -225,7 +234,7 @@ replies live in `docs/runbooks/outlet-images.md`.
 - **Stop collecting the Outlet's images.** Rejected: it does not reach
   the Stories already written, and a grant would wait for new Articles.
 - **Strip refused URLs from the published JSON.** Rejected: it breaks
-  ADR-0043's "no transformation" and ADR-0044's "Story file unchanged",
+  ADR-0049's "no second shape" and ADR-0044's "the Story as-is",
   for no legal gain, and the app already runs the same rule.
 - **Keep the site on the config, with a test-only override of the
   Outlets.** Rejected: the fixture build would exercise a path that
@@ -243,8 +252,9 @@ replies live in `docs/runbooks/outlet-images.md`.
   (web.yml) from the committed `data/`, which still holds the old file.
   So a config change reaches the site and the app once the edition
   workflow has run: merge, then trigger the edition workflow (or wait
-  for the hourly run). Add Pages' 10-minute edge cache, and installed
-  apps' next Edition revalidation. All of it fits the 48-hour
+  for the hourly run). Add up to a day for a Frozen Story page cached
+  at the edge (ADR-0004), and installed apps' next Edition
+  revalidation. All of it fits the 48-hour
   commitment on the legal page.
 - A local site build after a config edit shows the old policy until
   `data/outlets.json` is regenerated by an edition run.

@@ -15,7 +15,7 @@ name: Edition
 # Every build commits, even when no Story changed — edition.json's builtAt is
 # set unconditionally each run, so the commit is never empty and the home
 # page's « dernier point à hh h » always reflects the real verification time
-# (ADR-0002). Also triggerable by hand.
+# (until #267, ADR-0048). Also triggerable by hand.
 #
 # MIGRATED TO cron-job.org (2025): GitHub's scheduler was dropping most hourly
 # slots (only ~2 fired per day), so the hourly trigger now comes from an
@@ -141,7 +141,7 @@ jobs:
       # deployed HTML and the committed JSON never disagree.
       - run: pnpm --filter @prisme/web build
 
-      # The app's API is the static site (ADR-0043, issue #176): publish
+      # The app's API is the static site until #266 (ADR-0049, issue #176): publish
       # the pipeline JSON the mobile app fetches alongside the HTML it
       # belongs with — same build, same commit. The script's allowlist
       # keeps classifications.json, topics.json, redirects.json and

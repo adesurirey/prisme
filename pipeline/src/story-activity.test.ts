@@ -154,7 +154,7 @@ describe('storyActivityBins', () => {
 });
 
 describe('the committed fixture (issue #186 done-when)', () => {
-  // web/test-data is the app-artifact specimen (ADR-0043): the fixture
+  // web/test-data is the app-artifact specimen (ADR-0049): the fixture
   // Stories carry embedded bins, regenerated with this very module. This
   // pins the done-when — a fixture Story's embedded bins equal the
   // (old web-build) computation for the same Articles — and fails the day

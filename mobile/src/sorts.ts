@@ -1,7 +1,7 @@
 /**
  * The three sorts of « À la une » (issue #195, ADR-0028): the
  * artifact ships each pool precomputed — the app maps, never re-derives
- * (the Edition is a render contract, ADR-0043). Order Tout | Brûlant |
+ * (the Edition is a render contract, ADR-0049). Order Tout | Brûlant |
  * Top, as ADR-0028: Tout (pure chronology), Brûlant (chronology weighted
  * by Coverage on two decay clocks), Top (pure Coverage). Brûlant stays
  * the default (ADR-0028).
