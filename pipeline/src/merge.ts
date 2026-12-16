@@ -28,7 +28,7 @@ export interface MergeStoriesOptions {
 }
 
 export type MergeStoriesResult =
-  | { ok: true; merged: Story; redirect?: RedirectEntry; warnings: string[] }
+  | { ok: true; merged: Story; redirect: RedirectEntry; warnings: string[] }
   | { ok: false; refusal: string };
 
 function byNewestFirst(a: { publishedAt: string }, b: { publishedAt: string }) {
@@ -94,17 +94,13 @@ export function mergeStories(
     activity: storyActivityBins(articles, outletById),
   };
 
-  // A redirect only matters for a URL that was ever published (issue #75:
-  // everInEdition is sticky, set the moment a Story ranked into the
-  // Edition) — a never-published Story leaves no link behind.
-  const redirect =
-    absorbed.everInEdition === true
-      ? {
-          from: { day: absorbed.storyDay, slug: absorbed.slug },
-          to: { day: base.storyDay, slug: base.slug },
-          createdAt: options.now.toISOString(),
-        }
-      : undefined;
+  // Every Story page is published for life (ADR-0005), in the Edition or
+  // not, so every absorbed Story leaves a URL behind: it always redirects.
+  const redirect: RedirectEntry = {
+    from: { day: absorbed.storyDay, slug: absorbed.slug },
+    to: { day: base.storyDay, slug: base.slug },
+    createdAt: options.now.toISOString(),
+  };
 
   return { ok: true, merged, redirect, warnings };
 }

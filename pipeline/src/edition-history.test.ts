@@ -1,6 +1,5 @@
 import type { Story } from '@prisme/domain';
 import { describe, expect, it } from 'vitest';
-import { slugsToDelete } from './cleanup.ts';
 import { updateEditionHistory } from './edition-history.ts';
 import { assembleEdition } from './ranking.ts';
 
@@ -10,8 +9,8 @@ const NOW = new Date('2026-10-06T11:00:00Z');
  * The Edition history (issue #75): `everInEdition` is a sticky Story-level
  * flag — true the moment a Story ranks into a capped Edition sort
  * (Brûlant or Top — never Nouveau, spec #158), never unset, so the flag
- * survives the Story's freezing and the never-entered deletion rule
- * (cleanup.ts) keeps working. A frozen Story that ranks into a capped
+ * survives the Story's freezing. It decides indexation only (ADR-0042):
+ * every Story is kept (ADR-0005). A frozen Story that ranks into a capped
  * sort is stamped too (ADR-0028: windows span frozen Stories); a frozen
  * non-member is passed through untouched — its content is never edited
  * (ADR-0005).
@@ -69,7 +68,7 @@ describe('updateEditionHistory', () => {
     expect(result.changed.size).toBe(0);
   });
 
-  it('stamps a frozen Story that ranks into a window, so cleanup keeps its file (spec #121 review)', () => {
+  it('stamps a frozen Story that ranks into a window, so its page is indexed (spec #121 review)', () => {
     // A > 24h pipeline outage can birth-and-freeze a Story no build ever
     // saw live; its newest Article (3 days old) still ranks it into a
     // window — the Story is linked on an Edition page this build.
@@ -77,14 +76,13 @@ describe('updateEditionHistory', () => {
     const result = updateEditionHistory([s], new Set(['s1']), NOW);
     expect(result.stories[0].everInEdition).toBe(true);
     expect(result.changed).toEqual(new Set(['s1']));
-    expect(slugsToDelete(result.stories, NOW).size).toBe(0);
   });
 
-  it('leaves a frozen never-ranked Story outside both windows unstamped — cleanup still deletes it', () => {
+  it('leaves a frozen never-ranked Story outside both windows unstamped', () => {
     const s = story('s1', 's1', 8 * 24);
     const result = updateEditionHistory([s], new Set(), NOW);
     expect(result.stories[0].everInEdition).toBeUndefined();
-    expect(slugsToDelete(result.stories, NOW)).toEqual(new Set(['s1']));
+    expect(result.changed.size).toBe(0);
   });
 
   it('does not mutate the input Stories', () => {
@@ -153,11 +151,12 @@ describe('updateEditionHistory — the capped stamp set (spec #158)', () => {
     }
   });
 
-  it('deletes a frozen never-stamped Story: the 26th frozen below the cap goes', () => {
+  it('never stamps a frozen Story below the cap: the 26th frozen stays unindexed', () => {
     // Thirty Stories frozen below the cap — founded 25 h ago, last report
     // 13 h ago (Ingestion window closed an hour before NOW) yet still pool
     // members (that report is inside the 24 h window): unstamped by the
-    // narrowed set, deleted by the cleanup. The 25 capped members survive.
+    // narrowed set, so their pages stay noindex (ADR-0042). The 25 capped
+    // members are stamped.
     const founding = new Date(NOW.getTime() - 25 * 60 * 60 * 1000);
     const newest = new Date(NOW.getTime() - 13 * 60 * 60 * 1000);
     const stories = thirtyFresh().map((s) => ({
@@ -179,8 +178,7 @@ describe('updateEditionHistory — the capped stamp set (spec #158)', () => {
     const result = updateEditionHistory(stories, stampSet, NOW);
     const below = result.stories.filter((s) => !stampSet.has(s.id));
     expect(below).toHaveLength(5);
-    expect(slugsToDelete(result.stories, NOW)).toEqual(
-      new Set(below.map((s) => s.slug)),
-    );
+    for (const s of below) expect(s.everInEdition).toBeUndefined();
+    expect(result.changed).toEqual(stampSet);
   });
 });
