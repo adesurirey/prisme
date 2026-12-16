@@ -1,7 +1,7 @@
 {
   "id": "a89e7d5177a5",
   "slug": "les-sept-grands-magasins-bhv-de-province-vont-changer-de-nom",
-  "title": "Les sept grands magasins BHV de province vont changer de nom",
+  "title": "Les sept magasins BHV de province changent de nom",
   "createdAt": "2026-12-16T22:01:40.409Z",
   "storyDay": "2026-12-16",
   "articles": [
@@ -13,6 +13,18 @@
       "publishedAt": "2026-12-16T22:01:40.409Z",
       "frontPage": false,
       "datedAtCollection": true,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "c520588075c3",
+      "outletId": "le-figaro",
+      "headline": "Reims, Angers, Grenoble : les magasins BHV de province vont changer de nom",
+      "url": "https://www.lefigaro.fr/conso/reims-angers-grenoble-les-magasins-bhv-de-province-vont-changer-de-nom-20261216",
+      "publishedAt": "2026-12-16T21:33:41.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/16/b3af759179ac24e8eb38bf45a0447257ff941be6e73e6cc4a84f2a47f25b2907.jpg",
+      "photoCredit": "Elena Dijour / ADOBE STOCK",
+      "frontPage": false,
       "kind": "news",
       "section": "economy"
     },
@@ -29,7 +41,7 @@
     }
   ],
   "topicId": "a89e7d5177a5",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -259,9 +271,9 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 0
+        "droite": 1
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1797458400000,
@@ -276,14 +288,21 @@
   ],
   "summaries": {
     "centre": [
-      "Le réseau des sept grands magasins BHV situés en province s'apprête à abandonner son enseigne actuelle, tandis que le nom historique est préservé pour les sites parisiens du Marais et du centre commercial de Parly 2.",
-      "Le tribunal des affaires économiques de Paris examine l'avenir du BHV Marais, pour lequel l'homme d'affaires Xavier Niel et Cédric Meston figurent parmi les repreneurs potentiels les plus bien placés."
+      "Sept magasins BHV situés en province s'apprêtent à abandonner leur enseigne historique.",
+      "La marque BHV sera maintenue uniquement sur les sites de Paris au Marais et à Parly 2.",
+      "Le tribunal des affaires économiques de Paris examine l'avenir du BHV Marais, avec Xavier Niel et Cédric Meston parmi les repreneurs potentiels."
+    ],
+    "droite": [
+      "Les enseignes BHV implantées en province vont abandonner leur nom actuel.",
+      "Le tribunal examine la situation des magasins du Marais et de Parly 2, placés en redressement judiciaire.",
+      "Seuls les sites parisiens du Marais et de Parly 2 conserveront la marque BHV."
     ]
   },
   "differences": [
-    "Les médias du centre choisissent de relayer conjointement la réorganisation commerciale territoriale des grands magasins et les enjeux judiciaires et financiers autour de la reprise du site historique parisien."
+    "Le centre élargit son traitement à l'actualité judiciaire et aux repreneurs potentiels du BHV Marais, notamment Xavier Niel.",
+    "La droite se focalise strictement sur le changement de nom des magasins de province et la procédure de redressement judiciaire des sites parisiens."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-16T22:01:40.409Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-16T23:01:36.133Z"
 }

@@ -1,10 +1,21 @@
 {
   "id": "531cf9e98bce",
   "slug": "linxo-subit-une-cyberattaque-compromettant-les-donnees-de-400",
-  "title": "Linxo subit une cyberattaque compromettant les données de 400.000 personnes",
+  "title": "Linxo subit un vol de données compromettant les informations de 400.000 personnes",
   "createdAt": "2026-12-16T22:01:40.409Z",
   "storyDay": "2026-12-16",
   "articles": [
+    {
+      "id": "cd0b9606086c",
+      "outletId": "franceinfo",
+      "headline": "L'application Linxo du Crédit Agricole a été victime d'un vol de données, environ 400 000 personnes \"potentiellement concernées\"",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-application-linxo-du-credit-agricole-a-ete-victime-d-un-vol-de-donnees-environ-400-000-personnes-potentiellement-concernees_8332578.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-16T22:11:12.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/hSwbBGMkTBtUfXwUW_4uv_z7iV0/0x677:6506x4337/432x243/filters:format(jpg)/2026/12/16/6b230bd3ac185375174710.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
     {
       "id": "229ea6e732b6",
       "outletId": "le-figaro",
@@ -31,30 +42,10 @@
     }
   ],
   "topicId": "531cf9e98bce",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797368400000,
-      "end": 1797372000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797372000000,
-      "end": 1797375600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797375600000,
       "end": 1797379200000,
@@ -274,6 +265,45 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1797454800000,
+      "end": 1797458400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797458400000,
+      "end": 1797462000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'application Linxo développée par le Crédit Agricole subit un incident informatique touchant environ 400.000 utilisateurs potentiellement exposés.",
+      "Le groupe bancaire indique avoir porté plainte sans qu'aucune revendication n'ait pour l'instant été exprimée.",
+      "La direction précise que les mots de passe et identifiants des comptes bancaires centralisés ne sont pas concernés et qu'aucune transaction n'a pu avoir lieu sans l'accord des clients."
+    ],
+    "droite": [
+      "Une cyberattaque frappe l'application Linxo, filiale du Crédit Agricole, affectant les données de 400.000 personnes.",
+      "Le volume d'informations dérobées englobe l'état civil, les adresses électroniques, les IBAN, les soldes ainsi que l'historique des opérations.",
+      "La banque précise que la brèche se limite aux clients utilisant directement l'application Linxo."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur les mesures rassurantes concernant la protection des mots de passe et l'impossibilité de réaliser des transferts non autorisés.",
+    "La droite met en avant la nature précise des informations dérobées et l'impact direct sur les utilisateurs de la plateforme."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-16T23:01:36.133Z"
 }
