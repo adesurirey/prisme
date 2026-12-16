@@ -1,10 +1,23 @@
 {
   "id": "355642622b3c",
   "slug": "un-agent-federal-americain-est-inculpe-pour-le-meurtre-d-alex",
-  "title": "Un agent fédéral américain est inculpé pour le meurtre d'Alex Pretti à Minneapolis",
+  "title": "Minneapolis : un agent fédéral inculpé pour le meurtre d'Alex Pretti",
   "createdAt": "2026-12-16T02:01:41.585Z",
   "storyDay": "2026-12-15",
   "articles": [
+    {
+      "id": "f6d16432d657",
+      "outletId": "le-monde",
+      "headline": "Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis",
+      "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html",
+      "publishedAt": "2026-12-16T02:25:57.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/15/434/0/5500/2750/644/322/60/0/42aed7b_ftp-1-8tlkuiyto6b9-2026-12-15t220023z-313201710-rc2pajac14p1-rtrmadp-3-usa-trump-minnesota-shooting.JPG",
+      "photoCredit": "SETH HERALD/REUTERS",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "927436c67172",
       "outletId": "20-minutes",
@@ -52,20 +65,10 @@
     }
   ],
   "topicId": "355642622b3c",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797300000000,
-      "end": 1797303600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797303600000,
       "end": 1797307200000,
@@ -295,6 +298,40 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797386400000,
+      "end": 1797390000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un agent de la police aux frontières est inculpé pour le meurtre d'Alex Pretti, infirmier de 37 ans abattu en janvier à Minneapolis lors de manifestations contre la politique d'immigration de l'administration Trump.",
+      "Libération précise qu'un second agent fédéral impliqué dans le dossier ne fait l'objet d'aucun renvoi en justice, après des semaines de mobilisation quotidienne contre la répression menée par l'ICE.",
+      "Le Monde rappelle que la mort de la victime s'inscrit dans un climat d'indignation nationale provoqué peu avant par le décès d'une autre citoyenne américaine, Renee Good."
+    ],
+    "centre": [
+      "Les procureurs du Minnesota ont officiellement inculpé un membre de la police des frontières pour la mort d'Alex Pretti.",
+      "L'infirmier participait à un rassemblement dans la plus grande ville du Minnesota afin de dénoncer les méthodes de l'ICE.",
+      "Les articles rappellent que cet événement tragique, survenu en janvier, avait profondément choqué l'opinion publique américaine."
+    ],
+    "droite": [
+      "Jesus Ochoa, fonctionnaire de la police aux frontières, a été inculpé mardi 15 décembre pour le meurtre d'Alex Pretti à Minneapolis.",
+      "TF1 Info indique que la victime a péri en janvier au cours de protestations visant les interventions ciblées de l'ICE dans la localité."
+    ]
+  },
+  "differences": [
+    "La gauche privilégie une contextualisation politique large, rappelant le climat de tension lié aux descentes de l'ICE et le décès connexe de Renee Good, tout en pointant le sort d'un second agent non poursuivi.",
+    "Le centre livre un compte-rendu factuel axé sur l'action des procureurs du Minnesota et le déroulement des faits entourant la mort de l'infirmier.",
+    "La droite se concentre sur l'identification nominative de l'agent mis en cause et la chronologie judiciaire immédiate de l'affaire."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-16T03:01:37.843Z"
 }
