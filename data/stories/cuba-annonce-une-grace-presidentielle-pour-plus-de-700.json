@@ -6,6 +6,18 @@
   "storyDay": "2026-12-16",
   "articles": [
     {
+      "id": "f1c675e991a3",
+      "outletId": "ouest-france",
+      "headline": "Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
+      "url": "https://www.ouest-france.fr/monde/cuba/cuba-annonce-une-grace-presidentielle-pour-plus-de-700-prisonniers-68783f30-f8eb-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-16T04:04:32.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOGI0MTBlYmM4MWQ0MGU2MDNkYjY3YWU3YTZmYmUzYWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=143e650cf1ea0ca2829f1e9352027524130842d2f62c371ad803bed0ddfbe3a3",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "236fb2d62b84",
       "outletId": "le-parisien",
       "headline": "Après un accord avec le Vatican, médiateur des États-Unis, Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
@@ -42,7 +54,7 @@
     }
   ],
   "topicId": "c6c91d5c0727",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -281,10 +293,30 @@
       "end": 1797397200000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Cuba va libérer 709 détenus à l'occasion des fêtes de fin d'année, selon une grâce présidentielle annoncée mardi.",
+      "Cette décision intervient au lendemain d'une mesure similaire prise par le Venezuela.",
+      "Le Parisien et France 24 précisent que cette mesure fait suite à un accord avec le Vatican, qui joue un rôle de médiateur avec les États-Unis.",
+      "France 24 mentionne que cette libération survient sous la pression de Washington, qui applique un blocus pétrolier à l'île."
+    ],
+    "droite": [
+      "Le gouvernement cubain a informé le Vatican de sa décision d'accorder une grâce présidentielle à 709 condamnés.",
+      "Cette mesure de clémence est prononcée à l'occasion des fêtes de Noël.",
+      "Le Figaro souligne que cette libération anticipée fait suite à un accord conclu avec le Vatican."
+    ]
+  },
+  "differences": [
+    "Le camp centre met en avant le contexte géopolitique global et les pressions des États-Unis ainsi que la médiation du Vatican.",
+    "Le camp droite se focalise principalement sur l'annonce officielle de la grâce et son aboutissement à la suite d'un accord direct avec le Vatican."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-16T05:01:37.422Z"
 }
