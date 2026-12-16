@@ -6,6 +6,61 @@
   "storyDay": "2026-12-15",
   "articles": [
     {
+      "id": "cfb05d53b082",
+      "outletId": "tf1-info",
+      "headline": "Ukraine / Russie : des centaines de prisonniers échangés",
+      "url": "https://www.tf1info.fr/international/videos/video-ukraine-russie-des-centaines-de-prisonniers-echanges-78934-2483092.html",
+      "publishedAt": "2026-12-16T20:55:11.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/ukraine-russie-des-centaines-de-prisonniers-echanges-96d8e7-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "f58a0922e18f",
+      "outletId": "liberation",
+      "headline": "«C’est comme si j’étais né une seconde fois» : en Ukraine, le retour à la vie des prisonniers de guerre",
+      "url": "https://www.liberation.fr/international/europe/lukraine-et-la-russie-echangent-502-prisonniers-de-guerre-en-presence-des-emissaires-americains-20261216_OQF5EIH6FNFYHMTCX4FUFPOB3U/",
+      "publishedAt": "2026-12-16T19:07:57.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "1eac736459a7",
+      "outletId": "huffpost",
+      "headline": "Guerre en Ukraine : les mots forts de Jared Kushner pour mettre la pression sur Kiev, Moscou et l’Europe",
+      "url": "https://www.huffingtonpost.fr/international/video/guerre-en-ukraine-les-mots-forts-de-jared-kushner-pour-mettre-la-pression-sur-kiev-moscou-et-l-ue_375065.html",
+      "publishedAt": "2026-12-16T17:41:34.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/16/120/0/6192/3483/0/0/60/0/5c127d0_upload-1-8sv2lwbluxm2-afp-20261216-2310178626-v1-highres-kushnerandwitkoffvisitbelarustooverseerussia.jpg",
+      "photoCredit": "LEON NEAL / Getty Images via AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "3af5f6694fd1",
+      "outletId": "france-24",
+      "headline": "Guerre en Ukraine : des prisonniers ukrainiens libérés en présence des émissaires américains",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-des-prisonniers-ukrainiens-lib%C3%A9r%C3%A9s-en-pr%C3%A9sence-des-%C3%A9missaires-am%C3%A9ricains",
+      "publishedAt": "2026-12-16T17:09:50.000Z",
+      "imageUrl": "https://s.france24.com/media/display/598b1b18-f96e-11f1-b1ee-93f4f5b28d02/w:1024/p:16x9/FR-20261216-170238-170413-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "9c8e165c5fb6",
+      "outletId": "la-croix",
+      "headline": "« Avez-vous vu mon père ? » : en Ukraine, des familles cherchent leurs disparus après un échange de prisonniers",
+      "url": "https://www.la-croix.com/international/avez-vous-vu-mon-pere-en-ukraine-des-familles-cherchent-leurs-disparus-apres-un-echange-de-prisonniers-20261216",
+      "publishedAt": "2026-12-16T16:43:15.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/16/2615641-arrivee-d-ex-prisonniers-ukrainiens-a-l-hopital-de.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "b8ccaabb9898",
       "outletId": "le-parisien",
       "headline": "Guerre en Ukraine : Jared Kushner et Steve Witkoff en Biélorussie pour le plus grand échange de prisonniers entre Moscou et Kiev",
@@ -13,6 +68,17 @@
       "publishedAt": "2026-12-16T11:01:45.714Z",
       "frontPage": false,
       "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "73a4fa1fc1b6",
+      "outletId": "rfi",
+      "headline": "Kiev et Moscou échangent 502 prisonniers de guerre en présence des émissaires américains en Biélorussie",
+      "url": "https://www.rfi.fr/fr/europe/20261216-les-%C3%A9missaires-de-trump-au-b%C3%A9larus-pour-un-%C3%A9change-de-prisonniers-russes-et-ukrainiens",
+      "publishedAt": "2026-12-16T10:26:12.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/e5ae68ce-f965-11f1-b925-93f4f5b28d02/w:1024/p:16x9/2026-12-16T140254Z-814132652-RC219PARHMQD-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg",
+      "frontPage": false,
       "kind": "news",
       "section": "world"
     },
@@ -205,7 +271,7 @@
     }
   ],
   "topicId": "107355f4eb9a",
-  "titledArticleCount": 15,
+  "titledArticleCount": 23,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -504,10 +570,10 @@
       "end": 1797418800000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1797418800000,
@@ -518,34 +584,121 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797422400000,
+      "end": 1797426000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797426000000,
+      "end": 1797429600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797429600000,
+      "end": 1797433200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797433200000,
+      "end": 1797436800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797436800000,
+      "end": 1797440400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1797440400000,
+      "end": 1797444000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1797444000000,
+      "end": 1797447600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797447600000,
+      "end": 1797451200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1797451200000,
+      "end": 1797454800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La Russie et l'Ukraine entament mardi un échange massif de 3 404 prisonniers de guerre, soit 1 702 militaires de chaque camp.",
-      "L'opération se déroule les 15 et 16 décembre dans la région de Tchernihiv et en Biélorussie, dans le cadre d'un accord conclu en novembre à Abou Dhabi.",
-      "Plusieurs familles ont pu retrouver leurs proches après des années de captivité et de silence.",
-      "Donald Trump et plusieurs agences confirment l'ampleur de cette libération sans aucun civil impliqué."
+      "La Biélorussie accueille un échange massif de plus de 3 000 prisonniers de guerre entre Moscou et Kiev.",
+      "Des centaines de soldats ukrainiens libérés retrouvent leurs proches après avoir subi des années de captivité et de mauvais traitements.",
+      "L'opération s'inscrit dans le cadre des pourparlers facilités par Washington et salués par Donald Trump."
     ],
     "centre": [
-      "Un échange record de 3 404 prisonniers militaires est organisé mardi et mercredi entre Kiev et Moscou en Biélorussie.",
-      "L'opération s'inscrit dans un accord négocié en novembre et annoncé par Donald Trump, sous la médiation des États-Unis et des Émirats arabes unis.",
-      "Une première phase a permis la libération de 500 Ukrainiens et 500 Russes, avant un transfert plus large.",
-      "Cette coopération illustre l'un des derniers canaux de discussion maintenus entre les deux belligérants depuis 2022."
+      "Un échange total de 3 404 prisonniers militaires est organisé entre l'Ukraine et la Russie en Biélorussie.",
+      "Les émissaires américains Steve Witkoff et Jared Kushner assistent à cette opération issue des négociations de paix.",
+      "Des familles ukrainiennes se rassemblent dans l'angoisse pour tenter d'obtenir des nouvelles de leurs proches disparus."
     ],
     "droite": [
-      "Moscou et Kiev procèdent à un échange de 500 prisonniers de guerre de chaque camp lors d'une première étape en Biélorussie.",
-      "L'opération totale doit porter sur 3 404 détenus selon Donald Trump, suite à des négociations directes et un accord obtenu en novembre.",
-      "Vladimir Poutine a proposé cet échange de grande ampleur avant le Noël catholique du 25 décembre.",
-      "Le Figaro précise que l'agence officielle bélarusse Belta et la médiatrice russe Iana Lantratova ont documenté l'arrivée des délégations à Gomel."
+      "Moscou et Kiev planifient la libération de 3 404 détenus lors de ce vaste échange de prisonniers au Bélarus.",
+      "Cet accord est l'un des rares canaux de coopération maintenus entre les deux belligérants depuis le début du conflit.",
+      "L'agence officielle bélarusse Belta détaille le déroulement de cette opération voulue par Vladimir Poutine."
     ]
   },
   "differences": [
-    "La gauche insiste particulièrement sur le volet humain et émotionnel de l'événement à travers les témoignages de familles privées de nouvelles pendant des années.",
-    "Le centre adopte une couverture factuelle et généraliste, se concentrant sur les chiffres globaux et l'organisation logistique de l'accord sous égide internationale.",
-    "La droite accorde une attention spécifique aux aspects diplomatiques et organisationnels en mentionnant les propositions de Vladimir Poutine et le rôle de l'agence bélarusse Belta."
+    "La gauche insiste sur le parcours humain des soldats libérés et la violence des conditions de détention subies en Russie.",
+    "Le centre met en avant la présence des émissaires américains Jared Kushner et Steve Witkoff ainsi que la dimension diplomatique de l'accord.",
+    "La droite souligne la dimension logistique et institutionnelle de l'opération en s'appuyant notamment sur les communiqués officiels bélarusses et russes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 15,
-  "summarizedAt": "2026-12-16T01:01:30.717Z"
+  "summarizedArticleCount": 23,
+  "summarizedAt": "2026-12-16T22:01:40.409Z"
 }
