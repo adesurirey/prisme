@@ -1,8 +1,8 @@
 /**
  * Redirects between Story URLs. A manual merge deletes the absorbed
  * Story's file, so its published URL (`/<storyDay>/<slug>/`) dies with it.
- * When the absorbed Story ever entered the Edition (`everInEdition`), the
- * merge writes a registry entry and the site build emits a stub page at the
+ * Every Story page is kept for life (ADR-0005), so every merge writes a
+ * registry entry, and the site build emits a stub page at the
  * dead URL — a 0-second meta refresh (the static-hosting stand-in for a
  * server-side 301) pointing at the surviving Story's page.
  */

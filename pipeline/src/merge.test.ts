@@ -87,14 +87,10 @@ describe('mergeStories', () => {
     if (forced.ok) expect(forced.merged.articles.length).toBe(2);
   });
 
-  it('writes a redirect entry only for a Story that ever entered the Edition', () => {
+  it('writes a redirect entry for every absorbed Story, in the Edition or not (ADR-0005)', () => {
     const base = story('base-id', 'sujet-base', 5);
     const absorbed = story('abs-id', 'sujet-abs', 3);
-    const unmerged = mergeStories(base, absorbed, { now: NOW });
-    expect(unmerged.ok).toBe(true);
-    if (!unmerged.ok) return;
-    expect(unmerged.redirect).toBeUndefined();
-    absorbed.everInEdition = true;
+    expect(absorbed.everInEdition).toBeUndefined();
     const redirected = mergeStories(base, absorbed, { now: NOW });
     expect(redirected.ok).toBe(true);
     if (!redirected.ok) return;

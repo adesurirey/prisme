@@ -5,7 +5,7 @@
 // as the unseen prefix, so the next `pnpm edition` run re-summarizes the
 // whole set. The absorbed Story's file is deleted, edition.json is
 // rewritten, and a redirect entry lands in data/redirects.json for the
-// dead URL when the absorbed Story ever entered the Edition.
+// dead URL (every Story page is published for life, ADR-0005).
 //
 //   pnpm merge-stories <base-slug> <absorbed-slug> [--dry-run] [--yes] [--force]
 //
@@ -126,13 +126,11 @@ async function main(): Promise<number> {
   console.log(
     `Edition: ${base.slug} ${inEdition.has(base.id) ? 'ranks in the current edition — its entry is replaced in place' : 'is not in the current edition'}; ${absorbed.slug} ${inEdition.has(absorbed.id) ? 'is removed from it' : 'is not in it'}.`,
   );
-  if (redirect != null) {
-    console.log(
-      `Redirect: /${redirect.from.day}/${redirect.from.slug}/ -> ` +
-        `/${redirect.to.day}/${redirect.to.slug}/ (registry + stub page ` +
-        'at the next web build).',
-    );
-  }
+  console.log(
+    `Redirect: /${redirect.from.day}/${redirect.from.slug}/ -> ` +
+      `/${redirect.to.day}/${redirect.to.slug}/ (registry + stub page ` +
+      'at the next web build).',
+  );
   for (const warning of warnings) console.warn(`⚠ ${warning}`);
 
   const commitCommand = `git add data && git commit -m "data: merge ${absorbed.slug} into ${base.slug}"`;
@@ -170,24 +168,19 @@ async function main(): Promise<number> {
     `${JSON.stringify(edition, null, 2)}\n`,
   );
 
-  if (redirect != null) {
-    const { registry, repointed } = mergeRedirectRegistry(
-      await readRedirects(),
-      redirect,
-    );
-    if (repointed > 0)
-      console.log(
-        `Repointed ${repointed} existing redirect(s) to the survivor.`,
-      );
-    await writeFile(
-      new URL('redirects.json', DATA_DIR),
-      `${JSON.stringify(registry, null, 2)}\n`,
-    );
-  }
+  const { registry, repointed } = mergeRedirectRegistry(
+    await readRedirects(),
+    redirect,
+  );
+  if (repointed > 0)
+    console.log(`Repointed ${repointed} existing redirect(s) to the survivor.`);
+  await writeFile(
+    new URL('redirects.json', DATA_DIR),
+    `${JSON.stringify(registry, null, 2)}\n`,
+  );
 
   console.log(
-    `Written: data/stories/${merged.slug}.json, data/stories/${absorbed.slug}.json deleted, data/edition.json` +
-      `${redirect != null ? ', data/redirects.json' : ''}.`,
+    `Written: data/stories/${merged.slug}.json, data/stories/${absorbed.slug}.json deleted, data/edition.json, data/redirects.json.`,
   );
   return 0;
 }

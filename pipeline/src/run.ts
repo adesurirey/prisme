@@ -1,5 +1,5 @@
 import { randomBytes } from 'node:crypto';
-import { mkdir, readFile, unlink, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import type { Edition, TopicRegistry } from '@prisme/domain';
 import { outlets } from '@prisme/domain';
@@ -11,7 +11,6 @@ import {
   pruneCache,
   saveCache,
 } from './classify.ts';
-import { slugsToDelete } from './cleanup.ts';
 import { collect, contributionSummary } from './collect.ts';
 import { updateEditionHistory } from './edition-history.ts';
 import { updateFrontPageHistory } from './frontpage.ts';
@@ -190,10 +189,9 @@ export async function runEdition(): Promise<Edition> {
   // Edition history (issue #75): `everInEdition` is sticky — set the
   // moment a Story ranks into a capped Edition sort (Brûlant or Top —
   // never Nouveau, spec #158), frozen members included (ADR-0028: the
-  // windows span frozen Stories, and an unstamped capped member would be
-  // deleted by the cleanup below while still linked on a page) — so the
-  // flag survives its freezing and the never-entered deletion rule below
-  // keeps working. Changed files are rewritten.
+  // windows span frozen Stories) — so the flag survives its freezing.
+  // It decides indexation only (ADR-0042): every Story is kept
+  // (ADR-0005). Changed files are rewritten.
   const editionHistory = updateEditionHistory(
     frontpage.stories,
     new Set([...ranked.hot, ...ranked.top].map((s) => s.id)),
@@ -324,26 +322,6 @@ export async function runEdition(): Promise<Edition> {
     `Wrote ${fileURLToPath(DATA_DIR)} ` +
       `(${filesToWrite} story file(s), edition.json, outlets.json).`,
   );
-
-  // End-of-run cleanup (issue #75): after all writes succeeded, delete the
-  // Story files that are frozen and never entered the Edition — they were
-  // never linked, so no published URL breaks. Under spec #158 "entered the
-  // Edition" means ranked into a capped sort (Brûlant or Top): a frozen
-  // Story below both caps is deleted even as a pool member — only capped
-  // members are linked, so only they are protected. A live Story below the
-  // cap is never deleted (it may return on a later build); a Story that
-  // once entered the Edition keeps its file and page forever. Deletion I/O errors
-  // fail the build.
-  const toDelete = slugsToDelete(editionHistory.stories, now);
-  for (const slug of toDelete) {
-    await unlink(new URL(`${slug}.json`, STORIES_DIR));
-  }
-  if (toDelete.size > 0) {
-    console.log(
-      `Cleanup: deleted ${toDelete.size} never-in-Edition frozen Story file(s) — ` +
-        `${editionHistory.stories.length - toDelete.size} remain.`,
-    );
-  }
   return edition;
 }
 
