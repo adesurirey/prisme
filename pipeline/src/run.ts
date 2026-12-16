@@ -200,7 +200,7 @@ export async function runEdition(): Promise<Edition> {
     now,
   );
 
-  // Story activity bins (issue #186, ADR-0032/0043): each Story's coverage
+  // Story activity bins (issue #186, ADR-0032/0049): each Story's coverage
   // chronology is computed here, at edition time, and embedded on the
   // Story — Story file and edition.json entry alike — exactly as the web
   // build used to compute it at page-render time (the binning is pure and

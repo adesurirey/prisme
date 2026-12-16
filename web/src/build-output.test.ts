@@ -20,7 +20,7 @@
  * The suite builds twice: the fixture as committed, and a derived copy
  * with an empty Nouveau window for the empty-state assertions.
  *
- * It also runs the app-artifact publish step (ADR-0043, issue #176) —
+ * It also runs the app-artifact publish step (ADR-0049, issue #176) —
  * scripts/publish-app-artifact.mjs, the very script edition.yml runs —
  * against the freshly built output: edition.json and outlets.json must
  * ship byte-identical, and the rest of data/ must never land in dist.
@@ -100,7 +100,7 @@ beforeAll(async () => {
     stdio: 'pipe',
     env,
   });
-  // The CI publish step (edition.yml, ADR-0043, issue #176): the very
+  // The CI publish step (edition.yml, ADR-0049, issue #176): the very
   // script CI runs, against the same freshly built output dir, reading
   // the same PRISME_DATA_DIR the build just consumed.
   execSync('node scripts/publish-app-artifact.mjs', {
@@ -691,7 +691,7 @@ describe('withdrawing images (ADR-0046, issue #244)', () => {
   it('ships no refused image URL anywhere but the published data artifacts', async () => {
     // Withdrawal is a display rule: the URL stays in the record —
     // edition.json, outlets.json and the Story files, published unchanged
-    // (ADR-0043, ADR-0044) — and nowhere else: no page, script, style,
+    // (ADR-0049, ADR-0044) — and nowhere else: no page, script, style,
     // card, sitemap or feed carries it, not even as island data.
     const artifacts = new Set([
       '/edition.json',
@@ -984,9 +984,9 @@ describe('app mode (issue #229)', () => {
   });
 });
 
-describe('the app data artifact (ADR-0043, issue #176)', () => {
+describe('the app data artifact (ADR-0049, issue #176)', () => {
   it('publishes edition.json and outlets.json byte-identical into the build output', async () => {
-    // "No transformation, no second shape" (ADR-0043): the shipped files
+    // "No second shape" (ADR-0049): the shipped files
     // are the pipeline's own — byte-identity is the whole copy contract,
     // and since the pages render from that same fixture data, the JSON
     // the app fetches is the Edition the HTML was rendered from.
@@ -998,7 +998,7 @@ describe('the app data artifact (ADR-0043, issue #176)', () => {
   });
 
   it('ships outlets.json in the public Outlet shape — nothing more', async () => {
-    // The app types the files with @prisme/domain unchanged (ADR-0043):
+    // The app types the files with @prisme/domain unchanged (ADR-0049):
     // identity, feeds, the sourced Reach figure and the image policy —
     // sources, notes and checks stay in the domain module.
     const outlets = JSON.parse(await readDist('outlets.json'));
@@ -1108,7 +1108,7 @@ describe('the per-Story artifact (ADR-0044, issue #208)', () => {
   });
 
   it('publishes a JSON and a Share card exactly where it publishes a page — and nothing else under the day paths', async () => {
-    // One publication rule (issue #75's deletion, merges): the JSON, the
+    // One publication rule (merges prune all three): the JSON, the
     // Share card (ADR-0046) and the HTML page share one path set. And
     // ADR-0003: nothing but Story files and Prisme's own cards — no
     // classifications, topics or teaser text — ships there.
@@ -1129,7 +1129,7 @@ describe('the per-Story artifact (ADR-0044, issue #208)', () => {
   });
 
   it('publishes each Story at its domain address — the page and the data the app fetches', async () => {
-    // The web half of the address contract (ADR-0043): the app fetches
+    // The web half of the address contract (ADR-0049): the app fetches
     // storyAddress(story).data and opens storyAddress(story).page, so
     // the Astro routes ([date]/[slug].astro, [date]/[slug].json.ts) must
     // emit exactly there. A route rename that drifts from the domain

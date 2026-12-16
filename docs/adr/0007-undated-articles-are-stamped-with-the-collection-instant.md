@@ -17,4 +17,4 @@ Le Parisien's feeds carry title and link only — no `pubDate`, no description, 
 - An Article dated at collection ranks by that instant in its Story's recency order — it can outrun feed-dated Articles of the same day. Accepted: the stamp is our best ordering signal.
 - Le Parisien Articles still have no images and no teasers: a Story only it reports has no cover image, and its Articles classify from the headline alone (already supported).
 - The collection-time fallback dies with the feed's freshness: a stale feed keeps its URL-dated Articles but drops its undated ones and logs a failure.
-- Once written to `data/` (ADR-0002) and frozen into Story files (ADR-0005), these collection stamps are permanent; the instant will always read as the collection time, not the publication time — that is the cost this ADR records.
+- Once written to `data/` (ADR-0048) and frozen into Story files (ADR-0005), these collection stamps are permanent; the instant will always read as the collection time, not the publication time — that is the cost this ADR records.

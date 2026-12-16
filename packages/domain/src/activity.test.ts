@@ -4,7 +4,7 @@ import { coverageOrder } from './coverage.ts';
 
 /**
  * The coverage-chronology bin shape (ADR-0032), the one the pipeline
- * embeds on each Story (issue #186, ADR-0043): epoch-ms edges, one count
+ * embeds on each Story (issue #186, ADR-0049): epoch-ms edges, one count
  * per Coverage group, and the total on the same basis as
  * `countedArticles()`. The type is the artifact's contract — the web page
  * and the app render these values, never re-derive them.

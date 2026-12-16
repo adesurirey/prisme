@@ -45,15 +45,12 @@ promised.
 - **A Frozen Story** (its Ingestion window closed, ADR-0027) is never
   modified and never reopened. A later Article about the same event
   starts a new Story, an Episode.
-- **Permanence is for Stories readers were shown.** A Story stamped
-  `everInEdition` (it ranked into Brûlant or Top, ADR-0028) keeps its
-  page and record forever. A Frozen Story that never entered the Edition
-  is deleted at the end of the run (issue #75). Its page was never
-  indexed (ADR-0042), and its Articles start a fresh Story if the event
-  resurfaces.
+- **Every Story is kept for life**, its page and its record, whether or
+  not it entered the Edition. Only indexation follows the Edition: a
+  Story never ranked into Brûlant or Top stays noindex (ADR-0042).
 - **The one manual exception** is `pnpm merge-stories`, for a split a
-  human judges wrong. The absorbed Story's published URL gets a
-  redirect to the surviving Story.
+  human judges wrong. The absorbed Story's URL always gets a redirect to
+  the surviving Story.
 
 ## Considered Options
 
@@ -67,6 +64,10 @@ promised.
   full rebuild was the only fix. Reversed to fail-the-build (issue #40).
 - **An assignments cache next to the Stories**: redundant. The Stories
   are the record.
+- **Delete Frozen Stories that never entered the Edition** (issue #75,
+  2026-10-10): dropped. It kept `data/` and the full site build bounded,
+  a reason gone once older pages render on demand (ADR-0004). It broke
+  every link shared from Tout.
 - **Route Gemini through OpenRouter, like the Decision model**: paid per
   token, while the free tier (about 1,000 requests a day) dwarfs what
   hourly builds need.

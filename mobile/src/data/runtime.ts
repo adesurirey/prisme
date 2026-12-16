@@ -141,7 +141,7 @@ export const rnFetchText: FetchText = async (url, etag) => {
   return result;
 };
 
-/** The one Edition client the app uses (ADR-0043: one module to swap). */
+/** The one Edition client the app uses (ADR-0049: the single data seam). */
 export const editionClient = createEditionClient({
   baseUrl: ARTIFACT_BASE_URL,
   fetchText: rnFetchText,

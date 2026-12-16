@@ -14,7 +14,7 @@ import { runPool } from './pool.ts';
  * Incremental classification (issue #4): only new Articles — ids absent from
  * the cache — are sent to the model; the rest reuse their stored kind and
  * section. The cache is `data/classifications.json`, committed on each build
- * (ADR-0002: the git repo is the database). It carries kinds and sections
+ * (the git repo is the database until #267, ADR-0048). It carries kinds and sections
  * only — never headline or teaser text (ADR-0003).
  */
 

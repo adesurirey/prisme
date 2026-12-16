@@ -349,7 +349,7 @@ describe('EditionClient.revalidate', () => {
 
 const DAY = '2026-11-09';
 const SLUG = 'vieux-sujet';
-/** The app's half of the address contract (ADR-0043): it caches under the
+/** The app's half of the address contract (ADR-0049): it caches under the
  *  Story's address key and fetches its data path — the very path the web
  *  build is pinned to emit (web/src/build-output.test.ts). */
 const keyOf = (slug: string) => storyAddress({ storyDay: DAY, slug }).key;

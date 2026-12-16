@@ -79,7 +79,7 @@ in one of these two directions (see Considered Options).
   (ADR-0006, ADR-0023) see every headline, but the ceiling caps a Story
   at what 60 hours of continuous coverage brings (Trappes: ~350
   Articles), and the 25 % growth gate limits how often they fire.
-- Every consumer of liveness (grouping, cleanup, Summaries, front page,
+- Every consumer of liveness (grouping, Summaries, front page,
   Edition history) treats a ceiling freeze like a silence freeze. None
   assumes a Frozen Story ran to `newest + 12h`.
 - `EPISODE_MAX_AGE_DAYS` (7) must stay well above the 72 h ceiling, so

@@ -1,8 +1,9 @@
 /**
- * The app's single data seam (issue #179, ADR-0043): the Edition client.
+ * The app's single data seam (issue #179, ADR-0049): the Edition client.
  *
- * The static site is the app's API — `edition.json` + `outlets.json`
- * published as-is at the site root. This module owns the whole contract:
+ * Until #266 moves it to the versioned API (ADR-0049), the app reads the
+ * static site — `edition.json` + `outlets.json` published as-is at the
+ * site root. This module owns the whole contract:
  * render the disk cache instantly, revalidate with `If-None-Match` in the
  * background (`304` keeps, `200` replaces), keep the last good artifact on
  * failure, and surface `builtAt` as the honesty stamp. The

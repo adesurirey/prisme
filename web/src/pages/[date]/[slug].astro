@@ -24,8 +24,8 @@ import { shareCardAlt } from '../../share-card';
 // below the top-20 cut, and frozen Stories (issue #6, ADR-0005), under the
 // Story's own /<storyDay>/<slug>/ (ADR-0027). The path set is shared with
 // the sibling /<storyDay>/<slug>.json (issue #208) and the Share card
-// /<storyDay>/<slug>.png (ADR-0046) — storyStaticPaths, so the
-// everInEdition-deletion rule (issue #75) prunes all three.
+// /<storyDay>/<slug>.png (ADR-0046) — storyStaticPaths, so a merge
+// prunes all three.
 export const getStaticPaths = storyStaticPaths;
 
 const { story } = Astro.props as { story: Story };
@@ -53,7 +53,7 @@ const articleCount = countedArticles(story.articles);
 // The coverage chronology: the Story's whole life (first→last
 // Article) binned per hour — per Paris day beyond 48 hours — split per
 // bord. The bins are pipeline-computed and embedded in the Story file
-// (issue #186, ADR-0043): this page renders them, never re-derives the
+// (issue #186, ADR-0049): this page renders them, never re-derives the
 // math — the web build and the app share one chart. Below the « X
 // articles de X médias » heading it answers « le burst, puis quoi »: qui
 // a ouvert le sujet et comment ça a suivi. The axis never runs shorter
@@ -98,14 +98,13 @@ const jsonLd = {
   publisher: { '@type': 'Organization', name: 'Prisme', url: Astro.site?.href },
 };
 
-// Indexation follows permanence (ADR-0042): only a Story that entered
-// the Edition (everInEdition, sticky — ADR-0005, issue #75)
-// keeps its page forever; every other Story page is a transient the
-// end-of-run cleanup deletes, so it ships noindex. The stamp flips the
-// moment the Story ranks into capped Brûlant or Top (spec #158), and
-// the next build renders this page indexable — the same moment the home
-// first links it. The sitemap filter (astro.config.mjs) reads the same
-// flag.
+// Indexation follows the Edition (ADR-0042): every Story page is kept
+// (ADR-0005), but only a Story that entered the Edition (everInEdition,
+// sticky, issue #75) is indexed; every other Story page ships noindex.
+// The stamp flips the moment the Story ranks into capped Brûlant or Top
+// (spec #158), and the next build renders this page indexable — the same
+// moment the home first links it. The sitemap filter (astro.config.mjs)
+// reads the same flag.
 ---
 
 <Base

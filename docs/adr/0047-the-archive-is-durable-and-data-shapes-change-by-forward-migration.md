@@ -8,7 +8,7 @@ no backward compatibility, wipe and rebuild.
 Until now `data/` was disposable. AGENTS.md forbade migrations,
 versioning and tolerant readers, and `pnpm edition:wipe` deleted
 `data/stories/` and rebuilt from scratch whenever a pipeline algorithm
-or a domain type changed (ADR-0002, ADR-0015, ADR-0024). That was the
+or a domain type changed (ADR-0048, ADR-0015, ADR-0024). That was the
 right trade for a prototype: no compat code, and a rebuild cost a few
 euros of model calls.
 

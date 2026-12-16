@@ -1,5 +1,5 @@
 /**
- * The app's API is the static site (ADR-0043, issue #176): after
+ * The app's API is the static site until #266 (ADR-0049, issue #176): after
  * `astro build`, copy the pipeline's edition.json and outlets.json from
  * the data directory into the site output dir, so the JSON the mobile
  * app fetches and the HTML a reader loads always ship from the same

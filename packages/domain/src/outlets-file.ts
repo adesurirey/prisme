@@ -2,7 +2,7 @@ import type { Outlet } from './index.ts';
 import { leaningOrder } from './index.ts';
 
 /**
- * Parse the published Outlets file (`outlets.json`, ADR-0043): the public
+ * Parse the published Outlets file (`outlets.json`, ADR-0049): the public
  * Outlet shape the pipeline writes from the config, and the one source both
  * the site and the app read the image policy from (ADR-0046). A missing
  * field or a wrong value throws, naming the Outlet and the field: the site

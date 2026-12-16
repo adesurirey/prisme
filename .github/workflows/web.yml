@@ -34,10 +34,10 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      # data/ is committed (ADR-0002), so the site builds without the pipeline.
+      # data/ is committed until #267 (ADR-0048), so the site builds without the pipeline.
       - run: pnpm --filter @prisme/web build
 
-      # The app's API is the static site (ADR-0043, issue #176): this
+      # The app's API is the static site until #266 (ADR-0049, issue #176): this
       # deploy replaces the whole site, so it must carry the app's JSON
       # too — same step as the Edition workflow. Without it every push
       # 404s edition.json until the next hourly run, and the app cannot

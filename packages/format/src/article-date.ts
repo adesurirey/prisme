@@ -6,9 +6,10 @@ import { DAY_MS, PARIS_TZ } from '@prisme/domain';
  * clock: the row already reads as "just now"), "hier à 21:11" — absolute
  * date otherwise: "7 oct., 14:32". Paris clock, never the build host's
  * timezone, and days are compared by their formatted Paris date so a UTC
- * CI host cannot mislabel today/yesterday near midnight. The whole static
- * site is rebuilt hourly (ADR-0002), so a relative label self-corrects on
- * the next build — it can never go more than an hour stale. An empty or
+ * CI host cannot mislabel today/yesterday near midnight. Until #265 the
+ * whole static site is rebuilt hourly (ADR-0004), so a relative label
+ * self-corrects on the next build — it can never go more than an hour
+ * stale. A Frozen page cached for a day (ADR-0004) breaks that bound. An empty or
  * unparseable date renders as nothing.
  */
 const clock = new Intl.DateTimeFormat('fr-FR', {

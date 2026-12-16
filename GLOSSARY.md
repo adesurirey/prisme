@@ -64,7 +64,7 @@ A Story whose Ingestion window is open — at most 12 hours have passed since it
 _Avoid_: Active story, open story
 
 **Frozen Story**:
-A Story whose Ingestion window has closed — silent past its 24-hour floor plus 12 hours, or past its 72-hour ceiling. It no longer ingests and is never modified again; it stays visible in an Edition's window while its Articles are recent enough, and once it has entered the Edition its page stays published. A Frozen Story that never entered the Edition is deleted at the end of each run (issue #75).
+A Story whose Ingestion window has closed — silent past its 24-hour floor plus 12 hours, or past its 72-hour ceiling. It no longer ingests and is never modified again; it stays visible in an Edition's window while its Articles are recent enough, and its page stays published for life, like every Story's (ADR-0005).
 _Avoid_: Archived story, closed story, expired story
 
 **Grouping model**:
@@ -88,7 +88,7 @@ The part of the news a Story belongs to: Politique, International, Économie, So
 _Avoid_: Category, rubric, topic
 
 **Edition**:
-A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0028): Tout (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories; Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock. Summaries are rationed to the top-ranked Stories, never visibility (ADR-0006).
+A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0028): Tout (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories; Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock. Summaries are rationed to the top-ranked Stories, never visibility (ADR-0006). Only the current Edition exists; each build replaces it.
 _Avoid_: Issue, digest, daily, run
 
 **À la une**:
@@ -112,7 +112,7 @@ The one Publication day (Europe/Paris) a Story belongs to — the day of its fou
 _Avoid_: Story date, day of the story
 
 **Story address**:
-Where a Story is published, from its Story day and slug: its page `/<storyDay>/<slug>/`, its data `/<storyDay>/<slug>.json` (the page's sibling, ADR-0044), its **Share card** `/<storyDay>/<slug>.png` (ADR-0046), and the bare `<storyDay>/<slug>` key the app caches it under. The contract between the web build and the app (ADR-0043): both read it from `storyAddress` in `packages/domain`, never from a template, and a build test pins that the site emits there. One exception: merge redirects (`RedirectPath`) spell the address of a dead Story by hand. Fixed for life, like the slug and the Story day.
+Where a Story is published, from its Story day and slug: its page `/<storyDay>/<slug>/`, its data `/api/v1/stories/<storyDay>/<slug>` (ADR-0044), its **Share card** `/<storyDay>/<slug>.png` (ADR-0046), and the bare `<storyDay>/<slug>` key the app caches it under. The contract between the site and the app (ADR-0049): both read it from `storyAddress` in `packages/domain`, never from a template, and a build test pins that the site emits there. One exception: merge redirects (`RedirectPath`) spell the address of a dead Story by hand. Fixed for life, like the slug and the Story day.
 _Avoid_: Story URL (only for the absolute `https://leprisme.info/…` form), story path
 
 **Ingestion window**:
@@ -124,8 +124,8 @@ The at-most-20 top-ranked Stories per build that gain a Summaries call — and o
 _Avoid_: Edition size, story cap
 
 **Archive**:
-Every Story that ever entered the Edition, with its page and its record, kept reachable forever (ADR-0005, ADR-0042, ADR-0047). The product's memory, not a snapshot of the Edition.
-_Avoid_: Snapshot, backup
+Every Story Prisme ever made, each reachable forever at its Story address (ADR-0005, ADR-0047). Readers find past Stories through search and Topic pages, never through past Editions: Prisme keeps no past Editions.
+_Avoid_: Snapshot, backup, back issue
 
 **Coverage chronology**:
 The stacked chart on the Story page (reader-facing: « chronologie de couverture »): the Story's whole life — first→last Article — in hourly bins while the span stays within 48 hours, Paris-day bins beyond, each bin split per bord (gauche, centre, droite). The axis never runs shorter than a day, so a fresh Story's burst reads at the right end of a 24 h ribbon. The bins are computed by the pipeline and embedded in the Story (issue #186) — the web page and the app render them, never re-derive the math. Prerendered SVG, identical for every reader; every Story page has one (ADR-0032).

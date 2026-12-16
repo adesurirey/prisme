@@ -10,8 +10,8 @@
  *   pnpm benchmark:grouping -- gemini/gemini-3.5-flash-lite \
  *                             openrouter/deepseek/deepseek-v4-flash-0731
  *
- * Fixtures rebuild from data/ on every run (the repo is the database,
- * ADR-0002) and are snapshotted alongside the results under
+ * Fixtures rebuild from data/ on every run (the repo is the database
+ * until #267, ADR-0048) and are snapshotted alongside the results under
  * .benchmark/grouping/ (gitignored — headlines and titles only, ADR-0003).
  * Each candidate runs twice per fixture for the stability metric. The report
  * .benchmark/grouping/report.md aggregates every recorded results file, so a

@@ -37,10 +37,9 @@ try {
 // The once-in-Edition Story URLs (ADR-0042): a Story page is indexed —
 // here in the sitemap, on the page itself via noindex
 // ([date]/[slug].astro) — only once the Story has entered the Edition
-// (`everInEdition`, sticky, ADR-0005, issue #75). Those
-// pages are permanent; every other Story page is a transient the
-// end-of-run cleanup deletes within ~72 h of birth, and the sitemap
-// must not advertise URLs we plan to 404. Merge-redirect stubs (dead
+// (`everInEdition`, sticky, issue #75). Every Story page is kept
+// (ADR-0005), but one that never ranked into Brûlant or Top is a thin
+// page the sitemap does not advertise. Merge-redirect stubs (dead
 // absorbed-Story URLs) match the day pattern but have no Story file,
 // so they stay out too — a sitemap lists destinations, not signposts.
 const indexableStoryPaths = new Set();
@@ -74,8 +73,7 @@ export default defineConfig({
   redirects,
   // Sitemap (robots.txt points at /sitemap-index.xml): the home Edition
   // (Brûlant), the classement page, and only the once-in-Edition Story
-  // pages — the permanent set (ADR-0005), since every other Story page
-  // is a transient the cleanup deletes (ADR-0042); old day pages have
+  // pages (ADR-0042); old day pages have
   // no inlinks once they roll off the homepage. The alternate sorts
   // stay out: they are noindexed near-duplicates of the home (ADR-0028,
   // ADR-0028) — append each new sort's path here when it ships.

@@ -7,7 +7,7 @@ re-runs any time a new candidate appears on OpenRouter.
 
 ## Fixtures
 
-Built from `data/` on every run (the repo is the database, ADR-0002), pinned
+Built from `data/` on every run (the repo is the database until #267, ADR-0048), pinned
 to the latest Edition's `builtAt` — currently **2026-10-08T16:17:29.723Z**
 (319 Stories, 444 Articles):
 
