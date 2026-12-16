@@ -24,7 +24,7 @@ function renderedLabels(): string[] {
 }
 
 describe('SortSwitcher (issue #197)', () => {
-  test('renders the sorts in order — Top | Brûlant | Tout', async () => {
+  test('renders the sorts in order — Tout | Brûlant | Top', async () => {
     await renderSwitcher();
 
     expect(renderedLabels()).toEqual(SORTS.map((sort) => sort.label));

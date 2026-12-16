@@ -185,7 +185,7 @@ describe('Home', () => {
     // The title is not per-page content anymore: one instance, above
     // the pager, untouched by a sort switch.
     expect(screen.getAllByText('À la une')).toHaveLength(1);
-    await fireEvent.press(screen.getByTestId('sort-segment-2'));
+    await fireEvent.press(screen.getByTestId('sort-segment-0'));
     expect(screen.getAllByText('À la une')).toHaveLength(1);
     expect(screen.getByText('Dernier point à 14h')).toBeTruthy();
   });
@@ -194,11 +194,11 @@ describe('Home', () => {
     await renderHome();
     await screen.findByText('Dernier point à 14h');
 
-    await fireEvent.press(screen.getByTestId('sort-segment-2'));
+    await fireEvent.press(screen.getByTestId('sort-segment-0'));
     // Nouveau — pure chronology: the fixture's latestStories order.
     expect(rowOrder()).toEqual(['cyclone', 'budget']);
 
-    await fireEvent.press(screen.getByTestId('sort-segment-0'));
+    await fireEvent.press(screen.getByTestId('sort-segment-2'));
     // Top — the fixture's stories pool: budget back on top.
     expect(rowOrder()).toEqual(['budget', 'cyclone']);
   });
@@ -209,7 +209,7 @@ describe('Home', () => {
     await screen.findByText('Dernier point à 14h');
     scrollToOffset.mockClear();
 
-    await fireEvent.press(screen.getByTestId('sort-segment-2'));
+    await fireEvent.press(screen.getByTestId('sort-segment-0'));
     // The pager's pageSelected echo arrives over the bridge, a task
     // after the jump — the reset rides it (one path for taps/swipes).
     await act(async () => {
@@ -227,24 +227,24 @@ describe('Home', () => {
     await screen.findByText('Dernier point à 14h');
     mockPagerMethods.setPageWithoutAnimation.mockClear();
 
-    await fireEvent.press(screen.getByTestId('sort-segment-2'));
+    await fireEvent.press(screen.getByTestId('sort-segment-0'));
 
-    expect(mockPagerMethods.setPageWithoutAnimation).toHaveBeenCalledWith(2);
+    expect(mockPagerMethods.setPageWithoutAnimation).toHaveBeenCalledWith(0);
   });
 
   it('a landing swipe swaps the rows and pairs the control (#197)', async () => {
     await renderHome();
     await screen.findByText('Dernier point à 14h');
 
-    // The native event a swipe emits when page 2 becomes selected —
+    // The native event a swipe emits when page 0 becomes selected —
     // the mock lands the pager there and notifies the app.
     await act(async () => {
-      mockPagerMethods.emitPageSelected?.({ nativeEvent: { position: 2 } });
+      mockPagerMethods.emitPageSelected?.({ nativeEvent: { position: 0 } });
     });
 
     expect(rowOrder()).toEqual(['cyclone', 'budget']);
     expect(
-      screen.getByTestId('sort-segment-2').props.accessibilityState,
+      screen.getByTestId('sort-segment-0').props.accessibilityState,
     ).toEqual({ selected: true });
     expect(
       screen.getByTestId('sort-segment-1').props.accessibilityState,
@@ -275,15 +275,15 @@ describe('Home', () => {
       mockPagerMethods.setPage.mockClear();
       mockPagerMethods.setPageWithoutAnimation.mockClear();
 
-      await fireEvent.press(screen.getByTestId('sort-tab-2'));
+      await fireEvent.press(screen.getByTestId('sort-tab-0'));
       await act(async () => {
         await new Promise((resolve) => setTimeout(resolve, 0));
       });
 
-      expect(mockPagerMethods.setPage).toHaveBeenCalledWith(2);
+      expect(mockPagerMethods.setPage).toHaveBeenCalledWith(0);
       expect(mockPagerMethods.setPageWithoutAnimation).not.toHaveBeenCalled();
       expect(rowOrder()).toEqual(['cyclone', 'budget']);
-      expect(screen.getByTestId('sort-tab-2').props.accessibilityState).toEqual(
+      expect(screen.getByTestId('sort-tab-0').props.accessibilityState).toEqual(
         { selected: true },
       );
     });
@@ -293,10 +293,10 @@ describe('Home', () => {
       await screen.findByText('Dernier point à 14h');
 
       await act(async () => {
-        mockPagerMethods.emitPageSelected?.({ nativeEvent: { position: 0 } });
+        mockPagerMethods.emitPageSelected?.({ nativeEvent: { position: 2 } });
       });
 
-      expect(screen.getByTestId('sort-tab-0').props.accessibilityState).toEqual(
+      expect(screen.getByTestId('sort-tab-2').props.accessibilityState).toEqual(
         { selected: true },
       );
       expect(screen.getByTestId('sort-tab-1').props.accessibilityState).toEqual(
@@ -320,7 +320,7 @@ describe('Home', () => {
       mockPagerMethods.emitStateChanged?.({
         nativeEvent: { pageScrollState: 'settling' },
       });
-      mockPagerMethods.emitPageSelected?.({ nativeEvent: { position: 2 } });
+      mockPagerMethods.emitPageSelected?.({ nativeEvent: { position: 0 } });
     });
     // Mid-settle: no yank.
     expect(scrollToOffset).not.toHaveBeenCalled();
@@ -428,7 +428,7 @@ describe('Home', () => {
 
       // Switch to Nouveau, then round-trip the tile over it (close via
       // the Android back seam — the path the drawer itself wires).
-      await fireEvent.press(screen.getByTestId('sort-segment-2'));
+      await fireEvent.press(screen.getByTestId('sort-segment-0'));
       // The pager's pageSelected echo lands the sort over the bridge —
       // a task after the jump; flush it before the drawer round-trip.
       await act(async () => {
@@ -445,7 +445,7 @@ describe('Home', () => {
 
       // The landed sort is untouched by the drawer round-trip.
       expect(
-        screen.getByTestId('sort-segment-2').props.accessibilityState,
+        screen.getByTestId('sort-segment-0').props.accessibilityState,
       ).toEqual({ selected: true });
       expect(rowOrder()).toEqual(['cyclone', 'budget']);
     });
@@ -537,7 +537,7 @@ describe('Home', () => {
     async function openNouveau() {
       await renderHome(client);
       await screen.findByText('Dernier point à 14h');
-      await fireEvent.press(screen.getByTestId('sort-segment-2'));
+      await fireEvent.press(screen.getByTestId('sort-segment-0'));
       await act(async () => {
         await new Promise((resolve) => setTimeout(resolve, 0));
       });
@@ -637,7 +637,7 @@ describe('Home', () => {
       await renderHome(client);
       await screen.findByText('Dernier point à 14h');
 
-      await fireEvent.press(screen.getByTestId('sort-segment-2'));
+      await fireEvent.press(screen.getByTestId('sort-segment-0'));
 
       expect(screen.queryByTestId('hero-badge-slot')).toBeNull();
       expect(screen.getByTestId('stories-nouveau').props.contentInset.top).toBe(
@@ -796,7 +796,7 @@ describe('« Faits nouveaux » badges (issue #210, ADR-0045)', () => {
     await screen.findByText('Dernier point à 14h');
 
     // The pager shows one page at a time: walk Brûlant, Top, Tout.
-    for (const segment of [null, 'sort-segment-0', 'sort-segment-2']) {
+    for (const segment of [null, 'sort-segment-2', 'sort-segment-0']) {
       if (segment != null) await fireEvent.press(screen.getByTestId(segment));
       await waitFor(() =>
         expect(

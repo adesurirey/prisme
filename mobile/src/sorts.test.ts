@@ -9,11 +9,11 @@ function theEdition(): Edition {
 }
 
 describe('the sorts of « À la une » (issue #195)', () => {
-  test('Top | Brûlant | Tout — the #195 order', () => {
+  test('Tout | Brûlant | Top — the ADR-0028 order', () => {
     expect(SORTS.map((sort) => sort.key)).toEqual([
-      'top',
-      'brulant',
       'nouveau',
+      'brulant',
+      'top',
     ]);
   });
 
@@ -30,6 +30,6 @@ describe('the sorts of « À la une » (issue #195)', () => {
   });
 
   test('the labels are the reader-facing French names — the documented vocabulary', () => {
-    expect(SORTS.map((sort) => sort.label)).toEqual(['Top', 'Brûlant', 'Tout']);
+    expect(SORTS.map((sort) => sort.label)).toEqual(['Tout', 'Brûlant', 'Top']);
   });
 });
