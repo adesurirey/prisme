@@ -62,8 +62,8 @@ have to fit one page header on a 360 px screen.
   wheel or sheet, with no ARIA to get wrong. Changing the select
   navigates. `<noscript>` links stand in without JS. The order is
   Tout, Brûlant, Top: pure chronology, then chronology weighted by
-  Coverage, then pure Coverage. The app's control doesn't follow it yet
-  (#280).
+  Coverage, then pure Coverage. The app's control follows the same
+  order.
 - **Only Brûlant, the home, is indexed.** `/nouveau/` and `/top/` ship
   `noindex`, stay out of the sitemap and stay crawlable. robots.txt is
   untouched, because a disallow would hide the page from the crawler
