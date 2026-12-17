@@ -1,10 +1,32 @@
 {
   "id": "94938181de17",
   "slug": "une-course-poursuite-a-alencon-provoque-un-accident-qui-fait",
-  "title": "Une course-poursuite à Alençon provoque un accident qui fait plusieurs blessés graves",
+  "title": "Alençon : sept blessés graves dans un accident de la route provoqué par des fuyards armés et cagoulés",
   "createdAt": "2026-12-17T18:01:48.873Z",
   "storyDay": "2026-12-17",
   "articles": [
+    {
+      "id": "aa246c9dc49e",
+      "outletId": "tf1-info",
+      "headline": "Alençon : poursuivi par la police, un commando armé provoque un accident grave",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-alencon-poursuivi-par-la-police-un-commando-arme-provoque-un-accident-grave-96400-2483315.html",
+      "publishedAt": "2026-12-17T20:45:08.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/alencon-poursuivi-par-la-police-un-commando-arme-provoque-un-accident-grave-991b22-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "530616c9cc4f",
+      "outletId": "tf1-info",
+      "headline": "Poursuivis par la police : les fuyards provoquent un accident grave",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-poursuivis-par-la-police-les-fuyards-provoquent-un-accident-grave-32031-2483301.html",
+      "publishedAt": "2026-12-17T19:45:13.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/poursuivis-par-la-police-les-fuyards-provoquent-un-accident-grave-f66a77-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "eb287c264b4e",
       "outletId": "liberation",
@@ -73,30 +95,10 @@
     }
   ],
   "topicId": "94938181de17",
-  "titledArticleCount": 5,
+  "titledArticleCount": 8,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797447600000,
-      "end": 1797451200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797451200000,
-      "end": 1797454800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797454800000,
       "end": 1797458400000,
@@ -316,25 +318,46 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797534000000,
+      "end": 1797537600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1797537600000,
+      "end": 1797541200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Une collision violente s'est produite jeudi midi à Alençon, faisant sept blessés dont quatre à cinq en urgence absolue après une course-poursuite.",
-      "Trois hélicoptères ont été mobilisés pour secourir les victimes de cet accident impliquant un véhicule fuyant les forces de l'ordre.",
-      "Deux fusils et des individus cagoulés ont été signalés à bord de la voiture suspecte selon les informations de la police."
+      "A Alençon, un refus d'obtempérer a entraîné une collision dans un carrefour impliquant une voiture en fuite et un autre véhicule.",
+      "Cinq personnes à bord de la voiture fuyante et la conductrice du second véhicule ont été grièvement blessées.",
+      "franceinfo précise que deux fusils ont été découverts dans le véhicule des suspects et que trois hélicoptères ont été mobilisés."
     ],
     "droite": [
-      "Un refus d'obtempérer à Alençon a dégénéré en une course-poursuite et un violent accident, faisant six à sept blessés graves ce jeudi 17 décembre.",
-      "Les fuyards circulaient cagoulés, gantés et armés, ayant été repérés initialement sur un parking par des témoins.",
-      "Le choc frontal a provoqué un chaos total au cœur de la ville selon les sources policières et du parquet."
+      "Une voiture fuyant la police a provoqué un violent accident de la route à Alençon après avoir grillé un feu rouge.",
+      "Le Figaro et CNews font état d'une collision faisant sept blessés, dont cinq en urgence absolue.",
+      "Des individus cagoulés et gantés se trouvaient à bord, et des armes ont été découvertes sur la banquette arrière selon les sources policières."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le bilan humain lourd et les secours d'urgence déployés, notamment l'utilisation d'hélicoptères.",
-    "La droite insiste particulièrement sur le profil inquiétant des individus cagoulés et armés, qualifiant la situation de « chaos total »."
+    "La gauche met l'accent sur le bilan humain et le refus d'obtempérer, tout en détaillant les moyens de secours déployés, comme les hélicoptères rapportés par franceinfo.",
+    "Le centre met en avant le profil de commando armé des fuyards et l'ouverture d'une enquête pour cerner leurs motivations.",
+    "La droite insiste sur le caractère violent et chaotique de la course-poursuite, en soulignant le nombre de blessés en urgence absolue et le non-respect des feux rouges."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-17T18:01:48.873Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-17T21:01:32.399Z"
 }
