@@ -1,17 +1,29 @@
 {
   "id": "38c7c01073da",
   "slug": "deux-accuses-ecopent-de-20-et-27-ans-de-prison-pour-la",
-  "title": "La justice condamne deux accusés à 20 et 27 ans de prison pour la séquestration et la mort de deux octogénaires",
+  "title": "Deux octogénaires séquestrés et tués en Sarthe : la justice condamne deux accusés à 20 et 27 ans de prison",
   "createdAt": "2026-12-17T03:01:44.287Z",
   "storyDay": "2026-12-16",
   "articles": [
+    {
+      "id": "05b7f3649991",
+      "outletId": "ouest-france",
+      "headline": "Meurtre et séquestration de deux octogénaires en Sarthe : réclusion criminelle pour les deux accusés, le fils acquitté",
+      "url": "https://www.ouest-france.fr/societe/justice/meurtre-et-sequestration-de-deux-octogenaires-en-sarthe-reclusion-criminelle-pour-les-deux-accuses-le-fils-acquitte-4daa5870-f8a8-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-17T07:51:33.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyM2YzNzI2ZmMzODA4M2ZlOTU1NjYxYWMwMzAyMDU3YTg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0a9b787dfc1375431fbaa21396c134dcd3a71d3d93b9234c06c4bb8a979fcafc",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
     {
       "id": "633049aa2316",
       "outletId": "le-figaro",
       "headline": "Sarthe : une femme et un homme condamnés à 27 et 20 ans de prison pour la mort de deux octogénaires",
       "url": "https://www.lefigaro.fr/faits-divers/sarthe-une-femme-et-un-homme-condamnes-a-27-et-20-ans-de-prison-pour-la-mort-de-deux-octogenaires-20261217",
       "publishedAt": "2026-12-17T06:56:17.000Z",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -40,20 +52,10 @@
     }
   ],
   "topicId": "38c7c01073da",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797404400000,
-      "end": 1797408000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797408000000,
       "end": 1797411600000,
@@ -283,20 +285,33 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797490800000,
+      "end": 1797494400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "centre": [
+      "La cour d'assises de la Sarthe a condamné Stéphanie Valès à 27 ans et Alexandre Pacouret à 20 ans de réclusion criminelle pour la séquestration mortelle et le meurtre de deux octogénaires à Chahaignes, alors que la perpétuité avait été requise.",
+      "Les victimes, Alain Pacouret et Monique Calippe, âgées de 84 ans, avaient été enfermées, violentées et dépouillées de leurs économies pendant plusieurs mois par les accusés, dont le fils d'une des victimes."
+    ],
     "droite": [
-      "La cour d'assises de la Sarthe a condamné Stéphanie Valès à 27 ans de réclusion criminelle et son ancien compagnon à 20 ans de prison.",
-      "Les accusés ont été jugés pour la séquestration prolongée et la mort d'Alain Pacouret et de Monique Calippe, âgés de 84 ans, à Chahaignes en décembre 2023 et janvier 2024.",
-      "Les victimes ont subi des mois de violences et la dilapidation de leurs économies avant de décéder.",
-      "Le Figaro précise que l'accusée a été reconnue coupable du meurtre de Monique Calippe et de séquestration ayant entraîné la mort d'Alain Pacouret."
+      "Stéphanie Valès et Alexandre Pacouret ont été condamnés à 27 et 20 ans de prison par la cour d'assises de la Sarthe pour la mort d'Alain Pacouret et de Monique Calippe.",
+      "Âgés de 84 ans, les deux retraités ont subi plusieurs mois de séquestration et de violences à Chahaignes, leurs économies ayant été dilapidées par les accusés."
     ]
   },
   "differences": [
-    "Les médias de droite adoptent un traitement factuel et détaillé des condamnations prononcées par la cour d'assises de la Sarthe, en insistant sur le profil des victimes octogénaires et la nature sordide de la séquestration doublée de l'accaparement des économies."
+    "Les médias du centre insistent sur le verdict en le contrastant avec la peine de perpétuité initialement requise et mentionnent l'acquittement du fils.",
+    "Les médias de droite adoptent un angle centré sur la chronologie tragique des faits, détaillant l'identité des victimes et l'ampleur des violences subies."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-17T07:01:36.915Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-17T08:01:40.347Z"
 }
