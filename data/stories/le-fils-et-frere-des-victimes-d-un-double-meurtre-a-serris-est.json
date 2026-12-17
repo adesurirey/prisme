@@ -1,10 +1,21 @@
 {
   "id": "5583e9cf7d22",
   "slug": "le-fils-et-frere-des-victimes-d-un-double-meurtre-a-serris-est",
-  "title": "Le fils et frère des victimes d'un double meurtre à Serris est mis en examen et écroué",
+  "title": "Double meurtre en Seine-et-Marne : le fils et frère des victimes mis en examen et écroué",
   "createdAt": "2026-12-17T02:01:26.535Z",
   "storyDay": "2026-12-17",
   "articles": [
+    {
+      "id": "5f03076c4b4f",
+      "outletId": "le-parisien",
+      "headline": "« Il a livré des explications confuses » : l’homme qui a tué sa mère et son frère à Serris mis en examen et écroué",
+      "url": "https://www.leparisien.fr/seine-et-marne-77/il-a-livre-des-explications-confuses-lhomme-qui-a-tue-sa-mere-et-son-frere-a-serris-mis-en-examen-et-ecroue-17-12-2026-4WOHMZNUVJEGND2KHCXH3XB52I.php",
+      "publishedAt": "2026-12-17T04:01:40.668Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "3b4a7e240001",
       "outletId": "ouest-france",
@@ -32,30 +43,10 @@
     }
   ],
   "topicId": "5583e9cf7d22",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797390000000,
-      "end": 1797393600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797393600000,
-      "end": 1797397200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797397200000,
       "end": 1797400800000,
@@ -275,6 +266,45 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797476400000,
+      "end": 1797480000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797480000000,
+      "end": 1797483600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le Monde relate la mise en examen et l'écrouage d'un homme de vingt-huit ans pour le meurtre de sa mère et de son frère à Serris en Seine-et-Marne.",
+      "Le journal précise que le suspect a admis sa responsabilité lors de sa garde à vue selon le procureur de la République de Meaux.",
+      "Les victimes, une femme et un jeune homme de vingt-cinq ans, ont été découvertes sans vie lundi dans leur logement."
+    ],
+    "centre": [
+      "Le principal suspect, identifié comme le fils et frère des victimes, a été placé en détention provisoire après sa mise en examen.",
+      "L'homme a présenté des explications confuses selon les informations rapportées par Le Parisien.",
+      "Les corps de la mère de cinquante-huit ans et du fils de vingt-cinq ans ont été retrouvés égorgés le quatorze décembre dans un appartement de Serris."
+    ]
+  },
+  "differences": [
+    "Le Monde adopte un ton strictement factuel et centré sur les déclarations du parquet sans s'attarder sur la psychologie du suspect.",
+    "La presse du centre met en avant le profil familial du suspect et l'opacité de ses premières déclarations judiciaires."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-17T04:01:40.668Z"
 }

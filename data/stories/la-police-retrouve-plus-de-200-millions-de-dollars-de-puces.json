@@ -1,10 +1,21 @@
 {
   "id": "5fc9acc15d4c",
   "slug": "la-police-retrouve-plus-de-200-millions-de-dollars-de-puces",
-  "title": "La police retrouve plus de 200 millions de dollars de puces Nvidia volées en Californie",
+  "title": "États-Unis : la police retrouve plus de 200 millions de dollars de puces Nvidia volées en Californie",
   "createdAt": "2026-12-17T03:01:44.287Z",
   "storyDay": "2026-12-17",
   "articles": [
+    {
+      "id": "7c5b44900268",
+      "outletId": "le-parisien",
+      "headline": "« Une organisation criminelle sophistiquée » : pour 200 millions de dollars de puces Nvidia volées en Californie, deux hommes arrêtés",
+      "url": "https://www.leparisien.fr/international/etats-unis/une-organisation-criminelle-sophistiquee-pour-200-millions-de-dollars-de-puces-nvidia-volees-en-californie-deux-hommes-arretes-17-12-2026-WBOFQP4QEJDWDI6A7F3JBFT3PY.php",
+      "publishedAt": "2026-12-17T04:01:40.668Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "38626c91b034",
       "outletId": "le-figaro",
@@ -31,30 +42,10 @@
     }
   ],
   "topicId": "5fc9acc15d4c",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797390000000,
-      "end": 1797393600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797393600000,
-      "end": 1797397200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797397200000,
       "end": 1797400800000,
@@ -274,6 +265,48 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797476400000,
+      "end": 1797480000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797480000000,
+      "end": 1797483600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La police californienne a saisi pour plus de 200 millions de dollars de puces Nvidia volées et a interpellé deux individus.",
+      "L'opération s'appuie sur des informations relayées par le New York Times ce mercredi."
+    ],
+    "centre": [
+      "Deux hommes ont été arrêtés en Californie après le vol de puces Nvidia d'une valeur supérieure à 200 millions de dollars.",
+      "Les autorités locales décrivent l'implication d'une « organisation criminelle sophistiquée » dans ce casse informatique."
+    ],
+    "droite": [
+      "Les forces de l'ordre ont récupéré en Californie un stock de puces Nvidia dérobées estimé à plus de 200 millions de dollars.",
+      "Deux suspects de 25 et 36 ans ont été arrêtés et soupçonnés d'appartenir à une « organisation criminelle sophistiquée » active dans la région de Los Angeles."
+    ]
+  },
+  "differences": [
+    "La gauche, représentée par 20 Minutes, adopte un angle factuel et institutionnel en sourçant l'origine de l'information auprès de la presse américaine.",
+    "Le centre, à travers Le Parisien, met l'accent sur la qualification de l'infraction en soulignant le mode opératoire d'une organisation criminelle sophistiquée.",
+    "La droite, par l'intermédiaire du Figaro, privilégie un récit centré sur l'enquête policière en précisant l'âge des suspects et la localisation géographique précise de la saisie."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-17T04:01:40.668Z"
 }
