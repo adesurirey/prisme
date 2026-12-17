@@ -1,7 +1,7 @@
 {
   "id": "b1bbc1dd2a6d",
   "slug": "la-ville-de-paris-heberge-en-urgence-plus-de-200-sans-abris-a",
-  "title": "La Ville de Paris héberge en urgence plus de 200 sans-abris à la Halle des Blancs-Manteaux",
+  "title": "La Ville de Paris héberge en urgence près de 300 personnes à la Halle des Blancs-Manteaux",
   "createdAt": "2026-12-17T02:01:26.535Z",
   "storyDay": "2026-12-16",
   "articles": [
@@ -15,6 +15,18 @@
       "datedAtCollection": true,
       "kind": "news",
       "section": "society"
+    },
+    {
+      "id": "8def83c56220",
+      "outletId": "ouest-france",
+      "headline": "La ville de Paris met à l’abri près de 300 personnes, dont de nombreux enfants, après une brève occupation du parvis de l’Hôtel de Ville",
+      "url": "https://www.ouest-france.fr/societe/logement/la-ville-de-paris-met-a-labri-pres-de-300-personnes-dont-de-nombreux-enfants-apres-une-breve-occupation-du-parvis-de-lhotel-de-ville-a60bad2e-f9ad-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-17T00:23:32.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzI3MzYyODg5ZTA2YTc2MjA0OTM2ZTNhOGFmN2FlZGE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b920ef40eed2eac729b1f80f2b1282e560b165b5609f9a22f08dd0a71470945d",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
     },
     {
       "id": "372d151ded07",
@@ -31,7 +43,7 @@
     }
   ],
   "topicId": "b1bbc1dd2a6d",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "society",
   "everInEdition": true,
   "activity": [
@@ -250,10 +262,10 @@
       "end": 1797469200000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1797469200000,
@@ -275,5 +287,23 @@
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La municipalité parisienne a mis à l’abri près de 300 individus, principalement des familles migrantes, après l'occupation provisoire du parvis de l’Hôtel de Ville.",
+      "Le Monde rappelle que deux interventions semblables avaient déjà été organisées par des associations lors des séances du Conseil de Paris en octobre et novembre."
+    ],
+    "centre": [
+      "La maire de Paris a procédé à l'hébergement d'urgence de plus de 200 sans-abris au sein de la Halle des Blancs-Manteaux dans le troisième arrondissement.",
+      "La maire a souligné qu'il s'agissait d’une situation inédite par sa fluidité, déclarant « c’est la première fois que ça se passe aussi bien ».",
+      "Ouest-France précise que l'opération concerne globalement près de 300 personnes, incluant de nombreux mineurs, consécutivement à un rassemblement devant l’Hôtel de Ville."
+    ]
+  },
+  "differences": [
+    "La gauche, représentée par Le Monde, contextualise l'évènement en le reliant aux précédentes mobilisations associatives des mois d'octobre et de novembre lors du Conseil de Paris.",
+    "Le centre met en avant l'action directe de la municipalité et les propos de la maire saluant le bon déroulement de cette mise à l'abri à la Halle des Blancs-Manteaux."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-17T03:01:44.287Z"
 }
