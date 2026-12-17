@@ -1,10 +1,34 @@
 {
   "id": "861aa6931526",
   "slug": "l-uejf-mene-une-action-de-collage-a-paris-pour-denoncer-la",
-  "title": "L'UEJF mène une action de collage à Paris pour dénoncer la présence du RN aux Invalides lors de l'hommage à Ginette Kolinka",
+  "title": "Hommage national à Ginette Kolinka aux Invalides : une action de collage de l'UEJF dénonce la présence du RN",
   "createdAt": "2026-12-17T05:01:39.341Z",
   "storyDay": "2026-12-17",
   "articles": [
+    {
+      "id": "07dafeae7774",
+      "outletId": "le-parisien",
+      "headline": "DIRECT. Hommage national à Ginette Kolinka : suivez la cérémonie aux Invalides présidée par Emmanuel Macron, avec la présence du RN",
+      "url": "https://www.leparisien.fr/societe/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-aux-invalides-presidee-par-emmanuel-macron-avec-la-presence-du-rn-17-12-2026-BVWJOAHFUFEPJINI7ZPRAOVCVU.php",
+      "publishedAt": "2026-12-17T07:01:36.915Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "live",
+      "section": "politics"
+    },
+    {
+      "id": "6b8d79cc1535",
+      "outletId": "le-figaro",
+      "headline": "EN DIRECT - Hommage national à Ginette Kolinka : Emmanuel Macron va présider ce jeudi la cérémonie aux Invalides, en présence du RN",
+      "url": "https://www.lefigaro.fr/actualite-france/en-direct-hommage-national-ginette-kolinka-famille-rn-emmanuel-macron-ceremonie-invalides-20261217",
+      "publishedAt": "2026-12-17T06:47:03.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/17/bdbfca72ffd58110da2afa767529c07a4af3815ab30e948c45ac09a72abcffb6.jpg",
+      "photoCredit": "François BOUCHON / LE FIGARO",
+      "frontPage": true,
+      "kind": "live",
+      "section": "politics",
+      "everFrontPage": true
+    },
     {
       "id": "2dd68c959dc7",
       "outletId": "le-parisien",
@@ -40,20 +64,10 @@
     }
   ],
   "topicId": "5aed90fbaa1a",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797404400000,
-      "end": 1797408000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797408000000,
       "end": 1797411600000,
@@ -280,9 +294,38 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
+        "droite": 1
+      },
+      "total": 2
+    },
+    {
+      "start": 1797490800000,
+      "end": 1797494400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
         "droite": 0
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Emmanuel Macron preside la ceremonie aux Invalides pour l'hommage national a Ginette Kolinka.",
+      "L'UEJF mene une action de collage dans Paris pour protester contre la presence du Rassemblement national.",
+      "La famille de Ginette Kolinka assiste a l'hommage malgre son opposition initiale a la venue des elus du Rassemblement national."
+    ],
+    "droite": [
+      "Emmanuel Macron preside l'hommage national aux Invalides pour Ginette Kolinka ce jeudi.",
+      "Le chef de l'Etat honore egalement Frania Eisenbach Haverland et Jacques Altmann, deux autres rescapes de la Shoah decedes cette annee.",
+      "La ceremonie se deroule en presence du Rassemblement national."
+    ]
+  },
+  "differences": [
+    "Le centre met en avant la polemique et l'action de collage de l'UEJF contre la presence du Rassemblement national aux Invalides.",
+    "La droite se concentre sur le deroule institutionnel de la ceremonie et l'elargissement de l'hommage a d'autres figures de la Shoah."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-17T07:01:36.915Z"
 }
