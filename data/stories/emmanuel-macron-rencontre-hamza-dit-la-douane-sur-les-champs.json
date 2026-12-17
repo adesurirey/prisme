@@ -6,6 +6,27 @@
   "storyDay": "2026-12-17",
   "articles": [
     {
+      "id": "106b6716d9e5",
+      "outletId": "liberation",
+      "headline": "Du canal Saint-Martin aux cuisines de l’Elysée, le parcours pas banal du jeune «Hamza la douane»",
+      "url": "https://www.liberation.fr/politique/du-canal-saint-martin-aux-cuisines-de-lelysee-le-parcours-pas-banal-du-jeune-hamza-la-douane-20261217_I7BP47T7WREP5HR7PR7ENFDFZA/",
+      "publishedAt": "2026-12-17T19:48:03.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "895588043de9",
+      "outletId": "franceinfo",
+      "headline": "Le jeune Hamza \"la douane\" affirme avoir obtenu un rendez-vous pour un stage à l'Elysée en croisant le président de la République et son épouse sur les Champs-Elysées",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-jeune-hamza-la-douane-affirme-avoir-obtenu-un-rendez-vous-pour-un-stage-a-l-elysee-en-croisant-le-president-de-la-republique-et-son-epouse-sur-les-champs-elysees_8334057.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-17T19:44:48.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/UU8GEpc5ls-zQtXMwZMq_cnBLhc/0x63:1200x738/432x243/filters:format(jpg)/2026/12/17/6b2437c8c71a8165542630.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "e2f342cf8f20",
       "outletId": "le-parisien",
       "headline": "Hamza « La Douane », 14 ans, assure avoir obtenu un rendez-vous pour un stage à l’Élysée en croisant Emmanuel Macron sur les Champs",
@@ -65,7 +86,7 @@
     }
   ],
   "topicId": "1dd007179167",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -303,29 +324,34 @@
       "start": 1797534000000,
       "end": 1797537600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
+    "gauche": [
+      "Le jeune Hamza F., alias «Hamza la douane», a été invité sur BFM TV ce jeudi 17 décembre pour relater sa rencontre fortuite avec le couple présidentiel sur les Champs-Élysées.",
+      "L'adolescent de 14 ans, rendu célèbre cet été par ses vidéos provocatrices près de la zone de baignade du canal Saint-Martin à Paris, souhaite entreprendre un CAP cuisine."
+    ],
     "centre": [
-      "Hamza \"La Douane\", un adolescent de 14 ans connu pour ses vidéos estivales au canal Saint-Martin, affirme avoir obtenu un rendez-vous pour un stage à l'Élysée après avoir croisé Emmanuel Macron.",
-      "Le chef de l'État et Brigitte Macron faisaient une promenade sur les Champs-Élysées lorsque le jeune garçon les a abordés pour solliciter une aide professionnelle."
+      "L'adolescent de 14 ans, connu pour ses provocations estivales sur le canal Saint-Martin, affirme avoir obtenu un rendez-vous pour un stage à l'Élysée après avoir croisé Emmanuel Macron sur les Champs-Élysées.",
+      "Le jeune garçon, qui souhaite passer un CAP cuisine, a rendez-vous mardi au palais présidentiel pour tenter de décrocher ce stage."
     ],
     "droite": [
-      "Emmanuel Macron a accepté d'aider Hamza \"La Douane\", collégien de 14 ans défavorablement connu des services de police pour ses provocations près du canal Saint-Martin, à trouver un stage.",
-      "Le couple présidentiel a été interpellé par l'adolescent lors d'une déambulation sur les Champs-Élysées, selon des informations révélées par Le Figaro.",
-      "Pour l'heure, les recherches menées pour trouver une immersion professionnelle à ce mineur rendu célèbre sur les réseaux sociaux n'ont pas encore abouti."
+      "Hamza F., dit «la Douane», collégien de 14 ans défavorablement connu des services de police pour des provocations estivales au canal Saint-Martin, a croisé le chef de l'État lors d'une promenade sur les Champs-Élysées.",
+      "Selon les informations du Figaro, le jeune garçon a sollicité Emmanuel Macron pour obtenir de l'aide afin de trouver un stage, ce à quoi le président s'est montré favorable.",
+      "Le JDD précise que pour l'heure, les recherches entreprises n'ont pas encore abouti concrètement."
     ]
   },
   "differences": [
-    "Le centre relate la rencontre fortuite entre le chef de l'État et l'adolescent sur les Champs-Élysées en se focalisant sur la demande de stage.",
-    "La droite insiste abondamment sur le profil judiciaire et les provocations estivales du mineur pour relater sa démarche auprès du président de la République."
+    "La gauche met en avant le parcours médiatique du jeune garçon et sa propre version des faits rapportée sur un plateau de télévision, en s'appuyant sur l'article de Libération.",
+    "Le centre se focalise sur l'annonce directe d'un rendez-vous institutionnel pris à l'Élysée pour un projet de formation en cuisine, sans insister sur le profil judiciaire.",
+    "La droite adopte un angle axé sur le profil sulfureux du mineur, qualifié de «défavorablement connu des services de police», tout en s'appuyant sur les révélations du Figaro pour détailler les coulisses de la requête."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-17T19:01:43.718Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-17T20:01:45.251Z"
 }
