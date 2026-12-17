@@ -1,10 +1,23 @@
 {
   "id": "b0ae5179f8ca",
   "slug": "l-amf-condamne-la-banque-lcl-a-une-amende-de-7-millions-d-euros",
-  "title": "L’AMF condamne la banque LCL à une amende de 7 millions d’euros pour manquements professionnels",
+  "title": "L'AMF condamne la banque LCL à une amende de 7 millions d'euros pour manquements professionnels",
   "createdAt": "2026-12-17T09:01:38.425Z",
   "storyDay": "2026-12-17",
   "articles": [
+    {
+      "id": "ccfc82a3785c",
+      "outletId": "le-monde",
+      "headline": "La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
+      "publishedAt": "2026-12-17T09:56:23.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/11/19/500/0/6000/3000/644/322/60/0/0be24f5_ftp-1-zbscqlqrszsz-2026-11-19t140401z-144609859-rc2o3z9i9kqk-rtrmadp-3-amundi-outlook.JPG",
+      "photoCredit": "SARAH MEYSSONNIER/REUTERS",
+      "frontPage": true,
+      "kind": "news",
+      "section": "economy",
+      "everFrontPage": true
+    },
     {
       "id": "6fac461436fe",
       "outletId": "le-figaro",
@@ -28,20 +41,10 @@
     }
   ],
   "topicId": "b0ae5179f8ca",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797411600000,
-      "end": 1797415200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797415200000,
       "end": 1797418800000,
@@ -271,6 +274,38 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1797498000000,
+      "end": 1797501600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'Autorité des marchés financiers a sanctionné la banque LCL d'une amende de sept millions d'euros pour des manquements constatés dans le cadre de la gestion sous mandat.",
+      "L'établissement a été épinglé pour avoir privilégié des fonds plus onéreux au détriment de ses clients malgré l'existence d'alternatives moins coûteuses, ainsi que pour un défaut de reversement de certaines rétrocessions."
+    ],
+    "centre": [
+      "Le gendarme boursier a condamné la banque LCL à verser une amende de sept millions d'euros en raison de manquements répétés à ses obligations professionnelles.",
+      "L'autorité reproche notamment à l'établissement de n'avoir pas su identifier les risques de conflits d'intérêts en lien avec Amundi, la société de gestion de son groupe."
+    ],
+    "droite": [
+      "La banque LCL écope d'une amende de sept millions d'euros prononcée par l'Autorité des marchés financiers pour non-respect de ses obligations professionnelles.",
+      "L'institution financière est blâmée pour n'avoir pas agi de manière loyale et professionnelle dans l'intérêt de ses clients et pour avoir négligé les risques de conflits d'intérêts avec sa filiale de gestion."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les aspects pratiques et financiers de la faute, détaillant l'orientation vers des fonds onéreux et le non-versement des rétrocessions.",
+    "Le centre pointe spécifiquement le manquement lié aux risques de conflits d'intérêts en nommant explicitement la société Amundi au cœur de la procédure.",
+    "La droite insiste sur la dimension morale et professionnelle de la sanction en citant le manquement à l'obligation d'agir au mieux des intérêts de la clientèle."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-17T11:01:41.761Z"
 }
