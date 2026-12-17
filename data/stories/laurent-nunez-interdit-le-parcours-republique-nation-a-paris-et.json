@@ -6,6 +6,18 @@
   "storyDay": "2026-12-17",
   "articles": [
     {
+      "id": "d81ddc83c775",
+      "outletId": "ouest-france",
+      "headline": "« On a une grosse pression » : comment les autorités anticipent les manifestations du 19 décembre pour éviter un nouveau 17 octobre",
+      "url": "https://www.ouest-france.fr/societe/manifestation/on-a-une-grosse-pression-comment-les-autorites-anticipent-les-manifestations-du-19-decembre-pour-eviter-un-nouveau-17-octobre-b6148bfa-f7aa-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-17T18:30:13.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzY1ZmFmMjJlZjczYzBmOWMzM2Y2ZGZlZmMxYjBmMjM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0efac71959228db5928ecf8f955e4813ce9878c213ccff90ac712cba5117098a",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
+    },
+    {
       "id": "8b87d222dd95",
       "outletId": "le-parisien",
       "headline": "« Passer sous les radars des services de renseignement » : comment la mobilisation du 19 décembre s’organise sur les plateformes cryptées",
@@ -65,7 +77,7 @@
       "headline": "Manifestations du 19 décembre : pas de cortèges dans les centres-villes, 70.000 forces de l’ordre mobilisées… Laurent Nuñez annonce un dispositif massif",
       "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-aucune-manifestation-dans-les-centres-villes-annonce-laurent-nunez-20261217",
       "publishedAt": "2026-12-17T15:14:04.000Z",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -143,7 +155,7 @@
       "headline": "Mobilisation du 19 décembre : le parcours République-Nation interdit, la préfecture propose un rassemblement statique cours de Vincennes",
       "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-le-parcours-republique-nation-interdit-la-prefecture-propose-un-rassemblement-statique-20261217",
       "publishedAt": "2026-12-17T14:15:04.000Z",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -167,16 +179,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797444000000,
-      "end": 1797447600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797447600000,
       "end": 1797451200000,
@@ -400,6 +402,16 @@
     {
       "start": 1797526800000,
       "end": 1797530400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1797530400000,
+      "end": 1797534000000,
       "counts": {
         "gauche": 0,
         "centre": 1,

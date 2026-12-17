@@ -1,10 +1,21 @@
 {
   "id": "1dd007179167",
   "slug": "emmanuel-macron-rencontre-hamza-dit-la-douane-sur-les-champs",
-  "title": "Emmanuel Macron rencontre Hamza dit la Douane sur les Champs-Élysées et lui promet un stage",
+  "title": "Emmanuel Macron promet un stage à l'Élysée à un adolescent rencontré sur les Champs-Élysées",
   "createdAt": "2026-12-17T18:01:48.873Z",
   "storyDay": "2026-12-17",
   "articles": [
+    {
+      "id": "e2f342cf8f20",
+      "outletId": "le-parisien",
+      "headline": "Hamza « La Douane », 14 ans, assure avoir obtenu un rendez-vous pour un stage à l’Élysée en croisant Emmanuel Macron sur les Champs",
+      "url": "https://www.leparisien.fr/paris-75/hamza-la-douane-14-ans-assure-avoir-obtenu-un-rendez-vous-pour-un-stage-a-lelysee-en-croisant-emmanuel-macron-sur-les-champs-elysees-17-12-2026-TYDLKPHK35G6HDNH7FD2DECLNI.php",
+      "publishedAt": "2026-12-17T19:01:43.718Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "f1da8b54dbda",
       "outletId": "cnews",
@@ -24,7 +35,7 @@
       "publishedAt": "2026-12-17T17:11:49.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1453x817_crop/2026/12/17/084f8a4bda75d4be9d8baf9ddea17b396dadb92557cd22e5a0b220eb417a4d5b.jpg",
       "photoCredit": "Capture d'écran X",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -54,30 +65,10 @@
     }
   ],
   "topicId": "1dd007179167",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797444000000,
-      "end": 1797447600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797447600000,
-      "end": 1797451200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797451200000,
       "end": 1797454800000,
@@ -297,24 +288,44 @@
         "droite": 2
       },
       "total": 3
+    },
+    {
+      "start": 1797530400000,
+      "end": 1797534000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797534000000,
+      "end": 1797537600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Hamza dit la Douane, adolescent de 14 ans connu pour avoir arrosé la police au canal Saint-Martin, affirme avoir rencontré Emmanuel Macron sur les Champs-Élysées.",
-      "Le jeune garçon indique avoir obtenu de la part du chef de l'État un rendez-vous pour un stage à l'Élysée."
+      "Hamza \"La Douane\", un adolescent de 14 ans connu pour ses vidéos estivales au canal Saint-Martin, affirme avoir obtenu un rendez-vous pour un stage à l'Élysée après avoir croisé Emmanuel Macron.",
+      "Le chef de l'État et Brigitte Macron faisaient une promenade sur les Champs-Élysées lorsque le jeune garçon les a abordés pour solliciter une aide professionnelle."
     ],
     "droite": [
-      "L'adolescent de 14 ans Hamza F., surnommé la Douane et connu pour ses vidéos provocatrices au canal Saint-Martin, a croisé Emmanuel et Brigitte Macron sur les Champs-Élysées.",
-      "Selon Le Figaro, il a sollicité une aide pour trouver une expérience professionnelle et le président de la République s'est montré favorable à sa demande.",
-      "Les médias rappellent que le collégien est défavorablement connu des services de police et précisent que les recherches pour son stage n'ont pas encore abouti."
+      "Emmanuel Macron a accepté d'aider Hamza \"La Douane\", collégien de 14 ans défavorablement connu des services de police pour ses provocations près du canal Saint-Martin, à trouver un stage.",
+      "Le couple présidentiel a été interpellé par l'adolescent lors d'une déambulation sur les Champs-Élysées, selon des informations révélées par Le Figaro.",
+      "Pour l'heure, les recherches menées pour trouver une immersion professionnelle à ce mineur rendu célèbre sur les réseaux sociaux n'ont pas encore abouti."
     ]
   },
   "differences": [
-    "Le média centré met l'accent sur les déclarations directes de l'adolescent concernant l'obtention d'un rendez-vous pour un stage à l'Élysée.",
-    "Les médias de droite insistent sur le profil judiciaire et les provocations estivales du jeune homme tout en détaillant l'intervention du président de la République."
+    "Le centre relate la rencontre fortuite entre le chef de l'État et l'adolescent sur les Champs-Élysées en se focalisant sur la demande de stage.",
+    "La droite insiste abondamment sur le profil judiciaire et les provocations estivales du mineur pour relater sa démarche auprès du président de la République."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-17T18:01:48.873Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-17T19:01:43.718Z"
 }
