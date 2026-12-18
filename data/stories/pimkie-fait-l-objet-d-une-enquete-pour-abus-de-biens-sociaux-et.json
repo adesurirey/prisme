@@ -6,6 +6,29 @@
   "storyDay": "2026-12-17",
   "articles": [
     {
+      "id": "532da7270185",
+      "outletId": "ouest-france",
+      "headline": "Le parquet de Lille a ouvert une enquête contre l’entreprise de prêt-à-porter Pimkie pour abus de biens sociaux et blanchiment",
+      "url": "https://www.ouest-france.fr/societe/justice/le-parquet-de-lille-a-ouvert-une-enquete-contre-lentreprise-de-pret-a-porter-pimkie-pour-abus-de-biens-sociaux-et-blanchiment-4e92ba82-fa6c-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-17T23:50:19.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODE0Yzg0MjkxMDRmMWIzYWRlMTY3OGRhMzNkOTAzNDg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5b3df953e4444da74912ccf586cf27086a3c55f4f20ecd7c254be2be4c03690e",
+      "frontPage": true,
+      "kind": "news",
+      "section": "economy",
+      "everFrontPage": true
+    },
+    {
+      "id": "0a85de11edf3",
+      "outletId": "franceinfo",
+      "headline": "Une enquête concernant l'enseigne Pimkie ouverte pour abus de biens sociaux et blanchiment, révèle \"Cash investigation\"",
+      "url": "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/une-enquete-concernant-l-enseigne-pimkie-ouverte-pour-abus-de-biens-sociaux-et-blanchiment-revele-cash-investigation_8334204.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-17T22:25:21.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/zVfrLdTEZ_JmDt1deh8V0M4tRso/0x96:1024x672/432x243/filters:format(jpg)/2026/12/17/6b2460624d0d8167178148.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "25739a8400d0",
       "outletId": "le-parisien",
       "headline": "Pimkie visé par une enquête pour abus de biens sociaux et blanchiment",
@@ -30,20 +53,10 @@
     }
   ],
   "topicId": "200851dc4988",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797462000000,
-      "end": 1797465600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797465600000,
       "end": 1797469200000,
@@ -268,11 +281,42 @@
       "start": 1797544800000,
       "end": 1797548400000,
       "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1797548400000,
+      "end": 1797552000000,
+      "counts": {
         "gauche": 0,
         "centre": 1,
         "droite": 0
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le parquet de Lille a ouvert une procédure judiciaire visant la marque de vêtements.",
+      "L'investigation porte sur des soupçons d'abus de biens sociaux et de blanchiment d'argent.",
+      "Le HuffPost rappelle que l'enseigne de prêt-à-porter traverse des difficultés financières majeures depuis plusieurs années.",
+      "Les investigations font suite à des révélations diffusées par l'émission Cash investigation."
+    ],
+    "centre": [
+      "Une enquête judiciaire a été ouverte à l'encontre de la marque de prêt-à-porter par le parquet de Lille.",
+      "Les investigations ciblent des infractions financières potentielles, incluant l'abus de biens sociaux et le blanchiment.",
+      "La procédure a débuté durant l'été 2025 selon les informations rapportées par l'émission Cash investigation et confirmées en décembre 2026.",
+      "La police judiciaire de Lille est chargée de mener les investigations, sans qu'aucune personne physique ne soit nommément visée à ce stade selon le parquet."
+    ]
+  },
+  "differences": [
+    "La gauche contextualise l'enquête en insistant sur la fragilité financière passée de l'enseigne textile.",
+    "Le centre privilégie un compte-rendu strictement procédural en détaillant la chronologie de l'enquête et l'absence de mise en cause individuelle à ce stade."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-18T00:01:51.528Z"
 }
