@@ -6,6 +6,39 @@
   "storyDay": "2026-12-18",
   "articles": [
     {
+      "id": "4e5ccb325bda",
+      "outletId": "bfmtv",
+      "headline": "État et Sécu : les budgets définitivement adoptés - 18/12",
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-etat-et-secu-les-budgets-definitivement-adoptes-18-12_VN-202612180875.html",
+      "publishedAt": "2026-12-18T21:34:42.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4ul1W0Q--qFNe1c6qxyV7DDzy6Y=/0x0:1280x720/800x0/images/Etat-et-Secu-les-budgets-definitivement-adoptes-18-12-2404587.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "77904ed839ba",
+      "outletId": "tf1-info",
+      "headline": "Toutes les motions de censure rejetées, le budget 2027 définitivement adopté",
+      "url": "https://www.tf1info.fr/politique/videos/video-toutes-les-motions-de-censure-rejetees-le-budget-2027-definitivement-adopte-22953-2483573.html",
+      "publishedAt": "2026-12-18T21:10:08.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/toutes-les-motions-de-censure-rejetees-le-budget-2027-definitivement-adopte-b9226a-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "fbba4d6f9f71",
+      "outletId": "bfmtv",
+      "headline": "2027: les budgets de la Sécurité sociale et de l'État définitivement adoptés",
+      "url": "https://www.bfmtv.com/politique/video-2027-les-budgets-de-la-securite-sociale-et-de-l-etat-definitivement-adoptes_VN-202612180858.html",
+      "publishedAt": "2026-12-18T21:06:09.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/906f6ll63oK0DMBua3CnXUdwzfU=/0x0:1280x720/800x0/images/2027-les-budgets-de-la-Securite-sociale-et-de-l-Etat-definitivement-adoptes-2404578.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "2b11d4115e29",
       "outletId": "le-parisien",
       "headline": "Le budget de l’État et celui de la Sécurité sociale pour 2027 définitivement adoptés à l’Assemblée nationale, les dernières motions de censure rejetées",
@@ -461,10 +494,36 @@
       "end": 1797631200000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "centre": 3,
+        "droite": 1
       },
-      "total": 1
+      "total": 4
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le Premier ministre Sébastien Lecornu a fait adopter définitivement les budgets 2027 grâce à la non-censure du Rassemblement national.",
+      "Les députés de gauche ont vu leurs quatre dernières motions de censure rejetées à l'Assemblée nationale ce vendredi 18 décembre.",
+      "Le Monde signale que Sébastien Lecornu saisira le Conseil constitutionnel sur certaines mesures du PLFSS, notamment les plus rétroactives."
+    ],
+    "centre": [
+      "Les projets de loi de finances et de financement de la Sécurité sociale pour 2027 ont été définitivement adoptés après le rejet des motions de censure.",
+      "Aucune des quatre motions déposées n'a atteint le seuil requis des 288 voix à l'Assemblée nationale.",
+      "Ce vote met fin à un marathon parlementaire marqué par sept recours à l'article 49.3.",
+      "Le gouvernement vise une réduction du déficit public à 5 % du PIB en s'appuyant principalement sur des hausses d'impôts."
+    ],
+    "droite": [
+      "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été adoptés ce vendredi 18 décembre après l'échec des motions de censure.",
+      "Le Figaro note que cette adoption intervient après deux mois de blocage parlementaire et au prix de tensions avec la droite sénatoriale.",
+      "Europe 1 rappelle que les textes ont été validés sans le soutien de la majorité absolue, le Rassemblement national ayant choisi de ne pas voter la censure."
+    ]
+  },
+  "differences": [
+    "La presse de gauche met l'accent sur le rôle décisif du Rassemblement national dans la survie gouvernementale et qualifie l'adoption de victoire en demi-teinte.",
+    "La presse du centre adopte un ton factuel et institutionnel, insistant sur la conclusion du marathon budgétaire et le recours répété à l'article 49.3.",
+    "La presse de droite met en avant la fin d'un blocage parlementaire de deux mois tout en soulignant les tensions latentes avec la droite sénatoriale."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 22,
+  "summarizedAt": "2026-12-18T22:01:44.192Z"
 }
