@@ -6,6 +6,17 @@
   "storyDay": "2026-12-17",
   "articles": [
     {
+      "id": "2dd1cce077b0",
+      "outletId": "cnews",
+      "headline": "Hamza «la Douane» : l'Élysée assure «qu'aucune réponse formelle» n'a «à ce stade» été apportée à sa demande de stage",
+      "url": "https://www.cnews.fr/france/2026-12-18/hamza-la-douane-lelysee-assure-quaucune-reponse-formelle-na-ce-stade-ete-apportee",
+      "publishedAt": "2026-12-18T19:20:28.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/whatsapp_image_2026-06-29_at_21.58.18-taille1200_6a42cea991a45_6b24f04435d4b_1_6b2586f9be4b6.jpg?itok=ZJYyaWkB",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "23c86d359253",
       "outletId": "europe-1",
       "headline": "Une partie de la classe politique s'indigne d'un possible stage à l'Élysée pour le jeune Hamza dit «la douane»",
@@ -526,33 +537,39 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797620400000,
+      "end": 1797624000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le jeune Hamza, connu sous le surnom de \"la douane\" pour ses actes estivaux sur le canal Saint-Martin à Paris, a été invité sur BFMTV.",
-      "L'adolescent de 14 ans a raconté sa rencontre fortuite avec le couple présidentiel sur les Champs-Élysées.",
-      "Il affirme avoir obtenu un rendez-vous pour un stage de cuisine à l'Élysée après avoir abordé Emmanuel et Brigitte Macron."
+      "Libération revient sur le parcours singulier d'Hamza, dit « la douane », adolescent de 14 ans devenu célèbre cet été pour ses vidéos au canal Saint-Martin à Paris.",
+      "Le jeune garçon a été invité sur BFMTV pour raconter sa rencontre fortuite avec le couple présidentiel sur les Champs-Élysées."
     ],
     "centre": [
-      "Hamza \"la douane\", collégien de 14 ans célèbre pour ses vidéos de canicule à Paris, a croisé le chef de l'État sur les Champs-Élysées.",
-      "Il indique avoir obtenu un entretien en vue d'un stage dans les cuisines du palais présidentiel après avoir sollicité Emmanuel Macron.",
-      "L'Élysée confirme qu'une demande est instruite administrativement, tout en précisant qu'aucun stage n'a encore été attribué.",
-      "Cette démarche suscite de vives critiques de la part de plusieurs responsables politiques de droite et d'extrême droite."
+      "L'adolescent de 14 ans affirme avoir obtenu un rendez-vous avec une collaboratrice de l'Élysée en vue d'un stage dans ses cuisines après avoir abordé Emmanuel et Brigitte Macron.",
+      "L'entourage du chef de l'État confirme que la demande est instruite administrativement, tandis que la classe politique réagit vivement à cette affaire."
     ],
     "droite": [
-      "Hamza \"la douane\", adolescent de 14 ans défavorablement connu des services de police pour ses provocations estivales, a abordé Emmanuel Macron dans Paris.",
-      "Il affirme avoir obtenu un rendez-vous dans la perspective d'un stage au sein des cuisines de l'Élysée.",
-      "Plusieurs personnalités politiques et élus fustigent cette séquence, qualifiant l'initiative de « prime à l'irrespect » ou de mauvais signal envoyé à la jeunesse.",
-      "Le Figaro précise que le jeune homme a sollicité directement l'aide du président de la République lors de cette rencontre fortuite."
+      "L'Élysée indique qu'aucune réponse définitive n'a été apportée à la demande de stage d'Hamza et assure qu'aucun passe-droit n'est accordé.",
+      "Le Figaro révèle que l'adolescent sera jugé le 7 janvier pour des faits de violences aggravées commis dans son collège.",
+      "Plusieurs figures de droite, dont Marine Le Pen, Bruno Retailleau et Sarah Knafo, s'indignent d'un traitement de faveur qu'elles qualifient de prime à l'irrespect."
     ]
   },
   "differences": [
-    "La gauche adopte un ton neutre et descriptif en se focalisant sur le parcours médiatique de l'adolescent et le récit de sa rencontre.",
-    "Le centre contextualise l'affaire en rapportant les confirmations administratives de l'Élysée tout en exposant l'ampleur des réactions politiques suscitées.",
-    "La droite durcit le ton en mettant l'accent sur les antécédents policiers de l'adolescent et en reprenant massivement les condamnations sévères de la classe politique."
+    "À gauche, les médias se concentrent sur le portrait et le parcours atypique du jeune adolescent sans relayer les polémiques politiques.",
+    "Au centre, les articles adoptent un ton factuel en se focalisant sur la chronologie de la rencontre et les confirmations officielles de l'Élysée.",
+    "À droite, le traitement se focalise sur l'indignation politique face à un potentiel traitement de faveur tout en révélant les poursuites judiciaires visant l'adolescent."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 15,
-  "summarizedAt": "2026-12-18T12:01:44.506Z"
+  "summarizedArticleCount": 21,
+  "summarizedAt": "2026-12-18T20:01:50.514Z"
 }

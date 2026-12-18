@@ -6,6 +6,27 @@
   "storyDay": "2026-12-18",
   "articles": [
     {
+      "id": "ad551512490b",
+      "outletId": "europe-1",
+      "headline": "Vinci, Bouygues, Eiffage… Ces géants du BTP chargés de construire les futurs réacteurs nucléaires français",
+      "url": "https://www.europe1.fr/economie/vinci-bouygues-eiffage-ces-geants-du-btp-charges-de-construire-les-futurs-reacteurs-nucleaires-francais-1261418?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-18T19:46:51.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/18/19/afp_20261211_hl_tdurand_3418039_v1_highres_francecruasmeyssenuclearpowerplant_6b257cc230b6e.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "272ac18f2ec4",
+      "outletId": "liberation",
+      "headline": "Nucléaire : Vinci, Bouygues et Eiffage missionnés pour construire les nouveaux EPR",
+      "url": "https://www.liberation.fr/economie/nucleaire-vinci-bouygues-et-eiffage-missionnes-pour-construire-les-nouveaux-epr-20261218_6WUKX6526BHOJDPJLNM35ZTTTQ/",
+      "publishedAt": "2026-12-18T19:26:05.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "2b1c485f1d1c",
       "outletId": "le-parisien",
       "headline": "Nucléaire : Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs de nouvelle génération",
@@ -42,7 +63,7 @@
     }
   ],
   "topicId": "e6a47b12ec07",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -280,11 +301,36 @@
       "start": 1797620400000,
       "end": 1797624000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "EDF a attribué aux groupes Vinci, Bouygues et Eiffage le contrat de génie civil d'un montant de 12 milliards d'euros pour la construction des réacteurs EPR2.",
+      "Le calendrier du projet prévoit une première coulée de béton en mars 2029 à Penly.",
+      "Le chantier concerne l'implantation de trois paires de réacteurs à Penly, Gravelines et Bugey dont la mise en service est attendue entre 2038 et 2043."
+    ],
+    "centre": [
+      "EDF a confié le marché de génie civil des six premiers réacteurs nucléaires EPR2 aux entreprises Vinci, Bouygues, Eiffage, NGE et Razel-Bec.",
+      "L'opération représente un investissement estimé à 12 milliards d'euros aux conditions de 2020.",
+      "Les installations seront implantées sur les sites de Penly, Gravelines et Bugey avec des mises en service prévues entre 2038 et 2043."
+    ],
+    "droite": [
+      "EDF a officialisé l'attribution du marché de génie civil des six premiers réacteurs EPR2 à un consortium de cinq entreprises du BTP comprenant Vinci, Bouygues, Eiffage, NGE et Razel-Bec.",
+      "Le contrat est évalué à 12 milliards d'euros selon les conditions économiques de 2020 afin de maîtriser l'organisation des mégachantiers.",
+      "Les travaux de construction se dérouleront sur les sites de Penly en Seine-Maritime, Gravelines dans le Nord et Bugey dans l'Ain pour une exploitation s'étageant de 2038 à 2043."
+    ]
+  },
+  "differences": [
+    "La presse de gauche met l'accent sur le calendrier opérationnel précis, notamment la date de la première coulée de béton en 2029.",
+    "La presse du centre adopte une approche informative neutre en listant l'ensemble des industriels du BTP retenus par EDF et les sites concernés.",
+    "La presse de droite insiste sur l'envergure financière du contrat de 12 milliards d'euros et la volonté d'encadrer ces mégachantiers."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-18T20:01:50.514Z"
 }
