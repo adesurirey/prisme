@@ -1,10 +1,21 @@
 {
   "id": "30bd06a606e8",
   "slug": "l-enquete-sur-l-attentat-de-sydney-pointe-un-rate-de-la-police",
-  "title": "L'enquête sur l'attentat de Sydney pointe un raté de la police et appelle à mieux protéger les juifs",
+  "title": "Attentat de Sydney : l'enquête pointe un raté de la police et met en garde contre la menace antisémite",
   "createdAt": "2026-12-18T04:01:40.147Z",
   "storyDay": "2026-12-18",
   "articles": [
+    {
+      "id": "8f5d83e23054",
+      "outletId": "la-croix",
+      "headline": "Attentat de Sydney : le rapport évoque une menace antisémite toujours présente en Australie",
+      "url": "https://www.la-croix.com/le-rapport-sur-l-attentat-de-sydney-evoque-une-menace-antisemite-toujours-la-en-australie-20261218",
+      "publishedAt": "2026-12-18T05:41:05.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/14/2613233-rassemblement-sur-la-plage-de-bondi-a-sydney-pour-.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "531dab1fae10",
       "outletId": "le-parisien",
@@ -42,7 +53,7 @@
     }
   ],
   "topicId": "30bd06a606e8",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -281,10 +292,28 @@
       "end": 1797573600000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le Monde met en avant une faille administrative dans l'attribution d'un permis de port d'armes à l'un des auteurs de l'attentat de Sydney.",
+      "La commission royale fédérale souligne la nécessité de renforcer la protection des institutions juives face à la persistance de la menace antisémite en Australie."
+    ],
+    "centre": [
+      "La commission d'enquête sur l'attentat de Bondi Beach a rendu ses conclusions un an après la tuerie qui a fait 16 morts.",
+      "Le rapport écarte toute défaillance des services de renseignement mais pointe un raté de la police locale dans l'octroi d'un permis de port d'armes.",
+      "Les autorités appellent à mieux protéger la communauté juive en raison de la persistance de la menace antisémite."
+    ]
+  },
+  "differences": [
+    "Le Monde (centre gauche) met particulièrement l'accent sur la responsabilité administrative dans l'octroi du port d'armes à l'un des auteurs de l'attaque.",
+    "Les médias du centre adoptent une approche globale en insistant simultanément sur l'absence de faille des services de renseignement et sur la persistance de la menace antisémite."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-18T06:01:59.918Z"
 }
