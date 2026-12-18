@@ -1,10 +1,22 @@
 {
   "id": "f05c9f7e4a72",
   "slug": "joueclub-alerte-sur-de-fausses-publicites-de-jouets-generees",
-  "title": "JouéClub alerte sur de fausses publicités de jouets générées par intelligence artificielle à l'approche de Noël",
+  "title": "JouéClub alerte sur des arnaques avec de fausses publicités de jouets générées par intelligence artificielle à l'approche de Noël",
   "createdAt": "2026-12-17T13:01:52.408Z",
   "storyDay": "2026-12-17",
   "articles": [
+    {
+      "id": "5a24e5221e9a",
+      "outletId": "huffpost",
+      "headline": "Avant Noël, JouéClub alerte les parents sur les pubs de jouets générées par IA",
+      "url": "https://www.huffingtonpost.fr/life/article/avant-noel-joueclub-alerte-les-parents-sur-les-pubs-de-jouets-generees-par-ia_375383.html",
+      "publishedAt": "2026-12-17T15:30:09.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/17/70/0/1200/675/0/0/60/0/4f9c8a6_upload-1-azlonhvyrhhx-afp-20261204-2308294834-v1-midres-costofoilcombinedwithtariffsresultinhighertoy.jpg",
+      "photoCredit": "JUSTIN SULLIVAN / Getty Images via AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
     {
       "id": "c3708587eee0",
       "outletId": "le-parisien",
@@ -52,30 +64,10 @@
     }
   ],
   "topicId": "f05c9f7e4a72",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797429600000,
-      "end": 1797433200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797433200000,
-      "end": 1797436800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797436800000,
       "end": 1797440400000,
@@ -295,23 +287,49 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797516000000,
+      "end": 1797519600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797519600000,
+      "end": 1797523200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "L'enseigne JouéClub met en garde les parents contre des publicités frauduleuses de jouets.",
+      "Ces fausses vidéos promotionnelles se multiplient sur les réseaux sociaux à l'approche de Noël."
+    ],
     "centre": [
-      "L'enseigne JouéClub a publié une mise en garde contre des campagnes publicitaires frauduleuses diffusées à l'approche de Noël.",
-      "Ces fausses vidéos promotionnelles recourent à l'intelligence artificielle pour abuser les parents et escroquer les familles."
+      "JouéClub alerte sur des arnaques ciblant les familles à Noël via de fausses publicités générées par intelligence artificielle.",
+      "Ces contenus trompeurs mettent en scène des produits fictifs pour abuser la vigilance des consommateurs à quelques jours des fêtes."
     ],
     "droite": [
-      "JouéClub dénonce la prolifération sur les plateformes sociales de fausses publicités élaborées par intelligence artificielle pour la période de Noël.",
-      "Ces arnaques détournent la notoriété d'enseignes reconnues afin de commercialiser des produits fictifs ou dégradés."
+      "Des publicités mensongères créées par intelligence artificielle se multiplient sur les réseaux sociaux à une semaine de Noël.",
+      "Ces arnaques usurpent des logos connus comme celui de JouéClub pour vendre des articles inexistants ou inopérants.",
+      "L'enseigne cite l'exemple de chiens robotisés ou de projecteurs interactifs présentés à travers des démonstrations spectaculaires mais trompeuses."
     ]
   },
   "differences": [
-    "Les médias du centre informent de manière factuelle et directe de l'alerte lancée par JouéClub face aux escroqueries visant les familles pour les fêtes.",
-    "Les médias de droite détaillent les types de jouets fantaisistes mis en scène et soulignent l'ampleur de ces publications virales sur les réseaux sociaux."
+    "La gauche livre un résumé très concis se limitant à l'alerte générale de JouéClub sur les réseaux sociaux.",
+    "Le centre met l'accent sur la volonté manifeste d'escroquer les familles en période de fêtes.",
+    "La droite détaille précisément les exemples de produits fictifs mis en avant par l'intelligence artificielle pour tromper les acheteurs."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-17T13:01:52.408Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-18T08:01:35.967Z"
 }
