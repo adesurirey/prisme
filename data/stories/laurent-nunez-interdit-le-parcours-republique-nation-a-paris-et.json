@@ -6,6 +6,30 @@
   "storyDay": "2026-12-17",
   "articles": [
     {
+      "id": "8eeaee064544",
+      "outletId": "france-24",
+      "headline": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
+      "url": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
+      "publishedAt": "2026-12-18T20:32:07.000Z",
+      "imageUrl": "https://s.france24.com/media/display/939a6d66-fb1e-11f1-a0c0-dda51d11c6f2/w:1024/p:16x9/AP26325572482749.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "8be58afa44ec",
+      "outletId": "le-figaro",
+      "headline": "Manifestation du 19 décembre : le recours des organisateurs au sujet du tracé a été rejeté par la justice",
+      "url": "https://www.lefigaro.fr/flash-actu/manifestation-du-19-decembre-le-recours-des-organisateurs-au-sujet-du-trace-a-ete-rejete-par-la-justice-20261218",
+      "publishedAt": "2026-12-18T20:09:32.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/18/0fa3bbd04144afec5772f9d43e66496e3b84bbab87cdb45e2a907a4f3ad3ee02.jpg",
+      "photoCredit": "Gonzalo Fuentes / REUTERS",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "8abb15ebb721",
       "outletId": "le-parisien",
       "headline": "Manifestation du 19 décembre à Paris : le tribunal administratif confirme l’interdiction du parcours entre République et Nation",
@@ -47,7 +71,7 @@
       "url": "https://www.ouest-france.fr/societe/manifestation/manifestation-du-19-decembre-a-paris-le-tribunal-administratif-confirme-linterdiction-du-parcours-entre-republique-et-nation-6f2d23bc-fb17-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-18T19:35:14.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZmVmOGUxNjkzNGY0NmYyMjBlOTA0MWE5NDhkZmZmYjI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=98e6b6956ee8aa3b93134daccdc64b201f75f179bb2cdc4afe8b60159f9d3986",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -780,10 +804,10 @@
       "end": 1797627600000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "centre": 2,
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {

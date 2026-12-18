@@ -6,6 +6,17 @@
   "storyDay": "2026-12-18",
   "articles": [
     {
+      "id": "9ce59971e9d2",
+      "outletId": "rfi",
+      "headline": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle",
+      "url": "https://www.rfi.fr/fr/france/20261218-attentat-de-la-basilique-de-nice-brahim-aouissaoui-condamn%C3%A9-en-appel-%C3%A0-la-perp%C3%A9tuit%C3%A9-r%C3%A9elle",
+      "publishedAt": "2026-12-18T20:01:42.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/f6cb8fc8-f29c-11ef-940a-005056a97e36/w:1024/p:16x9/000_36XH4UC-1.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "fdc00599a915",
       "outletId": "le-monde",
       "headline": "L’auteur de l’attentat de la basilique de Nice, qui a fait trois morts, condamné en appel à la perpétuité réelle",
@@ -13,9 +24,10 @@
       "publishedAt": "2026-12-18T19:39:44.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/18/678/0/4958/2479/644/322/60/0/e181e4e_upload-1-iimfck2yp7hl-afp-20201029-8u46be-v1-highres-francepoliceinvestigationattack.jpg",
       "photoCredit": "VALERY HACHE/AFP",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "fb903bf60a37",
@@ -91,7 +103,7 @@
       "publishedAt": "2026-12-18T17:45:25.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/18/fc36ffa1d3b0a283d13e0bc10d5baeaa7dfd1d6341e2135c810e542a756f0928.jpg",
       "photoCredit": "VALERY HACHE / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -113,16 +125,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797537600000,
-      "end": 1797541200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797541200000,
       "end": 1797544800000,
@@ -352,6 +354,16 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1797624000000,
+      "end": 1797627600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
