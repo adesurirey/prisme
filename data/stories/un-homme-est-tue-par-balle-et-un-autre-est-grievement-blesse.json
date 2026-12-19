@@ -6,6 +6,41 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "7c1687749228",
+      "outletId": "le-figaro",
+      "headline": "À Roubaix, un homme tué «par des tirs en rafale» dans sa voiture",
+      "url": "https://www.lefigaro.fr/actualite-france/a-roubaix-un-homme-tue-par-des-tirs-en-rafale-dans-sa-voiture-20261219",
+      "publishedAt": "2026-12-19T16:28:51.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/19/b1836474b47d7d9a33e9ae21bcdcf5d66b0ae40c5eb0119e551e7abbe40a6272.jpg",
+      "photoCredit": "Victor Velter / ADOBE STOCK",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
+      "id": "d1f7698dd724",
+      "outletId": "bfmtv",
+      "headline": "Un homme tué par balles à Roubaix, un autre grièvement blessé",
+      "url": "https://www.bfmtv.com/nord/un-homme-tue-par-balles-a-roubaix-un-autre-grievement-blesse_AD-202612190292.html",
+      "publishedAt": "2026-12-19T16:04:00.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/sEPopn_WdFp8Blv78g0EN1BDdbs=/0x106:2048x1258/800x0/images/Police-2386071.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "d0035bd4ea94",
+      "outletId": "franceinfo",
+      "headline": "Un homme de 21 ans tué par balles dans une fusillade à Roubaix, un autre grièvement blessé",
+      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/roubaix/un-homme-de-23-ans-tue-par-balle-dans-une-fusillade-a-roubaix-un-autre-grievement-blesse-3469034.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-19T16:01:40.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/wJzLeqyz4XxsuebYyAt6B9RJrsg/432x243/filters:format(jpg)/2026/12/19/6b266eb2e0f25703842249.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "bbb022bbfa54",
       "outletId": "le-parisien",
       "headline": "Roubaix : un homme de 23 ans tué par balles dans sa voiture, son passager grièvement blessé, deux suspects interpellés",
@@ -29,20 +64,10 @@
     }
   ],
   "topicId": "69bafadcad81",
-  "titledArticleCount": 2,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797609600000,
-      "end": 1797613200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797613200000,
       "end": 1797616800000,
@@ -272,6 +297,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797696000000,
+      "end": 1797699600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un jeune homme âgé de 21 ans a succombé à des blessures par balle lors d'une fusillade survenue le vendredi 18 décembre 2026 à Roubaix.",
+      "L'incident s'est produit alors que les victimes se trouvaient à bord d'un véhicule.",
+      "Le passager accompagnant la victime principale, âgé de 23 ans, a quant à lui été grièvement blessé."
+    ],
+    "centre": [
+      "Une fusillade par tirs en rafale a éclaté à Roubaix dans la nuit du vendredi 18 décembre 2026, causant la mort d'un jeune homme.",
+      "Le procureur de Lille a confirmé le décès d'une des victimes tandis qu'une autre a été grièvement blessée.",
+      "Le Parisien rapporte que deux suspects ont été interpellés à la suite de ces événements."
+    ],
+    "droite": [
+      "Un homme a été tué par des tirs en rafale à l'intérieur de sa voiture à Roubaix, tandis qu'un second individu a été blessé.",
+      "Les faits se sont déroulés dans une artère située entre les quartiers de la Fosse-aux-Chênes et du Cul-de-Four.",
+      "Les médias soulignent que la fusillade a eu lieu dans un secteur lié au trafic de stupéfiants et récemment ciblé par des opérations de police."
+    ]
+  },
+  "differences": [
+    "Le camp gauche privilégie un compte-rendu factuel axé sur l'âge des victimes et la chronologie précise des faits.",
+    "Le camp centre met en avant le bilan humain communiqué par la justice et intègre l'information judiciaire concernant l'interpellation de suspects.",
+    "Le camp droite insiste particulièrement sur le contexte sécuritaire et géographique des faits, en liant la fusillade à un point de deal récemment démantelé."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-19T17:01:38.269Z"
 }
