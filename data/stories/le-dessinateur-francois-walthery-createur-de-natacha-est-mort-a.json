@@ -6,6 +6,29 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "9afc7f7f32cf",
+      "outletId": "ouest-france",
+      "headline": "Le Belge François Walthéry, figure de la bande dessinée et créateur du personnage de Natacha, est mort à l’âge de 80 ans",
+      "url": "https://www.ouest-france.fr/culture/bande-dessinee/le-belge-francois-walthery-figure-de-la-bande-dessinee-et-createur-du-personnage-de-natacha-est-mort-a-lage-de-80-ans-24657a9e-fbe1-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-19T19:33:44.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYzNmODE0OWM1MzgwNGM1ZDk2YWJkMzIxYTRjZmM4NDU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=85c71c323cc2f9fad144406e5d339e6c46b821566143cc8212b8b95cd8732a79",
+      "frontPage": true,
+      "kind": "news",
+      "section": "culture",
+      "everFrontPage": true
+    },
+    {
+      "id": "46f87fb5eff4",
+      "outletId": "franceinfo",
+      "headline": "Le dessinateur François Walthéry, créateur de \"Natacha\" et figure majeure de l’histoire du Journal \"Spirou\", est mort à l'âge de 80 ans",
+      "url": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-19T19:06:03.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/r2fGqYUgYrBMxDSLP8ZJGK6LCIw/0x0:3801x2138/432x243/filters:format(jpg)/2026/12/19/6b26d450e8299732918602.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "439b516f4560",
       "outletId": "le-parisien",
       "headline": "Un « dessinateur de génie » : mort de François Walthéry, créateur de la bande dessinée Natacha",
@@ -42,7 +65,7 @@
     }
   ],
   "topicId": "c695d6b420df",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "culture",
   "everInEdition": true,
   "activity": [
@@ -280,11 +303,28 @@
       "start": 1797706800000,
       "end": 1797710400000,
       "counts": {
-        "gauche": 0,
-        "centre": 1,
+        "gauche": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le dessinateur François Walthéry, pilier du Journal Spirou et créateur de la bande dessinée franco-belge Natacha, est décédé à l'âge de 80 ans.",
+      "L'artiste s'est éteint le samedi 19 décembre à Liège, laissant derrière lui une célèbre héroïne d'aventure au féminin publiée depuis plus de cinquante ans."
+    ],
+    "centre": [
+      "Les Éditions Dupuis ont officialisé le samedi 19 décembre le décès du dessinateur belge François Walthéry à l'âge de 80 ans.",
+      "L'auteur est unanimement salué pour la création de la célèbre série Natacha et son parcours marquant dans la bande dessinée."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur l'importance historique de l'artiste au sein du Journal Spirou et l'inscription de son œuvre dans la culture franco-belge.",
+    "Le centre privilégie l'annonce institutionnelle transmise par les Éditions Dupuis tout en rendant hommage au parcours du créateur."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-19T20:01:40.342Z"
 }
