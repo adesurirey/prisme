@@ -6,6 +6,28 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "ea008a04ef46",
+      "outletId": "bfmtv",
+      "headline": "Le président de Cuba promet \"l'enfer sur terre\" à un éventuel agresseur après les menaces de Donald Trump",
+      "url": "https://www.bfmtv.com/international/amerique-latine/le-president-de-cuba-promet-l-enfer-sur-terre-a-un-eventuel-agresseur-apres-les-menaces-de-donald-trump_AD-202612190399.html",
+      "publishedAt": "2026-12-19T22:46:38.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oAWr-ZYsy8vUIMDvyUqZPS0ggDU=/141x0:1821x945/800x0/images/Miguel-Diaz-Cane-le-president-de-Cuba-et-Donald-Trump-2226545.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "8ee6fd3ef24e",
+      "outletId": "cnews",
+      "headline": "Le président cubain affirme que Cuba est «l’enfer sur terre pour tout envahisseur» en réponse aux menaces de Donald Trump",
+      "url": "https://www.cnews.fr/monde/2026-12-19/le-president-cubain-affirme-que-cuba-est-lenfer-sur-terre-pour-tout-envahisseur-en",
+      "publishedAt": "2026-12-19T21:59:54.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20260321_a46n72h_v1_highres_cubagovernmentconvoyaid-taille1200_6b26f1822337c.jpg?h=98eff4c8&itok=uNdNWUaR",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "6b1d98209ffe",
       "outletId": "ouest-france",
       "headline": "Cuba riposte aux menaces de Donald Trump en promettant « l’enfer sur terre » à tout agresseur",
@@ -25,9 +47,10 @@
       "publishedAt": "2026-12-19T21:19:27.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/19/367/0/3283/1641/644/322/60/0/dca5144_ftp-1-zotk064zli2h-afp-e32b7ke.jpg",
       "photoCredit": "YAMIL LAGE / AFP",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "world"
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "72bd47706f4c",
@@ -55,20 +78,10 @@
     }
   ],
   "topicId": "fecca8bc7169",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797631200000,
-      "end": 1797634800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797634800000,
       "end": 1797638400000,
@@ -295,9 +308,42 @@
       "counts": {
         "gauche": 1,
         "centre": 1,
+        "droite": 1
+      },
+      "total": 3
+    },
+    {
+      "start": 1797717600000,
+      "end": 1797721200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 2
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le président cubain Miguel Díaz-Canel a promis « l'enfer sur terre » face à toute agression des États-Unis.",
+      "Le Monde et 20 Minutes soulignent que cette mise en garde intervient au lendemain des déclarations de Donald Trump prédisant des événements spectaculaires à Cuba.",
+      "Le Monde qualifie la situation de « guerre multidimensionnelle » menée par Washington combinant sanctions économiques, désinformation et pressions militaires."
+    ],
+    "centre": [
+      "Le président cubain Miguel Díaz-Canel a affirmé que Cuba ne cherchait pas la confrontation avec les États-Unis mais a promis « l'enfer sur terre » en cas d'attaque.",
+      "BFMTV et Ouest-France rapportent ces déclarations faites en réaction directe aux nouvelles menaces proférées par Donald Trump."
+    ],
+    "droite": [
+      "Miguel Díaz-Canel a déclaré que Cuba serait « l'enfer sur terre pour tout envahisseur » lors de la clôture de la session annuelle du Parlement.",
+      "CNews et Le Figaro précisent que ces propos répondent aux plans attribués à Donald Trump pour renverser le gouvernement cubain et stopper le quasi-blocus pétrolier en cours."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur le contexte global de « guerre multidimensionnelle » et de sanctions imposées par Washington pour contextualiser la tension.",
+    "Le centre se focalise strictement sur l'échange direct de menaces entre les présidents américain et cubain sans élargir au-delà.",
+    "La droite met en avant les détails de la situation interne à Cuba, notamment le quasi-blocus pétrolier et la menace d'un renversement du régime."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-19T23:01:41.561Z"
 }
