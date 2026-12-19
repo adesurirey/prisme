@@ -6,6 +6,17 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "e1d11f4ce5da",
+      "outletId": "franceinfo",
+      "headline": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël",
+      "url": "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-19T08:46:28.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/3gxij1WeNz6AVF_jytsmiaXgQoo/0x38:1200x713/432x243/filters:format(jpg)/2026/12/19/6b26437b0cb4b610982471.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "381f777d8c90",
       "outletId": "ouest-france",
       "headline": "Guerre au Moyen-Orient : pas de départ prochain de Gaza, les États-Unis vendent pour 7 milliards d’armes à Israël… le point sur la nuit",
@@ -57,40 +68,10 @@
     }
   ],
   "topicId": "d5a943fdba5a",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797573600000,
-      "end": 1797577200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797577200000,
-      "end": 1797580800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797580800000,
-      "end": 1797584400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797584400000,
       "end": 1797588000000,
@@ -300,6 +281,58 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797660000000,
+      "end": 1797663600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797663600000,
+      "end": 1797667200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797667200000,
+      "end": 1797670800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le département d'État américain a validé treize ventes d'armes à quatre pays, parmi lesquels Israël, pour un montant total frôlant les sept milliards de dollars.",
+      "L'administration Trump a sciemment attendu la clôture de la session parlementaire pour officialiser cette transaction afin d'éviter toute opposition des élus, d'après une sénatrice démocrate et le New York Times."
+    ],
+    "centre": [
+      "Donald Trump a donné son accord le 18 décembre 2026 pour vendre près de sept milliards de dollars d'armements à Israël.",
+      "Cette annonce intervient au même moment où le responsable militaire Eisenkot déclare qu'Israël restera durablement dans la bande de Gaza, selon les informations du New York Times et d'une élue démocrate."
+    ],
+    "droite": [
+      "L'administration américaine a validé l'exportation de matériel militaire vers Israël pour un montant s'élevant à près de sept milliards de dollars.",
+      "Le quotidien New York Times indique que ce volume de ventes comprend des dizaines de milliers de bombes ainsi que des missiles destinés aux forces israéliennes."
+    ]
+  },
+  "differences": [
+    "La gauche met principalement l'accent sur la stratégie de contournement du Congrès orchestrée par l'exécutif américain pour court-circuiter toute opposition législative.",
+    "Le centre contextualise l'opération d'armement au milieu d'autres actualités du conflit au Proche-Orient, en associant la décision de Donald Trump aux déclarations sur le maintien des troupes à Gaza.",
+    "La droite se focalise précisément sur la nature des équipements livrés en détaillant les types de munitions et de missiles fournis à l'armée israélienne d'après la presse américaine."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-19T09:01:30.222Z"
 }
