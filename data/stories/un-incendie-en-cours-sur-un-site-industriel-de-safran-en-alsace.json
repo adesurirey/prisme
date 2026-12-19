@@ -1,10 +1,21 @@
 {
   "id": "779ae0a7c80d",
   "slug": "un-incendie-en-cours-sur-un-site-industriel-de-safran-en-alsace",
-  "title": "Un incendie se déclare sur un site industriel de Safran classé Seveso à Molsheim et entraîne le confinement des habitants",
+  "title": "Un incendie se déclare sur un site industriel Safran classé Seveso à Molsheim et entraîne le confinement des habitants",
   "createdAt": "2026-12-19T10:01:25.269Z",
   "storyDay": "2026-12-19",
   "articles": [
+    {
+      "id": "481ec844275f",
+      "outletId": "tf1-info",
+      "headline": "Incendie dans un site Safran classé Seveso, des habitants confinés",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-incendie-dans-un-site-safran-classe-seveso-des-habitants-confines-81523-2483651.html",
+      "publishedAt": "2026-12-19T14:40:08.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/incendie-dans-un-site-safran-classe-seveso-des-habitants-confines-ea269a-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "647e3d84b54b",
       "outletId": "ouest-france",
@@ -298,20 +309,10 @@
     }
   ],
   "topicId": "779ae0a7c80d",
-  "titledArticleCount": 21,
+  "titledArticleCount": 27,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797602400000,
-      "end": 1797606000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797606000000,
       "end": 1797609600000,
@@ -541,31 +542,42 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797688800000,
+      "end": 1797692400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
       "Un incendie s'est déclaré sur le site industriel de Safran à Molsheim dans le Bas-Rhin, classé Seveso seuil haut.",
-      "La préfecture a enjoint aux riverains de se confiner immédiatement et de calfeutrer les ouvertures.",
-      "Quatre personnes ont été légèrement blessées et aucun risque de toxicité des fumées n'a finalement été relevé."
+      "La préfecture a confirmé l'absence de toxicité dans les fumées et fait état de quatre blessés légers.",
+      "Le journal de gauche Le HuffPost relaie l'incident tandis que Libération évoque un sinistre impressionnant nécessitant un confinement."
     ],
     "centre": [
-      "Un feu s'est déclaré sur le site industriel de Safran à Molsheim, classé Seveso seuil haut, ce samedi matin.",
-      "Le préfet a déclenché des consignes de confinement pour les habitants situés aux alentours, avant de les lever.",
-      "Soixante et onze pompiers ont été mobilisés pour maîtriser le sinistre qui a fait trois à quatre blessés légers."
+      "Le feu s'est déclaré vers 7h50 sur un site de Safran à Molsheim classé Seveso seuil haut, entraînant le confinement temporaire des riverains.",
+      "Les autorités confirment que l'incendie est maîtrisé, que le foyer principal est éteint et qu'aucune toxicité n'a été détectée dans les fumées.",
+      "Le bilan fait état de trois à quatre blessés légers selon les points de situation de la préfecture.",
+      "Des personnalités politiques locales, comme la députée écologiste Sandra Regol, expriment des inquiétudes pour la population."
     ],
     "droite": [
-      "Un important incendie a touché le site industriel de Safran à Molsheim, classé Seveso seuil haut.",
-      "Les autorités ont ordonné aux riverains de se confiner et d'éviter les retombées de suies.",
-      "Le feu a rapidement été maîtrisé par les secours et la préfecture a confirmé l'absence de toxicité."
+      "Un incendie s'est déclaré dans une usine Safran à Molsheim classée Seveso seuil haut, provoquant le confinement immédiat des habitants proches.",
+      "La préfecture du Bas-Rhin indique que le sinistre est maîtrisé, que le foyer est éteint et qu'aucun risque de toxicité n'a été relevé.",
+      "Le bilan s'établit à trois ou quatre blessés légers, et de nombreux sapeurs-pompiers ont été mobilisés sur place."
     ]
   },
   "differences": [
-    "La gauche insiste sur l'impressionnant dispositif de sécurité déployé et sur l'impact direct du sinistre pour les riverains de la zone industrielle.",
-    "Le centre adopte un traitement factuel en flux continu, détaillant heure par heure l'évolution de la situation et la levée progressive des mesures.",
-    "La droite met particulièrement l'accent sur la nature sensible du site Seveso et sur les consignes strictes de protection immédiate communiquées par les autorités."
+    "La gauche met l'accent sur la dangerosité initiale du site classé Seveso tout en rassurant rapidement sur l'absence de toxicité des fumées.",
+    "Le centre détaille en continu l'évolution de la situation opérationnelle, de l'activation des mesures de confinement jusqu'à leur levée.",
+    "La droite insiste en premier lieu sur les consignes strictes de confinement et la mobilisation des secours face à un risque industriel majeur."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 21,
-  "summarizedAt": "2026-12-19T11:01:43.389Z"
+  "summarizedArticleCount": 27,
+  "summarizedAt": "2026-12-19T15:01:39.827Z"
 }
