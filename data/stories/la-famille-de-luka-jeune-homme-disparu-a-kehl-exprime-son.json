@@ -6,6 +6,17 @@
   "storyDay": "2026-12-18",
   "articles": [
     {
+      "id": "91cddccf4d4a",
+      "outletId": "tf1-info",
+      "headline": "Disparition de Luka : 700 personnes mobilisées pour une battue",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-disparition-de-luka-700-personnes-mobilisees-pour-une-battue-95452-2483632.html",
+      "publishedAt": "2026-12-19T12:40:16.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/disparition-de-luka-700-personnes-mobilisees-pour-une-battue-e706c7-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "1a45ef8fd1f2",
       "outletId": "le-parisien",
       "headline": "Disparition de Luka à Strasbourg : des centaines de volontaires participent à la battue, ses proches à la recherche « de témoignages »",
@@ -303,9 +314,32 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Plusieurs centaines de bénévoles se mobilisent en Alsace pour participer à une battue citoyenne organisée par la famille de Luka, disparu à Kehl.",
+      "La mère du jeune homme exprime son profond désarroi face à cette situation, tandis que les proches mènent leurs propres recherches depuis six jours."
+    ],
+    "centre": [
+      "Près de 700 personnes se sont rassemblées à Strasbourg pour une battue citoyenne afin de retrouver Luka, disparu depuis la nuit du 11 au 12 décembre près d'une discothèque à la frontière allemande.",
+      "Le père du jeune homme de 21 ans affirme ne n'écarter aucune piste et espère que cette journée de recherches sera décisive, regrettant par ailleurs le manque de soutien de la police outre-Rhin.",
+      "Le Parquet a ouvert une information judiciaire pour enlèvement et séquestration, alors que deux enquêtes distinctes ont été initiées sur cette affaire."
+    ],
+    "droite": [
+      "Une battue citoyenne réunissant 700 personnes a été organisée à Strasbourg par la famille de Luka, une semaine après sa disparition.",
+      "Les participants et les proches ont ratissé les environs, notamment du côté allemand près de l'établissement de nuit où il a été aperçu pour la dernière fois, tandis que le Parquet a ouvert une information judiciaire pour enlèvement et séquestration."
+    ]
+  },
+  "differences": [
+    "Le camp gauche centre son traitement sur la détresse familiale et le sentiment d'abandon des proches face à la disparition de Luka.",
+    "Le camp centre met en avant le déroulement concret de la mobilisation citoyenne tout en relayant longuement les déclarations et les critiques du père concernant l'enquête.",
+    "Le camp droite focalise son article sur l'ampleur chiffrée de la battue citoyenne et les aspects procéduraux de l'enquête judiciaire en cours."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-19T14:01:35.999Z"
 }
