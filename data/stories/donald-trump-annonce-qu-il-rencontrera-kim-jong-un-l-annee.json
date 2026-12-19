@@ -6,6 +6,17 @@
   "storyDay": "2026-12-18",
   "articles": [
     {
+      "id": "9a6f7d0067d1",
+      "outletId": "bfmtv",
+      "headline": "Donald Trump annonce qu'il rencontrera Kim Jong-un en 2027",
+      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-donald-trump-annonce-qu-il-rencontrera-kim-jong-un-en-2027_VN-202612190085.html",
+      "publishedAt": "2026-12-19T05:54:19.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/pHUUh4juDSq3tOTPMHpbEnpASbE=/0x0:1280x720/800x0/images/Donald-Trump-annonce-qu-il-rencontrera-Kim-Jong-un-en-2027-2404650.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "6fd757c1c4fa",
       "outletId": "20-minutes",
       "headline": "Etats-Unis : Trump annonce une rencontre avec Kim Jong-un « l’année prochaine »",
@@ -54,50 +65,10 @@
     }
   ],
   "topicId": "60cf1ccb9424",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797559200000,
-      "end": 1797562800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797562800000,
-      "end": 1797566400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797566400000,
-      "end": 1797570000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797570000000,
-      "end": 1797573600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797573600000,
       "end": 1797577200000,
@@ -297,6 +268,69 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797645600000,
+      "end": 1797649200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797649200000,
+      "end": 1797652800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797652800000,
+      "end": 1797656400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797656400000,
+      "end": 1797660000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "20 Minutes annonce une rencontre entre Donald Trump et Kim Jong-un en 2027.",
+      "Le journal rappelle qu'une réunion prévue en novembre lors du sommet de l'APEC en Chine n'avait pas eu lieu."
+    ],
+    "centre": [
+      "Donald Trump a déclaré vendredi 18 décembre à Mar-a-Lago qu'il rencontrerait Kim Jong-un dans le courant de l'année prochaine.",
+      "Le président américain recevait à cette occasion le président sud-coréen Lee Jae Myung.",
+      "Donald Trump a affirmé entretenir de très bonnes relations avec le dirigeant nord-coréen."
+    ],
+    "droite": [
+      "Le Figaro rapporte que Donald Trump a annoncé vendredi prévoir de rencontrer Kim Jong-un l'année prochaine.",
+      "L'annonce a été faite alors que le président américain recevait le dirigeant sud-coréen dans sa résidence de Floride."
+    ]
+  },
+  "differences": [
+    "Le camp gauche, représenté par 20 Minutes, replace l'annonce dans son contexte diplomatique en mentionnant l'échec d'une précédente tentative de rencontre en novembre en Chine.",
+    "Le centre privilégie la retranscription quasi intégrale des déclarations et de la mise en scène de Donald Trump à Mar-a-Lago avec le président sud-coréen.",
+    "La droite, par Le Figaro, livre un compte-rendu synthétique et factuel de la déclaration présidentielle en Floride sans y ajouter de commentaires."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-19T06:01:32.204Z"
 }
