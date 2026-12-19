@@ -6,6 +6,17 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "8c1467e73bfb",
+      "outletId": "tf1-info",
+      "headline": "Tempête Diane : des vagues de dix mètres attendues",
+      "url": "https://www.tf1info.fr/meteo/videos/video-tempete-diane-des-vagues-de-dix-metres-attendues-16565-2483695.html",
+      "publishedAt": "2026-12-19T20:30:16.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/tempete-diane-des-vagues-de-dix-metres-attendues-a2bf81-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "d22cfd21f661",
       "outletId": "ouest-france",
       "headline": "Dépression Diane : le pic attendu dans la nuit de samedi à dimanche sur toute la façade atlantique, la vigilance reste de mise",
@@ -50,30 +61,10 @@
     }
   ],
   "topicId": "944f8c264627",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797620400000,
-      "end": 1797624000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797624000000,
-      "end": 1797627600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797627600000,
       "end": 1797631200000,
@@ -293,6 +284,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797706800000,
+      "end": 1797710400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797710400000,
+      "end": 1797714000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La tempête Diane frappe l'ouest de la France entre samedi et dimanche avec des pluies intenses, des rafales atteignant 100 km/h et des vagues de dix mètres.",
+      "Plusieurs festivités de Noël ont été annulées en Bretagne, dans les Pays de la Loire, dans les Landes et en Dordogne en raison des intempéries.",
+      "Au Portugal, une alerte rouge a été déclenchée face à une mer très agitée où les vagues pourraient culminer à 18 mètres."
+    ],
+    "centre": [
+      "La dépression Diane traverse la façade atlantique française ce week-end, avec un pic d'intensité attendu dans la nuit de samedi à dimanche.",
+      "Météo France n'a pas émis de vigilance orange en soirée, malgré de fortes bourrasques et des précipitations marquées sur l'ensemble de la zone.",
+      "TF1 Info indique que les communes des Landes ont activé leurs dispositifs d'alerte et interdit l'accès au bord de l'eau, avec des vagues pouvant atteindre neuf mètres au large."
+    ],
+    "droite": [
+      "Une perturbation importante liée à la dépression Diane balaie tout l'ouest du territoire français pour ce premier week-end de Noël.",
+      "Le phénomène engendre des rafales soufflant à plus de 100 km/h et se prolonge au moins jusqu'à dimanche.",
+      "Le Figaro souligne l'impact de ces conditions météorologiques intempéries sur le début des célébrations de fin d'année."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur les perturbations concrètes de l'agenda de Noël et l'alerte rouge internationale au Portugal, ancrant la menace dans une réalité quotidienne et spectaculaire.",
+    "Le centre adopte une approche technique et prudente en soulignant l'absence de vigilance orange de Météo France tout en détaillant les mesures locales prises dans les Landes.",
+    "La droite privilégie une mise en scène directe axée sur l'intensité des rafales à plus de 100 km/h et l'impact chronologique sur le premier week-end de Noël."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-19T22:01:42.410Z"
 }
