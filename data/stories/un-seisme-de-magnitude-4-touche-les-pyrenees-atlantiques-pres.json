@@ -6,6 +6,39 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "89a2a0ef1730",
+      "outletId": "tf1-info",
+      "headline": "\"Mes meubles ont bougé\" : un séisme de magnitude 4 ressenti près de Pau, dans une zone habituée aux secousses",
+      "url": "https://www.tf1info.fr/environnement-ecologie/artix-lacq-bearn-mes-meubles-ont-bouge-un-seisme-de-magnitude-4-ressenti-pres-de-pau-dans-une-zone-habituee-aux-secousses-2483587.html",
+      "publishedAt": "2026-12-19T06:45:39.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/697/480/pau-pyrenees-coucher-soleil-c2235a-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "33c638a67a72",
+      "outletId": "franceinfo",
+      "headline": "Un séisme de magnitude 4 ressenti dans la nuit près de Pau",
+      "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-4-ressenti-dans-la-nuit-pres-de-pau_8336208.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-19T06:27:12.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/z0TbzcdxOYItSmnS-iPXm3YjnAM/0x0:1024x576/432x243/filters:format(jpg)/2026/12/19/6b2622eb1d756702540651.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "1c082d5dc707",
+      "outletId": "cnews",
+      "headline": "Pyrénées-Atlantiques : un séisme de magnitude 4 enregistré près de Pau",
+      "url": "https://www.cnews.fr/france/2026-12-19/pyrenees-atlantiques-un-seisme-de-magnitude-4-enregistre-pres-de-pau-1975152",
+      "publishedAt": "2026-12-19T06:24:23.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/000_1np0si-taille1200_67449ce3d0a99_6b261f7047cbc.jpg?itok=cdIB86kF",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "406a736b63ea",
       "outletId": "bfmtv",
       "headline": "Un séisme de magnitude 4 ressenti près de Pau",
@@ -36,27 +69,17 @@
       "publishedAt": "2026-12-19T02:18:45.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/19/aa0a5589cabefad41e00c5ddd6a5e382da1531356ee5f48d7f9bf89aacefd22f.jpg",
       "photoCredit": "ADOBE STOCK",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
     }
   ],
   "topicId": "7f38fa46be3d",
-  "titledArticleCount": 3,
+  "titledArticleCount": 6,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797573600000,
-      "end": 1797577200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797577200000,
       "end": 1797580800000,
@@ -286,6 +309,40 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797660000000,
+      "end": 1797663600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 2
+      },
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un séisme de magnitude 4 a été ressenti dans la nuit près de Pau.",
+      "L'injection d'eaux usées industrielles est désignée comme responsable des secousses régulières dans le bassin de Lacq."
+    ],
+    "centre": [
+      "Un séisme de magnitude 4 a secoué le Béarn vendredi peu avant minuit, à une vingtaine de kilomètres de Pau.",
+      "La secousse a été localisée à environ quatre kilomètres de profondeur dans une zone habituée à cette activité sismique.",
+      "Le séisme n'a causé aucun dégât dans la région."
+    ],
+    "droite": [
+      "Un séisme de magnitude 4 a été enregistré vendredi à 23h56 à Artix, dans le bassin de Lacq.",
+      "La secousse a été localisée à quatre kilomètres de profondeur selon le Réseau national de surveillance sismique.",
+      "Une étude internationale publiée en 2024 relie l'activité sismique persistante à l'exploitation passée du gaz naturel."
+    ]
+  },
+  "differences": [
+    "La gauche privilégie l'explication environnementale et industrielle en insistant directement sur l'injection d'eaux usées dans le sous-sol.",
+    "Le centre livre un compte-rendu factuel et synthétique de la secousse nocturne, en précisant l'absence de dégâts matériels.",
+    "La droite détaille précisément les données techniques de l'événement en citant le Réseau national de surveillance sismique, tout en intégrant l'historique gazier du bassin de Lacq."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-19T07:01:33.571Z"
 }
