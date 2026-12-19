@@ -6,6 +6,28 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "a795e4c84728",
+      "outletId": "bfmtv",
+      "headline": "Explosions en Serbie ayant fait 16 morts: le renseignement américain pointe du doigt la Russie",
+      "url": "https://www.bfmtv.com/international/europe/explosions-en-serbie-ayant-fait-16-morts-le-renseignement-americain-pointe-du-doigt-la-russie_AD-202612190368.html",
+      "publishedAt": "2026-12-19T20:52:56.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Uf31JVI7u8IGsf0vKTpWz6ERE-0=/0x106:2048x1258/800x0/images/De-fortes-explosions-ont-eu-lieu-samedi-12-decembre-2026-dans-une-usine-d-explosifs-de-Baric-pres-de-Belgrade-en-Serbie-2400413.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "1c75eb3b033b",
+      "outletId": "cnews",
+      "headline": "Explosions dans une usine en Serbie : le renseignement américain pointe la Russie du doigt",
+      "url": "https://www.cnews.fr/monde/2026-12-19/explosions-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-du",
+      "publishedAt": "2026-12-19T20:42:47.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-12t141614z_521034113_rc276pa9roj4_rtrmadp_3_serbia-blast_6b26e70573317.jpg?h=dd4031cc&itok=wvAIAQya",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "27a5a78df373",
       "outletId": "le-monde",
       "headline": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
@@ -42,20 +64,10 @@
     }
   ],
   "topicId": "8962ea20cec8",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797624000000,
-      "end": 1797627600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797627600000,
       "end": 1797631200000,
@@ -285,6 +297,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797710400000,
+      "end": 1797714000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Les services de renseignement américains mettent en cause les services secrets russes dans les explosions d'une usine d'armement en Serbie.",
+      "Le bilan humain s'élève à seize morts et dix-sept cents blessés selon Le Figaro, tandis que d'autres sources évoquent seize morts à Baric.",
+      "Le président serbe par intérim Aleksandar Cupic a annoncé que Belgrade sollicitera une assistance internationale après une réunion de crise.",
+      "20 Minutes replace cet événement dans le contexte d'une possible opération de sabotage liée à la guerre en Ukraine."
+    ],
+    "centre": [
+      "Le renseignement américain attribue aux services secrets russes les explosions survenues il y a une semaine dans une usine serbe.",
+      "Le bilan de la catastrophe à Baric s'établit à seize morts, d'après les informations rapportées par le New York Times.",
+      "L'usine touchée fabriquait des explosifs à usage militaire et civil, et les enquêteurs n'écartent aucune piste, y compris le sabotage.",
+      "Le Figaro précise que les déflagrations ont fait seize morts et dix-sept cents blessés, à une semaine de l'élection d'un nouveau président serbe."
+    ],
+    "droite": [
+      "Le renseignement américain pointe la responsabilité des services secrets russes dans les explosions d'une usine d'armement en Serbie.",
+      "Le drame a fait seize morts et dix-sept cents blessés à Baric, localité de six mille six cents habitants.",
+      "L'usine semi-publique produisait des explosifs civils et militaires, et les enquêteurs examinent toutes les pistes, dont celle du sabotage.",
+      "Le Figaro souligne que cette mise en cause intervient une semaine avant l'élection d'un nouveau président en Serbie."
+    ]
+  },
+  "differences": [
+    "La gauche intègre le sujet dans le suivi quotidien de la guerre en Ukraine en associant l'incident serbe aux accusations de la Roumanie en mer Noire, tout en documentant les démarches diplomatiques de Belgrade.",
+    "Le centre se focalise strictement sur les révélations du New York Times concernant l'imputabilité des services russes, en s'appuyant sur des responsables proches du dossier sans élargir aux enjeux géopolitiques régionaux.",
+    "La droite enrichit son compte-rendu avec le contexte électoral serbe imminent et insiste plus lourdement sur le bilan des blessés et l'impact local des explosions dans la commune de Baric."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-19T21:01:36.257Z"
 }
