@@ -1,10 +1,21 @@
 {
   "id": "7f38fa46be3d",
   "slug": "un-seisme-de-magnitude-4-touche-les-pyrenees-atlantiques-pres",
-  "title": "Pyrénées-Atlantiques : un séisme de magnitude 4 ressenti près de Pau",
+  "title": "Un séisme de magnitude 4 est ressenti près de Pau",
   "createdAt": "2026-12-19T04:01:54.968Z",
   "storyDay": "2026-12-19",
   "articles": [
+    {
+      "id": "02946592a9eb",
+      "outletId": "la-croix",
+      "headline": "« Mes meubles ont bougé » : pourquoi un séisme de magnitude 4 a été ressenti à Pau",
+      "url": "https://www.la-croix.com/societe/mes-meubles-ont-bouge-pourquoi-un-seisme-de-magnitude-4-a-ete-ressenti-a-pau-20261219",
+      "publishedAt": "2026-12-19T09:17:21.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/19/2618312-nicolas-auermaxppp-22052001-illustration-sur-la-vi.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
     {
       "id": "ae4ea3e36afe",
       "outletId": "liberation",
@@ -108,20 +119,10 @@
     }
   ],
   "topicId": "7f38fa46be3d",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797584400000,
-      "end": 1797588000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797588000000,
       "end": 1797591600000,
@@ -351,30 +352,41 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1797670800000,
+      "end": 1797674400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Un séisme de magnitude 4 a été enregistré dans le Béarn près de Pau en pleine nuit.",
-      "L'activité sismique régulière dans ce secteur est liée à l'injection d'eaux usées industrielles après l'arrêt de l'extraction de gaz à Lacq."
+      "Un séisme de magnitude 4 a été enregistré vendredi à 23h56 à une profondeur de quatre kilomètres sur la commune d'Artix.",
+      "Le séisme a provoqué des mouvements de mobilier ressentis par les habitants à une vingtaine de kilomètres de Pau.",
+      "La sismicité régulière dans le bassin de Lacq est liée à l'injection d'eaux usées industrielles dans le sous-sol après l'arrêt de l'extraction de gaz."
     ],
     "centre": [
-      "Un séisme de magnitude 4 a secoué le Béarn vendredi peu avant minuit, sans faire de dégâts.",
-      "La secousse a été localisée à environ quatre kilomètres de profondeur sur la commune d'Artix, près de Pau.",
-      "Le bassin de Lacq connaît des séismes réguliers en raison de l'injection d'eaux industrielles dans le sous-sol."
+      "Un tremblement de terre d'une magnitude de 4 s'est produit dans le Béarn vendredi 18 décembre 2026 peu avant minuit.",
+      "La secousse a été localisée à Artix, près du gisement de gaz naturel de Lacq, à une vingtaine de kilomètres de Pau.",
+      "Malgré la fin de l'extraction intensive du gaz en 2013, la zone continue de connaître une forte sismicité avec des meubles qui ont bougé."
     ],
     "droite": [
-      "Un séisme de magnitude 4,0 a été enregistré vendredi soir à Artix, dans les Pyrénées-Atlantiques.",
-      "Plusieurs habitants ont raconté sur les réseaux sociaux avoir ressenti la secousse et vu leurs meubles bouger.",
-      "Le secteur est marqué par une activité sismique régulière liée à l'exploitation passée du gaz de Lacq."
+      "La secousse d'une magnitude de 4,0 a touché le Béarn vendredi soir à 23h56 sur la commune d'Artix.",
+      "Le Réseau national de surveillance sismique a localisé l'épicentre à quatre kilomètres de profondeur près de Pau.",
+      "Les médias rappellent que la région du bassin de Lacq possède un passé d'exploitation gazière et reste sujette à une activité sismique persistante."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur les causes environnementales et industrielles des séismes dans le bassin de Lacq en insistant sur l'injection d'eaux usées.",
-    "Le centre livre un compte-rendu factuel et synthétique des données techniques fournies par le Réseau national de surveillance sismique.",
-    "La droite insiste sur les témoignages directs des habitants recueillis sur les réseaux sociaux décrivant une secousse ressentie."
+    "La gauche met principalement l'accent sur l'origine technique de la sismicité en pointant la responsabilité de l'injection d'eaux usées industrielles.",
+    "Le centre livre un compte-rendu factuel et direct de l'événement en reprenant les témoignages de riverains sur les secousses ressenties.",
+    "La droite insiste sur le contexte géographique et historique du bassin de Lacq tout en documentant précisément l'heure et la profondeur de la secousse."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-19T08:01:32.312Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-19T10:01:25.269Z"
 }
