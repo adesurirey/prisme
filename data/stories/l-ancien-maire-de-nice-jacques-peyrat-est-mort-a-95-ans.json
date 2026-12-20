@@ -6,6 +6,17 @@
   "storyDay": "2026-12-20",
   "articles": [
     {
+      "id": "5b0950338e7a",
+      "outletId": "tf1-info",
+      "headline": "\"Une grande page de l'histoire niçoise se tourne\" : mort à 95 ans de l'ancien maire de Nice Jacques Peyrat",
+      "url": "https://www.tf1info.fr/politique/mort-de-jacques-peyrat-l-ancien-maire-de-nice-age-de-95-ans-annonce-eric-ciotti-2483763.html",
+      "publishedAt": "2026-12-20T14:02:00.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/768/512/jacques-peyrat-vote-nice-09-mars-2008-39479f-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "7cbf0dbf3fef",
       "outletId": "le-parisien",
       "headline": "L’ancien maire de Nice Jacques Peyrat, compagnon de route de Jean-Marie Le Pen, est mort à 95 ans",
@@ -43,7 +54,7 @@
       "headline": "Jacques Peyrat, l’ancien maire de Nice qui prônait «la droite unie contre la gauche unie», est mort à 95 ans",
       "url": "https://www.lefigaro.fr/nice/jacques-peyrat-l-ancien-maire-de-nice-qui-pronait-la-droite-unie-contre-la-gauche-unie-est-mort-a-95-ans-20261220",
       "publishedAt": "2026-12-20T13:36:02.000Z",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -314,9 +325,9 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
