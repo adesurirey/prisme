@@ -6,6 +6,17 @@
   "storyDay": "2026-12-20",
   "articles": [
     {
+      "id": "d27b3d545a57",
+      "outletId": "rfi",
+      "headline": "Soudan: des frappes de drones font plusieurs morts dans un camp de déplacés du Darfour",
+      "url": "https://www.rfi.fr/fr/afrique/20261220-soudan-des-frappes-de-drones-font-plusieurs-morts-dans-un-camp-de-d%C3%A9plac%C3%A9s-du-darfour",
+      "publishedAt": "2026-12-20T19:08:20.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/9bb0b09c-fca8-11f1-b682-b345180e84f4/w:1024/p:16x9/AFP-20261012-MEI-SDN-FZAR-SAUHC-20260330-041-v1-HighRes-SudanAlUbayyidHumanitar.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "3f3a7a7c170a",
       "outletId": "france-24",
       "headline": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
@@ -30,29 +41,9 @@
     }
   ],
   "topicId": "d1971bf45db2",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "world",
   "activity": [
-    {
-      "start": 1797703200000,
-      "end": 1797706800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797706800000,
-      "end": 1797710400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797710400000,
       "end": 1797714000000,
@@ -272,6 +263,27 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797789600000,
+      "end": 1797793200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797793200000,
+      "end": 1797796800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "everInEdition": true
 }
