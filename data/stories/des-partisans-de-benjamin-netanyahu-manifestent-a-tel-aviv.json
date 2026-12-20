@@ -6,6 +6,28 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "e4adde84ba01",
+      "outletId": "la-croix",
+      "headline": "À Tel-Aviv, Benyamin Netanyahou attise la colère de ses partisans contre le nouveau gouvernement",
+      "url": "https://www.la-croix.com/international/a-tel-aviv-benyamin-netanyahou-attise-la-colere-de-ses-partisans-contre-le-nouveau-gouvernement-20261220",
+      "publishedAt": "2026-12-20T13:14:08.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/20/2618826-des-manifestants-israeliens-brandissent-un-portrai.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "68ed80303a26",
+      "outletId": "tf1-info",
+      "headline": "La manifestation pro-Netanyahou tourne à l’émeute",
+      "url": "https://www.tf1info.fr/international/videos/video-la-manifestation-pro-netanyahou-tourne-a-l-emeute-2483747.html",
+      "publishedAt": "2026-12-20T13:00:19.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/la-manifestation-pro-netanyahou-tourne-a-l-emeute-e4a96a-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "5e4dc38f99db",
       "outletId": "le-figaro",
       "headline": "Slogans anti-Arabes, policiers blessés : à Tel Aviv, les manifestations des partisans de Benyamin Netanyahou dégénèrent",
@@ -13,7 +35,7 @@
       "publishedAt": "2026-12-20T12:39:12.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/20/13558f42ef17a708371646c161baae32c6ba35d5d83b298473f08d58c03a7625.jpg",
       "photoCredit": "Ilan Rosenberg / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -76,6 +98,18 @@
       "kind": "news",
       "section": "world",
       "everFrontPage": true
+    },
+    {
+      "id": "6fa6b7ec0b5c",
+      "outletId": "lexpress",
+      "headline": "\"Gouvernement de mensonges et de trahison\" : Benyamin Netanyahou pousse ses partisans dans la rue",
+      "url": "https://www.lexpress.fr/monde/proche-moyen-orient/israel-benyamin-netanyahou-appelle-a-la-revolte-contre-le-nouveau-gouvernement-les-manifestations-CMUGYJ43DJGLXLBOHCI663OEBM/",
+      "publishedAt": "2026-12-20T09:09:41.000Z",
+      "imageUrl": "https://www.lexpress.fr/resizer/v2/KEEFY7BARBHEDNKDP7LN3XRO2Y.JPG?auth=4a0293610705c98274310a1bde8ef21630bcb143add806896e2b20f8ae661b4c&smart=true&width=5900&height=3933",
+      "photoCredit": "REUTERS",
+      "frontPage": false,
+      "kind": "opinion",
+      "section": "world"
     },
     {
       "id": "09afa989af89",
@@ -265,16 +299,6 @@
   "titledArticleCount": 21,
   "section": "world",
   "activity": [
-    {
-      "start": 1797685200000,
-      "end": 1797688800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797688800000,
       "end": 1797692400000,
@@ -470,10 +494,10 @@
       "end": 1797760800000,
       "counts": {
         "gauche": 1,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 2
+      "total": 3
     },
     {
       "start": 1797760800000,
@@ -504,6 +528,16 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797771600000,
+      "end": 1797775200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "everInEdition": true,
