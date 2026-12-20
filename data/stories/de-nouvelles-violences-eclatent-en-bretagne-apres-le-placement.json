@@ -1,17 +1,40 @@
 {
   "id": "b66c3c9a2271",
   "slug": "de-nouvelles-violences-eclatent-en-bretagne-apres-le-placement",
-  "title": "De nouvelles violences éclatent en Bretagne après le placement judiciaire d'un enfant de la communauté des gens du voyage",
+  "title": "De nouvelles violences éclatent en Bretagne après le placement judiciaire d'un enfant",
   "createdAt": "2026-12-19T18:02:02.274Z",
   "storyDay": "2026-12-19",
   "articles": [
+    {
+      "id": "1f76807976db",
+      "outletId": "20-minutes",
+      "headline": "Morbihan : Nouvelles violences après le placement d’un enfant des gens du voyage",
+      "url": "https://www.20minutes.fr/faits_divers/4271167-20261220-morbihan-nouvelles-violences-apres-placement-enfant-gens-voyage?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-20T11:54:17.000Z",
+      "imageUrl": "https://img.20mn.fr/UhONodKvQDOS1NqLdMzrsCk/1200x768_manifestation-du-31-octobre-a-toulouse-la-manifestation-n-a-pas-ete-declaree-a-la-prefecture-toulouse-france-31-10-26-manifestation-du-31-octobre-a-toulouse-la-manifestation-n-a-pas-ete-declaree-a-la-prefecture-toulouse-france-31-10-26-garniermael-manif0223-credit-mael-garnier-sipa-2610312208",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
+    },
+    {
+      "id": "0d234731f1bd",
+      "outletId": "cnews",
+      "headline": "Gens du voyage : gendarmes attaqués, routes bloquées, enfant placé... Ce que l'on sait des violentes actions menées par une communauté en Bretagne",
+      "url": "https://www.cnews.fr/france/2026-12-20/gens-du-voyage-gendarmerie-attaquee-routes-bloquees-enfant-place-ce-que-lon-sait",
+      "publishedAt": "2026-12-20T11:52:48.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261202_hl_nguyonnet_3410278_v1_highres_francesecuritygendarmerieillustrat-taille1200_6b27be385fa44.jpg?h=5990bf26&itok=2ksBq8Xp",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "a3060be96ce2",
       "outletId": "le-figaro",
       "headline": "Route bloquée, palettes incendiées, automobilistes pris à partie : troisième nuit de violences dans le Morbihan après le placement d’un enfant",
       "url": "https://www.lefigaro.fr/actualite-france/route-bloquee-palettes-incendiees-automobilistes-pris-a-partie-troisieme-nuit-de-violences-dans-le-morbihan-apres-le-placement-d-un-enfant-20261220",
       "publishedAt": "2026-12-20T10:53:28.000Z",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -62,20 +85,10 @@
     }
   ],
   "topicId": "b66c3c9a2271",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797678000000,
-      "end": 1797681600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797681600000,
       "end": 1797685200000,
@@ -305,6 +318,40 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797764400000,
+      "end": 1797768000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La RN 165 a été bloquée dans les deux sens près de Vannes par des membres de la communauté des gens du voyage.",
+      "Cette mobilisation proteste contre le placement judiciaire d'un enfant."
+    ],
+    "centre": [
+      "Des violences ont éclaté en Bretagne dans le Morbihan suite au placement d'un enfant par la justice.",
+      "Les incidents comprennent des blocages de routes et une gendarmerie prise pour cible.",
+      "Le parquet de Lorient a ouvert une enquête préliminaire après un signalement de l'école concernant des faits d'atteinte aux personnes sur l'enfant."
+    ],
+    "droite": [
+      "Une brigade de gendarmerie à Baud a été attaquée et des routes ont été bloquées avec des palettes incendiées dans le Morbihan.",
+      "Ces actions s'inscrivent dans une mobilisation de trois jours menée par des gens du voyage.",
+      "Le placement de l'enfant fait suite à des déclarations à l'école évoquant des violences intrafamiliales, ce que la famille conteste."
+    ]
+  },
+  "differences": [
+    "Le centre gauche se focalise strictement sur le déroulement du blocage routier et l'action de protestation des gens du voyage.",
+    "Le centre droit qualifie les faits de raid organisé et détaille les tensions entre la version de la famille et celle de l'école signalant des violences.",
+    "La droite insiste fortement sur la violence des attaques contre les forces de l'ordre et les dégradations matérielles commises durant trois nuits dans le Morbihan."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-20T13:01:34.989Z"
 }
