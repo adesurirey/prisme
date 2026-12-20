@@ -6,6 +6,17 @@
   "storyDay": "2026-12-20",
   "articles": [
     {
+      "id": "b8c1ec3f04f5",
+      "outletId": "franceinfo",
+      "headline": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
+      "url": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-20T20:05:13.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/5Dk3IfF2vdXcm0wRN_eKa6zC4nc/0x374:5954x3723/432x243/filters:format(jpg)/2026/12/20/6b28349358efe853552542.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "371e474efde4",
       "outletId": "le-parisien",
       "headline": "Chine : trois cas de coronavirus MERS détectés, dont un mortel, indique l’OMS",
@@ -51,7 +62,7 @@
     }
   ],
   "topicId": "3d3c53f04be2",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "society",
   "everInEdition": true,
   "activity": [
@@ -289,11 +300,36 @@
       "start": 1797796800000,
       "end": 1797800400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'OMS a annoncé la détection de trois cas d'infection par le coronavirus MERS en Chine, dont un mortel.",
+      "Le virus est apparu en 2012 en Arabie saoudite et constitue un cousin plus mortel mais moins contagieux du SRAS.",
+      "La transmission à l'humain peut se produire par un contact direct ou indirect avec des dromadaires infectés."
+    ],
+    "centre": [
+      "Trois cas de coronavirus MERS ont été identifiés en Chine, entraînant un décès selon les informations de l'OMS.",
+      "Les personnes infectées n'avaient pas quitté la ville d'Urumqi, située dans le nord-est du pays, avant l'apparition des symptômes.",
+      "L'Organisation mondiale de la santé a rendu publique cette alerte sanitaire le dimanche 20 décembre."
+    ],
+    "droite": [
+      "L'OMS a officialisé la découverte de trois contaminations au coronavirus du syndrome respiratoire du Moyen-Orient en Chine, dont une mortelle.",
+      "Les malades sont âgés de plus de 50 ans et résident à Urumqi, dans la région du Xinjiang.",
+      "L'organisation sanitaire évalue le risque global comme modéré et rappelle le rôle des dromadaires dans la transmission."
+    ]
+  },
+  "differences": [
+    "La gauche contextualise l'épidémie en rappelant l'origine historique du virus en 2012 et son lien de parenté avec le SRAS.",
+    "Le centre se concentre strictement sur l'annonce de l'OMS et la localisation des malades à Urumqi sans quitter la ville.",
+    "La droite détaille précisément les informations épidémiologiques fournies par l'OMS, incluant l'âge des patients, la zone géographique et le niveau de risque modéré."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-20T21:01:31.667Z"
 }

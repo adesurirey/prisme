@@ -1,10 +1,21 @@
 {
   "id": "d8624d7ba052",
   "slug": "la-tempete-diane-frappe-l-espagne-et-la-france-avec-des-rafales",
-  "title": "La tempête Diane frappe l'Espagne et la France avec des rafales de vent et des perturbations",
+  "title": "La tempête Diane frappe l'Espagne et la France avec un disparu et des perturbations",
   "createdAt": "2026-12-20T18:01:36.790Z",
   "storyDay": "2026-12-20",
   "articles": [
+    {
+      "id": "61c50d7997b5",
+      "outletId": "bfmtv",
+      "headline": "Tempête Diane: une personne disparue et une autre blessée en Espagne, quelques perturbations en France",
+      "url": "https://www.bfmtv.com/meteo/intemperies/tempete-diane-une-personne-disparue-et-une-autre-blessee-en-espagne-quelques-perturbations-en-france_AD-202612200361.html",
+      "publishedAt": "2026-12-20T20:46:53.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/tgzNFAwzM8lJLgHbwM4MP4MY6LE=/0x40:768x472/800x0/images/Des-vagues-s-ecrasent-sur-le-bord-de-mer-a-Saint-Sebastien-dans-le-Pays-basque-espagnol-le-20-decembre-2026-lors-du-passage-de-la-tempete-Diane-2405135.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "cd58e02c06f8",
       "outletId": "franceinfo",
@@ -54,40 +65,10 @@
     }
   ],
   "topicId": "944f8c264627",
-  "titledArticleCount": 4,
-  "section": "world",
+  "titledArticleCount": 5,
+  "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797703200000,
-      "end": 1797706800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797706800000,
-      "end": 1797710400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797710400000,
-      "end": 1797714000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797714000000,
       "end": 1797717600000,
@@ -297,6 +278,63 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1797789600000,
+      "end": 1797793200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797793200000,
+      "end": 1797796800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797796800000,
+      "end": 1797800400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La tempête Diane a frappé le nord de l'Espagne samedi, entraînant la disparition d'un homme tombé dans la rivière Urumea à Saint-Sébastien.",
+      "Les recherches du disparu ont dû être suspendues dimanche dans l'attente d'une amélioration des conditions météorologiques.",
+      "À Barcelone, une personne a été blessée par le phénomène météorologique au pied de la Sagrada Familia.",
+      "En France, le passage de la dépression a généré quelques perturbations sans faire de victimes."
+    ],
+    "centre": [
+      "Le week-end a été marqué par le passage de la dépression Diane dans le sud-ouest de la France et le nord de l'Espagne.",
+      "Un bilan provisoire fait état d'une personne portée disparue à Saint-Sébastien et d'une autre blessée à Barcelone.",
+      "En France, les rafales ont atteint plus de 120 km/h, provoquant des dégâts limités et quelques perturbations mais aucune victime.",
+      "Les recherches de la personne disparue dans la rivière Urumea restent suspendues en raison de la météo."
+    ],
+    "droite": [
+      "La tempête Diane sévit depuis samedi dans le nord de l'Espagne, provoquant des vagues de plusieurs mètres.",
+      "Le phénomène engendre des vents supérieurs à 100 km/h dans certaines régions touchées.",
+      "Le bilan provisoire fait état d'une personne blessée et d'un disparu selon les premiers éléments."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les détails précis de l'accident humain à Saint-Sébastien et la suspension des recherches.",
+    "Le centre dresse un bilan complet et factuel articulant les dégâts mesurés en France et les incidents graves survenus en Espagne.",
+    "La droite se focalise principalement sur la description visuelle et météorologique du phénomène en Espagne en soulignant la violence des vents et des vagues."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-20T21:01:31.667Z"
 }
