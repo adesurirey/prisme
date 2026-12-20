@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-20T03:01:38.652Z",
+  "builtAt": "2026-12-20T04:01:36.810Z",
   "latestStories": [
     {
       "id": "21f53aef20eb",
@@ -1467,10 +1467,34 @@
     {
       "id": "aebcf78418a1",
       "slug": "des-partisans-de-benjamin-netanyahu-manifestent-a-tel-aviv",
-      "title": "Des partisans de Benjamin Netanyahu manifestent à Tel-Aviv contre le gouvernement Eisenkot",
+      "title": "Israël : des milliers de partisans de Benjamin Netanyahu manifestent contre le gouvernement Eisenkot, 29 policiers blessés lors de heurts à Tel-Aviv",
       "createdAt": "2026-12-19T23:01:41.561Z",
       "storyDay": "2026-12-19",
       "articles": [
+        {
+          "id": "3ab9521e600b",
+          "outletId": "le-figaro",
+          "headline": "Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
+          "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
+          "publishedAt": "2026-12-20T03:53:07.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/20/dbf61a527d81964a321d31796bd8ea7ebb60f4f607b0019be0dfd4e631741bec.jpg",
+          "photoCredit": "Ronen Zvulun / REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "ccead1131b9b",
+          "outletId": "ouest-france",
+          "headline": "Une manifestation pro-Netanyahou dégénère à Tel Aviv, 29 policiers blessés",
+          "url": "https://www.ouest-france.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-a-tel-aviv-29-policiers-blesses-8f9d1d52-fc0f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-20T03:43:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGI5MzdkMDBkNDdjZWI3NjNhN2E1MzRhZTQxYmYyOWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3b606a777ee06d9e56b8e155fac015d3890a96bc6d46daabd2a4c39e68c1a30a",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
         {
           "id": "d07833cefc36",
           "outletId": "le-monde",
@@ -1521,29 +1545,9 @@
         }
       ],
       "topicId": "aebcf78418a1",
-      "titledArticleCount": 4,
+      "titledArticleCount": 6,
       "section": "world",
       "activity": [
-        {
-          "start": 1797645600000,
-          "end": 1797649200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797649200000,
-          "end": 1797652800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1797652800000,
           "end": 1797656400000,
@@ -1763,9 +1767,54 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1797732000000,
+          "end": 1797735600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797735600000,
+          "end": 1797739200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
         }
       ],
-      "everInEdition": true
+      "everInEdition": true,
+      "summaries": {
+        "gauche": [
+          "Des milliers de manifestants de droite et d'extrême droite ont défilé à Tel-Aviv pour le deuxième samedi consécutif.",
+          "Le rassemblement a contesté la légitimité du nouveau gouvernement dirigé par Gadi Eisenkot en raison du soutien de députés arabes.",
+          "Le Monde souligne que cette mobilisation organisée à l'appel de Benyamin Nétanyahou exacerbe la fracture entre communautés sur fond d'accusations de trahison et de violences visant la minorité arabe."
+        ],
+        "centre": [
+          "Plusieurs milliers de partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv pour contester le nouveau gouvernement de Gadi Eisenkot.",
+          "L'ancien Premier ministre a diffusé un message vidéo pour promettre de continuer à se battre contre cet exécutif dont il conteste la légitimité en raison du soutien de députés arabes israéliens.",
+          "Les heurts avec les forces de l'ordre ont atteint une intensité inhabituelle, faisant 29 policiers blessés et conduisant à plus de 20 interpellations."
+        ],
+        "droite": [
+          "Une manifestation de soutien à l'ancien Premier ministre Benyamin Netanyahou a dégénéré en affrontements à Tel-Aviv.",
+          "Vingt-neuf policiers ont été blessés lors de ces heurts survenus alors que l'ancien dirigeant multiplie les appels à la mobilisation.",
+          "La mobilisation vise à renverser le nouveau gouvernement formé par son rival après 19 ans cumulés au pouvoir depuis 1996."
+        ]
+      },
+      "differences": [
+        "La gauche met l'accent sur la dimension identitaire et les tensions intercommunautaires en insistant sur le rôle de l'extrême droite et les violences visant la minorité arabe.",
+        "Le centre adopte un compte rendu factuel et sécuritaire en détaillant le déroulement des heurts, le nombre de blessés parmi les forces de l'ordre et les interpellations.",
+        "La droite centre son analyse sur la confrontation politique institutionnelle entre Benyamin Netanyahou et son successeur en insistant sur la volonté de l'ancien Premier ministre de renverser l'exécutif."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-20T04:01:36.810Z"
     },
     {
       "id": "fecca8bc7169",
@@ -2795,7 +2844,7 @@
           "url": "https://www.ouest-france.fr/sport/football/coupe-de-france/coupe-de-france-milizac-psg-dans-la-tempete-parisienne-titouan-gueguen-a-resiste-03710b04-fbd3-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-19T22:34:38.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmI4ZmJlM2EzY2RhYzhhNjY0Mjg4MzYyNjZiYjA5MWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=dec1f8d8e545bd733c5c3cbf645f334d99555fe24152e7015cfa8d05a82ac4cd",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "sport",
           "everFrontPage": true
@@ -11987,355 +12036,6 @@
           "total": 2
         }
       ]
-    },
-    {
-      "id": "d5a943fdba5a",
-      "slug": "les-etats-unis-autorisent-7-milliards-de-dollars-de-vente-d",
-      "title": "Les États-Unis autorisent près de 7 milliards de dollars de vente d'armes à Israël",
-      "createdAt": "2026-12-19T04:01:54.968Z",
-      "storyDay": "2026-12-19",
-      "articles": [
-        {
-          "id": "f045b738adda",
-          "outletId": "rfi",
-          "headline": "États-Unis: Washington autorise près de sept milliards de dollars de vente d'armes à Israël",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-washington-autorise-pr%C3%A8s-de-sept-milliards-de-dollars-de-vente-d-armes-%C3%A0-isra%C3%ABl",
-          "publishedAt": "2026-12-19T13:56:30.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/4e0aa938-fa69-11f1-919a-b345180e84f4/w:1024/p:16x9/2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "e1d11f4ce5da",
-          "outletId": "franceinfo",
-          "headline": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël",
-          "url": "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-19T08:46:28.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/3gxij1WeNz6AVF_jytsmiaXgQoo/0x38:1200x713/432x243/filters:format(jpg)/2026/12/19/6b26437b0cb4b610982471.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "381f777d8c90",
-          "outletId": "ouest-france",
-          "headline": "Guerre au Moyen-Orient : pas de départ prochain de Gaza, les États-Unis vendent pour 7 milliards d’armes à Israël… le point sur la nuit",
-          "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-pas-de-depart-prochain-de-gaza-les-etats-unis-vendent-pour-7-milliards-darmes-a-israel-le-point-sur-la-nuit-f769c876-fb2f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-19T05:48:55.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMmRiM2IwMzgwZGM3YjMzYzg2NjM0OGNhMWE3NzJhMGE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8241132e2e50115c11866ed5185a382e6c17db70be1d581ea8d90b2b117e97b4",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "f42cb092bc5b",
-          "outletId": "le-monde",
-          "headline": "L’administration Trump approuve la vente d’armes à Israël pour près de 7 milliards de dollars",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html",
-          "publishedAt": "2026-12-19T04:42:19.000Z",
-          "imageUrl": "https://img.lemde.fr/2025/09/16/465/0/5088/2544/644/322/60/0/dd4f9ee_ftp-import-images-1-c6cchlrsqqd5-5904563-01-06.jpg",
-          "photoCredit": "MENAHEM KAHANA/AFP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "0e2978358ca1",
-          "outletId": "ouest-france",
-          "headline": "Les États-Unis autorisent près de 7 milliards de dollars de vente d’armes à Israël",
-          "url": "https://www.ouest-france.fr/monde/israel/les-etats-unis-autorisent-pres-de-7-milliards-de-dollars-de-vente-darmes-a-israel-2a9fb09e-fb5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-19T03:41:57.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYzI5ZjE2Zjc0NmQwNGE2YmEyNTI2NjRkMDlmOTkzOWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=afc97f134a9c580fd7cc6785a1b3f91cc72c9b3e64ef83374f16cfc6affbaed6",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "d0ff798bff8b",
-          "outletId": "le-figaro",
-          "headline": "Les États-Unis autorisent près de 7 milliards de dollars de vente d'armes à Israël",
-          "url": "https://www.lefigaro.fr/conjoncture/les-etats-unis-autorisent-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel-20261219",
-          "publishedAt": "2026-12-19T03:25:17.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2065_crop/2026/12/19/c7056dcf2239ed801223c94917aecbd02f31f872bb6c4abd131a4e0b96096f02.jpg",
-          "photoCredit": "JUNG YEON-JE / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "d5a943fdba5a",
-      "titledArticleCount": 5,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1797602400000,
-          "end": 1797606000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797606000000,
-          "end": 1797609600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797609600000,
-          "end": 1797613200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797613200000,
-          "end": 1797616800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797616800000,
-          "end": 1797620400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797620400000,
-          "end": 1797624000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797624000000,
-          "end": 1797627600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797627600000,
-          "end": 1797631200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797631200000,
-          "end": 1797634800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797634800000,
-          "end": 1797638400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797638400000,
-          "end": 1797642000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797642000000,
-          "end": 1797645600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797645600000,
-          "end": 1797649200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797649200000,
-          "end": 1797652800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1797652800000,
-          "end": 1797656400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797656400000,
-          "end": 1797660000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797660000000,
-          "end": 1797663600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797663600000,
-          "end": 1797667200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797667200000,
-          "end": 1797670800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797670800000,
-          "end": 1797674400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797674400000,
-          "end": 1797678000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797678000000,
-          "end": 1797681600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797681600000,
-          "end": 1797685200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797685200000,
-          "end": 1797688800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le département d'État américain a validé treize ventes d'armes à quatre pays, parmi lesquels Israël, pour un montant total frôlant les sept milliards de dollars.",
-          "L'administration Trump a sciemment attendu la clôture de la session parlementaire pour officialiser cette transaction afin d'éviter toute opposition des élus, d'après une sénatrice démocrate et le New York Times."
-        ],
-        "centre": [
-          "Donald Trump a donné son accord le 18 décembre 2026 pour vendre près de sept milliards de dollars d'armements à Israël.",
-          "Cette annonce intervient au même moment où le responsable militaire Eisenkot déclare qu'Israël restera durablement dans la bande de Gaza, selon les informations du New York Times et d'une élue démocrate."
-        ],
-        "droite": [
-          "L'administration américaine a validé l'exportation de matériel militaire vers Israël pour un montant s'élevant à près de sept milliards de dollars.",
-          "Le quotidien New York Times indique que ce volume de ventes comprend des dizaines de milliers de bombes ainsi que des missiles destinés aux forces israéliennes."
-        ]
-      },
-      "differences": [
-        "La gauche met principalement l'accent sur la stratégie de contournement du Congrès orchestrée par l'exécutif américain pour court-circuiter toute opposition législative.",
-        "Le centre contextualise l'opération d'armement au milieu d'autres actualités du conflit au Proche-Orient, en associant la décision de Donald Trump aux déclarations sur le maintien des troupes à Gaza.",
-        "La droite se focalise précisément sur la nature des équipements livrés en détaillant les types de munitions et de missiles fournis à l'armée israélienne d'après la presse américaine."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2026-12-19T09:01:30.222Z"
     }
   ],
   "feedStories": [
@@ -12803,6 +12503,358 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 15,
       "summarizedAt": "2026-12-19T19:01:39.907Z"
+    },
+    {
+      "id": "aebcf78418a1",
+      "slug": "des-partisans-de-benjamin-netanyahu-manifestent-a-tel-aviv",
+      "title": "Israël : des milliers de partisans de Benjamin Netanyahu manifestent contre le gouvernement Eisenkot, 29 policiers blessés lors de heurts à Tel-Aviv",
+      "createdAt": "2026-12-19T23:01:41.561Z",
+      "storyDay": "2026-12-19",
+      "articles": [
+        {
+          "id": "3ab9521e600b",
+          "outletId": "le-figaro",
+          "headline": "Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
+          "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
+          "publishedAt": "2026-12-20T03:53:07.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/20/dbf61a527d81964a321d31796bd8ea7ebb60f4f607b0019be0dfd4e631741bec.jpg",
+          "photoCredit": "Ronen Zvulun / REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "ccead1131b9b",
+          "outletId": "ouest-france",
+          "headline": "Une manifestation pro-Netanyahou dégénère à Tel Aviv, 29 policiers blessés",
+          "url": "https://www.ouest-france.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-a-tel-aviv-29-policiers-blesses-8f9d1d52-fc0f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-20T03:43:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGI5MzdkMDBkNDdjZWI3NjNhN2E1MzRhZTQxYmYyOWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3b606a777ee06d9e56b8e155fac015d3890a96bc6d46daabd2a4c39e68c1a30a",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "d07833cefc36",
+          "outletId": "le-monde",
+          "headline": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+          "publishedAt": "2026-12-20T01:46:06.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/20/699/0/8385/4192/644/322/60/0/1756e0c_ftp-1-7cwfutbdghue-a1408e16e9e14164816a0d37af166dc3-3-1fe19bae13db480b98c17ae6f139a91a.jpg",
+          "photoCredit": "OHAD ZWIGENBERG/AP PHOTO",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "66efdca6e983",
+          "outletId": "rfi",
+          "headline": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+          "publishedAt": "2026-12-20T00:03:42.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/3c73e626-fbf9-11f1-9ec9-b345180e84f4/w:1024/p:16x9/2026-12-19T220142Z-1967933403-RC2ABPAQNS74-RTRMADP-3-ISRAEL-PROTESTS.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "9bffb9751980",
+          "outletId": "france-24",
+          "headline": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+          "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+          "publishedAt": "2026-12-19T21:25:11.000Z",
+          "imageUrl": "https://s.france24.com/media/display/8daa9b34-fbef-11f1-8779-c96e65c7c051/w:1024/p:16x9/AP26353628255269.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "5ca910570a0c",
+          "outletId": "le-monde",
+          "headline": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+          "publishedAt": "2026-12-19T20:05:37.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/3c9ba18_ftp-1-relgt4cu12u1-afp-e32d8gg.jpg",
+          "photoCredit": "JACK GUEZ/AFP",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "aebcf78418a1",
+      "titledArticleCount": 6,
+      "section": "world",
+      "activity": [
+        {
+          "start": 1797652800000,
+          "end": 1797656400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797656400000,
+          "end": 1797660000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797660000000,
+          "end": 1797663600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797663600000,
+          "end": 1797667200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797667200000,
+          "end": 1797670800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797670800000,
+          "end": 1797674400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797674400000,
+          "end": 1797678000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797678000000,
+          "end": 1797681600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797681600000,
+          "end": 1797685200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797685200000,
+          "end": 1797688800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797688800000,
+          "end": 1797692400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797692400000,
+          "end": 1797696000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797696000000,
+          "end": 1797699600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797699600000,
+          "end": 1797703200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797703200000,
+          "end": 1797706800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797706800000,
+          "end": 1797710400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797710400000,
+          "end": 1797714000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797714000000,
+          "end": 1797717600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797717600000,
+          "end": 1797721200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797721200000,
+          "end": 1797724800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797724800000,
+          "end": 1797728400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797728400000,
+          "end": 1797732000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797732000000,
+          "end": 1797735600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797735600000,
+          "end": 1797739200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        }
+      ],
+      "everInEdition": true,
+      "summaries": {
+        "gauche": [
+          "Des milliers de manifestants de droite et d'extrême droite ont défilé à Tel-Aviv pour le deuxième samedi consécutif.",
+          "Le rassemblement a contesté la légitimité du nouveau gouvernement dirigé par Gadi Eisenkot en raison du soutien de députés arabes.",
+          "Le Monde souligne que cette mobilisation organisée à l'appel de Benyamin Nétanyahou exacerbe la fracture entre communautés sur fond d'accusations de trahison et de violences visant la minorité arabe."
+        ],
+        "centre": [
+          "Plusieurs milliers de partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv pour contester le nouveau gouvernement de Gadi Eisenkot.",
+          "L'ancien Premier ministre a diffusé un message vidéo pour promettre de continuer à se battre contre cet exécutif dont il conteste la légitimité en raison du soutien de députés arabes israéliens.",
+          "Les heurts avec les forces de l'ordre ont atteint une intensité inhabituelle, faisant 29 policiers blessés et conduisant à plus de 20 interpellations."
+        ],
+        "droite": [
+          "Une manifestation de soutien à l'ancien Premier ministre Benyamin Netanyahou a dégénéré en affrontements à Tel-Aviv.",
+          "Vingt-neuf policiers ont été blessés lors de ces heurts survenus alors que l'ancien dirigeant multiplie les appels à la mobilisation.",
+          "La mobilisation vise à renverser le nouveau gouvernement formé par son rival après 19 ans cumulés au pouvoir depuis 1996."
+        ]
+      },
+      "differences": [
+        "La gauche met l'accent sur la dimension identitaire et les tensions intercommunautaires en insistant sur le rôle de l'extrême droite et les violences visant la minorité arabe.",
+        "Le centre adopte un compte rendu factuel et sécuritaire en détaillant le déroulement des heurts, le nombre de blessés parmi les forces de l'ordre et les interpellations.",
+        "La droite centre son analyse sur la confrontation politique institutionnelle entre Benyamin Netanyahou et son successeur en insistant sur la volonté de l'ancien Premier ministre de renverser l'exécutif."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-20T04:01:36.810Z"
     },
     {
       "id": "779ae0a7c80d",
@@ -14564,7 +14616,7 @@
           "url": "https://www.ouest-france.fr/sport/football/coupe-de-france/coupe-de-france-milizac-psg-dans-la-tempete-parisienne-titouan-gueguen-a-resiste-03710b04-fbd3-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-19T22:34:38.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmI4ZmJlM2EzY2RhYzhhNjY0Mjg4MzYyNjZiYjA5MWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=dec1f8d8e545bd733c5c3cbf645f334d99555fe24152e7015cfa8d05a82ac4cd",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "sport",
           "everFrontPage": true
@@ -16557,309 +16609,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 7,
       "summarizedAt": "2026-12-19T23:01:41.561Z"
-    },
-    {
-      "id": "aebcf78418a1",
-      "slug": "des-partisans-de-benjamin-netanyahu-manifestent-a-tel-aviv",
-      "title": "Des partisans de Benjamin Netanyahu manifestent à Tel-Aviv contre le gouvernement Eisenkot",
-      "createdAt": "2026-12-19T23:01:41.561Z",
-      "storyDay": "2026-12-19",
-      "articles": [
-        {
-          "id": "d07833cefc36",
-          "outletId": "le-monde",
-          "headline": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
-          "publishedAt": "2026-12-20T01:46:06.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/20/699/0/8385/4192/644/322/60/0/1756e0c_ftp-1-7cwfutbdghue-a1408e16e9e14164816a0d37af166dc3-3-1fe19bae13db480b98c17ae6f139a91a.jpg",
-          "photoCredit": "OHAD ZWIGENBERG/AP PHOTO",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "66efdca6e983",
-          "outletId": "rfi",
-          "headline": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
-          "publishedAt": "2026-12-20T00:03:42.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/3c73e626-fbf9-11f1-9ec9-b345180e84f4/w:1024/p:16x9/2026-12-19T220142Z-1967933403-RC2ABPAQNS74-RTRMADP-3-ISRAEL-PROTESTS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "9bffb9751980",
-          "outletId": "france-24",
-          "headline": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
-          "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
-          "publishedAt": "2026-12-19T21:25:11.000Z",
-          "imageUrl": "https://s.france24.com/media/display/8daa9b34-fbef-11f1-8779-c96e65c7c051/w:1024/p:16x9/AP26353628255269.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "5ca910570a0c",
-          "outletId": "le-monde",
-          "headline": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-          "publishedAt": "2026-12-19T20:05:37.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/3c9ba18_ftp-1-relgt4cu12u1-afp-e32d8gg.jpg",
-          "photoCredit": "JACK GUEZ/AFP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "aebcf78418a1",
-      "titledArticleCount": 4,
-      "section": "world",
-      "activity": [
-        {
-          "start": 1797645600000,
-          "end": 1797649200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797649200000,
-          "end": 1797652800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797652800000,
-          "end": 1797656400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797656400000,
-          "end": 1797660000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797660000000,
-          "end": 1797663600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797663600000,
-          "end": 1797667200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797667200000,
-          "end": 1797670800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797670800000,
-          "end": 1797674400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797674400000,
-          "end": 1797678000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797678000000,
-          "end": 1797681600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797681600000,
-          "end": 1797685200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797685200000,
-          "end": 1797688800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797688800000,
-          "end": 1797692400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797692400000,
-          "end": 1797696000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797696000000,
-          "end": 1797699600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797699600000,
-          "end": 1797703200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797703200000,
-          "end": 1797706800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797706800000,
-          "end": 1797710400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797710400000,
-          "end": 1797714000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797714000000,
-          "end": 1797717600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797717600000,
-          "end": 1797721200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797721200000,
-          "end": 1797724800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797724800000,
-          "end": 1797728400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797728400000,
-          "end": 1797732000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "everInEdition": true
     },
     {
       "id": "fe63f16f0ed0",
@@ -24931,410 +24680,6 @@
       "summarizedAt": "2026-12-19T16:01:32.342Z"
     },
     {
-      "id": "7f38fa46be3d",
-      "slug": "un-seisme-de-magnitude-4-touche-les-pyrenees-atlantiques-pres",
-      "title": "Un séisme de magnitude 4 est ressenti près de Pau",
-      "createdAt": "2026-12-19T04:01:54.968Z",
-      "storyDay": "2026-12-19",
-      "articles": [
-        {
-          "id": "430abf9bcb93",
-          "outletId": "20-minutes",
-          "headline": "Béarn : « Une belle secousse »… Un séisme de magnitude 4 ressenti près de Pau",
-          "url": "https://www.20minutes.fr/planete/4271086-20261219-bearn-belle-secousse-seisme-magnitude-4-ressenti-pres-pau?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-19T10:28:23.000Z",
-          "imageUrl": "https://img.20mn.fr/seBAub3OQs6r-a_suOhv_Sk/1200x768_31-decembre-2025-bener-meriah-aceh-indonesie-un-officier-montre-un-sismographe-enregistrant-la-derniere-activite-du-mont-bur-ni-telong-au-poste-d-observation-des-volcans-agence-geologique-centre-de-volcanologie-et-d-attenuation-des-risques-geologiques-pvmbg-bener-meriah-aceh-indonesie-mercredi-des-tremblements-de-terre-repetes-avec-le-meme-epicentre-mardi-soir-ont-eleve-le-statut-du-mont-bur-ni-telong-2-624-metres-au-dessus-du-niveau-de-la-mer-au-niveau-d-alerte-iii-image-de-credit-muhammad-iqbal-zuma-press-wire-20251231-zip-i115-009-zeus-2512311119",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "02946592a9eb",
-          "outletId": "la-croix",
-          "headline": "« Mes meubles ont bougé » : pourquoi un séisme de magnitude 4 a été ressenti à Pau",
-          "url": "https://www.la-croix.com/societe/mes-meubles-ont-bouge-pourquoi-un-seisme-de-magnitude-4-a-ete-ressenti-a-pau-20261219",
-          "publishedAt": "2026-12-19T09:17:21.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/19/2618312-nicolas-auermaxppp-22052001-illustration-sur-la-vi.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "ae4ea3e36afe",
-          "outletId": "liberation",
-          "headline": "«Mes meubles ont bougé» : un séisme de magnitude 4 ressenti près de Pau",
-          "url": "https://www.liberation.fr/societe/mes-meubles-ont-bouge-un-seisme-de-magnitude-4-ressenti-pres-de-pau-20261219_GKWLRMRLWJAMJBWODNQEXDHUJA/",
-          "publishedAt": "2026-12-19T08:02:27.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "98d23ed8a9e8",
-          "outletId": "le-parisien",
-          "headline": "« Une belle secousse » : un séisme de magnitude 4 ressentie dans le Béarn, près de Pau",
-          "url": "https://www.leparisien.fr/pyrenees-atlantiques-64/une-belle-secousse-un-seisme-de-magnitude-4-ressentie-dans-le-bearn-pres-de-pau-19-12-2026-CERHPL7A5BFK3LWEPAOZ3HOXGE.php",
-          "publishedAt": "2026-12-19T08:01:32.312Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "a1912293b40e",
-          "outletId": "europe-1",
-          "headline": "Un séisme de magnitude 4 ressenti près de Pau",
-          "url": "https://www.europe1.fr/societe/un-seisme-de-magnitude-4-ressenti-pres-de-pau-1261670?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-19T07:38:33.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/19/08/afp_20040224_par2004022407491_v2_highres_marocseismerenassstrasbourg_1_6b26353525248.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "89a2a0ef1730",
-          "outletId": "tf1-info",
-          "headline": "\"Mes meubles ont bougé\" : un séisme de magnitude 4 ressenti près de Pau, dans une zone habituée aux secousses",
-          "url": "https://www.tf1info.fr/environnement-ecologie/artix-lacq-bearn-mes-meubles-ont-bouge-un-seisme-de-magnitude-4-ressenti-pres-de-pau-dans-une-zone-habituee-aux-secousses-2483587.html",
-          "publishedAt": "2026-12-19T06:45:39.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/697/480/pau-pyrenees-coucher-soleil-c2235a-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "33c638a67a72",
-          "outletId": "franceinfo",
-          "headline": "Un séisme de magnitude 4 ressenti dans la nuit près de Pau",
-          "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-4-ressenti-dans-la-nuit-pres-de-pau_8336208.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-19T06:27:12.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/z0TbzcdxOYItSmnS-iPXm3YjnAM/0x0:1024x576/432x243/filters:format(jpg)/2026/12/19/6b2622eb1d756702540651.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "1c082d5dc707",
-          "outletId": "cnews",
-          "headline": "Pyrénées-Atlantiques : un séisme de magnitude 4 enregistré près de Pau",
-          "url": "https://www.cnews.fr/france/2026-12-19/pyrenees-atlantiques-un-seisme-de-magnitude-4-enregistre-pres-de-pau-1975152",
-          "publishedAt": "2026-12-19T06:24:23.000Z",
-          "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/000_1np0si-taille1200_67449ce3d0a99_6b261f7047cbc.jpg?itok=cdIB86kF",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "406a736b63ea",
-          "outletId": "bfmtv",
-          "headline": "Un séisme de magnitude 4 ressenti près de Pau",
-          "url": "https://www.bfmtv.com/environnement/climat/video-un-seisme-de-magnitude-4-ressenti-pres-de-pau_VN-202612190081.html",
-          "publishedAt": "2026-12-19T05:47:16.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7fcccKbuCjWwTUIgZlB3X94pd3w=/0x0:1280x720/800x0/images/Un-seisme-de-magnitude-4-ressenti-pres-de-Pau-2404648.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "184a11a05085",
-          "outletId": "ouest-france",
-          "headline": "Un séisme de magnitude 4 ressenti près de Pau, vendredi soir",
-          "url": "https://www.ouest-france.fr/nouvelle-aquitaine/pau-64000/un-seisme-de-magnitude-4-ressenti-pres-de-pau-7d2777ce-fb58-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-19T03:09:07.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWZhZjZlYmI2YWZlYzI5MDE4ZmIxODk2MjZhNGRiNzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=164f52e3cb91a0df373d9bc7e20c6d6ed973b8e09384dcf47a76f5d0d40c9989",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "51b82f68aff4",
-          "outletId": "le-figaro",
-          "headline": "Pyrénées-Atlantiques : un séisme de magnitude 4,0 enregistré près de Pau",
-          "url": "https://www.lefigaro.fr/actualite-france/pyrenees-atlantiques-un-seisme-de-magnitude-4-0-enregistre-pres-de-pau-20261219",
-          "publishedAt": "2026-12-19T02:18:45.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/19/aa0a5589cabefad41e00c5ddd6a5e382da1531356ee5f48d7f9bf89aacefd22f.jpg",
-          "photoCredit": "ADOBE STOCK",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "7f38fa46be3d",
-      "titledArticleCount": 10,
-      "section": "science",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1797591600000,
-          "end": 1797595200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797595200000,
-          "end": 1797598800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797598800000,
-          "end": 1797602400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797602400000,
-          "end": 1797606000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797606000000,
-          "end": 1797609600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797609600000,
-          "end": 1797613200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797613200000,
-          "end": 1797616800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797616800000,
-          "end": 1797620400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797620400000,
-          "end": 1797624000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797624000000,
-          "end": 1797627600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797627600000,
-          "end": 1797631200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797631200000,
-          "end": 1797634800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797634800000,
-          "end": 1797638400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797638400000,
-          "end": 1797642000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797642000000,
-          "end": 1797645600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797645600000,
-          "end": 1797649200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1797649200000,
-          "end": 1797652800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797652800000,
-          "end": 1797656400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797656400000,
-          "end": 1797660000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797660000000,
-          "end": 1797663600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 2
-          },
-          "total": 3
-        },
-        {
-          "start": 1797663600000,
-          "end": 1797667200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1797667200000,
-          "end": 1797670800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1797670800000,
-          "end": 1797674400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797674400000,
-          "end": 1797678000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Un séisme de magnitude 4 a été enregistré vendredi à 23h56 à une profondeur de quatre kilomètres sur la commune d'Artix.",
-          "Le séisme a provoqué des mouvements de mobilier ressentis par les habitants à une vingtaine de kilomètres de Pau.",
-          "La sismicité régulière dans le bassin de Lacq est liée à l'injection d'eaux usées industrielles dans le sous-sol après l'arrêt de l'extraction de gaz."
-        ],
-        "centre": [
-          "Un tremblement de terre d'une magnitude de 4 s'est produit dans le Béarn vendredi 18 décembre 2026 peu avant minuit.",
-          "La secousse a été localisée à Artix, près du gisement de gaz naturel de Lacq, à une vingtaine de kilomètres de Pau.",
-          "Malgré la fin de l'extraction intensive du gaz en 2013, la zone continue de connaître une forte sismicité avec des meubles qui ont bougé."
-        ],
-        "droite": [
-          "La secousse d'une magnitude de 4,0 a touché le Béarn vendredi soir à 23h56 sur la commune d'Artix.",
-          "Le Réseau national de surveillance sismique a localisé l'épicentre à quatre kilomètres de profondeur près de Pau.",
-          "Les médias rappellent que la région du bassin de Lacq possède un passé d'exploitation gazière et reste sujette à une activité sismique persistante."
-        ]
-      },
-      "differences": [
-        "La gauche met principalement l'accent sur l'origine technique de la sismicité en pointant la responsabilité de l'injection d'eaux usées industrielles.",
-        "Le centre livre un compte-rendu factuel et direct de l'événement en reprenant les témoignages de riverains sur les secousses ressenties.",
-        "La droite insiste sur le contexte géographique et historique du bassin de Lacq tout en documentant précisément l'heure et la profondeur de la secousse."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 10,
-      "summarizedAt": "2026-12-19T10:01:25.269Z"
-    },
-    {
       "id": "af56b94704bd",
       "slug": "la-famille-de-luka-jeune-homme-disparu-a-kehl-exprime-son",
       "title": "Plus de 750 volontaires se mobilisent en Alsace pour retrouver Luka Gaugein, disparu à Kehl",
@@ -26215,6 +25560,410 @@
       "summarizedAt": "2026-12-19T11:01:43.389Z"
     },
     {
+      "id": "7f38fa46be3d",
+      "slug": "un-seisme-de-magnitude-4-touche-les-pyrenees-atlantiques-pres",
+      "title": "Un séisme de magnitude 4 est ressenti près de Pau",
+      "createdAt": "2026-12-19T04:01:54.968Z",
+      "storyDay": "2026-12-19",
+      "articles": [
+        {
+          "id": "430abf9bcb93",
+          "outletId": "20-minutes",
+          "headline": "Béarn : « Une belle secousse »… Un séisme de magnitude 4 ressenti près de Pau",
+          "url": "https://www.20minutes.fr/planete/4271086-20261219-bearn-belle-secousse-seisme-magnitude-4-ressenti-pres-pau?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-19T10:28:23.000Z",
+          "imageUrl": "https://img.20mn.fr/seBAub3OQs6r-a_suOhv_Sk/1200x768_31-decembre-2025-bener-meriah-aceh-indonesie-un-officier-montre-un-sismographe-enregistrant-la-derniere-activite-du-mont-bur-ni-telong-au-poste-d-observation-des-volcans-agence-geologique-centre-de-volcanologie-et-d-attenuation-des-risques-geologiques-pvmbg-bener-meriah-aceh-indonesie-mercredi-des-tremblements-de-terre-repetes-avec-le-meme-epicentre-mardi-soir-ont-eleve-le-statut-du-mont-bur-ni-telong-2-624-metres-au-dessus-du-niveau-de-la-mer-au-niveau-d-alerte-iii-image-de-credit-muhammad-iqbal-zuma-press-wire-20251231-zip-i115-009-zeus-2512311119",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "02946592a9eb",
+          "outletId": "la-croix",
+          "headline": "« Mes meubles ont bougé » : pourquoi un séisme de magnitude 4 a été ressenti à Pau",
+          "url": "https://www.la-croix.com/societe/mes-meubles-ont-bouge-pourquoi-un-seisme-de-magnitude-4-a-ete-ressenti-a-pau-20261219",
+          "publishedAt": "2026-12-19T09:17:21.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2026/12/19/2618312-nicolas-auermaxppp-22052001-illustration-sur-la-vi.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "ae4ea3e36afe",
+          "outletId": "liberation",
+          "headline": "«Mes meubles ont bougé» : un séisme de magnitude 4 ressenti près de Pau",
+          "url": "https://www.liberation.fr/societe/mes-meubles-ont-bouge-un-seisme-de-magnitude-4-ressenti-pres-de-pau-20261219_GKWLRMRLWJAMJBWODNQEXDHUJA/",
+          "publishedAt": "2026-12-19T08:02:27.000Z",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "98d23ed8a9e8",
+          "outletId": "le-parisien",
+          "headline": "« Une belle secousse » : un séisme de magnitude 4 ressentie dans le Béarn, près de Pau",
+          "url": "https://www.leparisien.fr/pyrenees-atlantiques-64/une-belle-secousse-un-seisme-de-magnitude-4-ressentie-dans-le-bearn-pres-de-pau-19-12-2026-CERHPL7A5BFK3LWEPAOZ3HOXGE.php",
+          "publishedAt": "2026-12-19T08:01:32.312Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "a1912293b40e",
+          "outletId": "europe-1",
+          "headline": "Un séisme de magnitude 4 ressenti près de Pau",
+          "url": "https://www.europe1.fr/societe/un-seisme-de-magnitude-4-ressenti-pres-de-pau-1261670?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-19T07:38:33.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/19/08/afp_20040224_par2004022407491_v2_highres_marocseismerenassstrasbourg_1_6b26353525248.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "89a2a0ef1730",
+          "outletId": "tf1-info",
+          "headline": "\"Mes meubles ont bougé\" : un séisme de magnitude 4 ressenti près de Pau, dans une zone habituée aux secousses",
+          "url": "https://www.tf1info.fr/environnement-ecologie/artix-lacq-bearn-mes-meubles-ont-bouge-un-seisme-de-magnitude-4-ressenti-pres-de-pau-dans-une-zone-habituee-aux-secousses-2483587.html",
+          "publishedAt": "2026-12-19T06:45:39.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/697/480/pau-pyrenees-coucher-soleil-c2235a-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "33c638a67a72",
+          "outletId": "franceinfo",
+          "headline": "Un séisme de magnitude 4 ressenti dans la nuit près de Pau",
+          "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-4-ressenti-dans-la-nuit-pres-de-pau_8336208.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-19T06:27:12.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/z0TbzcdxOYItSmnS-iPXm3YjnAM/0x0:1024x576/432x243/filters:format(jpg)/2026/12/19/6b2622eb1d756702540651.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "1c082d5dc707",
+          "outletId": "cnews",
+          "headline": "Pyrénées-Atlantiques : un séisme de magnitude 4 enregistré près de Pau",
+          "url": "https://www.cnews.fr/france/2026-12-19/pyrenees-atlantiques-un-seisme-de-magnitude-4-enregistre-pres-de-pau-1975152",
+          "publishedAt": "2026-12-19T06:24:23.000Z",
+          "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/000_1np0si-taille1200_67449ce3d0a99_6b261f7047cbc.jpg?itok=cdIB86kF",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "406a736b63ea",
+          "outletId": "bfmtv",
+          "headline": "Un séisme de magnitude 4 ressenti près de Pau",
+          "url": "https://www.bfmtv.com/environnement/climat/video-un-seisme-de-magnitude-4-ressenti-pres-de-pau_VN-202612190081.html",
+          "publishedAt": "2026-12-19T05:47:16.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7fcccKbuCjWwTUIgZlB3X94pd3w=/0x0:1280x720/800x0/images/Un-seisme-de-magnitude-4-ressenti-pres-de-Pau-2404648.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "184a11a05085",
+          "outletId": "ouest-france",
+          "headline": "Un séisme de magnitude 4 ressenti près de Pau, vendredi soir",
+          "url": "https://www.ouest-france.fr/nouvelle-aquitaine/pau-64000/un-seisme-de-magnitude-4-ressenti-pres-de-pau-7d2777ce-fb58-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-19T03:09:07.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWZhZjZlYmI2YWZlYzI5MDE4ZmIxODk2MjZhNGRiNzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=164f52e3cb91a0df373d9bc7e20c6d6ed973b8e09384dcf47a76f5d0d40c9989",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "51b82f68aff4",
+          "outletId": "le-figaro",
+          "headline": "Pyrénées-Atlantiques : un séisme de magnitude 4,0 enregistré près de Pau",
+          "url": "https://www.lefigaro.fr/actualite-france/pyrenees-atlantiques-un-seisme-de-magnitude-4-0-enregistre-pres-de-pau-20261219",
+          "publishedAt": "2026-12-19T02:18:45.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/19/aa0a5589cabefad41e00c5ddd6a5e382da1531356ee5f48d7f9bf89aacefd22f.jpg",
+          "photoCredit": "ADOBE STOCK",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "7f38fa46be3d",
+      "titledArticleCount": 10,
+      "section": "science",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1797591600000,
+          "end": 1797595200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797595200000,
+          "end": 1797598800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797598800000,
+          "end": 1797602400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797602400000,
+          "end": 1797606000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797606000000,
+          "end": 1797609600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797609600000,
+          "end": 1797613200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797613200000,
+          "end": 1797616800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797616800000,
+          "end": 1797620400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797620400000,
+          "end": 1797624000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797624000000,
+          "end": 1797627600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797627600000,
+          "end": 1797631200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797631200000,
+          "end": 1797634800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797634800000,
+          "end": 1797638400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797638400000,
+          "end": 1797642000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797642000000,
+          "end": 1797645600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797645600000,
+          "end": 1797649200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1797649200000,
+          "end": 1797652800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797652800000,
+          "end": 1797656400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797656400000,
+          "end": 1797660000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797660000000,
+          "end": 1797663600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 2
+          },
+          "total": 3
+        },
+        {
+          "start": 1797663600000,
+          "end": 1797667200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1797667200000,
+          "end": 1797670800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1797670800000,
+          "end": 1797674400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797674400000,
+          "end": 1797678000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Un séisme de magnitude 4 a été enregistré vendredi à 23h56 à une profondeur de quatre kilomètres sur la commune d'Artix.",
+          "Le séisme a provoqué des mouvements de mobilier ressentis par les habitants à une vingtaine de kilomètres de Pau.",
+          "La sismicité régulière dans le bassin de Lacq est liée à l'injection d'eaux usées industrielles dans le sous-sol après l'arrêt de l'extraction de gaz."
+        ],
+        "centre": [
+          "Un tremblement de terre d'une magnitude de 4 s'est produit dans le Béarn vendredi 18 décembre 2026 peu avant minuit.",
+          "La secousse a été localisée à Artix, près du gisement de gaz naturel de Lacq, à une vingtaine de kilomètres de Pau.",
+          "Malgré la fin de l'extraction intensive du gaz en 2013, la zone continue de connaître une forte sismicité avec des meubles qui ont bougé."
+        ],
+        "droite": [
+          "La secousse d'une magnitude de 4,0 a touché le Béarn vendredi soir à 23h56 sur la commune d'Artix.",
+          "Le Réseau national de surveillance sismique a localisé l'épicentre à quatre kilomètres de profondeur près de Pau.",
+          "Les médias rappellent que la région du bassin de Lacq possède un passé d'exploitation gazière et reste sujette à une activité sismique persistante."
+        ]
+      },
+      "differences": [
+        "La gauche met principalement l'accent sur l'origine technique de la sismicité en pointant la responsabilité de l'injection d'eaux usées industrielles.",
+        "Le centre livre un compte-rendu factuel et direct de l'événement en reprenant les témoignages de riverains sur les secousses ressenties.",
+        "La droite insiste sur le contexte géographique et historique du bassin de Lacq tout en documentant précisément l'heure et la profondeur de la secousse."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 10,
+      "summarizedAt": "2026-12-19T10:01:25.269Z"
+    },
+    {
       "id": "e84eb32845ed",
       "slug": "un-avion-d-air-france-reliant-paris-a-miami-atterrit-en-urgence",
       "title": "Un vol Air France reliant Paris à Miami atterrit en urgence en Islande après une alarme incendie",
@@ -26674,696 +26423,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 13,
       "summarizedAt": "2026-12-19T10:01:25.269Z"
-    },
-    {
-      "id": "dabe1ee82395",
-      "slug": "le-parlement-adopte-definitivement-le-budget-de-l-etat-et-de-la",
-      "title": "Le Parlement adopte définitivement les budgets de l'État et de la Sécurité sociale pour 2027 après le rejet des motions de censure",
-      "createdAt": "2026-12-18T20:01:50.514Z",
-      "storyDay": "2026-12-18",
-      "articles": [
-        {
-          "id": "89ffc07f585f",
-          "outletId": "lexpress",
-          "headline": "Le budget 2027 définitivement adopté après quatre motions de censure rejetées",
-          "url": "https://www.lexpress.fr/economie/politique-economique/le-budget-2027-definitivement-adopte-apres-quatre-motions-de-censure-rejetees-GYEGO6BQK5ALDDSTY65KG64VQE/",
-          "publishedAt": "2026-12-19T13:37:40.000Z",
-          "imageUrl": "https://www.lexpress.fr/resizer/v2/M6OOWLZW6NCCDBWFHMLHP4SOVE.JPG?auth=0d67a185b9103e47578007fcaf1faac91dff4cc689bcc8adf5464c32ce88bf9d&smart=true&width=4678&height=3120",
-          "photoCredit": "REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "66faf2a942d3",
-          "outletId": "bfmtv",
-          "headline": "La location meublée sera plus lourdement taxée l'an prochain, y compris pour les investissements passés: voici ce qui va changer pour les bailleurs privés après l'adoption du budget 2027",
-          "url": "https://www.bfmtv.com/immobilier/investissement-placement/la-location-meublee-sera-plus-lourdement-taxee-l-an-prochain-y-compris-pour-les-investissements-passes-voici-ce-qui-va-changer-pour-les-bailleurs-prives-apres-l-adoption-du-budget-2027_AV-202612190238.html",
-          "publishedAt": "2026-12-19T13:12:12.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vZfuLCqVaiSwc8SZ8SOD2uWFQ9o=/0x24:1280x744/800x0/images/1116983.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "88804ae5c6f2",
-          "outletId": "tf1-info",
-          "headline": "Un budget avant Noël : des économies et des impôts",
-          "url": "https://www.tf1info.fr/economie/videos/video-un-budget-avant-noel-des-economies-et-des-impots-79871-2483639.html",
-          "publishedAt": "2026-12-19T12:45:17.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/576/un-budget-avant-noel-des-economies-et-des-impots-dc9449-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "202ad03dc010",
-          "outletId": "la-croix",
-          "headline": "Budget 2027 : derrière le satisfecit gouvernemental, l’inquiétude des secteurs touchés par les baisses de dépenses",
-          "url": "https://www.la-croix.com/economie/budget-2027-derriere-le-satisfecit-gouvernemental-l-inquietude-des-secteurs-touches-par-les-baisses-de-depenses-20261219",
-          "publishedAt": "2026-12-19T12:26:33.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/19/2618377-le-president-des-chambres-de-commerce-et-d-industr.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "c518dca4c66e",
-          "outletId": "franceinfo",
-          "headline": "Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
-          "url": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-19T08:27:42.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/hffSY9akMp0Mz1py7lsT074qzyE/0x0:1089x612/432x243/filters:format(jpg)/2026/12/19/6b263f56581ca354851206.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "614b81eebba9",
-          "outletId": "europe-1",
-          "headline": "Budget 2027 adopté : en échappant à plusieurs motions de censure, Sébastien Lecornu a tenu son pari",
-          "url": "https://www.europe1.fr/politique/budget-2027-adopte-en-echappant-a-plusieurs-motions-de-censure-sebastien-lecornu-a-tenu-son-pari-1261619?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-19T07:04:00.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/19/07/afp_20261218_hl_xbouzas_3425147_v1_highres_francepoliticsnationalassemblynoconf_1_1_6b2624083dbb3.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "04de521df2e6",
-          "outletId": "bfmtv",
-          "headline": "Budget 2027: Sébastien Lecornu survit à toutes les motions de censure",
-          "url": "https://www.bfmtv.com/politique/video-budget-2027-sebastien-lecornu-survit-a-toutes-les-motions-de-censure_VN-202612190065.html",
-          "publishedAt": "2026-12-19T05:22:18.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7qcKYCrhVoUTbwR57Xk-5brB-vU=/0x0:1280x720/800x0/images/Budget-2027-Sebastien-Lecornu-survit-a-toutes-les-motions-de-censure-2404635.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "2204be7bd5ae",
-          "outletId": "bfmtv",
-          "headline": "Budget 2027: le texte définitivement adopté après le rejet des motions de censure",
-          "url": "https://www.bfmtv.com/politique/video-budget-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure_VN-202612190062.html",
-          "publishedAt": "2026-12-19T05:13:30.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/81jM1uIioGvfTyyncNKKLbkiCPQ=/0x0:1280x720/800x0/images/Budget-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-2404633.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "3d79f021fba7",
-          "outletId": "le-monde",
-          "headline": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
-          "publishedAt": "2026-12-19T04:00:20.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/17/429/0/8000/4000/644/322/60/0/8c9aa1d_upload-1-ehelqmidakbc-jmug261216079.jpg",
-          "photoCredit": "JULIEN MUGUET POUR « LE MONDE »",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "5eae593d0cd0",
-          "outletId": "franceinfo",
-          "headline": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
-          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-18T23:04:54.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/iOYBy9CbyF1mkxAgN4RqJUZP4gY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/18/6b24f87c8ffbc953788811.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "2e4e713600c8",
-          "outletId": "le-figaro",
-          "headline": "Budget 2027 : votre député a-t-il voté les quatre dernières motions de censure ?",
-          "url": "https://www.lefigaro.fr/politique/budget-2027-votre-depute-a-t-il-vote-les-quatre-dernieres-motions-de-censure-20261218",
-          "publishedAt": "2026-12-18T22:13:58.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/17/311393ba288a1869bd94659437d5292f7234c4cbed86da0a0fc9d3d13add8d0a.jpg",
-          "photoCredit": "Benoit Tessier / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "4e5ccb325bda",
-          "outletId": "bfmtv",
-          "headline": "État et Sécu : les budgets définitivement adoptés - 18/12",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-etat-et-secu-les-budgets-definitivement-adoptes-18-12_VN-202612180875.html",
-          "publishedAt": "2026-12-18T21:34:42.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4ul1W0Q--qFNe1c6qxyV7DDzy6Y=/0x0:1280x720/800x0/images/Etat-et-Secu-les-budgets-definitivement-adoptes-18-12-2404587.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "77904ed839ba",
-          "outletId": "tf1-info",
-          "headline": "Toutes les motions de censure rejetées, le budget 2027 définitivement adopté",
-          "url": "https://www.tf1info.fr/politique/videos/video-toutes-les-motions-de-censure-rejetees-le-budget-2027-definitivement-adopte-22953-2483573.html",
-          "publishedAt": "2026-12-18T21:10:08.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/576/toutes-les-motions-de-censure-rejetees-le-budget-2027-definitivement-adopte-b9226a-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "fbba4d6f9f71",
-          "outletId": "bfmtv",
-          "headline": "2027: les budgets de la Sécurité sociale et de l'État définitivement adoptés",
-          "url": "https://www.bfmtv.com/politique/video-2027-les-budgets-de-la-securite-sociale-et-de-l-etat-definitivement-adoptes_VN-202612180858.html",
-          "publishedAt": "2026-12-18T21:06:09.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/906f6ll63oK0DMBua3CnXUdwzfU=/0x0:1280x720/800x0/images/2027-les-budgets-de-la-Securite-sociale-et-de-l-Etat-definitivement-adoptes-2404578.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "2b11d4115e29",
-          "outletId": "le-parisien",
-          "headline": "Le budget de l’État et celui de la Sécurité sociale pour 2027 définitivement adoptés à l’Assemblée nationale, les dernières motions de censure rejetées",
-          "url": "https://www.leparisien.fr/politique/le-budget-de-letat-et-celui-de-la-securite-sociale-pour-2027-definitivement-adoptes-a-lassemblee-nationale-les-dernieres-motions-de-censure-rejetees-18-12-2026-ZDG43IIQQ5G5PAK6YZA564NGO4.php",
-          "publishedAt": "2026-12-18T21:01:37.534Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "8a7bd826cf53",
-          "outletId": "humanite",
-          "headline": "Budgets 2027 : un passage en force anti-social sous l’égide du RN",
-          "url": "https://www.humanite.fr/politique/article-49-3/budgets-2027-un-passage-en-force-anti-social-sous-legide-du-rn",
-          "publishedAt": "2026-12-18T20:54:51.000Z",
-          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_E2XX2BB.jpg?w=1200",
-          "frontPage": false,
-          "kind": "opinion",
-          "section": "politics"
-        },
-        {
-          "id": "62a4e1cf11f1",
-          "outletId": "bfmtv",
-          "headline": "Après la Sécurité sociale, le projet de loi de finances pour 2027 a lui aussi été définitivement adopté après le rejet de la dernière motion de censure à l'Assemblée",
-          "url": "https://www.bfmtv.com/politique/video-apres-la-securite-sociale-le-projet-de-loi-de-finances-pour-2027-a-lui-aussi-ete-definitivement-adopte-apres-le-rejet-de-la-derniere-motion-de-censure-a-l-assemblee_VN-202612180851.html",
-          "publishedAt": "2026-12-18T20:50:47.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/f-9VHlE_ZWuQ187v_Io6eNpLz6o=/0x0:1280x720/800x0/images/Apres-la-Securite-sociale-le-projet-de-loi-de-finances-pour-2027-a-lui-aussi-ete-definitivement-adopte-apres-le-rejet-de-la-derniere-motion-de-censure-a-l-Assemblee-2404573.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "24f3b0675487",
-          "outletId": "liberation",
-          "headline": "Budget 2027 définitivement adopté : Sébastien Lecornu gagne son pari grâce au RN",
-          "url": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/",
-          "publishedAt": "2026-12-18T20:43:08.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "7dfe8583d5a9",
-          "outletId": "bfmtv",
-          "headline": "Les budgets de l'État et de la Sécurité sociale définitivement adoptés après le rejet des quatre dernières motions de censure à l'Assemblée nationale",
-          "url": "https://www.bfmtv.com/politique/parlement/les-budgets-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes-apres-le-rejet-des-quatre-dernieres-motions-de-censure-a-l-assemblee-nationale_AN-202612180848.html",
-          "publishedAt": "2026-12-18T20:37:29.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3lvqfEYQ0emC5QOn-wXi8tIaYx4=/0x40:768x472/800x0/images/L-hemicycle-de-l-Assemblee-nationale-le-8-decembre-2026-a-Paris-2398897.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "aa3147525efe",
-          "outletId": "ouest-france",
-          "headline": "Les ultimes motions de censures contre le gouvernement rejetées à l’Assemblée, le budget 2027 est désormais définitivement adopté",
-          "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-18T20:36:30.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDNlYWE0OWNkZTdlM2ZiZmM0MDZmNWQ0NDAxODNkZDk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6128e2d94edd78a3981b28845d6f53c2feb0c1a8a8955ef440fad47d22e5ee2c",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "99250f55b86b",
-          "outletId": "rfi",
-          "headline": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
-          "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
-          "publishedAt": "2026-12-18T20:32:59.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/1caf7c6a-fb22-11f1-b451-c96e65c7c051/w:1024/p:16x9/AFP-20261218-HL-XBOUZAS-3425147-v1-HighRes-FrancePoliticsNationalAssemblyNoConf.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "70af9cb3ab93",
-          "outletId": "huffpost",
-          "headline": "Le budget 2027 est adopté : une victoire en demi-teinte pour Sébastien Lecornu",
-          "url": "https://www.huffingtonpost.fr/politique/article/le-budget-2027-est-adopte-une-victoire-en-demi-teinte-pour-sebastien-lecornu_375554.html",
-          "publishedAt": "2026-12-18T20:31:50.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2026/12/18/0/0/7619/4285/0/0/60/0/8ecd26e_upload-1-txjgcf3k4eyb-afp-20261214-e2fx4cj-v1-highres-francepoliticsgovernmentparliamentbudget.jpg",
-          "photoCredit": "LOU BENOIST / AFP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "e8c546eaea3a",
-          "outletId": "le-monde",
-          "headline": "EN DIRECT, présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
-          "publishedAt": "2026-12-18T20:26:41.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/17/441/0/8000/4000/644/322/60/0/1d68c5d_upload-1-jpgeevhqqdy4-jmug261216072.jpg",
-          "photoCredit": "JULIEN MUGUET POUR « LE MONDE »",
-          "frontPage": false,
-          "kind": "live",
-          "section": "politics"
-        },
-        {
-          "id": "32c7eb90bf6f",
-          "outletId": "bfmtv",
-          "headline": "Le budget de l'État pour 2027 définitivement adopté, après celui de la Sécurité sociale",
-          "url": "https://www.bfmtv.com/politique/video-le-budget-de-l-etat-pour-2027-definitivement-adopte-apres-celui-de-la-securite-sociale_VN-202612180843.html",
-          "publishedAt": "2026-12-18T20:25:09.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cGiHD5GFCxhPfQWNoc0rStM1CG4=/0x0:1280x720/800x0/images/Le-budget-de-l-Etat-pour-2027-definitivement-adopte-apres-celui-de-la-Securite-sociale-2404564.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "7bc856285ec2",
-          "outletId": "le-monde",
-          "headline": "Budget 2027 : le détail mesure par mesure des textes adoptés définitivement par le Parlement",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/18/budget-2027-le-detail-mesure-par-mesure-des-textes-adoptes-definitivement-par-le-parlement_6822890_4355770.html",
-          "publishedAt": "2026-12-18T20:23:34.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/17/666/0/8000/4000/644/322/60/0/e1025c5_upload-1-endbmfrbhf1a-jmug261216075.jpg",
-          "photoCredit": "JULIEN MUGUET POUR « LE MONDE »",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "56ed99e723f9",
-          "outletId": "lopinion",
-          "headline": "Budget 2027 : les motions de censure repoussées, les textes définitivement adoptés",
-          "url": "https://www.lopinion.fr/politique/budget-2027-les-motions-de-censure-repoussees-les-textes-definitivement-adoptes",
-          "publishedAt": "2026-12-18T20:23:28.000Z",
-          "imageUrl": "https://beymedias.brightspotcdn.com/29/5e/c7d9e0e940fba63be1b38d07e962/sipa-01328221-000080.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "40f9c48595c4",
-          "outletId": "france-24",
-          "headline": "Adoption définitive des textes budgétaires par l'Assemblée après le rejet des motions de censure",
-          "url": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
-          "publishedAt": "2026-12-18T20:22:56.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "b630906e9bf6",
-          "outletId": "le-figaro",
-          "headline": "Après deux mois de blocage parlementaire, les budgets de l’État et de la Sécu définitivement adoptés",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/apres-deux-mois-de-blocage-parlementaire-les-budgets-de-l-etat-et-de-la-secu-definitivement-adoptes-20261218",
-          "publishedAt": "2026-12-18T20:20:33.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/18/9c9734e788fb47f68a1692862d30f23ea5bcadc9d6bbaf8d207af950c3816d5b.jpg",
-          "photoCredit": "Benoit Tessier / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "9af9b1cd7c24",
-          "outletId": "cnews",
-          "headline": "Assemblée : le budget de l'Etat 2027 définitivement adopté, après celui de la Sécurité sociale",
-          "url": "https://www.cnews.fr/france/2026-12-18/assemblee-le-budget-de-letat-2027-definitivement-adopte-apres-celui-de-la",
-          "publishedAt": "2026-12-18T20:06:51.000Z",
-          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-14t091603z_644618511_rc2l7pavxdrp_rtrmadp_3_france-budget_6b25a6c430865.jpg?h=8b941e0e&itok=GTtPfhSh",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "45460dc403a4",
-          "outletId": "la-croix",
-          "headline": "Budget de la Sécurité sociale 2027 : le texte définitivement adopté après le rejet des motions de censure",
-          "url": "https://www.la-croix.com/politique/budget-de-la-securite-sociale-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-20261218",
-          "publishedAt": "2026-12-18T20:04:47.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/18/2618110-sebastien-lecornu-a-l-assemblee-nationale-ou-le-bu.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "f7c4dbab3610",
-          "outletId": "bfmtv",
-          "headline": "Le budget de la Sécurité sociale pour 2027 définitivement adopté",
-          "url": "https://www.bfmtv.com/politique/video-le-budget-de-la-securite-sociale-pour-2027-definitivement-adopte_VN-202612180835.html",
-          "publishedAt": "2026-12-18T20:04:28.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Z6fx7NC2pJCrTvIDbQcZnxBuI-s=/0x0:1280x720/800x0/images/Le-budget-de-la-Securite-sociale-pour-2027-definitivement-adopte-2404558.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "3adda527df8c",
-          "outletId": "challenges",
-          "headline": "Face à une adoption du budget 2027 inévitable, Sébastien Lecornu défend une copie « sincère », la gauche l’accuse de préparer l'« austérité »",
-          "url": " https://www.challenges.fr/politique/face-a-une-adoption-du-budget-2027-inevitable-sebastien-lecornu-defend-une-copie-sincere-la-gauche-laccuse-de-preparer-l-austerite_647709 ",
-          "publishedAt": "2026-12-18T20:00:00.000Z",
-          "imageUrl": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66781.HR_0.jpg%3FVersionId%3DCmHqSWHQAHABaHBKty3mUXadWHJ6lTRZ",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "5728bfb3dabb",
-          "outletId": "europe-1",
-          "headline": "Le budget de la Sécurité sociale pour 2027 définitivement adopté, après le rejet des dernières motions de censure",
-          "url": "https://www.europe1.fr/politique/le-budget-de-la-securite-sociale-pour-2027-definitivement-adopte-apres-le-rejet-des-dernieres-motions-de-censure-1261457?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-18T19:51:51.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Assembl%C3%A9e%20nationale/henrique_campos_hans_lucas_hans_lucas_via_afp_696a684640f37.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "cbfe8ddc637c",
-          "outletId": "europe-1",
-          "headline": "Les budgets de l'Etat et de la Sécurité sociale définitivement adoptés après quatre motions de censure rejetées",
-          "url": "https://www.europe1.fr/politique/les-budgets-de-letat-et-de-la-securite-sociale-definitivement-adoptes-apres-quatre-motions-de-censure-rejetees-1261457?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-18T19:51:51.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Assembl%C3%A9e%20nationale/henrique_campos_hans_lucas_hans_lucas_via_afp_696a684640f37.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "66741d504f14",
-          "outletId": "liberation",
-          "headline": "EN DIRECT – Budget 2027 : le PLFSS définitivement adopté après le rejet d’une deuxième motion de censure",
-          "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
-          "publishedAt": "2026-12-18T19:49:37.000Z",
-          "frontPage": false,
-          "kind": "live",
-          "section": "politics"
-        },
-        {
-          "id": "3bffc96e2142",
-          "outletId": "le-figaro",
-          "headline": "EN DIRECT - Budget de la Sécu : la motion de censure du PS rejetée par les députés, le texte définitivement adopté",
-          "url": "https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218",
-          "publishedAt": "2026-12-18T19:48:59.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/18/3b7969da27d766456d8c364cf5c79c862b31674a805e49d6909b2ab701a1ba58.jpg",
-          "photoCredit": "Benoît TESSIER / REUTERS",
-          "frontPage": false,
-          "kind": "live",
-          "section": "politics",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "5cdfcbe80840",
-      "titledArticleCount": 36,
-      "section": "politics",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1797602400000,
-          "end": 1797606000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797606000000,
-          "end": 1797609600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797609600000,
-          "end": 1797613200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797613200000,
-          "end": 1797616800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797616800000,
-          "end": 1797620400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797620400000,
-          "end": 1797624000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 3
-          },
-          "total": 4
-        },
-        {
-          "start": 1797624000000,
-          "end": 1797627600000,
-          "counts": {
-            "gauche": 5,
-            "centre": 9,
-            "droite": 3
-          },
-          "total": 17
-        },
-        {
-          "start": 1797627600000,
-          "end": 1797631200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 3,
-            "droite": 1
-          },
-          "total": 4
-        },
-        {
-          "start": 1797631200000,
-          "end": 1797634800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1797634800000,
-          "end": 1797638400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797638400000,
-          "end": 1797642000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797642000000,
-          "end": 1797645600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797645600000,
-          "end": 1797649200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797649200000,
-          "end": 1797652800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797652800000,
-          "end": 1797656400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797656400000,
-          "end": 1797660000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1797660000000,
-          "end": 1797663600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797663600000,
-          "end": 1797667200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1797667200000,
-          "end": 1797670800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797670800000,
-          "end": 1797674400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797674400000,
-          "end": 1797678000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797678000000,
-          "end": 1797681600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797681600000,
-          "end": 1797685200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1797685200000,
-          "end": 1797688800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés à l'Assemblée nationale après le rejet des quatre motions de censure déposées par la gauche.",
-          "Le Premier ministre Sébastien Lecornu a atteint son objectif budgétaire grâce à la clémence et à la non-participation du Rassemblement national aux votes de censure.",
-          "L'Humanité et Libération qualifient cette adoption de passage en force anti-social et de victoire en demi-teinte marquée par des mesures d'austérité.",
-          "Le Monde note que Sébastien Lecornu saisira le Conseil constitutionnel concernant certaines mesures rétroactives du projet de loi de financement de la Sécurité sociale."
-        ],
-        "centre": [
-          "Le Parlement a définitivement adopté les budgets de l'État et de la Sécurité sociale pour 2027 suite au rejet des dernières motions de censure à l'Assemblée nationale.",
-          "Près de 60 milliards d'euros d'économies sont prévus afin de ramener le déficit public à 5 % du PIB en 2027.",
-          "Le ministre de l'Économie Roland Lescure a salué un budget équilibré et ambitieux qui permet de rassurer les marchés financiers.",
-          "Le statut fiscal de la location meublée non professionnelle est modifié avec un amortissement limité à 10 000 euros par an pour les bailleurs privés."
-        ],
-        "droite": [
-          "Sébastien Lecornu a fait adopter les budgets de l'État et de la Sécurité sociale pour 2027 avant les fêtes de fin d'année, une première depuis 2024.",
-          "Le texte intègre notamment une baisse de l'abattement fiscal pour les retraités ainsi que le gel des APL et de la prime d'activité.",
-          "Le Conseil constitutionnel doit se prononcer sur les textes avant leur promulgation prévue d'ici le 31 décembre.",
-          "Le Figaro souligne l'existence de tensions avec la droite sénatoriale tout au long de ce marathon parlementaire."
-        ]
-      },
-      "differences": [
-        "La gauche insiste lourdement sur la nature anti-sociale des coupes budgétaires et impute le succès du Premier ministre à une compromission avec le Rassemblement national.",
-        "Le centre adopte un ton neutre et institutionnel en détaillant les mesures concrètes du budget et les déclarations gouvernementales sur la raréfaction du déficit.",
-        "La droite met en avant la performance politique de Sébastien Lecornu d'avoir bouclé le budget avant Noël tout en mentionnant les difficultés relationnelles avec les sénateurs."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 36,
-      "summarizedAt": "2026-12-19T14:01:35.999Z"
     },
     {
       "id": "5a4fc9bf39e1",
@@ -31797,6 +30856,1048 @@
       "summarizedAt": "2026-12-19T11:01:43.389Z"
     },
     {
+      "id": "dabe1ee82395",
+      "slug": "le-parlement-adopte-definitivement-le-budget-de-l-etat-et-de-la",
+      "title": "Le Parlement adopte définitivement les budgets de l'État et de la Sécurité sociale pour 2027 après le rejet des motions de censure",
+      "createdAt": "2026-12-18T20:01:50.514Z",
+      "storyDay": "2026-12-18",
+      "articles": [
+        {
+          "id": "89ffc07f585f",
+          "outletId": "lexpress",
+          "headline": "Le budget 2027 définitivement adopté après quatre motions de censure rejetées",
+          "url": "https://www.lexpress.fr/economie/politique-economique/le-budget-2027-definitivement-adopte-apres-quatre-motions-de-censure-rejetees-GYEGO6BQK5ALDDSTY65KG64VQE/",
+          "publishedAt": "2026-12-19T13:37:40.000Z",
+          "imageUrl": "https://www.lexpress.fr/resizer/v2/M6OOWLZW6NCCDBWFHMLHP4SOVE.JPG?auth=0d67a185b9103e47578007fcaf1faac91dff4cc689bcc8adf5464c32ce88bf9d&smart=true&width=4678&height=3120",
+          "photoCredit": "REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "66faf2a942d3",
+          "outletId": "bfmtv",
+          "headline": "La location meublée sera plus lourdement taxée l'an prochain, y compris pour les investissements passés: voici ce qui va changer pour les bailleurs privés après l'adoption du budget 2027",
+          "url": "https://www.bfmtv.com/immobilier/investissement-placement/la-location-meublee-sera-plus-lourdement-taxee-l-an-prochain-y-compris-pour-les-investissements-passes-voici-ce-qui-va-changer-pour-les-bailleurs-prives-apres-l-adoption-du-budget-2027_AV-202612190238.html",
+          "publishedAt": "2026-12-19T13:12:12.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vZfuLCqVaiSwc8SZ8SOD2uWFQ9o=/0x24:1280x744/800x0/images/1116983.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "economy"
+        },
+        {
+          "id": "88804ae5c6f2",
+          "outletId": "tf1-info",
+          "headline": "Un budget avant Noël : des économies et des impôts",
+          "url": "https://www.tf1info.fr/economie/videos/video-un-budget-avant-noel-des-economies-et-des-impots-79871-2483639.html",
+          "publishedAt": "2026-12-19T12:45:17.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/576/un-budget-avant-noel-des-economies-et-des-impots-dc9449-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "202ad03dc010",
+          "outletId": "la-croix",
+          "headline": "Budget 2027 : derrière le satisfecit gouvernemental, l’inquiétude des secteurs touchés par les baisses de dépenses",
+          "url": "https://www.la-croix.com/economie/budget-2027-derriere-le-satisfecit-gouvernemental-l-inquietude-des-secteurs-touches-par-les-baisses-de-depenses-20261219",
+          "publishedAt": "2026-12-19T12:26:33.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2026/12/19/2618377-le-president-des-chambres-de-commerce-et-d-industr.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "economy"
+        },
+        {
+          "id": "c518dca4c66e",
+          "outletId": "franceinfo",
+          "headline": "Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
+          "url": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-19T08:27:42.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/hffSY9akMp0Mz1py7lsT074qzyE/0x0:1089x612/432x243/filters:format(jpg)/2026/12/19/6b263f56581ca354851206.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "economy"
+        },
+        {
+          "id": "614b81eebba9",
+          "outletId": "europe-1",
+          "headline": "Budget 2027 adopté : en échappant à plusieurs motions de censure, Sébastien Lecornu a tenu son pari",
+          "url": "https://www.europe1.fr/politique/budget-2027-adopte-en-echappant-a-plusieurs-motions-de-censure-sebastien-lecornu-a-tenu-son-pari-1261619?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-19T07:04:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/19/07/afp_20261218_hl_xbouzas_3425147_v1_highres_francepoliticsnationalassemblynoconf_1_1_6b2624083dbb3.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "04de521df2e6",
+          "outletId": "bfmtv",
+          "headline": "Budget 2027: Sébastien Lecornu survit à toutes les motions de censure",
+          "url": "https://www.bfmtv.com/politique/video-budget-2027-sebastien-lecornu-survit-a-toutes-les-motions-de-censure_VN-202612190065.html",
+          "publishedAt": "2026-12-19T05:22:18.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7qcKYCrhVoUTbwR57Xk-5brB-vU=/0x0:1280x720/800x0/images/Budget-2027-Sebastien-Lecornu-survit-a-toutes-les-motions-de-censure-2404635.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "2204be7bd5ae",
+          "outletId": "bfmtv",
+          "headline": "Budget 2027: le texte définitivement adopté après le rejet des motions de censure",
+          "url": "https://www.bfmtv.com/politique/video-budget-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure_VN-202612190062.html",
+          "publishedAt": "2026-12-19T05:13:30.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/81jM1uIioGvfTyyncNKKLbkiCPQ=/0x0:1280x720/800x0/images/Budget-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-2404633.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "3d79f021fba7",
+          "outletId": "le-monde",
+          "headline": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+          "publishedAt": "2026-12-19T04:00:20.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/17/429/0/8000/4000/644/322/60/0/8c9aa1d_upload-1-ehelqmidakbc-jmug261216079.jpg",
+          "photoCredit": "JULIEN MUGUET POUR « LE MONDE »",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
+        {
+          "id": "5eae593d0cd0",
+          "outletId": "franceinfo",
+          "headline": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
+          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-18T23:04:54.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/iOYBy9CbyF1mkxAgN4RqJUZP4gY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/18/6b24f87c8ffbc953788811.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "2e4e713600c8",
+          "outletId": "le-figaro",
+          "headline": "Budget 2027 : votre député a-t-il voté les quatre dernières motions de censure ?",
+          "url": "https://www.lefigaro.fr/politique/budget-2027-votre-depute-a-t-il-vote-les-quatre-dernieres-motions-de-censure-20261218",
+          "publishedAt": "2026-12-18T22:13:58.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/17/311393ba288a1869bd94659437d5292f7234c4cbed86da0a0fc9d3d13add8d0a.jpg",
+          "photoCredit": "Benoit Tessier / REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
+        {
+          "id": "4e5ccb325bda",
+          "outletId": "bfmtv",
+          "headline": "État et Sécu : les budgets définitivement adoptés - 18/12",
+          "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-etat-et-secu-les-budgets-definitivement-adoptes-18-12_VN-202612180875.html",
+          "publishedAt": "2026-12-18T21:34:42.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4ul1W0Q--qFNe1c6qxyV7DDzy6Y=/0x0:1280x720/800x0/images/Etat-et-Secu-les-budgets-definitivement-adoptes-18-12-2404587.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "77904ed839ba",
+          "outletId": "tf1-info",
+          "headline": "Toutes les motions de censure rejetées, le budget 2027 définitivement adopté",
+          "url": "https://www.tf1info.fr/politique/videos/video-toutes-les-motions-de-censure-rejetees-le-budget-2027-definitivement-adopte-22953-2483573.html",
+          "publishedAt": "2026-12-18T21:10:08.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/576/toutes-les-motions-de-censure-rejetees-le-budget-2027-definitivement-adopte-b9226a-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "fbba4d6f9f71",
+          "outletId": "bfmtv",
+          "headline": "2027: les budgets de la Sécurité sociale et de l'État définitivement adoptés",
+          "url": "https://www.bfmtv.com/politique/video-2027-les-budgets-de-la-securite-sociale-et-de-l-etat-definitivement-adoptes_VN-202612180858.html",
+          "publishedAt": "2026-12-18T21:06:09.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/906f6ll63oK0DMBua3CnXUdwzfU=/0x0:1280x720/800x0/images/2027-les-budgets-de-la-Securite-sociale-et-de-l-Etat-definitivement-adoptes-2404578.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "2b11d4115e29",
+          "outletId": "le-parisien",
+          "headline": "Le budget de l’État et celui de la Sécurité sociale pour 2027 définitivement adoptés à l’Assemblée nationale, les dernières motions de censure rejetées",
+          "url": "https://www.leparisien.fr/politique/le-budget-de-letat-et-celui-de-la-securite-sociale-pour-2027-definitivement-adoptes-a-lassemblee-nationale-les-dernieres-motions-de-censure-rejetees-18-12-2026-ZDG43IIQQ5G5PAK6YZA564NGO4.php",
+          "publishedAt": "2026-12-18T21:01:37.534Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "8a7bd826cf53",
+          "outletId": "humanite",
+          "headline": "Budgets 2027 : un passage en force anti-social sous l’égide du RN",
+          "url": "https://www.humanite.fr/politique/article-49-3/budgets-2027-un-passage-en-force-anti-social-sous-legide-du-rn",
+          "publishedAt": "2026-12-18T20:54:51.000Z",
+          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_E2XX2BB.jpg?w=1200",
+          "frontPage": false,
+          "kind": "opinion",
+          "section": "politics"
+        },
+        {
+          "id": "62a4e1cf11f1",
+          "outletId": "bfmtv",
+          "headline": "Après la Sécurité sociale, le projet de loi de finances pour 2027 a lui aussi été définitivement adopté après le rejet de la dernière motion de censure à l'Assemblée",
+          "url": "https://www.bfmtv.com/politique/video-apres-la-securite-sociale-le-projet-de-loi-de-finances-pour-2027-a-lui-aussi-ete-definitivement-adopte-apres-le-rejet-de-la-derniere-motion-de-censure-a-l-assemblee_VN-202612180851.html",
+          "publishedAt": "2026-12-18T20:50:47.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/f-9VHlE_ZWuQ187v_Io6eNpLz6o=/0x0:1280x720/800x0/images/Apres-la-Securite-sociale-le-projet-de-loi-de-finances-pour-2027-a-lui-aussi-ete-definitivement-adopte-apres-le-rejet-de-la-derniere-motion-de-censure-a-l-Assemblee-2404573.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "24f3b0675487",
+          "outletId": "liberation",
+          "headline": "Budget 2027 définitivement adopté : Sébastien Lecornu gagne son pari grâce au RN",
+          "url": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/",
+          "publishedAt": "2026-12-18T20:43:08.000Z",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "7dfe8583d5a9",
+          "outletId": "bfmtv",
+          "headline": "Les budgets de l'État et de la Sécurité sociale définitivement adoptés après le rejet des quatre dernières motions de censure à l'Assemblée nationale",
+          "url": "https://www.bfmtv.com/politique/parlement/les-budgets-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes-apres-le-rejet-des-quatre-dernieres-motions-de-censure-a-l-assemblee-nationale_AN-202612180848.html",
+          "publishedAt": "2026-12-18T20:37:29.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3lvqfEYQ0emC5QOn-wXi8tIaYx4=/0x40:768x472/800x0/images/L-hemicycle-de-l-Assemblee-nationale-le-8-decembre-2026-a-Paris-2398897.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "aa3147525efe",
+          "outletId": "ouest-france",
+          "headline": "Les ultimes motions de censures contre le gouvernement rejetées à l’Assemblée, le budget 2027 est désormais définitivement adopté",
+          "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-18T20:36:30.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDNlYWE0OWNkZTdlM2ZiZmM0MDZmNWQ0NDAxODNkZDk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6128e2d94edd78a3981b28845d6f53c2feb0c1a8a8955ef440fad47d22e5ee2c",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
+        {
+          "id": "99250f55b86b",
+          "outletId": "rfi",
+          "headline": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
+          "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
+          "publishedAt": "2026-12-18T20:32:59.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/1caf7c6a-fb22-11f1-b451-c96e65c7c051/w:1024/p:16x9/AFP-20261218-HL-XBOUZAS-3425147-v1-HighRes-FrancePoliticsNationalAssemblyNoConf.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "70af9cb3ab93",
+          "outletId": "huffpost",
+          "headline": "Le budget 2027 est adopté : une victoire en demi-teinte pour Sébastien Lecornu",
+          "url": "https://www.huffingtonpost.fr/politique/article/le-budget-2027-est-adopte-une-victoire-en-demi-teinte-pour-sebastien-lecornu_375554.html",
+          "publishedAt": "2026-12-18T20:31:50.000Z",
+          "imageUrl": "https://focus.huffingtonpost.fr/2026/12/18/0/0/7619/4285/0/0/60/0/8ecd26e_upload-1-txjgcf3k4eyb-afp-20261214-e2fx4cj-v1-highres-francepoliticsgovernmentparliamentbudget.jpg",
+          "photoCredit": "LOU BENOIST / AFP",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "e8c546eaea3a",
+          "outletId": "le-monde",
+          "headline": "EN DIRECT, présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
+          "publishedAt": "2026-12-18T20:26:41.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/17/441/0/8000/4000/644/322/60/0/1d68c5d_upload-1-jpgeevhqqdy4-jmug261216072.jpg",
+          "photoCredit": "JULIEN MUGUET POUR « LE MONDE »",
+          "frontPage": false,
+          "kind": "live",
+          "section": "politics"
+        },
+        {
+          "id": "32c7eb90bf6f",
+          "outletId": "bfmtv",
+          "headline": "Le budget de l'État pour 2027 définitivement adopté, après celui de la Sécurité sociale",
+          "url": "https://www.bfmtv.com/politique/video-le-budget-de-l-etat-pour-2027-definitivement-adopte-apres-celui-de-la-securite-sociale_VN-202612180843.html",
+          "publishedAt": "2026-12-18T20:25:09.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cGiHD5GFCxhPfQWNoc0rStM1CG4=/0x0:1280x720/800x0/images/Le-budget-de-l-Etat-pour-2027-definitivement-adopte-apres-celui-de-la-Securite-sociale-2404564.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "7bc856285ec2",
+          "outletId": "le-monde",
+          "headline": "Budget 2027 : le détail mesure par mesure des textes adoptés définitivement par le Parlement",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/18/budget-2027-le-detail-mesure-par-mesure-des-textes-adoptes-definitivement-par-le-parlement_6822890_4355770.html",
+          "publishedAt": "2026-12-18T20:23:34.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/17/666/0/8000/4000/644/322/60/0/e1025c5_upload-1-endbmfrbhf1a-jmug261216075.jpg",
+          "photoCredit": "JULIEN MUGUET POUR « LE MONDE »",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
+        {
+          "id": "56ed99e723f9",
+          "outletId": "lopinion",
+          "headline": "Budget 2027 : les motions de censure repoussées, les textes définitivement adoptés",
+          "url": "https://www.lopinion.fr/politique/budget-2027-les-motions-de-censure-repoussees-les-textes-definitivement-adoptes",
+          "publishedAt": "2026-12-18T20:23:28.000Z",
+          "imageUrl": "https://beymedias.brightspotcdn.com/29/5e/c7d9e0e940fba63be1b38d07e962/sipa-01328221-000080.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "40f9c48595c4",
+          "outletId": "france-24",
+          "headline": "Adoption définitive des textes budgétaires par l'Assemblée après le rejet des motions de censure",
+          "url": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+          "publishedAt": "2026-12-18T20:22:56.000Z",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "b630906e9bf6",
+          "outletId": "le-figaro",
+          "headline": "Après deux mois de blocage parlementaire, les budgets de l’État et de la Sécu définitivement adoptés",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/apres-deux-mois-de-blocage-parlementaire-les-budgets-de-l-etat-et-de-la-secu-definitivement-adoptes-20261218",
+          "publishedAt": "2026-12-18T20:20:33.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/18/9c9734e788fb47f68a1692862d30f23ea5bcadc9d6bbaf8d207af950c3816d5b.jpg",
+          "photoCredit": "Benoit Tessier / REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics",
+          "everFrontPage": true
+        },
+        {
+          "id": "9af9b1cd7c24",
+          "outletId": "cnews",
+          "headline": "Assemblée : le budget de l'Etat 2027 définitivement adopté, après celui de la Sécurité sociale",
+          "url": "https://www.cnews.fr/france/2026-12-18/assemblee-le-budget-de-letat-2027-definitivement-adopte-apres-celui-de-la",
+          "publishedAt": "2026-12-18T20:06:51.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-14t091603z_644618511_rc2l7pavxdrp_rtrmadp_3_france-budget_6b25a6c430865.jpg?h=8b941e0e&itok=GTtPfhSh",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "45460dc403a4",
+          "outletId": "la-croix",
+          "headline": "Budget de la Sécurité sociale 2027 : le texte définitivement adopté après le rejet des motions de censure",
+          "url": "https://www.la-croix.com/politique/budget-de-la-securite-sociale-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-20261218",
+          "publishedAt": "2026-12-18T20:04:47.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2026/12/18/2618110-sebastien-lecornu-a-l-assemblee-nationale-ou-le-bu.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "f7c4dbab3610",
+          "outletId": "bfmtv",
+          "headline": "Le budget de la Sécurité sociale pour 2027 définitivement adopté",
+          "url": "https://www.bfmtv.com/politique/video-le-budget-de-la-securite-sociale-pour-2027-definitivement-adopte_VN-202612180835.html",
+          "publishedAt": "2026-12-18T20:04:28.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Z6fx7NC2pJCrTvIDbQcZnxBuI-s=/0x0:1280x720/800x0/images/Le-budget-de-la-Securite-sociale-pour-2027-definitivement-adopte-2404558.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "3adda527df8c",
+          "outletId": "challenges",
+          "headline": "Face à une adoption du budget 2027 inévitable, Sébastien Lecornu défend une copie « sincère », la gauche l’accuse de préparer l'« austérité »",
+          "url": " https://www.challenges.fr/politique/face-a-une-adoption-du-budget-2027-inevitable-sebastien-lecornu-defend-une-copie-sincere-la-gauche-laccuse-de-preparer-l-austerite_647709 ",
+          "publishedAt": "2026-12-18T20:00:00.000Z",
+          "imageUrl": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66781.HR_0.jpg%3FVersionId%3DCmHqSWHQAHABaHBKty3mUXadWHJ6lTRZ",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "5728bfb3dabb",
+          "outletId": "europe-1",
+          "headline": "Le budget de la Sécurité sociale pour 2027 définitivement adopté, après le rejet des dernières motions de censure",
+          "url": "https://www.europe1.fr/politique/le-budget-de-la-securite-sociale-pour-2027-definitivement-adopte-apres-le-rejet-des-dernieres-motions-de-censure-1261457?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-18T19:51:51.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Assembl%C3%A9e%20nationale/henrique_campos_hans_lucas_hans_lucas_via_afp_696a684640f37.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "cbfe8ddc637c",
+          "outletId": "europe-1",
+          "headline": "Les budgets de l'Etat et de la Sécurité sociale définitivement adoptés après quatre motions de censure rejetées",
+          "url": "https://www.europe1.fr/politique/les-budgets-de-letat-et-de-la-securite-sociale-definitivement-adoptes-apres-quatre-motions-de-censure-rejetees-1261457?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-18T19:51:51.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Assembl%C3%A9e%20nationale/henrique_campos_hans_lucas_hans_lucas_via_afp_696a684640f37.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "politics"
+        },
+        {
+          "id": "66741d504f14",
+          "outletId": "liberation",
+          "headline": "EN DIRECT – Budget 2027 : le PLFSS définitivement adopté après le rejet d’une deuxième motion de censure",
+          "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
+          "publishedAt": "2026-12-18T19:49:37.000Z",
+          "frontPage": false,
+          "kind": "live",
+          "section": "politics"
+        },
+        {
+          "id": "3bffc96e2142",
+          "outletId": "le-figaro",
+          "headline": "EN DIRECT - Budget de la Sécu : la motion de censure du PS rejetée par les députés, le texte définitivement adopté",
+          "url": "https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218",
+          "publishedAt": "2026-12-18T19:48:59.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/18/3b7969da27d766456d8c364cf5c79c862b31674a805e49d6909b2ab701a1ba58.jpg",
+          "photoCredit": "Benoît TESSIER / REUTERS",
+          "frontPage": false,
+          "kind": "live",
+          "section": "politics",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "5cdfcbe80840",
+      "titledArticleCount": 36,
+      "section": "politics",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1797602400000,
+          "end": 1797606000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797606000000,
+          "end": 1797609600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797609600000,
+          "end": 1797613200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797613200000,
+          "end": 1797616800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797616800000,
+          "end": 1797620400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797620400000,
+          "end": 1797624000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 3
+          },
+          "total": 4
+        },
+        {
+          "start": 1797624000000,
+          "end": 1797627600000,
+          "counts": {
+            "gauche": 5,
+            "centre": 9,
+            "droite": 3
+          },
+          "total": 17
+        },
+        {
+          "start": 1797627600000,
+          "end": 1797631200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 3,
+            "droite": 1
+          },
+          "total": 4
+        },
+        {
+          "start": 1797631200000,
+          "end": 1797634800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1797634800000,
+          "end": 1797638400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797638400000,
+          "end": 1797642000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797642000000,
+          "end": 1797645600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797645600000,
+          "end": 1797649200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797649200000,
+          "end": 1797652800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797652800000,
+          "end": 1797656400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797656400000,
+          "end": 1797660000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1797660000000,
+          "end": 1797663600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797663600000,
+          "end": 1797667200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1797667200000,
+          "end": 1797670800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797670800000,
+          "end": 1797674400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797674400000,
+          "end": 1797678000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797678000000,
+          "end": 1797681600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797681600000,
+          "end": 1797685200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1797685200000,
+          "end": 1797688800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 0
+          },
+          "total": 2
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés à l'Assemblée nationale après le rejet des quatre motions de censure déposées par la gauche.",
+          "Le Premier ministre Sébastien Lecornu a atteint son objectif budgétaire grâce à la clémence et à la non-participation du Rassemblement national aux votes de censure.",
+          "L'Humanité et Libération qualifient cette adoption de passage en force anti-social et de victoire en demi-teinte marquée par des mesures d'austérité.",
+          "Le Monde note que Sébastien Lecornu saisira le Conseil constitutionnel concernant certaines mesures rétroactives du projet de loi de financement de la Sécurité sociale."
+        ],
+        "centre": [
+          "Le Parlement a définitivement adopté les budgets de l'État et de la Sécurité sociale pour 2027 suite au rejet des dernières motions de censure à l'Assemblée nationale.",
+          "Près de 60 milliards d'euros d'économies sont prévus afin de ramener le déficit public à 5 % du PIB en 2027.",
+          "Le ministre de l'Économie Roland Lescure a salué un budget équilibré et ambitieux qui permet de rassurer les marchés financiers.",
+          "Le statut fiscal de la location meublée non professionnelle est modifié avec un amortissement limité à 10 000 euros par an pour les bailleurs privés."
+        ],
+        "droite": [
+          "Sébastien Lecornu a fait adopter les budgets de l'État et de la Sécurité sociale pour 2027 avant les fêtes de fin d'année, une première depuis 2024.",
+          "Le texte intègre notamment une baisse de l'abattement fiscal pour les retraités ainsi que le gel des APL et de la prime d'activité.",
+          "Le Conseil constitutionnel doit se prononcer sur les textes avant leur promulgation prévue d'ici le 31 décembre.",
+          "Le Figaro souligne l'existence de tensions avec la droite sénatoriale tout au long de ce marathon parlementaire."
+        ]
+      },
+      "differences": [
+        "La gauche insiste lourdement sur la nature anti-sociale des coupes budgétaires et impute le succès du Premier ministre à une compromission avec le Rassemblement national.",
+        "Le centre adopte un ton neutre et institutionnel en détaillant les mesures concrètes du budget et les déclarations gouvernementales sur la raréfaction du déficit.",
+        "La droite met en avant la performance politique de Sébastien Lecornu d'avoir bouclé le budget avant Noël tout en mentionnant les difficultés relationnelles avec les sénateurs."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 36,
+      "summarizedAt": "2026-12-19T14:01:35.999Z"
+    },
+    {
+      "id": "aebcf78418a1",
+      "slug": "des-partisans-de-benjamin-netanyahu-manifestent-a-tel-aviv",
+      "title": "Israël : des milliers de partisans de Benjamin Netanyahu manifestent contre le gouvernement Eisenkot, 29 policiers blessés lors de heurts à Tel-Aviv",
+      "createdAt": "2026-12-19T23:01:41.561Z",
+      "storyDay": "2026-12-19",
+      "articles": [
+        {
+          "id": "3ab9521e600b",
+          "outletId": "le-figaro",
+          "headline": "Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
+          "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
+          "publishedAt": "2026-12-20T03:53:07.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/20/dbf61a527d81964a321d31796bd8ea7ebb60f4f607b0019be0dfd4e631741bec.jpg",
+          "photoCredit": "Ronen Zvulun / REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "ccead1131b9b",
+          "outletId": "ouest-france",
+          "headline": "Une manifestation pro-Netanyahou dégénère à Tel Aviv, 29 policiers blessés",
+          "url": "https://www.ouest-france.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-a-tel-aviv-29-policiers-blesses-8f9d1d52-fc0f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-20T03:43:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGI5MzdkMDBkNDdjZWI3NjNhN2E1MzRhZTQxYmYyOWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3b606a777ee06d9e56b8e155fac015d3890a96bc6d46daabd2a4c39e68c1a30a",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "d07833cefc36",
+          "outletId": "le-monde",
+          "headline": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+          "publishedAt": "2026-12-20T01:46:06.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/20/699/0/8385/4192/644/322/60/0/1756e0c_ftp-1-7cwfutbdghue-a1408e16e9e14164816a0d37af166dc3-3-1fe19bae13db480b98c17ae6f139a91a.jpg",
+          "photoCredit": "OHAD ZWIGENBERG/AP PHOTO",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "66efdca6e983",
+          "outletId": "rfi",
+          "headline": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+          "publishedAt": "2026-12-20T00:03:42.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/3c73e626-fbf9-11f1-9ec9-b345180e84f4/w:1024/p:16x9/2026-12-19T220142Z-1967933403-RC2ABPAQNS74-RTRMADP-3-ISRAEL-PROTESTS.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "9bffb9751980",
+          "outletId": "france-24",
+          "headline": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+          "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+          "publishedAt": "2026-12-19T21:25:11.000Z",
+          "imageUrl": "https://s.france24.com/media/display/8daa9b34-fbef-11f1-8779-c96e65c7c051/w:1024/p:16x9/AP26353628255269.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "5ca910570a0c",
+          "outletId": "le-monde",
+          "headline": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+          "publishedAt": "2026-12-19T20:05:37.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/3c9ba18_ftp-1-relgt4cu12u1-afp-e32d8gg.jpg",
+          "photoCredit": "JACK GUEZ/AFP",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "aebcf78418a1",
+      "titledArticleCount": 6,
+      "section": "world",
+      "activity": [
+        {
+          "start": 1797652800000,
+          "end": 1797656400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797656400000,
+          "end": 1797660000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797660000000,
+          "end": 1797663600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797663600000,
+          "end": 1797667200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797667200000,
+          "end": 1797670800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797670800000,
+          "end": 1797674400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797674400000,
+          "end": 1797678000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797678000000,
+          "end": 1797681600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797681600000,
+          "end": 1797685200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797685200000,
+          "end": 1797688800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797688800000,
+          "end": 1797692400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797692400000,
+          "end": 1797696000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797696000000,
+          "end": 1797699600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797699600000,
+          "end": 1797703200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797703200000,
+          "end": 1797706800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797706800000,
+          "end": 1797710400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797710400000,
+          "end": 1797714000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797714000000,
+          "end": 1797717600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797717600000,
+          "end": 1797721200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797721200000,
+          "end": 1797724800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797724800000,
+          "end": 1797728400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797728400000,
+          "end": 1797732000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1797732000000,
+          "end": 1797735600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797735600000,
+          "end": 1797739200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        }
+      ],
+      "everInEdition": true,
+      "summaries": {
+        "gauche": [
+          "Des milliers de manifestants de droite et d'extrême droite ont défilé à Tel-Aviv pour le deuxième samedi consécutif.",
+          "Le rassemblement a contesté la légitimité du nouveau gouvernement dirigé par Gadi Eisenkot en raison du soutien de députés arabes.",
+          "Le Monde souligne que cette mobilisation organisée à l'appel de Benyamin Nétanyahou exacerbe la fracture entre communautés sur fond d'accusations de trahison et de violences visant la minorité arabe."
+        ],
+        "centre": [
+          "Plusieurs milliers de partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv pour contester le nouveau gouvernement de Gadi Eisenkot.",
+          "L'ancien Premier ministre a diffusé un message vidéo pour promettre de continuer à se battre contre cet exécutif dont il conteste la légitimité en raison du soutien de députés arabes israéliens.",
+          "Les heurts avec les forces de l'ordre ont atteint une intensité inhabituelle, faisant 29 policiers blessés et conduisant à plus de 20 interpellations."
+        ],
+        "droite": [
+          "Une manifestation de soutien à l'ancien Premier ministre Benyamin Netanyahou a dégénéré en affrontements à Tel-Aviv.",
+          "Vingt-neuf policiers ont été blessés lors de ces heurts survenus alors que l'ancien dirigeant multiplie les appels à la mobilisation.",
+          "La mobilisation vise à renverser le nouveau gouvernement formé par son rival après 19 ans cumulés au pouvoir depuis 1996."
+        ]
+      },
+      "differences": [
+        "La gauche met l'accent sur la dimension identitaire et les tensions intercommunautaires en insistant sur le rôle de l'extrême droite et les violences visant la minorité arabe.",
+        "Le centre adopte un compte rendu factuel et sécuritaire en détaillant le déroulement des heurts, le nombre de blessés parmi les forces de l'ordre et les interpellations.",
+        "La droite centre son analyse sur la confrontation politique institutionnelle entre Benyamin Netanyahou et son successeur en insistant sur la volonté de l'ancien Premier ministre de renverser l'exécutif."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-20T04:01:36.810Z"
+    },
+    {
       "id": "ee2819a125d5",
       "slug": "le-psg-s-impose-face-a-saint-pierre-de-milizac-en-coupe-de",
       "title": "Le PSG s'impose face à Saint-Pierre de Milizac en Coupe de France",
@@ -31835,7 +31936,7 @@
           "url": "https://www.ouest-france.fr/sport/football/coupe-de-france/coupe-de-france-milizac-psg-dans-la-tempete-parisienne-titouan-gueguen-a-resiste-03710b04-fbd3-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-19T22:34:38.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmI4ZmJlM2EzY2RhYzhhNjY0Mjg4MzYyNjZiYjA5MWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=dec1f8d8e545bd733c5c3cbf645f334d99555fe24152e7015cfa8d05a82ac4cd",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "sport",
           "everFrontPage": true
@@ -32852,341 +32953,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 5,
       "summarizedAt": "2026-12-19T20:01:40.342Z"
-    },
-    {
-      "id": "804f0501d6dd",
-      "slug": "les-librairies-gibert-obtiennent-six-mois-supplementaires-en",
-      "title": "Les librairies Gibert obtiennent six mois supplémentaires en redressement judiciaire",
-      "createdAt": "2026-12-19T17:01:38.269Z",
-      "storyDay": "2026-12-19",
-      "articles": [
-        {
-          "id": "9772c08e85c7",
-          "outletId": "europe-1",
-          "headline": "Librairies Gibert : en redressement judiciaire, elles obtiennent six mois d'activité supplémentaires",
-          "url": "https://www.europe1.fr/culture/librairies-gibert-en-redressement-judiciaire-elles-obtiennent-six-mois-dactivite-supplementaires-1261826?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-19T17:08:00.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/19/17/afp_20201120_hl_bberaud_1279728_v1_highres_francethestreetsofparisduringconfine_6b26ae8273660.png",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "51a3ddaea80b",
-          "outletId": "tf1-info",
-          "headline": "Placées en redressement judiciaire, les librairies Gibert obtiennent un délai supplémentaire de six mois",
-          "url": "https://www.tf1info.fr/economie/placees-en-redressement-judiciaire-les-librairies-gibert-obtiennent-un-delai-supplementaire-de-six-mois-2483658.html",
-          "publishedAt": "2026-12-19T16:53:48.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/613/le-groupe-de-librairies-gibert-va-demander-son-placement-en-redressement-judiciaire-e2caeb-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "304c25fc1edd",
-          "outletId": "franceinfo",
-          "headline": "Les librairies Gibert, en redressement judiciaire, obtiennent six mois supplémentaires pour trouver \"de nouveaux investisseurs\" ou \"un plan de cession\"",
-          "url": "https://www.franceinfo.fr/economie/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-de-nouveaux-investisseurs-ou-un-plan-de-cession_8336643.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-19T16:24:01.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/v-iZ07NXLVwKa393FuEJNh4skGE/0x443:4252x2835/432x243/filters:format(jpg)/2026/12/19/6b26af7aa4e1d397241049.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "ed93f139eeb4",
-          "outletId": "humanite",
-          "headline": "Les librairies Gibert, en redressement judiciaire, obtiennent six mois de sursis",
-          "url": "https://www.humanite.fr/social-et-economie/edition/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-de-sursis",
-          "publishedAt": "2026-12-19T16:12:32.000Z",
-          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-17.11.41.jpeg?w=1200",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "2080c9f9655b",
-          "outletId": "bfmtv",
-          "headline": "Le groupe veut \"placer le livre d'occasion au coeur du modèle\": les librairies Gibert, en redressement judiciaire, obtiennent six mois supplémentaires pour trouver une solution économique et financière favorable",
-          "url": "https://www.bfmtv.com/economie/entreprises/le-groupe-veut-placer-le-livre-d-occasion-au-coeur-du-modele-les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-une-solution-economique-et-financiere-favorable_AD-202612190283.html",
-          "publishedAt": "2026-12-19T15:46:01.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/QK670p8YU7CQWg4HUtjQAZMNh10=/0x106:2048x1258/800x0/images/Librairie-Gibert-Joseph-dans-le-quartier-latin-Paris-20-septembre-2017-2276686.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        }
-      ],
-      "topicId": "804f0501d6dd",
-      "titledArticleCount": 5,
-      "section": "economy",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1797616800000,
-          "end": 1797620400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797620400000,
-          "end": 1797624000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797624000000,
-          "end": 1797627600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797627600000,
-          "end": 1797631200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797631200000,
-          "end": 1797634800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797634800000,
-          "end": 1797638400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797638400000,
-          "end": 1797642000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797642000000,
-          "end": 1797645600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797645600000,
-          "end": 1797649200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797649200000,
-          "end": 1797652800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797652800000,
-          "end": 1797656400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797656400000,
-          "end": 1797660000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797660000000,
-          "end": 1797663600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797663600000,
-          "end": 1797667200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797667200000,
-          "end": 1797670800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797670800000,
-          "end": 1797674400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797674400000,
-          "end": 1797678000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797678000000,
-          "end": 1797681600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797681600000,
-          "end": 1797685200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797685200000,
-          "end": 1797688800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797688800000,
-          "end": 1797692400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797692400000,
-          "end": 1797696000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1797696000000,
-          "end": 1797699600000,
-          "counts": {
-            "gauche": 2,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 3
-        },
-        {
-          "start": 1797699600000,
-          "end": 1797703200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le Tribunal des activités économiques de Paris a accordé six mois de sursis au groupe Gibert, en redressement judiciaire depuis le 28 avril.",
-          "Ce délai supplémentaire vise à permettre à la première chaîne indépendante de librairies de France de trouver de nouveaux investisseurs ou d'établir un plan de cession.",
-          "La direction affirme vouloir donner sa chance à la société pour aboutir à une issue favorable."
-        ],
-        "centre": [
-          "Le groupe Gibert a obtenu du Tribunal des activités économiques de Paris un délai de six mois supplémentaires dans le cadre de son redressement judiciaire.",
-          "Cette période doit permettre de trouver une solution économique et financière favorable et de placer le livre d'occasion au cœur du modèle.",
-          "La direction et la CGT ont confirmé cette décision judiciaire prise après l'audience du 7 décembre."
-        ],
-        "droite": [
-          "Le groupe Gibert, premier libraire indépendant de France en redressement judiciaire depuis le 28 avril, bénéficie d'un sursis de six mois accordé par le Tribunal des activités économiques de Paris.",
-          "Cette décision, entérinée le 15 décembre après une audience le 7 décembre, vise à donner une chance à la société de trouver une issue favorable.",
-          "Ce délai doit permettre d'établir un plan de continuation avec de nouveaux investisseurs ou un plan de cession."
-        ]
-      },
-      "differences": [
-        "La gauche met principalement l'accent sur la recherche de nouveaux investisseurs et la perspective d'un plan de cession pour sauver l'entreprise.",
-        "Le centre insiste sur la volonté de placer le livre d'occasion au cœur du modèle économique et mentionne conjointement la CGT et la direction.",
-        "La droite détaille précisément le calendrier de la procédure judiciaire, mentionnant les dates clés de l'audience et du délibéré."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2026-12-19T18:02:02.274Z"
     }
   ]
 }

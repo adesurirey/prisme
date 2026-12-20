@@ -1,10 +1,34 @@
 {
   "id": "aebcf78418a1",
   "slug": "des-partisans-de-benjamin-netanyahu-manifestent-a-tel-aviv",
-  "title": "Des partisans de Benjamin Netanyahu manifestent à Tel-Aviv contre le gouvernement Eisenkot",
+  "title": "Israël : des milliers de partisans de Benjamin Netanyahu manifestent contre le gouvernement Eisenkot, 29 policiers blessés lors de heurts à Tel-Aviv",
   "createdAt": "2026-12-19T23:01:41.561Z",
   "storyDay": "2026-12-19",
   "articles": [
+    {
+      "id": "3ab9521e600b",
+      "outletId": "le-figaro",
+      "headline": "Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
+      "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
+      "publishedAt": "2026-12-20T03:53:07.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/20/dbf61a527d81964a321d31796bd8ea7ebb60f4f607b0019be0dfd4e631741bec.jpg",
+      "photoCredit": "Ronen Zvulun / REUTERS",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "ccead1131b9b",
+      "outletId": "ouest-france",
+      "headline": "Une manifestation pro-Netanyahou dégénère à Tel Aviv, 29 policiers blessés",
+      "url": "https://www.ouest-france.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-a-tel-aviv-29-policiers-blesses-8f9d1d52-fc0f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-20T03:43:03.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGI5MzdkMDBkNDdjZWI3NjNhN2E1MzRhZTQxYmYyOWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3b606a777ee06d9e56b8e155fac015d3890a96bc6d46daabd2a4c39e68c1a30a",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "d07833cefc36",
       "outletId": "le-monde",
@@ -55,29 +79,9 @@
     }
   ],
   "topicId": "aebcf78418a1",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "world",
   "activity": [
-    {
-      "start": 1797645600000,
-      "end": 1797649200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797649200000,
-      "end": 1797652800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797652800000,
       "end": 1797656400000,
@@ -297,7 +301,52 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797732000000,
+      "end": 1797735600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797735600000,
+      "end": 1797739200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
-  "everInEdition": true
+  "everInEdition": true,
+  "summaries": {
+    "gauche": [
+      "Des milliers de manifestants de droite et d'extrême droite ont défilé à Tel-Aviv pour le deuxième samedi consécutif.",
+      "Le rassemblement a contesté la légitimité du nouveau gouvernement dirigé par Gadi Eisenkot en raison du soutien de députés arabes.",
+      "Le Monde souligne que cette mobilisation organisée à l'appel de Benyamin Nétanyahou exacerbe la fracture entre communautés sur fond d'accusations de trahison et de violences visant la minorité arabe."
+    ],
+    "centre": [
+      "Plusieurs milliers de partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv pour contester le nouveau gouvernement de Gadi Eisenkot.",
+      "L'ancien Premier ministre a diffusé un message vidéo pour promettre de continuer à se battre contre cet exécutif dont il conteste la légitimité en raison du soutien de députés arabes israéliens.",
+      "Les heurts avec les forces de l'ordre ont atteint une intensité inhabituelle, faisant 29 policiers blessés et conduisant à plus de 20 interpellations."
+    ],
+    "droite": [
+      "Une manifestation de soutien à l'ancien Premier ministre Benyamin Netanyahou a dégénéré en affrontements à Tel-Aviv.",
+      "Vingt-neuf policiers ont été blessés lors de ces heurts survenus alors que l'ancien dirigeant multiplie les appels à la mobilisation.",
+      "La mobilisation vise à renverser le nouveau gouvernement formé par son rival après 19 ans cumulés au pouvoir depuis 1996."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur la dimension identitaire et les tensions intercommunautaires en insistant sur le rôle de l'extrême droite et les violences visant la minorité arabe.",
+    "Le centre adopte un compte rendu factuel et sécuritaire en détaillant le déroulement des heurts, le nombre de blessés parmi les forces de l'ordre et les interpellations.",
+    "La droite centre son analyse sur la confrontation politique institutionnelle entre Benyamin Netanyahou et son successeur en insistant sur la volonté de l'ancien Premier ministre de renverser l'exécutif."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-20T04:01:36.810Z"
 }
