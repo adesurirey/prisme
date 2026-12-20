@@ -1,10 +1,44 @@
 {
   "id": "423db184022e",
   "slug": "emmanuel-macron-se-rend-au-liban-pour-rencontrer-les-troupes",
-  "title": "Emmanuel Macron se rend au Liban pour rencontrer les troupes françaises",
+  "title": "Emmanuel Macron se rend au Liban pour rencontrer les troupes françaises de la Finul",
   "createdAt": "2026-12-20T18:01:36.790Z",
   "storyDay": "2026-12-20",
   "articles": [
+    {
+      "id": "11486470f7fe",
+      "outletId": "ouest-france",
+      "headline": "Liban : Emmanuel Macron attendu lundi auprès des troupes françaises de la Finul, avant leur retrait en 2027",
+      "url": "https://www.ouest-france.fr/monde/liban/liban-emmanuel-macron-attendu-lundi-aupres-des-troupes-francaises-de-la-finul-avant-leur-retrait-en-2027-f2e96742-fc9d-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-20T18:41:03.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDRkNGIyNmUzOWRjOTIwNWVhZmY2MTNkZDlmNzcwZTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3e6a0745e201735edbf4cdde384f834e20ca07e24d1b678edada9711f437fccf",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "4140fa2c6020",
+      "outletId": "france-24",
+      "headline": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+      "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+      "publishedAt": "2026-12-20T18:17:58.000Z",
+      "imageUrl": "https://s.france24.com/media/display/ca5f8962-fc9f-11f1-972f-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155411Z-388191811-RC2XYOAFVJ10-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "5d1dc4b5f932",
+      "outletId": "la-croix",
+      "headline": "Liban : pour Noël, Emmanuel Macron en voyage d’adieu à Beyrouth et à la Finul",
+      "url": "https://www.la-croix.com/international/liban-pour-noel-emmanuel-macron-en-voyage-d-adieu-a-beyrouth-et-a-la-finul-20261220",
+      "publishedAt": "2026-12-20T18:05:56.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/20/2619038-un-convoi-de-la-force-interimaire-des-nations-unie.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "dadb92a641ae",
       "outletId": "le-parisien",
@@ -40,7 +74,7 @@
     }
   ],
   "topicId": "423db184022e",
-  "titledArticleCount": 3,
+  "titledArticleCount": 6,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -279,10 +313,29 @@
       "end": 1797793200000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 4,
         "droite": 0
       },
-      "total": 1
+      "total": 4
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le chef de l'État se déplace ce lundi au Liban pour une visite officielle auprès de la Force intérimaire des Nations unies au Liban.",
+      "Cette mission onusienne vient de voir ses mandats prolongés au-delà de l'année 2026 grâce à l'adoption récente d'une résolution française par le Conseil de sécurité de l'ONU."
+    ],
+    "centre": [
+      "Le président de la République se rend lundi au Liban pour rencontrer les contingents militaires français engagés dans la Force intérimaire des Nations unies au Liban.",
+      "Ce déplacement présidentiel coïncide avec la fin prochaine du mandat de ces Casques bleus, dont le retrait définitif est programmé pour 2027.",
+      "La visite intervient également dans un contexte sécuritaire tendu marqué par une démonstration de force du Hezbollah à Beyrouth.",
+      "Ce voyage s'inscrit dans la tradition des visites de fin d'année du chef de l'État auprès des forces armées déployées à l'étranger."
+    ]
+  },
+  "differences": [
+    "La presse de gauche privilégie un angle strictement institutionnel et diplomatique, en soulignant le cadre onusien et le vote de la résolution française prolongeant certaines missions.",
+    "La presse du centre adopte un format de reportage plus incarné et personnel autour du traditionnel déplacement de Noël du chef de l'État, tout en insistant sur l'échéance du retrait des troupes en 2027 et le contexte sécuritaire local."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-20T19:01:41.709Z"
 }

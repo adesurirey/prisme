@@ -6,6 +6,16 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "0cbe9437e1ef",
+      "outletId": "liberation",
+      "headline": "Cuba riposte aux menaces de Trump en promettant «l’enfer sur terre» à tout agresseur",
+      "url": "https://www.liberation.fr/international/amerique/cuba-riposte-aux-menaces-de-trump-en-promettant-lenfer-sur-terre-a-tout-agresseur-20261220_RUPUMOBSAZBE3JI2NA3RIGCXKM/",
+      "publishedAt": "2026-12-20T18:31:35.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "7d4b56e0810b",
       "outletId": "rfi",
       "headline": "Cuba: le président Miguel Díaz-Canel promet «l'enfer» à Donald Trump en cas d'intervention américaine",
@@ -111,30 +121,10 @@
     }
   ],
   "topicId": "fecca8bc7169",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797699600000,
-      "end": 1797703200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797703200000,
-      "end": 1797706800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797706800000,
       "end": 1797710400000,
@@ -354,31 +344,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797786000000,
+      "end": 1797789600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797789600000,
+      "end": 1797793200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le président cubain Miguel Díaz-Canel a promis « l'enfer sur terre » à tout envahisseur en réponse aux menaces de Donald Trump.",
-      "Il a dénoncé une « guerre multidimensionnelle » menée par Washington combinant sanctions, désinformation et pressions militaires.",
-      "Le chef de l'État a toutefois réaffirmé la volonté de Cuba de privilégier un dialogue sérieux et responsable pour régler les différends."
+      "Miguel Diaz-Canel a qualifié d'« un crime contre l’humanité » tout envahissement américain de l’île.",
+      "Le président cubain réagissait à des déclarations de Donald Trump évoquant des événements « spectaculaires » à Cuba d'ici deux ans.",
+      "Le Monde dénonce une « guerre multidimensionnelle » menée par Washington combinant sanctions, désinformation et pressions militaires."
     ],
     "centre": [
-      "Le régime communiste cubain se prépare à une éventuelle invasion tout en affirmant ne pas souhaiter la confrontation avec les États-Unis.",
-      "Le président Miguel Díaz-Canel a averti que quiconque attaquerait l'île y trouverait « l'enfer sur terre ».",
-      "Ces déclarations interviennent après de nouvelles menaces de l'administration Trump qui évoque des événements spectaculaires à venir."
+      "Miguel Díaz-Canel a promis « l'enfer sur terre pour tout envahisseur » lors de la clôture du Parlement cubain.",
+      "Le régime communiste de Cuba a affirmé ne pas souhaiter la confrontation tout en se disant prêt au dialogue et à la défense de son territoire.",
+      "Donald Trump a multiplié les pressions et les annonces d'événements prochains sur l'île d'ici la fin de son mandat."
     ],
     "droite": [
-      "Marco Rubio a réaffirmé sa volonté d'accélérer le changement à Cuba, tandis que Donald Trump multiplie les allusions à une intervention militaire.",
-      "Le président cubain a réagi en promettant l'« enfer sur terre » pour tout agresseur et en précisant que le théâtre des opérations a été aménagé en conséquence.",
-      "Le Figaro rappelle que le pays subit depuis janvier un quasi-blocus pétrolier américain qui paralyse des secteurs vitaux comme le tourisme."
+      "Marco Rubio a réaffirmé sa volonté d’« accélérer le changement » à Cuba face aux menaces d'intervention de l'administration américaine.",
+      "Le Figaro rappelle que Cuba subit depuis janvier un quasi-blocus pétrolier américain ayant paralysé les secteurs vitaux de son économie.",
+      "Miguel Diaz-Canel a averti que les différends pouvaient se régler par la voie diplomatique ou par la force."
     ]
   },
   "differences": [
-    "La gauche insiste sur le contexte global de « guerre multidimensionnelle » et de sanctions économiques imposées par Washington à l'île.",
-    "Le centre se focalise sur l'actualité immédiate des menaces américaines et la riposte verbale du président cubain sans développer le contexte géopolitique.",
-    "La droite met en avant les déclarations offensives de l'administration américaine, notamment celles de Marco Rubio, tout en documentant le blocus pétrolier qui fragilise l'économie cubaine."
+    "La gauche insiste sur la dénonciation d'une « guerre multidimensionnelle » et qualifie l'invasion de crime contre l'humanité.",
+    "Le centre se focalise sur l'équilibre entre la menace militaire brandie par Donald Trump et la réplique ferme mais ouverte au dialogue de Miguel Díaz-Canel.",
+    "La droite intègre le contexte économique des sanctions pétrolières et les déclarations de Marco Rubio pour appuyer la volonté de changement de régime."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-20T16:01:55.554Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-20T19:01:41.709Z"
 }
