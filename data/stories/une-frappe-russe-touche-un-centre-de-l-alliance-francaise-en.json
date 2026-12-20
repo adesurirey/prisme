@@ -36,7 +36,7 @@
       "publishedAt": "2026-12-19T21:26:10.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1200x676_crop/2026/12/19/188c9fcf9d9a798996a725e315129c18f1971f2d318c5f5bb187a9bbf13bd263.jpg",
       "photoCredit": "Capture d'écran X.",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -298,5 +298,23 @@
       "total": 1
     }
   ],
-  "everInEdition": true
+  "everInEdition": true,
+  "summaries": {
+    "gauche": [
+      "Une frappe de drone russe a endommagé l'Alliance française de Dnipro ainsi qu'un centre d'art contemporain.",
+      "Le ministre des Affaires étrangères ukrainien a précisé que personne ne se trouvait dans les locaux au moment de l'attaque."
+    ],
+    "droite": [
+      "Le chef de la diplomatie ukrainienne Andrii Sybiha a dénoncé l'assaut incessant de la Russie contre la vie culturelle ukrainienne.",
+      "La diplomatie française et le Quai d'Orsay ont déploré cette frappe de drone russe ayant touché la ville de Dnipro et endommagé l'Alliance française ainsi que le centre d'art contemporain.",
+      "Europe 1 précise que l'attaque a également touché le Centre de culture contemporaine de Dnipro et une galerie d'art."
+    ]
+  },
+  "differences": [
+    "Les médias de gauche adoptent un format concis axé sur les faits matériels de l'attaque à Dnipro et l'absence de victimes.",
+    "Les médias de droite accordent une place importante aux réactions officielles des autorités françaises et ukrainiennes, qualifiant l'attaque d'atteinte à la vie culturelle."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-20T11:01:58.817Z"
 }
