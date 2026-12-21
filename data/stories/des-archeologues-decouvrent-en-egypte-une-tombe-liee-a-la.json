@@ -6,6 +6,17 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "389fa93fa10f",
+      "outletId": "franceinfo",
+      "headline": "\"Une découverte magnifique\" : les tombes d'une épouse de Ramsès II et de son fils retrouvées au sud du Caire",
+      "url": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-21T22:09:40.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/M86t37OtXCsoytfIT6PFuYZRn7s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b299e4e8cfae746788986.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "36012880d940",
       "outletId": "tf1-info",
       "headline": "Égypte : découverte \"d'une importance exceptionnelle\" d'une tombe liée à la famille de Ramsès II",
@@ -77,20 +88,10 @@
     }
   ],
   "topicId": "726ad2bd984d",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797804000000,
-      "end": 1797807600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797807600000,
       "end": 1797811200000,
@@ -320,29 +321,38 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797890400000,
+      "end": 1797894000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le journal Le Monde relate l'exhumation au sud du Caire d'un sépulcre royal qualifié de découverte « exceptionnelle ».",
-      "La sépulture découverte à Saqqarah abriterait les sarcophages du prince héritier Khâemouaset et de l'épouse secondaire du souverain."
+      "Des archéologues ont mis au jour à Saqqarah, au sud du Caire, une tombe vieille de 3 000 ans abritant les sarcophages en granite rose de la reine Isis-Néféret et de son fils Khâemouaset.",
+      "Cette découverte réalisée par Le Monde et franceinfo est qualifiée de « magnifique » et « exceptionnelle », offrant de nouvelles perspectives sur les rites funéraires de l'Égypte antique."
     ],
     "centre": [
-      "Le gouvernement égyptien a officialisé l'identification d'une sépulture princière liée à la dynastie ramesside à Saqqarah.",
-      "Le site funéraire renferme les dépouilles présumées du prince Khâemouaset, héritier du trône, et de sa mère.",
-      "Les autorités qualifient cette trouvaille archéologique majeure d'importance exceptionnelle pour l'histoire antique."
+      "Le gouvernement égyptien a annoncé ce lundi 21 décembre la découverte d'une tombe d'une importance exceptionnelle à Saqqarah, dans le gouvernorat de Gizeh.",
+      "Le site abrite les sarcophages du prince héritier Khâemouaset, fils de Ramsès II qui n'a jamais régné, et de sa mère, qui était la deuxième épouse du pharaon."
     ],
     "droite": [
-      "Le premier ministre Mostafa Madbouly a officialisé la mise au jour d'un site funéraire ramesside sur le site de Saqqarah.",
-      "La sépulture royale abriterait les sarcophages princiers de Khâemouaset et de la seconde épouse du pharaon."
+      "Le Premier ministre Mostafa Madbouly a souligné le caractère exceptionnel de la découverte d'une tombe liée à la famille royale de Ramsès II à Saqqarah.",
+      "Le site contient les sarcophages du prince héritier Khâemouaset, fils du pharaon, et de sa deuxième épouse."
     ]
   },
   "differences": [
-    "Le camp gauche privilégie une mise en récit littéraire en soulignant l'aspect exceptionnel de la trouvaille patrimoniale sans mentionner l'exécutant de l'annonce.",
-    "Le camp centre adopte une approche institutionnelle complète en relayant l'origine gouvernementale de l'annonce et la localisation précise à Saqqarah.",
-    "Le camp droite centre son traitement sur la figure du premier ministre Mostafa Madbouly pour valider l'authenticité de la découverte royale."
+    "La gauche met l'accent sur la beauté esthétique des sarcophages en granite rose et la portée scientifique pour l'étude des rites funéraires.",
+    "Le centre adopte un ton neutre et institutionnel en reprenant les annonces officielles du gouvernement égyptien sur la localisation et la composition de la tombe.",
+    "La droite centre son compte-rendu sur les déclarations officielles du Premier ministre Mostafa Madbouly pour souligner l'importance historique du site."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-21T20:02:04.548Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-21T23:01:36.602Z"
 }
