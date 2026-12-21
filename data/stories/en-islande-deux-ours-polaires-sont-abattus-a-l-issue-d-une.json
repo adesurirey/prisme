@@ -6,6 +6,28 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "71fc17160b75",
+      "outletId": "bfmtv",
+      "headline": "\"Des prédateurs féroces et imprévisibles\": deux ours polaires abattus en Islande à l'issue d'une vaste opération",
+      "url": "https://www.bfmtv.com/animaux/des-predateurs-feroces-et-imprevisibles-deux-ours-polaires-abattus-en-islande-a-l-issue-d-une-vaste-operation_AD-202612210399.html",
+      "publishedAt": "2026-12-21T12:44:10.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Fpl0YMg5RPVOMpdilfs1ruhGm_s=/0x252:1792x1260/800x0/images/Des-ours-polaires-en-train-de-jouer-en-pleine-nature-en-septembre-2015-Photo-d-illustration-1433321.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "92f43008acce",
+      "outletId": "franceinfo",
+      "headline": "\"Des prédateurs féroces et imprévisibles, que nous connaissons mal\" : en Islande, deux ours polaires abattus à l'issue d'une vaste opération",
+      "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/des-predateurs-feroces-et-imprevisibles-que-nous-connaissons-mal-en-islande-deux-ours-polaires-abattus-a-l-issue-d-une-vaste-operation_8338589.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-21T12:35:22.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/QTykyxeTzu8Dj6iCf1wW3uke8Uc/0x179:2491x1581/432x243/filters:format(jpg)/2026/12/21/6b2918c911543223234101.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "aeb1a99f1b1b",
       "outletId": "le-parisien",
       "headline": "Islande : deux ours polaires, sans doute une femelle et son petit, abattus à l’issue d’une vaste opération avec un hélicoptère et des drones",
@@ -23,7 +45,7 @@
       "url": "https://www.ouest-france.fr/europe/islande/des-predateurs-feroces-et-imprevisibles-deux-ours-polaires-abattus-a-lissue-dune-vaste-operation-en-islande-ded27dfc-fd29-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-21T11:15:41.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDM3ODM4Njg2Zjc5YTdhMDUyNmY0MmZkZjBjMGU3MTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6533d166a747e9491f3eea2190bf946ab58586ef919027afd74538383c1e2faf",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -41,7 +63,7 @@
     }
   ],
   "topicId": "a715bd97f13d",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -279,11 +301,30 @@
       "start": 1797854400000,
       "end": 1797858000000,
       "counts": {
-        "gauche": 0,
-        "centre": 1,
+        "gauche": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Franceinfo rapporte que l'île ne possède aucune population d'ours polaires permanente.",
+      "La source note que certains individus atteignent parfois les côtes après avoir dérivé sur des blocs de glace marine."
+    ],
+    "centre": [
+      "Deux ours polaires ont été abattus en Islande au cours d'une importante opération de recherche.",
+      "BFMTV précise que les autorités considèrent ces animaux comme des « prédateurs féroces et imprévisibles ».",
+      "Le Parisien et RFI indiquent qu'il s'agit probablement d'une femelle accompagnée de son petit.",
+      "RFI mentionne l'utilisation de moyens techniques sophistiqués incluant un hélicoptère, des drones et des caméras thermiques."
+    ]
+  },
+  "differences": [
+    "La gauche se focalise essentiellement sur le contexte géographique et climatique de l'arrivée de ces animaux en Islande.",
+    "Le centre détaille l'opération de repérage et d'abattage en insistant sur le profil des spécimens et les méthodes de recherche employées."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-21T13:01:45.430Z"
 }
