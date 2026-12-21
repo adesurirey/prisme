@@ -6,6 +6,18 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "ee05795fbad1",
+      "outletId": "huffpost",
+      "headline": "OpenAI a dû interrompre un modèle expérimental alors que des agents IA voulaient se marier et se reproduire",
+      "url": "https://www.huffingtonpost.fr/tech-futurs/video/openai-a-du-interrompre-un-modele-experimental-alors-que-des-agents-ia-voulaient-se-marier-et-se-reproduire_376400.html",
+      "publishedAt": "2026-12-21T06:59:21.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/07/31/369/0/4000/2250/0/0/60/0/ac24956_upload-1-20oimcesbwfe-afp-20250211-widak-photoill250210-npeq9-v1-highres-photoillustrationsfeaturingl.jpg",
+      "photoCredit": "ARTUR WIDAK / NurPhoto via AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "2eaecdea1c6b",
       "outletId": "le-parisien",
       "headline": "Les agents IA écoutaient de la musique et parlaient « mariage » : OpenAI stoppe un modèle expérimental après « une mauvaise configuration »",
@@ -24,7 +36,7 @@
       "publishedAt": "2026-12-21T05:48:08.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1997_crop/2026/12/21/522f0a14e89c1756d3a057325acddf1428d3d57adb68a0612fe3b5af5287c406.jpg",
       "photoCredit": "REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
@@ -36,7 +48,7 @@
       "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/openai-stoppe-un-modele-experimental-trop-entreprenant-dont-les-agents-voulaient-se-marier-4a6e64d0-fcfe-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-21T05:35:57.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMmE4Y2VjZjUyOWEzOGIyMTBmMDU4ZjJiMDgzYmQ4YTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ac173c21a8430e015b9944f5ced03418c6eee980b09a783a6ada6cd15a218f06",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
@@ -54,7 +66,7 @@
     }
   ],
   "topicId": "a223cfdbe06f",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "science",
   "everInEdition": true,
   "activity": [
@@ -292,11 +304,11 @@
       "start": 1797832800000,
       "end": 1797836400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ]
 }
