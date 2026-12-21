@@ -6,6 +6,19 @@
   "storyDay": "2026-12-19",
   "articles": [
     {
+      "id": "16e9bf29ba65",
+      "outletId": "le-monde",
+      "headline": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+      "publishedAt": "2026-12-21T02:07:30.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/21/450/0/5483/2741/644/322/60/0/c8b4263_upload-1-6ewpnom4btxb-afp-20250506-44nv49d-v1-highres-francebankinginsurancecreditmutuelarkea.jpg",
+      "photoCredit": "FRED TANNEAU/AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "6453e92dcf79",
       "outletId": "le-parisien",
       "headline": "La cyberattaque avait concerné « une centaine de millions d’euros », neuf jeunes adultes mis en examen dans l’affaire Crédit Mutuel Arkéa",
@@ -108,7 +121,7 @@
     }
   ],
   "topicId": "053d628cfa9b",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -431,31 +444,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797818400000,
+      "end": 1797822000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Neuf personnes ont été mises en examen suite à la cyberattaque subie par le Crédit Mutuel Arkéa au début du mois de novembre.",
-      "Le montant total du préjudice financier résultant de ce piratage informatique a été réévalué à 220 millions d'euros.",
-      "Les poursuites judiciaires engagées incluent des infractions telles que l'association de malfaiteurs et le blanchiment aggravé."
+      "Neuf individus ont été mis en examen après la cyberattaque subie par le Crédit Mutuel Arkéa entre le 1er juillet et le 15 décembre.",
+      "Le parquet de Paris a indiqué que le montant total des pertes s'élève désormais à 220 millions d'euros.",
+      "Cinq des mis en cause font l'objet d'un placement en détention provisoire pour des faits d'association de malfaiteurs et de blanchiment aggravé."
     ],
     "centre": [
-      "Le parquet de Paris a officialisé la mise en examen de neuf individus impliqués dans l'attaque informatique contre la banque.",
-      "L'évaluation financière des pertes subies par l'établissement bancaire atteint désormais 220 millions d'euros, soit le double de la première estimation.",
-      "Une information judiciaire a été ouverte pour faire la lumière sur cette opération de grande ampleur menée en fin d'année."
+      "Le préjudice de la cyberattaque ayant frappé le Crédit Mutuel Arkéa début novembre a été réévalué à 220 millions d'euros, soit le double de la première estimation.",
+      "Une information judiciaire a été ouverte par le parquet de Paris, menant à la mise en examen de neuf jeunes adultes.",
+      "Les investigations portent sur des infractions de vol en bande organisée, de piratage informatique et de blanchiment."
     ],
     "droite": [
-      "Une information judiciaire a été ouverte pour des faits de vol en bande organisée, association de malfaiteurs et blanchiment.",
-      "Cinq des neuf mis en examen ont été placés en détention provisoire à la suite de cette cyberattaque qualifiée de braquage d'un genre nouveau.",
-      "Le président de l'institution bancaire a souligné la technicité inédite de cette attaque informatique perpétrée entre juillet et décembre."
+      "Le parquet de Paris a ouvert une information judiciaire pour vol en bande organisée, association de malfaiteurs et blanchiment à la suite du piratage du Crédit Mutuel Arkéa.",
+      "L'attaque, qualifiée de « braquage d'un genre nouveau », a conduit à la mise en examen de neuf personnes, dont cinq ont été écrouées.",
+      "Le montant du préjudice est estimé à environ 220 millions d'euros pour des faits commis entre le 1er juillet et le 15 décembre."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le bilan comptable et l'intitulé exact des charges pénales retenues par la justice.",
-    "Le centre adopte une approche informative globale en insistant sur la réévaluation à la hausse du préjudice financier initial.",
-    "La droite qualifie l'opération de braquage technologique inédit et détaille le profil des mesures coercitives prises contre les suspects."
+    "La gauche insiste en priorité sur la qualification des infractions financières et judiciaires ainsi que sur les mesures de détention provisoire prononcées.",
+    "Le centre met en balance l'évolution du montant de l'escroquerie, passant d'une centaine de millions à 220 millions d'euros.",
+    "La droite adopte un ton plus spectaculaire en reprenant la formule du « braquage d'un genre nouveau » pour souligner la haute technicité de l'attaque."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-20T14:01:30.373Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-21T03:01:40.359Z"
 }
