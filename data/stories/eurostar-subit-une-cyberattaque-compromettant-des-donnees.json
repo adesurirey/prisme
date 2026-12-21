@@ -12,7 +12,7 @@
       "url": "https://www.ouest-france.fr/societe/cyberattaque/eurostar-a-ete-victime-dune-cyberattaque-via-lapplication-dun-fournisseur-les-donnees-personnelles-de-passagers-compromises-7981d114-fd29-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-21T10:56:17.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDE4ZDRjYWY1NzM1M2ZjODBlMGQ2ZDcwMWVkZTZiODQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=dd508bfda7e24505caf018a722bb872d182792c921f82685bc2b27761208767c",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
@@ -307,5 +307,29 @@
       "total": 1
     }
   ],
-  "everInEdition": true
+  "everInEdition": true,
+  "summaries": {
+    "gauche": [
+      "Eurostar a subi une cyberattaque touchant l'application d'un fournisseur externe.",
+      "La compagnie ferroviaire assure qu'aucune donnée sensible de type bancaire ou passeport n'a été divulguée."
+    ],
+    "centre": [
+      "La compagnie Eurostar a confirmé dimanche avoir fait l'objet d'une cyberattaque.",
+      "L'incident informatique est intervenu via un prestataire tiers et a pu compromettre des données personnelles de voyageurs.",
+      "L'entreprise ferroviaire invite explicitement l'ensemble de ses usagers à faire preuve de prudence face aux risques d'escroquerie."
+    ],
+    "droite": [
+      "Un incident de sécurité a touché le système d'un prestataire d'Eurostar le 17 décembre.",
+      "Les données potentiellement exposées incluent les identités, coordonnées, détails de voyage et requêtes d'assistance des passagers.",
+      "La direction indique que les mots de passe, informations de passeport et données de paiement demeurent sécurisés."
+    ]
+  },
+  "differences": [
+    "La gauche insiste en premier lieu sur la sécurisation des informations hautement sensibles comme les mots de passe et les données bancaires.",
+    "Le centre met l'accent sur l'appel à la vigilance lancé par la compagnie envers ses passagers.",
+    "La droite détaille précisément la nature des données potentiellement compromises en s'appuyant sur les informations du site spécialisé FrenchBreaches."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-21T12:01:48.134Z"
 }
