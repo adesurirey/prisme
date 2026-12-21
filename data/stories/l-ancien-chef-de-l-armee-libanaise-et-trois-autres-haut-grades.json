@@ -6,6 +6,17 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "41f3e6a775e0",
+      "outletId": "humanite",
+      "headline": "Explosion au port de Beyrouth en 2020 : quatre arrestations, dont l’ancien chef de l’armée libanaise",
+      "url": "https://www.humanite.fr/monde/beyrouth/explosion-au-port-de-beyrouth-en-2020-quatre-arrestations-dont-lancien-chef-de-larmee-libanaise",
+      "publishedAt": "2026-12-21T10:30:00.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/Justice-Explosion-Beyrouth.crdownload.jpg?w=1200",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "e4275611e9aa",
       "outletId": "france-24",
       "headline": "Explosion au port de Beyrouth : l'ex-chef de l'armée et plusieurs hauts gradés arrêtés",
@@ -45,9 +56,10 @@
       "publishedAt": "2026-12-21T09:28:37.000Z",
       "imageUrl": "https://img.lemde.fr/2021/02/19/214/0/3864/1932/644/322/60/0/f432694_633074587-489429.jpg",
       "photoCredit": "AFP",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "world"
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "2a830c290b14",
@@ -323,11 +335,11 @@
       "start": 1797847200000,
       "end": 1797850800000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 1,
         "droite": 0
       },
-      "total": 2
+      "total": 3
     }
   ],
   "summaries": {

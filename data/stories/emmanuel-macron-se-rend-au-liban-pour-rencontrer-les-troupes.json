@@ -6,6 +6,17 @@
   "storyDay": "2026-12-20",
   "articles": [
     {
+      "id": "e17d1cd0059c",
+      "outletId": "france-24",
+      "headline": "Macron arrivé dans un Liban sous tension pour fêter Noël avec les soldats français de la FINUL",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-macron-arriv%C3%A9-dans-un-liban-sous-tension-pour-f%C3%AAter-no%C3%ABl-avec-les-soldats-fran%C3%A7ais-de-la-finul",
+      "publishedAt": "2026-12-21T13:58:58.000Z",
+      "imageUrl": "https://s.france24.com/media/display/d4c34c4c-fd42-11f1-829e-c96e65c7c051/w:1024/p:16x9/FR-20261221-140106-140624-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "9bf00b895ee9",
       "outletId": "bfmtv",
       "headline": "Emmanuel Macron au Liban pour fêter Noël avec les Casques bleus français de la Finul",
@@ -156,7 +167,7 @@
       "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149",
       "publishedAt": "2026-12-20T21:12:54.000Z",
       "imageUrl": "https://img.20mn.fr/WNL78rRiRcifWCvEGDMsIik/1200x768_le-president-francais-emmanuel-macron-prononce-un-discours-a-l-occasion-du-150e-anniversaire-de-l-ecole-de-guerre-a-l-ecole-militaire-de-paris-le-10-decembre-2026-stephane-lemouton-sipa-lemouton-stephane-261210a034-credit-stephane-lemouton-sipa-2612101321",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -259,16 +270,6 @@
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797771600000,
-      "end": 1797775200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797775200000,
       "end": 1797778800000,
@@ -498,6 +499,16 @@
         "droite": 1
       },
       "total": 5
+    },
+    {
+      "start": 1797858000000,
+      "end": 1797861600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
