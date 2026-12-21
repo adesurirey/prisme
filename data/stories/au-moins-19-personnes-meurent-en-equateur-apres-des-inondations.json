@@ -1,10 +1,43 @@
 {
   "id": "bf83d5fd79e4",
   "slug": "au-moins-19-personnes-meurent-en-equateur-apres-des-inondations",
-  "title": "Au moins 19 personnes meurent en Équateur après des inondations liées au phénomène El Niño qui emportent le cimetière de San Vicente",
+  "title": "Au moins 19 personnes meurent en Équateur après des inondations liées à El Niño qui emportent un cimetière",
   "createdAt": "2026-12-21T04:01:34.849Z",
   "storyDay": "2026-12-21",
   "articles": [
+    {
+      "id": "b187e8cd00d7",
+      "outletId": "franceinfo",
+      "headline": "Le bilan des inondations en Equateur monte à 19 morts à San Vicente, un cimetière emporté par les coulée de boue",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-bilan-des-inondations-en-equateur-monte-a-19-morts-a-san-vicente-un-cimetiere-emporte-par-les-coulee-de-boue_8338089.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-21T07:54:46.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/RElhNDSj_7O9XVV-1Dz727bjH7A/0x0:3868x2175/432x243/filters:format(jpg)/2026/12/21/6b28d9b1955f1221098523.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "6929a961c363",
+      "outletId": "le-monde",
+      "headline": "En Equateur, 19 personnes sont mortes à San Vicente, victimes d’inondations liées au phénomène El Niño",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/21/en-equateur-19-personnes-sont-mortes-a-san-vicente-victimes-d-inondations-liees-au-phenomene-el-nino_6824046_3244.html",
+      "publishedAt": "2026-12-21T07:36:39.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/19/492/0/3402/1701/644/322/60/0/faa8715_ftp-1-d864go2rorsf-afp-e32e49e.jpg",
+      "photoCredit": "Armée de l’air equatorienne via AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "dd7acb0d90da",
+      "outletId": "liberation",
+      "headline": "Inondations : au moins 21 personnes tuées en Equateur, en état d’urgence face au phénomène El Niño",
+      "url": "https://www.liberation.fr/international/amerique/inondations-au-moins-21-personnes-tuees-en-equateur-en-etat-durgence-face-au-phenomene-el-nino-20261221_DEITPOKZIBHVLCZ6ED24BTFREU/",
+      "publishedAt": "2026-12-21T07:20:25.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "2f8d9f4556ae",
       "outletId": "europe-1",
@@ -64,20 +97,10 @@
     }
   ],
   "topicId": "fbf18adfb3f0",
-  "titledArticleCount": 5,
+  "titledArticleCount": 8,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797750000000,
-      "end": 1797753600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797753600000,
       "end": 1797757200000,
@@ -307,6 +330,40 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797836400000,
+      "end": 1797840000000,
+      "counts": {
+        "gauche": 3,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Les inondations dramatiques provoquées par le phénomène climatique El Niño à San Vicente ont fait au moins 21 morts selon les derniers bilans.",
+      "Le pays subit un état d'urgence sanitaire et climatique face à la violence de cet épisode météorologique sur le littoral Pacifique."
+    ],
+    "centre": [
+      "Le débordement de quatre cours d'eau à San Vicente a provoqué des coulées de boue dévastatrices qui ont détruit une partie du village et emporté le cimetière local.",
+      "Le bilan national des victimes s'élève à 85 décès depuis le début de l'alerte décrétée fin août en raison de la forte intensité d'El Niño.",
+      "Les opérations de secours ont permis de retrouver des corps supplémentaires, fixant provisoirement le nombre de morts à 19 et recensant un disparu."
+    ],
+    "droite": [
+      "Une coulée de boue survenue à San Vicente a balayé des tombes du cimetière et détruit des infrastructures dans cette zone côtière de l'océan Pacifique.",
+      "Les autorités ont recensé 19 morts et un disparu dans cette localité frappée quinze jours plus tôt par un premier glissement de terrain.",
+      "Ce nouveau drame porte à 85 le nombre total de décès enregistrés en Équateur depuis le lancement de l'alerte liée au phénomène El Niño fin août."
+    ]
+  },
+  "differences": [
+    "La gauche retient un bilan humain plus élevé fixant les victimes à au moins 21 morts en insistant sur l'état d'urgence du pays.",
+    "Le centre adopte un traitement factuel centré sur le bilan de 19 morts tout en soulignant l'impact spectaculaire de la catastrophe sur le cimetière de San Vicente.",
+    "La droite insiste sur le caractère particulièrement destructeur des torrents de boue ayant emporté les tombes du village et rappelle l'alerte nationale en cours."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-21T08:01:58.452Z"
 }
