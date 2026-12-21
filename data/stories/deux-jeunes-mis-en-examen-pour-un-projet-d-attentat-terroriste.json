@@ -6,6 +6,29 @@
   "storyDay": "2026-12-20",
   "articles": [
     {
+      "id": "85b5b2dcd704",
+      "outletId": "le-parisien",
+      "headline": "Projet d’attentat terroriste : les Insoumis « pas ciblés en tant que tels », profil des jeunes suspects… Ce que l’on sait",
+      "url": "https://www.leparisien.fr/faits-divers/projet-dattentat-terroriste-les-insoumis-pas-cibles-en-tant-que-tels-profil-des-jeunes-suspects-ce-que-lon-sait-21-12-2026-Z3X4Q3WWXNCR3FWKEDMBOCM7YA.php",
+      "publishedAt": "2026-12-21T09:01:41.277Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "26ae542f7405",
+      "outletId": "20-minutes",
+      "headline": "Ultra-droite, djihadisme, nihilisme, poison… Ce que l’on sait du projet d’attentat de deux jeunes, notamment contre LFI",
+      "url": "https://www.20minutes.fr/faits_divers/4271352-20261221-ultra-droite-djihadisme-nihilisme-poison-sait-projet-attentat-deux-jeunes-notamment-contre-lfi?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-21T08:58:32.000Z",
+      "imageUrl": "https://img.20mn.fr/yVFZYS06QWiBVsz8YIiGgik/1200x768_le-procureur-national-antiterroriste-olivier-christen-arrive-a-une-reunion-du-conseil-francais-de-defense-et-de-securite-nationale-pour-la-manifestation-du-31-octobre-2026-au-palais-de-l-elysee-a-paris-le-28-octobre-2026-accorsini-jeanne-conseil-def-002-credit-jeanne-accorsini-sipa-2610281223",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "896d087c90f6",
       "outletId": "le-parisien",
       "headline": "Deux jeunes mis en examen pour un projet « terroriste » : qu’est-ce que le « nihilisme violent », la mouvance à laquelle ils semblent adhérer ?",
@@ -410,7 +433,7 @@
       "publishedAt": "2026-12-20T13:00:56.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1999_crop/2026/12/20/55fe76e13d31020cfab814c1e8cd9296ba8a8093b53ddf1d9452d2c916dcc239.jpg",
       "photoCredit": "GUILLAUME SALIGOT / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -546,16 +569,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797757200000,
-      "end": 1797760800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797760800000,
       "end": 1797764400000,
@@ -780,11 +793,21 @@
       "start": 1797840000000,
       "end": 1797843600000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 1,
         "droite": 0
       },
-      "total": 2
+      "total": 3
+    },
+    {
+      "start": 1797843600000,
+      "end": 1797847200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
