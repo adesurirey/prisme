@@ -1,10 +1,22 @@
 {
   "id": "726ad2bd984d",
   "slug": "des-archeologues-decouvrent-en-egypte-une-tombe-liee-a-la",
-  "title": "Des archéologues découvrent en Égypte une tombe liée à la famille de Ramsès II",
+  "title": "Des archéologues découvrent en Égypte une tombe exceptionnelle liée à la famille de Ramsès II",
   "createdAt": "2026-12-21T19:01:49.869Z",
   "storyDay": "2026-12-21",
   "articles": [
+    {
+      "id": "6df3cea8f7ab",
+      "outletId": "ouest-france",
+      "headline": "Des archéologues révèlent en Égypte une tombe liée à la famille de Ramsès II, une découverte « d’une importance exceptionnelle »",
+      "url": "https://www.ouest-france.fr/monde/egypte/des-archeologues-revelent-en-egypte-une-tombe-liee-a-la-famille-de-ramses-ii-une-decouverte-dune-importance-exceptionnelle-e5540d30-fd74-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-21T19:42:34.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDZkNzc4M2RkNjA2MjljMjE0MDAzZmRkZTM2Yzc5NmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cff29c3a7e58fed97ace9ef8d66d6d304bbc7c6dd16314d18ab03263f40f02b8",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "24cc3a8dae21",
       "outletId": "le-parisien",
@@ -54,7 +66,7 @@
     }
   ],
   "topicId": "726ad2bd984d",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -293,10 +305,33 @@
       "end": 1797883200000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le journal Le Monde relate l'exhumation au sud du Caire d'un sépulcre royal qualifié de découverte « exceptionnelle ».",
+      "La sépulture découverte à Saqqarah abriterait les sarcophages du prince héritier Khâemouaset et de l'épouse secondaire du souverain."
+    ],
+    "centre": [
+      "Le gouvernement égyptien a officialisé l'identification d'une sépulture princière liée à la dynastie ramesside à Saqqarah.",
+      "Le site funéraire renferme les dépouilles présumées du prince Khâemouaset, héritier du trône, et de sa mère.",
+      "Les autorités qualifient cette trouvaille archéologique majeure d'importance exceptionnelle pour l'histoire antique."
+    ],
+    "droite": [
+      "Le premier ministre Mostafa Madbouly a officialisé la mise au jour d'un site funéraire ramesside sur le site de Saqqarah.",
+      "La sépulture royale abriterait les sarcophages princiers de Khâemouaset et de la seconde épouse du pharaon."
+    ]
+  },
+  "differences": [
+    "Le camp gauche privilégie une mise en récit littéraire en soulignant l'aspect exceptionnel de la trouvaille patrimoniale sans mentionner l'exécutant de l'annonce.",
+    "Le camp centre adopte une approche institutionnelle complète en relayant l'origine gouvernementale de l'annonce et la localisation précise à Saqqarah.",
+    "Le camp droite centre son traitement sur la figure du premier ministre Mostafa Madbouly pour valider l'authenticité de la découverte royale."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-21T20:02:04.548Z"
 }

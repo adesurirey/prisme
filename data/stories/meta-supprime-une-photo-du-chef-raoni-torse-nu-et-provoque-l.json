@@ -1,10 +1,20 @@
 {
   "id": "a31f87f4d6c9",
   "slug": "meta-supprime-une-photo-du-chef-raoni-torse-nu-et-provoque-l",
-  "title": "Meta supprime une photo du chef Raoni torse nu et provoque l'indignation de ses proches",
+  "title": "Meta rétablit la communication sur la mort du chef Raoni après la controverse liée à la suppression d'une photo du cacique torse nu",
   "createdAt": "2026-12-21T02:01:38.990Z",
   "storyDay": "2026-12-21",
   "articles": [
+    {
+      "id": "574285dc23f2",
+      "outletId": "liberation",
+      "headline": "Meta rétablit l’annonce de la mort de Raoni, censurée pour une photo du cacique torse nu",
+      "url": "https://www.liberation.fr/environnement/biodiversite/meta-retablit-lannonce-de-la-mort-de-raoni-censuree-pour-une-photo-du-cacique-torse-nu-20261221_7TTWLRI3KNADNJQIPRZ72KKHG4/",
+      "publishedAt": "2026-12-21T19:37:30.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
     {
       "id": "177fadcf8ec7",
       "outletId": "le-parisien",
@@ -52,20 +62,10 @@
     }
   ],
   "topicId": "a31f87f4d6c9",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797793200000,
-      "end": 1797796800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797796800000,
       "end": 1797800400000,
@@ -295,6 +295,38 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797879600000,
+      "end": 1797883200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'institut du défenseur de l'Amazonie a dénoncé une « discrimination culturelle » de la part de Meta.",
+      "La multinationale américaine a finalement rétabli l'annonce de la mort du chef Raoni intervenue le 14 décembre."
+    ],
+    "centre": [
+      "La famille et l'institut du chef Raoni ont vivement réagi à la suppression par Meta d'une photo du cacique torse nu.",
+      "Meta a fait marche arrière en rétablissant la publication initiale annonçant le décès du défenseur de la forêt amazonienne."
+    ],
+    "droite": [
+      "Le chef du peuple Kayapo est décédé le 14 décembre à l'âge de 94 ans après de longues décennies de militantisme.",
+      "Meta a été accusé de « censure numérique et de discrimination culturelle » à la suite du retrait d'une photo de Raoni torse nu."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur la dimension culturelle de la polémique en reprenant les termes de l'institut touché par la mesure.",
+    "Le centre adopte un angle centré sur l'indignation de la famille et l'action corrective rapide menée par la plateforme.",
+    "La droite inscrit la controverse dans le parcours historique de la figure indigène tout en pointant la dérive de la modération en ligne."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-21T20:02:04.548Z"
 }
