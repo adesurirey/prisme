@@ -6,6 +6,17 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "7714ef9493dd",
+      "outletId": "bfmtv",
+      "headline": "Une première historique: SpaceX réussit une avancée majeure en récupérant deux étages de sa megafusée Starship",
+      "url": "https://www.bfmtv.com/sciences/une-premiere-historique-space-x-reussit-une-avancee-majeure-en-recuperant-deux-etages-de-sa-megafusee-starship_AV-202612220718.html",
+      "publishedAt": "2026-12-22T22:40:50.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_2uwv_s99ZvcK9fzYEArZrSdpJA=/0x0:1920x1080/800x0/images/Le-deuxieme-etage-de-la-megafusee-Starship-rattrape-a-son-atterrissage-le-22-decembre-2026-2406192.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "638c6b447839",
       "outletId": "le-parisien",
       "headline": "SpaceX franchit une étape majeure vers des fusées réutilisables, « fondamentales pour permettre à l’humanité de vivre sur plusieurs planètes »",
@@ -13,6 +24,17 @@
       "publishedAt": "2026-12-22T22:01:35.585Z",
       "frontPage": false,
       "datedAtCollection": true,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "2524eb4051fe",
+      "outletId": "cnews",
+      "headline": "SpaceX entre dans l'histoire en parvenant à rattraper le deuxième étage de sa mégafusée Starship (vidéo)",
+      "url": "https://www.cnews.fr/science/2026-12-22/spacex-entre-dans-lhistoire-en-parvenant-rattraper-le-deuxieme-etage-de-sa",
+      "publishedAt": "2026-12-22T21:55:41.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-22t011502z_1634126122_rc2lcpaxupl3_rtrmadp_3_spacex-starship-taille1200_6b2aea7cce2b8.jpg?h=1e4075a1&itok=RbaK6LWs",
+      "frontPage": false,
       "kind": "news",
       "section": "science"
     },
@@ -57,7 +79,7 @@
       "publishedAt": "2026-12-22T20:55:29.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/22/520/0/6240/3120/644/322/60/0/b8662fc_ftp-1-0zgnuguib5y0-afp-e39g6v6.jpg",
       "photoCredit": "RICARDO ARDUENGO/AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
@@ -125,7 +147,7 @@
       "url": "https://www.ouest-france.fr/sciences/espace/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-rattrapage-inedit-3f968018-fe3b-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-22T20:01:09.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTM5MTliNmI1MTZlZjgwYzkzNWM2YjM2ZjMxZGE3Yzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=602ca8edb0703bddae3689470b1d045660245a257e423e821b06f3d8d639980a",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
@@ -495,19 +517,19 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 1
+        "droite": 2
       },
-      "total": 2
+      "total": 3
     },
     {
       "start": 1797976800000,
       "end": 1797980400000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {

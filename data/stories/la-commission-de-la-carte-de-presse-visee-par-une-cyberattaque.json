@@ -24,9 +24,21 @@
       "publishedAt": "2026-12-22T19:39:22.000Z",
       "imageUrl": "https://img.lemde.fr/2024/10/10/252/0/3008/1504/644/322/60/0/c815b80_1728546853501-papier-271-37.jpg",
       "photoCredit": "« LE MONDE » d’après Istock",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
+      "id": "f4a4af9acaf6",
+      "outletId": "mediapart",
+      "headline": "La fuite de données visant les journalistes français confirme la vulnérabilité générale face aux cyberattaques",
+      "url": "https://www.mediapart.fr/journal/france/221226/la-fuite-de-donnees-visant-les-journalistes-francais-confirme-la-vulnerabilite-generale-face-aux-cyberatta",
+      "publishedAt": "2026-12-22T19:22:06.000Z",
+      "imageUrl": "https://static.mediapart.fr/etmagine/default/files/2026/12/22/261221-img-ccijp-fuite-donne-es-leak-1.jpg",
       "frontPage": false,
       "kind": "news",
-      "section": "misc"
+      "section": "science"
     },
     {
       "id": "46664d35b37c",
@@ -399,11 +411,11 @@
       "start": 1797966000000,
       "end": 1797969600000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 0,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     },
     {
       "start": 1797969600000,
@@ -438,27 +450,27 @@
   ],
   "summaries": {
     "gauche": [
-      "Une enquête a été ouverte par la section cybercriminalité du parquet de Paris à la suite d'un piratage informatique visant la Commission de la carte d'identité des journalistes professionnels.",
-      "Le vol d'environ 156 000 lignes de données a été revendiqué sur un forum par un compte baptisé Hanot1.",
-      "Les informations personnelles dérobées comprennent des noms, prénoms, numéros de téléphone, photographies, adresses postales et pseudonymes."
+      "La Commission de la carte d'identité des journalistes professionnels a subi une cyberattaque entraînant la divulgation des informations personnelles de 139 000 personnes recensées depuis 1945.",
+      "L'attaque informatique met en lumière la vulnérabilité générale des institutions françaises face à ce type de menace, dans un contexte d'autres fuites signalées.",
+      "Le parquet de Paris a ouvert une enquête pour atteintes à un système de traitement automatisé de données, et l'organisme appelle les professionnels à la vigilance."
     ],
     "centre": [
-      "La Commission de la carte de presse a fait l'objet d'une cyberattaque entraînant le compromis de données personnelles concernant des milliers de journalistes.",
-      "Le parquet de Paris a saisi la Brigade de lutte contre la cybercriminalité pour mener les investigations sur ces atteintes à un système de traitement automatisé de données.",
-      "La Commission a mandaté son prestataire technique afin de confirmer l'existence d'une éventuelle fuite d'informations."
+      "La Commission de la carte de presse a été visée par une cyberattaque de grande ampleur, entraînant un vol de données concernant des dizaines de milliers de cartes.",
+      "Le parquet de Paris a ouvert une enquête de la section cybercriminalité pour identifier les auteurs de l'intrusion revendiquée par un hackeur.",
+      "Reporters sans frontières a saisi la justice, dénonçant une atteinte grave à la sécurité des journalistes face aux risques de menaces concrètes."
     ],
     "droite": [
-      "La Commission de la carte d'identité des journalistes professionnels a été victime d'une intrusion informatique, touchant des dizaines de milliers de journalistes.",
-      "Le parquet de Paris a ouvert une enquête confiée à la Brigade de lutte contre la cybercriminalité pour des faits d'atteinte à un système de traitement automatisé.",
-      "Le site spécialisé FrenchBreaches a révélé que des noms, adresses et photographies ont été dérobés lors de cette cyberattaque."
+      "La Commission de la carte d'identité des journalistes professionnels est victime d'un vol de données dérobées et divulguées sur des forums spécialisés.",
+      "Le parquet de Paris a confié les investigations de la section cybercriminalité à la Brigade de lutte contre la cybercriminalité.",
+      "L'institution rejoint la liste des énièmes organismes ciblés par des piratages informatiques compromettant des milliers d'informations personnelles."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur les détails précis de la revendication en citant le volume exact des lignes dérobées et le pseudonyme du pirate.",
-    "Le centre privilégie l'aspect institutionnel de l'affaire, insistant sur la saisine des autorités judiciaires et les vérifications techniques menées par l'organisme.",
-    "La droite insiste sur le nombre massif de professionnels touchés et qualifie l'organisme d'énième victime d'une intrusion cybercriminelle."
+    "La gauche élargit le constat en insistant sur la vulnérabilité globale des données en France et sur l'historique complet du fichier depuis 1945.",
+    "Le centre met l'accent sur l'alerte lancée par Reporters sans frontières et sur la menace directe qui pèse sur la sécurité des journalistes.",
+    "La droite se focalise sur les aspects techniques de l'enquête menée par la section cybercriminalité et sur le mode opératoire dévoilé par les sites spécialisés."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-21T19:01:49.869Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-22T23:01:44.769Z"
 }

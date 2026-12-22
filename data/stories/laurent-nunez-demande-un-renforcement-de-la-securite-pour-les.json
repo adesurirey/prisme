@@ -6,6 +6,17 @@
   "storyDay": "2026-12-22",
   "articles": [
     {
+      "id": "a3009e93082a",
+      "outletId": "tf1-info",
+      "headline": "Face au \"niveau particulièrement élevé de la menace terroriste\", les préfets appelés à la \"vigilance maximale\" avant les fêtes",
+      "url": "https://www.tf1info.fr/justice-faits-divers/face-au-niveau-particulierement-eleve-de-la-menace-terroriste-les-prefets-appeles-par-le-ministre-de-l-interieur-laurent-nunez-a-la-vigilance-maximale-avant-les-fetes-de-fin-d-annee-2484284.html",
+      "publishedAt": "2026-12-22T22:27:36.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/682/le-ministre-de-l-interieur-laurent-nunez-2026-517d08-2@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "fea30b02133c",
       "outletId": "le-parisien",
       "headline": "« Menace terroriste » : Laurent Nuñez requiert des mesures de sécurité renforcées pour les fêtes de fin d’année",
@@ -35,7 +46,7 @@
       "publishedAt": "2026-12-22T21:08:42.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/22/e08dd00204d6fde56b8f3727428da56fdf81cf3e7a0e300c9132ca3133bb178f.jpg",
       "photoCredit": "Benoit Tessier / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -53,7 +64,7 @@
     }
   ],
   "topicId": "79ee4a1ec44d",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -293,9 +304,31 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le ministre de l'Intérieur Laurent Nuñez a envoyé un télégramme aux préfets pour exiger une vigilance accrue à l'approche de Noël et du Nouvel An.",
+      "Cette directive fait suite à la constatation d'un niveau particulièrement élevé de la menace terroriste pesant sur le territoire."
+    ],
+    "centre": [
+      "Laurent Nuñez a requis des autorités préfectorales la mise en place de dispositifs de sécurité renforcés pour la période des fêtes de fin d'année.",
+      "Cette décision répond à un contexte de menace terroriste jugée particulièrement élevée par le ministère de l'Intérieur."
+    ],
+    "droite": [
+      "Le ministre de l'Intérieur Laurent Nuñez a demandé aux préfets de rehausser la sécurité autour des lieux de culte chrétiens pour les fêtes de fin d'année.",
+      "Il justifie cette consigne par la menace terroriste actuelle, mentionnant des appels d'organisations terroristes visant la France et un attentat dans les Yvelines."
+    ]
+  },
+  "differences": [
+    "Le camp de gauche, représenté par franceinfo, se focalise sur l'injonction administrative générale de vigilance transmise par le ministère aux préfets.",
+    "Le camp centré, illustré par Le Parisien et TF1 Info, met en avant l'exigence de dispositifs sécuritaires accrus face à la menace sans s'attarder sur les motivations détaillées.",
+    "Le camp de droite, via CNews et Le Figaro, insiste particulièrement sur la protection spécifique des lieux de culte chrétiens et détaille les menaces précises mentionnées par le ministre."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-22T23:01:44.769Z"
 }

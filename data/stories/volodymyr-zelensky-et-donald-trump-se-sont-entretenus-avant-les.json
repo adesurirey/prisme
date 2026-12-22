@@ -6,6 +6,18 @@
   "storyDay": "2026-12-22",
   "articles": [
     {
+      "id": "6dd6d69bd79d",
+      "outletId": "20-minutes",
+      "headline": "Guerre en Ukraine : Kiev teste « avec succès » un nouveau missile balistique et Zelensky s’est entretenu avec Trump",
+      "url": "https://www.20minutes.fr/monde/ukraine/4271741-20261222-guerre-ukraine-kiev-teste-succes-nouveau-missile-balistique-zelensky-entretenu-trump?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-22T18:47:42.000Z",
+      "imageUrl": "https://img.20mn.fr/FX4Ls89rQFy-8pG9vEmR6Ck/1200x768_le-president-russe-a-devoile-sur-x-les-images-de-la-frappe-d-un-nouveau-missile",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "0ab086b348a7",
       "outletId": "rfi",
       "headline": "Volodymyr Zelensky et Donald Trump se sont entretenus avant les trêves de fin d'année en Ukraine",
@@ -78,20 +90,10 @@
     }
   ],
   "topicId": "eb8634f82e77",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797876000000,
-      "end": 1797879600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797879600000,
       "end": 1797883200000,
@@ -321,29 +323,40 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1797962400000,
+      "end": 1797966000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Volodymyr Zelensky et Donald Trump ont tenu un entretien téléphonique à la veille des trêves de fin d'année en Ukraine.",
-      "Les deux dirigeants ont évoqué des propositions pour faire progresser la diplomatie.",
-      "Un nouveau missile tactique a été utilisé par Kiev lors des récents combats."
+      "Volodymyr Zelensky et Donald Trump ont tenu un entretien téléphonique à la veille de la mise en place de trois cessez-le-feu ukrainiens pour les fêtes de fin d'année.",
+      "Les deux dirigeants ont abordé plusieurs propositions importantes pour faire avancer la diplomatie selon les déclarations du président ukrainien.",
+      "L'Ukraine a simultanément testé avec succès un nouveau missile balistique de fabrication nationale dont la portée pourrait atteindre 1 000 km."
     ],
     "centre": [
-      "Volodymyr Zelensky a confirmé avoir discuté avec Donald Trump avant l'entrée en vigueur de trois cessez-le-feu en Ukraine.",
-      "Les présidents ont abordé des initiatives importantes pour la suite des négociations diplomatiques et l'échange de prisonniers."
+      "Volodymyr Zelensky a indiqué s'être entretenu au téléphone avec Donald Trump avant l'entrée en vigueur de la première des trois trêves de fin d'année en Ukraine.",
+      "Les discussions entre les présidents ukrainien et américain ont notamment porté sur des propositions diplomatiques importantes.",
+      "La presse généraliste associe cette séquence diplomatique à d'autres actualités du conflit, incluant des frappes russes et des tensions géopolitiques régionales."
     ],
     "droite": [
-      "Volodymyr Zelensky a fait état d'un échange téléphonique avec Donald Trump avant la mise en place de trois courts cessez-le-feu.",
-      "La conversation a porté sur la prochaine étape concernant l'échange de prisonniers entre Russes et Ukrainiens."
+      "Volodymyr Zelensky a confirmé avoir discuté avec Donald Trump à l'approche de trois courts cessez-le-feu convenus entre Russes et Ukrainiens pour les fêtes.",
+      "Le chef de l'État ukrainien a précisé avoir également évoqué avec le président américain la prochaine étape des échanges de prisonniers."
     ]
   },
   "differences": [
-    "La gauche associe l'appel entre Volodymyr Zelensky et Donald Trump aux récentes évolutions militaires sur le terrain, notamment l'utilisation d'un nouveau missile tactique par Kiev.",
-    "Le centre se focalise strictement sur l'annonce diplomatique de l'échange téléphonique et la perspective immédiate des cessez-le-feu de fin d'année en Ukraine.",
-    "La droite met en avant les modalités concrètes des trêves annoncées et insiste sur les discussions concernant le prochain échange de prisonniers."
+    "Le camp gauche associe systématiquement l'entretien diplomatique entre Volodymyr Zelensky et Donald Trump aux essais militaires d'un nouveau missile balistique ukrainien.",
+    "Le camp centre livre un compte-rendu factuel et synthétique de l'appel téléphonique tout en l'intégrant dans un flux d'informations international plus large.",
+    "Le camp droite focalise son traitement sur les aspects pratiques et humanitaires immédiats de la trêve, notamment l'organisation des prochains échanges de prisonniers."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-22T18:01:42.367Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-22T23:01:44.769Z"
 }
