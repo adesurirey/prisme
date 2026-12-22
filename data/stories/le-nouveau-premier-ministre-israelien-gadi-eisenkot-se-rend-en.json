@@ -6,6 +6,38 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "839f85252cde",
+      "outletId": "liberation",
+      "headline": "L’austère Gadi Eisenkot reçu par Donald Trump sous les ors de Mar-a-Lago",
+      "url": "https://www.liberation.fr/international/moyen-orient/laustere-gadi-eisenkot-recu-par-donald-trump-sous-les-ors-de-mar-a-lago-20261222_PHBYQHOAVRGEDOTS7J2LTB5PHA/",
+      "publishedAt": "2026-12-22T06:59:24.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "dd7a75525467",
+      "outletId": "huffpost",
+      "headline": "Trump et Eisenkot se rencontrent et un sujet principal sera au menu de leur discussion « courte et précise »",
+      "url": "https://www.huffingtonpost.fr/international/article/trump-et-eisenkot-se-rencontrent-et-un-sujet-principal-sera-au-menu-de-leur-discussion-courte-et-precise_377192.html",
+      "publishedAt": "2026-12-22T06:54:24.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/22/18/19/1214/683/0/0/60/0/14ca82a_upload-1-hxxntllqn2sq-capture-d-ecran-2026-12-22-074903.png",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "9e6a2a9ae39a",
+      "outletId": "le-figaro",
+      "headline": "Le nouveau premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump ce mardi aux États-Unis",
+      "url": "https://www.lefigaro.fr/international/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-ce-mardi-aux-etats-unis-20261222",
+      "publishedAt": "2026-12-22T06:17:25.000Z",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "e771a8a1af11",
       "outletId": "le-parisien",
       "headline": "L’Iran sera « le principal sujet à l’ordre du jour » : le nouveau Premier ministre israélien va rencontrer pour la première fois Donald Trump",
@@ -106,7 +138,7 @@
     }
   ],
   "topicId": "a33bb0fdd2f6",
-  "titledArticleCount": 9,
+  "titledArticleCount": 12,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -344,37 +376,36 @@
       "start": 1797919200000,
       "end": 1797922800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 4
     }
   ],
   "summaries": {
     "gauche": [
-      "Le nouveau Premier ministre israélien Gadi Eisenkot effectue une visite éclair le 22 décembre à Mar-a-Lago pour rencontrer Donald Trump.",
-      "L'Iran constitue le dossier principal de cette première rencontre bilatérale visant à renforcer l'alliance entre les deux nations.",
-      "L'Humanité souligne que ce déplacement sert à redorer l'image du dirigeant israélien sans infléchir la politique menée à l'égard des Palestiniens."
+      "Le Premier ministre israélien Gadi Eisenkot effectue une visite de 48 heures à Mar-a-Lago pour rencontrer Donald Trump le mardi 22 décembre.",
+      "L'Iran constitue le dossier central de cet entretien qualifié de court et ciblé entre les deux dirigeants.",
+      "L'Humanité souligne que ce déplacement vise aussi pour le dirigeant israélien à redorer son image sans modifier la politique envers les Palestiniens."
     ],
     "centre": [
-      "Le Premier ministre israélien Gadi Eisenkot se déplace aux États-Unis pour s'entretenir avec Donald Trump dès le 22 décembre.",
-      "Les discussions à Mar-a-Lago portent en priorité sur la question iranienne ainsi que sur les dossiers de Gaza et de la Cisjordanie.",
-      "Cette visite marque la première sortie internationale de Gadi Eisenkot depuis sa prise de fonction le 10 décembre.",
-      "L'Opinion analyse cette rencontre comme la volonté partagée de tourner la page de l'ère Netanyahu."
+      "Gadi Eisenkot rencontre pour la première fois Donald Trump en Floride le mardi 22 décembre, deux semaines après son investiture.",
+      "L'Iran est désigné comme le principal sujet à l'ordre du jour de cette visite éclair destinée à s'apprivoiser.",
+      "La situation à Gaza et en Cisjordanie ainsi que les relations diplomatiques régionales font également partie des thèmes abordés."
     ],
     "droite": [
-      "Gadi Eisenkot entreprend son tout premier voyage international en Floride pour y rencontrer le président américain Donald Trump.",
-      "Les deux dirigeants consacrent leur sommet à l'alignement de leurs positions sur le conflit iranien et la situation au Proche-Orient.",
-      "CNews précise que le déplacement intervient au complexe résidentiel de Mar-a-Lago après la participation de Donald Trump au sommet du G20."
+      "Gadi Eisenkot réalise son premier déplacement international aux États-Unis pour s'entretenir avec Donald Trump le mardi 22 décembre.",
+      "Le Figaro indique que cette rencontre vise à consolider la relation privilégiée entre Washington et Tel-Aviv.",
+      "CNews précise que les discussions portent sur la guerre en Iran, la situation à Gaza et les relations au Proche-Orient."
     ]
   },
   "differences": [
-    "La gauche insiste sur la visée politique de relations publiques du déplacement et l'absence de changement sur le front palestinien.",
-    "Le centre privilégie l'analyse diplomatique de cette transition politique en mettant l'accent sur la volonté de tourner la page Netanyahu et de retisser les liens bilatéraux.",
-    "La droite met en avant la portée stratégique et militaire de ce premier sommet international pour aligner les positions face à l'Iran."
+    "La gauche insiste sur le caractère bref du déplacement et émet des réserves sur la portée réelle de la visite pour la question palestinienne.",
+    "Le centre privilégie une approche diplomatique centrée sur la première rencontre bilatérale et l'apaisement des relations institutionnelles.",
+    "La droite met en avant l'enjeu stratégique de l'alliance entre Washington et Tel-Aviv et dresse la liste exhaustive des dossiers sécuritaires régionaux."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 9,
-  "summarizedAt": "2026-12-22T06:01:42.945Z"
+  "summarizedArticleCount": 12,
+  "summarizedAt": "2026-12-22T07:01:37.001Z"
 }

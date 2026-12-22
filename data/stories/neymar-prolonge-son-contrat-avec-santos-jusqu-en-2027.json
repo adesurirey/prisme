@@ -6,6 +6,29 @@
   "storyDay": "2026-12-22",
   "articles": [
     {
+      "id": "76bf7e20e31f",
+      "outletId": "ouest-france",
+      "headline": "Football. « Le n° 10 continuera de captiver les fans grâce à sa magie » : Neymar renouvelle son contrat avec Santos jusqu’à fin 2027",
+      "url": "https://www.ouest-france.fr/sport/football/neymar/football-le-n-10-continuera-de-captiver-les-fans-grace-a-sa-magie-neymar-renouvelle-son-contrat-avec-santos-jusqua-fin-2027-36def972-fdce-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-22T06:22:20.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTk4ODZjZTQ3YTFjZDVjYThmNDkzZWU5YmZkNjQwYzg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=de5301d5cbb0d97a5db02bb24f01c1b07da6b480536a810c152fd4db1cfca980",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
+      "id": "a8ba74e92f02",
+      "outletId": "cnews",
+      "headline": "Football : Neymar prolonge son contrat avec Santos jusqu'à fin 2027",
+      "url": "https://www.cnews.fr/monde/2026-12-22/football-neymar-prolonge-son-contrat-avec-santos-jusqua-fin-2027-1976778",
+      "publishedAt": "2026-12-22T05:54:00.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-22t000820z_1070979801_rc2ybjady78k_rtrmadp_3_soccer-brazil-neymar-taille1200_6b2a13aa469d5.jpg?h=c55aa0f3&itok=_t31Xld3",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "95a12727f9e5",
       "outletId": "tf1-info",
       "headline": "Foot : Neymar renouvelle son contrat avec Santos jusqu'à fin 2027",
@@ -42,20 +65,10 @@
     }
   ],
   "topicId": "ff6414f426e4",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797832800000,
-      "end": 1797836400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797836400000,
       "end": 1797840000000,
@@ -282,9 +295,39 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 1
+        "droite": 2
+      },
+      "total": 2
+    },
+    {
+      "start": 1797919200000,
+      "end": 1797922800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
       },
       "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Le joueur de 34 ans a prolongé avec son club formateur jusqu'en décembre 2027.",
+      "Cette prolongation intervient alors que des négociations pour un départ aux États-Unis étaient en cours.",
+      "L'attaquant disputera la Copa Libertadores la saison prochaine avec Santos.",
+      "Il avait retrouvé son club d'origine en 2025 après des passages par Barcelone, Paris et l'Arabie saoudite."
+    ],
+    "droite": [
+      "Le club a officialisé la signature du nouveau contrat liant l'attaquant brésilien jusqu'au 31 décembre 2027.",
+      "Le communiqué officiel qualifie cette prolongation de dernière danse dans son pays natal.",
+      "Santos fait son retour en Copa Libertadores pour la prochaine édition."
+    ]
+  },
+  "differences": [
+    "La presse du centre met l'accent sur le parcours récent du joueur et l'échec des pistes américaines, détaillant sa trajectoire depuis son départ de Santos.",
+    "La presse de droite adopte un ton plus lyrique en reprenant les citations officielles du club et en soulignant la dimension esthétique et symbolique de cette ultime étape au Brésil."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-22T07:01:37.001Z"
 }
