@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T00:01:47.036Z",
+  "builtAt": "2026-12-22T01:01:39.284Z",
   "latestStories": [
     {
       "id": "b472295397db",
@@ -27,9 +27,10 @@
           "publishedAt": "2026-12-21T23:41:44.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/22/eec83d33e1c4347092b2e96dd6fd88f2c25bbf501f2fc9f310c8ffae0a66d20d.jpg",
           "photoCredit": "Go Nakamura / REUTERS",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "sport"
+          "section": "sport",
+          "everFrontPage": true
         }
       ],
       "topicId": "b472295397db",
@@ -282,10 +283,22 @@
     {
       "id": "cdf567eab083",
       "slug": "le-congres-americain-approuve-des-restrictions-sur-l",
-      "title": "Le Congrès américain approuve des restrictions sur l'exportation de puces vers la Chine",
+      "title": "Le Congrès américain adopte des restrictions sur l'exportation de puces vers la Chine ; Pékin promet une réponse vigoureuse",
       "createdAt": "2026-12-22T00:01:47.036Z",
       "storyDay": "2026-12-22",
       "articles": [
+        {
+          "id": "16c969ae2b36",
+          "outletId": "20-minutes",
+          "headline": "Etats-Unis : Le Congrès adopte une loi pour limiter les exportations de puces IA vers la Chine",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4271540-20261222-etats-unis-congres-adopte-loi-limiter-exportations-puces-ia-vers-chine?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-22T00:07:11.000Z",
+          "imageUrl": "https://img.20mn.fr/RLYghPq_QnqZ0p-cfI9yxik/1200x768_le-pdg-de-nvidia-jensen-huang-prend-la-parole-alors-que-le-president-des-etats-unis-donald-j-trump-ecoute-lors-d-un-evenement-investing-in-america-au-cross-hall-de-la-maison-blanche-a-washington-dc-etats-unis-le-mercredi-30-avril-2025-credit-ken-cedeno-pool-via-cnp-522319772-ken-cedeno-pool-via-cnp-dpa-sipa-2505010453",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
         {
           "id": "48518789f430",
           "outletId": "ouest-france",
@@ -324,20 +337,10 @@
         }
       ],
       "topicId": "cdf567eab083",
-      "titledArticleCount": 3,
+      "titledArticleCount": 4,
       "section": "world",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1797811200000,
-          "end": 1797814800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1797814800000,
           "end": 1797818400000,
@@ -567,6 +570,16 @@
             "droite": 0
           },
           "total": 3
+        },
+        {
+          "start": 1797897600000,
+          "end": 1797901200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
         }
       ]
     },
@@ -855,6 +868,17 @@
       "storyDay": "2026-12-21",
       "articles": [
         {
+          "id": "9a8609044137",
+          "outletId": "le-parisien",
+          "headline": "Starship va-t-elle réussir à rattraper les deux étages de l’appareil ? La fusée de SpaceX a décollé du Texas, aux États-Unis",
+          "url": "https://www.leparisien.fr/sciences/starship-va-t-elle-reussir-a-rattraper-les-deux-etages-de-lappareil-la-fusee-de-spacex-a-decolle-du-texas-aux-etats-unis-22-12-2026-SSHF33U4MVH6ZPJYSO27EIA474.php",
+          "publishedAt": "2026-12-22T01:01:39.284Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "science"
+        },
+        {
           "id": "1410fbcd44dc",
           "outletId": "bfmtv",
           "headline": "La fusée Starship de SpaceX décolle du Texas pour tenter un double rattrapage encore inédit",
@@ -916,36 +940,6 @@
       "section": "science",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1797807600000,
-          "end": 1797811200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797811200000,
-          "end": 1797814800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797814800000,
-          "end": 1797818400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1797818400000,
           "end": 1797822000000,
@@ -1155,8 +1149,56 @@
             "droite": 1
           },
           "total": 3
+        },
+        {
+          "start": 1797894000000,
+          "end": 1797897600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797897600000,
+          "end": 1797901200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797901200000,
+          "end": 1797904800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
-      ]
+      ],
+      "summaries": {
+        "centre": [
+          "La mégafusée Starship de SpaceX s'est élancée depuis Starbase au Texas pour un seizième vol d'essai visant une réutilisabilité intégrale.",
+          "L'étage inférieur du lanceur a été récupéré avec succès par les bras mécaniques du pas de tir environ six minutes après le départ.",
+          "Le vaisseau spatial doit déployer vingt-quatre satellites Starlink en orbite avant une tentative de récupération prévue après plus de vingt-deux heures de vol."
+        ],
+        "droite": [
+          "La société d'Elon Musk a procédé au décollage de sa fusée Starship depuis le Texas pour une tentative de double rattrapage inédite.",
+          "TF1 Info rapporte que l'étage inférieur est déjà revenu sans encombre à son point de départ au terme de ce vol réussi."
+        ]
+      },
+      "differences": [
+        "Le centre livre un compte-rendu technique détaillé du vol d'essai, détaillant la chronologie des opérations, le déploiement des satellites Starlink et les différentes étapes de la mission.",
+        "La droite privilégie une mise en scène axée sur la performance technologique et la quête d'une réutilisabilité totale de la fusée d'Elon Musk."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-22T01:01:39.284Z"
     },
     {
       "id": "b3c5c99f90cb",
@@ -13643,6 +13685,346 @@
       "summarizedAt": "2026-12-21T23:01:36.602Z"
     },
     {
+      "id": "ecb5860e1d7d",
+      "slug": "spacex-procede-au-decollage-de-sa-fusee-starship-pour-tenter-un",
+      "title": "SpaceX procède au décollage de sa fusée Starship pour tenter un double rattrapage",
+      "createdAt": "2026-12-22T00:01:47.036Z",
+      "storyDay": "2026-12-21",
+      "articles": [
+        {
+          "id": "9a8609044137",
+          "outletId": "le-parisien",
+          "headline": "Starship va-t-elle réussir à rattraper les deux étages de l’appareil ? La fusée de SpaceX a décollé du Texas, aux États-Unis",
+          "url": "https://www.leparisien.fr/sciences/starship-va-t-elle-reussir-a-rattraper-les-deux-etages-de-lappareil-la-fusee-de-spacex-a-decolle-du-texas-aux-etats-unis-22-12-2026-SSHF33U4MVH6ZPJYSO27EIA474.php",
+          "publishedAt": "2026-12-22T01:01:39.284Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "1410fbcd44dc",
+          "outletId": "bfmtv",
+          "headline": "La fusée Starship de SpaceX décolle du Texas pour tenter un double rattrapage encore inédit",
+          "url": "https://www.bfmtv.com/sciences/la-fusee-starship-de-space-x-decolle-du-texas-pour-tenter-un-double-rattrapage-encore-inedit_AD-202612210742.html",
+          "publishedAt": "2026-12-21T22:25:11.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/tCfjI5BP6MhWQ0LazP5yS3yfk8o=/0x0:2048x1152/800x0/images/Fusee-Starship-2340034.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "b17f5fb2728e",
+          "outletId": "tf1-info",
+          "headline": "Vers une fusée entièrement réutilisable ? Après un décollage réussi ce lundi, SpaceX tente une prouesse inédite",
+          "url": "https://www.tf1info.fr/sciences-et-innovation/vers-une-fusee-entierement-reutilisable-apres-un-decollage-reussi-ce-lundi-spacex-tente-une-prouesse-inedite-2484056.html",
+          "publishedAt": "2026-12-21T22:06:40.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/720/480/spacex-starship-lancement-21-decembre-2026-3dbf0c-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "4d8ffba6c6fc",
+          "outletId": "bfmtv",
+          "headline": "Fusée Starship de SpaceX: retour réussi du propulseur en attendant de rattraper aussi le vaisseau",
+          "url": "https://www.bfmtv.com/sciences/video-fusee-starship-de-space-x-retour-reussi-du-propulseur-en-attendant-de-rattraper-aussi-le-vaisseau_VN-202612210733.html",
+          "publishedAt": "2026-12-21T22:04:18.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ingti3STMgL0Ox1EqVm70IhyC0Q=/0x0:1280x720/800x0/images/Fusee-Starship-de-SpaceX-retour-reussi-du-propulseur-en-attendant-de-rattraper-aussi-le-vaisseau-2405710.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "e36be288a12f",
+          "outletId": "ouest-france",
+          "headline": "SpaceX : Starship décolle pour tenter un double rattrapage historique",
+          "url": "https://www.ouest-france.fr/sciences/espace/spacex-starship-decolle-pour-tenter-un-double-rattrapage-historique-63d75bf0-fd82-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-21T21:50:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjY5NjlkMWIzMzFkMmZjZTBhZDg1M2U2ZmIxMTlhZDg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=939d845da27344b86fa71ce162f5f0cddeb430f4c72ac6f657d6b30d96690940",
+          "frontPage": true,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "810f0e35ae68",
+          "outletId": "france-24",
+          "headline": "La fusée Starship de SpaceX décolle pour tenter de rattraper ses deux étages",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages",
+          "publishedAt": "2026-12-21T21:37:46.000Z",
+          "imageUrl": "https://s.france24.com/media/display/b69931c8-fd88-11f1-abf7-b345180e84f4/w:1024/p:16x9/e1fc30f7e22798c757d1faa3436f12dbdbbfa6ec.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        }
+      ],
+      "topicId": "ecb5860e1d7d",
+      "titledArticleCount": 5,
+      "section": "science",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1797818400000,
+          "end": 1797822000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797822000000,
+          "end": 1797825600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797825600000,
+          "end": 1797829200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797829200000,
+          "end": 1797832800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797832800000,
+          "end": 1797836400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797836400000,
+          "end": 1797840000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797840000000,
+          "end": 1797843600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797843600000,
+          "end": 1797847200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797847200000,
+          "end": 1797850800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797850800000,
+          "end": 1797854400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797854400000,
+          "end": 1797858000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797858000000,
+          "end": 1797861600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797861600000,
+          "end": 1797865200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797865200000,
+          "end": 1797868800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797868800000,
+          "end": 1797872400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797872400000,
+          "end": 1797876000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797876000000,
+          "end": 1797879600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797879600000,
+          "end": 1797883200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797883200000,
+          "end": 1797886800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797886800000,
+          "end": 1797890400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1797890400000,
+          "end": 1797894000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 1
+          },
+          "total": 3
+        },
+        {
+          "start": 1797894000000,
+          "end": 1797897600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797897600000,
+          "end": 1797901200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797901200000,
+          "end": 1797904800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "centre": [
+          "La mégafusée Starship de SpaceX s'est élancée depuis Starbase au Texas pour un seizième vol d'essai visant une réutilisabilité intégrale.",
+          "L'étage inférieur du lanceur a été récupéré avec succès par les bras mécaniques du pas de tir environ six minutes après le départ.",
+          "Le vaisseau spatial doit déployer vingt-quatre satellites Starlink en orbite avant une tentative de récupération prévue après plus de vingt-deux heures de vol."
+        ],
+        "droite": [
+          "La société d'Elon Musk a procédé au décollage de sa fusée Starship depuis le Texas pour une tentative de double rattrapage inédite.",
+          "TF1 Info rapporte que l'étage inférieur est déjà revenu sans encombre à son point de départ au terme de ce vol réussi."
+        ]
+      },
+      "differences": [
+        "Le centre livre un compte-rendu technique détaillé du vol d'essai, détaillant la chronologie des opérations, le déploiement des satellites Starlink et les différentes étapes de la mission.",
+        "La droite privilégie une mise en scène axée sur la performance technologique et la quête d'une réutilisabilité totale de la fusée d'Elon Musk."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-22T01:01:39.284Z"
+    },
+    {
       "id": "726ad2bd984d",
       "slug": "des-archeologues-decouvrent-en-egypte-une-tombe-liee-a-la",
       "title": "Des archéologues découvrent en Égypte une tombe exceptionnelle liée à la famille de Ramsès II",
@@ -14804,6 +15186,309 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 15,
       "summarizedAt": "2026-12-21T18:01:56.513Z"
+    },
+    {
+      "id": "cdf567eab083",
+      "slug": "le-congres-americain-approuve-des-restrictions-sur-l",
+      "title": "Le Congrès américain adopte des restrictions sur l'exportation de puces vers la Chine ; Pékin promet une réponse vigoureuse",
+      "createdAt": "2026-12-22T00:01:47.036Z",
+      "storyDay": "2026-12-22",
+      "articles": [
+        {
+          "id": "16c969ae2b36",
+          "outletId": "20-minutes",
+          "headline": "Etats-Unis : Le Congrès adopte une loi pour limiter les exportations de puces IA vers la Chine",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4271540-20261222-etats-unis-congres-adopte-loi-limiter-exportations-puces-ia-vers-chine?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-22T00:07:11.000Z",
+          "imageUrl": "https://img.20mn.fr/RLYghPq_QnqZ0p-cfI9yxik/1200x768_le-pdg-de-nvidia-jensen-huang-prend-la-parole-alors-que-le-president-des-etats-unis-donald-j-trump-ecoute-lors-d-un-evenement-investing-in-america-au-cross-hall-de-la-maison-blanche-a-washington-dc-etats-unis-le-mercredi-30-avril-2025-credit-ken-cedeno-pool-via-cnp-522319772-ken-cedeno-pool-via-cnp-dpa-sipa-2505010453",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "48518789f430",
+          "outletId": "ouest-france",
+          "headline": "Les États-Unis durcissent les restrictions sur les exportations de puces vers la Chine",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/les-etats-unis-durcissent-les-restrictions-sur-les-exportations-de-puces-vers-la-chine-5218f8b0-fd82-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-21T23:31:06.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzc1Zjk0ZTJmNzI5NjVhNDg0M2EzMzhiZGY4Mzg0ODU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d442fbd02370a609839432f479e7ff06814f48e495326ecb8129c21b637a4e30",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "6b8da6ca5dac",
+          "outletId": "rfi",
+          "headline": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure",
+          "publishedAt": "2026-12-21T23:29:05.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/9525024a-cdce-11f1-aff3-4da0d2c6855d/w:1024/p:16x9/AP26252824127179.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "32956dbfb25f",
+          "outletId": "le-monde",
+          "headline": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+          "publishedAt": "2026-12-21T23:09:40.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/20/411/0/8192/4096/644/322/60/0/f0effa4_ftp-1-tgop15b4gi10-2026-12-20t095149z-1257496719-rc2w9paa7iew-rtrmadp-3-usa-defense-congress.JPG",
+          "photoCredit": "EVELYN HOCKSTEIN/REUTERS",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "cdf567eab083",
+      "titledArticleCount": 4,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1797814800000,
+          "end": 1797818400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797818400000,
+          "end": 1797822000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797822000000,
+          "end": 1797825600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797825600000,
+          "end": 1797829200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797829200000,
+          "end": 1797832800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797832800000,
+          "end": 1797836400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797836400000,
+          "end": 1797840000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797840000000,
+          "end": 1797843600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797843600000,
+          "end": 1797847200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797847200000,
+          "end": 1797850800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797850800000,
+          "end": 1797854400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797854400000,
+          "end": 1797858000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797858000000,
+          "end": 1797861600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797861600000,
+          "end": 1797865200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797865200000,
+          "end": 1797868800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797868800000,
+          "end": 1797872400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797872400000,
+          "end": 1797876000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797876000000,
+          "end": 1797879600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797879600000,
+          "end": 1797883200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797883200000,
+          "end": 1797886800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797886800000,
+          "end": 1797890400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797890400000,
+          "end": 1797894000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797894000000,
+          "end": 1797897600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 2,
+            "droite": 0
+          },
+          "total": 3
+        },
+        {
+          "start": 1797897600000,
+          "end": 1797901200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ]
     },
     {
       "id": "25168e742af9",
@@ -16336,317 +17021,6 @@
       "summarizedAt": "2026-12-21T22:01:36.679Z"
     },
     {
-      "id": "ecb5860e1d7d",
-      "slug": "spacex-procede-au-decollage-de-sa-fusee-starship-pour-tenter-un",
-      "title": "SpaceX procède au décollage de sa fusée Starship pour tenter un double rattrapage",
-      "createdAt": "2026-12-22T00:01:47.036Z",
-      "storyDay": "2026-12-21",
-      "articles": [
-        {
-          "id": "1410fbcd44dc",
-          "outletId": "bfmtv",
-          "headline": "La fusée Starship de SpaceX décolle du Texas pour tenter un double rattrapage encore inédit",
-          "url": "https://www.bfmtv.com/sciences/la-fusee-starship-de-space-x-decolle-du-texas-pour-tenter-un-double-rattrapage-encore-inedit_AD-202612210742.html",
-          "publishedAt": "2026-12-21T22:25:11.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/tCfjI5BP6MhWQ0LazP5yS3yfk8o=/0x0:2048x1152/800x0/images/Fusee-Starship-2340034.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "b17f5fb2728e",
-          "outletId": "tf1-info",
-          "headline": "Vers une fusée entièrement réutilisable ? Après un décollage réussi ce lundi, SpaceX tente une prouesse inédite",
-          "url": "https://www.tf1info.fr/sciences-et-innovation/vers-une-fusee-entierement-reutilisable-apres-un-decollage-reussi-ce-lundi-spacex-tente-une-prouesse-inedite-2484056.html",
-          "publishedAt": "2026-12-21T22:06:40.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/720/480/spacex-starship-lancement-21-decembre-2026-3dbf0c-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "4d8ffba6c6fc",
-          "outletId": "bfmtv",
-          "headline": "Fusée Starship de SpaceX: retour réussi du propulseur en attendant de rattraper aussi le vaisseau",
-          "url": "https://www.bfmtv.com/sciences/video-fusee-starship-de-space-x-retour-reussi-du-propulseur-en-attendant-de-rattraper-aussi-le-vaisseau_VN-202612210733.html",
-          "publishedAt": "2026-12-21T22:04:18.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ingti3STMgL0Ox1EqVm70IhyC0Q=/0x0:1280x720/800x0/images/Fusee-Starship-de-SpaceX-retour-reussi-du-propulseur-en-attendant-de-rattraper-aussi-le-vaisseau-2405710.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "e36be288a12f",
-          "outletId": "ouest-france",
-          "headline": "SpaceX : Starship décolle pour tenter un double rattrapage historique",
-          "url": "https://www.ouest-france.fr/sciences/espace/spacex-starship-decolle-pour-tenter-un-double-rattrapage-historique-63d75bf0-fd82-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-21T21:50:03.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjY5NjlkMWIzMzFkMmZjZTBhZDg1M2U2ZmIxMTlhZDg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=939d845da27344b86fa71ce162f5f0cddeb430f4c72ac6f657d6b30d96690940",
-          "frontPage": true,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "810f0e35ae68",
-          "outletId": "france-24",
-          "headline": "La fusée Starship de SpaceX décolle pour tenter de rattraper ses deux étages",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages",
-          "publishedAt": "2026-12-21T21:37:46.000Z",
-          "imageUrl": "https://s.france24.com/media/display/b69931c8-fd88-11f1-abf7-b345180e84f4/w:1024/p:16x9/e1fc30f7e22798c757d1faa3436f12dbdbbfa6ec.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        }
-      ],
-      "topicId": "ecb5860e1d7d",
-      "titledArticleCount": 5,
-      "section": "science",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1797807600000,
-          "end": 1797811200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797811200000,
-          "end": 1797814800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797814800000,
-          "end": 1797818400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797818400000,
-          "end": 1797822000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797822000000,
-          "end": 1797825600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797825600000,
-          "end": 1797829200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797829200000,
-          "end": 1797832800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797832800000,
-          "end": 1797836400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797836400000,
-          "end": 1797840000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797840000000,
-          "end": 1797843600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797843600000,
-          "end": 1797847200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797847200000,
-          "end": 1797850800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797850800000,
-          "end": 1797854400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797854400000,
-          "end": 1797858000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797858000000,
-          "end": 1797861600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797861600000,
-          "end": 1797865200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797865200000,
-          "end": 1797868800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797868800000,
-          "end": 1797872400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797872400000,
-          "end": 1797876000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797876000000,
-          "end": 1797879600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797879600000,
-          "end": 1797883200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797883200000,
-          "end": 1797886800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797886800000,
-          "end": 1797890400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1797890400000,
-          "end": 1797894000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 1
-          },
-          "total": 3
-        }
-      ]
-    },
-    {
       "id": "e9bd6081842f",
       "slug": "l-ancien-chef-de-l-armee-libanaise-et-trois-autres-haut-grades",
       "title": "Explosion au port de Beyrouth en 2020 : l'ancien chef de l'armée libanaise arrêté avec trois autres hauts gradés",
@@ -17844,297 +18218,6 @@
       "summarizedAt": "2026-12-21T21:02:15.334Z"
     },
     {
-      "id": "cdf567eab083",
-      "slug": "le-congres-americain-approuve-des-restrictions-sur-l",
-      "title": "Le Congrès américain approuve des restrictions sur l'exportation de puces vers la Chine",
-      "createdAt": "2026-12-22T00:01:47.036Z",
-      "storyDay": "2026-12-22",
-      "articles": [
-        {
-          "id": "48518789f430",
-          "outletId": "ouest-france",
-          "headline": "Les États-Unis durcissent les restrictions sur les exportations de puces vers la Chine",
-          "url": "https://www.ouest-france.fr/monde/etats-unis/les-etats-unis-durcissent-les-restrictions-sur-les-exportations-de-puces-vers-la-chine-5218f8b0-fd82-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-21T23:31:06.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzc1Zjk0ZTJmNzI5NjVhNDg0M2EzMzhiZGY4Mzg0ODU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d442fbd02370a609839432f479e7ff06814f48e495326ecb8129c21b637a4e30",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "6b8da6ca5dac",
-          "outletId": "rfi",
-          "headline": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
-          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure",
-          "publishedAt": "2026-12-21T23:29:05.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/9525024a-cdce-11f1-aff3-4da0d2c6855d/w:1024/p:16x9/AP26252824127179.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "32956dbfb25f",
-          "outletId": "le-monde",
-          "headline": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
-          "publishedAt": "2026-12-21T23:09:40.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/20/411/0/8192/4096/644/322/60/0/f0effa4_ftp-1-tgop15b4gi10-2026-12-20t095149z-1257496719-rc2w9paa7iew-rtrmadp-3-usa-defense-congress.JPG",
-          "photoCredit": "EVELYN HOCKSTEIN/REUTERS",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "cdf567eab083",
-      "titledArticleCount": 3,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1797811200000,
-          "end": 1797814800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797814800000,
-          "end": 1797818400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797818400000,
-          "end": 1797822000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797822000000,
-          "end": 1797825600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797825600000,
-          "end": 1797829200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797829200000,
-          "end": 1797832800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797832800000,
-          "end": 1797836400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797836400000,
-          "end": 1797840000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797840000000,
-          "end": 1797843600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797843600000,
-          "end": 1797847200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797847200000,
-          "end": 1797850800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797850800000,
-          "end": 1797854400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797854400000,
-          "end": 1797858000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797858000000,
-          "end": 1797861600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797861600000,
-          "end": 1797865200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797865200000,
-          "end": 1797868800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797868800000,
-          "end": 1797872400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797872400000,
-          "end": 1797876000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797876000000,
-          "end": 1797879600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797879600000,
-          "end": 1797883200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797883200000,
-          "end": 1797886800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797886800000,
-          "end": 1797890400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797890400000,
-          "end": 1797894000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797894000000,
-          "end": 1797897600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 3
-        }
-      ]
-    },
-    {
       "id": "2635d5456510",
       "slug": "la-banque-centrale-europeenne-recommande-aux-europeens-de",
       "title": "La Banque centrale européenne recommande aux Européens de conserver de l'argent liquide chez eux face aux cyberattaques",
@@ -19279,7 +19362,7 @@
           "url": "https://www.20minutes.fr/faits_divers/4271352-20261221-ultra-droite-djihadisme-nihilisme-poison-sait-projet-attentat-deux-jeunes-notamment-contre-lfi?at_medium=display&at_campaign=149",
           "publishedAt": "2026-12-21T08:58:32.000Z",
           "imageUrl": "https://img.20mn.fr/yVFZYS06QWiBVsz8YIiGgik/1200x768_le-procureur-national-antiterroriste-olivier-christen-arrive-a-une-reunion-du-conseil-francais-de-defense-et-de-securite-nationale-pour-la-manifestation-du-31-octobre-2026-au-palais-de-l-elysee-a-paris-le-28-octobre-2026-accorsini-jeanne-conseil-def-002-credit-jeanne-accorsini-sipa-2610281223",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -20937,9 +21020,10 @@
           "publishedAt": "2026-12-21T23:41:44.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/22/eec83d33e1c4347092b2e96dd6fd88f2c25bbf501f2fc9f310c8ffae0a66d20d.jpg",
           "photoCredit": "Go Nakamura / REUTERS",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "sport"
+          "section": "sport",
+          "everFrontPage": true
         }
       ],
       "topicId": "b472295397db",
@@ -25879,7 +25963,7 @@
           "url": "https://www.20minutes.fr/faits_divers/4271352-20261221-ultra-droite-djihadisme-nihilisme-poison-sait-projet-attentat-deux-jeunes-notamment-contre-lfi?at_medium=display&at_campaign=149",
           "publishedAt": "2026-12-21T08:58:32.000Z",
           "imageUrl": "https://img.20mn.fr/yVFZYS06QWiBVsz8YIiGgik/1200x768_le-procureur-national-antiterroriste-olivier-christen-arrive-a-une-reunion-du-conseil-francais-de-defense-et-de-securite-nationale-pour-la-manifestation-du-31-octobre-2026-au-palais-de-l-elysee-a-paris-le-28-octobre-2026-accorsini-jeanne-conseil-def-002-credit-jeanne-accorsini-sipa-2610281223",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -31631,6 +31715,346 @@
       "summarizedAt": "2026-12-21T13:01:45.430Z"
     },
     {
+      "id": "ecb5860e1d7d",
+      "slug": "spacex-procede-au-decollage-de-sa-fusee-starship-pour-tenter-un",
+      "title": "SpaceX procède au décollage de sa fusée Starship pour tenter un double rattrapage",
+      "createdAt": "2026-12-22T00:01:47.036Z",
+      "storyDay": "2026-12-21",
+      "articles": [
+        {
+          "id": "9a8609044137",
+          "outletId": "le-parisien",
+          "headline": "Starship va-t-elle réussir à rattraper les deux étages de l’appareil ? La fusée de SpaceX a décollé du Texas, aux États-Unis",
+          "url": "https://www.leparisien.fr/sciences/starship-va-t-elle-reussir-a-rattraper-les-deux-etages-de-lappareil-la-fusee-de-spacex-a-decolle-du-texas-aux-etats-unis-22-12-2026-SSHF33U4MVH6ZPJYSO27EIA474.php",
+          "publishedAt": "2026-12-22T01:01:39.284Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "1410fbcd44dc",
+          "outletId": "bfmtv",
+          "headline": "La fusée Starship de SpaceX décolle du Texas pour tenter un double rattrapage encore inédit",
+          "url": "https://www.bfmtv.com/sciences/la-fusee-starship-de-space-x-decolle-du-texas-pour-tenter-un-double-rattrapage-encore-inedit_AD-202612210742.html",
+          "publishedAt": "2026-12-21T22:25:11.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/tCfjI5BP6MhWQ0LazP5yS3yfk8o=/0x0:2048x1152/800x0/images/Fusee-Starship-2340034.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "b17f5fb2728e",
+          "outletId": "tf1-info",
+          "headline": "Vers une fusée entièrement réutilisable ? Après un décollage réussi ce lundi, SpaceX tente une prouesse inédite",
+          "url": "https://www.tf1info.fr/sciences-et-innovation/vers-une-fusee-entierement-reutilisable-apres-un-decollage-reussi-ce-lundi-spacex-tente-une-prouesse-inedite-2484056.html",
+          "publishedAt": "2026-12-21T22:06:40.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/720/480/spacex-starship-lancement-21-decembre-2026-3dbf0c-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "4d8ffba6c6fc",
+          "outletId": "bfmtv",
+          "headline": "Fusée Starship de SpaceX: retour réussi du propulseur en attendant de rattraper aussi le vaisseau",
+          "url": "https://www.bfmtv.com/sciences/video-fusee-starship-de-space-x-retour-reussi-du-propulseur-en-attendant-de-rattraper-aussi-le-vaisseau_VN-202612210733.html",
+          "publishedAt": "2026-12-21T22:04:18.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ingti3STMgL0Ox1EqVm70IhyC0Q=/0x0:1280x720/800x0/images/Fusee-Starship-de-SpaceX-retour-reussi-du-propulseur-en-attendant-de-rattraper-aussi-le-vaisseau-2405710.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "e36be288a12f",
+          "outletId": "ouest-france",
+          "headline": "SpaceX : Starship décolle pour tenter un double rattrapage historique",
+          "url": "https://www.ouest-france.fr/sciences/espace/spacex-starship-decolle-pour-tenter-un-double-rattrapage-historique-63d75bf0-fd82-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-21T21:50:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjY5NjlkMWIzMzFkMmZjZTBhZDg1M2U2ZmIxMTlhZDg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=939d845da27344b86fa71ce162f5f0cddeb430f4c72ac6f657d6b30d96690940",
+          "frontPage": true,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "810f0e35ae68",
+          "outletId": "france-24",
+          "headline": "La fusée Starship de SpaceX décolle pour tenter de rattraper ses deux étages",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages",
+          "publishedAt": "2026-12-21T21:37:46.000Z",
+          "imageUrl": "https://s.france24.com/media/display/b69931c8-fd88-11f1-abf7-b345180e84f4/w:1024/p:16x9/e1fc30f7e22798c757d1faa3436f12dbdbbfa6ec.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        }
+      ],
+      "topicId": "ecb5860e1d7d",
+      "titledArticleCount": 5,
+      "section": "science",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1797818400000,
+          "end": 1797822000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797822000000,
+          "end": 1797825600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797825600000,
+          "end": 1797829200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797829200000,
+          "end": 1797832800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797832800000,
+          "end": 1797836400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797836400000,
+          "end": 1797840000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797840000000,
+          "end": 1797843600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797843600000,
+          "end": 1797847200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797847200000,
+          "end": 1797850800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797850800000,
+          "end": 1797854400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797854400000,
+          "end": 1797858000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797858000000,
+          "end": 1797861600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797861600000,
+          "end": 1797865200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797865200000,
+          "end": 1797868800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797868800000,
+          "end": 1797872400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797872400000,
+          "end": 1797876000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797876000000,
+          "end": 1797879600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797879600000,
+          "end": 1797883200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797883200000,
+          "end": 1797886800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797886800000,
+          "end": 1797890400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1797890400000,
+          "end": 1797894000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 1
+          },
+          "total": 3
+        },
+        {
+          "start": 1797894000000,
+          "end": 1797897600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797897600000,
+          "end": 1797901200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1797901200000,
+          "end": 1797904800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "centre": [
+          "La mégafusée Starship de SpaceX s'est élancée depuis Starbase au Texas pour un seizième vol d'essai visant une réutilisabilité intégrale.",
+          "L'étage inférieur du lanceur a été récupéré avec succès par les bras mécaniques du pas de tir environ six minutes après le départ.",
+          "Le vaisseau spatial doit déployer vingt-quatre satellites Starlink en orbite avant une tentative de récupération prévue après plus de vingt-deux heures de vol."
+        ],
+        "droite": [
+          "La société d'Elon Musk a procédé au décollage de sa fusée Starship depuis le Texas pour une tentative de double rattrapage inédite.",
+          "TF1 Info rapporte que l'étage inférieur est déjà revenu sans encombre à son point de départ au terme de ce vol réussi."
+        ]
+      },
+      "differences": [
+        "Le centre livre un compte-rendu technique détaillé du vol d'essai, détaillant la chronologie des opérations, le déploiement des satellites Starlink et les différentes étapes de la mission.",
+        "La droite privilégie une mise en scène axée sur la performance technologique et la quête d'une réutilisabilité totale de la fusée d'Elon Musk."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-22T01:01:39.284Z"
+    },
+    {
       "id": "80dda35c7076",
       "slug": "des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas",
       "title": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris",
@@ -33656,335 +34080,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 5,
       "summarizedAt": "2026-12-21T18:01:56.513Z"
-    },
-    {
-      "id": "ef77c13625f0",
-      "slug": "le-groupe-fnac-darty-subit-une-cyberattaque-qui-compromet-des",
-      "title": "Le groupe Fnac Darty subit une cyberattaque qui compromet des coordonnées de clients",
-      "createdAt": "2026-12-21T17:01:49.773Z",
-      "storyDay": "2026-12-21",
-      "articles": [
-        {
-          "id": "a68ff16ea537",
-          "outletId": "franceinfo",
-          "headline": "Le groupe Fnac Darty visé par une cyberattaque, des coordonnées susceptibles d'être compromises",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-groupe-fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises_8338748.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-21T16:11:30.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/MS8CiUwIpXofzm9qW7zTGn7wMF8/0x126:5000x2939/432x243/filters:format(jpg)/2026/12/21/6b293b8c64583088682557.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "d6b8c56fed58",
-          "outletId": "liberation",
-          "headline": "Fnac Darty visé par une cyberattaque, des coordonnées susceptibles d’être compromises",
-          "url": "https://www.liberation.fr/societe/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-detre-compromises-20261221_FMTMPCN2JFCVFL4M42JRT5K2KM/",
-          "publishedAt": "2026-12-21T15:40:03.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "5d9d207a0022",
-          "outletId": "tf1-info",
-          "headline": "Fnac Darty visé par une cyberattaque, des coordonnées de clients susceptibles d'être compromises",
-          "url": "https://www.tf1info.fr/conso/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-de-clients-susceptibles-d-etre-compromises-2483982.html",
-          "publishedAt": "2026-12-21T15:16:20.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/720/480/cyberattaque-2324-3bf749-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "89af47e06bf9",
-          "outletId": "le-figaro",
-          "headline": "Fnac Darty visé par une cyberattaque, des coordonnées de clients susceptibles d'être compromises",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-de-clients-susceptibles-d-etre-compromises-20261221",
-          "publishedAt": "2026-12-21T14:45:39.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/21/e342e501c28093c7b8458182710122254c4664fc5829450d924f3d56299a4f75.jpg",
-          "photoCredit": "HJBC / ADOBE STOCK",
-          "frontPage": true,
-          "kind": "news",
-          "section": "economy",
-          "everFrontPage": true
-        },
-        {
-          "id": "937456f57b11",
-          "outletId": "europe-1",
-          "headline": "Fnac Darty visé par une cyberattaque, des coordonnées susceptibles d'être compromises",
-          "url": "https://www.europe1.fr/societe/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-detre-compromises-1262438?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-21T14:45:06.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/21/15/afp_20230905_hl_fgarenzi_2141058_v1_highres_francelogofnac_1_6b293b3361b30.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        }
-      ],
-      "topicId": "ef77c13625f0",
-      "titledArticleCount": 5,
-      "section": "economy",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1797786000000,
-          "end": 1797789600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797789600000,
-          "end": 1797793200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797793200000,
-          "end": 1797796800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797796800000,
-          "end": 1797800400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797800400000,
-          "end": 1797804000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797804000000,
-          "end": 1797807600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797807600000,
-          "end": 1797811200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797811200000,
-          "end": 1797814800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797814800000,
-          "end": 1797818400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797818400000,
-          "end": 1797822000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797822000000,
-          "end": 1797825600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797825600000,
-          "end": 1797829200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797829200000,
-          "end": 1797832800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797832800000,
-          "end": 1797836400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797836400000,
-          "end": 1797840000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797840000000,
-          "end": 1797843600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797843600000,
-          "end": 1797847200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797847200000,
-          "end": 1797850800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797850800000,
-          "end": 1797854400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797854400000,
-          "end": 1797858000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797858000000,
-          "end": 1797861600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1797861600000,
-          "end": 1797865200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 2
-          },
-          "total": 2
-        },
-        {
-          "start": 1797865200000,
-          "end": 1797868800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1797868800000,
-          "end": 1797872400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le groupe Fnac Darty a subi une cyberattaque exposant potentiellement des informations personnelles de sa clientèle.",
-          "L'entreprise n'a pas communiqué le nombre exact d'utilisateurs touchés par cet incident informatique."
-        ],
-        "droite": [
-          "Le distributeur Fnac Darty rejoint la liste des enseignes touchées par des piratages informatiques après Ikea et Leclerc.",
-          "Les données potentiellement compromises se limitent aux coordonnées postales et électroniques ainsi qu'aux identités des clients.",
-          "Le groupe assure qu'aucune information bancaire ni aucun mot de passe n'a été dérobé et que des mesures correctives ont été prises."
-        ]
-      },
-      "differences": [
-        "La gauche se focalise sobrement sur l'incertitude quant à l'ampleur exacte des clients touchés par la fuite de données.",
-        "La droite contextualise l'incident en le rattachant à des vagues de piratage similaires subies par d'autres enseignes et détaille précisément la nature des données exposées."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2026-12-21T17:01:49.773Z"
     }
   ]
 }

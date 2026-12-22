@@ -6,6 +6,17 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "9a8609044137",
+      "outletId": "le-parisien",
+      "headline": "Starship va-t-elle réussir à rattraper les deux étages de l’appareil ? La fusée de SpaceX a décollé du Texas, aux États-Unis",
+      "url": "https://www.leparisien.fr/sciences/starship-va-t-elle-reussir-a-rattraper-les-deux-etages-de-lappareil-la-fusee-de-spacex-a-decolle-du-texas-aux-etats-unis-22-12-2026-SSHF33U4MVH6ZPJYSO27EIA474.php",
+      "publishedAt": "2026-12-22T01:01:39.284Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "1410fbcd44dc",
       "outletId": "bfmtv",
       "headline": "La fusée Starship de SpaceX décolle du Texas pour tenter un double rattrapage encore inédit",
@@ -67,36 +78,6 @@
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797807600000,
-      "end": 1797811200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797811200000,
-      "end": 1797814800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797814800000,
-      "end": 1797818400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797818400000,
       "end": 1797822000000,
@@ -306,6 +287,54 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1797894000000,
+      "end": 1797897600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797897600000,
+      "end": 1797901200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797901200000,
+      "end": 1797904800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "La mégafusée Starship de SpaceX s'est élancée depuis Starbase au Texas pour un seizième vol d'essai visant une réutilisabilité intégrale.",
+      "L'étage inférieur du lanceur a été récupéré avec succès par les bras mécaniques du pas de tir environ six minutes après le départ.",
+      "Le vaisseau spatial doit déployer vingt-quatre satellites Starlink en orbite avant une tentative de récupération prévue après plus de vingt-deux heures de vol."
+    ],
+    "droite": [
+      "La société d'Elon Musk a procédé au décollage de sa fusée Starship depuis le Texas pour une tentative de double rattrapage inédite.",
+      "TF1 Info rapporte que l'étage inférieur est déjà revenu sans encombre à son point de départ au terme de ce vol réussi."
+    ]
+  },
+  "differences": [
+    "Le centre livre un compte-rendu technique détaillé du vol d'essai, détaillant la chronologie des opérations, le déploiement des satellites Starlink et les différentes étapes de la mission.",
+    "La droite privilégie une mise en scène axée sur la performance technologique et la quête d'une réutilisabilité totale de la fusée d'Elon Musk."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-22T01:01:39.284Z"
 }
