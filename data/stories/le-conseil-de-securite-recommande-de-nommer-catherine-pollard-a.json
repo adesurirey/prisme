@@ -6,6 +6,17 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "cfd0b249da7b",
+      "outletId": "france-24",
+      "headline": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard pour prendre la direction par intérim",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim",
+      "publishedAt": "2026-12-22T10:23:27.000Z",
+      "imageUrl": "https://s.france24.com/media/display/f8745da8-fdeb-11f1-ae4c-216aed18483f/w:1024/p:16x9/FR-20261222-100543-100725-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "562425d30bf3",
       "outletId": "bfmtv",
       "headline": "\"Une initiée de l’ONU très compétente\": Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
@@ -24,7 +35,7 @@
       "publishedAt": "2026-12-22T08:10:15.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2994x1684_crop/2026/12/22/ef03a1069ff39b8436276b66debc97b4a4177e29cac122f9a23d75b420bc50fe.jpg",
       "photoCredit": "Eduardo MUNOZ / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -48,6 +59,18 @@
       "publishedAt": "2026-12-22T08:00:02.000Z",
       "imageUrl": "https://focus.huffingtonpost.fr/2026/12/22/260/0/5000/2812/0/0/60/0/7a468d6_upload-1-yeaabcevsfrz-afp-20261222-ar-20261222110700-ap-66ab5b9a4e8b52d97d-110659334aa-v1-highres-unr.jpg",
       "photoCredit": "MIKA OTSUKI / The Yomiuri Shimbun via AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "b1feae4cc1ff",
+      "outletId": "lexpress",
+      "headline": "Succession d'Antonio Guterres à la tête de l'ONU : \"Cette élection ressemble à un conclave qui s'éternise\"",
+      "url": "https://www.lexpress.fr/monde/succession-dantonio-guterres-a-la-tete-de-lonu-cette-election-ressemble-a-un-conclave-qui-seternise-3UOQMFZ4NBELZIMYXXOLS53BGM/",
+      "publishedAt": "2026-12-22T07:43:00.000Z",
+      "imageUrl": "https://www.lexpress.fr/resizer/v2/EBZCSURFDZF67HNYWJP2GEFNVE.JPG?auth=de35fdeb86600eda89e355c60e1923bae01a680d709b888986dc10b949fb7f5f&smart=true&width=4000&height=2667",
+      "photoCredit": "REUTERS",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -118,7 +141,7 @@
       "publishedAt": "2026-12-21T21:58:25.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/21/235/0/4025/2012/644/322/60/0/b829591_ftp-1-anyjacl4ocqy-1d77ab889f344f609412b123166c49cf-0-283e9de92e514c92be1125fe00f74df0.jpg",
       "photoCredit": "Bebeto Matthews / AP Photo/Bebeto Matthews",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -178,30 +201,10 @@
     }
   ],
   "topicId": "26f7f1b682f8",
-  "titledArticleCount": 13,
+  "titledArticleCount": 17,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797843600000,
-      "end": 1797847200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797847200000,
-      "end": 1797850800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797850800000,
       "end": 1797854400000,
@@ -407,10 +410,10 @@
       "end": 1797926400000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1797926400000,
@@ -421,31 +424,51 @@
         "droite": 1
       },
       "total": 4
+    },
+    {
+      "start": 1797930000000,
+      "end": 1797933600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797933600000,
+      "end": 1797937200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Conseil de sécurité de l'ONU a désigné Catherine Pollard comme secrétaire générale par intérim à partir du 1er janvier, faute d'accord pour succéder à António Guterres après onze tours de scrutin.",
-      "La diplomate du Guyana, fonctionnaire de longue date aux Nations unies, assurera une transition de deux mois minimum dans un contexte de blocage inédit.",
-      "Libération qualifie cette nomination de « CDD de courte durée » pour faire face à l'impasse des grandes puissances."
+      "Le Conseil de sécurité de l'ONU a désigné Catherine Pollard pour assurer une direction intérimaire de deux mois à partir du 1er janvier, faute d'accord pour désigner le successeur d'António Guterres après onze tours de scrutin.",
+      "La haute fonctionnaire originaire du Guyana, qui travaille au sein de l'institution depuis près de quarante ans, est appelée à la rescousse pour surmonter un blocage inédit.",
+      "Si sa nomination est confirmée par l'Assemblée générale, elle deviendra la première femme à diriger l'organisation internationale."
     ],
     "centre": [
-      "Le Conseil de sécurité a recommandé la nomination de Catherine Pollard pour diriger l'ONU par intérim à compter du 1er janvier, en raison de l'absence de consensus sur le successeur d'António Guterres.",
-      "La haute fonctionnaire et diplomate originaire du Guyana, qui travaille au sein de l'organisation depuis plus de trente-cinq ans, est présentée comme une administratrice solide pour traverser cette période de transition.",
-      "Sa désignation doit désormais être formellement validée par l'Assemblée générale des Nations unies."
+      "Le Conseil de sécurité de l'ONU a recommandé la candidature de Catherine Pollard pour un intérim de deux mois à la tête de l'organisation, le mandat d'António Guterres s'achevant le 31 décembre.",
+      "Cette décision intervient après une impasse au sein du Conseil, incapable de s'entendre sur la désignation d'un nouveau secrétaire général après de nombreux votes.",
+      "Possédant une longue expérience de gestion au sein des Nations unies, elle est présentée comme une administratrice solide pour assurer la transition."
     ],
     "droite": [
-      "La diplomate guyanaise Catherine Pollard est pressentie pour devenir la première femme à diriger l'ONU à titre intérimaire dès le mois de janvier.",
-      "Cette solution provisoire intervient alors que le mandat d'António Guterres s'achève et que le Conseil de sécurité ne parvient pas à élire un nouveau secrétaire général.",
-      "Entrée aux Nations unies en 1989 après des études de comptabilité, elle a gravi les échelons jusqu'à occuper le poste de secrétaire générale adjointe chargée de la stratégie de gestion."
+      "Le Conseil de sécurité de l'ONU a recommandé de nommer Catherine Pollard au poste de secrétaire générale par intérim pour débloquer la succession d'António Guterres.",
+      "L'organisation fait face à des divisions internes qui ont empêché la désignation d'un dixième secrétaire général titulaire.",
+      "La diplomate guyanaise pourrait ainsi devenir la première femme à diriger provisoirement l'institution après une longue carrière interne."
     ]
   },
   "differences": [
-    "La gauche insiste lourdement sur l'échec et l'impasse du Conseil de sécurité, illustrée par onze votes infructueux, en qualifiant la transition de solution par défaut pour un « CDD de courte durée ».",
-    "Le centre adopte un ton strictement factuel et institutionnel, en mettant en avant le profil expérimenté de Catherine Pollard et la nécessité technique d'assurer la continuité de l'organisation.",
-    "La droite privilégie un angle biographique et historique, en soulignant le parcours de longue date de la diplomate et la perspective inédite qu'une femme prenne temporairement la tête des Nations unies."
+    "La gauche insiste particulièrement sur le caractère inédit du blocage institutionnel et chiffre à onze le nombre de scrutins infructueux avant la désignation de Catherine Pollard.",
+    "Le centre adopte un ton factuel et centré sur le profil gestionnaire de la candidate, soulignant sa connaissance approfondie des rouages internes de l'institution.",
+    "La droite met en avant les dissensions profondes du Conseil de sécurité comme cause principale du recours à une solution provisoire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 13,
-  "summarizedAt": "2026-12-22T08:01:59.653Z"
+  "summarizedArticleCount": 17,
+  "summarizedAt": "2026-12-22T12:01:44.954Z"
 }
