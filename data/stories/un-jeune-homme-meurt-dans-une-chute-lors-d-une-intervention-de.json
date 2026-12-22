@@ -6,6 +6,17 @@
   "storyDay": "2026-12-22",
   "articles": [
     {
+      "id": "97ab46b1429d",
+      "outletId": "cnews",
+      "headline": "Limoges : un jeune homme de 19 ans meurt après une chute de dix étages lors d'une interpellation",
+      "url": "https://www.cnews.fr/france/2026-12-22/limoges-un-jeune-homme-de-19-ans-meurt-apres-une-chute-de-dix-etages-lors-dune",
+      "publishedAt": "2026-12-22T21:01:18.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/adobestock_498816632-taille1200_6b2ada8b06ecc.jpg?itok=Cnw7IRd0",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "52676e839143",
       "outletId": "le-figaro",
       "headline": "Limoges : un jeune Algérien chute mortellement lors d'une interpellation",
@@ -66,36 +77,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797879600000,
-      "end": 1797883200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797883200000,
-      "end": 1797886800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797886800000,
-      "end": 1797890400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797890400000,
       "end": 1797894000000,
@@ -305,33 +286,61 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1797966000000,
+      "end": 1797969600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797969600000,
+      "end": 1797973200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797973200000,
+      "end": 1797976800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Une enquête est ouverte à la suite du décès d'un jeune homme de 19 ans à Limoges.",
-      "La victime a chuté de dix étages dans la cage d'escalier d'un immeuble durant une intervention policière.",
-      "Les forces de l'ordre s'étaient rendues sur place pour interpeller l'individu pour des soupçons de vol et d'escroquerie.",
-      "Le parquet privilégie la piste d'un accident pour expliquer la mort survenue le samedi 19 décembre."
+      "Un jeune homme de 19 ans est décédé samedi 19 décembre à Limoges après une chute de dix étages dans la cage d'escalier d'un immeuble.",
+      "Les policiers étaient intervenus sur place pour procéder à son interpellation en raison de soupçons de vol et d'escroquerie.",
+      "Une enquête a été ouverte et le parquet privilégie à ce stade la piste accidentelle concernant les circonstances de la mort."
     ],
     "centre": [
-      "Un jeune Algérien de 19 ans est décédé samedi 19 décembre à Limoges après une chute de 10 étages.",
-      "Le drame s'est produit lors d'une tentative d'interpellation par des policiers dans la cage d'escalier d'un immeuble.",
-      "L'homme était suspecté d'actes de vol ou d'escroqueries à la carte bancaire.",
-      "Selon le parquet, la piste accidentelle est privilégiée pour expliquer l'événement."
+      "Un ressortissant algérien de 19 ans est mort samedi à Limoges en chutant de dix étages au cours d'une opération de police.",
+      "Les forces de l'ordre s'étaient présentées pour l'interpeller sur fond de soupçons de vols et d'escroqueries à la carte bancaire.",
+      "Le parquet de Limoges a indiqué privilégier la piste accidentelle après cette chute survenue alors que le jeune homme tentait d'échapper aux agents."
     ],
     "droite": [
-      "Un jeune Algérien de 19 ans sous OQTF est mort en chutant de 10 étages à Limoges.",
-      "La chute est intervenue alors que la police venait l'interpeller dans le cadre de soupçons de vols ou d'escroqueries à la carte bancaire.",
-      "Le parquet retient la piste accidentelle pour qualifier les circonstances de ce décès."
+      "Un jeune Algérien de 19 ans a trouvé la mort samedi soir à Limoges en chutant d'un immeuble de dix étages lors d'une tentative d'interpellation.",
+      "Le suspect était visé par des investigations pour des faits de vols et d'escroqueries à la carte bancaire dans un quartier prioritaire du nord de la ville.",
+      "Le parquet de Limoges a précisé dans un communiqué que la piste accidentelle est privilégiée et Le Figaro mentionne que l'individu était sous le coup d'une OQTF."
     ]
   },
   "differences": [
-    "La presse de gauche relate l'événement en mettant l'accent sur l'ouverture de l'enquête et le déroulement factuel de l'intervention dans l'immeuble.",
-    "La presse du centre met en avant la nationalité du jeune homme et précise les motifs précis des soupçons pesant sur lui, tout en soulignant la piste accidentelle retenue par le parquet.",
-    "La presse de droite choisit de mentionner explicitement la situation administrative de l'individu sous OQTF dès le titre, conférant une visibilité particulière à ce paramètre dans le récit du drame."
+    "La gauche se concentre strictement sur l'ouverture de l'enquête judiciaire et le déroulement factuel de l'intervention policière suite à la chute.",
+    "Le centre met en avant le profil de la victime et les motifs précis des soupçons ayant entraîné l'opération des forces de l'ordre.",
+    "La droite insiste particulièrement sur la situation administrative de l'individu, Le Figaro précisant explicitement qu'il était sous le coup d'une obligation de quitter le territoire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-22T15:01:38.802Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-22T22:01:35.585Z"
 }

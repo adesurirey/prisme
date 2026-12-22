@@ -6,6 +6,18 @@
   "storyDay": "2026-12-22",
   "articles": [
     {
+      "id": "1d0465f9b3ef",
+      "outletId": "le-monde",
+      "headline": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
+      "publishedAt": "2026-12-22T21:05:35.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/22/263/0/527/263/644/322/60/0/e2680bd_ftp-1-0uw62f4x6gqn-afp-e39c7t3.jpg",
+      "photoCredit": "Ministère de l’intérieur péruvien/AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "a8b786a41d94",
       "outletId": "le-parisien",
       "headline": "Pérou : au moins 23 morts dans une nouvelle coulée de boue dans les Andes",
@@ -24,7 +36,7 @@
       "publishedAt": "2026-12-22T20:47:06.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/22/cf6de8e81f1d20e6756a6f4bc6d470a8fbe112aa3a3b22f37b76a0c50e1be70a.jpg",
       "photoCredit": "CHRISTIAN ORTIZ / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -54,7 +66,7 @@
     }
   ],
   "topicId": "9278bb1a6bb9",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -292,11 +304,33 @@
       "start": 1797973200000,
       "end": 1797976800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Une coulée de boue survenue lundi soir a causé la mort d'au moins 23 personnes dans la localité de San Gaban, située dans le département de Puno.",
+      "Les autorités imputent cette catastrophe naturelle à des pluies torrentielles directement liées au phénomène climatique El Niño."
+    ],
+    "centre": [
+      "Une coulée de boue survenue lundi soir dans le département de Puno, à San Gaban, a entraîné la mort d'au moins 23 personnes, dont cinq enfants selon Ouest-France.",
+      "Le gouvernement attribue ce drame à des intempéries massives provoquées par le phénomène climatique El Niño."
+    ],
+    "droite": [
+      "Un éboulement de boue a enseveli des véhicules sur une route andine dans le sud-est du pays, provoquant la mort d'au moins 23 individus.",
+      "Le bilan humain s'alourdit après une première catastrophe survenue quelques jours plus tôt à Huancavelica, toutes deux rattachées par l'exécutif au cycle climatique El Niño."
+    ]
+  },
+  "differences": [
+    "Le camp gauche livre un compte-rendu factuel et succinct du drame en mettant l'accent sur le bilan humain et l'origine météorologique de la catastrophe dans les Andes.",
+    "Le camp centre développe le bilan en précisant l'âge des victimes et contextualise l'événement au sein des perturbations climatiques majeures frappant la région.",
+    "Le camp droite insiste particulièrement sur l'impact routier de la coulée de boue en mentionnant l'ensevelissement de véhicules et replace l'événement dans une série dramatique plus large évoquée par les autorités gouvernementales."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-22T22:01:35.585Z"
 }

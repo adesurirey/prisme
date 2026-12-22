@@ -6,6 +6,17 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "8e1845a60e26",
+      "outletId": "franceinfo",
+      "headline": "En Ukraine, des frappes russes font six morts et neuf blessés à Zaporijjia",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-22T21:14:45.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/sl0Flqz5Bvo3kVDiLNd5jZ9p5dE/0x100:1024x676/432x243/filters:format(jpg)/2026/12/22/6b2ae81294601107699901.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "5fd9c480fbb0",
       "outletId": "le-figaro",
       "headline": "Guerre en Ukraine : six morts dans des frappes russes sur Zaporijjia",
@@ -27,6 +38,19 @@
       "frontPage": false,
       "kind": "news",
       "section": "world"
+    },
+    {
+      "id": "554481b85844",
+      "outletId": "le-figaro",
+      "headline": "Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts",
+      "url": "https://www.lefigaro.fr/international/ukraine-sous-un-deluge-de-bombes-russes-zaporijjia-nouvelle-cible-de-la-guerre-des-ponts-20261222",
+      "publishedAt": "2026-12-22T20:00:00.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2250_crop/2026/12/22/15bbc19fa1c6953b1242aa9a155ba0270293b0083eef81f73e952f26f4e5e55e.jpg",
+      "photoCredit": "DARYA NAZAROVA (STR ZAPORIZHZHIA / AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "596113c93b00",
@@ -76,7 +100,7 @@
     }
   ],
   "topicId": "b3c5c99f90cb",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -316,32 +340,44 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 1
+        "droite": 2
       },
-      "total": 2
+      "total": 3
+    },
+    {
+      "start": 1797973200000,
+      "end": 1797976800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Monde rapporte que les autorités ukrainiennes ont recensé plus de 750 frappes russes sur la région de Zaporijia pour la seule journée de lundi.",
-      "Volodymyr Zelensky a annoncé un renforcement des moyens de défense de la ville, ciblant particulièrement les drones Shahed et les assauts terrestres sur la ligne de front."
+      "Des bombardements russes ont provoqué six morts et neuf blessés à Zaporijjia.",
+      "Volodymyr Zelensky accuse Moscou de vouloir détruire les ponts pour couper la cité en deux.",
+      "Le chef de l'État ukrainien annonce un renforcement de la défense territoriale face aux drones Shahed et aux assauts terrestres."
     ],
     "centre": [
-      "Des frappes russes sur la ville de Zaporijia ont causé la mort de six personnes, selon les secours ukrainiens.",
-      "Le président ukrainien Volodymyr Zelensky a qualifié la situation de la ville d'« extrêmement difficile » face à l'intensification des bombardements."
+      "Les secours confirment la mort de six individus lors de frappes russes sur Zaporijjia.",
+      "Le président ukrainien qualifie la situation locale d'« extrêmement difficile ».",
+      "La localité fait face à une intensification notable des attaques et à une multiplication des frappes aériennes le mois dernier."
     ],
     "droite": [
-      "Moscou intensifie ses attaques dans le sud de l'Ukraine, touchant la ville de Zaporijia située sur la ligne de front et faisant six morts lors de récentes frappes.",
-      "La ville se trouve dans une situation « extrêmement difficile », les bombardements russes visant à détruire les ponts sur le Dniepr afin de perturber l'économie locale.",
-      "TF1 Info précise que les infrastructures énergétiques et les défenses aériennes font l'objet d'une attention accrue de la part des autorités ukrainiennes."
+      "La municipalité de Zaporijjia subit une multiplication des bombardements aériens à une vingtaine de kilomètres des lignes de front.",
+      "Moscou cible particulièrement les infrastructures énergétiques et les ponts traversant le Dniepr afin de perturber l'économie.",
+      "TF1 Info précise que des renforcements de la défense aérienne ont été annoncés par Volodymyr Zelensky pour protéger cette agglomération de 700 000 habitants."
     ]
   },
   "differences": [
-    "Le camp gauche se focalise principalement sur le volume massif des frappes régionales et la riposte militaire annoncée face aux drones.",
-    "Le camp centre livre une synthèse directe et factuelle du bilan humain tragique et de l'alerte lancée par le chef de l'État.",
-    "Le camp droite détaille les enjeux stratégiques et économiques des bombardements sur les infrastructures et les ponts du Dniepr, TF1 Info apportant des précisions sur le secteur énergétique."
+    "La gauche insiste sur le bilan humain immédiat des frappes et sur la menace directe d'une coupure territoriale de la ville.",
+    "Le centre livre un compte-rendu factuel et synthétique des déclarations officielles en reprenant les qualificatifs du président ukrainien.",
+    "La droite privilégie une analyse géostratégique et militaire de la situation en insistant sur la guerre des ponts et la proximité de la ligne de front, Le Figaro consacrant une une à cette menace."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-22T21:01:36.247Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-22T22:01:35.585Z"
 }
