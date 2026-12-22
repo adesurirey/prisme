@@ -6,6 +6,16 @@
   "storyDay": "2026-12-22",
   "articles": [
     {
+      "id": "b57f24941202",
+      "outletId": "liberation",
+      "headline": "Dette : la France empruntera 340 milliards d’euros en 2027, un record",
+      "url": "https://www.liberation.fr/economie/dette-la-france-empruntera-340-milliards-deuros-en-2027-un-record-20261222_C33TRDYHM5EZVOSVLDSEPMEG6M/",
+      "publishedAt": "2026-12-22T17:31:15.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "2cc34a44e73c",
       "outletId": "le-monde",
       "headline": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
@@ -13,6 +23,17 @@
       "publishedAt": "2026-12-22T16:59:25.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/11/2668/0/5329/2664/644/322/60/0/70b049e_upload-1-ojoyvqd1eqgy-jmug261211103.jpg",
       "photoCredit": "JULIEN MUGUET POUR « LE MONDE »",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "80c98def0f17",
+      "outletId": "cnews",
+      "headline": "Dette : la France devrait emprunter 340 milliards d'euros en 2027, un nouveau record",
+      "url": "https://www.cnews.fr/france/2026-12-22/dette-la-france-devrait-emprunter-340-milliards-deuros-en-2027-un-nouveau-record",
+      "publishedAt": "2026-12-22T15:46:33.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2025-07-15t103550z_997525188_rc2ymfa21ad8_rtrmadp_3_france-budget-taille1200_6ad4783bcf3f9_6b2a9a8dcd802.jpg?h=a57eef45&itok=Ppv31Vyw",
       "frontPage": false,
       "kind": "news",
       "section": "economy"
@@ -41,20 +62,10 @@
     }
   ],
   "topicId": "905ee16c69a9",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797872400000,
-      "end": 1797876000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797876000000,
       "end": 1797879600000,
@@ -271,9 +282,9 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 1
+        "droite": 2
       },
-      "total": 2
+      "total": 3
     },
     {
       "start": 1797955200000,
@@ -284,6 +295,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797958800000,
+      "end": 1797962400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'Agence France Trésor a publié son programme de financement le mardi 22 décembre, annonçant un emprunt de 340 milliards d'euros pour l'année 2027.",
+      "Ce montant représente une hausse de 30 milliards d'euros par rapport à l'année précédente pour assurer le financement de l'État.",
+      "Cette augmentation de la dette s'inscrit dans un contexte marqué par un déficit élevé et par la flambée des taux d'intérêt."
+    ],
+    "centre": [
+      "L'Agence France Trésor a confirmé l'emprunt de 340 milliards d'euros à moyen et long terme sur les marchés financiers pour 2027.",
+      "Ce niveau historique fait suite aux prévisions initiales déjà annoncées au mois de septembre.",
+      "L'alourdissement de cette charge financière résulte directement d'un déficit public important combiné à l'envolée des intérêts."
+    ],
+    "droite": [
+      "L'Agence France Trésor a officialisé un objectif de financement de 340 milliards d'euros pour l'année 2027 lors de la publication de son programme le mardi 22 décembre.",
+      "Ce volume d'emprunt dépasse le précédent sommet historique établi à 310 milliards d'euros en 2026.",
+      "La hausse de ces emprunts à moyen et long terme est rendue nécessaire pour couvrir un déficit public évalué à 5 pour cent du produit intérieur brut dans un contexte de taux d'intérêt en forte augmentation."
+    ]
+  },
+  "differences": [
+    "La gauche insiste en premier lieu sur la dégradation du contexte financier en associant directement le record d'emprunt à la flambée des taux d'intérêt.",
+    "Le centre privilégie une approche institutionnelle et sobre, qualifiant la levée de fonds de niveau historique tout en rappelant la continuité avec les estimations de septembre.",
+    "La droite accentue l'aspect vertigineux de la trajectoire financière en multipliant les comparaisons chiffrées avec le sommet atteint en 2026 et en soulignant l'impact du déficit public."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-22T19:01:37.651Z"
 }
