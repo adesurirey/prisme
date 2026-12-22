@@ -6,6 +6,17 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "f32f6c36c610",
+      "outletId": "le-parisien",
+      "headline": "Un collectif de victimes de violences sexuelles demande au pape de renoncer à élever l’archevêque de Paris au rang de cardinal",
+      "url": "https://www.leparisien.fr/societe/religions/un-collectif-de-victimes-de-violences-sexuelles-demande-au-pape-de-renoncer-a-elever-larcheveque-de-paris-au-rang-de-cardinal-22-12-2026-ZUYCZNMCABGPXLPOE6CECDIEGI.php",
+      "publishedAt": "2026-12-22T00:01:47.036Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "311a19f6ab89",
       "outletId": "bfmtv",
       "headline": "Un collectif de victimes de violences sexuelles appelle Léon XIV à ne pas nommer cardinal l'archevêque de Paris",
@@ -51,30 +62,10 @@
     }
   ],
   "topicId": "80dda35c7076",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797807600000,
-      "end": 1797811200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797811200000,
-      "end": 1797814800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797814800000,
       "end": 1797818400000,
@@ -294,6 +285,50 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797894000000,
+      "end": 1797897600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797897600000,
+      "end": 1797901200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Un collectif de victimes de violences sexuelles exhorte le pape à écarter l'archevêque de Paris de la pourpre cardinalice.",
+      "L'opposition vise la gestion passée de l'archevêque concernant l'affaire du prêtre Jacques Delfosse, condamné pour des agressions sur mineures.",
+      "Les articles mettent en avant une accusation directe d'inaction et de maintien de religieux coupables au sein du diocèse de Lille."
+    ],
+    "centre": [
+      "Le pape a annoncé l'élévation de Mgr Laurent Ulrich au rang de cardinal, déclenchant l'opposition de victimes.",
+      "Les plaignants reprochent à l'archevêque de Paris son attitude face aux agissements reprochés au prêtre Jacques Delfosse dans le diocèse lillois.",
+      "L'appel public demande au souverain pontife de renoncer formellement à cette nomination cardinalice."
+    ],
+    "droite": [
+      "Des victimes de violences sexuelles demandent au pape de ne pas élever l'archevêque de Paris au cardinalat.",
+      "La contestation s'appuie sur le traitement réservé par Mgr Laurent Ulrich au prêtre Jacques Delfosse, condamné en justice en 2007 à cinq ans de prison."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur la dénonciation militante du collectif et le ciblage des manquements institutionnels dans le diocèse.",
+    "Le centre adopte un format factuel et direct en exposant les motifs de l'appel des victimes adressé au pape.",
+    "La droite se focalise sur les faits judiciaires précis de l'affaire lilloise pour contextualiser la contestation de la nomination."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-22T00:01:47.036Z"
 }
