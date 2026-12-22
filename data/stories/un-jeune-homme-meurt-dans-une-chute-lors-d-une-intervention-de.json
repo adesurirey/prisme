@@ -6,6 +6,17 @@
   "storyDay": "2026-12-22",
   "articles": [
     {
+      "id": "738149aaef39",
+      "outletId": "le-parisien",
+      "headline": "Un jeune Algérien de 19 ans chute mortellement de 10 étages en tentant d’échapper aux policiers à Limoges",
+      "url": "https://www.leparisien.fr/haute-vienne-87/un-jeune-algerien-de-19-ans-chute-mortellement-de-10-etages-en-tentant-dechapper-aux-policiers-a-limoges-22-12-2026-MDN4E4ITLJE5VFU56RNI43SKYI.php",
+      "publishedAt": "2026-12-22T15:01:38.802Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "afc459775bdf",
       "outletId": "bfmtv",
       "headline": "Un jeune Algérien chute mortellement dans une cage d'escalier lors d'une d'interpellation à Limoges",
@@ -32,46 +43,17 @@
       "headline": "Un jeune Algérien sous OQTF meurt en tombant de 10 étages, alors que la police venait l’interpeller",
       "url": "https://www.lefigaro.fr/actualite-france/un-jeune-algerien-sous-oqtf-meurt-en-tombant-de-10-etages-alors-que-la-police-venait-l-interpeller-20261222",
       "publishedAt": "2026-12-22T12:04:51.000Z",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     }
   ],
   "topicId": "df6984d4774b",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797858000000,
-      "end": 1797861600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797861600000,
-      "end": 1797865200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797865200000,
-      "end": 1797868800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797868800000,
       "end": 1797872400000,
@@ -281,6 +263,63 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1797944400000,
+      "end": 1797948000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797948000000,
+      "end": 1797951600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797951600000,
+      "end": 1797955200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Une enquête est ouverte à la suite du décès d'un jeune homme de 19 ans à Limoges.",
+      "La victime a chuté de dix étages dans la cage d'escalier d'un immeuble durant une intervention policière.",
+      "Les forces de l'ordre s'étaient rendues sur place pour interpeller l'individu pour des soupçons de vol et d'escroquerie.",
+      "Le parquet privilégie la piste d'un accident pour expliquer la mort survenue le samedi 19 décembre."
+    ],
+    "centre": [
+      "Un jeune Algérien de 19 ans est décédé samedi 19 décembre à Limoges après une chute de 10 étages.",
+      "Le drame s'est produit lors d'une tentative d'interpellation par des policiers dans la cage d'escalier d'un immeuble.",
+      "L'homme était suspecté d'actes de vol ou d'escroqueries à la carte bancaire.",
+      "Selon le parquet, la piste accidentelle est privilégiée pour expliquer l'événement."
+    ],
+    "droite": [
+      "Un jeune Algérien de 19 ans sous OQTF est mort en chutant de 10 étages à Limoges.",
+      "La chute est intervenue alors que la police venait l'interpeller dans le cadre de soupçons de vols ou d'escroqueries à la carte bancaire.",
+      "Le parquet retient la piste accidentelle pour qualifier les circonstances de ce décès."
+    ]
+  },
+  "differences": [
+    "La presse de gauche relate l'événement en mettant l'accent sur l'ouverture de l'enquête et le déroulement factuel de l'intervention dans l'immeuble.",
+    "La presse du centre met en avant la nationalité du jeune homme et précise les motifs précis des soupçons pesant sur lui, tout en soulignant la piste accidentelle retenue par le parquet.",
+    "La presse de droite choisit de mentionner explicitement la situation administrative de l'individu sous OQTF dès le titre, conférant une visibilité particulière à ce paramètre dans le récit du drame."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-22T15:01:38.802Z"
 }
