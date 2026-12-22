@@ -1,10 +1,21 @@
 {
   "id": "efa940a3179c",
   "slug": "deux-detenus-se-suicident-dans-leur-cellule-a-la-prison-de",
-  "title": "Deux détenus se suicident dans leur cellule à la prison de Villefranche-sur-Saône",
+  "title": "Prison de Villefranche-sur-Saône : deux détenus retrouvés morts dans leur cellule",
   "createdAt": "2026-12-22T20:01:30.538Z",
   "storyDay": "2026-12-22",
   "articles": [
+    {
+      "id": "f3276b2697bf",
+      "outletId": "franceinfo",
+      "headline": "Deux détenus retrouvés pendus chacun dans leur cellule à Villefranche-sur-Saône dans le Rhône",
+      "url": "https://www.franceinfo.fr/societe/prisons/deux-detenus-retrouves-pendus-chacun-dans-leur-cellule-a-villefranche-sur-saone-dans-le-rhone_8340635.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-22T20:09:42.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/Ti1tnNAzzJHjajg1x4Y5Putoh9g/0x0:3504x1971/432x243/filters:format(jpg)/2026/12/22/6b2ad8d2ba8e7050118027.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "6f41cfbb9c85",
       "outletId": "le-parisien",
@@ -52,7 +63,7 @@
     }
   ],
   "topicId": "efa940a3179c",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -290,11 +301,33 @@
       "start": 1797969600000,
       "end": 1797973200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Deux détenus ont été découverts pendus dans leurs cellules respectives à la prison de Villefranche-sur-Saône dans le Rhône.",
+      "Le parquet de Villefranche-sur-Saône a indiqué qu'aucun lien n'est établi entre ces deux décès survenus le même jour."
+    ],
+    "centre": [
+      "Deux détenus ont été retrouvés morts par pendaison dans leurs cellules du centre pénitentiaire de Villefranche-sur-Saône le mardi 22 décembre.",
+      "Le parquet a précisé qu'aucun lien n'est établi à ce stade entre les deux décès et deux enquêtes distinctes ont été ouvertes."
+    ],
+    "droite": [
+      "Deux détenus âgés de 20 et 40 ans se sont suicidés par pendaison à quelques minutes d'intervalle dans la prison de Villefranche-sur-Saône le matin du 22 décembre.",
+      "Le premier détenu était incarcéré depuis le début du mois pour des faits de violences aggravées et se trouvait dans le quartier disciplinaire."
+    ]
+  },
+  "differences": [
+    "La gauche livre un compte-rendu laconique qui se limite à l'annonce des deux décès par pendaison dans le Rhône et à l'absence de lien selon le parquet.",
+    "Le centre adopte un format factuel direct tout en ajoutant l'information procédurale cruciale concernant l'ouverture de deux enquêtes judiciaires distinctes.",
+    "La droite détaille minutieusement l'événement en précisant l'âge des détenus, le profil pénal du plus jeune au quartier disciplinaire et la chronologie précise de la découverte des corps."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-22T21:01:36.247Z"
 }
