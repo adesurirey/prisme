@@ -45,9 +45,13 @@ adolescent auteur d'une fusillade dans une école aux États-Unis ».
 - **Slugs are fixed at birth** from the first title and never re-derived
   (ADR-0005). A retitle changes `story.title` only. A Frozen Story's
   title is as immutable as its slug.
-- **A failed pass fails the build**: HTTP error, unparseable after one
-  retry, or a birth left untitled. Nothing is written, the same posture
-  as Grouping (ADR-0005). Inputs are headlines only (ADR-0003).
+- **An incomplete answer is asked again once**, for the untitled births
+  only: valid JSON can still skip a Story.
+- **A failed pass fails the build**: an HTTP error or an unparseable
+  answer once Grouping's retry schedule is spent (a 503 waits out the
+  demand spike), or a birth still untitled after the second ask. Nothing
+  is written, the same posture as Grouping (ADR-0005). Inputs are
+  headlines only (ADR-0003).
 
 ## Considered Options
 
@@ -71,8 +75,9 @@ adolescent auteur d'une fusillade dans une école aux États-Unis ».
 - Titles are prompt-governed, with no style linter. A regression shows in
   `data:` commits, not in tests. A title sample in the grouping benchmark
   is the next step if drift recurs.
-- One more call per build against the shared free-tier quota, which the
-  Summaries budget accounts for (ADR-0006).
+- One more call per build (two when an answer is incomplete) against the
+  shared free-tier quota, which the Summaries budget accounts for
+  (ADR-0006).
 - A from-empty build makes the pass's input as large as the Grouping
   call, so its output cap and retry posture match.
 - After a Story freezes, the only way to correct its title is a manual

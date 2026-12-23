@@ -1,5 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
+  geminiTitlePassModel,
   parseTitleResponse,
   TITLE_PASS_SCHEMA,
   titlePassPrompt,
@@ -161,5 +162,126 @@ describe('parseTitleResponse', () => {
     expect(parsed!.titleUpdates).toEqual([
       { storyId: 's1', title: 'Bon titre' },
     ]);
+  });
+});
+
+describe('geminiTitlePassModel', () => {
+  const sleeps: number[] = [];
+  const model = () =>
+    geminiTitlePassModel('test-key', async (ms) => {
+      sleeps.push(ms);
+    });
+  const births = [
+    { key: 'k1', headlines: ['Un séisme frappe Lima'] },
+    { key: 'k2', headlines: ['Grève à la SNCF'] },
+  ];
+  const updates = [
+    { storyId: 's1', title: 'Ancien titre', headlines: ['Budget voté'] },
+  ];
+  const T1 = { key: 'k1', title: 'Titre un' };
+  const T2 = { key: 'k2', title: 'Titre deux' };
+
+  const answer = (titles: unknown[], titleUpdates: unknown[] = []) => ({
+    status: 200,
+    body: {
+      candidates: [
+        {
+          content: {
+            parts: [{ text: JSON.stringify({ titles, titleUpdates }) }],
+          },
+        },
+      ],
+    } as unknown,
+  });
+
+  /** Serves the responses in order (the last one repeats); returns the
+   * prompts sent. */
+  function stubFetch(responses: { status: number; body: unknown }[]): string[] {
+    const prompts: string[] = [];
+    vi.stubGlobal('fetch', async (_url: string, init: { body: string }) => {
+      const r = responses[Math.min(prompts.length, responses.length - 1)]!;
+      prompts.push(JSON.parse(init.body).contents[0].parts[0].text);
+      return new Response(JSON.stringify(r.body), { status: r.status });
+    });
+    return prompts;
+  }
+
+  beforeEach(() => {
+    sleeps.length = 0;
+    vi.spyOn(console, 'log').mockImplementation(() => {});
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+  });
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+  });
+
+  it('a complete answer takes one request', async () => {
+    const prompts = stubFetch([answer([T1, T2])]);
+    const result = await model().title({ births, updates });
+    expect(result.titles).toEqual([T1, T2]);
+    expect(prompts).toHaveLength(1);
+  });
+
+  it('asks again for the missing births only, and keeps the first answer', async () => {
+    const update = { storyId: 's1', title: 'Nouveau titre' };
+    const prompts = stubFetch([
+      answer([T1, { key: 'k-2', title: 'Clé altérée' }], [update]),
+      answer([T2]),
+    ]);
+    const result = await model().title({ births, updates });
+    expect(result.titles).toEqual(expect.arrayContaining([T1, T2]));
+    expect(result.titleUpdates).toEqual([update]);
+    expect(prompts).toHaveLength(2);
+    expect(prompts[1]).toContain('[k2]');
+    expect(prompts[1]).not.toContain('[k1]');
+    expect(prompts[1]).not.toContain('[s1]');
+    expect(vi.mocked(console.warn).mock.calls.join('\n')).toMatch(
+      /no title for k2 \(unknown keys returned: k-2\)/,
+    );
+  });
+
+  it('asks again once only: a birth still missing is left to the caller', async () => {
+    const prompts = stubFetch([answer([T1])]);
+    const result = await model().title({ births, updates: [] });
+    expect(result.titles.some((t) => t.key === 'k2')).toBe(false);
+    expect(prompts).toHaveLength(2);
+  });
+
+  it('a 503 rides out the demand spike on the exponential schedule', async () => {
+    const down = { status: 503, body: {} };
+    const prompts = stubFetch([down, down, down, answer([T1, T2])]);
+    await model().title({ births, updates: [] });
+    expect(prompts).toHaveLength(4);
+    expect(sleeps).toEqual([5_000, 30_000, 120_000]);
+  });
+
+  it('a 503 outlasting the schedule throws, naming the pass', async () => {
+    const prompts = stubFetch([{ status: 503, body: {} }]);
+    await expect(model().title({ births, updates: [] })).rejects.toThrow(
+      'Flash-Lite titles: HTTP 503',
+    );
+    expect(prompts).toHaveLength(4);
+  });
+
+  it('other failures keep their single retry', async () => {
+    const quota = stubFetch([{ status: 429, body: {} }]);
+    await expect(model().title({ births, updates: [] })).rejects.toThrow(
+      'HTTP 429',
+    );
+    expect(quota).toHaveLength(2);
+    expect(sleeps).toEqual([45_000]);
+
+    const broken = stubFetch([{ status: 200, body: {} }]);
+    await expect(model().title({ births, updates: [] })).rejects.toThrow(
+      'unparseable response after retry',
+    );
+    expect(broken).toHaveLength(2);
+
+    const denied = stubFetch([{ status: 401, body: {} }]);
+    await expect(model().title({ births, updates: [] })).rejects.toThrow(
+      'HTTP 401',
+    );
+    expect(denied).toHaveLength(1);
   });
 });
