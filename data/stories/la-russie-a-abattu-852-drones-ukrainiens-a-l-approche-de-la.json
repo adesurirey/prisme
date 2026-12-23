@@ -6,6 +6,17 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "851ca80ad326",
+      "outletId": "franceinfo",
+      "headline": "En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve ce mercredi soir",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-23T20:51:50.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/H1RRiSZ-okJrNhi_CERCkU1be38/34x0:1410x774/432x243/filters:format(jpg)/2026/12/23/6b2c343e0509c181409746.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "120461c74c97",
       "outletId": "le-parisien",
       "headline": "Bombardements russes en Ukraine : Zelensky promet de « répondre » à toute violation de la trêve de Noël par la Russie, Macron dénonce le « cynisme » de Moscou",
@@ -39,13 +50,26 @@
       "section": "world"
     },
     {
+      "id": "dcb0c4218979",
+      "outletId": "le-figaro",
+      "headline": "Guerre en Ukraine : la Russie intensifie ses frappes à l’approche de la trêve de Noël, six personnes tuées à Kiev",
+      "url": "https://www.lefigaro.fr/flash-actu/guerre-en-ukraine-attaque-de-missiles-balistiques-russes-en-cours-sur-kiev-20261222",
+      "publishedAt": "2026-12-23T19:21:47.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2048_crop/2026/12/23/63076920e6efd8d802a86b9eddaf3d0d300a848904af06f6794e470eeadad00b.JPG",
+      "photoCredit": "Gleb GARANICH / REUTERS",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "94767a9acc0a",
       "outletId": "ouest-france",
       "headline": "Guerre en Ukraine : Emmanuel Macron dénonce « le cynisme sans aucune limite » de la Russie après des frappes russes sur Kiev",
       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-emmanuel-macron-denonce-le-cynisme-sans-aucune-limite-de-la-russie-apres-des-frappes-russes-sur-kiev-ea273696-fee8-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-23T19:15:51.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZDE3ZDU0Mjc0YWFkNzU5ZjhhMjQxNDM1Mzc2YjNhNDE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=329953af8ba5bd66724a4a490de35302a9f1c5994065abec4486aa800422326f",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -69,9 +93,10 @@
       "publishedAt": "2026-12-23T18:43:24.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/23/79e7be475c773edefb7c4e2f4a6ec8ef5b76275c2ac30220f05638f78f8065a9.JPG",
       "photoCredit": "SERHII DILIN / AFP",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "world"
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "30cad79443f7",
@@ -95,6 +120,19 @@
       "frontPage": false,
       "kind": "news",
       "section": "world"
+    },
+    {
+      "id": "1cfcf16dd848",
+      "outletId": "le-figaro",
+      "headline": "Attaques meurtrières, infrastructures détruites, plusieurs villes touchées… En Ukraine, pluie de missiles avant la trêve de Noël",
+      "url": "https://www.lefigaro.fr/international/attaques-meurtrieres-infrastructures-detruites-plusieurs-villes-touchees-en-ukraine-pluie-de-missiles-avant-la-treve-de-noel-20261223",
+      "publishedAt": "2026-12-23T17:15:00.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x1979_crop/2026/12/23/e8eadf20fb90cb0cb67a373a9a28544768ca91e90da8f896051b77a13df447d6.jpg",
+      "photoCredit": "Handout / State Emergency Service of Ukraine / AFP)",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "935819a3932a",
@@ -492,9 +530,9 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 1
+        "droite": 2
       },
-      "total": 1
+      "total": 2
     },
     {
       "start": 1798048800000,
@@ -512,19 +550,19 @@
       "counts": {
         "gauche": 0,
         "centre": 3,
-        "droite": 1
+        "droite": 2
       },
-      "total": 4
+      "total": 5
     },
     {
       "start": 1798056000000,
       "end": 1798059600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {

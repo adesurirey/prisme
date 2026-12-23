@@ -6,6 +6,16 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "6d60869efd5a",
+      "outletId": "liberation",
+      "headline": "Un suspect interpellé pour la cyberattaque visant la Commission de la carte de presse",
+      "url": "https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/",
+      "publishedAt": "2026-12-23T20:14:19.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "dfe11c2c80f3",
       "outletId": "huffpost",
       "headline": "Un suspect de 19 ans interpellé après la cyberattaque de la Commission de la carte de presse",
@@ -47,9 +57,10 @@
       "publishedAt": "2026-12-23T18:22:49.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/23/c20f725a368d3a150270027a5232052c0ee317e3a199c1116171737beca0accc.jpg",
       "photoCredit": "Dado Ruvic / REUTERS",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "7490cd599c75",
@@ -113,16 +124,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797969600000,
-      "end": 1797973200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797973200000,
       "end": 1797976800000,
@@ -346,6 +347,16 @@
     {
       "start": 1798052400000,
       "end": 1798056000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798056000000,
+      "end": 1798059600000,
       "counts": {
         "gauche": 1,
         "centre": 0,
