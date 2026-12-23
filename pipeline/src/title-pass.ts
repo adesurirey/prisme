@@ -8,12 +8,18 @@
  *
  * Same posture as the Grouping client: a malformed response or a retryable
  * failure is retried once — a 429 waits ~45 s first (per-minute free-tier
- * quotas reset on that timescale) — and then throws: a failed Title pass
- * fails the build, because a Story file without a title must never be
+ * quotas reset on that timescale) — except a 503, which rides out the demand
+ * spike on the shared exponential schedule. An answer that skips births is
+ * asked again once, for the missing births only. When the retries are spent
+ * the build fails, because a Story file without a title must never be
  * written.
  */
 
-import { RATE_LIMIT_BACKOFF_MS, type Sleep } from './gemini.ts';
+import {
+  RATE_LIMIT_BACKOFF_MS,
+  type Sleep,
+  UNAVAILABLE_BACKOFF_MS,
+} from './gemini.ts';
 import { RETRYABLE_STATUS } from './http.ts';
 
 /** The production Title pass model, pinned for traceability. Shares the
@@ -58,7 +64,7 @@ export interface TitlePassInput {
 export interface TitlePassModel {
   label: string;
   model: string;
-  /** One call per build; throws on failure — the caller fails the build. */
+  /** One pass per build; throws on failure — the caller fails the build. */
   title(input: TitlePassInput): Promise<ParsedTitles>;
 }
 
@@ -171,104 +177,148 @@ export function titlePassPrompt(input: TitlePassInput): string {
  * hiccups (5xx, network) keep the short retry pause. */
 const PLAIN_RETRY_MS = 1_000;
 
+function untitledBirths(
+  births: TitlePassBirth[],
+  answer: ParsedTitles,
+): TitlePassBirth[] {
+  const titled = new Set(answer.titles.map((t) => t.key));
+  return births.filter((b) => !titled.has(b.key));
+}
+
 export function geminiTitlePassModel(
   apiKey: string,
   sleep: Sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
   model: string = TITLE_PASS.model,
   label: string = TITLE_PASS.label,
 ): TitlePassModel {
+  /** One request, with its own retry budget. */
+  async function request(input: TitlePassInput): Promise<ParsedTitles> {
+    const prompt = titlePassPrompt(input);
+    const body = {
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: {
+        responseMimeType: 'application/json',
+        responseJsonSchema: TITLE_PASS_SCHEMA,
+        // A from-empty rebuild births hundreds of Stories in one call —
+        // the same output scale the Grouping call already plans for.
+        maxOutputTokens: 65_536,
+      },
+    };
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+    // Grouping's retry policy: one retry for every failure mode, spent once
+    // across kinds, except 503, which walks its own schedule.
+    let retrySpent = false;
+    let demandRetries = 0;
+    for (;;) {
+      try {
+        const response = await fetch(url, {
+          method: 'POST',
+          headers: {
+            'x-goog-api-key': apiKey,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(body),
+          signal: AbortSignal.timeout(60_000),
+        });
+        if (!response.ok) {
+          const text = await response.text();
+          if (
+            response.status === 503 &&
+            demandRetries < UNAVAILABLE_BACKOFF_MS.length
+          ) {
+            await sleep(UNAVAILABLE_BACKOFF_MS[demandRetries]!);
+            demandRetries++;
+            continue;
+          }
+          if (
+            response.status !== 503 &&
+            !retrySpent &&
+            RETRYABLE_STATUS.has(response.status)
+          ) {
+            retrySpent = true;
+            await sleep(
+              response.status === 429 ? RATE_LIMIT_BACKOFF_MS : PLAIN_RETRY_MS,
+            );
+            continue;
+          }
+          // 401/403 and the like are config errors: fail fast, no retry.
+          const error = new Error(
+            `${label} titles: HTTP ${response.status}: ${text.slice(0, 200)}`,
+          );
+          (error as Error & { fatal?: boolean }).fatal = true;
+          throw error;
+        }
+        const data = (await response.json()) as {
+          candidates?: { content?: { parts?: { text?: string }[] } }[];
+          usageMetadata?: {
+            promptTokenCount?: number;
+            candidatesTokenCount?: number;
+          };
+        };
+        const usage = data.usageMetadata;
+        console.log(
+          `${label} titles: prompt ${prompt.length} chars${
+            usage?.promptTokenCount != null
+              ? ` / ${usage.promptTokenCount} input tokens`
+              : ''
+          }${
+            usage?.candidatesTokenCount != null
+              ? ` / ${usage.candidatesTokenCount} output tokens`
+              : ''
+          }`,
+        );
+        const text = (data.candidates?.[0]?.content?.parts ?? [])
+          .map((part) => part.text ?? '')
+          .join('');
+        const parsed = parseTitleResponse(text);
+        if (!parsed) {
+          if (!retrySpent) {
+            retrySpent = true;
+            console.warn(
+              `${label} titles: unparseable response (chars=${text.length}), retrying once`,
+            );
+            continue;
+          }
+          throw new Error(
+            `${label} titles: unparseable response after retry (chars=${text.length})`,
+          );
+        }
+        return parsed;
+      } catch (error) {
+        const e = error as Error & { fatal?: boolean };
+        if (e.fatal || retrySpent) {
+          if (e instanceof Error && !e.message.startsWith(label)) {
+            throw new Error(`${label} titles: ${e.message}`);
+          }
+          throw error;
+        }
+        retrySpent = true;
+        await sleep(PLAIN_RETRY_MS);
+      }
+    }
+  }
+
   return {
     label,
     model,
     async title(input) {
-      const prompt = titlePassPrompt(input);
-      const body = {
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          responseJsonSchema: TITLE_PASS_SCHEMA,
-          // A from-empty rebuild births hundreds of Stories in one call —
-          // the same output scale the Grouping call already plans for.
-          maxOutputTokens: 65_536,
-        },
+      const answer = await request(input);
+      const missing = untitledBirths(input.births, answer);
+      if (missing.length === 0) return answer;
+      // Valid JSON can still skip a birth. Ask again for those alone; the
+      // caller fails the build if one is still untitled (ADR-0023).
+      const asked = new Set(input.births.map((b) => b.key));
+      const unknown = answer.titles
+        .map((t) => t.key)
+        .filter((key) => !asked.has(key));
+      console.warn(
+        `${label} titles: no title for ${missing.map((b) => b.key).join(', ')} (unknown keys returned: ${unknown.join(', ') || 'none'}), asking again for the missing ones`,
+      );
+      const second = await request({ births: missing, updates: [] });
+      return {
+        titles: [...answer.titles, ...second.titles],
+        titleUpdates: answer.titleUpdates,
       };
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
-      for (let attempt = 1; attempt <= 2; attempt++) {
-        try {
-          const response = await fetch(url, {
-            method: 'POST',
-            headers: {
-              'x-goog-api-key': apiKey,
-              'Content-Type': 'application/json',
-            },
-            body: JSON.stringify(body),
-            signal: AbortSignal.timeout(60_000),
-          });
-          if (!response.ok) {
-            const text = await response.text();
-            if (RETRYABLE_STATUS.has(response.status) && attempt === 1) {
-              await sleep(
-                response.status === 429
-                  ? RATE_LIMIT_BACKOFF_MS
-                  : PLAIN_RETRY_MS,
-              );
-              continue;
-            }
-            // 401/403 and the like are config errors: fail fast, no retry.
-            const error = new Error(
-              `${label} HTTP ${response.status}: ${text.slice(0, 200)}`,
-            );
-            (error as Error & { fatal?: boolean }).fatal = true;
-            throw error;
-          }
-          const data = (await response.json()) as {
-            candidates?: { content?: { parts?: { text?: string }[] } }[];
-            usageMetadata?: {
-              promptTokenCount?: number;
-              candidatesTokenCount?: number;
-            };
-          };
-          const usage = data.usageMetadata;
-          console.log(
-            `${label} titles: prompt ${prompt.length} chars${
-              usage?.promptTokenCount != null
-                ? ` / ${usage.promptTokenCount} input tokens`
-                : ''
-            }${
-              usage?.candidatesTokenCount != null
-                ? ` / ${usage.candidatesTokenCount} output tokens`
-                : ''
-            }`,
-          );
-          const text = (data.candidates?.[0]?.content?.parts ?? [])
-            .map((part) => part.text ?? '')
-            .join('');
-          const parsed = parseTitleResponse(text);
-          if (!parsed) {
-            if (attempt === 1) {
-              console.warn(
-                `${label} titles: unparseable response (chars=${text.length}), retrying once`,
-              );
-              continue;
-            }
-            throw new Error(
-              `${label} titles: unparseable response after retry (chars=${text.length})`,
-            );
-          }
-          return parsed;
-        } catch (error) {
-          const e = error as Error & { fatal?: boolean };
-          if (attempt === 2 || e.fatal) {
-            if (e instanceof Error && !e.message.startsWith(label)) {
-              throw new Error(`${label} titles: ${e.message}`);
-            }
-            throw error;
-          }
-          await sleep(PLAIN_RETRY_MS);
-        }
-      }
-      // Unreachable: both attempts either return or throw.
-      throw new Error(`${label} titles: exhausted retries`);
     },
   };
 }
