@@ -6,6 +6,18 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "97afad19f653",
+      "outletId": "ouest-france",
+      "headline": "PSG. Lucas Digne victime d’un cambriolage, un suspect interpellé, 25 000 € de préjudice",
+      "url": "https://www.ouest-france.fr/sport/football/lucas-digne/psg-lucas-digne-victime-dun-cambriolage-un-suspect-interpelle-25-000-euros-de-prejudice-1f02f472-ff1b-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-23T22:25:04.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjhjZjVlYTFlMDM4YTljYmRhYWNiYjE2ZGRlODkyMTA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3b69c18aaf19adcf4c421d83cbcb544b06460e9456c2cfc6461e1fc75bf16699",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "54a5523c5493",
       "outletId": "le-parisien",
       "headline": "Neuilly-sur-Seine : l’arrière gauche du PSG, Lucas Digne, victime d’un cambriolage, 60 000 euros de préjudice, un ado interpellé",
@@ -29,7 +41,7 @@
     }
   ],
   "topicId": "d64e63058ade",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -268,10 +280,31 @@
       "end": 1798066800000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "Le domicile de Lucas Digne dans les Hauts-de-Seine a été cambriolé dans la nuit de mardi à mercredi.",
+      "Trois individus ont participé à l'effraction, dont un seul a été interpellé avec une partie du butin.",
+      "Le joueur et ses proches étaient absents au moment des faits selon les autorités.",
+      "Le montant du préjudice est évalué entre 25 000 euros et 60 000 euros selon les sources."
+    ],
+    "droite": [
+      "L'international français Lucas Digne a été victime d'un cambriolage nocturne dans les Hauts-de-Seine.",
+      "Trois malfaiteurs ont pénétré par effraction dans la propriété peu avant deux heures du matin.",
+      "L'alarme de sécurité a permis l'intervention rapide des forces de l'ordre sur les lieux.",
+      "Un suspect a été arrêté en possession de vingt-cinq mille euros de marchandises dérobées tandis que ses complices ont fui."
+    ]
+  },
+  "differences": [
+    "Le centre détaille les divergences d'estimations financières du préjudice entre les différentes sources.",
+    "La droite contextualise l'affaire en rappelant les récents cambriolages subis par d'autres joueurs du Paris Saint-Germain."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-23T23:01:39.382Z"
 }

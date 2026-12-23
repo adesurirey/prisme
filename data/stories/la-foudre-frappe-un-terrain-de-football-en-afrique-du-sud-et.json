@@ -6,6 +6,17 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "c4e40f79d095",
+      "outletId": "tf1-info",
+      "headline": "Afrique du Sud : six personnes meurent frappées par la foudre pendant un match de football",
+      "url": "https://www.tf1info.fr/international/afrique-du-sud-six-personnes-meurent-frappees-par-la-foudre-pendant-un-match-de-football-2484495.html",
+      "publishedAt": "2026-12-23T22:03:20.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/721/480/foudre-illustration-149a17-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "72efa2756e4f",
       "outletId": "le-parisien",
       "headline": "« Une onde de choc » : la foudre frappe un terrain de football et tue six personnes en Afrique du Sud",
@@ -37,9 +48,10 @@
       "publishedAt": "2026-12-23T20:51:36.000Z",
       "imageUrl": "https://img.lemde.fr/2025/06/26/282/0/3000/1500/644/322/60/0/64a8647_upload-1-ol256t2987ho-frame-10.jpg",
       "photoCredit": "« LE MONDE » d’après Istock",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "0696408af4fa",
@@ -55,20 +67,10 @@
     }
   ],
   "topicId": "bf862efebf62",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797976800000,
-      "end": 1797980400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797980400000,
       "end": 1797984000000,
@@ -298,28 +300,40 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798063200000,
+      "end": 1798066800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Six personnes ont perdu la vie et onze autres ont été blessées par un éclair en plein match de football en Afrique du Sud.",
-      "Le drame est survenu lors d'un épisode météorologique estival marqué par des contrastes climatiques intenses entre chaleurs et orages."
+      "Six personnes ont perdu la vie et onze autres ont été blessées par la foudre.",
+      "Le drame est survenu dans le nord de l'Afrique du Sud pendant une partie de football.",
+      "L'événement s'inscrit dans un contexte météorologique estival marqué par des températures élevées et de violents orages."
     ],
     "centre": [
-      "Un terrain de football en Afrique du Sud a été touché par la foudre, provoquant la mort de six individus et onze blessés.",
-      "Le drame s'est déroulé mercredi dans un village du nord du pays, selon les informations communiquées par les autorités locales."
+      "Un terrain de football sud-africain a été touché par la foudre, provoquant la mort de six individus et faisant onze blessés.",
+      "Les autorités locales précisent que le drame a eu lieu mercredi dans un village septentrional du pays.",
+      "Le phénomène météorologique mortel survient lors d'un épisode d'été instable caractérisé par de fortes chaleurs et des intempéries."
     ],
     "droite": [
-      "La foudre a frappé un match de football en Afrique du Sud, entraînant le décès de six personnes et blessant onze autres.",
-      "L'événement tragique s'inscrit dans un contexte de météo estivale instable caractérisée par de fortes chaleurs et des pluies orageuses."
+      "La chute d'un éclair sur un terrain de football a causé le décès de six personnes et blessé onze autres.",
+      "La tragédie s'est déroulée dans une région confrontée à une météo estivale instable entre vagues de chaleur et pluies intenses."
     ]
   },
   "differences": [
-    "Le camp de gauche (Le Monde) met l'accent sur le bilan humain et le contexte climatique instable sans mentionner de localisation précise.",
-    "Le camp du centre (Le Parisien, Ouest-France) insiste sur la violence du choc électrique et localise l'incident dans le nord du pays en s'appuyant sur les autorités.",
-    "Le camp de droite (Le Figaro) traite l'événement à la une en soulignant le contraste météorologique estival et le nombre exact de blessés."
+    "La gauche met l'accent sur le bilan humain dramatique en insistant sur la brutalité de l'impact lors de la rencontre sportive.",
+    "Le centre privilégie une narration factuelle en reprenant les précisions des autorités locales sur la date et la localisation exacte du drame.",
+    "La droite qualifie l'événement de tragédie en insistant sur le contraste météorologique estival entre fortes chaleurs et pluies intenses."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-23T21:01:42.147Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-23T23:01:39.382Z"
 }
