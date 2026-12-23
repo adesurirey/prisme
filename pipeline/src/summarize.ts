@@ -23,6 +23,7 @@
  */
 import type {
   CoverageGroup,
+  Edition,
   Leaning,
   Outlet,
   Section,
@@ -30,6 +31,11 @@ import type {
   StorySummaries,
 } from '@prisme/domain';
 import { coverageCounts, grewAtLeast, SECTION_LABELS } from '@prisme/domain';
+import {
+  RATE_LIMIT_BACKOFF_MS,
+  type Sleep,
+  UNAVAILABLE_BACKOFF_MS,
+} from './gemini.ts';
 import { RETRYABLE_STATUS } from './http.ts';
 import { isLive } from './liveness.ts';
 
@@ -37,15 +43,36 @@ import { isLive } from './liveness.ts';
 export const SUMMARIES_PROMPT_VERSION = 'sum-7';
 
 /**
- * The per-build Summaries budget (ADR-0006): at most the top-20 ranked
- * Stories among those that gained Articles gain a model call. Derived from
+ * The per-build Summaries budget (ADR-0006): at most 20 eligible Stories
+ * get a model call, Top's first, then Brûlant's (`summaryQueue`). Derived from
  * the measured Gemini free-tier quotas (2026-10-17): RPD 500 is the binding
  * constraint, Grouping and the Title pass make ~48 calls/day, leaving ~450
  * calls for Summaries across ~24 hourly builds — ~19, rounded to 20. Stories beyond the budget keep
- * their existing summary until a later build re-ranks them into the top-20;
- * nothing is hidden from readers for budget reasons.
+ * their existing summary until a later build reaches them; nothing is hidden from readers for budget reasons.
  */
 export const SUMMARIES_BUDGET = 20;
+
+/**
+ * The most a build spends waiting between Summaries retries, all Stories
+ * together (ADR-0006). Calls are sequential, so a per-Story schedule alone
+ * could hold a build for close to an hour during a Google-side outage. One
+ * full 503 schedule (~2.6 min) is enough to ride out a spike.
+ */
+export const SUMMARIES_WAIT_BUDGET_MS = UNAVAILABLE_BACKOFF_MS.reduce(
+  (total, ms) => total + ms,
+  0,
+);
+
+/**
+ * The Stories to summarize, in budget order: Top, then the Brûlant Stories
+ * outside it. Together they are the Stories indexation covers (ADR-0042).
+ * A Story in both lists is the same object, and appears once.
+ */
+export function summaryQueue(
+  edition: Pick<Edition, 'stories' | 'feedStories'>,
+): Story[] {
+  return [...new Set([...edition.stories, ...edition.feedStories])];
+}
 
 /** The production Summaries model, pinned for traceability. */
 export const SUMMARIES = {
@@ -219,8 +246,8 @@ export async function updateSummaries(input: {
   model?: SummaryModel;
   promptVersion: string;
   /**
-   * Maximum Stories summarized this build (ADR-0006). Input order is rank
-   * order — `run.ts` passes the ranked Edition. Undefined/omitted means no
+   * Maximum Stories summarized this build (ADR-0006). Input order is
+   * priority order — `run.ts` passes `summaryQueue`. Undefined/omitted means no
    * budget (the benchmark and side-by-side scripts rely on that).
    */
   budget?: number;
@@ -320,12 +347,29 @@ export function summariesModelFromEnv(): SummaryModel {
   return geminiSummariesModel(apiKey, SUMMARIES.model, SUMMARIES.label);
 }
 
-/** The Summaries client against one pinned model id (the side-by-side passes Flash). */
+/** Retryable hiccups other than 429 and 503 (5xx, network) keep the short
+ * retry pause. */
+const PLAIN_RETRY_MS = 1_000;
+
+/**
+ * The Summaries client against one pinned model id (the side-by-side passes
+ * Flash). Create one per build: SUMMARIES_WAIT_BUDGET_MS is counted per client.
+ */
 export function geminiSummariesModel(
   apiKey: string,
   model: string,
   label: string,
+  sleep: Sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
 ): SummaryModel {
+  let waitLeftMs = SUMMARIES_WAIT_BUDGET_MS;
+  /** Waits, or returns false when the build's wait budget can't cover it. */
+  async function pause(ms: number): Promise<boolean> {
+    if (ms > waitLeftMs) return false;
+    waitLeftMs -= ms;
+    await sleep(ms);
+    return true;
+  }
+
   return {
     label,
     model,
@@ -342,7 +386,12 @@ export function geminiSummariesModel(
         },
       };
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
-      for (let attempt = 1; attempt <= 2; attempt++) {
+      // Grouping's retry policy: one retry for every failure mode, spent once
+      // across kinds, except 503, which walks its own schedule. A retry the
+      // wait budget can't cover is skipped, and the call fails.
+      let retrySpent = false;
+      let demandRetries = 0;
+      for (;;) {
         try {
           const response = await fetch(url, {
             method: 'POST',
@@ -355,11 +404,21 @@ export function geminiSummariesModel(
           });
           if (!response.ok) {
             const text = await response.text();
-            if (RETRYABLE_STATUS.has(response.status) && attempt === 1) {
-              await new Promise((resolve) => setTimeout(resolve, 1000));
-              continue;
+            if (response.status === 503) {
+              const wait = UNAVAILABLE_BACKOFF_MS[demandRetries];
+              if (wait != null && (await pause(wait))) {
+                demandRetries++;
+                continue;
+              }
+            } else if (!retrySpent && RETRYABLE_STATUS.has(response.status)) {
+              retrySpent = true;
+              const wait =
+                response.status === 429
+                  ? RATE_LIMIT_BACKOFF_MS
+                  : PLAIN_RETRY_MS;
+              if (await pause(wait)) continue;
             }
-            // 401/403 and the like are config errors: fail fast, no retry.
+            // Retries spent, or a config error (401/403 and the like).
             const error = new Error(
               `${label} HTTP ${response.status}: ${text.slice(0, 200)}`,
             );
@@ -374,22 +433,22 @@ export function geminiSummariesModel(
             .join('');
           const parsed = parseSummaryResponse(text);
           if (!parsed) {
-            if (attempt === 1) continue;
-            return null;
+            if (retrySpent) return null;
+            retrySpent = true;
+            continue;
           }
           return parsed;
         } catch (error) {
           const e = error as Error & { fatal?: boolean };
-          if (attempt === 2 || e.fatal) {
+          if (e.fatal || retrySpent || !(await pause(PLAIN_RETRY_MS))) {
             if (e instanceof Error && !e.message.startsWith(label)) {
               throw new Error(`${label} ${e.message}`);
             }
             throw error;
           }
-          await new Promise((resolve) => setTimeout(resolve, 1000));
+          retrySpent = true;
         }
       }
-      return null;
     },
   };
 }

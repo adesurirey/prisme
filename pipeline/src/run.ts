@@ -35,6 +35,7 @@ import { storyActivityBins } from './story-activity.ts';
 import {
   SUMMARIES_BUDGET,
   SUMMARIES_PROMPT_VERSION,
+  summaryQueue,
   updateSummaries,
 } from './summarize.ts';
 import {
@@ -180,7 +181,7 @@ export async function runEdition(): Promise<Edition> {
   // re-ranks that pool by the double-decay key — in-window Coverage
   // halved every 6 h of silence, then every 18 h of founding age — and
   // Top ranks it by in-window Coverage, both capped at 25: the Summaries
-  // budget below takes its top-20 in Top's order. A Story leaves la Une
+  // budget below serves Top in its order, then Brûlant. A Story leaves la Une
   // by decay — no Outlet reporting it inside the window — never at a clock edge; overnight
   // coverage is still on la Une in the morning.
   const outletById = new Map(outlets.map((o) => [o.id, o]));
@@ -218,9 +219,7 @@ export async function runEdition(): Promise<Edition> {
   // be the same objects that get written to disk, or fresh Summaries
   // would be lost. The artifact's field names are its stable published
   // keys — spec #158 keeps them as they are: no rename pending, no
-  // data-shape change, so no migration. The Summaries budget below draws its
-  // top-20 from the capped Top window — behaviorally identical (the cap
-  // slices the ranked order; the budget 20 ≤ cap 25).
+  // data-shape change, so no migration.
   const reconciledById = new Map(editionHistory.stories.map((s) => [s.id, s]));
   const edition: Edition = {
     builtAt: now.toISOString(),
@@ -235,16 +234,15 @@ export async function runEdition(): Promise<Edition> {
   ]);
 
   // Summaries & Differences (issue #7, ADR-0006):
-  // one Flash-Lite call per Story that gained Articles since its last
-  // Summaries run — unchanged Stories make zero calls — capped at the top
-  // SUMMARIES_BUDGET ranked Stories per build, in the 24-hour window's
-  // ranked order (the derivation lives with the constant in
-  // summarize.ts). Stories beyond the budget keep their existing summary,
-  // shown as-is, until a later build re-ranks them into the top-20.
+  // one Flash-Lite call per Story of Top, then Brûlant, that is new or grew
+  // enough since its last Summaries run — the others make zero calls —
+  // capped at SUMMARIES_BUDGET calls per build (the derivation lives with
+  // the constant in summarize.ts). Stories beyond the budget keep their
+  // existing summary, shown as-is, until a later build reaches them.
   // Nothing is hidden from readers for budget reasons.
   const summaries = models.summaries;
   const summaryOutcome = await updateSummaries({
-    stories: edition.stories,
+    stories: summaryQueue(edition),
     now,
     teasers,
     outletById,

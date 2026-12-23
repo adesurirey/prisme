@@ -23,10 +23,11 @@ rationed.
   and Section. The previous Summaries are never fed back. Each call is a
   fresh synthesis at `temperature: 0`.
 - **The budget**: at most `SUMMARIES_BUDGET` = 20 calls per build, given
-  to the highest-ranked eligible Stories among Top's 25 (ADR-0028). A
-  Story outside Top waits until it ranks there. It
-  comes from the measured free-tier quota (2026-10-17). RPD 500 is the
-  binding limit. Grouping and the Title pass take about 48 calls a day,
+  to the eligible Stories of Top in rank order, then to those of Brûlant
+  (ADR-0028). These are the Stories that get indexed (ADR-0042), so an
+  indexed page has Summaries unless its calls failed or the budget ran out.
+  A Story in both lists is handled once. The budget comes from the
+  measured free-tier quota (2026-10-17). RPD 500 is the binding limit. Grouping and the Title pass take about 48 calls a day,
   which leaves about 450, or about 19 per hourly build, rounded to 20.
   RPM 15 doesn't bind: calls are sequential, and the 45 s 429 backoff
   absorbs the occasional collision (peak observed 17/15). TPM 250K
@@ -56,6 +57,10 @@ rationed.
     Quote striking formulas in guillemets rather than paraphrasing them
     into abstractions.
 - « Non couvert par … » is derived from Coverage in the UI, never stored.
+- **Retries**: a 503 follows Grouping's schedule (5 s, 30 s, 2 min) and a
+  429 waits 45 s. Calls are sequential, so all retry waits of a build share
+  one budget, `SUMMARIES_WAIT_BUDGET_MS`, equal to one full 503 schedule
+  (about 2.6 min). Once a wait no longer fits, the call fails.
 - A failed call degrades: the Story keeps its previous Summaries and is
   retried at a later build. It never fails the build.
 
@@ -72,8 +77,8 @@ rationed.
   last day, not the Story.
 - **Re-summarize on every new Article**: a 100-Article Story was
   re-summarized hourly for +1 Article. The 25 % gate cut calls by 22 %.
-- **A higher budget**: typical days use only ~162 of the 500 daily
-  requests, but busy days would trip RPD 500, and the per-build retries
+- **A higher budget**: typical days used only ~162 of the 500 daily
+  requests (measured with Top alone), but busy days would trip RPD 500, and the per-build retries
   would then waste quota on failures. Raising it means re-measuring the
   quota first.
 - **Drop teasers for every Article, so all inputs look alike**: recent
@@ -83,6 +88,13 @@ rationed.
   the weight of the richer recent slice. Fairness between camps (ADR-0003)
   is about every Outlet getting the same kind of input, not every
   Article.
+- **Summarize Top only**: Brûlant Stories that never reached Top were
+  indexed without Summaries. In December 2026, about 30 % of indexed pages
+  had none (issue #284).
+- **Index only Stories that have Summaries**: a failed call or a spent
+  budget would then decide what search engines see.
+- **A full 503 schedule for every Story**: a sustained outage could hold
+  the build for close to an hour.
 - **Hide Stories that can't be summarized** (the original cap of 20
   Stories): let an AI budget decide what readers see.
 - **Grouped contrast bullets for Differences** (sum-5), or extra

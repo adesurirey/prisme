@@ -1,12 +1,14 @@
 import type { Article, Outlet, Story } from '@prisme/domain';
-import { describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   geminiSummariesModel,
   parseSummaryResponse,
   SUMMARIES_PROMPT_VERSION,
+  SUMMARIES_WAIT_BUDGET_MS,
   type SummaryInput,
   type SummaryModel,
   summariesPrompt,
+  summaryQueue,
   updateSummaries,
 } from './summarize.ts';
 
@@ -798,7 +800,7 @@ describe('updateSummaries — frozen Stories (ADR-0005/ADR-0006)', () => {
  * free tier's RPD (500, shared with Grouping's ~24 calls/day) divides into
  * hourly builds as ~20 calls per build. Unchanged Stories cost zero; a
  * Story beyond the budget keeps its existing summary as-is until a later
- * build re-ranks it into the top-20.
+ * build reaches it.
  */
 describe('geminiSummariesModel request body', () => {
   it('pins temperature to 0: a re-synthesis changes only when the Story does', async () => {
@@ -918,5 +920,150 @@ describe('updateSummaries — per-build budget (ADR-0006)', () => {
       promptVersion: SUMMARIES_PROMPT_VERSION,
     });
     expect(calls).toHaveLength(2);
+  });
+});
+
+describe('summaryQueue — Top, then Brûlant (ADR-0006)', () => {
+  const now = new Date('2026-10-06T12:00:00Z');
+  const live = (id: string) =>
+    story(id, `sujet-${id}`, [article(`a-${id}`, 'lemonde')]);
+
+  it('puts Top first in its order, then Brûlant, with shared Stories once', () => {
+    const [a, b, c, d] = [live('a'), live('b'), live('c'), live('d')];
+    const queue = summaryQueue({ stories: [a, b], feedStories: [c, b, d] });
+    expect(queue.map((s) => s.id)).toEqual(['a', 'b', 'c', 'd']);
+    expect(queue[1]).toBe(b);
+  });
+
+  it('serves Brûlant only with the budget Top leaves', async () => {
+    const [a, b, c, d] = [live('a'), live('b'), live('c'), live('d')];
+    await updateSummaries({
+      stories: summaryQueue({ stories: [a, b], feedStories: [c, d] }),
+      now,
+      teasers: new Map(),
+      outletById,
+      model: fakeModel(GOOD_RESPONSE),
+      promptVersion: SUMMARIES_PROMPT_VERSION,
+      budget: 3,
+    });
+    expect([a, b, c, d].map((s) => s.summaries != null)).toEqual([
+      true,
+      true,
+      true,
+      false,
+    ]);
+  });
+
+  it('calls the model once for a Story in both lists, even when the call fails', async () => {
+    const shared = live('a');
+    const calls: { input: SummaryInput }[] = [];
+    await updateSummaries({
+      stories: summaryQueue({ stories: [shared], feedStories: [shared] }),
+      now,
+      teasers: new Map(),
+      outletById,
+      model: fakeModel(null, calls),
+      promptVersion: SUMMARIES_PROMPT_VERSION,
+    });
+    expect(calls).toHaveLength(1);
+  });
+});
+
+describe('geminiSummariesModel retries (ADR-0006)', () => {
+  const input: SummaryInput = {
+    story: { id: 's1', title: 'Sujet' },
+    articles: [],
+    coveredLeanings: ['centre'],
+  };
+  const ok = () =>
+    Response.json({
+      candidates: [
+        { content: { parts: [{ text: JSON.stringify(GOOD_RESPONSE) }] } },
+      ],
+    });
+  const fail = (status: number) => () => new Response('error', { status });
+
+  let sleeps: number[];
+  let requests: number;
+  /** Answers in order; the last one repeats. */
+  function client(...answers: (() => Response)[]) {
+    vi.stubGlobal('fetch', async () => {
+      const answer = answers[Math.min(requests, answers.length - 1)]!;
+      requests++;
+      return answer();
+    });
+    return geminiSummariesModel('key', 'model', 'Test', async (ms) => {
+      sleeps.push(ms);
+    });
+  }
+
+  beforeEach(() => {
+    sleeps = [];
+    requests = 0;
+  });
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+  });
+
+  it('rides out a 503 spike on the Grouping schedule', async () => {
+    const model = client(fail(503), fail(503), fail(503), ok);
+    expect(await model.summarize(input)).toEqual(GOOD_RESPONSE);
+    expect(sleeps).toEqual([5_000, 30_000, 120_000]);
+  });
+
+  it('waits out the per-minute quota on a 429, once', async () => {
+    const model = client(fail(429));
+    await expect(model.summarize(input)).rejects.toThrow('HTTP 429');
+    expect(sleeps).toEqual([45_000]);
+    expect(requests).toBe(2);
+  });
+
+  it('keeps the short pause for other retryable failures', async () => {
+    const model = client(fail(500), ok);
+    expect(await model.summarize(input)).toEqual(GOOD_RESPONSE);
+    expect(sleeps).toEqual([1_000]);
+  });
+
+  it('retries a network error once', async () => {
+    const model = client(() => {
+      throw new TypeError('fetch failed');
+    });
+    await expect(model.summarize(input)).rejects.toThrow('Test fetch failed');
+    expect(sleeps).toEqual([1_000]);
+    expect(requests).toBe(2);
+  });
+
+  it('retries an unparseable answer once, then gives up without throwing', async () => {
+    const model = client(() => Response.json({ candidates: [] }));
+    expect(await model.summarize(input)).toBeNull();
+    expect(requests).toBe(2);
+  });
+
+  it('never retries a config error', async () => {
+    const model = client(fail(403));
+    await expect(model.summarize(input)).rejects.toThrow('HTTP 403');
+    expect(sleeps).toEqual([]);
+    expect(requests).toBe(1);
+  });
+
+  it('shares one wait budget across the build: an outage degrades every Story and never throws', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    const stories = ['a', 'b', 'c'].map((id) =>
+      story(id, `sujet-${id}`, [article(`a-${id}`, 'lemonde')]),
+    );
+    const outcome = await updateSummaries({
+      stories,
+      now: new Date('2026-10-06T12:00:00Z'),
+      teasers: new Map(),
+      outletById,
+      model: client(fail(503)),
+      promptVersion: SUMMARIES_PROMPT_VERSION,
+    });
+    expect(outcome.changed.size).toBe(0);
+    expect(stories.every((s) => s.summaries === undefined)).toBe(true);
+    expect(sleeps.reduce((a, b) => a + b, 0)).toBe(SUMMARIES_WAIT_BUDGET_MS);
+    // The first Story spends the budget (4 requests), the others try once.
+    expect(requests).toBe(6);
   });
 });
