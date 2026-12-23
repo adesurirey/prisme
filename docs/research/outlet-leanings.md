@@ -152,9 +152,11 @@ gauche.
 **Audience.** ACPM presse magazine 2025/2026 : 38e rang, 162 242 exemplaires France
 payée ; Nouvelobs.com : 46e rang des sites, 10,5 M de visites (août 2026).
 
-**Flux vérifiés (2026-11-06).** `latest` <https://www.nouvelobs.com/rss.xml> — 200,
-200 articles, ~7 jours couverts, images sur 94 articles. Flux volumineux : seul un
-extrait de la journée arrive à la fenêtre des 24 h.
+**Flux (2026-12-23).** `latest` <https://www.nouvelobs.com/a-la-une/rss.xml> — ouvert
+dans un navigateur le 2026-12-23 ; 288 articles relevés le 2026-12-04 par un tiers
+(<https://github.com/gabrielmartin-dev/socialmedia/pull/66>). Durée couverte et images
+à mesurer au prochain `pnpm verify`. Il remplace `/rss.xml`, en 404 en CI depuis le
+2026-12-02. Déclaré `latest` malgré son nom : rien ne montre qu'il reflète la une.
 
 **Paywall / TDM.** Partiellement payant ; pas de `tdmrep.json` (404).
 

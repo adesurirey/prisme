@@ -175,7 +175,7 @@ export const outlets: OutletConfig[] = [
     leaning: 'gauche',
     paywall: 'partial',
     site: 'https://www.nouvelobs.com',
-    feeds: { latest: 'https://www.nouvelobs.com/rss.xml' },
+    feeds: { latest: 'https://www.nouvelobs.com/a-la-une/rss.xml' },
     leaningSources: [
       {
         title:
@@ -211,13 +211,13 @@ export const outlets: OutletConfig[] = [
     feedChecks: [
       {
         kind: 'latest',
-        url: 'https://www.nouvelobs.com/rss.xml',
-        checkedAt: OUTLETS_CHECKED_AT,
+        url: 'https://www.nouvelobs.com/a-la-une/rss.xml',
+        checkedAt: '2026-12-23',
         status: 200,
-        items: 200,
-        covers: '~7 jours',
+        items: 288,
+        covers: '',
         images: 'some',
-        note: 'Flux volumineux (200 articles) : seul un extrait de la journée arrive à la fenêtre des 24 h (94 articles sur 200 portent une image).',
+        note: 'Remplace /rss.xml (404 en CI depuis 2026-12-02). Ouvert dans un navigateur le 2026-12-23 ; 288 articles relevés par un tiers le 2026-12-04. Durée couverte non mesurée, images reprises du relevé de /rss.xml : à compléter au prochain pnpm verify. « latest » malgré son nom : rien ne montre qu’il reflète la une.',
       },
     ],
     tdm: {
