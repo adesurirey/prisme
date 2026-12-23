@@ -6,6 +6,17 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "33778a586ca5",
+      "outletId": "tf1-info",
+      "headline": "Eurovision 2027 : l'Espagne annonce boycotter le concours pour la deuxième année de suite",
+      "url": "https://www.tf1info.fr/culture/eurovision-2027-l-espagne-annonce-boycotter-le-concours-pour-la-deuxieme-annee-de-suite-2484454.html",
+      "publishedAt": "2026-12-23T18:36:07.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/682/eurovision-logo-vienne-12-mai-2026-d76cb2-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "c461149dcb8b",
       "outletId": "le-parisien",
       "headline": "Eurovision 2027 : la télévision publique espagnole annonce le boycott de la compétition en protestation contre Israël",
@@ -76,30 +87,10 @@
     }
   ],
   "topicId": "d31358950dc6",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797958800000,
-      "end": 1797962400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797962400000,
-      "end": 1797966000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797966000000,
       "end": 1797969600000,
@@ -319,6 +310,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798045200000,
+      "end": 1798048800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798048800000,
+      "end": 1798052400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "L'Espagne a officialisé son boycott de l'Eurovision 2027 pour la deuxième année consécutive afin de protester contre la présence d'Israël.",
+      "Le pays, identifié comme membre du « Big Five » en raison de ses contributions financières majeures, lie explicitement cette décision au contexte de la guerre à Gaza.",
+      "La télévision publique espagnole se joint ainsi à l'Irlande et aux Pays-Bas, l'Humanité précisant que le pays pourrait maintenir son refus tant qu'Israël participera."
+    ],
+    "centre": [
+      "La télévision publique espagnole a annoncé que le pays ne participerait pas à l'Eurovision 2027, organisé à Bourgas en Bulgarie.",
+      "Ce boycott consécutif pour la deuxième année est motivé par la volonté de dénoncer la participation d'Israël au concours.",
+      "L'Espagne emboîte le pas aux Pays-Bas et à l'Irlande, qui ont également prononcé leur retrait de la compétition."
+    ],
+    "droite": [
+      "L'Espagne a confirmé qu'elle boycotterait l'Eurovision 2027 pour la deuxième année consécutive.",
+      "Cette décision radicale est justifiée par la volonté de protester contre la participation d'Israël au concours musical.",
+      "Par ce retrait, l'Espagne se joint aux délégations des Pays-Bas et de l'Irlande."
+    ]
+  },
+  "differences": [
+    "La gauche contextualise fortement l'événement en rappelant le statut financier de l'Espagne au sein du concours et en qualifiant explicitement la situation par le terme de guerre à Gaza.",
+    "Le centre livre un compte-rendu factuel et institutionnel centré sur l'annonce de la télévision publique espagnole et la liste des pays contestataires, en précisant le lieu de l'événement.",
+    "La droite adopte une formulation sobre et directe axée principalement sur la récurrence du boycott et la contestation de la présence israélienne sans y adjoindre de commentaires géopolitiques approfondis."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-23T20:01:33.630Z"
 }

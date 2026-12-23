@@ -294,5 +294,24 @@
       "total": 2
     }
   ],
-  "everInEdition": true
+  "everInEdition": true,
+  "summaries": {
+    "gauche": [
+      "Le bilan de la déflagration du 12 décembre dans une fabrique d'armements de Baric s'établit désormais à 20 décès, d'après les autorités serbes.",
+      "Moscou qualifie d'accusations totalement infondées les soupçons du New York Times imputant la catastrophe aux services secrets russes.",
+      "franceinfo précise, en citant des responsables occidentaux, que les auteurs exacts de cette attaque par drone pour le compte du Kremlin demeurent inconnus."
+    ],
+    "centre": [
+      "Le ministre serbe de l'Intérieur a relevé le bilan à au moins 20 morts suite à la destruction d'une usine d'explosifs près de Belgrade.",
+      "Le New York Times avance que des drones commandités par les services de renseignement militaire russe seraient à l'origine du drame.",
+      "Le Kremlin rejette catégoriquement toute implication, tandis que la Russie dément les accusations selon BFMTV et France 24."
+    ]
+  },
+  "differences": [
+    "La gauche insiste sur les zones d'ombre de l'enquête en soulignant, via franceinfo, l'incertitude quant aux exécutants de l'attaque de drones.",
+    "Le centre met en avant le lourd bilan humain et les accusations directes du New York Times contre les services russes, tout en rapportant le démenti catégorique de Moscou."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-23T20:01:33.630Z"
 }
