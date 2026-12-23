@@ -6,6 +6,17 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "ff5c9af0382e",
+      "outletId": "cnews",
+      "headline": "RER B : le trafic restera interrompu sur une partie de la ligne jusqu'à la fin de la semaine",
+      "url": "https://www.cnews.fr/france/2026-12-23/rer-b-le-trafic-restera-interrompu-sur-une-partie-de-la-ligne-jusqua-la-fin-de-la",
+      "publishedAt": "2026-12-23T21:27:42.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20230516_hl_morlando_2060304_v1_highres_franceillustrationparis_1_6b2c37be35bc5.jpg?itok=ODuhuu9J",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "818482a587fd",
       "outletId": "le-parisien",
       "headline": "RER B sud coupé après un incendie : pas de retour à la normale avant… l’an prochain !",
@@ -42,7 +53,7 @@
     }
   ],
   "topicId": "9e87a79595b6",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -282,9 +293,27 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "centre": [
+      "La circulation du RER B sud demeure interrompue jusqu'en fin de semaine à la suite d'un incendie survenu samedi en gare de Massy-Palaiseau dans l'Essonne.",
+      "Le trafic ne retrouvera pas la normale avant l'an prochain selon Le Parisien, tandis que la RATP évoque des dégâts plus importants que prévu initialement."
+    ],
+    "droite": [
+      "La circulation du RER B est suspendue entre les gares d'Antony et du Guichet jusqu'à la fin de la semaine après un incendie survenu le 19 décembre.",
+      "Le trafic subit également des perturbations sur le reste de la ligne avec deux trains sur trois sur le tronçon central et trois sur quatre au nord.",
+      "La SNCF et la RATP signalent que les dégâts constatés à Massy-Palaiseau sont plus graves que le diagnostic initial."
+    ]
+  },
+  "differences": [
+    "Le centre met en avant l'impact temporel à long terme sur les usagers avec un retour à la normale repoussé à l'an prochain.",
+    "La droite détaille précisément les axes géographiques touchés et l'organisation du trafic dégradé sur l'ensemble de la ligne."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-23T22:02:03.001Z"
 }
