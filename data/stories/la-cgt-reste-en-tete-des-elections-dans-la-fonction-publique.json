@@ -1,10 +1,31 @@
 {
   "id": "66cc16cddccc",
   "slug": "la-cgt-reste-en-tete-des-elections-dans-la-fonction-publique",
-  "title": "La CGT reste en tête des élections dans la fonction publique devant FO et la CFDT à égalité",
+  "title": "La CGT arrive en tête des élections dans la fonction publique devant FO et la CFDT à égalité",
   "createdAt": "2026-12-23T10:01:46.546Z",
   "storyDay": "2026-12-23",
   "articles": [
+    {
+      "id": "3949638813b6",
+      "outletId": "humanite",
+      "headline": "Élections dans la fonction publique : la CGT confirme sa première place devant FO et la CFDT, l’Unsa en progression",
+      "url": "https://www.humanite.fr/social-et-economie/cfdt/elections-dans-la-fonction-publique-la-cgt-confirme-sa-premiere-place-devant-fo-et-la-cfdt-lunsa-en-progression",
+      "publishedAt": "2026-12-23T10:07:00.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/ABACA_943146_021.jpg?w=1200",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "b1cf1fe33d3f",
+      "outletId": "liberation",
+      "headline": "Elections dans la fonction publique : la CGT reste numéro un, FO et la CFDT à égalité",
+      "url": "https://www.liberation.fr/economie/social/elections-dans-la-fonction-publique-la-cgt-reste-numero-un-fo-et-la-cfdt-a-egalite-20261223_TXNFEFPY2ZAUHFDQV4YKOUCG7A/",
+      "publishedAt": "2026-12-23T10:06:04.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "4b56bc56a0e0",
       "outletId": "le-parisien",
@@ -24,9 +45,10 @@
       "publishedAt": "2026-12-23T09:46:32.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/02/169/0/3071/1535/644/322/60/0/12b7414_upload-1-nfj8tbjb0bs4-036-5h9a2667-millerand.jpg",
       "photoCredit": "CAMILLE MILLERAND/DIVERGENCE POUR « LE MONDE »",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "politics"
+      "section": "politics",
+      "everFrontPage": true
     },
     {
       "id": "97a9052dd80a",
@@ -41,7 +63,7 @@
     }
   ],
   "topicId": "66cc16cddccc",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -279,11 +301,29 @@
       "start": 1798020000000,
       "end": 1798023600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La CGT conserve la première place syndicale dans la fonction publique à l'issue du scrutin qui a mobilisé 2,4 millions d'agents.",
+      "Force ouvrière et la CFDT obtiennent le même score tandis que l'Unsa progresse et que la FSU et Solidaire se maintiennent."
+    ],
+    "centre": [
+      "La CGT demeure le premier syndicat des trois volets de la fonction publique, devançant Force ouvrière et la CFDT à égalité.",
+      "Le scrutin s'inscrit dans un contexte de participation s'établissant à 45,8 % parmi les 5,3 millions d'agents concernés.",
+      "Les résultats interviennent alors qu'un bras de fer oppose la CGT au gouvernement au sujet des rémunérations."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur les dynamiques internes des organisations syndicales, soulignant les pertes de vitesse de la CFDT et de Force ouvrière au profit de l'Unsa.",
+    "Le centre contextualise l'élection en insistant sur le taux de participation des agents et sur le climat tendu des négociations salariales avec l'exécutif."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-23T11:01:54.518Z"
 }
