@@ -6,6 +6,16 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "54972e481f4b",
+      "outletId": "liberation",
+      "headline": "Guerre en Ukraine : dix morts dans des bombardements russes à quelques heures de la trêve de Noël",
+      "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-dix-morts-dans-des-bombardements-russes-a-quelques-heures-de-la-treve-de-noel-20261223_CICXWQ745JBRRKDFZISZIFTCVA/",
+      "publishedAt": "2026-12-23T07:19:37.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "410e14b8a7bd",
       "outletId": "le-parisien",
       "headline": "Guerre en Ukraine : au moins dix morts après d’intenses frappes russes, à quelques heures d’une trêve de Noël",
@@ -141,7 +151,7 @@
       "publishedAt": "2026-12-22T20:00:00.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2250_crop/2026/12/22/15bbc19fa1c6953b1242aa9a155ba0270293b0083eef81f73e952f26f4e5e55e.jpg",
       "photoCredit": "DARYA NAZAROVA (STR ZAPORIZHZHIA / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -542,11 +552,11 @@
       "start": 1798009200000,
       "end": 1798012800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
