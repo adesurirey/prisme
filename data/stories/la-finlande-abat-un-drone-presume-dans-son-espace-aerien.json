@@ -6,6 +6,28 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "065425835f6f",
+      "outletId": "liberation",
+      "headline": "La Finlande abat un «objet volant» envoyé par la Russie",
+      "url": "https://www.liberation.fr/international/europe/la-finlande-abat-un-objet-volant-envoye-par-la-russie-20261223_IBFKS2D6BRE4LPRXHRM32AENMI/",
+      "publishedAt": "2026-12-23T15:43:50.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "c97175074b28",
+      "outletId": "le-monde",
+      "headline": "La Finlande a abattu un engin volant dans le centre du pays",
+      "url": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html",
+      "publishedAt": "2026-12-23T15:24:42.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/652231a_ftp-1-ewvwlyzjfnc6-2026-12-23t151603z-329326728-rc2qdpaymp01-rtrmadp-3-finland-security-drone.JPG",
+      "photoCredit": "Armée de l’air finlandaise via REUTERS",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "de796d3bb992",
       "outletId": "bfmtv",
       "headline": "L'engin volant abattu en Finlande venait de Russie, selon le chef de l'armée de l'air",
@@ -74,20 +96,10 @@
     }
   ],
   "topicId": "c64a5189296f",
-  "titledArticleCount": 5,
+  "titledArticleCount": 8,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797951600000,
-      "end": 1797955200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797955200000,
       "end": 1797958800000,
@@ -317,6 +329,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798038000000,
+      "end": 1798041600000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "La Finlande a intercepté un engin volant non identifié en provenance directe de Russie ce mercredi 23 décembre.",
+      "L'appareil avait franchi la frontière orientale finlandaise selon les déclarations du chef de l'armée de l'air.",
+      "Le Monde note un contexte régional tendu en mer Baltique marqué par de multiples incidents récents face à la menace russe."
+    ],
+    "centre": [
+      "Les forces aériennes finlandaises ont abattu un drone présumé dans le centre du pays, près de la municipalité de Pihtipudas.",
+      "L'objet a été pisté sur une longue distance depuis la frontière avant d'être neutralisé dans une zone sécurisée pour limiter les risques.",
+      "BFMTV rapporte que l'engin venait de Russie, tandis que les communiqués officiels ne précisent pas immédiatement sa provenance exacte."
+    ],
+    "droite": [
+      "L'armée de l'air finlandaise a abattu un appareil suspect, identifié comme un drone, ayant pénétré l'espace aérien national.",
+      "L'interception a eu lieu à 09H55 GMT à une vingtaine de kilomètres au nord-est de Pihtipudas après un suivi de longue distance depuis la frontière.",
+      "Le Figaro souligne que l'origine exacte de l'objet reste encore inconnue malgré l'intervention des autorités qui ont bouclé la zone."
+    ]
+  },
+  "differences": [
+    "La gauche met directement en avant l'origine russe de l'objet volant en s'appuyant sur les déclarations de l'armée de l'air et le contexte de tensions en mer Baltique.",
+    "Le centre détaille les aspects opérationnels de l'interception tout en nuancant la certitude sur la provenance exacte de l'appareil selon les sources officielles.",
+    "La droite insiste sur les mesures de sécurité locales autour de la zone de chute tout en maintenant le doute sur l'origine exacte de l'appareil."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-23T16:01:46.595Z"
 }
