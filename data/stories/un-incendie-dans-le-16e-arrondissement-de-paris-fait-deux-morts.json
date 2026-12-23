@@ -1,10 +1,31 @@
 {
   "id": "e2917015a2ae",
   "slug": "un-incendie-dans-le-16e-arrondissement-de-paris-fait-deux-morts",
-  "title": "Un incendie dans le 16e arrondissement de Paris fait deux morts",
+  "title": "Un incendie fait deux morts dans une chambre de bonne à Paris",
   "createdAt": "2026-12-23T13:01:46.471Z",
   "storyDay": "2026-12-23",
   "articles": [
+    {
+      "id": "d901bb24501a",
+      "outletId": "liberation",
+      "headline": "Deux morts dans l’incendie d’une chambre de bonne dans le XVIe arrondissement de Paris",
+      "url": "https://www.liberation.fr/societe/police-justice/deux-morts-dans-lincendie-dune-chambre-de-bonne-dans-le-xvie-arrondissement-de-paris-20261223_OAFSJXLRGBHHJFVJSPBDLLDZJM/",
+      "publishedAt": "2026-12-23T13:55:08.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "a66421cf9579",
+      "outletId": "europe-1",
+      "headline": "Paris : deux morts dans l'incendie d'une chambre de bonne dans le 16e arrondissement",
+      "url": "https://www.europe1.fr/faits-divers/paris-deux-morts-dans-lincendie-dune-chambre-de-bonne-dans-le-16e-arrondissement-1263191?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-23T13:19:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Pompiers/stephane_mouchmouche_hans_lucas_hans_lucas_via_afp_696a654f639f7.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "e692d1b25deb",
       "outletId": "ouest-france",
@@ -66,20 +87,10 @@
     }
   ],
   "topicId": "e2917015a2ae",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797944400000,
-      "end": 1797948000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797948000000,
       "end": 1797951600000,
@@ -309,31 +320,41 @@
         "droite": 2
       },
       "total": 5
+    },
+    {
+      "start": 1798030800000,
+      "end": 1798034400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le parquet de Paris a ouvert une investigation pour identifier l'origine du drame survenu dans le XVIe arrondissement.",
-      "L'incendie nocturne d'une chambre de bonne a coûté la vie à deux individus, tandis qu'un résident a été hospitalisé pour des fumées.",
-      "L'ensemble du bâtiment a dû être évacué suite au sinistre."
+      "Deux personnes ont péri dans la nuit de lundi à mardi dans un incendie au dernier étage d'un immeuble du XVIe arrondissement.",
+      "Le sinistre s'est déclaré dans une chambre de bonne pour une cause encore indéterminée, entraînant l'évacuation de l'immeuble.",
+      "Une enquête a été ouverte pour faire la lumière sur les causes exactes de ce drame."
     ],
     "centre": [
-      "Une chambre de bonne située au dernier étage d'un immeuble parisien du 16e arrondissement a pris feu dans la nuit.",
-      "Le drame a causé le décès de deux personnes et nécessité le relogement de plusieurs foyers.",
-      "Les pompiers et le parquet ont confirmé l'ouverture d'une procédure judiciaire pour faire la lumière sur les causes de l'accident."
+      "Un incendie nocturne dans une chambre de bonne du XVIe arrondissement de Paris a coûté la vie à deux personnes.",
+      "Les secours et le parquet ont confirmé le bilan des victimes, ainsi que l'ouverture d'une enquête.",
+      "Plusieurs occupants de l'immeuble ont dû être relogés à la suite du sinistre."
     ],
     "droite": [
-      "Le sinistre s'est déclaré dans la nuit du lundi 21 au mardi 22 décembre au sommet d'un bâtiment de la rue Eugène-Manuel.",
-      "Le feu dans cette chambre de bonne du 16e arrondissement a entraîné la mort de deux occupants.",
-      "Près d'une cinquantaine de résidents ont dû quitter les lieux en urgence et cinq d'entre eux ont été relogés."
+      "Le feu a pris dans la nuit de lundi à mardi dans une chambre de bonne située rue Eugène-Manuel, au dernier étage.",
+      "Le drame a causé la mort de deux individus, dont l'un a été retrouvé carbonisé et l'autre est décédé après son transport en urgence absolue.",
+      "L'intervention a nécessité l'évacuation d'une cinquantaine de riverains et le relogement de cinq d'entre eux."
     ]
   },
   "differences": [
-    "La gauche met en avant la prise en charge sanitaire d'une victime intoxiquée et l'intervention du parquet de Paris.",
-    "Le centre livre un compte-rendu factuel axé sur le bilan humain et l'ouverture d'une enquête judiciaire confirmée par les autorités.",
-    "La droite privilégie les détails logistiques de l'évacuation en citant la rue exacte et le nombre précis de personnes évacuées."
+    "La gauche met l'accent sur la sobriété du bilan humain brut et l'ouverture de l'enquête judiciaire sans s'attarder sur les aspects matériels.",
+    "Le centre adopte une approche informative standard centrée sur le bilan officiel du parquet et des pompiers ainsi que le relogement des habitants.",
+    "La droite détaille davantage les conditions concrètes de l'intervention en mentionnant la rue exacte, le nombre d'évacués et l'état des corps."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-23T13:01:46.471Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-23T14:01:53.494Z"
 }
