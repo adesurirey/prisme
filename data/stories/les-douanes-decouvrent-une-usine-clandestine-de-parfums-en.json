@@ -6,6 +6,17 @@
   "storyDay": "2026-12-22",
   "articles": [
     {
+      "id": "495454f4ace5",
+      "outletId": "tf1-info",
+      "headline": "Plus de 46 000 parfums de contrefaçon saisis dans une usine clandestine en banlieue parisienne !",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-plus-de-46-000-parfums-de-contrefacon-saisis-dans-une-usine-clandestine-en-banlieue-parisienne-40309-2484427.html",
+      "publishedAt": "2026-12-23T14:35:08.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/plus-de-46-000-parfums-de-contrefacon-saisis-dans-une-usine-clandestine-en-banlieue-parisienne-728510-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "24b42d15d436",
       "outletId": "tf1-info",
       "headline": "Faux parfums : une usine clandestine démantelée",
@@ -46,27 +57,17 @@
       "url": "https://www.20minutes.fr/faits_divers/4271752-20261222-seine-saint-denis-milliers-flacons-parfums-decouverts-usine-clandestine?at_medium=display&at_campaign=149",
       "publishedAt": "2026-12-22T21:02:46.000Z",
       "imageUrl": "https://img.20mn.fr/NtIzcG6iR_uIJ3o599b0hyk/1200x768_centre-commercial-dubai-mall-parfum-carven-emirats-arabes-unis-pascal-deloche-godong-sipa-ae453409a-jpg-emirats-arabes-unis-vie-quotidienne-2512201253",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
     }
   ],
   "topicId": "aa222dacb384",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797948000000,
-      "end": 1797951600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797951600000,
       "end": 1797955200000,
@@ -296,23 +297,34 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798034400000,
+      "end": 1798038000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Les douanes ont saisi 46 250 flacons de parfums contrefaits dans une usine clandestine située au Blanc-Mesnil en Seine-Saint-Denis.",
-      "L'opération, annoncée ce mardi, a également conduit au placement en garde à vue de deux suspects."
+      "Les douanes ont saisi 46 250 flacons de parfums contrefaits au Blanc-Mesnil, en Seine-Saint-Denis.",
+      "L'opération dans cette usine clandestine a conduit au placement en garde à vue de deux suspects."
     ],
     "droite": [
-      "Une opération de l'Office national antifraude menée le 1er décembre a permis de démanteler une usine clandestine de parfums au Blanc-Mesnil après deux ans d'enquête.",
-      "Les agents ont saisi plus de 46 000 flacons contrefaits, 60 000 emballages et des centaines de litres de produits liquides, dans le cadre d'une affaire où 10% des parfums vendus en France sont faux, selon TF1 Info."
+      "Une usine clandestine de fabrication de parfums contrefaits a été démantelée au Blanc-Mesnil à l'issue de deux ans d'enquête.",
+      "L'Office national antifraude et les douanes ont saisi plus de 46 000 flacons, 60 000 emballages et des centaines de litres de liquide.",
+      "Le centre droit précise que 10 % des parfums vendus dans l'Hexagone sont des faux et que l'opération a eu lieu le 1er décembre."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le bilan immédiat de la saisie au Blanc-Mesnil et sur les gardes à vue de l'enquête.",
-    "La droite insiste sur l'ampleur inédite de l'organisation criminelle, le travail de longue haleine de l'Office national antifraude et le contexte des fêtes de fin d'année."
+    "La gauche se focalise sur le bilan chiffré des saisies au Blanc-Mesnil et sur les gardes à vue.",
+    "La droite insiste sur l'ampleur de l'enquête menée par l'Office national antifraude et contextualise la vente de contrefaçons en France."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-23T14:01:53.494Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-23T15:01:55.301Z"
 }

@@ -6,6 +6,29 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "df4cb73870b9",
+      "outletId": "le-monde",
+      "headline": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+      "publishedAt": "2026-12-23T14:51:29.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/10/21/610/0/7325/3662/644/322/60/0/c20cb06_ftp-1-60ocz4bknerr-dd28da1a28704b6aac29c454ef75253a-0-06c5d68b7b5448c2aad20f8d0c507e68.jpg",
+      "photoCredit": "Teresa Suarez/AP Photo",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "66fbc1dd6a3b",
+      "outletId": "bfmtv",
+      "headline": "Elle doit mieux encadrer l'indemnisation des commerçants touchés par des dégradations: la garantie émeutes entrera en vigueur dès le 1er janvier prochain",
+      "url": "https://www.bfmtv.com/economie/entreprises/assurance-banque/elle-doit-mieux-encadrer-l-indemnisation-des-commercants-touches-par-des-degradations-la-garantie-emeutes-entrera-en-vigueur-des-le-1er-janvier-prochain_AD-202612230426.html",
+      "publishedAt": "2026-12-23T14:08:23.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/M2CXtU-VGXFw2NbW0OZfwQsAa0Q=/0x40:768x472/800x0/images/Des-personnes-s-attaquent-a-la-vitrine-d-un-magasin-a-Paris-le-18-octobre-2026-au-lendemain-d-une-journee-de-manifestations-marquee-par-des-violences-2372951.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "b00dd2362ce4",
       "outletId": "le-figaro",
       "headline": "La «garantie émeutes», une contribution prélevée sur les assurances, entrera bien en vigueur le 1er janvier 2027",
@@ -41,7 +64,7 @@
     }
   ],
   "topicId": "8a210582507a",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -279,11 +302,35 @@
       "start": 1798034400000,
       "end": 1798038000000,
       "counts": {
-        "gauche": 0,
-        "centre": 0,
+        "gauche": 1,
+        "centre": 1,
         "droite": 1
       },
-      "total": 1
+      "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le décret d'application fixant l'entrée en vigueur de la garantie émeutes au 1er janvier 2027 a été publié au Journal officiel.",
+      "Le dispositif est financé par une contribution prélevée auprès des assureurs pouvant atteindre 1,5 % des cotisations de dommages.",
+      "Une commission dédiée est créée pour statuer sur les demandes d'indemnisation des commerçants et collectivités victimes de dégradations."
+    ],
+    "centre": [
+      "La garantie émeutes entrera en vigueur dès le 1er janvier prochain afin de mieux encadrer l'indemnisation des dégâts liés aux manifestations.",
+      "Le décret publié ce mercredi au Journal officiel précise le cadre de ce nouveau dispositif destiné aux commerçants et aux collectivités."
+    ],
+    "droite": [
+      "Le décret d'application publié au Journal officiel confirme l'entrée en vigueur de la garantie émeutes au 1er janvier 2027.",
+      "Le mécanisme instaure une taxe prélevée sur les contrats d'assurance pour constituer un fonds de soutien aux collectivités et commerçants face aux dégradations.",
+      "Un seuil de 150 participants et un montant minimal de préjudice économique sont requis pour qualifier officiellement une action collective d'émeute."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur la mise en place institutionnelle du mécanisme et son financement par les contributions des assureurs.",
+    "Le centre insiste sur l'objectif de protection et d'encadrement des indemnisations pour les acteurs locaux touchés par les violences.",
+    "La droite souligne la nature fiscale du dispositif tout en détaillant précisément les critères chiffrés retenus pour qualifier juridiquement une émeute."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-23T15:01:55.301Z"
 }
