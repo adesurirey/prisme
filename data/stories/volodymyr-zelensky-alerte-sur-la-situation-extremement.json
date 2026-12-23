@@ -1,10 +1,23 @@
 {
   "id": "b3c5c99f90cb",
   "slug": "volodymyr-zelensky-alerte-sur-la-situation-extremement",
-  "title": "Guerre en Ukraine : la ville de Zaporijjia fait face à une situation extrêmement difficile",
+  "title": "Guerre en Ukraine : des frappes russes font six morts à Zaporijjia, Kiev visée par des missiles",
   "createdAt": "2026-12-21T22:01:36.679Z",
   "storyDay": "2026-12-21",
   "articles": [
+    {
+      "id": "3759b368974e",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+      "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
+      "publishedAt": "2026-12-23T00:07:19.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/20/516/0/6192/3096/644/322/60/0/a62a74b_ftp-1-eeykmmmarz5v-2026-12-20t152448z-551481597-rc2nbpa432jk-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
+      "photoCredit": "REUTERS",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "b8f959262a81",
       "outletId": "france-24",
@@ -111,7 +124,7 @@
     }
   ],
   "topicId": "b3c5c99f90cb",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -384,31 +397,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797984000000,
+      "end": 1797987600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Des bombardements russes ont provoqué six morts et neuf blessés à Zaporijjia.",
-      "Volodymyr Zelensky accuse Moscou de vouloir détruire les ponts pour couper la cité en deux.",
-      "Le chef de l'État ukrainien annonce un renforcement de la défense territoriale face aux drones Shahed et aux assauts terrestres."
+      "Six personnes ont été tuées à Zaporijjia lors de frappes russes continues pendant près de trois heures.",
+      "Un mort et quatorze blessés ont été recensés à Kiev après une attaque de missiles balistiques.",
+      "Le président Volodymyr Zelensky accuse Moscou de chercher à détruire les ponts pour couper la ville en deux et annonce un renforcement des défenses face aux drones."
     ],
     "centre": [
-      "Les secours confirment la mort de six individus lors de frappes russes sur Zaporijjia.",
-      "Le président ukrainien qualifie la situation locale d'« extrêmement difficile ».",
-      "La localité fait face à une intensification notable des attaques et à une multiplication des frappes aériennes le mois dernier."
+      "Des frappes russes ont fait six morts à Zaporijjia et des tirs de missiles balistiques ont visé Kiev.",
+      "Les autorités ukrainiennes rapportent plus de 750 frappes enregistrées lundi sur la région de Zaporijjia.",
+      "Le président Volodymyr Zelensky qualifie la situation de Zaporijjia d'extrêmement difficile face à l'intensification des bombardements."
     ],
     "droite": [
-      "La municipalité de Zaporijjia subit une multiplication des bombardements aériens à une vingtaine de kilomètres des lignes de front.",
-      "Moscou cible particulièrement les infrastructures énergétiques et les ponts traversant le Dniepr afin de perturber l'économie.",
-      "TF1 Info précise que des renforcements de la défense aérienne ont été annoncés par Volodymyr Zelensky pour protéger cette agglomération de 700 000 habitants."
+      "Six personnes ont péri dans des frappes russes ciblant Zaporijjia sur la ligne de front.",
+      "Moscou intensifie ses attaques contre cette ville du sud de 700 000 habitants sous un déluge de bombes.",
+      "Le président Volodymyr Zelensky alerte sur une situation extrêmement difficile visant les ponts et les liaisons économiques."
     ]
   },
   "differences": [
-    "La gauche insiste sur le bilan humain immédiat des frappes et sur la menace directe d'une coupure territoriale de la ville.",
-    "Le centre livre un compte-rendu factuel et synthétique des déclarations officielles en reprenant les qualificatifs du président ukrainien.",
-    "La droite privilégie une analyse géostratégique et militaire de la situation en insistant sur la guerre des ponts et la proximité de la ligne de front, Le Figaro consacrant une une à cette menace."
+    "La gauche met l'accent sur le bilan humain précis des attaques à Zaporijjia et à Kiev ainsi que sur les accusations directes de Volodymyr Zelensky concernant les ponts.",
+    "Le centre adopte une approche factuelle globale en insistant sur le volume massif des frappes relevées par les autorités locales et l'alerte présidentielle sur la région.",
+    "La droite privilégie une analyse géostratégique de la situation critique sur la ligne de front en insistant sur l'intensité des bombardements et la menace pesant sur les ponts."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-22T22:01:35.585Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-23T01:01:41.343Z"
 }

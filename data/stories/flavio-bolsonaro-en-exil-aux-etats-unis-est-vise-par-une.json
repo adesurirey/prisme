@@ -1,10 +1,22 @@
 {
   "id": "218e96c7bdbf",
   "slug": "flavio-bolsonaro-en-exil-aux-etats-unis-est-vise-par-une",
-  "title": "Brésil : Flávio Bolsonaro est visé par une enquête pour blanchiment d'argent",
+  "title": "Flávio Bolsonaro, exilé aux États-Unis, est visé par des perquisitions pour blanchiment d'argent au Brésil",
   "createdAt": "2026-12-22T15:01:38.802Z",
   "storyDay": "2026-12-22",
   "articles": [
+    {
+      "id": "ce63b31eadd1",
+      "outletId": "le-figaro",
+      "headline": "Brésil : Flávio Bolsonaro visé par des perquisitions dans une enquête pour blanchiment d’argent",
+      "url": "https://www.lefigaro.fr/international/bresil-flavio-bolsonaro-vise-par-des-perquisitions-dans-une-enquete-pour-blanchiment-d-argent-20261223",
+      "publishedAt": "2026-12-23T00:27:51.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/23/56461fce0e7d89e0b61b55520cb625c9a62d27d3df732dd17614eebcd431ab55.jpg",
+      "photoCredit": "Figaro Live",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "12fdff92b480",
       "outletId": "le-monde",
@@ -13,9 +25,10 @@
       "publishedAt": "2026-12-22T20:10:07.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/22/381/0/4579/2289/644/322/60/0/1db6c11_upload-1-h6auzvqel6ap-2026-11-13t010558z-1988343107-rc2lmoa1m2if-rtrmadp-3-brazil-election-bolsonaro.JPG",
       "photoCredit": "Jonathan Ernst/REUTERS",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "world"
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "b23ee3e6de9b",
@@ -52,50 +65,10 @@
     }
   ],
   "topicId": "218e96c7bdbf",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797886800000,
-      "end": 1797890400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797890400000,
-      "end": 1797894000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797894000000,
-      "end": 1797897600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797897600000,
-      "end": 1797901200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797901200000,
       "end": 1797904800000,
@@ -295,6 +268,69 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1797973200000,
+      "end": 1797976800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797976800000,
+      "end": 1797980400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797980400000,
+      "end": 1797984000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1797984000000,
+      "end": 1797987600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Flávio Bolsonaro fait l'objet d'investigations pour des faits de blanchiment d'argent.",
+      "Des opérations policières ont été menées simultanément à Brasília, Rio de Janeiro et Sao Paulo.",
+      "L'intéressé s'est installé aux États-Unis au mois d'octobre après l'élection présidentielle."
+    ],
+    "centre": [
+      "Une enquête visant Flávio Bolsonaro a entraîné des perquisitions au Brésil.",
+      "Le suspect réside aux États-Unis depuis l'échec électoral de son père face à Lula."
+    ],
+    "droite": [
+      "Flávio Bolsonaro est la cible de perquisitions dans le cadre d'une procédure pour blanchiment d'argent.",
+      "Il a quitté le territoire brésilien pour les États-Unis à l'issue du second tour présidentiel."
+    ]
+  },
+  "differences": [
+    "La gauche met l'accent sur l'ampleur géographique des descentes de police en citant plusieurs métropoles.",
+    "Le centre livre un compte-rendu synthétique et direct, centré sur la procédure judiciaire et l'exil aux États-Unis.",
+    "La droite privilégie un exposé factuel et concis des perquisitions et de la fuite du principal intéressé."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-23T01:01:41.343Z"
 }
