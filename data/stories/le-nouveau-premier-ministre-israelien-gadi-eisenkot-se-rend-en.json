@@ -6,6 +6,28 @@
   "storyDay": "2026-12-21",
   "articles": [
     {
+      "id": "6ecd889b7f82",
+      "outletId": "cnews",
+      "headline": "Menace de riposte contre l'Iran, restitution de territoires à la Syrie : que sait-on de la première rencontre entre Gadi Eisenkot et Donald Trump ?",
+      "url": "https://www.cnews.fr/node/1977568",
+      "publishedAt": "2026-12-23T11:42:48.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-23t072947z_893256731_rc2bdpazz3ye_rtrmadp_3_usa-trump-eisenkot-syria-taille1200_6b2bab27c36a6.jpg?itok=GA7hD7oE",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "ae1977b49dc3",
+      "outletId": "france-24",
+      "headline": "Première rencontre Eisenkot - Trump : que faut-il retenir ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir",
+      "publishedAt": "2026-12-23T11:03:19.000Z",
+      "imageUrl": "https://s.france24.com/media/display/f2045c5e-febb-11f1-9753-216aed18483f/w:1024/p:16x9/FR-20261223-101137-101515-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "c7f7ebd27ddf",
       "outletId": "france-24",
       "headline": "Le nouveau Premier ministre israélien Eisenkot a rencontré Trump pour un premier échange",
@@ -916,31 +938,41 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1798023600000,
+      "end": 1798027200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Premier ministre israélien Gadi Eisenkot effectue son premier déplacement international à Mar-a-Lago, en Floride, pour rencontrer Donald Trump.",
-      "Les deux dirigeants tiennent une réunion brève et ciblée dont l'Iran constitue le principal sujet à l'ordre du jour.",
-      "Le déplacement vise à renforcer l'alliance bilatérale et à redorer l'image du dirigeant israélien sans modifier le fond de la politique envers les Palestiniens."
+      "Le Premier ministre israélien Gadi Eisenkot et Donald Trump se sont rencontrés à Mar-a-Lago, en Floride, pour un échange axé sur l'Iran.",
+      "Donald Trump a déclaré qu'il n'y avait pas de projet immédiat d'offensive contre l'Iran, à l'issue de cette entrevue.",
+      "Gadi Eisenkot a affirmé que Téhéran s'exposerait à un prix très lourd en cas d'utilisation d'armes non conventionnelles."
     ],
     "centre": [
-      "Le nouveau Premier ministre israélien Gadi Eisenkot est reçu par Donald Trump à Mar-a-Lago pour leur première rencontre en personne.",
-      "Les discussions portent essentiellement sur le dossier du nucléaire iranien, la situation dans la bande de Gaza et en Syrie.",
-      "Donald Trump déclare à l'issue de l'entrevue ne pas avoir de projet immédiat concernant l'Iran, tandis que Gadi Eisenkot qualifie le président américain de meilleur ami d'Israël."
+      "Gadi Eisenkot a effectué son premier déplacement officiel à l'étranger depuis son accession au pouvoir, en rencontrant Donald Trump.",
+      "Les discussions à la résidence de Mar-a-Lago ont principalement porté sur le dossier iranien, la situation à Gaza et la Syrie.",
+      "Donald Trump a écarté toute action militaire imminente contre l'Iran, tandis que Gadi Eisenkot a qualifié le président américain de « meilleur ami d'Israël »."
     ],
     "droite": [
-      "Donald Trump reçoit Gadi Eisenkot dans sa résidence de Floride afin de tourner la page de l'ère Netanyahou et de relancer la diplomatie au Moyen-Orient.",
-      "Le dirigeant israélien cherche à consolider le soutien de Washington et à aligner les positions des deux alliés face au programme nucléaire iranien.",
-      "Le président américain affirme à l'issue de la réunion de 90 minutes qu'il n'existe aucun plan militaire immédiat contre l'Iran."
+      "Gadi Eisenkot a rencontré Donald Trump en Floride pour sa toute première visite diplomatique en tant que Premier ministre.",
+      "Le chef du gouvernement israélien a averti l'Iran contre toute utilisation d'armes non conventionnelles, promettant une riposte majeure.",
+      "La réunion a permis d'afficher l'unité entre Washington et Tel-Aviv et d'ouvrir un nouveau chapitre après l'ère de Benjamin Netanyahu."
     ]
   },
   "differences": [
-    "La gauche insiste sur le caractère formel et restreint de la visite, soulignant qu'elle ne présage d'aucune inflexion politique sur le dossier palestinien.",
-    "Le centre livre un compte-rendu factuel et exhaustif des déclarations des deux dirigeants à l'issue de leur entretien en insistant sur l'absence de plan immédiat concernant l'Iran.",
-    "La droite met en avant l'opportunité géopolitique de cette première rencontre pour renouer le dialogue avec Washington et trouver un partenaire plus coopératif que le précédent gouvernement israélien."
+    "La gauche met l'accent sur l'absence de plan militaire imminent contre l'Iran et sur la brièveté du format des discussions.",
+    "Le centre dresse le portrait institutionnel et diplomatique de cette première visite, soulignant la volonté de consolider l'alliance bilatérale et de tourner la page de l'ère Netanyahu.",
+    "La droite insiste sur la fermeté de Gadi Eisenkot face à la menace iranienne et sur l'alignement stratégique recherché avec Washington."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 33,
-  "summarizedAt": "2026-12-23T05:01:49.462Z"
+  "summarizedArticleCount": 45,
+  "summarizedAt": "2026-12-23T12:01:56.928Z"
 }

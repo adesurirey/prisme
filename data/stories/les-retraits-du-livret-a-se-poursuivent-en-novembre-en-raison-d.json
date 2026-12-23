@@ -6,6 +6,17 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "bcd54b6a4588",
+      "outletId": "cnews",
+      "headline": "Livret A : les Français continuent de retirer leur argent du produit d'épargne le plus populaire",
+      "url": "https://www.cnews.fr/france/2026-12-23/livret-les-francais-continuent-de-retirer-leur-argent-du-produit-depargne-le-plus",
+      "publishedAt": "2026-12-23T11:22:30.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/000_33dl9ez-taille1200_64429f9e68751_0_6b2b64bc24c29.jpg?itok=Tle-GuUw",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "986fb09c3d5b",
       "outletId": "le-figaro",
       "headline": "Livret A : les retraits se poursuivent en novembre, confirmant la désaffection des Français",
@@ -25,9 +36,10 @@
       "publishedAt": "2026-12-23T10:23:50.000Z",
       "imageUrl": "https://img.lemde.fr/2025/09/19/125/0/1500/750/644/322/60/0/15f944d_upload-1-r6csypvgv2me-energie-07.png",
       "photoCredit": "« LE MONDE » d’après Istock",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "economy"
+      "section": "economy",
+      "everFrontPage": true
     },
     {
       "id": "ca0865d2734d",
@@ -68,16 +80,6 @@
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797937200000,
-      "end": 1797940800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797940800000,
       "end": 1797944400000,
@@ -307,6 +309,16 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798023600000,
+      "end": 1798027200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {

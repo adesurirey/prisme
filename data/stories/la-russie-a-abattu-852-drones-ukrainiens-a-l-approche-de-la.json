@@ -6,6 +6,17 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "878e344ff358",
+      "outletId": "bfmtv",
+      "headline": "Trêve de Noël: la Russie menace d'une réplique \"immédiate\" et \"massive\" si l'Ukraine viole le cessez-le-feu",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-treve-de-noel-la-russie-menace-d-une-replique-immediate-et-massive-si-l-ukraine-viole-le-cessez-le-feu_VN-202612230354.html",
+      "publishedAt": "2026-12-23T11:43:53.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/44cHA6YlNXvdi1NFFk05Ft-bZRQ=/0x0:1280x720/800x0/images/Treve-de-Noel-la-Russie-menace-d-une-replique-immediate-et-massive-si-l-Ukraine-viole-le-cessez-le-feu-2406492.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "f6a43c7f941a",
       "outletId": "huffpost",
       "headline": "La Russie bombarde l’Ukraine à quelques heures du cessez-le-feu prévu pour la trêve de Noël",
@@ -27,6 +38,19 @@
       "photoCredit": "HANDOUT / AFP",
       "frontPage": true,
       "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "5e2e77f264a1",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles",
+      "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html",
+      "publishedAt": "2026-12-23T10:24:57.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/23/306/0/6000/3000/644/322/60/0/2baf8ac_ftp-1-yn9w5lpknxv0-e3b2b5bbc7c2483dbfaefb8d30030597-1-13e7b5001ffe4dd7af4e2da8e86dcf1f.jpg",
+      "photoCredit": "KATERYNA KLOCHKO/AP PHOTO",
+      "frontPage": true,
+      "kind": "live",
       "section": "world",
       "everFrontPage": true
     },
@@ -115,16 +139,6 @@
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797937200000,
-      "end": 1797940800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797940800000,
       "end": 1797944400000,
@@ -349,36 +363,48 @@
       "start": 1798020000000,
       "end": 1798023600000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 0,
         "droite": 1
       },
-      "total": 2
+      "total": 3
+    },
+    {
+      "start": 1798023600000,
+      "end": 1798027200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Les bombardements nocturnes russes ont fait au moins deux morts à Kiev et huit dans d'autres régions ukrainiennes.",
-      "Volodymyr Zelensky a vivement dénoncé la cruauté insensée de l'armée russe à la veille d'une trêve de Noël.",
-      "Le ministère russe de la Défense a annoncé que 852 drones ukrainiens avaient été abattus dans la nuit."
+      "Le HuffPost met en avant la découverte de corps sans vie dans les décombres à Kiev et fait état d'une vingtaine de blessés dans la capitale ukrainienne.",
+      "Le Monde et franceinfo rapportent que les bombardements nocturnes de la Russie ont fait au moins dix morts à travers le pays à l'approche de la trêve.",
+      "Le Premier ministre ukrainien dénonce des attaques qualifiées de \"cyniques et perfides\" contre les infrastructures civiles.",
+      "Volodymyr Zelensky fustige la \"cruauté insensée\" de l'armée russe, tandis que plus de 330 000 foyers se retrouvent sans électricité selon franceinfo."
     ],
     "centre": [
-      "La Russie a mené des frappes massives en Ukraine avant l'entrée en vigueur d'une trêve de Noël, faisant plusieurs morts à Kiev et Zaporijia.",
-      "Plus de 330000 foyers se trouvent sans électricité en raison des dégâts causés sur les infrastructures.",
-      "L'armée russe affirme avoir intercepté et détruit 852 drones ukrainiens au cours de ces attaques nocturnes."
+      "Le Kremlin menace l'Ukraine d'une réplique qualifiée d'",
+      "L'armée russe indique avoir abattu 852 drones ukrainiens dans la nuit, tandis que des bombardements nocturnes font au moins huit morts selon BFMTV et RFI.",
+      "Plus de 330 000 foyers sont privés d'électricité en Ukraine à la suite des frappes sur Kiev et Zaporijia.",
+      "Volodymyr Zelensky dénonce la \"cruauté insensée\" de l'armée russe à quelques heures de l'entrée en vigueur du cessez-le-feu de Noël."
     ],
     "droite": [
-      "Un cessez-le-feu de deux jours pour Noël doit débuter ce mercredi soir en Ukraine.",
-      "Des bombardements russes meurtriers frappent le territoire ukrainien après une salve de drones ukrainiens ayant visé Moscou dans la nuit.",
-      "Le ministère russe de la Défense indique que ses systèmes de défense aérienne ont intercepté 852 drones aériens ukrainiens."
+      "Le Figaro et TF1 Info signalent que la Russie a mené une nouvelle vague de frappes meurtrières dans la nuit précédant la trêve de Noël.",
+      "Le ministère russe de la Défense indique que 852 drones ukrainiens ont été abattus dans la nuit au-dessus d'une vingtaine de régions russes et de la Crimée.",
+      "Volodymyr Zelensky dénonce la \"cruauté insensée\" de l'armée russe et fustige une \"volonté de détruire des vies\" à l'avant-veille du cessez-le-feu."
     ]
   },
   "differences": [
-    "Le camp gauche privilégie le bilan humain des bombardements et les déclarations de Volodymyr Zelensky tout en mentionnant les chiffres russes des drones abattus.",
-    "Le camp centre met en avant l'impact matériel massif des frappes sur le réseau électrique aux côtés des bilans humains et militaires.",
-    "Le camp droite insiste sur le contexte bilatéral des attaques en mentionnant les drones ukrainiens ayant visé Moscou avant l'entrée en vigueur du cessez-le-feu."
+    "La gauche met l'accent sur le bilan humain et l'impact direct des frappes sur les civils et les infrastructures à Kiev.",
+    "Le centre adopte un angle factuel et sécuritaire en juxtaposant les menaces du Kremlin, le bilan des frappes et l'annonce des 852 drones abattus.",
+    "La droite souligne la dimension stratégique et l'intensité des frappes russes tout en reprenant les déclarations de Volodymyr Zelensky sur la cruauté de l'offensive."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-23T10:01:46.546Z"
+  "summarizedArticleCount": 11,
+  "summarizedAt": "2026-12-23T12:01:56.928Z"
 }
