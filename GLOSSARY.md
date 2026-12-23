@@ -88,7 +88,7 @@ The part of the news a Story belongs to: Politique, International, Économie, So
 _Avoid_: Category, rubric, topic
 
 **Edition**:
-A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0028): Tout (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories; Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock. Summaries are rationed to the top-ranked Stories, never visibility (ADR-0006). Only the current Edition exists; each build replaces it.
+A rolling window over all Stories — frozen ones included — re-ranked at every build. À la une offers it as three sorts (ADR-0028): Tout (`/nouveau/`) is the last 24 hours by founding instant, ranked latest-first, uncapped — the window is the cap; Brûlant (`/`, the home and only indexed page) re-ranks that same 24-hour pool by the double-decay feed key, capped at 25 Stories; Top (`/top/`) ranks the pool by Coverage counted inside the window, capped at 25. A Story stays while Outlets keep reporting it inside the window, then sinks and disappears — by decay, never by a clock. Summaries are rationed to Top's Stories first, then Brûlant's; visibility never is (ADR-0006). Only the current Edition exists; each build replaces it.
 _Avoid_: Issue, digest, daily, run
 
 **À la une**:
@@ -120,7 +120,7 @@ The period, from a Story's founding, during which the Story still accepts Articl
 _Avoid_: Grace period, closing time, 06:00 rule
 
 **Summaries budget**:
-The at-most-20 top-ranked Stories per build that gain a Summaries call — and only when a Story grew at least 25 % since its last pass, or has never been summarized (ADR-0006; derived from the Gemini free tier's daily quota). A Story outside the budget, or below the growth gate, keeps its existing summary as-is.
+The at-most-20 Stories per build that gain a Summaries call, Top's first, then Brûlant's — and only when a Story grew at least 25 % since its last pass, or has never been summarized (ADR-0006; derived from the Gemini free tier's daily quota). A Story outside the budget, or below the growth gate, keeps its existing summary as-is.
 _Avoid_: Edition size, story cap
 
 **Archive**:
