@@ -1,10 +1,21 @@
 {
   "id": "7c3a8a2ebc8d",
   "slug": "le-ministere-de-l-interieur-subit-des-activites-malveillantes",
-  "title": "Un système d'information du ministère de l'Intérieur ciblé par des activités malveillantes",
+  "title": "Un système de messagerie du ministère de l'Intérieur visé par des activités malveillantes",
   "createdAt": "2026-12-24T12:01:42.302Z",
   "storyDay": "2026-12-24",
   "articles": [
+    {
+      "id": "d9d2beb17e4a",
+      "outletId": "rfi",
+      "headline": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
+      "url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
+      "publishedAt": "2026-12-24T22:37:18.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/9d0fd76a-ffe6-11f1-9a4e-c96e65c7c051/w:1024/p:16x9/AFP-20261219-HL-BVODANT-3425900-v1-HighRes-PoliticsPressConferenceNunezProtests.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "d4853939d481",
       "outletId": "le-monde",
@@ -75,50 +86,10 @@
     }
   ],
   "topicId": "7c3a8a2ebc8d",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798052400000,
-      "end": 1798056000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798056000000,
-      "end": 1798059600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798059600000,
-      "end": 1798063200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798063200000,
-      "end": 1798066800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798066800000,
       "end": 1798070400000,
@@ -318,24 +289,67 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1798138800000,
+      "end": 1798142400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798142400000,
+      "end": 1798146000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798146000000,
+      "end": 1798149600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798149600000,
+      "end": 1798153200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La place Beauvau confirme qu'une vingtaine de boîtes mail d'agents administratifs sur 15 000 ont été compromises.",
-      "Le parquet de Paris confie l'enquête relative à cette intrusion informatique à la DGSI.",
-      "L'Humanité rapporte qu'en parallèle, le CNRS suspend une vingtaine de ses applications pour parer à la menace."
+      "Le ministère de l'Intérieur a subi des activités malveillantes ciblant la messagerie électronique de ses agents administratifs.",
+      "Moins d'une vingtaine de comptes sur un total de 15 000 ont été touchés par cette cyberattaque.",
+      "Le parquet de Paris a confié l'enquête à la Direction générale de la sécurité intérieure.",
+      "L'Humanité rapporte que le CNRS a suspendu une vingtaine d'applications à titre préventif."
     ],
     "centre": [
-      "Une vingtaine de comptes de messagerie du ministère de l'Intérieur ont été touchés par une cyberattaque.",
-      "Une enquête judiciaire est ouverte à la suite de ces activités malveillantes ciblant le système d'information."
+      "Le ministère de l'Intérieur a fait l'objet d'une cyberattaque visant le système de messagerie des agents administratifs.",
+      "La DGSI a été saisie par le parquet de Paris pour enquêter sur ces connexions malveillantes, dont l'une servait les intérêts d'une puissance étrangère selon Le Monde.",
+      "L'attaque a touché une vingtaine de comptes sur les 15 000 que compte la plateforme.",
+      "RFI précise que le site de l'Agence de traitement automatisé des infractions a également été suspendu par mesure de précaution."
     ]
   },
   "differences": [
-    "La gauche élargit la perspective en associant l'incident du ministère de l'Intérieur aux mesures préventives prises simultanément par le CNRS.",
-    "Le centre se focalise strictement sur l'attaque informatique de la place Beauvau et l'ouverture consécutive de l'enquête."
+    "La gauche met l'accent sur la dimension globale des menaces en associant la cyberattaque du ministère de l'Intérieur à la mise en retrait simultanée des applications du CNRS.",
+    "Le centre privilégie les détails techniques et institutionnels de l'enquête, en soulignant l'implication de la DGSI et l'hypothèse d'une ingérence étrangère pour Le Monde."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-24T19:01:38.988Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-24T23:01:57.199Z"
 }

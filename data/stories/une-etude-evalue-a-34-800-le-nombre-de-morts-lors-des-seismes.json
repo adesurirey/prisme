@@ -1,10 +1,21 @@
 {
   "id": "7b4d3fe03da4",
   "slug": "une-etude-evalue-a-34-800-le-nombre-de-morts-lors-des-seismes",
-  "title": "Une étude évalue à 34 800 le nombre de morts lors des séismes de juin au Venezuela",
+  "title": "Une étude probabiliste évalue à 34 800 le nombre de morts lors des séismes de juin au Venezuela",
   "createdAt": "2026-12-24T20:01:25.606Z",
   "storyDay": "2026-12-24",
   "articles": [
+    {
+      "id": "03ce2cb1e4b5",
+      "outletId": "cnews",
+      "headline": "Venezuela : 34.800 morts lors du double séisme survenu en juin, selon une étude probabiliste",
+      "url": "https://www.cnews.fr/monde/2026-12-24/venezuela-34800-morts-lors-du-double-seisme-survenu-en-juin-selon-une-etude",
+      "publishedAt": "2026-12-24T22:02:49.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/sans_titre_18_6b2d826704eda.jpg?itok=gOpTDTVt",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "680123eed359",
       "outletId": "rfi",
@@ -41,40 +52,10 @@
     }
   ],
   "topicId": "7b4d3fe03da4",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798056000000,
-      "end": 1798059600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798059600000,
-      "end": 1798063200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798063200000,
-      "end": 1798066800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798066800000,
       "end": 1798070400000,
@@ -284,24 +265,60 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798142400000,
+      "end": 1798146000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798146000000,
+      "end": 1798149600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798149600000,
+      "end": 1798153200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Une étude probabiliste du cabinet Anova évalue à 34 800 le nombre de décès causés par le double séisme du 24 juin à La Guaira, au Venezuela.",
-      "Ce chiffre dépasse largement le dernier bilan officiel gouvernemental, qui s'élève à environ 6 500 morts malgré de nombreux disparus."
+      "Une étude d'Anova évalue à 34 800 le nombre de décès causés par le double séisme du 24 juin à La Guaira.",
+      "Ce chiffre est considérablement supérieur au bilan officiel initial d'environ 6 500 morts."
     ],
     "centre": [
-      "Un cabinet privé évalue à 34 800 le nombre de victimes des séismes de juin au Venezuela, soit un total bien supérieur aux annonces officielles.",
-      "Le gouvernement vénézuélien maintient quant à lui un bilan de 6 509 morts.",
-      "L'étude du consultant privé Anova chiffre également à 20 400 le nombre de personnes blessées lors de la catastrophe."
+      "Le double séisme survenu le 24 juin au Venezuela aurait fait 34 800 morts d'après une étude probabiliste d'un consultant privé.",
+      "Le bilan officiel s'établit de son côté à 6 509 morts selon le gouvernement.",
+      "L'étude du cabinet Anova chiffre également à 20 400 le nombre de blessés."
+    ],
+    "droite": [
+      "Une simulation d'Anova évalue à 34 800 le bilan humain du double séisme de juin.",
+      "Les autorités officielles comptaient 6 500 morts en omettant les disparus.",
+      "L'économiste Omar Zambrano précise qu'il s'agit de l'estimation centrale issue de 5 000 simulations."
     ]
   },
   "differences": [
-    "Les médias du camp gauche mettent en avant la nature probabiliste de l'étude menée par le cabinet Anova et soulignent l'ampleur des disparus non comptabilisés dans le bilan officiel.",
-    "Les médias du camp centre privilégient une approche comparative chiffrée entre les estimations de l'étude indépendante et les données officielles gouvernementales."
+    "La gauche met l'accent sur l'ampleur inédite de la catastrophe par rapport aux chiffres officiels en localisant les effets à La Guaira.",
+    "Le centre insiste sur l'écart global entre l'évaluation du cabinet privé et les données gouvernementales en incluant les données sur les blessés.",
+    "La droite privilégie les détails méthodologiques de l'étude probabiliste et les explications de l'économiste Omar Zambrano sur les simulations."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-24T20:01:25.606Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-24T23:01:57.199Z"
 }
