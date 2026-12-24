@@ -6,6 +6,19 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "729422e9ee0d",
+      "outletId": "le-figaro",
+      "headline": "Guerre en Ukraine : Donald Trump dit s’attendre à ce que Kiev et Moscou «respectent pleinement» la trêve de Noël",
+      "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-donald-trump-dit-s-attendre-a-ce-que-kiev-et-moscou-respectent-pleinement-la-treve-de-noel-20261224",
+      "publishedAt": "2026-12-24T00:00:22.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/24/3b01499454aafd166b69443fa2330c3c319d08b4a3d3562d9e951f59a30c3d35.jpg",
+      "photoCredit": "Marco Bello / REUTERS",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "ee0571bec2ce",
       "outletId": "le-monde",
       "headline": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
@@ -36,6 +49,17 @@
       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]",
       "publishedAt": "2026-12-23T22:29:15.000Z",
       "imageUrl": "https://www.franceinfo.fr/pictures/N1dov1UfvVigkE_ZTu39dLokdEI/0x312:5992x3682/432x243/filters:format(jpg)/2026/12/23/6b2c4a1332bf3292420837.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "f73b69daca2e",
+      "outletId": "bfmtv",
+      "headline": "Une rare pause: la trêve de 48 heures débute entre l'Ukraine et la Russie pour Noël",
+      "url": "https://www.bfmtv.com/international/europe/ukraine/une-rare-pause-la-treve-de-48-heures-debute-entre-l-ukraine-et-la-russie-pour-noel_AD-202612230659.html",
+      "publishedAt": "2026-12-23T22:17:02.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-92jyFa6B-fMQI3cWLD3ZRHBfwE=/0x104:2000x1229/800x0/images/Volodymyr-Zelensky-2398490.jpg",
       "frontPage": false,
       "kind": "news",
       "section": "world"
@@ -139,7 +163,7 @@
       "publishedAt": "2026-12-23T18:43:24.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/23/79e7be475c773edefb7c4e2f4a6ec8ef5b76275c2ac30220f05638f78f8065a9.JPG",
       "photoCredit": "SERHII DILIN / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -371,16 +395,6 @@
   "everInEdition": true,
   "activity": [
     {
-      "start": 1797984000000,
-      "end": 1797987600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
       "start": 1797987600000,
       "end": 1797991200000,
       "counts": {
@@ -595,10 +609,10 @@
       "end": 1798066800000,
       "counts": {
         "gauche": 1,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 2
+      "total": 3
     },
     {
       "start": 1798066800000,
@@ -607,6 +621,16 @@
         "gauche": 1,
         "centre": 0,
         "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798070400000,
+      "end": 1798074000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
       },
       "total": 1
     }

@@ -1,10 +1,23 @@
 {
   "id": "9e87a79595b6",
   "slug": "un-incendie-interrompt-le-trafic-sur-le-rer-b-sud-jusqu-a-la",
-  "title": "Un incendie interrompt le trafic sur le RER B sud jusqu'à la fin de la semaine",
+  "title": "Un incendie interrompt partiellement le trafic sur le RER B sud jusqu’à la fin de la semaine",
   "createdAt": "2026-12-23T21:01:42.147Z",
   "storyDay": "2026-12-23",
   "articles": [
+    {
+      "id": "eb0d583a3e60",
+      "outletId": "le-monde",
+      "headline": "RER B : le trafic restera partiellement interrompu jusqu’à la fin de la semaine après l’incendie à Massy-Palaiseau",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/24/rer-b-le-trafic-restera-partiellement-interrompu-jusqu-a-la-fin-de-la-semaine-apres-l-incendie-a-massy-palaiseau_6824932_3234.html",
+      "publishedAt": "2026-12-23T23:33:22.000Z",
+      "imageUrl": "https://img.lemde.fr/2023/08/12/550/0/5976/2988/644/322/60/0/f2e4f28_1691863366055-le-monde-rer-b-travaux-12-aout-2023-lk-030.jpg",
+      "photoCredit": "LÉO KELER/COLLECTIF HORS FORMAT POUR LE MONDE",
+      "frontPage": true,
+      "kind": "news",
+      "section": "other",
+      "everFrontPage": true
+    },
     {
       "id": "ff5c9af0382e",
       "outletId": "cnews",
@@ -53,30 +66,10 @@
     }
   ],
   "topicId": "9e87a79595b6",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1797976800000,
-      "end": 1797980400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1797980400000,
-      "end": 1797984000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1797984000000,
       "end": 1797987600000,
@@ -296,24 +289,51 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798063200000,
+      "end": 1798066800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798066800000,
+      "end": 1798070400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Le trafic sur le RER B sud demeure suspendu entre Antony et Le Guichet jusqu'à la fin de la semaine.",
+      "Des réparations complexes sont nécessaires après l'incendie survenu à Massy-Palaiseau.",
+      "Le service est réduit à environ deux trains sur trois sur le tronçon central et trois sur quatre au nord."
+    ],
     "centre": [
-      "La circulation du RER B sud demeure interrompue jusqu'en fin de semaine à la suite d'un incendie survenu samedi en gare de Massy-Palaiseau dans l'Essonne.",
-      "Le trafic ne retrouvera pas la normale avant l'an prochain selon Le Parisien, tandis que la RATP évoque des dégâts plus importants que prévu initialement."
+      "La circulation sur le RER B sud est interrompue entre Antony et Le Guichet suite à un incendie à Massy-Palaiseau.",
+      "Les dégâts matériels constatés sont plus importants que prévu initialement.",
+      "Le retour à la normale ne sera pas effectif avant l'année prochaine selon Le Parisien, tandis que d'autres sources évoquent la fin de la semaine."
     ],
     "droite": [
-      "La circulation du RER B est suspendue entre les gares d'Antony et du Guichet jusqu'à la fin de la semaine après un incendie survenu le 19 décembre.",
-      "Le trafic subit également des perturbations sur le reste de la ligne avec deux trains sur trois sur le tronçon central et trois sur quatre au nord.",
-      "La SNCF et la RATP signalent que les dégâts constatés à Massy-Palaiseau sont plus graves que le diagnostic initial."
+      "Le trafic du RER B reste interrompu entre les gares d'Antony et du Guichet jusqu'à la fin de la semaine.",
+      "L'incendie s'est déclaré samedi 19 décembre en gare de Massy-Palaiseau.",
+      "La RATP et la SNCF signalent que les dégâts sur les voies sont plus importants que les diagnostics initiaux."
     ]
   },
   "differences": [
-    "Le centre met en avant l'impact temporel à long terme sur les usagers avec un retour à la normale repoussé à l'an prochain.",
-    "La droite détaille précisément les axes géographiques touchés et l'organisation du trafic dégradé sur l'ensemble de la ligne."
+    "Le camp gauche se focalise strictement sur les perturbations pratiques et les prévisions de trafic sur la ligne.",
+    "Le camp centre intègre des perspectives temporelles plus pessimistes sur la durée totale des perturbations.",
+    "Le camp droite insiste particulièrement sur l'origine technique des pannes et les rapports d'expertise de la RATP et de la SNCF."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-23T22:02:03.001Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-24T01:01:35.435Z"
 }
