@@ -6,6 +6,30 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "9ed902feda84",
+      "outletId": "huffpost",
+      "headline": "« Il va le tuer comme à Trappes » : La famille victime d’une agression raciste à Lisieux témoigne",
+      "url": "https://www.huffingtonpost.fr/france/article/il-va-le-tuer-comme-a-trappes-la-famille-victime-d-une-agression-raciste-a-lisieux-temoigne_377985.html",
+      "publishedAt": "2026-12-24T17:33:07.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/09/14/260/0/5000/2812/0/0/60/0/547d76e_upload-1-l8wgobxilcro-afp-20260729-hl-quentindegroeve-3245485-v2-highres-francepoliceillustration.jpg",
+      "photoCredit": "QUENTIN DE GROEVE / Hans Lucas via AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "37507adb7522",
+      "outletId": "20-minutes",
+      "headline": "Calvados : Agression raciste contre trois enfants à Lisieux, l’affaire prend une dimension nationale",
+      "url": "https://www.20minutes.fr/faits_divers/4272047-20261224-calvados-agression-raciste-contre-trois-enfants-lisieux-affaire-prend-dimension-nationale?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-24T17:22:36.000Z",
+      "imageUrl": "https://img.20mn.fr/e-XeeAfsT_26HNyTUJsBbSk/1200x768_illustration-vehicule-de-la-police-nationale-francaise-sur-une-place-de-stationnement-reservee-brest-finistere-france-le-19-10-2026-photographie-de-chang-martin-sipa-press-illustration-un-vehicule-de-la-police-nationale-francaise-sur-une-place-de-parking-reservee-brest-finistere-france-19-octobre-2026-photographie-de-chang-martin-sipa-press-chang-martin-2026-10-19-chang-martin-r62-5624-credit-chang-martin-sipa-2610201655",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "527083df3219",
       "outletId": "le-parisien",
       "headline": "Menaces de mort, cris de singes, croix gammée… Ce que l’on sait de l’agression raciste contre des enfants à Lisieux",
@@ -63,7 +87,7 @@
     }
   ],
   "topicId": "ba24fbbb671b",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -301,30 +325,32 @@
       "start": 1798131600000,
       "end": 1798135200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Trois frères de 5, 11 et 16 ans ont été visés par des insultes racistes et des menaces de mort de la part d'un automobiliste à Lisieux le 15 décembre.",
-      "L'agresseur présumé, suspecté d'être proche de l'extrême droite et visé par d'autres procédures, a été placé en détention provisoire en attendant son jugement en février.",
-      "La famille témoigne de la violence des faits, incluant des cris de singe et une tentative de les percuter avec un véhicule."
+      "Trois frères âgés de 5, 11 et 16 ans ont été visés le 15 décembre à Lisieux par un automobiliste proférant des insultes racistes et des menaces de mort.",
+      "L'agresseur présumé, suspecté d'être proche de l'extrême droite et visé dans d'autres affaires, a été placé en détention provisoire.",
+      "Libération souligne l'impact psychologique de l'agression à travers les témoignages de la famille, qui fait le lien avec l'attentat de Trappes.",
+      "Le suspect sera jugé le 15 février pour menaces de mort, injures racistes et violences, alors que les réactions politiques se multiplient."
     ],
     "centre": [
-      "Un homme de 33 ans a été interpellé et placé en détention provisoire à la suite d'une agression à caractère raciste survenue le 15 décembre à Lisieux.",
-      "Les victimes sont trois enfants noirs d'une même famille qui ont manqué d'être renversés par la voiture du suspect.",
-      "Le mis en cause doit comparaître en février devant la justice pour répondre de menaces de mort, de violences et d'injures racistes."
+      "Un homme de 33 ans a été interpellé et placé en détention provisoire à la suite d'une agression raciste commise le 15 décembre à Lisieux.",
+      "L'individu est soupçonné d'avoir mimé des cris de singe et d'avoir tenté de percuter trois enfants noirs avec son véhicule.",
+      "Le Parisien détaille les éléments précis connus sur l'enquête, incluant des menaces de mort et des symboles racistes.",
+      "L'affaire a pris une dimension nationale après un article de Mediapart, et l'audience de jugement est fixée au 15 février."
     ]
   },
   "differences": [
-    "La gauche donne la parole à la famille des victimes pour souligner l'impact psychologique et l'ancrage idéologique d'extrême droite du suspect.",
-    "Le centre adopte un ton strictement factuel et judiciaire en privilégiant le déroulement de l'enquête et les qualifications pénales retenues."
+    "La gauche privilégie l'angle humain et intime en publiant de longs entretiens avec la famille victime, tout en soulignant la proximité du suspect avec l'extrême droite.",
+    "Le centre adopte un traitement factuel centré sur le déroulement de l'enquête policière, l'arrestation de l'automobiliste et la chronologie judiciaire de l'affaire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-24T17:01:38.996Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-24T18:01:41.042Z"
 }
