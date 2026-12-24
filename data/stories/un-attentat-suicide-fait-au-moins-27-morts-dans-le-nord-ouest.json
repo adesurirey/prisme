@@ -6,6 +6,27 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "3ba96e096395",
+      "outletId": "liberation",
+      "headline": "Au moins 27 morts dans un attentat-suicide au Pakistan",
+      "url": "https://www.liberation.fr/international/asie-pacifique/au-moins-27-morts-dans-un-attentat-suicide-au-pakistan-20261224_E53EMFBAQVHWPDWK55BC5JWWJE/",
+      "publishedAt": "2026-12-24T14:39:20.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "1bf54c36fb50",
+      "outletId": "bfmtv",
+      "headline": "\"L'impression d'assister à un cauchemar\": au Pakistan, un attentat-suicide fait au moins 27 morts",
+      "url": "https://www.bfmtv.com/international/asie/pakistan/l-impression-d-assister-a-un-cauchemar-au-moins-27-morts-dans-un-attentat-suicide-au-pakistan_AD-202612240394.html",
+      "publishedAt": "2026-12-24T14:35:13.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_EWzGY5d2ptz4Frql_fDoFn0Q7A=/0x62:1200x737/800x0/images/La-police-sur-les-lieux-d-un-attentat-suicide-qui-a-fait-plus-de-dix-morts-dans-le-district-de-Swat-dans-le-nord-du-Pakistan-le-2-aout-2026-2327971.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "d33747725052",
       "outletId": "le-monde",
       "headline": "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
@@ -53,30 +74,10 @@
     }
   ],
   "topicId": "7b82569b48b3",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798030800000,
-      "end": 1798034400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798034400000,
-      "end": 1798038000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798038000000,
       "end": 1798041600000,
@@ -296,28 +297,51 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1798117200000,
+      "end": 1798120800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798120800000,
+      "end": 1798124400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Un attentat-suicide a causé la mort d'au moins 27 personnes dans la province de Khyber Pakhtunkhwa, dans le nord-est du Pakistan.",
-      "Cette attaque survient alors que la région est placée en état d'urgence en raison d'une insurrection croissante que les autorités locales peinent à contenir."
+      "Un kamikaze s'est fait exploser lors d'une prière funéraire dans le nord-ouest du Pakistan, faisant au moins 27 morts.",
+      "Le drame a eu lieu dans une région frontalière de l'Afghanistan marquée par un conflit ouvert entre les deux pays.",
+      "Le Monde signale que la province du Khyber Pakhtunkhwa avait été placée en état d'urgence le mois dernier face à une insurrection grandissante."
     ],
     "centre": [
-      "Un attentat-suicide perpétré le jeudi 24 décembre lors de funérailles dans la province de Khyber Pakhtunkhwa a fait au moins 27 morts et 37 blessés selon le gouvernement provincial.",
-      "L'attaque s'est produite dans le nord-ouest du pays au sein d'une zone touchée par des violences armées."
+      "Un attentat-suicide perpétré un jeudi de décembre lors de funérailles a fait au moins 27 morts et 37 blessés.",
+      "L'attaque s'est déroulée dans la province de Khyber Pakhtunkhwa, située dans le nord-ouest du pays.",
+      "Un porte-parole du gouvernement provincial a confirmé le bilan humain auprès de l'AFP."
     ],
     "droite": [
-      "Un attentat suicide survenu le jeudi 24 décembre pendant des obsèques a provoqué la mort d'au moins 27 individus et fait 37 blessés.",
-      "Le drame a eu lieu dans le nord-ouest pakistanais, à proximité de la frontière afghane, au cœur d'un secteur confronté à une insurrection armée."
+      "Un attentat suicide a causé la mort d'au moins 27 personnes et fait 37 blessés lors de funérailles.",
+      "L'attaque s'est produite dans le nord-ouest pakistanais, près de la frontière afghane.",
+      "Le drame s'inscrit dans une zone géographique en proie à une insurrection armée active."
     ]
   },
   "differences": [
-    "La presse de gauche met l'accent sur la situation institutionnelle critique et l'état d'urgence décrété face à l'échec des autorités à juguler l'insurrection.",
-    "La presse du centre adopte un format strictement factuel en privilégiant le bilan précis des victimes et les déclarations officielles du porte-parole provincial.",
-    "La presse de droite insiste particulièrement sur la localisation géographique de l'attaque près de la frontière afghane pour souligner le contexte d'insurrection armée."
+    "La gauche, incluant le centre gauche, contextualise l'attaque par les tensions bilatérales avec l'Afghanistan et la dégradation sécuritaire institutionnelle.",
+    "Le centre livre un compte rendu factuel et direct basé sur les bilans chiffrés communiqués par les autorités locales.",
+    "La droite insiste principalement sur le mode opératoire et la situation d'insurrection armée locale sans s'étendre sur les relations géopolitiques."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-24T13:01:35.564Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-24T15:01:35.482Z"
 }
