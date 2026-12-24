@@ -6,6 +6,27 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "fb8eef9127dd",
+      "outletId": "bfmtv",
+      "headline": "Au moins 30 civils, dont des femmes et des enfants, tués par des \"hommes armés\" au Burkina Faso",
+      "url": "https://www.bfmtv.com/international/afrique/au-moins-30-civils-dont-des-femmes-et-des-enfants-tues-par-des-hommes-armes-au-burkina-faso_AD-202612240413.html",
+      "publishedAt": "2026-12-24T15:57:09.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/G_h2PEKpe3AmhAw_DzPPj64MwpE=/2x27:610x369/800x0/images/Le-drapeau-du-Burkina-Faso-1747203.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "a3f6d0d59150",
+      "outletId": "liberation",
+      "headline": "Au moins 30 personnes tués par des «hommes armés» non identifiés dans l’est du Burkina Faso",
+      "url": "https://www.liberation.fr/international/afrique/au-moins-30-personnes-tues-par-des-hommes-armes-non-identifies-dans-lest-du-burkina-faso-20261224_4437QCFNW5BP7JA5LR7ZPDNLII/",
+      "publishedAt": "2026-12-24T15:52:58.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "57bc7247faf0",
       "outletId": "le-figaro",
       "headline": "Burkina Faso : au moins 30 civils tués par des «hommes armés» dans l’est du pays",
@@ -31,30 +52,10 @@
     }
   ],
   "topicId": "194af166aacf",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798034400000,
-      "end": 1798038000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798038000000,
-      "end": 1798041600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798041600000,
       "end": 1798045200000,
@@ -274,23 +275,51 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798120800000,
+      "end": 1798124400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798124400000,
+      "end": 1798128000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
+    "gauche": [
+      "Au moins 30 personnes ont péri lundi dans le village de Madéni.",
+      "Certains témoignages mettent en cause l'armée ou ses supplétifs.",
+      "D'autres rescapés attribuent le massacre à des terroristes dans une région minée par les violences jihadistes."
+    ],
     "centre": [
-      "Au moins trente personnes, incluant femmes et enfants, ont péri lors d'une attaque perpétrée par des individus armés à Madeni, dans l'est du Burkina Faso.",
-      "Le massacre a été révélé jeudi 24 décembre, tandis que l'identité exacte des assaillants demeure indéterminée d'après des témoins locaux."
+      "Près de trente personnes, incluant des femmes et des mineurs, ont péri lundi dans l'est burkinabè près de Fada N'Gourma.",
+      "Les agresseurs, non identifiés officiellement, portaient des uniformes de l'armée du Burkina Faso.",
+      "Des survivants suspectent les tireurs d'être des terroristes tandis que l'identité exacte demeure incertaine."
     ],
     "droite": [
-      "Un raid mené lundi 21 décembre par des hommes armés dans le village de Madeni, situé dans l'est du pays, a causé la mort d'au moins trente civils, parmi lesquels des femmes et des mineurs.",
-      "Certains survivants avancent un bilan plus lourd dépassant les cinquante victimes décédées."
+      "Au moins 30 civils, parmi lesquels des femmes et des enfants, ont été massacrés lundi dans le village de Madéni.",
+      "La localité se situe dans la région de l'est du Burkina Faso.",
+      "Certains rescapés estiment que le bilan pourrait dépasser 50 victimes."
     ]
   },
   "differences": [
-    "La Croix adopte une perspective factuelle prudente en soulignant l'incertitude quant à l'identité des auteurs et en fixant l'annonce des faits au jeudi 24 décembre.",
-    "Le Figaro privilégie un compte rendu direct ancré au lundi 21 décembre et intègre les témoignages de rescapés évoquant un bilan humain potentiellement supérieur à cinquante morts."
+    "La gauche insiste sur les accusations directes visant l'armée ou ses supplétifs, aux côtés de la piste jihadiste, dans un village précisément nommé.",
+    "Le centre détaille l'utilisation d'uniformes militaires par des assaillants non identifiés et souligne le flou persistant sur l'identité des auteurs.",
+    "La droite se concentre sur le bilan tragique en mentionnant un possible dépassement de 50 morts selon certains rescapés."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-24T14:01:47.816Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-24T16:01:33.396Z"
 }
