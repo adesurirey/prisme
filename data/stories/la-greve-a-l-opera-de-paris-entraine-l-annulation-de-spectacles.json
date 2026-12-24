@@ -6,6 +6,17 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "6ab6f38f9f12",
+      "outletId": "bfmtv",
+      "headline": "Paralysé par la grève, l'Opéra de Paris n'assurera pas ses spectacles des 24 et 25 décembre",
+      "url": "https://www.bfmtv.com/culture/spectacles-expositions/paralyse-par-la-greve-l-opera-de-paris-n-assurera-pas-ses-spectacles-des-24-et-25-decembre_AD-202612240537.html",
+      "publishedAt": "2026-12-24T21:26:04.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Mf_l7esIfYwFwBN67mkBttDjwJ0=/0x106:2048x1258/800x0/images/Opera-Garnier-2388795.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "44793e1eaee8",
       "outletId": "le-parisien",
       "headline": "« C’est scandaleux » : pourquoi des spectacles sont annulés au dernier moment à l’Opéra de Paris pour Noël",
@@ -30,30 +41,10 @@
     }
   ],
   "topicId": "5642c2ec1a8b",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798056000000,
-      "end": 1798059600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798059600000,
-      "end": 1798063200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798063200000,
       "end": 1798066800000,
@@ -273,23 +264,43 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798142400000,
+      "end": 1798146000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798146000000,
+      "end": 1798149600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le Parisien rapporte l'annulation de représentations à l'Opéra de Paris en pleine période de Noël.",
-      "Le journal relève la colère et le désarroi des spectateurs face à ces annulations de dernière minute."
+      "Une grève du personnel de l'Opéra national de Paris entraîne l'annulation des représentations prévues les 24 et 25 décembre.",
+      "Le mouvement social, motivé par des revendications salariales, perturbe l'institution pour la neuvième journée en quatre semaines."
     ],
     "droite": [
-      "Le Figaro souligne que le mouvement de grève perturbe spécifiquement les représentations des 24 et 25 décembre.",
-      "L'institution évalue à plusieurs millions d'euros les pertes financières occasionnées par ce conflit social."
+      "Le conflit social à l'Opéra de Paris conduit à l'annulation des spectacles pour les dates de Noël.",
+      "L'institution subit des pertes financières estimées à plusieurs millions d'euros en raison de cette grève."
     ]
   },
   "differences": [
-    "Le centre met l'accent sur l'impact humain et l'indignation du public face aux annulations de dernière minute.",
-    "La droite insiste sur le préjudice économique de plusieurs millions d'euros pour l'institution et la perturbation symbolique des dates de Noël."
+    "Le centre contextualise la grève comme une perturbation récurrente liée à des revendications salariales sur plusieurs semaines.",
+    "La droite dramatise l'impact du mouvement en affirmant qu'il sacrifie les fêtes et en soulignant le coût financier pour l'institution."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-24T19:01:38.988Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-24T22:01:34.019Z"
 }

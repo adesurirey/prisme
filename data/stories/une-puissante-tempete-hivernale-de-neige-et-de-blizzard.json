@@ -6,6 +6,17 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "299479c0859d",
+      "outletId": "bfmtv",
+      "headline": "5.700 vols touchés, des milliers de foyers sans électricité... Une impressionnante tempête frappe les États-Unis à Noël",
+      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/5-700-vols-touches-des-milliers-de-foyers-sans-electricite-une-impressionnante-tempete-frappe-les-etats-unis-a-noel_AV-202612240543.html",
+      "publishedAt": "2026-12-24T21:54:20.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/b8jsoYVG6Z6sdKEM6DD3qtUu85Q=/0x0:1920x1080/800x0/images/La-tempete-qui-touche-les-Etats-Unis-a-Snoqualmie-Washington-le-21-decembre-2026-2407092.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "c1cfda595e6e",
       "outletId": "bfmtv",
       "headline": "États d'urgence, vols annulés, routes fermées… Une tempête hivernale s'abat sur les États-Unis et perturbe les fêtes de fin d'année",
@@ -41,20 +52,10 @@
     }
   ],
   "topicId": "2776c108aa2a",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798059600000,
-      "end": 1798063200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798063200000,
       "end": 1798066800000,
@@ -284,27 +285,35 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798146000000,
+      "end": 1798149600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le territoire américain est coupé en deux par des conditions météorologiques extrêmes à l'approche des fêtes.",
-      "Le nord-ouest et le Midwest subissent d'importantes chutes de neige et du blizzard.",
-      "L'Est du pays fait face à des précipitations pluvieuses intenses.",
-      "Plus de 226 000 foyers et entreprises sont touchés par des coupures d'électricité dès jeudi matin."
+      "Le Monde rapporte que le pays est coupé en deux par les intempéries à l'approche de Noël.",
+      "Le journal relève de fortes chutes de neige dans le nord-ouest et le Midwest conjuguées à de intenses pluies dans l'Est.",
+      "Le quotidien dénombre plus de 226 000 foyers et entreprises privés d'électricité dans la matinée."
     ],
     "centre": [
-      "Une violente tempête hivernale perturbe les déplacements de fin d'année à travers les États-Unis.",
-      "Près de 400 liaisons aériennes sont annulées en raison de la dégradation de la météo.",
-      "Plus de 120 000 abonnés se retrouvent privés de courant sur l'ensemble du territoire.",
-      "Plusieurs États décrètent l'état d'urgence tandis que des routes sont fermées."
+      "Plusieurs milliers de vols sont affectés par une violente tempête hivernale aux États-Unis durant les fêtes.",
+      "Les autorités locales recensent des centaines de vols annulés et l'instauration d'états d'urgence et de fermetures de routes.",
+      "Plus de 120 000 foyers se retrouvent initialement privés de courant sur l'ensemble du territoire."
     ]
   },
   "differences": [
-    "Le camp gauche, représenté par Le Monde, adopte une perspective géographique globale en décrivant le pays coupé en deux entre neige au nord-ouest et fortes pluies à l'est, tout en chiffrant plus lourdement les foyers privés d'électricité.",
-    "Le camp centre, illustré par BFMTV et Le Parisien, focalise son traitement sur les perturbations concrètes des déplacements de Noël, en soulignant l'annulation des vols, la fermeture des routes et la prise de mesures d'urgence institutionnelles."
+    "La gauche met en avant l'ampleur géographique des intempéries en insistant sur le contraste météorologique entre l'Est et l'Ouest.",
+    "Le centre insiste en priorité sur les conséquences immédiates pour les voyageurs et le réseau électrique."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-24T21:02:01.731Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-24T22:01:34.019Z"
 }
