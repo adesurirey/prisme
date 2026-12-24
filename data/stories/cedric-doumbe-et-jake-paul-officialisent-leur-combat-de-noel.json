@@ -6,6 +6,18 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "0cb6d2fbb7b7",
+      "outletId": "ouest-france",
+      "headline": "Boxe. « C’est une personne avec un QI très faible » : Jake Paul en rajoute une couche avant son combat face à Cédric Doumbè",
+      "url": "https://www.ouest-france.fr/sport/boxe/boxe-cest-une-personne-avec-un-qi-tres-faible-jake-paul-en-rajoute-une-couche-avant-son-combat-face-a-cedric-doumbe-d2b65e0c-ff78-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-24T10:25:02.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyM2MwNzBmMzNiODc0OWI3Y2E2OWViOGM2ZmRmMzAzYmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=863cf9f423706cf072bc9b0342e79d0b84635ebcda3ca5f758a54e7426fe7639",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
       "id": "761698e6f5fe",
       "outletId": "le-parisien",
       "headline": "« Vous pensez qu’il va me payer pour que je me couche ? » : Cédric Doumbè face à Jake Paul, vrai combat ou coup de buzz ?",
@@ -43,30 +55,10 @@
     }
   ],
   "topicId": "c2b84134e3c6",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798016400000,
-      "end": 1798020000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798020000000,
-      "end": 1798023600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798023600000,
       "end": 1798027200000,
@@ -286,24 +278,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798102800000,
+      "end": 1798106400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798106400000,
+      "end": 1798110000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le combat de boxe anglaise entre Cédric Doumbè et Jake Paul, prévu pour Noël avec un prize money XXL, suscite des interrogations sur sa légitimité sportive.",
-      "L'événement est perçu par Ouest-France comme le symbole d'une tendance où l'intérêt médiatique prime sur le sport, fracturant le monde de la boxe.",
-      "Le Parisien interroge la nature réelle de la confrontation, hésitant entre un combat authentique et un simple coup de buzz."
+      "Le combat de boxe entre Jake Paul et Cédric Doumbè est programmé pour ce jeudi 24 décembre à Dubaï.",
+      "Les deux athlètes multiplient les provocations verbales, l'Américain qualifiant son adversaire de personne avec un « QI très faible ».",
+      "Cette confrontation au prize money XXL divise le monde de la boxe entre intérêt médiatique et remise en question sportive."
     ],
     "droite": [
-      "Cédric Doumbè affronte Jake Paul à Dubaï ce jeudi pour un combat de Noël très médiatisé.",
-      "Le Figaro détaille les coulisses de la guerre verbale et de la communication orchestrée par le manager David Foucher avant l'affrontement."
+      "Cédric Doumbè affronte Jake Paul ce jeudi à Dubaï avec l'objectif affiché de mettre KO son propre patron.",
+      "Le manager de Cédric Doumbè, David Foucher, détaille les coulisses d'une guerre de communication jugée décisive avant l'affrontement."
     ]
   },
   "differences": [
-    "Le centre analyse la confrontation sous l'angle de la controverse et du doute quant à sa valeur sportive, questionnant la sincérité du combat.",
-    "La droite privilégie un récit immersif axé sur les coulisses, la communication agressive et les enjeux verbaux entre les deux combattants."
+    "Le centre met l'accent sur la controverse et la nature commerciale de l'affrontement qui fracture le monde de la boxe.",
+    "La droite privilégie le récit des coulisses de la confrontation et la stratégie de communication menée par le clan du combattant français."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-24T08:01:58.318Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-24T11:01:46.220Z"
 }
