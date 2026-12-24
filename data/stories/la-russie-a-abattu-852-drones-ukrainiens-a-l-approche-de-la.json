@@ -6,13 +6,37 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "1e1a66c62bb2",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, guerre en Ukraine : une première nuit de trêve de Noël saluée par Donald Trump comme « une étape importante vers la paix »",
+      "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-une-premiere-nuit-de-treve-de-noel-saluee-par-donald-trump-comme-une-etape-importante-vers-la-paix_6823647_3210.html",
+      "publishedAt": "2026-12-24T05:02:32.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/23/392/0/5660/2830/644/322/60/0/1626c0f_ftp-1-zyub466bynjl-afp-e3bz3t7.jpg",
+      "photoCredit": "ROMAN PILIPEY/AFP",
+      "frontPage": false,
+      "kind": "live",
+      "section": "world"
+    },
+    {
+      "id": "4f3ec1975d77",
+      "outletId": "courrier-international",
+      "headline": "Début de la trêve de Noël en Ukraine, après 24 heures de bombardements russes intensifs",
+      "url": "https://www.courrierinternational.com/article/geopolitique-debut-de-la-treve-de-noel-en-ukraine-apres-24-heures-de-bombardements-russes-intensifs_297729",
+      "publishedAt": "2026-12-24T04:55:06.000Z",
+      "imageUrl": "https://focus.courrierinternational.com/2026/12/23/0/0/5255/3720/644/0/60/0/e157179_ftp-1-d7uunsqpxufh-2026-12-23t175409z-1021550520-rc2rdpa9tdg8-rtrmadp-3-ukraine-crisis-attack-kyiv-icrc.JPG",
+      "photoCredit": "Valentyn Ogirenko / REUTERS",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "8acf91ab3c86",
       "outletId": "ouest-france",
       "headline": "Guerre en Ukraine : début de la trêve de Noël, Macron dénonce « le cynisme » russe après des bombardements… le point sur la nuit",
       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-24T04:39:38.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWQwNmY5NmQwMzZmMWVhYjQzNjYxM2U5YzMxYjdmYzg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c305d529148d7d56f9a3cc8dfe3698110359ed4be9743c3565aafab2e6ecfac9",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -407,16 +431,6 @@
   "everInEdition": true,
   "activity": [
     {
-      "start": 1798002000000,
-      "end": 1798005600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
       "start": 1798005600000,
       "end": 1798009200000,
       "counts": {
@@ -641,7 +655,17 @@
       "end": 1798088400000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1798088400000,
+      "end": 1798092000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
         "droite": 0
       },
       "total": 1
