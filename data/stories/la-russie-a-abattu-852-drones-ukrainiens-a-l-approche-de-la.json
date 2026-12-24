@@ -6,6 +6,40 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "4960b04bda54",
+      "outletId": "france-24",
+      "headline": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
+      "publishedAt": "2026-12-24T16:39:50.000Z",
+      "imageUrl": "https://s.france24.com/media/display/5b220554-ffb8-11f1-8ee6-b345180e84f4/w:1024/p:16x9/capture-76ef6c55.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "dd51b9560b04",
+      "outletId": "bfmtv",
+      "headline": "Vladimir Poutine affirme que la trêve de Noël avec l'Ukraine \"est respectée par les deux parties\"",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-vladimir-poutine-affirme-que-la-treve-de-noel-avec-l-ukraine-est-respectee-par-les-deux-parties_VN-202612240425.html",
+      "publishedAt": "2026-12-24T16:24:24.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UJ-7qWIYlJN4KUUBxOGLwQxLj_Y=/0x0:1280x720/800x0/images/Vladimir-Poutine-affirme-que-la-treve-de-Noel-avec-l-Ukraine-est-respectee-par-les-deux-parties-2407000.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "ab3fa25ebf53",
+      "outletId": "lexpress",
+      "headline": "Guerre en Ukraine : Kiev et Moscou observent un fragile cessez-le-feu pour Noël",
+      "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/",
+      "publishedAt": "2026-12-24T16:12:16.000Z",
+      "imageUrl": "https://www.lexpress.fr/resizer/v2/VMBBJPRUCNFERPK4ENPFPGQSEY.JPG?auth=bfdfde7275f918c406ca3e902a38b2e4716500f67d0f9338bb312db4d017dd44&smart=true&width=4856&height=3129",
+      "photoCredit": "REUTERS/Alexander Ermochenko",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "6436d8693252",
       "outletId": "le-parisien",
       "headline": "Guerre en Ukraine : Zaporijjia visée par un drone russe malgré la trêve de Noël, Moscou accuse également Kiev de frappes",
@@ -13,6 +47,17 @@
       "publishedAt": "2026-12-24T15:01:35.482Z",
       "frontPage": false,
       "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "1b2de751dd91",
+      "outletId": "humanite",
+      "headline": "Guerre en Ukraine : la première trêve de Noël tient malgré des violations de Kiev et Moscou",
+      "url": "https://www.humanite.fr/monde/donald-trump/guerre-en-ukraine-la-premiere-treve-de-noel-tient-malgre-des-violations-de-kiev-et-moscou",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/ukraine.jpg?w=1200",
+      "frontPage": false,
       "kind": "news",
       "section": "world"
     },
@@ -549,7 +594,7 @@
       "url": "https://www.20minutes.fr/monde/ukraine/4271908-20261223-guerre-ukraine-moscou-pilonne-kiev-avant-treve-noel-engin-russe-abattu-finlande?at_medium=display&at_campaign=149",
       "publishedAt": "2026-12-23T18:38:04.000Z",
       "imageUrl": "https://img.20mn.fr/AFSqRr-2RP6ZxmR7lsc_MSk/1200x768_les-pompiers-combattent-un-incendie-dans-un-bureau-de-la-croix-rouge-apres-une-frappe-de-drone-russe-dans-le-centre-de-kiev-en-ukraine-le-mercredi-23-decembre-2026-ap-photo-danylo-antoniuk-xel115-26357571462871-2612231718",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -1102,11 +1147,21 @@
       "start": 1798124400000,
       "end": 1798128000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
+    },
+    {
+      "start": 1798128000000,
+      "end": 1798131600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 3,
+        "droite": 0
+      },
+      "total": 3
     }
   ],
   "summaries": {

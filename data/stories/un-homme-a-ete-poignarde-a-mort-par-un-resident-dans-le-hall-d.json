@@ -1,10 +1,21 @@
 {
   "id": "15b6b19d9ad4",
   "slug": "un-homme-a-ete-poignarde-a-mort-par-un-resident-dans-le-hall-d",
-  "title": "Un homme poignardé à mort par un résident dans un immeuble près de Nancy",
+  "title": "Un homme poignardé à mort par un résident dans le hall d'un immeuble près de Nancy",
   "createdAt": "2026-12-24T13:01:35.564Z",
   "storyDay": "2026-12-24",
   "articles": [
+    {
+      "id": "861a81a6d866",
+      "outletId": "cnews",
+      "headline": "Nancy : un homme, soupçonné de squatter le hall d’un immeuble, poignardé à mort par un résident",
+      "url": "https://www.cnews.fr/france/2026-12-24/nancy-un-homme-soupconne-de-squatter-le-hall-dun-immeuble-poignarde-mort-par-un",
+      "publishedAt": "2026-12-24T16:35:13.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/police-taille1200_6b2d46456e3dc.jpg?itok=tMjHjW3q",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "bfe08afab2a2",
       "outletId": "tf1-info",
@@ -87,30 +98,10 @@
     }
   ],
   "topicId": "15b6b19d9ad4",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798038000000,
-      "end": 1798041600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798041600000,
-      "end": 1798045200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798045200000,
       "end": 1798048800000,
@@ -330,31 +321,48 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798124400000,
+      "end": 1798128000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798128000000,
+      "end": 1798131600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Un trentenaire a poignardé deux hommes mercredi vers 19h30 dans le hall d'un immeuble à Ludres, près de Nancy.",
-      "L'agresseur présumé s'est plaint du bruit occasionné par les victimes qui squattaient les lieux.",
-      "Une des victimes est décédée des suites de ses blessures, tandis que l'autre a été blessée à la hanche sans pronostic vital engagé."
+      "Un homme a été poignardé à mort à Ludres dans un hall d'immeuble et un second a été blessé à la hanche sans que son pronostic vital ne soit engagé selon le parquet de Nancy.",
+      "Le suspect interpellé est un trentenaire résidant dans le bâtiment et inconnu des services de police et de la justice."
     ],
     "centre": [
-      "Un habitant d'un immeuble à Ludres, près de Nancy, a été interpellé après avoir poignardé à mort un homme dans le hall.",
-      "Le suspect, né en 1993 et inconnu des services de police, s'est agacé du tapage nocturne ou sonore de deux individus.",
-      "Le parquet de Nancy a précisé que l'une des victimes a succombé à « une plaie unique au niveau du cœur »."
+      "Un trentenaire résidant dans un immeuble de Ludres a été placé en garde à vue après avoir mortellement poignardé un quadragénaire mercredi soir.",
+      "L'agression fait suite à un différend lié au bruit provoqué par deux individus qui squattaient le hall du bâtiment."
     ],
     "droite": [
-      "Un trentenaire a été placé en garde à vue pour homicide et violences avec arme à Ludres, près de Nancy.",
-      "L'auteur présumé a agressé au couteau deux hommes qu'il accusait de squatter bruyamment le hall de sa résidence.",
-      "Le parquet de Nancy a ordonné une autopsie pour déterminer les causes précises du décès de la victime principale."
+      "Le parquet de Nancy a ouvert une enquête pour homicide et violences avec arme à la suite d'un meurtre commis dans un hall d'immeuble près de Nancy.",
+      "Le résident mis en cause, né en 1993, aurait agi par exaspération face aux nuisances sonores générées par des squatteurs."
     ]
   },
   "differences": [
-    "La gauche se focalise sur le bilan humain précis, mentionnant explicitement l'état de santé du second belligérant blessé à la hanche.",
-    "Le centre adopte une approche factuelle globale, mettant l'accent sur le profil du suspect et les précisions médico-légales apportées par le parquet.",
-    "La droite insiste particulièrement sur les qualifications pénales retenues par la justice et le profil judiciaire vierge du mis en cause."
+    "La gauche met l'accent sur le bilan précis des victimes et l'état de santé du second homme blessé à la hanche.",
+    "Le centre adopte une approche factuelle standard en privilégiant le déroulement chronologique des faits et le profil du suspect.",
+    "La droite insiste sur le motif d'exaspération du résident face au squat et sur la qualification pénale précise retenue par le parquet de Nancy."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-24T14:01:47.816Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-24T17:01:38.996Z"
 }
