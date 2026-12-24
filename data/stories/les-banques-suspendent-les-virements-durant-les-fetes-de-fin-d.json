@@ -1,10 +1,21 @@
 {
   "id": "7d2a95e6a8db",
   "slug": "les-banques-suspendent-les-virements-durant-les-fetes-de-fin-d",
-  "title": "Les banques suspendent les virements durant les fêtes de fin d'année",
+  "title": "Les virements bancaires seront bloqués entre le 25 et le 28 décembre puis entre le 1er et le 4 janvier",
   "createdAt": "2026-12-24T06:01:43.100Z",
   "storyDay": "2026-12-23",
   "articles": [
+    {
+      "id": "a4c6f1e93ecd",
+      "outletId": "cnews",
+      "headline": "Virements bancaires : quels sont les jours où ils seront impossibles en cette fin d'année ?",
+      "url": "https://www.cnews.fr/france/2026-12-24/virements-bancaires-quels-sont-les-jours-ou-ils-seront-impossibles-en-cette-fin",
+      "publishedAt": "2026-12-24T08:20:00.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261217_e2tu4lq_v1_highres_germanyeuecbeconomybankingeurozoneinflationrate-taille1200_6b2cceb63a394.jpg?h=8110a842&itok=nWaX8BGl",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
     {
       "id": "0346d1a50eb7",
       "outletId": "bfmtv",
@@ -29,40 +40,10 @@
     }
   ],
   "topicId": "7d2a95e6a8db",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798005600000,
-      "end": 1798009200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798009200000,
-      "end": 1798012800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798012800000,
-      "end": 1798016400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798016400000,
       "end": 1798020000000,
@@ -272,23 +253,59 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798092000000,
+      "end": 1798095600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798095600000,
+      "end": 1798099200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798099200000,
+      "end": 1798102800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Les transferts financiers interbancaires européens seront interrompus du 25 au 28 décembre puis du 1er au 4 janvier.",
-      "Cette interruption s'explique par la fermeture du système de compensation Target 2 durant les week-ends et certains jours fériés."
+      "Les flux d'argent interbancaires de la zone euro s'interrompent du 25 au 28 décembre puis du 1er au 4 janvier.",
+      "Ces interruptions résultent de la fermeture du système Target 2, qui fonctionne habituellement en semaine hormis quelques exceptions."
     ],
     "centre": [
-      "Les virements bancaires standard seront suspendus du 25 au 27 décembre en raison des fermetures calendaires.",
-      "Cette situation se répète chaque année à la même période pour les opérations financières."
+      "Les virements bancaires classiques sont suspendus du 25 au 27 décembre en raison des fermetures calendaires.",
+      "Cette indisponibilité liée aux fêtes de fin d'année se reproduit de manière récurrente chaque année."
+    ],
+    "droite": [
+      "Il sera impossible d'effectuer des virements classiques les deux derniers week-ends de décembre en raison de la fermeture des systèmes européens.",
+      "Le calendrier 2026 positionnant les jours fériés un vendredi bloque ces opérations du 25 au 27 décembre puis du 1er au 3 janvier 2027.",
+      "CNews précise que le virement instantané reste accessible auprès des banques pour envoyer de l'argent durant cette période."
     ]
   },
   "differences": [
-    "La gauche précise les dates exactes des deux périodes de blocage et détaille le fonctionnement technique du système Target 2.",
-    "Le centre se focalise sur la première période de suspension des virements classiques en insistant sur la récurrence annuelle de cet événement."
+    "La gauche met en avant le fonctionnement technique et institutionnel des flux financiers via le système Target 2.",
+    "Le centre livre un format synthétique centré sur la simple indisponibilité temporaire des services bancaires classiques.",
+    "La droite détaille l'impact pratique des fermetures calendaires sur les week-ends tout en mentionnant les solutions alternatives."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-24T06:01:43.100Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-24T09:01:47.252Z"
 }
