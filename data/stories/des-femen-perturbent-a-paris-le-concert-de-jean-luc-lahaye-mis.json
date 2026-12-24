@@ -1,10 +1,21 @@
 {
   "id": "948381520c1f",
   "slug": "des-femen-perturbent-a-paris-le-concert-de-jean-luc-lahaye-mis",
-  "title": "Des Femen perturbent à Paris le concert de Jean-Luc Lahaye",
+  "title": "Le concert de Jean-Luc Lahaye à Paris est perturbé par des militantes Femen",
   "createdAt": "2026-12-24T08:01:58.318Z",
   "storyDay": "2026-12-24",
   "articles": [
+    {
+      "id": "02be1b6687d5",
+      "outletId": "bfmtv",
+      "headline": "\"Papa chanteur, papa violeur\": un concert de Jean-Luc Lahaye perturbé par des militantes Femen à Paris",
+      "url": "https://www.bfmtv.com/culture/musique/papa-chanteur-papa-violeur-un-concert-de-jean-luc-lahaye-perturbe-par-des-militantes-femen-a-paris_AN-202612240227.html",
+      "publishedAt": "2026-12-24T09:18:20.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qhRsXfupPtBgJ8nP9yBu5tP2xwY=/0x106:2048x1258/800x0/images/Femen-Lahaye-2406842.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
     {
       "id": "7e48a7e0fcd7",
       "outletId": "le-figaro",
@@ -13,7 +24,7 @@
       "publishedAt": "2026-12-24T08:57:37.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2000x1125_crop/2026/12/24/c1b5bc3ea9cd975d867f00ab9b2bf80e084f330d9a8ac0c2b4f3af5313cb5c0f.JPG",
       "photoCredit": "STEPHANE DE SAKUTIN / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "culture",
       "everFrontPage": true
@@ -54,20 +65,10 @@
     }
   ],
   "topicId": "948381520c1f",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798016400000,
-      "end": 1798020000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798020000000,
       "end": 1798023600000,
@@ -297,31 +298,41 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798102800000,
+      "end": 1798106400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le concert de Jean-Luc Lahaye a été perturbé par des militantes féministes.",
-      "L'artiste a ironisé sur l'incident en parlant d'une « attraction bien sympathique ».",
-      "Le chanteur a été condamné par le passé pour des infractions sexuelles envers des mineures et fait l'objet d'une autre mise en examen."
+      "Le concert de Jean-Luc Lahaye célébrant ses 45 ans de carrière a été interrompu par des militantes Femen à Paris.",
+      "Le chanteur a qualifié l'action des féministes d'\"attraction bien sympathique\" tout en ironisant sur la situation.",
+      "L'artiste a déjà été condamné pour des faits similaires par le passé et fait l'objet d'une mise en examen."
     ],
     "centre": [
-      "Trois membres du mouvement Femen ont interrompu la représentation de Jean-Luc Lahaye dans une discothèque parisienne.",
-      "L'artiste fêtait ses 74 ans et ses 45 ans de carrière lors de cet événement.",
-      "Le chanteur est visé par une mise en examen pour viol et agression sexuelle sur des mineures."
+      "Trois militantes Femen ont perturbé la représentation de Jean-Luc Lahaye à Paris pour protester contre ses poursuites judiciaires.",
+      "L'artiste de 74 ans, mis en examen pour des infractions sexuelles sur des mineures, célébrait ses 45 ans de carrière.",
+      "L'intervention des féministes a conduit à leur évacuation rapide de la scène lors de cet événement musical parisien."
     ],
     "droite": [
-      "Trois représentantes du collectif Femen ont perturbé un concert de Jean-Luc Lahaye à Paris.",
-      "Les militantes sont montées sur scène en entonnant le slogan « Papa chanteur, papa violeur ».",
-      "L'interprète est mis en examen pour viol et agression sexuelle de mineures de plus de 15 ans."
+      "Trois représentantes du collectif Femen ont envahi la scène lors du spectacle de l'interprète de \"Femme que j'aime\".",
+      "La manifestation des militantes ciblait les accusations de viol et d'agression sexuelle pesant sur le chanteur.",
+      "L'incident s'est produit à Paris alors que l'artiste se produisait pour marquer son anniversaire et sa longévité artistique."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le passif judiciaire du chanteur et sa réaction ironique face à l'interruption de son spectacle.",
-    "Le centre livre un compte-rendu factuel et neutre de l'action des militantes en contexte festif.",
-    "La droite braque les projecteurs sur la confrontation physique sur scène en relayant explicitement les slogans chocs des activistes."
+    "Le camp gauche privilégie le ton ironique employé par l'artiste face aux protestations des militantes.",
+    "Le camp centre se focalise sur le déroulement factuel de l'interruption du concert et les poursuites en cours.",
+    "Le camp droite met en avant l'action spectaculaire des représentantes féministes en plein milieu de la représentation musicale."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-24T09:01:47.252Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-24T10:01:50.467Z"
 }
