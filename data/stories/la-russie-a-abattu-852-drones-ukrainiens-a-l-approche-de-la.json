@@ -6,13 +6,59 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "6b597012ed24",
+      "outletId": "tf1-info",
+      "headline": "EN DIRECT - Guerre en Ukraine : le cessez-le-feu entre Kiev et Moscou globalement respecté",
+      "url": "https://www.tf1info.fr/international/en-direct-guerre-en-ukraine-dernieres-actualites-le-cessez-le-feu-entre-kiev-et-moscou-globalement-respecte-les-infos-vendredi-25-decembre-2026-2484714.html",
+      "publishedAt": "2026-12-25T05:55:55.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/720/480/ukraine-russie-drapeaux-illus-1d2b97-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "live",
+      "section": "world"
+    },
+    {
+      "id": "e179318deaef",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, guerre en Ukraine : Vladimir Poutine n’envisage pas un cessez-le-feu plus long que les trois trêves négociées pour Noël et le Nouvel An",
+      "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html",
+      "publishedAt": "2026-12-25T05:54:49.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/24/595/0/5341/2670/644/322/60/0/68bfffc_ftp-1-gbkgt425zi9d-afp-e3dl93d.jpg",
+      "photoCredit": "OLEKSANDR GIMANOV/AFP",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "cc4af33e0c8d",
+      "outletId": "bfmtv",
+      "headline": "La trêve entre l'Ukraine et la Russie est respectée mais reste fragile",
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-la-fragile-treve-entre-l-ukraine-et-la-russie-est-respectee-mais-reste-fragile_VN-202612250048.html",
+      "publishedAt": "2026-12-25T05:52:27.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/PCNgdJiAPCav_PhCvjXG2oz5HKA=/0x0:1280x720/800x0/images/La-fragile-treve-entre-l-Ukraine-et-la-Russie-est-respectee-mais-reste-fragile-2407146.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "df1130064e03",
+      "outletId": "bfmtv",
+      "headline": "Le cessez-le-feu toujours en cours entre l'Ukraine et la Russie malgré des violations rapportées par les deux camps",
+      "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-le-cessez-le-feu-toujours-en-cours-entre-l-ukraine-et-la-russie-malgre-des-violations-rapportees-par-les-deux-camps_VN-202612250029.html",
+      "publishedAt": "2026-12-25T05:16:16.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dMPu8yrlhbxvMOYgTIW3i76kG5A=/0x0:1280x720/800x0/images/Le-cessez-le-feu-toujours-en-cours-entre-l-Ukraine-et-la-Russie-malgre-des-violations-rapportees-par-les-deux-camps-2407123.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "e02d8ae97b2e",
       "outletId": "ouest-france",
       "headline": "Guerre en Ukraine : le cessez-le-feu de Noël plutôt respecté, Zelensky souhaite prolonger cette trêve… le point sur la nuit",
       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-le-cessez-le-feu-de-noel-plutot-respecte-zelensky-souhaite-prolonger-cette-treve-le-point-sur-la-nuit-2f3db12a-0005-11f2-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-25T04:36:10.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyN2E5YjY1ZDA1NDQ5ZGI4ZWJiMmNmYWUwMjNmN2NhNWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5226e3917d1ce95d35de8934b8e88c87e61a8d0745622002faad25e0bf2bd111",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -37,7 +83,7 @@
       "publishedAt": "2026-12-24T22:36:26.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/24/454/0/6647/3323/644/322/60/0/e89adb6_ftp-1-gz8u61wjxii3-afp-e3dm7tb.jpg",
       "photoCredit": "IVAN SAMOILOV/AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "world",
       "everFrontPage": true
@@ -1442,6 +1488,16 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1798174800000,
+      "end": 1798178400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 2,
+        "droite": 1
+      },
+      "total": 4
     }
   ],
   "summaries": {
