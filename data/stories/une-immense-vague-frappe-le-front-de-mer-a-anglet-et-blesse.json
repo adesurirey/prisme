@@ -1,10 +1,20 @@
 {
   "id": "f89e336b5a0a",
   "slug": "une-immense-vague-frappe-le-front-de-mer-a-anglet-et-blesse",
-  "title": "Une vague blesse quinze personnes sur le front de mer à Anglet",
+  "title": "Une vague blesse une quinzaine de personnes sur le front de mer à Anglet",
   "createdAt": "2026-12-24T19:01:38.988Z",
   "storyDay": "2026-12-24",
   "articles": [
+    {
+      "id": "fc86a3aed3c2",
+      "outletId": "liberation",
+      "headline": "«On s’est tous retrouvés sous l’eau» : une vague hors norme emporte 17 personnes à Anglet",
+      "url": "https://www.liberation.fr/societe/on-sest-tous-retrouves-sous-leau-une-vague-hors-norme-emporte-17-personnes-a-anglet-20261225_TKIUAZEKJJFMDJUWNBWLGLNTOU/",
+      "publishedAt": "2026-12-25T11:24:34.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "43b19ae2b002",
       "outletId": "bfmtv",
@@ -40,40 +50,10 @@
     }
   ],
   "topicId": "f89e336b5a0a",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798102800000,
-      "end": 1798106400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798106400000,
-      "end": 1798110000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798110000000,
-      "end": 1798113600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798113600000,
       "end": 1798117200000,
@@ -283,24 +263,55 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798189200000,
+      "end": 1798192800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798192800000,
+      "end": 1798196400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798196400000,
+      "end": 1798200000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Une vague submersive a fauché de nombreux passants sur le front de mer à Anglet.",
-      "Quinze personnes ont subi des blessures légères.",
-      "Les secours ont pris en charge les victimes, incluant un nourrisson de trois semaines."
+      "Une vague qualifiée de monstrueuse par le maire et provoquée par la tempête Diane a touché l'esplanade des Gascons le 24 décembre.",
+      "Dix-sept personnes ont été emportées par l'eau et cinq blessés ont été dénombrés parmi les victimes.",
+      "Franceinfo précise que quinze individus ont été légèrement blessés, incluant un nourrisson âgé de trois semaines pris en charge par les secours."
     ],
     "centre": [
-      "Une violente vague a surpris des promeneurs et est passée au-dessus d'un parapet à Anglet, au Pays basque.",
-      "L'incident a provoqué des blessures pour quinze à dix-sept personnes selon les sources, avec au moins cinq hospitalisations recensées."
+      "Une vague submersive et violente a surpris des promeneurs et happé une quinzaine ou dix-sept personnes le jeudi 24 décembre à Anglet.",
+      "Le phénomène est passé au-dessus d'un parapet sur le front de mer basque.",
+      "Cinq personnes ont été blessées lors de cet incident qualifié de leçon pour tout le monde."
     ]
   },
   "differences": [
-    "La gauche met en avant l'élément humain et dramatique en mentionnant explicitement la prise en charge d'un nourrisson de trois semaines parmi les blessés légers.",
-    "Le centre adopte un traitement factuel centré sur l'événement météorologique et la description de la vague submersive franchissant le parapet, tout en affinant le bilan des blessés selon les articles."
+    "La gauche met l'accent sur l'origine météorologique de la vague via la tempête Diane et intègre le détail spécifique concernant le nourrisson blessé.",
+    "Le centre insiste sur la description visuelle et topographique de la vague submersive franchissant le parapet du front de mer d'Anglet."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-25T09:01:32.938Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-25T12:01:32.427Z"
 }
