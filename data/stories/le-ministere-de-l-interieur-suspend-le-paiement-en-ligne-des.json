@@ -6,6 +6,17 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "23a2edaa96bc",
+      "outletId": "tf1-info",
+      "headline": "Suspicion de cyberattaque du système de télépaiement des contraventions, l'accès au site suspendu",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-suspicion-de-cyberattaque-du-systeme-de-telepaiement-des-contraventions-l-acces-au-site-suspendu-94400-2484847.html",
+      "publishedAt": "2026-12-25T15:45:08.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/suspicion-de-cyberattaque-du-systeme-de-telepaiement-des-contraventions-l-acces-au-site-suspendu-518f20-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "b306d8aa11c3",
       "outletId": "tf1-info",
       "headline": "Piratage : impossible de payer ses amendes en ligne",
@@ -142,30 +153,10 @@
     }
   ],
   "topicId": "12d2bb47f93a",
-  "titledArticleCount": 10,
+  "titledArticleCount": 13,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798120800000,
-      "end": 1798124400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798124400000,
-      "end": 1798128000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798128000000,
       "end": 1798131600000,
@@ -385,31 +376,51 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798207200000,
+      "end": 1798210800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798210800000,
+      "end": 1798214400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le site de l'Antai a suspendu son service de télépaiement des amendes à la suite d'une suspicion de cyberattaque.",
-      "Le ministère de l'Intérieur rappelle que les contraventions restent payables par courrier, par serveur vocal interactif, chez les buralistes ou sur les terminaux de la Française des Jeux.",
-      "Franceinfo indique que l'attaque potentielle pourrait concerner jusqu'à 2,7 millions de références d'amendes après une suspicion de fuite de données."
+      "Le ministère de l'Intérieur a suspendu à titre conservatoire le paiement en ligne des amendes sur le site de l'Antai en raison d'une suspicion de cyberattaque.",
+      "Jusqu'à 2,7 millions de références de contraventions pourraient être concernées par cette fuite de données.",
+      "Les usagers sont invités à régler leurs amendes par d'autres canaux, notamment par courrier, par serveur vocal, chez les buralistes ou sur les terminaux de la Française des Jeux."
     ],
     "centre": [
-      "Le site amendes.gouv.fr a été suspendu à titre conservatoire le jeudi 24 décembre en raison d'une suspicion de cyberattaque.",
-      "Le ministère de l'Intérieur affirme qu'aucune donnée personnelle n'est compromise et que les informations sont hébergées par le prestataire de l'Antai.",
-      "Ouest-France précise que l'agence nationale basée à Rennes est touchée et que le parquet de Paris confirme la compromission des données."
+      "Le système de télépaiement des contraventions a été suspendu le jeudi 24 décembre à la suite d'une suspicion de piratage informatique.",
+      "Près de 3 millions de contraventions et des informations bancaires d'utilisateurs auraient été dérobées selon des signalements.",
+      "Le ministère de l'Intérieur et l'Agence nationale de traitement automatisé des infractions, basée à Rennes, ont lancé des investigations et affirment à ce stade qu'aucune donnée personnelle n'est compromise."
     ],
     "droite": [
-      "Le service de télépaiement des contraventions (Antai) a été suspendu le 24 décembre à la suite d'une suspicion de cyberattaque.",
-      "Le ministère de l'Intérieur indique qu'un dépôt de plainte sera effectué et qu'aucun accès non autorisé au système d'information n'est avéré à ce stade.",
-      "CNews souligne la coïncidence de cette suspension intervenue la veille de Noël."
+      "L'accès au site de télépaiement des contraventions a été suspendu le soir du jeudi 24 décembre à la suite d'une suspicion de cyberattaque.",
+      "Le ministère de l'Intérieur indique que les données concernées sont hébergées par le prestataire de l'Antai et non sur le site officiel lui-même.",
+      "Beauvau précise qu'aucun accès non autorisé au système d'information de l'Antai n'est avéré à ce stade et qu'un dépôt de plainte sera effectué."
     ]
   },
   "differences": [
-    "La gauche insiste sur les alternatives de paiement maintenues pour les usagers et chiffre l'impact potentiel.",
-    "Le centre met l'accent sur les déclarations rassurantes du ministère de l'Intérieur concernant l'absence de compromission des données personnelles.",
-    "La droite pointe la coïncidence calendaire de l'incident survenu la veille de Noël et détaille la configuration technique du prestataire."
+    "La gauche insiste en premier lieu sur les solutions de rechange pratiques offertes aux usagers pour continuer à régler leurs amendes malgré la panne.",
+    "Le centre met l'accent sur l'ampleur de l'attaque informatique et sur le volume élevé des contraventions potentiellement exposées.",
+    "La droite se focalise sur les précisions techniques du ministère de l'Intérieur concernant la localisation des données piratées chez un prestataire externe."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 10,
-  "summarizedAt": "2026-12-25T09:01:32.938Z"
+  "summarizedArticleCount": 13,
+  "summarizedAt": "2026-12-25T16:01:33.565Z"
 }

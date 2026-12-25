@@ -1,10 +1,32 @@
 {
   "id": "a42efb5c7904",
   "slug": "francois-hollande-publie-une-video-de-v-ux-aux-allures-de-clip",
-  "title": "François Hollande publie une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+  "title": "François Hollande publie une vidéo de vœux aux allures de clip de campagne",
   "createdAt": "2026-12-25T15:01:36.301Z",
   "storyDay": "2026-12-25",
   "articles": [
+    {
+      "id": "27ed825edb81",
+      "outletId": "tf1-info",
+      "headline": "François Hollande de \"Retour vers le futur\" ? L'ancien président partage une drôle de vidéo de vœux",
+      "url": "https://www.tf1info.fr/politique/elections/presidentielle/francois-hollande-de-retour-vers-le-futur-l-ancien-president-partage-une-drole-de-video-de-voeux-le-ramenant-a-l-elysee-2484838.html",
+      "publishedAt": "2026-12-25T15:35:35.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/683/francois-hollande-ginette-kolinka-paris-17-decembre-2026-cc7829-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "d872d6ce953c",
+      "outletId": "challenges",
+      "headline": "« Retour pour un meilleur futur » : François Hollande publie une vidéo de vœux aux allures de clip de campagne présidentielle",
+      "url": " https://www.challenges.fr/politique/retour-pour-un-meilleur-futur-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-presidentielle_647792 ",
+      "publishedAt": "2026-12-25T15:09:00.000Z",
+      "imageUrl": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66935.HR_0.jpg%3FVersionId%3D6o5oi1lmmZboHD9VvdlXpnYuDmX37E8_",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "d49655f02e12",
       "outletId": "le-figaro",
@@ -89,20 +111,10 @@
     }
   ],
   "topicId": "a42efb5c7904",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798124400000,
-      "end": 1798128000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798128000000,
       "end": 1798131600000,
@@ -332,24 +344,41 @@
         "droite": 2
       },
       "total": 4
+    },
+    {
+      "start": 1798210800000,
+      "end": 1798214400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "François Hollande a publié sur les réseaux sociaux une vidéo de vœux générée par intelligence artificielle, intitulée « Retour pour un meilleur futur » et parodiant la saga « Retour vers le futur ».",
-      "Le court métrage met en scène l'ancien président dans une mission de sauvetage de la France, entretenant le flou sur une éventuelle candidature à l'élection présidentielle de 2027.",
-      "La vidéo aborde la situation politique avec un ton décalé et s'adresse directement au double de l'ancien chef de l'État en 2017 pour évoquer les défis de la décennie à venir."
+      "François Hollande a publié sur le réseau social X une vidéo de vœux intitulée « Retour pour un meilleur futur ».",
+      "Le court-métrage, généré par intelligence artificielle, parodie la saga cinématographique « Retour vers le futur ».",
+      "L'ancien président s'y met en scène dans une mission de sauvetage de la France, entretenant le flou sur une éventuelle candidature pour l'élection présidentielle de 2027."
+    ],
+    "centre": [
+      "François Hollande a relayé une vidéo de vœux de Noël conçue à l'aide de l'intelligence artificielle.",
+      "La séquence, intitulée « Retour pour un meilleur futur », reprend les codes de la franchise « Retour vers le futur ».",
+      "Cette publication au format de clip de campagne renforce les spéculations autour de son retour en politique en vue de l'élection présidentielle."
     ],
     "droite": [
-      "L'ancien président François Hollande a partagé un message de Noël sur X accompagné d'une vidéo futuriste de type bande-annonce réalisée par intelligence artificielle.",
-      "Cette parodie de la saga cinématographique « Retour vers le futur » relance les spéculations quant à son retour sur le devant de la scène politique pour l'élection présidentielle."
+      "François Hollande a partagé une vidéo de vœux sur le réseau social X le 25 décembre.",
+      "La réalisation, produite par intelligence artificielle, s'inspire du film « Retour vers le futur » et se présente sous les traits d'un clip de campagne.",
+      "La vidéo alimente les interrogations sur une candidature de l'ancien chef de l'État pour l'élection présidentielle de 2027."
     ]
   },
   "differences": [
-    "La gauche analyse la vidéo comme un objet hybride mêlant intelligence artificielle et stratégie de communication ambiguë, en insistant sur la mise en scène salvatrice du récit.",
-    "La droite envisage le clip sous l'angle de la parodie stratégique, soulignant le signal politique envoyé en vue d'une candidature future."
+    "La gauche met l'accent sur l'utilisation explicite de l'intelligence artificielle pour concevoir ce court-métrage de fiction politique.",
+    "Le centre insiste sur la dimension ambiguë du message, oscillant entre de simples vœux de fin d'année et l'annonce officieuse d'une candidature.",
+    "La droite souligne le caractère parodique et insolite de la mise en scène, analysée comme une stratégie habile pour relancer les spéculations électorales."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-25T15:01:36.301Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-25T16:01:33.565Z"
 }
