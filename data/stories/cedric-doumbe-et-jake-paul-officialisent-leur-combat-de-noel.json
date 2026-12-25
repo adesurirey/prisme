@@ -6,6 +6,17 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "a91a319cdf80",
+      "outletId": "cnews",
+      "headline": "Boxe : Cédric Doumbè met KO Jake Paul et remporte son combat (vidéo)",
+      "url": "https://www.cnews.fr/sport/2026-12-25/boxe-cedric-doumbe-met-ko-jake-paul-et-remporte-son-combat-video-1978408",
+      "publishedAt": "2026-12-24T23:17:32.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-24t223834z_756606858_up1emco1qw88k_rtrmadp_3_boxing-heavyweight-paul-doumbe-taille1200_6b2da492c91c8.jpg?h=f2c59eb8&itok=7_FXQvKl",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "558f6912de80",
       "outletId": "le-parisien",
       "headline": "Yamal, Pogba, Joshua, Evra, Usyk, Sakho… Pluie de stars pour le combat de boxe entre Cédric Doumbè et Jake Paul",
@@ -70,16 +81,6 @@
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798066800000,
-      "end": 1798070400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798070400000,
       "end": 1798074000000,
@@ -309,24 +310,35 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798153200000,
+      "end": 1798156800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le combat de boxe entre Jake Paul et Cédric Doumbè est programmé pour ce jeudi 24 décembre à Dubaï.",
-      "Les deux athlètes multiplient les provocations verbales, l'Américain qualifiant son adversaire de personne avec un « QI très faible ».",
-      "Cette confrontation au prize money XXL divise le monde de la boxe entre intérêt médiatique et remise en question sportive."
+      "Le combat de boxe entre Cédric Doumbè et Jake Paul à Dubaï attire un parterre de personnalités internationales.",
+      "La confrontation suscite des débats sur sa légitimité sportive en raison de son enjeu financier et médiatique qualifié de coup de buzz.",
+      "Les deux sportifs multiplient les provocations verbales et les critiques sur leurs compétences respectives avant l'affrontement."
     ],
     "droite": [
-      "Cédric Doumbè affronte Jake Paul ce jeudi à Dubaï avec l'objectif affiché de mettre KO son propre patron.",
-      "Le manager de Cédric Doumbè, David Foucher, détaille les coulisses d'une guerre de communication jugée décisive avant l'affrontement."
+      "Cédric Doumbè a battu Jake Paul par KO au sixième round lors de leur combat de boxe à Dubaï.",
+      "Le combattant français a terrassé son adversaire américain grâce à un crochet du gauche décisif.",
+      "Le clan de Cédric Doumbè souligne l'importance de la guerre de communication menée en coulisses avant cet événement de Noël."
     ]
   },
   "differences": [
-    "Le centre met l'accent sur la controverse et la nature commerciale de l'affrontement qui fracture le monde de la boxe.",
-    "La droite privilégie le récit des coulisses de la confrontation et la stratégie de communication menée par le clan du combattant français."
+    "Le centre insiste sur la controverse médiatique et la dimension de divertissement autour de cet affrontement hors norme.",
+    "La droite se focalise principalement sur le déroulement sportif du combat et la victoire spectaculaire par KO de Cédric Doumbè."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-24T11:01:46.220Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-25T00:01:42.333Z"
 }

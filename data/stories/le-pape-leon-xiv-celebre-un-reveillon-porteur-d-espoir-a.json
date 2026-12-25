@@ -1,10 +1,21 @@
 {
   "id": "1d57a35387d0",
   "slug": "le-pape-leon-xiv-celebre-un-reveillon-porteur-d-espoir-a",
-  "title": "Le pape Léon XIV célèbre un réveillon porteur d'espoir à Bethléem et appelle à la paix",
+  "title": "Le pape Léon XIV célèbre le réveillon à Bethléem et appelle à la paix",
   "createdAt": "2026-12-24T23:01:57.199Z",
   "storyDay": "2026-12-24",
   "articles": [
+    {
+      "id": "c83ff53d3d59",
+      "outletId": "bfmtv",
+      "headline": "Le pape Léon XIV dit espérer que \"la paix de Noël\" se répande sur toute la terre",
+      "url": "https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_AD-202612240555.html",
+      "publishedAt": "2026-12-24T23:00:38.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zhP1MBfzWaU8pEXt-Ea0444muXY=/0x106:2048x1258/800x0/images/pape-Leon-XIV-2381928.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "1a8afe33f7c3",
       "outletId": "ouest-france",
@@ -32,20 +43,10 @@
     }
   ],
   "topicId": "1d57a35387d0",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798066800000,
-      "end": 1798070400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798070400000,
       "end": 1798074000000,
@@ -275,24 +276,35 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798153200000,
+      "end": 1798156800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Bethléem lance ses festivités de Noël le 24 décembre pour appeler à des jours meilleurs après la guerre.",
-      "Le pape Léon XIV célèbre la messe de la veille de Noël à la basilique Saint-Pierre.",
-      "Une trêve temporaire et fragile est observée en Ukraine entre Moscou et Kiev pour les fêtes."
+      "Le pape Léon XIV a exprimé son souhait de voir la \"paix de Noël\" se diffuser à travers le monde entier.",
+      "Le patriarche latin de Jérusalem officie pour la messe de minuit à l'église de la Nativité située à Bethléem.",
+      "La ville de Bethléem lance les festivités de Noël avec l'espoir d'une amélioration après une période de conflits.",
+      "Une trêve temporaire et fragile a été observée en Ukraine entre Moscou et Kiev pour les fêtes de Noël."
     ],
     "droite": [
-      "Le pape Léon XIV prononce son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome.",
-      "Le souverain pontife formule le vœu que « la paix de Noël » se répande à travers le monde entier."
+      "Le pape Léon XIV a formulé le vœu que \"la paix de Noël\" puisse s'étendre au monde entier.",
+      "Le souverain pontife a prononcé ces paroles lors de son homélie de la veille de Noël à la basilique Saint-Pierre de Rome."
     ]
   },
   "differences": [
-    "Le camp centre relie la messe papale aux célébrations à Bethléem et mentionne la situation en Ukraine.",
-    "Le camp droite se focalise exclusivement sur le message religieux du pape prononcé à Rome."
+    "Le centre élargit son reportage à la situation géopolitique locale à Bethléem et en Ukraine ainsi qu'aux célébrations du patriarche à l'église de la Nativité.",
+    "La droite centre exclusivement son article sur les déclarations liturgiques du pape prononcées lors de son homélie à la basilique Saint-Pierre de Rome."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-24T23:01:57.199Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-25T00:01:42.333Z"
 }

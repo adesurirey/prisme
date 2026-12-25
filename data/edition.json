@@ -1,13 +1,24 @@
 {
-  "builtAt": "2026-12-24T23:01:57.199Z",
+  "builtAt": "2026-12-25T00:01:42.333Z",
   "latestStories": [
     {
       "id": "1d57a35387d0",
       "slug": "le-pape-leon-xiv-celebre-un-reveillon-porteur-d-espoir-a",
-      "title": "Le pape Léon XIV célèbre un réveillon porteur d'espoir à Bethléem et appelle à la paix",
+      "title": "Le pape Léon XIV célèbre le réveillon à Bethléem et appelle à la paix",
       "createdAt": "2026-12-24T23:01:57.199Z",
       "storyDay": "2026-12-24",
       "articles": [
+        {
+          "id": "c83ff53d3d59",
+          "outletId": "bfmtv",
+          "headline": "Le pape Léon XIV dit espérer que \"la paix de Noël\" se répande sur toute la terre",
+          "url": "https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_AD-202612240555.html",
+          "publishedAt": "2026-12-24T23:00:38.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zhP1MBfzWaU8pEXt-Ea0444muXY=/0x106:2048x1258/800x0/images/pape-Leon-XIV-2381928.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
         {
           "id": "1a8afe33f7c3",
           "outletId": "ouest-france",
@@ -35,20 +46,10 @@
         }
       ],
       "topicId": "1d57a35387d0",
-      "titledArticleCount": 2,
+      "titledArticleCount": 3,
       "section": "world",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798066800000,
-          "end": 1798070400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798070400000,
           "end": 1798074000000,
@@ -278,26 +279,37 @@
             "droite": 1
           },
           "total": 2
+        },
+        {
+          "start": 1798153200000,
+          "end": 1798156800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
       ],
       "summaries": {
         "centre": [
-          "Bethléem lance ses festivités de Noël le 24 décembre pour appeler à des jours meilleurs après la guerre.",
-          "Le pape Léon XIV célèbre la messe de la veille de Noël à la basilique Saint-Pierre.",
-          "Une trêve temporaire et fragile est observée en Ukraine entre Moscou et Kiev pour les fêtes."
+          "Le pape Léon XIV a exprimé son souhait de voir la \"paix de Noël\" se diffuser à travers le monde entier.",
+          "Le patriarche latin de Jérusalem officie pour la messe de minuit à l'église de la Nativité située à Bethléem.",
+          "La ville de Bethléem lance les festivités de Noël avec l'espoir d'une amélioration après une période de conflits.",
+          "Une trêve temporaire et fragile a été observée en Ukraine entre Moscou et Kiev pour les fêtes de Noël."
         ],
         "droite": [
-          "Le pape Léon XIV prononce son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome.",
-          "Le souverain pontife formule le vœu que « la paix de Noël » se répande à travers le monde entier."
+          "Le pape Léon XIV a formulé le vœu que \"la paix de Noël\" puisse s'étendre au monde entier.",
+          "Le souverain pontife a prononcé ces paroles lors de son homélie de la veille de Noël à la basilique Saint-Pierre de Rome."
         ]
       },
       "differences": [
-        "Le camp centre relie la messe papale aux célébrations à Bethléem et mentionne la situation en Ukraine.",
-        "Le camp droite se focalise exclusivement sur le message religieux du pape prononcé à Rome."
+        "Le centre élargit son reportage à la situation géopolitique locale à Bethléem et en Ukraine ainsi qu'aux célébrations du patriarche à l'église de la Nativité.",
+        "La droite centre exclusivement son article sur les déclarations liturgiques du pape prononcées lors de son homélie à la basilique Saint-Pierre de Rome."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 2,
-      "summarizedAt": "2026-12-24T23:01:57.199Z"
+      "summarizedArticleCount": 3,
+      "summarizedAt": "2026-12-25T00:01:42.333Z"
     },
     {
       "id": "12d2bb47f93a",
@@ -4779,7 +4791,7 @@
           "publishedAt": "2026-12-24T16:22:23.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/24/80/0/2560/1280/644/322/60/0/f97a0a6_ftp-1-fmrkxxqwzrqj-afp-e3db9ke.jpg",
           "photoCredit": "NASA/AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -12445,6 +12457,17 @@
       "storyDay": "2026-12-24",
       "articles": [
         {
+          "id": "a91a319cdf80",
+          "outletId": "cnews",
+          "headline": "Boxe : Cédric Doumbè met KO Jake Paul et remporte son combat (vidéo)",
+          "url": "https://www.cnews.fr/sport/2026-12-25/boxe-cedric-doumbe-met-ko-jake-paul-et-remporte-son-combat-video-1978408",
+          "publishedAt": "2026-12-24T23:17:32.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-24t223834z_756606858_up1emco1qw88k_rtrmadp_3_boxing-heavyweight-paul-doumbe-taille1200_6b2da492c91c8.jpg?h=f2c59eb8&itok=7_FXQvKl",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
           "id": "558f6912de80",
           "outletId": "le-parisien",
           "headline": "Yamal, Pogba, Joshua, Evra, Usyk, Sakho… Pluie de stars pour le combat de boxe entre Cédric Doumbè et Jake Paul",
@@ -12509,16 +12532,6 @@
       "section": "sport",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798066800000,
-          "end": 1798070400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798070400000,
           "end": 1798074000000,
@@ -12748,26 +12761,37 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1798153200000,
+          "end": 1798156800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
         }
       ],
       "summaries": {
         "centre": [
-          "Le combat de boxe entre Jake Paul et Cédric Doumbè est programmé pour ce jeudi 24 décembre à Dubaï.",
-          "Les deux athlètes multiplient les provocations verbales, l'Américain qualifiant son adversaire de personne avec un « QI très faible ».",
-          "Cette confrontation au prize money XXL divise le monde de la boxe entre intérêt médiatique et remise en question sportive."
+          "Le combat de boxe entre Cédric Doumbè et Jake Paul à Dubaï attire un parterre de personnalités internationales.",
+          "La confrontation suscite des débats sur sa légitimité sportive en raison de son enjeu financier et médiatique qualifié de coup de buzz.",
+          "Les deux sportifs multiplient les provocations verbales et les critiques sur leurs compétences respectives avant l'affrontement."
         ],
         "droite": [
-          "Cédric Doumbè affronte Jake Paul ce jeudi à Dubaï avec l'objectif affiché de mettre KO son propre patron.",
-          "Le manager de Cédric Doumbè, David Foucher, détaille les coulisses d'une guerre de communication jugée décisive avant l'affrontement."
+          "Cédric Doumbè a battu Jake Paul par KO au sixième round lors de leur combat de boxe à Dubaï.",
+          "Le combattant français a terrassé son adversaire américain grâce à un crochet du gauche décisif.",
+          "Le clan de Cédric Doumbè souligne l'importance de la guerre de communication menée en coulisses avant cet événement de Noël."
         ]
       },
       "differences": [
-        "Le centre met l'accent sur la controverse et la nature commerciale de l'affrontement qui fracture le monde de la boxe.",
-        "La droite privilégie le récit des coulisses de la confrontation et la stratégie de communication menée par le clan du combattant français."
+        "Le centre insiste sur la controverse médiatique et la dimension de divertissement autour de cet affrontement hors norme.",
+        "La droite se focalise principalement sur le déroulement sportif du combat et la victoire spectaculaire par KO de Cédric Doumbè."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 4,
-      "summarizedAt": "2026-12-24T11:01:46.220Z"
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-25T00:01:42.333Z"
     },
     {
       "id": "56f8a45a58a4",
@@ -14007,326 +14031,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 2,
       "summarizedAt": "2026-12-24T03:01:55.794Z"
-    },
-    {
-      "id": "3d36e0b87d30",
-      "slug": "l-onu-alerte-sur-340-000-personnes-necessitant-une-aide-urgente",
-      "title": "L’ONU alerte sur 340 000 personnes nécessitant une aide urgente en Haïti",
-      "createdAt": "2026-12-24T01:01:35.435Z",
-      "storyDay": "2026-12-24",
-      "articles": [
-        {
-          "id": "8e94ec3eba3b",
-          "outletId": "france-24",
-          "headline": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
-          "publishedAt": "2026-12-24T10:13:28.000Z",
-          "imageUrl": "https://s.france24.com/media/display/2e9671de-ff7a-11f1-b51b-dda51d11c6f2/w:1024/p:16x9/AP26352100284598-1.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "bc7b43ab858b",
-          "outletId": "le-parisien",
-          "headline": "Accès à l’eau, à la nourriture, aux soins : 340 000 personnes ont besoin « d’une aide urgente » en marge des combats à Haïti",
-          "url": "https://www.leparisien.fr/international/acces-a-leau-a-la-nourriture-aux-soins-340-000-personnes-ont-besoin-dune-aide-urgente-en-marge-des-combats-a-haiti-24-12-2026-44V3XTXA3RC3RDK3YFYQ6HMN4Y.php",
-          "publishedAt": "2026-12-24T01:01:35.435Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "7059b38aadd9",
-          "outletId": "ouest-france",
-          "headline": "« J’ai juste besoin de sauver ma peau » : en Haïti, 340 000 personnes ont besoin d’une « aide urgente » face aux gangs, alerte l’ONU",
-          "url": "https://www.ouest-france.fr/monde/haiti/jai-juste-besoin-de-sauver-ma-peau-en-haiti-340-000-personnes-ont-besoin-dune-aide-urgente-face-aux-gangs-alerte-lonu-7df397f4-ff28-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-23T23:57:34.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjJkZjRiOGM5OGY0YzE0YmJmY2FlZTUyNDQ1NmI3ZTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=33cabe7384efff61e800bcac20a4f4eafe10b0378235bace9d1bd7916addf5bf",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "65046a45fb89",
-          "outletId": "le-figaro",
-          "headline": "Haïti : 340.000 personnes ont besoin d'une «aide urgente», alerte l'ONU",
-          "url": "https://www.lefigaro.fr/international/haiti-340-000-personnes-ont-besoin-d-une-aide-urgente-alerte-l-onu-20261224",
-          "publishedAt": "2026-12-23T23:30:43.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/24/d7eef8785eb466dff9a19c880e51ec2d04eb3befb9a4e8a589aae724267778ee.jpg",
-          "photoCredit": "Fildor Pq Egeder / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "3d36e0b87d30",
-      "titledArticleCount": 4,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798023600000,
-          "end": 1798027200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798027200000,
-          "end": 1798030800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798030800000,
-          "end": 1798034400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798034400000,
-          "end": 1798038000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798038000000,
-          "end": 1798041600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798041600000,
-          "end": 1798045200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798045200000,
-          "end": 1798048800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798048800000,
-          "end": 1798052400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798052400000,
-          "end": 1798056000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798056000000,
-          "end": 1798059600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798059600000,
-          "end": 1798063200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798063200000,
-          "end": 1798066800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798066800000,
-          "end": 1798070400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1798070400000,
-          "end": 1798074000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798074000000,
-          "end": 1798077600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798077600000,
-          "end": 1798081200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798081200000,
-          "end": 1798084800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798084800000,
-          "end": 1798088400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798088400000,
-          "end": 1798092000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798092000000,
-          "end": 1798095600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798095600000,
-          "end": 1798099200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798099200000,
-          "end": 1798102800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798102800000,
-          "end": 1798106400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798106400000,
-          "end": 1798110000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "centre": [
-          "L'ONU lance un cri d'alarme pour 340 000 personnes nécessitant une assistance de première urgence en Haïti.",
-          "Des habitants se trouvent piégés au milieu des affrontements armés à Carrefour.",
-          "L'offensive menée par les forces de l'ordre contre les gangs provoque des déplacements massifs de population."
-        ],
-        "droite": [
-          "Les Nations unies signalent que 340 000 individus requièrent une assistance prioritaire.",
-          "Plus de 39 000 habitants ont abandonné la commune de Carrefour, située dans la périphérie de Port-au-Prince.",
-          "Les besoins essentiels comme l'eau potable, l'alimentation et la prise en charge médicale font gravement défaut en raison des opérations contre les bandes criminelles."
-        ]
-      },
-      "differences": [
-        "Le camp du centre met en avant le piège humain dans lequel se trouvent les civils bloqués au cœur des combats.",
-        "Le camp de droite quant à lui insiste sur le volume précis des personnes ayant fui et le détail des manques matériels."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 4,
-      "summarizedAt": "2026-12-24T11:01:46.220Z"
     }
   ],
   "feedStories": [
@@ -15691,7 +15395,7 @@
           "publishedAt": "2026-12-24T16:22:23.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/24/80/0/2560/1280/644/322/60/0/f97a0a6_ftp-1-fmrkxxqwzrqj-afp-e3db9ke.jpg",
           "photoCredit": "NASA/AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -21120,6 +20824,316 @@
       "summarizedAt": "2026-12-24T23:01:57.199Z"
     },
     {
+      "id": "1d57a35387d0",
+      "slug": "le-pape-leon-xiv-celebre-un-reveillon-porteur-d-espoir-a",
+      "title": "Le pape Léon XIV célèbre le réveillon à Bethléem et appelle à la paix",
+      "createdAt": "2026-12-24T23:01:57.199Z",
+      "storyDay": "2026-12-24",
+      "articles": [
+        {
+          "id": "c83ff53d3d59",
+          "outletId": "bfmtv",
+          "headline": "Le pape Léon XIV dit espérer que \"la paix de Noël\" se répande sur toute la terre",
+          "url": "https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_AD-202612240555.html",
+          "publishedAt": "2026-12-24T23:00:38.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zhP1MBfzWaU8pEXt-Ea0444muXY=/0x106:2048x1258/800x0/images/pape-Leon-XIV-2381928.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "1a8afe33f7c3",
+          "outletId": "ouest-france",
+          "headline": "EN IMAGES. Le pape Léon XIV dit espérer que « la paix de Noël » se répande sur toute la terre, Bethléem fête le réveillon avec espoir",
+          "url": "https://www.ouest-france.fr/societe/fetes/noel/en-images-bethleem-a-donne-le-coup-denvoi-des-celebrations-de-noel-avant-la-messe-du-reveillon-dirigee-par-leon-xiv-4a868124-ffc3-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-24T22:57:04.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjgwZTc3M2ZjM2Q3MmRlOWUwZTA4OWUyNzA4MzBhYzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=239c62fe0f4d79896e0734f9161a49cca00b025b0be8e021d4931374e728510a",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "65ddc9431fd8",
+          "outletId": "le-figaro",
+          "headline": "Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre",
+          "url": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224",
+          "publishedAt": "2026-12-24T22:23:21.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/2848x2034_crop/2026/12/24/324cbc33fa0392729054045ee21b3652e3cff2e51832a8c6848a03bd654cb5c8.jpg",
+          "photoCredit": "Yara Nardi / REUTERS",
+          "frontPage": true,
+          "kind": "news",
+          "section": "society",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "1d57a35387d0",
+      "titledArticleCount": 3,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798070400000,
+          "end": 1798074000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798074000000,
+          "end": 1798077600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798077600000,
+          "end": 1798081200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798081200000,
+          "end": 1798084800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798084800000,
+          "end": 1798088400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798088400000,
+          "end": 1798092000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798092000000,
+          "end": 1798095600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798095600000,
+          "end": 1798099200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798099200000,
+          "end": 1798102800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798102800000,
+          "end": 1798106400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798106400000,
+          "end": 1798110000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798110000000,
+          "end": 1798113600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798113600000,
+          "end": 1798117200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798117200000,
+          "end": 1798120800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798120800000,
+          "end": 1798124400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798124400000,
+          "end": 1798128000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798128000000,
+          "end": 1798131600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798131600000,
+          "end": 1798135200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798135200000,
+          "end": 1798138800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798138800000,
+          "end": 1798142400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798142400000,
+          "end": 1798146000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798146000000,
+          "end": 1798149600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798149600000,
+          "end": 1798153200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1798153200000,
+          "end": 1798156800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "centre": [
+          "Le pape Léon XIV a exprimé son souhait de voir la \"paix de Noël\" se diffuser à travers le monde entier.",
+          "Le patriarche latin de Jérusalem officie pour la messe de minuit à l'église de la Nativité située à Bethléem.",
+          "La ville de Bethléem lance les festivités de Noël avec l'espoir d'une amélioration après une période de conflits.",
+          "Une trêve temporaire et fragile a été observée en Ukraine entre Moscou et Kiev pour les fêtes de Noël."
+        ],
+        "droite": [
+          "Le pape Léon XIV a formulé le vœu que \"la paix de Noël\" puisse s'étendre au monde entier.",
+          "Le souverain pontife a prononcé ces paroles lors de son homélie de la veille de Noël à la basilique Saint-Pierre de Rome."
+        ]
+      },
+      "differences": [
+        "Le centre élargit son reportage à la situation géopolitique locale à Bethléem et en Ukraine ainsi qu'aux célébrations du patriarche à l'église de la Nativité.",
+        "La droite centre exclusivement son article sur les déclarations liturgiques du pape prononcées lors de son homélie à la basilique Saint-Pierre de Rome."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 3,
+      "summarizedAt": "2026-12-25T00:01:42.333Z"
+    },
+    {
       "id": "54d78ded449c",
       "slug": "l-etat-autorise-le-remplissage-de-la-bassine-de-sainte-soline",
       "title": "La préfecture autorise le remplissage de la mégabassine de Sainte-Soline malgré l'opposition",
@@ -23366,6 +23380,350 @@
       "summarizedAt": "2026-12-24T17:01:38.996Z"
     },
     {
+      "id": "8d759c2ae007",
+      "slug": "cedric-doumbe-et-jake-paul-officialisent-leur-combat-de-noel",
+      "title": "Cédric Doumbè et Jake Paul officialisent leur combat de boxe à Noël malgré les critiques",
+      "createdAt": "2026-12-24T08:01:58.318Z",
+      "storyDay": "2026-12-24",
+      "articles": [
+        {
+          "id": "a91a319cdf80",
+          "outletId": "cnews",
+          "headline": "Boxe : Cédric Doumbè met KO Jake Paul et remporte son combat (vidéo)",
+          "url": "https://www.cnews.fr/sport/2026-12-25/boxe-cedric-doumbe-met-ko-jake-paul-et-remporte-son-combat-video-1978408",
+          "publishedAt": "2026-12-24T23:17:32.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-24t223834z_756606858_up1emco1qw88k_rtrmadp_3_boxing-heavyweight-paul-doumbe-taille1200_6b2da492c91c8.jpg?h=f2c59eb8&itok=7_FXQvKl",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
+          "id": "558f6912de80",
+          "outletId": "le-parisien",
+          "headline": "Yamal, Pogba, Joshua, Evra, Usyk, Sakho… Pluie de stars pour le combat de boxe entre Cédric Doumbè et Jake Paul",
+          "url": "https://www.leparisien.fr/sports/mma/yamal-pogba-joshua-evra-usyk-sakho-pluie-de-stars-pour-le-combat-de-boxe-entre-cedric-doumbe-et-jake-paul-24-12-2026-X7UZ4B5LHJHCRNXR3D2PNWEZLY.php",
+          "publishedAt": "2026-12-24T22:01:34.019Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
+          "id": "0cb6d2fbb7b7",
+          "outletId": "ouest-france",
+          "headline": "Boxe. « C’est une personne avec un QI très faible » : Jake Paul en rajoute une couche avant son combat face à Cédric Doumbè",
+          "url": "https://www.ouest-france.fr/sport/boxe/boxe-cest-une-personne-avec-un-qi-tres-faible-jake-paul-en-rajoute-une-couche-avant-son-combat-face-a-cedric-doumbe-d2b65e0c-ff78-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-24T10:25:02.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyM2MwNzBmMzNiODc0OWI3Y2E2OWViOGM2ZmRmMzAzYmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=863cf9f423706cf072bc9b0342e79d0b84635ebcda3ca5f758a54e7426fe7639",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport",
+          "everFrontPage": true
+        },
+        {
+          "id": "761698e6f5fe",
+          "outletId": "le-parisien",
+          "headline": "« Vous pensez qu’il va me payer pour que je me couche ? » : Cédric Doumbè face à Jake Paul, vrai combat ou coup de buzz ?",
+          "url": "https://www.leparisien.fr/sports/vous-pensez-quil-va-me-payer-pour-que-je-me-couche-cedric-doumbe-face-a-jake-paul-vrai-combat-ou-coup-de-buzz-24-12-2026-GJBJH3ZNQFHE5JFCP3PV44O3L4.php",
+          "publishedAt": "2026-12-24T08:01:58.318Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
+          "id": "c013605b35ac",
+          "outletId": "ouest-france",
+          "headline": "« Je comprends les critiques, mais… » : le combat controversé entre Jake Paul et Cédric Doumbè fracture le monde de la boxe",
+          "url": "https://www.ouest-france.fr/sport/boxe/je-comprends-les-critiques-mais-le-combat-controverse-entre-jake-paul-et-cedric-doumbe-fracture-le-monde-de-la-boxe-ae197fae-feb8-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-24T07:56:30.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2JkMjE1NDE2MDZjNDJlYjIyYjY1ZDNmODk3OWNjZTE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=545d2bd8379cfb97107e7b348be7764e12307fb8590bf5be7c466fba5bf295c9",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport",
+          "everFrontPage": true
+        },
+        {
+          "id": "eaab4ca63ad1",
+          "outletId": "le-figaro",
+          "headline": "«Je vais mettre KO mon boss» : dans les coulisses de la guerre verbale entre Cédric Doumbè et Jake Paul avant leur combat de Noël",
+          "url": "https://www.lefigaro.fr/sports/boxe/je-vais-mettre-ko-mon-boss-dans-les-coulisses-de-la-guerre-verbale-entre-cedric-doumbe-et-jake-paul-avant-leur-combat-de-noel-20261224",
+          "publishedAt": "2026-12-24T07:00:00.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2055_crop/2026/12/23/fed414c17ce3adb2b267d585b223f179a6b80471af229355fbd038b25472f2e0.jpg",
+          "photoCredit": "Amr Alfiky/REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "c2b84134e3c6",
+      "titledArticleCount": 5,
+      "section": "sport",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798070400000,
+          "end": 1798074000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798074000000,
+          "end": 1798077600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798077600000,
+          "end": 1798081200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798081200000,
+          "end": 1798084800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798084800000,
+          "end": 1798088400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798088400000,
+          "end": 1798092000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798092000000,
+          "end": 1798095600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798095600000,
+          "end": 1798099200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1798099200000,
+          "end": 1798102800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798102800000,
+          "end": 1798106400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798106400000,
+          "end": 1798110000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798110000000,
+          "end": 1798113600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798113600000,
+          "end": 1798117200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798117200000,
+          "end": 1798120800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798120800000,
+          "end": 1798124400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798124400000,
+          "end": 1798128000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798128000000,
+          "end": 1798131600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798131600000,
+          "end": 1798135200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798135200000,
+          "end": 1798138800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798138800000,
+          "end": 1798142400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798142400000,
+          "end": 1798146000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798146000000,
+          "end": 1798149600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798149600000,
+          "end": 1798153200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798153200000,
+          "end": 1798156800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "centre": [
+          "Le combat de boxe entre Cédric Doumbè et Jake Paul à Dubaï attire un parterre de personnalités internationales.",
+          "La confrontation suscite des débats sur sa légitimité sportive en raison de son enjeu financier et médiatique qualifié de coup de buzz.",
+          "Les deux sportifs multiplient les provocations verbales et les critiques sur leurs compétences respectives avant l'affrontement."
+        ],
+        "droite": [
+          "Cédric Doumbè a battu Jake Paul par KO au sixième round lors de leur combat de boxe à Dubaï.",
+          "Le combattant français a terrassé son adversaire américain grâce à un crochet du gauche décisif.",
+          "Le clan de Cédric Doumbè souligne l'importance de la guerre de communication menée en coulisses avant cet événement de Noël."
+        ]
+      },
+      "differences": [
+        "Le centre insiste sur la controverse médiatique et la dimension de divertissement autour de cet affrontement hors norme.",
+        "La droite se focalise principalement sur le déroulement sportif du combat et la victoire spectaculaire par KO de Cédric Doumbè."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-25T00:01:42.333Z"
+    },
+    {
       "id": "a2a27c46e510",
       "slug": "une-puissante-tempete-hivernale-de-neige-et-de-blizzard",
       "title": "Une tempête hivernale de neige et de blizzard perturbe les déplacements de Noël aux États-Unis",
@@ -23683,304 +24041,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 4,
       "summarizedAt": "2026-12-24T22:01:34.019Z"
-    },
-    {
-      "id": "1d57a35387d0",
-      "slug": "le-pape-leon-xiv-celebre-un-reveillon-porteur-d-espoir-a",
-      "title": "Le pape Léon XIV célèbre un réveillon porteur d'espoir à Bethléem et appelle à la paix",
-      "createdAt": "2026-12-24T23:01:57.199Z",
-      "storyDay": "2026-12-24",
-      "articles": [
-        {
-          "id": "1a8afe33f7c3",
-          "outletId": "ouest-france",
-          "headline": "EN IMAGES. Le pape Léon XIV dit espérer que « la paix de Noël » se répande sur toute la terre, Bethléem fête le réveillon avec espoir",
-          "url": "https://www.ouest-france.fr/societe/fetes/noel/en-images-bethleem-a-donne-le-coup-denvoi-des-celebrations-de-noel-avant-la-messe-du-reveillon-dirigee-par-leon-xiv-4a868124-ffc3-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-24T22:57:04.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjgwZTc3M2ZjM2Q3MmRlOWUwZTA4OWUyNzA4MzBhYzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=239c62fe0f4d79896e0734f9161a49cca00b025b0be8e021d4931374e728510a",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "65ddc9431fd8",
-          "outletId": "le-figaro",
-          "headline": "Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre",
-          "url": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224",
-          "publishedAt": "2026-12-24T22:23:21.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/2848x2034_crop/2026/12/24/324cbc33fa0392729054045ee21b3652e3cff2e51832a8c6848a03bd654cb5c8.jpg",
-          "photoCredit": "Yara Nardi / REUTERS",
-          "frontPage": true,
-          "kind": "news",
-          "section": "society",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "1d57a35387d0",
-      "titledArticleCount": 2,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798066800000,
-          "end": 1798070400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798070400000,
-          "end": 1798074000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798074000000,
-          "end": 1798077600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798077600000,
-          "end": 1798081200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798081200000,
-          "end": 1798084800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798084800000,
-          "end": 1798088400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798088400000,
-          "end": 1798092000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798092000000,
-          "end": 1798095600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798095600000,
-          "end": 1798099200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798099200000,
-          "end": 1798102800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798102800000,
-          "end": 1798106400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798106400000,
-          "end": 1798110000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798110000000,
-          "end": 1798113600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798113600000,
-          "end": 1798117200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798117200000,
-          "end": 1798120800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798120800000,
-          "end": 1798124400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798124400000,
-          "end": 1798128000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798128000000,
-          "end": 1798131600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798131600000,
-          "end": 1798135200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798135200000,
-          "end": 1798138800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798138800000,
-          "end": 1798142400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798142400000,
-          "end": 1798146000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798146000000,
-          "end": 1798149600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798149600000,
-          "end": 1798153200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "centre": [
-          "Bethléem lance ses festivités de Noël le 24 décembre pour appeler à des jours meilleurs après la guerre.",
-          "Le pape Léon XIV célèbre la messe de la veille de Noël à la basilique Saint-Pierre.",
-          "Une trêve temporaire et fragile est observée en Ukraine entre Moscou et Kiev pour les fêtes."
-        ],
-        "droite": [
-          "Le pape Léon XIV prononce son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome.",
-          "Le souverain pontife formule le vœu que « la paix de Noël » se répande à travers le monde entier."
-        ]
-      },
-      "differences": [
-        "Le camp centre relie la messe papale aux célébrations à Bethléem et mentionne la situation en Ukraine.",
-        "Le camp droite se focalise exclusivement sur le message religieux du pape prononcé à Rome."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 2,
-      "summarizedAt": "2026-12-24T23:01:57.199Z"
     },
     {
       "id": "b368a64cd6d4",
@@ -24599,478 +24659,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 3,
       "summarizedAt": "2026-12-24T22:01:34.019Z"
-    },
-    {
-      "id": "324c2c22b69d",
-      "slug": "la-polynesie-francaise-place-quatre-atolls-en-vigilance-rouge",
-      "title": "La Polynésie française lève l'alerte cyclonique après le passage de la dépression Zita",
-      "createdAt": "2026-12-24T01:01:35.435Z",
-      "storyDay": "2026-12-23",
-      "articles": [
-        {
-          "id": "4296d2d7f9c0",
-          "outletId": "le-figaro",
-          "headline": "Polynésie : alerte cyclonique levée face à la dépression Zita, qui a fait des dégâts matériels",
-          "url": "https://www.lefigaro.fr/flash-actu/polynesie-alerte-cyclonique-levee-face-a-la-depression-zita-qui-a-fait-des-degats-materiels-20261224",
-          "publishedAt": "2026-12-24T22:30:08.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1686_crop/2026/12/24/f7b185c8d248323007d1e8f95e33db119832730b927013a5317b808b32b5d91d.jpg",
-          "photoCredit": "robertharding / ADOBE STOCK",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "efc4f3c30c50",
-          "outletId": "le-parisien",
-          "headline": "Polynésie : l’alerte cyclonique levée face à la dépression Zita, le haut-commissaire appelle à la prudence",
-          "url": "https://www.leparisien.fr/meteo/polynesie-lalerte-cyclonique-levee-face-a-la-depression-zita-le-haut-commissaire-appelle-a-la-prudence-24-12-2026-NOWTJLKN6BDH7IRMI3RNFXXK6I.php",
-          "publishedAt": "2026-12-24T22:01:34.019Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "449b93460aad",
-          "outletId": "bfmtv",
-          "headline": "Une évolution favorable: alerte cyclonique levée face à l'approche de la dépression Zita en Polynésie française",
-          "url": "https://www.bfmtv.com/outre-mer/une-evolution-favorable-alerte-cyclonique-levee-face-a-l-approche-de-la-depression-zita-en-polynesie-francaise_AN-202612240540.html",
-          "publishedAt": "2026-12-24T21:32:50.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bEg-Em-i0l3UiTaXvnTCCNT2WOE=/0x192:2048x1344/800x0/images/Motu-Tevairoa-2406712.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "bf782eb01c95",
-          "outletId": "ouest-france",
-          "headline": "En Polynésie, alerte cyclonique levée face à la dépression Zita, mais la prudence est maintenue",
-          "url": "https://www.ouest-france.fr/polynesie/en-polynesie-alerte-cyclonique-levee-face-a-la-depression-zita-mais-la-prudence-est-maintenue-d58fc370-ffd7-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-24T20:33:16.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMmFlZWU1N2YyZDUzMWQ3OWNlMmY3MmI5NWNmYjRjYTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=800752e6614dcd193ac72a6021d914d9ff3029d1f0d3ec5391eb261925ab4c3b",
-          "frontPage": true,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "6affd46724b7",
-          "outletId": "le-parisien",
-          "headline": "Polynésie française : vents jusqu’à 150 km/h, vagues de plusieurs mètres... La dépression Zita en approche, les restrictions maritimes prolongées",
-          "url": "https://www.leparisien.fr/meteo/polynesie-francaise-vents-jusqua-150-kmh-vagues-de-plusieurs-metres-la-depression-zita-en-approche-les-restrictions-maritimes-prolongees-24-12-2026-OJU347466ZDPLO6V4Z67ZJ3VQY.php",
-          "publishedAt": "2026-12-24T11:01:46.220Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "9ba67ca537cf",
-          "outletId": "le-monde",
-          "headline": "En Polynésie, la dépression Zita attendue pour jeudi soir, les restrictions maritimes prolongées",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/24/en-polynesie-la-depression-zita-attendue-pour-jeudi-soir-les-restrictions-maritimes-prolongees_6825062_3244.html",
-          "publishedAt": "2026-12-24T09:36:33.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/24/485/0/8192/4096/644/322/60/0/c0243c7_upload-1-m7inzikbsvsu-afp-20210727-9gk49e-v1-highres-franceoverseaspolynesia.jpg",
-          "photoCredit": "LUDOVIC MARIN/AFP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "68a60f87893f",
-          "outletId": "franceinfo",
-          "headline": "En Polynésie, les habitants du nord des Tuamotu confinés face à la dépression Zita",
-          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/en-polynesie-les-habitants-du-nord-des-tuamotu-confines-face-a-la-depression-zita_8342438.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-24T06:47:40.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/wdxr_P6iPfqaI9wKYr65_VNm1sU/0x495:5100x3364/432x243/filters:format(jpg)/2026/12/24/6b2cbfcd04da3792572737.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "5dffb2552c83",
-          "outletId": "ouest-france",
-          "headline": "En Polynésie, les habitants du nord des Tuamotu confinés face à la dépression Zita qui entraîne de fortes pluies et des rafales",
-          "url": "https://www.ouest-france.fr/polynesie/en-polynesie-les-habitants-du-nord-des-tuamotu-confines-face-a-la-depression-zita-qui-entraine-de-fortes-pluies-et-des-rafales-8f5b247a-ff56-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-24T05:49:29.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmI2ZThkMGRlYzVjNmRmMTM0MGJiYTU5N2IyOTI4YTk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=4e69f896637212e2197a993c8627df7021504e01850c7744591125e312a28923",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "32d818d62e22",
-          "outletId": "bfmtv",
-          "headline": "\"On ne peut pas obliger les gens à quitter leur île\": à l'approche de la dangereuse dépression Zita, peu d'habitants acceptent de quitter Mataiva",
-          "url": "https://www.bfmtv.com/outre-mer/on-ne-peut-pas-obliger-les-gens-a-quitter-leur-ile-a-l-approche-de-la-dangereuse-depression-zita-peu-d-habitants-acceptent-de-quitter-mataiva_AD-202612240043.html",
-          "publishedAt": "2026-12-24T05:28:36.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bEg-Em-i0l3UiTaXvnTCCNT2WOE=/0x192:2048x1344/800x0/images/Motu-Tevairoa-2406712.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "4b1fa97928aa",
-          "outletId": "le-figaro",
-          "headline": "Dépression tropicale Zita en Polynésie : quatre atolls en vigilance rouge, évacuations et sites touristiques fermés",
-          "url": "https://www.lefigaro.fr/actualite-france/depression-tropicale-zita-en-polynesie-quatre-atolls-en-vigilance-rouge-evacuations-et-sites-touristiques-fermes-20261223",
-          "publishedAt": "2026-12-23T21:02:52.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1999_crop/2026/12/23/9a46a50594ec7e9226f82479a629331666ee535f134b7558a00099b330919683.jpg",
-          "photoCredit": "Maridav / ADOBE STOCK",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "565b00020c6d",
-          "outletId": "le-monde",
-          "headline": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
-          "publishedAt": "2026-12-23T20:29:23.000Z",
-          "imageUrl": "https://img.lemde.fr/2025/06/26/250/0/3000/1500/644/322/60/0/f9f4daa_upload-1-ljq0omnzpfie-frame-43.jpg",
-          "photoCredit": "« LE MONDE » D’APRÈS ISTOCK",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "64ebd0773cf0",
-          "outletId": "liberation",
-          "headline": "Dépression Zita en Polynésie française : plusieurs îles en vigilance rouge, des centaines d’évacuations et des sites touristiques fermés",
-          "url": "https://www.liberation.fr/environnement/depression-zita-en-polynesie-francaise-plusieurs-iles-en-vigilance-rouge-des-centaines-devacuations-et-des-sites-touristiques-fermes-20261223_2TVRCAFSTFDWXJCY2GXMTWPPRM/",
-          "publishedAt": "2026-12-23T18:00:02.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "324c2c22b69d",
-      "titledArticleCount": 12,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798048800000,
-          "end": 1798052400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798052400000,
-          "end": 1798056000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798056000000,
-          "end": 1798059600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798059600000,
-          "end": 1798063200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798063200000,
-          "end": 1798066800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798066800000,
-          "end": 1798070400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798070400000,
-          "end": 1798074000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798074000000,
-          "end": 1798077600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798077600000,
-          "end": 1798081200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798081200000,
-          "end": 1798084800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798084800000,
-          "end": 1798088400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798088400000,
-          "end": 1798092000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1798092000000,
-          "end": 1798095600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798095600000,
-          "end": 1798099200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798099200000,
-          "end": 1798102800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798102800000,
-          "end": 1798106400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798106400000,
-          "end": 1798110000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798110000000,
-          "end": 1798113600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798113600000,
-          "end": 1798117200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798117200000,
-          "end": 1798120800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798120800000,
-          "end": 1798124400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798124400000,
-          "end": 1798128000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798128000000,
-          "end": 1798131600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798131600000,
-          "end": 1798135200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798135200000,
-          "end": 1798138800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798138800000,
-          "end": 1798142400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798142400000,
-          "end": 1798146000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798146000000,
-          "end": 1798149600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798149600000,
-          "end": 1798153200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Quatre atolls des Tuamotu ont été placés en vigilance rouge à l'approche de la dépression tropicale Zita.",
-          "Des centaines d'habitants ont été évacués et les sites touristiques ont fermé pour faire face aux risques de vagues-submersion.",
-          "Les habitants du nord des Tuamotu ont été confinés en raison de la menace de submersions sur ces atolls de faible altitude.",
-          "La tempête s'est ensuite affaiblie en s'éloignant de l'archipel."
-        ],
-        "centre": [
-          "La dépression Zita a menacé la Polynésie française avec des rafales de 150 km/h et des vagues de plusieurs mètres.",
-          "Le haut-commissaire a ordonné le confinement des habitants de Mataiva et maintenu des restrictions maritimes face à la dangerosité du phénomène.",
-          "Les alertes cycloniques ont finalement été levées sur les Tuamotu et les îles du Vent grâce à une évolution favorable.",
-          "Les autorités appellent toutefois à maintenir la prudence après le passage de la dépression."
-        ],
-        "droite": [
-          "La dépression tropicale Zita a entraîné la mise en place d'une vigilance rouge sur quatre atolls polynésiens.",
-          "Environ 350 personnes ont été évacuées vers Tahiti et les circulations maritimes et terrestres ont été interdites.",
-          "Les alertes cycloniques ont été levées après l'éloignement de la dépression des Tuamotu.",
-          "Aucune victime n'est à déplorer malgré des dégâts matériels."
-        ]
-      },
-      "differences": [
-        "La gauche insiste en priorité sur la vulnérabilité extrême des atolls des Tuamotu face aux risques de submersion et sur l'importance des mesures d'évacuation.",
-        "Le centre met l'accent sur la chronologie de la crise, détaillant la puissance des vagues, les restrictions maritimes et les consignes de prudence des autorités.",
-        "La droite focalise son attention sur le bilan matériel, soulignant le nombre précis d'évacuations et l'absence de victimes avant la levée des alertes."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 12,
-      "summarizedAt": "2026-12-24T23:01:57.199Z"
     }
   ],
   "stories": [
@@ -28693,7 +28281,7 @@
           "publishedAt": "2026-12-24T16:22:23.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/24/80/0/2560/1280/644/322/60/0/f97a0a6_ftp-1-fmrkxxqwzrqj-afp-e3db9ke.jpg",
           "photoCredit": "NASA/AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -35820,73 +35408,88 @@
       "summarizedAt": "2026-12-24T15:01:35.482Z"
     },
     {
-      "id": "7b4d3fe03da4",
-      "slug": "une-etude-evalue-a-34-800-le-nombre-de-morts-lors-des-seismes",
-      "title": "Une étude probabiliste évalue à 34 800 le nombre de morts lors des séismes de juin au Venezuela",
-      "createdAt": "2026-12-24T20:01:25.606Z",
+      "id": "8d759c2ae007",
+      "slug": "cedric-doumbe-et-jake-paul-officialisent-leur-combat-de-noel",
+      "title": "Cédric Doumbè et Jake Paul officialisent leur combat de boxe à Noël malgré les critiques",
+      "createdAt": "2026-12-24T08:01:58.318Z",
       "storyDay": "2026-12-24",
       "articles": [
         {
-          "id": "03ce2cb1e4b5",
+          "id": "a91a319cdf80",
           "outletId": "cnews",
-          "headline": "Venezuela : 34.800 morts lors du double séisme survenu en juin, selon une étude probabiliste",
-          "url": "https://www.cnews.fr/monde/2026-12-24/venezuela-34800-morts-lors-du-double-seisme-survenu-en-juin-selon-une-etude",
-          "publishedAt": "2026-12-24T22:02:49.000Z",
-          "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/sans_titre_18_6b2d826704eda.jpg?itok=gOpTDTVt",
+          "headline": "Boxe : Cédric Doumbè met KO Jake Paul et remporte son combat (vidéo)",
+          "url": "https://www.cnews.fr/sport/2026-12-25/boxe-cedric-doumbe-met-ko-jake-paul-et-remporte-son-combat-video-1978408",
+          "publishedAt": "2026-12-24T23:17:32.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-24t223834z_756606858_up1emco1qw88k_rtrmadp_3_boxing-heavyweight-paul-doumbe-taille1200_6b2da492c91c8.jpg?h=f2c59eb8&itok=7_FXQvKl",
           "frontPage": false,
           "kind": "news",
-          "section": "world"
+          "section": "sport"
         },
         {
-          "id": "680123eed359",
-          "outletId": "rfi",
-          "headline": "Séismes au Venezuela: une étude estime à 34 800 le nombre de victimes, loin du bilan officiel",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-s%C3%A9ismes-au-venezuela-une-%C3%A9tude-estime-%C3%A0-34-800-le-nombre-de-victimes-loin-du-bilan-officiel",
-          "publishedAt": "2026-12-24T19:39:11.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/470a517a-ffd1-11f1-9787-b345180e84f4/w:1024/p:16x9/AP26349860652407.jpg",
+          "id": "558f6912de80",
+          "outletId": "le-parisien",
+          "headline": "Yamal, Pogba, Joshua, Evra, Usyk, Sakho… Pluie de stars pour le combat de boxe entre Cédric Doumbè et Jake Paul",
+          "url": "https://www.leparisien.fr/sports/mma/yamal-pogba-joshua-evra-usyk-sakho-pluie-de-stars-pour-le-combat-de-boxe-entre-cedric-doumbe-et-jake-paul-24-12-2026-X7UZ4B5LHJHCRNXR3D2PNWEZLY.php",
+          "publishedAt": "2026-12-24T22:01:34.019Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
+          "id": "0cb6d2fbb7b7",
+          "outletId": "ouest-france",
+          "headline": "Boxe. « C’est une personne avec un QI très faible » : Jake Paul en rajoute une couche avant son combat face à Cédric Doumbè",
+          "url": "https://www.ouest-france.fr/sport/boxe/boxe-cest-une-personne-avec-un-qi-tres-faible-jake-paul-en-rajoute-une-couche-avant-son-combat-face-a-cedric-doumbe-d2b65e0c-ff78-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-24T10:25:02.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyM2MwNzBmMzNiODc0OWI3Y2E2OWViOGM2ZmRmMzAzYmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=863cf9f423706cf072bc9b0342e79d0b84635ebcda3ca5f758a54e7426fe7639",
           "frontPage": false,
           "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "28aadd5d13c6",
-          "outletId": "20-minutes",
-          "headline": "Venezuela : 34.800 personnes seraient mortes lors des séismes de juin selon une étude, bien plus que le bilan officiel",
-          "url": "https://www.20minutes.fr/monde/4272052-20261224-venezuela-34-800-personnes-mortes-lors-double-seisme-juin-selon-etude-loin-bilan-officiel?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-24T18:58:15.000Z",
-          "imageUrl": "https://img.20mn.fr/9uWDVR5cT120B2JZckQ5Bik/1200x768_23-juillet-2026-la-guaira-venezuela-republique-bolivarienne-de-la-guaira-venezuela-22-aout-2026-vestiges-des-residences-luisa-caceres-de-arismendi-opp-36-a-playa-grande-la-guaira-apres-la-demolition-du-complexe-suite-aux-dommages-causes-par-le-double-tremblement-de-terre-qui-a-frappe-la-region-le-24-juin-image-de-credit-juan-peraza-jna-via-zuma-press-wire-20260723-zna-q101-318-zeus-2608222109",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
+          "section": "sport",
           "everFrontPage": true
         },
         {
-          "id": "3f466162101d",
-          "outletId": "franceinfo",
-          "headline": "Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
-          "url": "https://www.franceinfo.fr/monde/venezuela/au-venezuela-le-double-seisme-de-juin-a-fait-34-800-morts-selon-une-etude-probabiliste_8343359.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-24T18:14:39.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/nvW4erZ6phiMqNPcBsJ6a1_LCwQ/0x100:1024x676/432x243/filters:format(jpg)/2026/12/24/6b2d60d6eb304004528362.jpg",
+          "id": "761698e6f5fe",
+          "outletId": "le-parisien",
+          "headline": "« Vous pensez qu’il va me payer pour que je me couche ? » : Cédric Doumbè face à Jake Paul, vrai combat ou coup de buzz ?",
+          "url": "https://www.leparisien.fr/sports/vous-pensez-quil-va-me-payer-pour-que-je-me-couche-cedric-doumbe-face-a-jake-paul-vrai-combat-ou-coup-de-buzz-24-12-2026-GJBJH3ZNQFHE5JFCP3PV44O3L4.php",
+          "publishedAt": "2026-12-24T08:01:58.318Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
+          "id": "c013605b35ac",
+          "outletId": "ouest-france",
+          "headline": "« Je comprends les critiques, mais… » : le combat controversé entre Jake Paul et Cédric Doumbè fracture le monde de la boxe",
+          "url": "https://www.ouest-france.fr/sport/boxe/je-comprends-les-critiques-mais-le-combat-controverse-entre-jake-paul-et-cedric-doumbe-fracture-le-monde-de-la-boxe-ae197fae-feb8-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-24T07:56:30.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2JkMjE1NDE2MDZjNDJlYjIyYjY1ZDNmODk3OWNjZTE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=545d2bd8379cfb97107e7b348be7764e12307fb8590bf5be7c466fba5bf295c9",
           "frontPage": false,
           "kind": "news",
-          "section": "world"
+          "section": "sport",
+          "everFrontPage": true
+        },
+        {
+          "id": "eaab4ca63ad1",
+          "outletId": "le-figaro",
+          "headline": "«Je vais mettre KO mon boss» : dans les coulisses de la guerre verbale entre Cédric Doumbè et Jake Paul avant leur combat de Noël",
+          "url": "https://www.lefigaro.fr/sports/boxe/je-vais-mettre-ko-mon-boss-dans-les-coulisses-de-la-guerre-verbale-entre-cedric-doumbe-et-jake-paul-avant-leur-combat-de-noel-20261224",
+          "publishedAt": "2026-12-24T07:00:00.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2055_crop/2026/12/23/fed414c17ce3adb2b267d585b223f179a6b80471af229355fbd038b25472f2e0.jpg",
+          "photoCredit": "Amr Alfiky/REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport",
+          "everFrontPage": true
         }
       ],
-      "topicId": "7b4d3fe03da4",
-      "titledArticleCount": 4,
-      "section": "world",
+      "topicId": "c2b84134e3c6",
+      "titledArticleCount": 5,
+      "section": "sport",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798066800000,
-          "end": 1798070400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798070400000,
           "end": 1798074000000,
@@ -35962,20 +35565,20 @@
           "end": 1798099200000,
           "counts": {
             "gauche": 0,
-            "centre": 0,
-            "droite": 0
+            "centre": 1,
+            "droite": 1
           },
-          "total": 0
+          "total": 2
         },
         {
           "start": 1798099200000,
           "end": 1798102800000,
           "counts": {
             "gauche": 0,
-            "centre": 0,
+            "centre": 1,
             "droite": 0
           },
-          "total": 0
+          "total": 1
         },
         {
           "start": 1798102800000,
@@ -35992,10 +35595,10 @@
           "end": 1798110000000,
           "counts": {
             "gauche": 0,
-            "centre": 0,
+            "centre": 1,
             "droite": 0
           },
-          "total": 0
+          "total": 1
         },
         {
           "start": 1798110000000,
@@ -36071,21 +35674,21 @@
           "start": 1798135200000,
           "end": 1798138800000,
           "counts": {
-            "gauche": 2,
+            "gauche": 0,
             "centre": 0,
             "droite": 0
           },
-          "total": 2
+          "total": 0
         },
         {
           "start": 1798138800000,
           "end": 1798142400000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
+            "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1798142400000,
@@ -36112,6 +35715,16 @@
           "end": 1798153200000,
           "counts": {
             "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798153200000,
+          "end": 1798156800000,
+          "counts": {
+            "gauche": 0,
             "centre": 0,
             "droite": 1
           },
@@ -36119,29 +35732,24 @@
         }
       ],
       "summaries": {
-        "gauche": [
-          "Une étude d'Anova évalue à 34 800 le nombre de décès causés par le double séisme du 24 juin à La Guaira.",
-          "Ce chiffre est considérablement supérieur au bilan officiel initial d'environ 6 500 morts."
-        ],
         "centre": [
-          "Le double séisme survenu le 24 juin au Venezuela aurait fait 34 800 morts d'après une étude probabiliste d'un consultant privé.",
-          "Le bilan officiel s'établit de son côté à 6 509 morts selon le gouvernement.",
-          "L'étude du cabinet Anova chiffre également à 20 400 le nombre de blessés."
+          "Le combat de boxe entre Cédric Doumbè et Jake Paul à Dubaï attire un parterre de personnalités internationales.",
+          "La confrontation suscite des débats sur sa légitimité sportive en raison de son enjeu financier et médiatique qualifié de coup de buzz.",
+          "Les deux sportifs multiplient les provocations verbales et les critiques sur leurs compétences respectives avant l'affrontement."
         ],
         "droite": [
-          "Une simulation d'Anova évalue à 34 800 le bilan humain du double séisme de juin.",
-          "Les autorités officielles comptaient 6 500 morts en omettant les disparus.",
-          "L'économiste Omar Zambrano précise qu'il s'agit de l'estimation centrale issue de 5 000 simulations."
+          "Cédric Doumbè a battu Jake Paul par KO au sixième round lors de leur combat de boxe à Dubaï.",
+          "Le combattant français a terrassé son adversaire américain grâce à un crochet du gauche décisif.",
+          "Le clan de Cédric Doumbè souligne l'importance de la guerre de communication menée en coulisses avant cet événement de Noël."
         ]
       },
       "differences": [
-        "La gauche met l'accent sur l'ampleur inédite de la catastrophe par rapport aux chiffres officiels en localisant les effets à La Guaira.",
-        "Le centre insiste sur l'écart global entre l'évaluation du cabinet privé et les données gouvernementales en incluant les données sur les blessés.",
-        "La droite privilégie les détails méthodologiques de l'étude probabiliste et les explications de l'économiste Omar Zambrano sur les simulations."
+        "Le centre insiste sur la controverse médiatique et la dimension de divertissement autour de cet affrontement hors norme.",
+        "La droite se focalise principalement sur le déroulement sportif du combat et la victoire spectaculaire par KO de Cédric Doumbè."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 4,
-      "summarizedAt": "2026-12-24T23:01:57.199Z"
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-25T00:01:42.333Z"
     }
   ]
 }
