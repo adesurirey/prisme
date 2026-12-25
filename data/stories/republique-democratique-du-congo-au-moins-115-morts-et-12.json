@@ -6,6 +6,17 @@
   "storyDay": "2026-12-25",
   "articles": [
     {
+      "id": "88114eb8f466",
+      "outletId": "france-24",
+      "headline": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo",
+      "publishedAt": "2026-12-25T13:32:39.000Z",
+      "imageUrl": "https://s.france24.com/media/display/bd937986-0065-11f2-a67c-dda51d11c6f2/w:1024/p:16x9/FR-20261225-130722-130844-CS.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "0d305d52f5a1",
       "outletId": "mediapart",
       "headline": "En RDC, au moins 115 morts après des pluies diluviennes à Kinshasa",
@@ -98,30 +109,10 @@
     }
   ],
   "topicId": "ca597f88c063",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798113600000,
-      "end": 1798117200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798117200000,
-      "end": 1798120800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798120800000,
       "end": 1798124400000,
@@ -341,26 +332,46 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798200000000,
+      "end": 1798203600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798203600000,
+      "end": 1798207200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Des pluies torrentielles ont frappé Kinshasa en deux vagues successives, d'abord durant la nuit de lundi à mardi puis lors de celle de mercredi à jeudi.",
-      "Le bilan provisoire communiqué par les autorités et le gouverneur Daniel Bumba fait état de 115 morts, 12 disparus et au moins 5 600 foyers touchés.",
-      "Les inondations et les glissements de terrain ont été aggravés par un système de drainage urbain défaillant et des voies d'évacuation obstruées par des immondices.",
-      "Les précipitations ont provoqué le débordement de la rivière Ndjili et de son affluent à travers la capitale congolaise."
+      "Les intempéries survenues à Kinshasa ont causé la mort d'au moins 115 personnes, tandis que 12 autres restent introuvables.",
+      "Mediapart et 20 Minutes soulignent l'urbanisation anarchique de la capitale congolaise comme facteur aggravant des inondations.",
+      "Le Monde précise que le bilan se répartit entre deux épisodes de fortes pluies distincts, frappant cette métropole de 17 millions d'habitants.",
+      "Franceinfo et Le Monde pointent la défaillance des systèmes de drainage, engorgés par les immondices, et le débordement de la rivière Ndjili."
     ],
     "centre": [
-      "La mégalopole de Kinshasa a subi des pluies diluviennes meurtrières dans la nuit de mercredi à jeudi.",
-      "Le dernier bilan officiel fait état d'au moins 115 personnes décédées et de 12 disparus.",
-      "Les autorités locales pointent l'absence d'entretien des caniveaux, le manque d'infrastructures et une urbanisation anarchique."
+      "Les autorités de la République démocratique du Congo font état de 115 décès et 12 disparus à la suite de pluies torrentielles à Kinshasa.",
+      "Plusieurs médias rappellent que la catastrophe a été amplifiée par l'absence d'entretien des caniveaux et un déficit criant d'infrastructures.",
+      "La Croix situe l'annonce officielle de ce bilan dans la nuit de mercredi à jeudi 25 décembre."
     ]
   },
   "differences": [
-    "Les médias de gauche détaillent la chronologie des vagues successives de précipitations et l'impact précis sur les foyers ainsi que sur la rivière Ndjili.",
-    "Les médias centristes se concentrent sur le bilan humain global et soulignent l'urbanisation anarchique ainsi que le manque d'infrastructures de la capitale."
+    "La gauche met fortement l'accent sur les défaillances structurelles locales, en insistant sur l'urbanisation anarchique et les réseaux de drainage bouchés par les immondices.",
+    "Le centre adopte un compte rendu factuel calqué sur les annonces des autorités congolaises, tout en mentionnant les causes infrastructurelles de la catastrophe."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-25T11:01:32.405Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2026-12-25T14:01:37.657Z"
 }

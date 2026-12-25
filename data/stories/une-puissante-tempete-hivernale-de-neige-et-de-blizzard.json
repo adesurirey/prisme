@@ -1,10 +1,22 @@
 {
   "id": "a2a27c46e510",
   "slug": "une-puissante-tempete-hivernale-de-neige-et-de-blizzard",
-  "title": "Une tempête de neige et de blizzard perturbe les déplacements de Noël aux États-Unis",
+  "title": "Une tempête de neige, de vent et de pluies torrentielles perturbe les fêtes de Noël aux États-Unis",
   "createdAt": "2026-12-24T19:01:38.988Z",
   "storyDay": "2026-12-24",
   "articles": [
+    {
+      "id": "ac9132bf3ccb",
+      "outletId": "le-monde",
+      "headline": "Aux Etats-Unis, neige, vent et pluies torrentielles perturbent les transports et les fêtes de fin d’année",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html",
+      "publishedAt": "2026-12-25T13:44:01.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/24/407/0/5620/2810/644/322/60/0/1fa4c7b_ftp-1-07igiak6l2fz-afp-e3db3qy.jpg",
+      "photoCredit": "CHARLY TRIBALLEAU/AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "6b116f00ef29",
       "outletId": "ouest-france",
@@ -131,20 +143,10 @@
     }
   ],
   "topicId": "2776c108aa2a",
-  "titledArticleCount": 9,
+  "titledArticleCount": 12,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798117200000,
-      "end": 1798120800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798120800000,
       "end": 1798124400000,
@@ -374,31 +376,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798203600000,
+      "end": 1798207200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "De violentes intempéries combinant neige, vent et pluies torrentielles frappent les États-Unis à la veille des fêtes.",
-      "Le nord-ouest du pays et le Midwest subissent d'importantes chutes de neige et du blizzard tandis que l'est reçoit des pluies intenses.",
-      "Plus de 226 000 foyers sont privés d'électricité et les déplacements restent extrêmement difficiles dans plusieurs régions."
+      "Les fêtes de fin d'année aux États-Unis subissent des perturbations majeures en raison de tempêtes combinant neige, vents violents et pluies torrentielles.",
+      "Le trafic aérien et routier est fortement touché, avec des centaines de vols annulés malgré une affluence record attendue par le ministère des Transports.",
+      "Plus de 226 000 foyers et entreprises se sont retrouvés privés d'électricité dans les régions touchées, notamment le Midwest et le Nord-Ouest."
     ],
     "centre": [
-      "Une puissante tempête hivernale perturbe massivement les déplacements et les festivités de Noël à travers le territoire américain.",
-      "Des centaines de vols sont annulés ou retardés, laissant des milliers de voyageurs bloqués dans les aéroports.",
-      "Plus de 120 000 foyers se retrouvent sans électricité et plusieurs routes sont fermées en raison des conditions météorologiques."
+      "Une puissante tempête hivernale s'abat sur le territoire américain à l'approche de Noël, provoquant d'importantes intempéries.",
+      "Plusieurs milliers de vols ont été annulés ou retardés, semant le chaos dans les transports et bloquant de nombreux voyageurs.",
+      "Des dizaines de milliers de foyers subissent des coupures d'électricité et des axes routiers sont fermés dans les zones touchées."
     ],
     "droite": [
-      "Les États-Unis font face à de violentes intempéries associant plus de 30 cm de neige et des inondations dans le centre du pays.",
-      "Le trafic aérien est lourdement perturbé avec plus de 7 000 vols retardés ou annulés dès le jeudi 24 décembre.",
-      "Des pannes de courant affectent de nombreux foyers et de nombreux voyageurs se retrouvent bloqués pendant la période de forte affluence des fêtes."
+      "Les États-Unis font face à de violentes intempéries combinant plus de 30 cm de neige et des inondations massives pendant le week-end de Noël.",
+      "Le trafic aérien est fortement perturbé avec plus de 7 000 vols retardés ou annulés, laissant de nombreux voyageurs bloqués dans les aéroports.",
+      "Des pannes de courant affectent des milliers de foyers, compliquant les réunions familiales durant l'une des périodes les plus chargées de l'année."
     ]
   },
   "differences": [
-    "La gauche insiste sur la configuration géographique du phénomène en soulignant la division du pays entre neige au nord-ouest et pluies dans l'est.",
-    "Le centre adopte une couverture factuelle centrée sur le bilan logistique immédiat, en détaillant le nombre précis de vols touchés et de foyers privés d'électricité.",
-    "La droite met l'accent sur la violence spectaculaire des intempéries en combinant données chiffrées sur la neige et citations textuelles en anglais pour dramatiser le chaos du trafic."
+    "La gauche insiste sur les bilans chiffrés des coupures de courant et l'ampleur des perturbations logistiques communiquée par le ministère.",
+    "Le centre adopte un traitement factuel centré sur le nombre de vols annulés, les alertes météo et la désorganisation générale des déplacements.",
+    "La droite dramatise davantage la situation en mettant en avant les volumes de neige, les inondations et le chaos dans les aéroports avec des chiffres élevés de vols supprimés."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 9,
-  "summarizedAt": "2026-12-25T12:01:32.427Z"
+  "summarizedArticleCount": 12,
+  "summarizedAt": "2026-12-25T14:01:37.657Z"
 }
