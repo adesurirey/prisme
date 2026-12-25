@@ -1,10 +1,34 @@
 {
   "id": "7b85552d9908",
   "slug": "une-mere-et-son-enfant-de-six-ans-sont-grievement-blesses-apres",
-  "title": "Une mère et son enfant de six ans sont grièvement blessés après avoir été percutés par deux trains à Bernay",
+  "title": "En Normandie, une mère et son enfant de six ans sont grièvement blessés après avoir été percutés par deux trains à Bernay",
   "createdAt": "2026-12-25T19:01:34.927Z",
   "storyDay": "2026-12-25",
   "articles": [
+    {
+      "id": "1acbef7e9528",
+      "outletId": "tf1-info",
+      "headline": "Eure : un enfant de six ans et sa mère grièvement blessés après avoir été percutés par deux trains",
+      "url": "https://www.tf1info.fr/justice-faits-divers/eure-un-enfant-de-six-ans-et-sa-mere-grievement-blesses-apres-avoir-ete-percutes-par-deux-trains-2484903.html",
+      "publishedAt": "2026-12-25T22:24:52.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/720/480/pompiers-france-ef524d-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "8afcfd645e3b",
+      "outletId": "le-figaro",
+      "headline": "Eure : un garçon de six ans et sa mère grièvement blessés après avoir été percutés successivement par deux trains",
+      "url": "https://www.lefigaro.fr/faits-divers/eure-un-garcon-de-six-ans-et-sa-mere-grievement-blesses-apres-avoir-ete-percutes-successivement-par-deux-trains-20261225",
+      "publishedAt": "2026-12-25T22:02:34.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/25/5974c3a741b7cb8b0cec8949f08c52015b3883253c4e0fa1f73553dcd89cc155.jpg",
+      "photoCredit": "Jerome / ADOBE STOCK",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
     {
       "id": "c5fba50be036",
       "outletId": "le-parisien",
@@ -52,7 +76,7 @@
     }
   ],
   "topicId": "7b85552d9908",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -292,28 +316,34 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 2
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Un garçon âgé de six ans et sa mère ont été heurtés par deux rames ferroviaires distinctes à Bernay.",
-      "Les deux victimes se trouvent en urgence absolue après ce dramatique accident survenu un 25 décembre.",
-      "La collision a entraîné une interruption totale du trafic de la SNCF entre les gares de Bernay et de Lisieux."
+      "Un enfant de six ans et sa mère ont été percutés par deux trains vendredi 25 décembre 2026 sur les voies à Bernay, dans l'Eure.",
+      "Les deux victimes ont été prises en charge en urgence absolue.",
+      "L'accident a entraîné une interruption totale du trafic de la SNCF entre Bernay et Lisieux."
     ],
     "centre": [
-      "Une mère et son enfant de six ans ont été gravement blessés après avoir été percutés par deux trains à Bernay.",
-      "L'accident s'est produit sur la ligne ferroviaire reliant Paris, Caen et Cherbourg, entraînant une interruption de la circulation.",
-      "Les circonstances exactes de ces collisions demeurent pour l'instant inconnues et des investigations sont en cours."
+      "Une mère et son garçon de six ans ont été grièvement blessés après avoir été heurtés par deux trains circulant en sens opposé près de la gare de Bernay.",
+      "BFMTV précise que l'enfant puis sa mère ont été touchés par deux trains différents.",
+      "Les victimes ont été évacuées vers le CHU de Rouen en urgence absolue et les circonstances de l'accident demeurent pour l'instant indéterminées."
+    ],
+    "droite": [
+      "Une femme et son enfant de six ans ont subi de graves blessures après avoir été percutés successivement par deux trains à proximité de la gare de Bernay dans l'Eure.",
+      "Le Figaro précise que les victimes ont été hospitalisées au CHU de Rouen en urgence absolue.",
+      "Les autorités enquêtent pour faire la lumière sur les causes exactes de l'accident survenu sur la ligne Paris-Caen-Cherbourg."
     ]
   },
   "differences": [
-    "La gauche met particulièrement l'accent sur l'état de santé critique des victimes, qualifié d'urgence absolue, ainsi que sur l'arrêt immédiat des liaisons ferroviaires locales.",
-    "Le centre privilégie une description factuelle des faits en précisant l'axe ferroviaire concerné et l'ouverture d'investigations pour comprendre les circonstances du drame."
+    "La gauche met l'accent sur les perturbations immédiates du trafic ferroviaire et la date précise des faits.",
+    "Le centre adopte une approche factuelle globale en insistant sur le flou entourant le déroulement de la collision.",
+    "La droite privilégie un récit centré sur la chronologie directe du choc successif des deux trains."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-25T22:01:33.832Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-25T23:01:29.149Z"
 }
