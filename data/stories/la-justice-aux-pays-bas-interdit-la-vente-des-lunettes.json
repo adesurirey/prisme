@@ -1,10 +1,21 @@
 {
   "id": "029520dd20b5",
   "slug": "la-justice-aux-pays-bas-interdit-la-vente-des-lunettes",
-  "title": "La justice aux Pays-Bas interdit la vente des lunettes connectées de Meta pour atteinte à la vie privée",
+  "title": "Aux Pays-Bas, la justice interdit la vente des lunettes connectées de Meta pour atteinte à la vie privée",
   "createdAt": "2026-12-24T18:01:41.042Z",
   "storyDay": "2026-12-24",
   "articles": [
+    {
+      "id": "04ccf5d16f0b",
+      "outletId": "la-croix",
+      "headline": "Aux Pays-Bas, les lunettes connectées de Meta interdites à la vente",
+      "url": "https://www.la-croix.com/international/aux-pays-bas-les-lunettes-connectees-de-meta-interdites-a-la-vente-20261225",
+      "publishedAt": "2026-12-25T14:35:08.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/25/2622251-les-lunettes-de-meta-fabriquees-en-partenariat-ave.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
     {
       "id": "dd38efee2301",
       "outletId": "tf1-info",
@@ -41,30 +52,10 @@
     }
   ],
   "topicId": "029520dd20b5",
-  "titledArticleCount": 3,
-  "section": "society",
+  "titledArticleCount": 4,
+  "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798117200000,
-      "end": 1798120800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798120800000,
-      "end": 1798124400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798124400000,
       "end": 1798128000000,
@@ -284,25 +275,43 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798203600000,
+      "end": 1798207200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798207200000,
+      "end": 1798210800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le tribunal d'Amsterdam a prononcé l'interdiction de commercialisation des lunettes connectées de Meta sur le territoire néerlandais.",
-      "La juridiction qualifie ces dispositifs d'intrusions illicites à grande échelle dans la vie privée.",
-      "Le Parisien souligne la sévérité de cette décision face à la facilité de filmer des individus à leur insu."
+      "Un tribunal néerlandais a interdit la vente des lunettes connectées de Meta, estimant que la présence d'une caméra présente un risque excessif de captation d'images à l'insu des passants.",
+      "La décision de justice prévoit des sanctions financières pour Meta en cas de non-conformité, tandis que la France mène également des investigations similaires sur ces pratiques."
     ],
     "droite": [
-      "La justice néerlandaise a interdit la vente des lunettes équipées de caméra développées par Meta.",
-      "Le Figaro qualifie cette décision de mesure la plus stricte jamais prononcée en Europe pour freiner l'expansion de ces équipements.",
-      "L'usage de ces lunettes pour filmer des personnes à leur insu est directement mis en cause par le tribunal."
+      "La justice néerlandais a prononcé l'interdiction de commercialisation des lunettes connectées de Meta en raison des risques graves d'atteinte à la vie privée.",
+      "Cette mesure judiciaire constitue la sanction la plus rigoureuse adoptée en Europe pour freiner la diffusion de ces équipements dotés de caméras."
     ]
   },
   "differences": [
-    "Le camp du centre qualifie la décision d'intrusions illicites à grande échelle et détaille les aspects juridiques de l'interdiction.",
-    "Le camp de droite insiste sur le caractère inédit et le plus strict de cette mesure en Europe pour stopper l'expansion des caméras."
+    "Le camp centre privilégie une approche factuelle en détaillant l'impact juridique et les enquêtes parallèles menées en France.",
+    "Le camp droite qualifie la décision de mesure la plus stricte prise à l'échelle européenne pour contrer l'expansion de ces dispositifs."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-25T13:01:29.132Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-25T15:01:36.301Z"
 }
