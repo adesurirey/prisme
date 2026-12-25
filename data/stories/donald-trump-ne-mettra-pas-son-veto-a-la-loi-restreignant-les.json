@@ -6,6 +6,17 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "88ed5a93b7e5",
+      "outletId": "challenges",
+      "headline": "Restriction des exportations de puces : dans le sillon du scandale Nvidia, Donald Trump n’utilisera pas son « veto de poche »",
+      "url": " https://www.challenges.fr/entreprise/tech-numerique/restriction-des-exportations-de-puces-dans-le-sillon-du-scandale-nvidia-donald-trump-nutilisera-pas-son-veto-de-poche_647791 ",
+      "publishedAt": "2026-12-25T11:19:00.000Z",
+      "imageUrl": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66934.HR_1.jpg%3FVersionId%3DpJmqGHAphsY4Frd7a0sbFOiw1p_yv8gS",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "50a9991bb82f",
       "outletId": "le-parisien",
       "headline": "Restreindre les exportations de puces américaines ? Trump ne s’y opposera pas, même si cette loi « peut provoquer beaucoup de problèmes » selon lui",
@@ -54,30 +65,10 @@
     }
   ],
   "topicId": "cdf567eab083",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798106400000,
-      "end": 1798110000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798110000000,
-      "end": 1798113600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798113600000,
       "end": 1798117200000,
@@ -297,24 +288,43 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798192800000,
+      "end": 1798196400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798196400000,
+      "end": 1798200000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Donald Trump a confirmé qu'il promulguerait la loi adoptée par le Congrès.",
-      "Le président américain a levé le doute après avoir longuement exprimé des réserves sur ce texte."
+      "Donald Trump a confirmé qu'il promulguerait la loi adoptée par le Congrès sur les puces électroniques.",
+      "Le président américain a levé le doute après avoir longtemps émis des doutes sur ce texte."
     ],
     "centre": [
-      "Donald Trump a annoncé jeudi 24 décembre qu'il ne mettrait pas son veto à la loi restreignant les exportations de puces.",
-      "Le président américain a estimé que le texte voté par le Congrès « peut provoquer beaucoup de problèmes ».",
-      "La loi adoptée fait peser le risque d'une riposte de Pékin."
+      "Donald Trump a annoncé jeudi 24 décembre qu'il ne mettrait pas son veto à la loi restreignant les exportations de puces américaines.",
+      "Le chef de l'État a validé cette mesure bipartisane malgré ses craintes concernant une potentielle guerre commerciale et une riposte de Pékin."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la levée des doutes concernant la décision du président américain face au texte voté.",
-    "Le centre insiste sur les critiques formulées par Donald Trump à l'égard de la loi et sur les risques géopolitiques avec Pékin."
+    "Le camp gauche, représenté par Le Monde, met l'accent sur la levée des doutes et l'historique des réserves émises par le président américain.",
+    "Le camp centre insiste sur la décision officielle de Donald Trump de ne pas recourir à son veto le 24 décembre, en soulignant ses avertissements quant aux risques de tensions commerciales avec la Chine."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-25T09:01:32.938Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-25T13:01:29.132Z"
 }

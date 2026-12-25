@@ -6,6 +6,28 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "f68ed996f3f6",
+      "outletId": "bfmtv",
+      "headline": "\"On a frôlé un drame\", souligne le maire d'Anglet après qu'une vague a blessé des promeneurs",
+      "url": "https://www.bfmtv.com/meteo/video-on-a-frole-un-drame-souligne-le-maire-d-anglet-apres-qu-une-vague-a-blesse-des-promeneurs_VN-202612250185.html",
+      "publishedAt": "2026-12-25T12:00:24.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dPITSTDXfJe2fRVwPoWh0O4SU_A=/0x0:1280x720/800x0/images/On-a-frole-un-drame-souligne-le-maire-d-Anglet-apres-qu-une-vague-a-blesse-des-promeneurs-2407256.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "407bbec3fc31",
+      "outletId": "bfmtv",
+      "headline": "Une vague surprend des promeneurs et blesse légèrement 5 personnes à Anglet, dans le Pays basque",
+      "url": "https://www.bfmtv.com/police-justice/video-une-vague-surprend-des-promeneurs-et-blesse-legerement-5-personnes-a-anglet-dans-le-pays-basque_VN-202612250181.html",
+      "publishedAt": "2026-12-25T11:42:16.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/a4z4nWwzZDd2RiGuyGFZjJp0WLw=/0x0:1280x720/800x0/images/Une-vague-surprend-des-promeneurs-et-blesse-legerement-5-personnes-a-Anglet-dans-le-Pays-basque-2407250.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "fc86a3aed3c2",
       "outletId": "liberation",
       "headline": "«On s’est tous retrouvés sous l’eau» : une vague hors norme emporte 17 personnes à Anglet",
@@ -50,20 +72,10 @@
     }
   ],
   "topicId": "f89e336b5a0a",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798113600000,
-      "end": 1798117200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798117200000,
       "end": 1798120800000,
@@ -289,7 +301,17 @@
       "end": 1798200000000,
       "counts": {
         "gauche": 1,
-        "centre": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
+    },
+    {
+      "start": 1798200000000,
+      "end": 1798203600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
         "droite": 0
       },
       "total": 1
@@ -297,21 +319,21 @@
   ],
   "summaries": {
     "gauche": [
-      "Une vague qualifiée de monstrueuse par le maire et provoquée par la tempête Diane a touché l'esplanade des Gascons le 24 décembre.",
-      "Dix-sept personnes ont été emportées par l'eau et cinq blessés ont été dénombrés parmi les victimes.",
-      "Franceinfo précise que quinze individus ont été légèrement blessés, incluant un nourrisson âgé de trois semaines pris en charge par les secours."
+      "Une vague qualifiée de monstrueuse et provoquée par la tempête Diane a surpris 17 personnes sur l'esplanade des Gascons à Anglet.",
+      "Cinq personnes ont été blessées lors de cet événement, et franceinfo précise qu'un nourrisson de trois semaines figure parmi les victimes prises en charge.",
+      "Le maire de la commune a souligné la violence de la lame qui a emporté les promeneurs sous l'eau."
     ],
     "centre": [
-      "Une vague submersive et violente a surpris des promeneurs et happé une quinzaine ou dix-sept personnes le jeudi 24 décembre à Anglet.",
-      "Le phénomène est passé au-dessus d'un parapet sur le front de mer basque.",
-      "Cinq personnes ont été blessées lors de cet incident qualifié de leçon pour tout le monde."
+      "Une violente vague submersive est passée au-dessus d'un parapet à Anglet, surprenant plus d'une dizaine de promeneurs le 24 décembre.",
+      "Le maire de la ville a déclaré qu'un drame avait été frôlé et a qualifié l'incident de leçon pour tout le monde.",
+      "Cinq personnes ont été légèrement blessées selon les bilans rapportés par Le Parisien et BFMTV."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur l'origine météorologique de la vague via la tempête Diane et intègre le détail spécifique concernant le nourrisson blessé.",
-    "Le centre insiste sur la description visuelle et topographique de la vague submersive franchissant le parapet du front de mer d'Anglet."
+    "La gauche privilégie un récit dramatique et imagé en qualifiant la lame de monstrueuse et en mentionnant la présence d'un nourrisson parmi les victimes.",
+    "Le centre adopte un ton plus neutre et institutionnel en insistant sur le dépassement du parapet et les déclarations préventives du maire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-25T12:01:32.427Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-25T13:01:29.132Z"
 }
