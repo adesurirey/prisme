@@ -6,6 +6,39 @@
   "storyDay": "2026-12-23",
   "articles": [
     {
+      "id": "2bef52d511f8",
+      "outletId": "bfmtv",
+      "headline": "Guerre en Ukraine: dernières heures de trêve entre Moscou et Kiev après une nuit de Noël globalement calme",
+      "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-dernieres-heures-de-treve-entre-moscou-et-kiev-apres-une-nuit-de-noel-globalement-calme_AD-202612250067.html",
+      "publishedAt": "2026-12-25T06:24:34.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/VaMAnZGZDcN4OFH5nva4-npQ6qg=/0x106:2048x1258/800x0/images/Messe-du-reveillon-de-Noel-au-monastere-Saint-Michel-au-Dome-d-Or-de-Kiev-le-24-decembre-2026-2407158.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "dffa6bd9881a",
+      "outletId": "france-24",
+      "headline": "Guerre en Ukraine en direct : au moins quatre blessés à Zaporijjia en 24 heures malgré la trêve",
+      "url": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
+      "publishedAt": "2026-12-25T06:17:11.000Z",
+      "imageUrl": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
+      "frontPage": false,
+      "kind": "live",
+      "section": "world"
+    },
+    {
+      "id": "708c08cf9c2c",
+      "outletId": "rfi",
+      "headline": "EN DIRECT - Guerre en Ukraine: second jour de la trêve de Noël globalement respecté par Kiev et Moscou",
+      "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+      "publishedAt": "2026-12-25T06:15:13.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
+      "frontPage": false,
+      "kind": "live",
+      "section": "world"
+    },
+    {
       "id": "6b597012ed24",
       "outletId": "tf1-info",
       "headline": "EN DIRECT - Guerre en Ukraine : le cessez-le-feu entre Kiev et Moscou globalement respecté",
@@ -589,7 +622,7 @@
       "url": "https://www.20minutes.fr/monde/ukraine/4271935-20261224-direct-guerre-ukraine-cessez-feu-respecte-nuit-treve-reste-fragile?at_medium=display&at_campaign=149",
       "publishedAt": "2026-12-24T06:07:04.000Z",
       "imageUrl": "https://img.20mn.fr/bPE0OIQVR-COHOEm6tkRwik/1200x768_les-pompiers-combattent-un-incendie-dans-un-bureau-de-la-croix-rouge-apres-une-frappe-de-drone-russe-dans-le-centre-de-kiev-en-ukraine-le-mercredi-23-decembre-2026-ap-photo-danylo-antoniuk-xel115-26357571462871-2612232056",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "world",
       "everFrontPage": true
@@ -1498,6 +1531,16 @@
         "droite": 1
       },
       "total": 4
+    },
+    {
+      "start": 1798178400000,
+      "end": 1798182000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 3,
+        "droite": 0
+      },
+      "total": 3
     }
   ],
   "summaries": {
