@@ -17,6 +17,17 @@
       "section": "science"
     },
     {
+      "id": "020269bac3ba",
+      "outletId": "cnews",
+      "headline": "L'accès au site de télépaiement des contraventions suspendu en raison d'une cyberattaque suspectée",
+      "url": "https://www.cnews.fr/france/2026-12-24/lacces-au-site-de-telepaiement-des-contraventions-suspendu-en-raison-dune",
+      "publishedAt": "2026-12-24T22:36:39.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/sans_titre_19_6b2d908747f2e.jpg?itok=SQobTlDi",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "d57c9efcb2cc",
       "outletId": "le-parisien",
       "headline": "Amendes.gouv.fr : le paiement en ligne suspendu après une revendication de piratage, le ministère de l’Intérieur lance des investigations",
@@ -88,7 +99,7 @@
     }
   ],
   "topicId": "12d2bb47f93a",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -328,34 +339,34 @@
       "counts": {
         "gauche": 0,
         "centre": 2,
-        "droite": 0
+        "droite": 1
       },
-      "total": 2
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Le site amendes.gouv.fr a interrompu son service de paiement des contraventions en raison d'une suspicion de cyberattaque visant l'Antai.",
-      "Le ministère de l'Intérieur indique qu'aucune information personnelle ne serait compromise, bien que des investigations soient en cours.",
-      "Jusqu'à 2,7 millions de références de contraventions pourraient être concernées par cette fuite potentielle de données.",
-      "Le parquet de Paris a confirmé la compromission de données liées à l'agence basée à Rennes."
+      "Le service de paiement en ligne des amendes géré par l'Antai a été suspendu ce jeudi 24 décembre par le ministère de l'Intérieur à titre conservatoire.",
+      "Cette décision fait suite à une suspicion de cyberattaque et de fuite de données.",
+      "Selon franceinfo et Ouest-France, jusqu'à 2,7 millions de références de contraventions pourraient être concernées par cet accès non autorisé."
     ],
     "centre": [
-      "Le portail officiel de règlement des amendes a suspendu ses transactions en ligne après une revendication de piratage.",
-      "Les services de l'État mènent des investigations pour évaluer l'impact exact sur l'Agence nationale de traitement automatisé des infractions.",
-      "Ouest-France précise que l'établissement public basé à Rennes est directement touché et que le parquet de Paris confirme la compromission."
+      "Le site amendes.gouv.fr a été momentanément suspendu par mesure de précaution ce jeudi 24 décembre en raison d'une suspicion de cyberattaque.",
+      "Le ministère de l'Intérieur a assuré qu'aucune donnée personnelle n'est concernée et que les informations sont abritées par le prestataire de l'Antai.",
+      "Des investigations ont été lancées et un dépôt de planite doit être effectué."
     ],
     "droite": [
-      "Le système de télépaiement des contraventions a été mis à l'arrêt à titre conservatoire suite à une cyberattaque probable.",
-      "Le ministère de l'Intérieur précise que les données concernées sont hébergées par un prestataire externe et non sur l'infrastructure propre de l'Antai."
+      "Le service de télépaiement des contraventions de l'Antai a été suspendu ce jeudi soir en raison d'une cyberattaque suspectée, en pleine veille de Noël.",
+      "Le ministère de l'Intérieur a pris cette mesure à titre conservatoire tout en précisant que les données sont protégées chez le prestataire de l'agence.",
+      "Beauvau a indiqué qu'aucune donnée personnelle n'est touchée et qu'une plainte sera déposée."
     ]
   },
   "differences": [
-    "La gauche insiste sur l'ampleur potentielle du volume de dossiers exposés et la confirmation officielle du parquet de Paris.",
-    "Le centre adopte une approche factuelle globale en privilégiant le déroulement chronologique des mesures de suspension prises par l'administration.",
-    "La droite focalise son traitement sur les aspects techniques de l'hébergement externe des données et les mesures conservatoires du ministère."
+    "La gauche insiste sur l'ampleur potentielle de la fuite en mentionnant le chiffre de 2,7 millions de contraventions potentiellement exposées.",
+    "Le centre livre un compte-rendu factuel et institutionnel centré sur les mesures de précaution prises par le ministère de l'Intérieur.",
+    "La droite souligne le timing particulier de l'incident survenu la veille de Noël tout en insistant sur le fait qu'aucune donnée personnelle n'a été compromise."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-24T22:01:34.019Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-25T01:01:31.783Z"
 }
