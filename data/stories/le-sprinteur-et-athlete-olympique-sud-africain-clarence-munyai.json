@@ -6,6 +6,17 @@
   "storyDay": "2026-12-25",
   "articles": [
     {
+      "id": "5fe821d123e9",
+      "outletId": "tf1-info",
+      "headline": "Athlétisme : mort à 28 ans du recordman sud-africain du 200 m",
+      "url": "https://www.tf1info.fr/sport/athletisme-mort-a-28-ans-du-recordman-sud-africain-du-200-m-2484862.html",
+      "publishedAt": "2026-12-25T17:49:52.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/693/clarence-munyai-athletisme-2018-14b738-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "5bfbc7d8f096",
       "outletId": "le-parisien",
       "headline": "« Profondément dévastés », les proches du sprinteur Clarence Munyai annoncent sa mort à 28 ans",
@@ -30,30 +41,10 @@
     }
   ],
   "topicId": "a619f3d0c6eb",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798128000000,
-      "end": 1798131600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798131600000,
-      "end": 1798135200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798135200000,
       "end": 1798138800000,
@@ -273,20 +264,47 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798214400000,
+      "end": 1798218000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798218000000,
+      "end": 1798221600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le sprinteur sud-africain Clarence Munyai est décédé à l'âge de 28 ans.",
-      "Ses proches ont partagé leur profonde tristesse suite à cette disparition.",
-      "Ancien champion national du 200 mètres, il avait notamment pris part aux Jeux olympiques.",
-      "Il avait également participé aux Enhanced Games, une compétition autorisant l'usage de substances d'amélioration des performances."
+      "Le sprinteur sud-africain Clarence Munyai est décédé jeudi à l'âge de 28 ans.",
+      "Il détenait le record national du 200 mètres et avait été médaillé de bronze aux Championnats d'Afrique de 2022.",
+      "L'athlète avait pris part aux Jeux olympiques de Rio en 2016 et de Tokyo en 2021.",
+      "Ses proches ont annoncé la nouvelle en se déclarant profondément dévastés.",
+      "Ouest-France précise qu'il avait participé aux Enhanced Games, une compétition autorisant l'utilisation de substances d'amélioration des performances."
+    ],
+    "droite": [
+      "TF1 Info rapporte le décès à 28 ans de Clarence Munyai, recordman sud-africain du 200 m, survenu jeudi.",
+      "Le média rappelle son parcours olympique aux Jeux de Rio en 2016 et de Tokyo en 2021.",
+      "Il mentionne également sa médaille de bronze obtenue lors des Championnats d'Afrique en 2022."
     ]
   },
   "differences": [
-    "Le camp central couvre le décès de l'athlète Clarence Munyai en rappelant son parcours olympique, ses titres nationaux ainsi que sa participation controversée aux Enhanced Games autorisant le dopage."
+    "Le camp centre, à travers Le Parisien et Ouest-France, insiste sur l'aspect humain avec la déclaration des proches et apporte une information singulière concernant la participation du sprinteur aux Enhanced Games.",
+    "Le camp droite, représenté par TF1 Info, se focalise strictement sur le parcours sportif et les records officiels de l'athlète sans mentionner les controverses ni les déclarations de son entourage."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-25T15:01:36.301Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-25T18:01:36.800Z"
 }

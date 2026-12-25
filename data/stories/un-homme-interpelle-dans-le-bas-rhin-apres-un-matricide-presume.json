@@ -6,6 +6,17 @@
   "storyDay": "2026-12-25",
   "articles": [
     {
+      "id": "7aa498a09be9",
+      "outletId": "bfmtv",
+      "headline": "Un homme, soupçonné d'avoir tué sa mère, interpellé dans le Bas-Rhin",
+      "url": "https://www.bfmtv.com/alsace/bas-rhin/un-homme-soupconne-d-avoir-tue-sa-mere-interpelle-dans-le-bas-rhin_AD-202612250253.html",
+      "publishedAt": "2026-12-25T17:30:51.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/c5RheweutsPGXCi80DKRaDx7HCU=/0x106:2048x1258/800x0/images/Un-vehicule-des-pompiers-a-Grenoble-le-26-aout-2023-2243280.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "c247033d3075",
       "outletId": "cnews",
       "headline": "Bas-Rhin : un homme interpellé pour un matricide présumé",
@@ -54,40 +65,10 @@
     }
   ],
   "topicId": "0dbcc794a98a",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798124400000,
-      "end": 1798128000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798128000000,
-      "end": 1798131600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798131600000,
-      "end": 1798135200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798135200000,
       "end": 1798138800000,
@@ -297,28 +278,64 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798210800000,
+      "end": 1798214400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798214400000,
+      "end": 1798218000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798218000000,
+      "end": 1798221600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Un homme de 35 ans a été interpellé à Wasselonne après la mort de sa mère âgée de 61 ans.",
-      "Le suspect aurait utilisé un couteau de boucher avant de contacter lui-même les gendarmes."
+      "Un homme de 35 ans a été arrêté à Wasselonne, près de Strasbourg.",
+      "Il est soupçonné d'avoir poignardé à mort sa mère âgée de 61 ans avec un couteau de boucher.",
+      "Le suspect a lui-même prévenu les forces de gendarmerie après les faits."
     ],
     "centre": [
-      "Le parquet de Strasbourg a confirmé l'interpellation d'un homme de 35 ans soupçonné de matricide à Wasselonne.",
-      "Le mis en cause souffre de troubles psychiatriques selon les indications fournies ce vendredi."
+      "Un individu a été interpellé dans le Bas-Rhin dans le cadre d'un homicide présumé.",
+      "La victime est une femme de 61 ans découverte sans vie à son domicile.",
+      "Le suspect présente des antécédents psychiatriques et a été admis en milieu hospitalier.",
+      "Le parquet de Strasbourg a communiqué sur l'affaire."
     ],
     "droite": [
-      "Un trentenaire souffrant de troubles psychiatriques a été interpellé à Wasselonne, soupçonné d'avoir tué sa mère à l'arme blanche avec une feuille de boucher.",
-      "Connu pour des antécédents psychiatriques et une précédente irresponsabilité pénale, le suspect a été hospitalisé à la suite de son interpellation."
+      "Les faits se sont déroulés à Wasselonne, à proximité de Strasbourg.",
+      "Le fils de la victime, âgé de 35 ans et vivant sous le même toit, a été interpellé.",
+      "L'arme utilisée serait une feuille de boucher.",
+      "Le mis en cause, qui souffre de troubles psychiatriques et avait déjà été jugé irresponsable, a été hospitalisé.",
+      "Le parquet a ouvert une information judiciaire pour homicide volontaire."
     ]
   },
   "differences": [
-    "La presse de gauche se focalise strictement sur les faits bruts de l'intervention à Wasselonne.",
-    "La presse du centre met en avant l'annonce officielle du parquet de Strasbourg et le profil psychiatrique du suspect.",
-    "La presse de droite insiste lourdement sur les lourds antécédents psychiatriques du suspect et son hospitalisation consécutive."
+    "Le camp gauche se focalise strictement sur les faits bruts et immédiats de l'agression à Wasselonne avec les détails fournis par le journal 20 Minutes.",
+    "Le camp centre adopte une approche factuelle et synthétique en insistant sur l'état de santé du suspect et son hospitalisation.",
+    "Le camp droite fournit le niveau de détail le plus élevé en nommant le lieu exact, l'arme précise mentionnée par les Dernières Nouvelles d'Alsace et la qualification judiciaire retenue par le parquet."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-25T15:01:36.301Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-25T18:01:36.800Z"
 }

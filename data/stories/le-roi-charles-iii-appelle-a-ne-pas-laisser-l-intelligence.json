@@ -6,6 +6,17 @@
   "storyDay": "2026-12-25",
   "articles": [
     {
+      "id": "1719bb14963f",
+      "outletId": "le-parisien",
+      "headline": "Royaume-Uni : le roi Charles III met en garde contre l’intelligence artificielle et appelle à préserver « la lumière de l’humanité »",
+      "url": "https://www.leparisien.fr/international/royaume-uni/royaume-uni-le-roi-charles-iii-met-en-garde-contre-lintelligence-artificielle-et-appelle-a-preserver-la-lumiere-de-lhumanite-25-12-2026-3RB36VBU7ZCFFFLSMNR6T5AOXY.php",
+      "publishedAt": "2026-12-25T18:01:36.800Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "3f13959aa0d6",
       "outletId": "tf1-info",
       "headline": "Dans son message de Noël, le roi Charles III appelle à ne pas laisser l'IA \"éclipser\" notre humanité",
@@ -51,30 +62,10 @@
     }
   ],
   "topicId": "b239b88c7348",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798131600000,
-      "end": 1798135200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798135200000,
-      "end": 1798138800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798138800000,
       "end": 1798142400000,
@@ -294,25 +285,45 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798218000000,
+      "end": 1798221600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798221600000,
+      "end": 1798225200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le roi Charles III a prononcé son traditionnel message de Noël le vendredi 25 décembre depuis sa résidence de Highgrove.",
-      "Il a mis en garde contre les effets des nouvelles technologies, capables selon lui de faire énormément de bien mais aussi beaucoup de mal.",
-      "Le monarque a exhorté à préserver la compassion et la générosité face aux bouleversements de l'intelligence artificielle."
+      "Le roi Charles III a prononcé son message de Noël depuis sa résidence de Highgrove, dans les Cotswolds.",
+      "Le monarque a mis en garde contre la puissance illimitée des technologies, capables du meilleur comme du pire.",
+      "Il a appelé à préserver la compassion et la générosité face aux bouleversements de l'intelligence artificielle."
     ],
     "droite": [
-      "Le souverain britannique a averti contre les risques de voir les évolutions technologiques occulter les valeurs humaines fondamentales.",
-      "Il a souligné le potentiel de révolution du monde que possèdent les technologies, tout en évoquant le contexte d'une année jalonnée d'incidents d'IA.",
-      "TF1 Info précise que le clip vidéo de six minutes ne montre ni le prince Harry ni l'ex-prince Andrew."
+      "Le roi Charles III a mis en garde contre les développements technologiques rapides dotés d'une puissance presque illimitée.",
+      "Il a exhorté à ne pas laisser ces innovations éclipser la lumière de l'humanité dans un message marqué par les cyberattaques de l'année.",
+      "TF1 Info précise que le clip de six minutes met en scène plusieurs membres de la famille royale mais écarte l'ex-prince Andrew et le prince Harry."
     ]
   },
   "differences": [
-    "Le camp centre privilégie la restitution directe des citations morales et spirituelles du souverain sur la compassion.",
-    "Le camp droite élargit la perspective en contextualisant le discours avec les récents incidents technologiques et en incluant des détails sur la composition de la famille royale."
+    "Le camp centre privilégie l'analyse des menaces de l'IA sur la compassion et l'humanité à travers les déclarations du souverain.",
+    "Le camp droite élargit le sujet aux risques de cyberattaques de l'année écoulée et intègre des détails sur la composition de la famille royale dans le clip vidéo selon TF1 Info."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-25T17:01:34.987Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-25T18:01:36.800Z"
 }
