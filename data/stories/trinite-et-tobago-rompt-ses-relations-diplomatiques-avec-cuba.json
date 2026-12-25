@@ -1,10 +1,21 @@
 {
   "id": "6f2ab3ae9423",
   "slug": "trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba",
-  "title": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
+  "title": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba sur fond de pressions américaines",
   "createdAt": "2026-12-25T07:01:33.144Z",
   "storyDay": "2026-12-25",
   "articles": [
+    {
+      "id": "d33863437181",
+      "outletId": "franceinfo",
+      "headline": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
+      "url": "https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-25T07:05:48.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/myncL0hGPJAzCLMniUIowoXwPfg/0x15:1200x690/432x243/filters:format(jpg)/2026/12/25/6b2e15ab0f0e8587003277.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "c010ce2916cb",
       "outletId": "le-parisien",
@@ -24,7 +35,7 @@
       "publishedAt": "2026-12-25T06:39:23.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/25/b9c6f3cff116c380cf0df2068826a7c619b5cf277975da90975d4c510c2b4237.jpg",
       "photoCredit": "YAMIL LAGE / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -42,7 +53,7 @@
     }
   ],
   "topicId": "6f2ab3ae9423",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -280,28 +291,34 @@
       "start": 1798182000000,
       "end": 1798185600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
+    "gauche": [
+      "Trinité-et-Tobago met fin à ses liens diplomatiques avec Cuba.",
+      "La Havane qualifie immédiatement cette décision de « soumission totale à la politique américaine »."
+    ],
     "centre": [
-      "Trinité-et-Tobago a rompu ses relations diplomatiques avec Cuba, une décision perçue comme un possible prélude à une intervention militaire américaine.",
-      "Le gouvernement de Trinité-et-Tobago met fin à plus de cinquante ans de liens diplomatiques avec La Havane, s'inscrivant dans le sillage de la Colombie."
+      "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba, plus de cinquante ans après leur établissement.",
+      "Le Parisien s'interroge sur une éventuelle intervention militaire des États-Unis suite à cette rupture.",
+      "Cette décision intervient après une démarche similaire de la Colombie et suscite de vives critiques de Cuba qui dénonce une « soumission totale à la politique américaine »."
     ],
     "droite": [
-      "Trinité-et-Tobago met un terme à ses relations diplomatiques avec le gouvernement communiste de Cuba.",
-      "Cette rupture diplomatique intervient après que la Colombie, autre proche alliée de Washington, a également rompu ses liens avec l'île en décembre."
+      "Trinité-et-Tobago met un terme à ses relations diplomatiques avec La Havane.",
+      "Le Figaro rappelle que cette rupture survient après que la Colombie, autre proche alliée des États-Unis, a également coupé ses liens avec le gouvernement communiste de l'île en décembre."
     ]
   },
   "differences": [
-    "Le camp centre met en avant la perspective d'une potentielle escalade militaire américaine dans la région suite à cette rupture.",
-    "Le camp droite insiste sur la nature communiste du régime cubain et rapproche cette décision de celle prise par la Colombie."
+    "La gauche se focalise principalement sur la réaction immédiate de La Havane qui dénonce l'influence américaine.",
+    "Le centre élargit la perspective en s'interrogeant sur les conséquences géopolitiques plus larges, notamment une possible intervention militaire des États-Unis.",
+    "La droite contextualise l'événement en soulignant le précédent colombien et la nature communiste du gouvernement cubain."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-25T07:01:33.144Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-25T08:01:56.609Z"
 }
