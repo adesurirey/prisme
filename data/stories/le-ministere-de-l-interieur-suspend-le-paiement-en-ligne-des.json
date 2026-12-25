@@ -6,6 +6,16 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "8d7a6ae257e6",
+      "outletId": "liberation",
+      "headline": "Suspicion de cyberattaque contre le site de télépaiement des amendes, l’accès à la plateforme suspendu",
+      "url": "https://www.liberation.fr/economie/economie-numerique/suspicion-de-cyberattaque-contre-le-site-de-telepaiement-des-amendes-lacces-a-la-plateforme-suspendu-20261225_OAML32H5AJAGDP7QOMLC6HROD4/",
+      "publishedAt": "2026-12-25T08:30:37.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "381bacaefb5e",
       "outletId": "la-croix",
       "headline": "Cyberattaque : le système de paiement des amendes inaccessible",
@@ -110,20 +120,10 @@
     }
   ],
   "topicId": "12d2bb47f93a",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798099200000,
-      "end": 1798102800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798102800000,
       "end": 1798106400000,
@@ -353,31 +353,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798185600000,
+      "end": 1798189200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le service de paiement en ligne des amendes géré par l'Antai a été suspendu ce jeudi 24 décembre par le ministère de l'Intérieur à titre conservatoire.",
-      "Cette décision fait suite à une suspicion de cyberattaque et de fuite de données.",
-      "Selon franceinfo et Ouest-France, jusqu'à 2,7 millions de références de contraventions pourraient être concernées par cet accès non autorisé."
+      "Le site de l'Antai a suspendu son service de télépaiement des amendes à la suite d'une suspicion de cyberattaque.",
+      "Le ministère de l'Intérieur rappelle que les contraventions restent payables par courrier, par serveur vocal interactif, chez les buralistes ou sur les terminaux de la Française des Jeux.",
+      "Franceinfo indique que l'attaque potentielle pourrait concerner jusqu'à 2,7 millions de références d'amendes après une suspicion de fuite de données."
     ],
     "centre": [
-      "Le site amendes.gouv.fr a été momentanément suspendu par mesure de précaution ce jeudi 24 décembre en raison d'une suspicion de cyberattaque.",
-      "Le ministère de l'Intérieur a assuré qu'aucune donnée personnelle n'est concernée et que les informations sont abritées par le prestataire de l'Antai.",
-      "Des investigations ont été lancées et un dépôt de planite doit être effectué."
+      "Le site amendes.gouv.fr a été suspendu à titre conservatoire le jeudi 24 décembre en raison d'une suspicion de cyberattaque.",
+      "Le ministère de l'Intérieur affirme qu'aucune donnée personnelle n'est compromise et que les informations sont hébergées par le prestataire de l'Antai.",
+      "Ouest-France précise que l'agence nationale basée à Rennes est touchée et que le parquet de Paris confirme la compromission des données."
     ],
     "droite": [
-      "Le service de télépaiement des contraventions de l'Antai a été suspendu ce jeudi soir en raison d'une cyberattaque suspectée, en pleine veille de Noël.",
-      "Le ministère de l'Intérieur a pris cette mesure à titre conservatoire tout en précisant que les données sont protégées chez le prestataire de l'agence.",
-      "Beauvau a indiqué qu'aucune donnée personnelle n'est touchée et qu'une plainte sera déposée."
+      "Le service de télépaiement des contraventions (Antai) a été suspendu le 24 décembre à la suite d'une suspicion de cyberattaque.",
+      "Le ministère de l'Intérieur indique qu'un dépôt de plainte sera effectué et qu'aucun accès non autorisé au système d'information n'est avéré à ce stade.",
+      "CNews souligne la coïncidence de cette suspension intervenue la veille de Noël."
     ]
   },
   "differences": [
-    "La gauche insiste sur l'ampleur potentielle de la fuite en mentionnant le chiffre de 2,7 millions de contraventions potentiellement exposées.",
-    "Le centre livre un compte-rendu factuel et institutionnel centré sur les mesures de précaution prises par le ministère de l'Intérieur.",
-    "La droite souligne le timing particulier de l'incident survenu la veille de Noël tout en insistant sur le fait qu'aucune donnée personnelle n'a été compromise."
+    "La gauche insiste sur les alternatives de paiement maintenues pour les usagers et chiffre l'impact potentiel.",
+    "Le centre met l'accent sur les déclarations rassurantes du ministère de l'Intérieur concernant l'absence de compromission des données personnelles.",
+    "La droite pointe la coïncidence calendaire de l'incident survenu la veille de Noël et détaille la configuration technique du prestataire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-25T01:01:31.783Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-25T09:01:32.938Z"
 }

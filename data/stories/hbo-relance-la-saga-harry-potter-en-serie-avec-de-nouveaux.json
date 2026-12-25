@@ -6,6 +6,16 @@
   "storyDay": "2026-12-24",
   "articles": [
     {
+      "id": "ee612425a224",
+      "outletId": "lobs",
+      "headline": "« Harry Potter » relancé en série sur HBO : abracadabra, le sortilège fonctionne !",
+      "url": "https://www.nouvelobs.com/culture/20261225.OBS303165/harry-potter-relance-en-serie-sur-hbo-abracadabra-le-sortilege-fonctionne.html",
+      "publishedAt": "2026-12-25T08:11:40.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "697ee510691c",
       "outletId": "rfi",
       "headline": "«Harry Potter»: regarder la série ou boycotter, le casse-tête des fans",
@@ -51,30 +61,10 @@
     }
   ],
   "topicId": "8edcc0017858",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798095600000,
-      "end": 1798099200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798099200000,
-      "end": 1798102800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798102800000,
       "end": 1798106400000,
@@ -294,29 +284,49 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1798182000000,
+      "end": 1798185600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798185600000,
+      "end": 1798189200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La plateforme HBO lance ce vendredi 25 décembre les premiers épisodes de sa série adaptée de la saga littéraire Harry Potter.",
-      "Le HuffPost présente les nouveaux jeunes comédiens qui incarnent les personnages principaux de cette production.",
-      "L'Obs salue le charme et la réussite de cette adaptation sérielle malgré le risque initial."
+      "HBO lance une adaptation en série de la saga littéraire Harry Potter malgré le risque d'une déclinaison superflue.",
+      "Les premiers épisodes diffusés ce 25 décembre séduisent par leur charme et introduisent un nouveau casting talentueux.",
+      "Le HuffPost présente en détail les jeunes acteurs qui incarnent désormais les personnages de la franchise culte."
     ],
     "centre": [
-      "La diffusion des premiers épisodes de la série Harry Potter sur Poudlard commence ce vendredi 25 décembre.",
-      "RFI met en lumière le dilemme moral des admirateurs partagés entre leur attachement à l'univers magique et le rejet des prises de position de l'autrice J.K. Rowling concernant les personnes transgenres."
+      "La plateforme HBO diffuse ce vendredi 25 décembre les premiers épisodes de la nouvelle série Harry Potter.",
+      "Le lancement ravive un dilemme éthique pour les spectateurs entre ferveur pour l'œuvre et opposition aux positions de J.K. Rowling sur les personnes transgenres."
     ],
     "droite": [
-      "Le Point signale la mise en ligne des deux premiers épisodes de la série Harry Potter sur HBO Max ce vendredi 25 décembre.",
-      "Le média dresse le portrait des trois nouveaux acteurs principaux et donne des nouvelles de la distribution originale composée de Daniel Radcliffe, Emma Watson et Rupert Grint."
+      "HBO Max diffuse les deux premiers épisodes de la série télévisée Harry Potter ce vendredi 25 décembre.",
+      "Le Point présente les trois nouveaux jeunes comédiens qui succèdent à Daniel Radcliffe, Emma Watson et Rupert Grint, tout en donnant des nouvelles des acteurs de la saga originale."
     ]
   },
   "differences": [
-    "La gauche privilégie une approche culturelle et artistique en présentant la distribution et en louant la qualité de la mise en scène.",
-    "Le centre centre son analyse sur la controverse éthique entourant J.K. Rowling et le questionnement des spectateurs face au boycott.",
-    "La droite adopte une couverture informative et nostalgique en comparant directement la nouvelle génération d'acteurs aux figures historiques de la saga cinématographique."
+    "La gauche salue le charme artistique de la série et la performance des nouveaux acteurs tout en se focalisant sur la présentation du casting.",
+    "Le centre polarise son traitement sur la controverse éthique et le boycott lié aux déclarations de J.K. Rowling.",
+    "La droite adopte un angle purement nostalgique et informatif en se concentrant sur la transmission générationnelle entre les anciens et les nouveaux acteurs."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-25T07:01:33.144Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-25T09:01:32.938Z"
 }
