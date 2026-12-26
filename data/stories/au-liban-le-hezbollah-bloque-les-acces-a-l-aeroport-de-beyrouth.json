@@ -6,6 +6,17 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "165401349e09",
+      "outletId": "france-24",
+      "headline": "Le Hezbollah toujours mobilisé au Liban : axes routiers bloqués et affrontements",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-le-hezbollah-toujours-mobilis%C3%A9-au-liban-axes-routiers-bloqu%C3%A9s-et-affrontements",
+      "publishedAt": "2026-12-26T14:14:23.000Z",
+      "imageUrl": "https://s.france24.com/media/display/21203fc2-0136-11f2-b2c9-b345180e84f4/w:1024/p:16x9/capture-75a19391.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "cb8b1dc12a41",
       "outletId": "le-parisien",
       "headline": "Liban : l’aéroport de Beyrouth bloqué par le Hezbollah après une trêve à Noël",
@@ -54,7 +65,7 @@
     }
   ],
   "topicId": "52e4982eed3d",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -293,10 +304,33 @@
       "end": 1798297200000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le mouvement chiite reprend sa mobilisation et bloque les routes menant à la plateforme aéroportuaire de la capitale libanaise après la trêve des fêtes.",
+      "Ces protestations font suite à la décision gouvernementale de saisir la plus haute juridiction pénale d'exception concernant la découverte d'une demi-tonne d'explosifs."
+    ],
+    "centre": [
+      "Le Hezbollah maintient sa présence contestataire au Liban en entravant les axes routiers et en provoquant des affrontements, selon notre correspondant sur place.",
+      "Les accès à l'aéroport international de Beyrouth se trouvent entravés par le mouvement pro-iranien au lendemain de la pause de Noël."
+    ],
+    "droite": [
+      "Le mouvement pro-iranien reprend ses actions de blocage des voies d'accès à l'aéroport international de Beyrouth après une suspension temporaire pour Noël.",
+      "Ces contestations réagissent directement à la décision du gouvernement libanais de saisir une juridiction pénale d'exception pour une saisie de cinq cents kilogrammes d'explosifs.",
+      "Le parti chiite justifie cette cargaison par sa lutte en cours contre les forces israéliennes qui occupent toujours une portion du territoire."
+    ]
+  },
+  "differences": [
+    "La gauche met en avant l'origine temporelle des événements en soulignant la reprise des actions après la trêve de Noël.",
+    "Le centre privilégie un constat factuel et immédiat de la situation sécuritaire autour des infrastructures aéroportuaires et des affrontements.",
+    "La droite insiste sur les motivations géopolitiques du mouvement pro-iranien et mentionne le contexte de la lutte contre Israël."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-26T15:01:53.174Z"
 }
