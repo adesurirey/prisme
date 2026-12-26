@@ -6,6 +6,17 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "4678ec44445a",
+      "outletId": "france-24",
+      "headline": "Guerre en Ukraine : reprise des bombardements russes dès la fin de la trêve",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-reprise-des-bombardements-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve",
+      "publishedAt": "2026-12-26T08:56:29.000Z",
+      "imageUrl": "https://s.france24.com/media/display/646d9694-0109-11f2-b91e-b345180e84f4/w:1024/p:16x9/FR-20261226-080104-080315-CS.jpg",
+      "frontPage": false,
+      "kind": "live",
+      "section": "world"
+    },
+    {
       "id": "1ccf1a446f87",
       "outletId": "liberation",
       "headline": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël",
@@ -77,16 +88,6 @@
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798185600000,
-      "end": 1798189200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798189200000,
       "end": 1798192800000,
@@ -316,6 +317,16 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1798272000000,
+      "end": 1798275600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
