@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T05:01:53.976Z",
+  "builtAt": "2026-12-26T06:01:32.503Z",
   "latestStories": [
     {
       "id": "3393d57e7de0",
@@ -15,7 +15,7 @@
           "url": "https://www.ouest-france.fr/monde/tchad/tchad-lourd-bilan-apres-une-attaque-de-boko-haram-contre-une-patrouille-b231a73c-00bc-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-26T00:47:35.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYzQ2Y2JkZDhlZjc1MTEwOGQ3YmVjYjkzODZlMWI3MWY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=10af1c4c8171a202a4ffd55088359f047d9d1dff060e9bee24b3f2b5c60912c1",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -301,10 +301,21 @@
     {
       "id": "766d58146e15",
       "slug": "el-nino-provoque-des-inondations-et-des-glissements-de-terrain",
-      "title": "El Niño provoque des inondations et des glissements de terrain meurtriers en Équateur, au Pérou et au Paraguay",
+      "title": "Phénomène El Niño : des intempéries meurtrières frappent l'Équateur, le Pérou et le Paraguay",
       "createdAt": "2026-12-26T05:01:53.976Z",
       "storyDay": "2026-12-26",
       "articles": [
+        {
+          "id": "82b81218d0cd",
+          "outletId": "bfmtv",
+          "headline": "Phénomène El Niño: l'Équateur, le Pérou et le Paraguay frappés par des intempéries meurtrières",
+          "url": "https://www.bfmtv.com/international/phenomene-el-nino-l-equateur-le-perou-et-le-paraguay-frappes-par-des-intemperies-meurtrieres_AD-202612260027.html",
+          "publishedAt": "2026-12-26T05:54:12.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/FWsX8UnOj7gEKJ5sgNimNUyxOVU=/0x106:2048x1258/800x0/images/Une-grande-avenue-inondee-par-la-crue-du-fleuve-Paraguay-qui-a-atteint-des-niveaux-historiques-et-touche-notamment-Asuncion-et-Puerto-Falcon-a-Asuncion-le-24-decembre-2026-2407358.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
         {
           "id": "57ce46bebd48",
           "outletId": "ouest-france",
@@ -343,20 +354,10 @@
         }
       ],
       "topicId": "5aa9ac943fd3",
-      "titledArticleCount": 3,
+      "titledArticleCount": 4,
       "section": "world",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798174800000,
-          "end": 1798178400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798178400000,
           "end": 1798182000000,
@@ -586,25 +587,36 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1798261200000,
+          "end": 1798264800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
       ],
       "summaries": {
         "gauche": [
-          "Les précipitations continues depuis jeudi ont déclenché des glissements de terrain mortels et des inondations destructrices dans la province côtière d'Esmeraldas au nord-ouest de l'Équateur.",
-          "Le bilan provisoire communiqué par le gouvernement fait état d'au moins dix-sept personnes tuées par l'ensevelissement de leurs habitations."
+          "Les précipitations survenues à partir de jeudi ont provoqué des glissements de terrain dans la province côtière d'Esmeraldas, située dans le nord-ouest de l'Équateur.",
+          "Ces coulées de boue ont détruit des habitations et enseveli des riverains, faisant un bilan provisoire d'au moins dix-sept victimes."
         ],
         "centre": [
-          "Le phénomène climatique El Niño engendre des catastrophes naturelles meurtrières, incluant intempéries, crues et glissements de terrain, dans plusieurs pays d'Amérique du Sud comme l'Équateur, le Pérou et le Paraguay depuis le début du mois de décembre.",
-          "La nuit de Noël a été particulièrement tragique dans la province d'Esmeraldas au nord de l'Équateur, où des pluies diluviennes ont provoqué des inondations dans plusieurs villages et un bilan provisoire de dix-sept décès."
+          "Plusieurs nations d'Amérique latine font face à des intempéries majeures et à des catastrophes naturelles meurtrières depuis le début du mois de décembre.",
+          "Ces événements climatiques sont attribués à l'actuel épisode d'El Niño, qualifié d'intense.",
+          "En Équateur, la nuit de Noël a été marquée par des inondations et des glissements de terrain, notamment dans la province d'Esmeraldas, causant la mort de 17 personnes selon un bilan gouvernemental."
         ]
       },
       "differences": [
-        "Le camp de gauche restreint son focus sur le bilan humain et matériel précis des intempéries en Équateur en citant les autorités locales.",
-        "Le camp central élargit la perspective géographique à l'ensemble du sous-continent sud-américain touché par le phénomène climatique global d'El Niño."
+        "La gauche se focalise strictement sur le bilan humain dramatique et les destructions matérielles localisées dans la zone côtière d'Esmeraldas en Équateur.",
+        "Le centre élargit la focale aux dimensions régionales du phénomène El Niño en Amérique latine tout en détaillant les bilans humains et les inondations de la période de Noël."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 3,
-      "summarizedAt": "2026-12-26T05:01:53.976Z"
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-26T06:01:32.503Z"
     },
     {
       "id": "0a29dee33731",
@@ -688,7 +700,7 @@
           "url": "https://www.ouest-france.fr/europe/russie/la-finlande-soupconne-un-avion-militaire-russe-davoir-viole-son-espace-aerien-le-soir-de-noel-fe2c27a0-00aa-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-25T21:46:01.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWExODBlMTYwOWY2MzMwYzEwZGI3ODE2YjZjYjI1YjI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a65042abab82ef7cdfaff89f203187deaf5bf7f336f4cc12f2f764dddafe1829",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -1382,10 +1394,21 @@
           "frontPage": false,
           "kind": "news",
           "section": "misc"
+        },
+        {
+          "id": "741582b2cc6f",
+          "outletId": "europe-1",
+          "headline": "Bébés défenestrés à Pantin : le suspect présenté à un juge ce samedi en vue de sa mise en examen",
+          "url": "https://www.europe1.fr/police-justice/bebes-defenestres-a-pantin-le-suspect-presente-a-un-juge-ce-samedi-en-vue-de-sa-mise-en-examen-1263874?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-25T19:57:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Justice/damien_meyer_afp_6a299a5c9fb77.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
         }
       ],
       "topicId": "9b2f574e5aa5",
-      "titledArticleCount": 8,
+      "titledArticleCount": 10,
       "section": "misc",
       "everInEdition": true,
       "activity": [
@@ -1605,9 +1628,9 @@
           "counts": {
             "gauche": 0,
             "centre": 0,
-            "droite": 1
+            "droite": 2
           },
-          "total": 1
+          "total": 2
         },
         {
           "start": 1798228800000,
@@ -1632,27 +1655,29 @@
       ],
       "summaries": {
         "gauche": [
-          "Un homme de 48 ans est présenté à un juge d'instruction à la suite de la défenestration de deux bébés jumelles à Pantin.",
-          "Le suspect conteste les faits qui lui sont reprochés lors de sa garde à vue."
+          "Le suspect de 48 ans, identifié comme l'ancien compagnon de la mère, sera présenté samedi matin à un juge d'instruction en vue de sa mise en examen à la suite de la défenestration des deux jumelles de trois mois survenue mercredi à Pantin, en Seine-Saint-Denis.",
+          "L'une des nourrissons est décédée, tandis que la seconde demeure hospitalisée en réanimation avec un pronostic vital engagé.",
+          "Malgré des témoignages convergents l'incriminant directement, l'homme nie l'ensemble des faits qui lui sont reprochés."
         ],
         "centre": [
-          "Le suspect de la défenestration de jumelles de trois mois à Pantin est présenté à un magistrat pour une mise en examen.",
-          "L'homme nie l'ensemble des accusations formulées à son encontre tandis que le quartier exprime sa sidération."
+          "Le parquet de Bobigny a officialisé la présentation samedi devant un juge d'instruction de l'individu soupçonné d'avoir jeté par la fenêtre les deux bébés jumelles à Pantin.",
+          "Le drame a entraîné la mort de l'une des petites filles de trois mois, alors que sa sœur lutte toujours pour sa survie en service de réanimation.",
+          "Durant sa garde à vue, le suspect a rejeté en bloc les accusations formulées à son encontre."
         ],
         "droite": [
-          "Aboubacar G., soupçonné d'avoir défenestré deux jumelles à Pantin, est présenté à un juge en vue d'une mise en examen.",
-          "L'une des victimes est décédée et sa sœur demeure en réanimation avec un pronostic vital engagé, tandis que le mis en cause encourt la réclusion criminelle à perpétuité.",
-          "Le parquet de Bobigny précise les qualifications criminelles retenues, incluant l'homicide volontaire et les violences sur mineur de 15 ans."
+          "Aboubacar G., âgé de 48 ans et ancien compagnon de la mère, encourt la réclusion criminelle à perpétuité pour l'homicide d'une des jumelles et la tentative sur la seconde, ainsi que pour des violences commises sur son fils de 14 ans.",
+          "Le parquet de Bobigny a ouvert une information judiciaire et requis son placement en détention provisoire à l'issue de sa présentation au juge d'instruction ce samedi.",
+          "Le mis en cause conteste formellement sa participation aux faits malgré les éléments matériels et les témoignages concordants recueillis par les enquêteurs."
         ]
       },
       "differences": [
-        "La gauche privilégie un compte rendu synthétique et sobre des suites judiciaires immédiates de l'affaire.",
-        "Le centre met l'accent sur la dimension humaine du drame en rapportant l'émotion et la sidération des habitants du quartier.",
-        "La droite détaille avec précision les qualifications juridiques retenues par le parquet, les peines encourues ainsi que l'état de santé critique des victimes."
+        "La gauche privilégie une approche factuelle et sobre en insistant principalement sur la chronologie judiciaire et la gravité de l'état de santé des victimes.",
+        "Le centre livre un compte rendu neutre centré strictement sur les communiqués du parquet de Bobigny et les suites immédiates de l'enquête.",
+        "La droite adopte un angle résolument policier et judiciaire en nommant le suspect, en détaillant l'ensemble des qualifications pénales retenues par le parquet, ainsi qu'en mentionnant les violences exercées sur un autre enfant."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 8,
-      "summarizedAt": "2026-12-25T21:01:31.802Z"
+      "summarizedArticleCount": 10,
+      "summarizedAt": "2026-12-26T06:01:32.503Z"
     },
     {
       "id": "fdca30457eb7",
@@ -6867,7 +6892,7 @@
           "publishedAt": "2026-12-25T13:33:45.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/25/68/0/2930/1465/644/322/60/0/2ffd103_upload-1-dl5rebmqqwxo-capture-d-e-cran-2026-12-25-a-14-11-41.png",
           "photoCredit": "UNMEILLEURFUTUR/X",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
@@ -8034,7 +8059,7 @@
           "publishedAt": "2026-12-25T19:45:02.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/b9bb0e3_ftp-1-zrtpxs2nxnfh-6fe1992c874e46c0ab741f0273fb3a49-0-ca9c01b44db74c1ca1b2988fc8977063.jpg",
           "photoCredit": "LLMAVOIMAT VIA AP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -10566,756 +10591,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 7,
       "summarizedAt": "2026-12-25T14:01:37.657Z"
-    },
-    {
-      "id": "6f2ab3ae9423",
-      "slug": "trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba",
-      "title": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba sur fond de pressions américaines",
-      "createdAt": "2026-12-25T07:01:33.144Z",
-      "storyDay": "2026-12-25",
-      "articles": [
-        {
-          "id": "01b1886211df",
-          "outletId": "cnews",
-          "headline": "Un nouveau pays rompt ses relations diplomatiques avec Cuba",
-          "url": "https://www.cnews.fr/monde/2026-12-25/un-nouveau-pays-rompt-ses-relations-diplomatiques-avec-cuba-1978495",
-          "publishedAt": "2026-12-25T10:06:15.000Z",
-          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/cuba_6b2e1379d7dd0.png?h=2dd815c8&itok=M63wCZ6R",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "d33863437181",
-          "outletId": "franceinfo",
-          "headline": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
-          "url": "https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-25T07:05:48.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/myncL0hGPJAzCLMniUIowoXwPfg/0x15:1200x690/432x243/filters:format(jpg)/2026/12/25/6b2e15ab0f0e8587003277.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "c010ce2916cb",
-          "outletId": "le-parisien",
-          "headline": "Une première étape avant une intervention militaire des États-Unis ? Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
-          "url": "https://www.leparisien.fr/international/une-premiere-etape-avant-une-intervention-militaire-des-etats-unis-trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba-25-12-2026-CG3PZGWYKZGLDAJ3UVBFPVMVAA.php",
-          "publishedAt": "2026-12-25T07:01:33.144Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "b1789fc46c6a",
-          "outletId": "le-figaro",
-          "headline": "Cuba : Trinité-et-Tobago rompt ses relations diplomatiques avec La Havane",
-          "url": "https://www.lefigaro.fr/international/cuba-trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-la-havane-20261225",
-          "publishedAt": "2026-12-25T06:39:23.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/25/b9c6f3cff116c380cf0df2068826a7c619b5cf277975da90975d4c510c2b4237.jpg",
-          "photoCredit": "YAMIL LAGE / AFP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "008e745867d4",
-          "outletId": "bfmtv",
-          "headline": "\"Une soumission totale à la politique américaine\": après la Colombie, Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
-          "url": "https://www.bfmtv.com/international/amerique-latine/une-soumission-totale-a-la-politique-americaine-apres-la-colombie-trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_AD-202612250046.html",
-          "publishedAt": "2026-12-25T05:50:37.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1VZRRcqEwSkO8CyB-WbUCnvDpUU=/0x0:2048x1152/800x0/images/Le-drapeau-de-Cuba-flottant-devant-l-ambassade-des-Etats-Unis-a-La-Havane-janvier-2025-2204534.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "6f2ab3ae9423",
-      "titledArticleCount": 5,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798110000000,
-          "end": 1798113600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798113600000,
-          "end": 1798117200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798117200000,
-          "end": 1798120800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798120800000,
-          "end": 1798124400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798124400000,
-          "end": 1798128000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798128000000,
-          "end": 1798131600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798131600000,
-          "end": 1798135200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798135200000,
-          "end": 1798138800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798138800000,
-          "end": 1798142400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798142400000,
-          "end": 1798146000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798146000000,
-          "end": 1798149600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798149600000,
-          "end": 1798153200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798153200000,
-          "end": 1798156800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798156800000,
-          "end": 1798160400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798160400000,
-          "end": 1798164000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798164000000,
-          "end": 1798167600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798167600000,
-          "end": 1798171200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798171200000,
-          "end": 1798174800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798174800000,
-          "end": 1798178400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798178400000,
-          "end": 1798182000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798182000000,
-          "end": 1798185600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1798185600000,
-          "end": 1798189200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798189200000,
-          "end": 1798192800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798192800000,
-          "end": 1798196400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le gouvernement de Trinité-et-Tobago a rompu ses relations diplomatiques avec Cuba, après plus d'un demi-siècle de liens.",
-          "Le ministère cubain des Affaires étrangères a qualifié cette décision de « soumission totale à la politique américaine »."
-        ],
-        "centre": [
-          "Trinité-et-Tobago a rompu ses relations diplomatiques de longue date avec Cuba.",
-          "Le Parisien évoque cet événement comme une potentielle première étape avant une intervention militaire des États-Unis."
-        ],
-        "droite": [
-          "Trinité-et-Tobago a rompu jeudi ses relations diplomatiques avec Cuba, mettant fin à plus de cinquante ans de liens bilatéraux.",
-          "Cette rupture survient après qu'un autre allié de Washington, la Colombie, a également mis fin à ses liens avec La Havane en décembre.",
-          "Le ministère cubain des Affaires étrangères a dénoncé une « décision infâme » traduisant une « soumission totale » aux États-Unis, selon CNews."
-        ]
-      },
-      "differences": [
-        "Le camp gauche, représenté par franceinfo, se focalise principalement sur la réaction immédiate et les accusations de soumission formulées par le gouvernement cubain.",
-        "Le camp centre élargit la perspective en s'interrogeant, par le biais du Parisien, sur une éventuelle implication militaire américaine en amont de cette rupture diplomatique.",
-        "Le camp droite insiste sur le contexte géopolitique régional en reliant cette décision à la rupture similaire opérée par la Colombie et à la pression exercée par Washington."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2026-12-25T11:01:32.405Z"
-    },
-    {
-      "id": "ca597f88c063",
-      "slug": "republique-democratique-du-congo-au-moins-115-morts-et-12",
-      "title": "Kinshasa : au moins 115 morts après des pluies diluviennes",
-      "createdAt": "2026-12-25T11:01:32.405Z",
-      "storyDay": "2026-12-25",
-      "articles": [
-        {
-          "id": "24770aa297d1",
-          "outletId": "rfi",
-          "headline": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
-          "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
-          "publishedAt": "2026-12-26T01:09:24.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/ce1f19b2-00b1-11f2-927d-b345180e84f4/w:1024/p:16x9/AP26359547811939.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "7ccf1fc0e477",
-          "outletId": "le-figaro",
-          "headline": "Pluies diluviennes en RDC : au moins 115 morts et 12 disparus à Kinshasa",
-          "url": "https://www.lefigaro.fr/international/pluies-diluviennes-en-rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-20261225",
-          "publishedAt": "2026-12-25T15:28:37.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/2908x1939_crop/2026/12/25/3f3c636931c8dacb3eed19a3c850d95cd08c6e5ca25a4bde8aadf3a000fe113f.JPG",
-          "photoCredit": "Arsene Mpiana / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "ed33c5c9a5f0",
-          "outletId": "liberation",
-          "headline": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-          "url": "https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/",
-          "publishedAt": "2026-12-25T14:53:05.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "88114eb8f466",
-          "outletId": "france-24",
-          "headline": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo",
-          "publishedAt": "2026-12-25T13:32:39.000Z",
-          "imageUrl": "https://s.france24.com/media/display/bd937986-0065-11f2-a67c-dda51d11c6f2/w:1024/p:16x9/FR-20261225-130722-130844-CS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "0d305d52f5a1",
-          "outletId": "mediapart",
-          "headline": "En RDC, au moins 115 morts après des pluies diluviennes à Kinshasa",
-          "url": "https://www.mediapart.fr/journal/international/251226/en-rdc-au-moins-115-morts-apres-des-pluies-diluviennes-kinshasa",
-          "publishedAt": "2026-12-25T11:23:10.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "6850387937ef",
-          "outletId": "20-minutes",
-          "headline": "République démocratique du Congo : Au moins 115 morts après des pluies diluviennes à Kinshasa",
-          "url": "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-25T10:29:05.000Z",
-          "imageUrl": "https://img.20mn.fr/oyf1a7LrRMKtoJGYzWOjYCk/1200x768_vue-de-maisons-endommagees-par-des-glissements-de-terrain-provoques-par-de-fortes-pluies-a-kinshasa-au-congo-le-jeudi-24-decembre-2026-photo-ap-samy-ntumba-shambuyi-xsn101-26358424606724-2612241255",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "526c10468592",
-          "outletId": "franceinfo",
-          "headline": "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-          "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-25T10:24:52.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/2vhFrRpG90PJVDoQzzZlbwZITWA/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/25/6b2e44672e9bc017771530.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "71bf96c5155b",
-          "outletId": "france-24",
-          "headline": "RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-          "url": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
-          "publishedAt": "2026-12-25T10:06:10.000Z",
-          "imageUrl": "https://s.france24.com/media/display/404370cc-0046-11f2-b1fc-c96e65c7c051/w:1024/p:16x9/2026-12-24T231836Z-909499058-RC2LEPARKXQX-RTRMADP-3-CONGO-FLOODS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "a02f3970b345",
-          "outletId": "la-croix",
-          "headline": "RD-Congo : au moins 115 morts après des pluies diluviennes à Kinshasa",
-          "url": "https://www.la-croix.com/international/rd-congo-au-moins-115-morts-apres-des-pluies-diluviennes-a-kinshasa-20261225",
-          "publishedAt": "2026-12-25T09:55:11.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/25/2622125-au-moins-115-personnes-sont-mortes-et-12-disparues.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "089bf85c0acf",
-          "outletId": "le-monde",
-          "headline": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
-          "publishedAt": "2026-12-25T09:35:17.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/24/194/0/3000/1500/644/322/60/0/832ee32_ftp-1-j4gw8x0onvrd-777af3970579405598a5f222cdf76ca8-1-f9119cfa117643d2a0947889cb929d35.jpg",
-          "photoCredit": "SAMY NTUMBA SHAMBUYI/AP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "2c83e0803f90",
-          "outletId": "bfmtv",
-          "headline": "Au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa en RDC",
-          "url": "https://www.bfmtv.com/international/afrique/au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-en-rdc_AD-202612250140.html",
-          "publishedAt": "2026-12-25T09:27:12.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JUIcN6n9G9hbm7jOjYKqfV2lnsM=/0x106:2048x1258/800x0/images/Un-quartier-de-Kinshasa-frappe-par-des-inondations-le-24-decembre-2026-2407213.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "db2d30dec990",
-          "outletId": "le-monde",
-          "headline": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
-          "publishedAt": "2026-12-25T05:33:09.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/24/320/0/3000/1500/644/322/60/0/6cd08b1_ftp-1-ohpvm28khcjq-777af3970579405598a5f222cdf76ca8-0-e6c6aa62b48f4bf6883f46a18c2e1443.jpg",
-          "photoCredit": "Samy Ntumba Shambuyi/AP Photo",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "ca597f88c063",
-      "titledArticleCount": 12,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798164000000,
-          "end": 1798167600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798167600000,
-          "end": 1798171200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798171200000,
-          "end": 1798174800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798174800000,
-          "end": 1798178400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798178400000,
-          "end": 1798182000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798182000000,
-          "end": 1798185600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798185600000,
-          "end": 1798189200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798189200000,
-          "end": 1798192800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 3
-        },
-        {
-          "start": 1798192800000,
-          "end": 1798196400000,
-          "counts": {
-            "gauche": 2,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 3
-        },
-        {
-          "start": 1798196400000,
-          "end": 1798200000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798200000000,
-          "end": 1798203600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798203600000,
-          "end": 1798207200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798207200000,
-          "end": 1798210800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798210800000,
-          "end": 1798214400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798214400000,
-          "end": 1798218000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798218000000,
-          "end": 1798221600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798221600000,
-          "end": 1798225200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798225200000,
-          "end": 1798228800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798228800000,
-          "end": 1798232400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798232400000,
-          "end": 1798236000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798236000000,
-          "end": 1798239600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798239600000,
-          "end": 1798243200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798243200000,
-          "end": 1798246800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798246800000,
-          "end": 1798250400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Les intempéries à Kinshasa ont causé la mort d'au moins 115 personnes et font 12 disparus, d'après les chiffres officiels.",
-          "Le bilan humain s'alourdit à la suite de glissements de terrain, d'effondrements de bâtiments et de débordements de rivières.",
-          "L'impact dramatique des inondations est attribué à une urbanisation anarchique, à des infrastructures défaillantes et à la crise climatique."
-        ],
-        "centre": [
-          "Le gouvernement de la République démocratique du Congo fait état d'un bilan provisoire de 115 morts et 12 disparus après de fortes pluies.",
-          "Les inondations meurtrières et les glissements de terrain ont touché la capitale à la suite de précipitations torrentielles.",
-          "Le Monde précise que les intempéries se sont déroulées en deux vagues successives les nuits de lundi à mardi et de mercredi à jeudi, touchant des milliers de foyers."
-        ],
-        "droite": [
-          "Un bilan d'au moins 115 morts et 12 disparus a été recensé à Kinshasa après des pluies diluviennes.",
-          "Le Figaro souligne que la mégapole de 17 millions d'habitants subit une explosion démographique incontrôlée face à laquelle les infrastructures sont inadaptées."
-        ]
-      },
-      "differences": [
-        "La gauche met l'accent sur les causes structurelles et climatiques des catastrophes ainsi que sur la vulnérabilité globale du pays.",
-        "Le centre livre un récit factuel et chronologique des intempéries en s'appuyant sur les détails communiqués par les autorités locales.",
-        "La droite privilégie l'angle des tensions démographiques urbaines pour expliquer l'inadéquation des infrastructures face à ce type de drame."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 12,
-      "summarizedAt": "2026-12-26T02:01:32.901Z"
     }
   ],
   "feedStories": [
@@ -11357,7 +10632,7 @@
           "publishedAt": "2026-12-25T19:45:02.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/b9bb0e3_ftp-1-zrtpxs2nxnfh-6fe1992c874e46c0ab741f0273fb3a49-0-ca9c01b44db74c1ca1b2988fc8977063.jpg",
           "photoCredit": "LLMAVOIMAT VIA AP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -12002,7 +11277,7 @@
           "url": "https://www.ouest-france.fr/europe/russie/la-finlande-soupconne-un-avion-militaire-russe-davoir-viole-son-espace-aerien-le-soir-de-noel-fe2c27a0-00aa-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-25T21:46:01.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWExODBlMTYwOWY2MzMwYzEwZGI3ODE2YjZjYjI1YjI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a65042abab82ef7cdfaff89f203187deaf5bf7f336f4cc12f2f764dddafe1829",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -12302,6 +11577,326 @@
       "summarizedAt": "2026-12-25T23:01:29.149Z"
     },
     {
+      "id": "766d58146e15",
+      "slug": "el-nino-provoque-des-inondations-et-des-glissements-de-terrain",
+      "title": "Phénomène El Niño : des intempéries meurtrières frappent l'Équateur, le Pérou et le Paraguay",
+      "createdAt": "2026-12-26T05:01:53.976Z",
+      "storyDay": "2026-12-26",
+      "articles": [
+        {
+          "id": "82b81218d0cd",
+          "outletId": "bfmtv",
+          "headline": "Phénomène El Niño: l'Équateur, le Pérou et le Paraguay frappés par des intempéries meurtrières",
+          "url": "https://www.bfmtv.com/international/phenomene-el-nino-l-equateur-le-perou-et-le-paraguay-frappes-par-des-intemperies-meurtrieres_AD-202612260027.html",
+          "publishedAt": "2026-12-26T05:54:12.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/FWsX8UnOj7gEKJ5sgNimNUyxOVU=/0x106:2048x1258/800x0/images/Une-grande-avenue-inondee-par-la-crue-du-fleuve-Paraguay-qui-a-atteint-des-niveaux-historiques-et-touche-notamment-Asuncion-et-Puerto-Falcon-a-Asuncion-le-24-decembre-2026-2407358.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "57ce46bebd48",
+          "outletId": "ouest-france",
+          "headline": "Équateur, Pérou et Paraguay frappés par des catastrophes naturelles meurtrières liées au phénomène El Niño",
+          "url": "https://www.ouest-france.fr/environnement/rechauffement-climatique/equateur-perou-et-paraguay-frappes-par-des-catastrophes-naturelles-meurtrieres-liees-au-phenomene-meteorologique-el-nino-426fc1fa-00e3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-26T04:50:11.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjdmMzlhNzc4MzZhMzM0NmZhNzFkM2FjNzRlZjYzNmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=65895aeb4538932282acd691e015d4fece49827bcc7a63b0d4508612f2d06742",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "a620114e1887",
+          "outletId": "rfi",
+          "headline": "En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
+          "publishedAt": "2026-12-26T03:26:22.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/e04d7596-00db-11f2-ae1d-216aed18483f/w:1024/p:16x9/AFP-20261221-E3497T7-v1-HighRes-EcuadorClimateWeatherFloodElNino.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "4b68538394c5",
+          "outletId": "le-monde",
+          "headline": "En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño",
+          "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+          "publishedAt": "2026-12-25T23:04:39.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/21/520/0/6000/3000/644/322/60/0/9787bb5_ftp-1-iwacrb5jhfjd-2026-12-21t040140z-1010652633-rc2rbpam0zks-rtrmadp-3-ecuador-floods.JPG",
+          "photoCredit": "HANDOUT/VIA REUTERS",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "5aa9ac943fd3",
+      "titledArticleCount": 4,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798178400000,
+          "end": 1798182000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798182000000,
+          "end": 1798185600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798185600000,
+          "end": 1798189200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798189200000,
+          "end": 1798192800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798192800000,
+          "end": 1798196400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798196400000,
+          "end": 1798200000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798200000000,
+          "end": 1798203600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798203600000,
+          "end": 1798207200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798207200000,
+          "end": 1798210800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798210800000,
+          "end": 1798214400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798214400000,
+          "end": 1798218000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798218000000,
+          "end": 1798221600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798221600000,
+          "end": 1798225200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798225200000,
+          "end": 1798228800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798228800000,
+          "end": 1798232400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798232400000,
+          "end": 1798236000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798236000000,
+          "end": 1798239600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798239600000,
+          "end": 1798243200000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798243200000,
+          "end": 1798246800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798246800000,
+          "end": 1798250400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798250400000,
+          "end": 1798254000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798254000000,
+          "end": 1798257600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798257600000,
+          "end": 1798261200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798261200000,
+          "end": 1798264800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Les précipitations survenues à partir de jeudi ont provoqué des glissements de terrain dans la province côtière d'Esmeraldas, située dans le nord-ouest de l'Équateur.",
+          "Ces coulées de boue ont détruit des habitations et enseveli des riverains, faisant un bilan provisoire d'au moins dix-sept victimes."
+        ],
+        "centre": [
+          "Plusieurs nations d'Amérique latine font face à des intempéries majeures et à des catastrophes naturelles meurtrières depuis le début du mois de décembre.",
+          "Ces événements climatiques sont attribués à l'actuel épisode d'El Niño, qualifié d'intense.",
+          "En Équateur, la nuit de Noël a été marquée par des inondations et des glissements de terrain, notamment dans la province d'Esmeraldas, causant la mort de 17 personnes selon un bilan gouvernemental."
+        ]
+      },
+      "differences": [
+        "La gauche se focalise strictement sur le bilan humain dramatique et les destructions matérielles localisées dans la zone côtière d'Esmeraldas en Équateur.",
+        "Le centre élargit la focale aux dimensions régionales du phénomène El Niño en Amérique latine tout en détaillant les bilans humains et les inondations de la période de Noël."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-26T06:01:32.503Z"
+    },
+    {
       "id": "a42efb5c7904",
       "slug": "francois-hollande-publie-une-video-de-v-ux-aux-allures-de-clip",
       "title": "François Hollande publie une vidéo de vœux aux allures de clip de campagne pour l'élection présidentielle",
@@ -12451,7 +12046,7 @@
           "publishedAt": "2026-12-25T13:33:45.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/25/68/0/2930/1465/644/322/60/0/2ffd103_upload-1-dl5rebmqqwxo-capture-d-e-cran-2026-12-25-a-14-11-41.png",
           "photoCredit": "UNMEILLEURFUTUR/X",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
@@ -13426,7 +13021,7 @@
           "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-26T02:20:20.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGE5OTkzMGUxZmFjYmJmM2IxNmM2MzhiODk5ZmUyNjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ed7c457592c4844b13ea980f70c02bcc95539fca26f68dbe7059a364626a486d",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -14555,314 +14150,6 @@
       "summarizedAt": "2026-12-26T02:01:32.901Z"
     },
     {
-      "id": "766d58146e15",
-      "slug": "el-nino-provoque-des-inondations-et-des-glissements-de-terrain",
-      "title": "El Niño provoque des inondations et des glissements de terrain meurtriers en Équateur, au Pérou et au Paraguay",
-      "createdAt": "2026-12-26T05:01:53.976Z",
-      "storyDay": "2026-12-26",
-      "articles": [
-        {
-          "id": "57ce46bebd48",
-          "outletId": "ouest-france",
-          "headline": "Équateur, Pérou et Paraguay frappés par des catastrophes naturelles meurtrières liées au phénomène El Niño",
-          "url": "https://www.ouest-france.fr/environnement/rechauffement-climatique/equateur-perou-et-paraguay-frappes-par-des-catastrophes-naturelles-meurtrieres-liees-au-phenomene-meteorologique-el-nino-426fc1fa-00e3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-26T04:50:11.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjdmMzlhNzc4MzZhMzM0NmZhNzFkM2FjNzRlZjYzNmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=65895aeb4538932282acd691e015d4fece49827bcc7a63b0d4508612f2d06742",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "a620114e1887",
-          "outletId": "rfi",
-          "headline": "En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
-          "publishedAt": "2026-12-26T03:26:22.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/e04d7596-00db-11f2-ae1d-216aed18483f/w:1024/p:16x9/AFP-20261221-E3497T7-v1-HighRes-EcuadorClimateWeatherFloodElNino.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "4b68538394c5",
-          "outletId": "le-monde",
-          "headline": "En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño",
-          "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
-          "publishedAt": "2026-12-25T23:04:39.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/21/520/0/6000/3000/644/322/60/0/9787bb5_ftp-1-iwacrb5jhfjd-2026-12-21t040140z-1010652633-rc2rbpam0zks-rtrmadp-3-ecuador-floods.JPG",
-          "photoCredit": "HANDOUT/VIA REUTERS",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "5aa9ac943fd3",
-      "titledArticleCount": 3,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798174800000,
-          "end": 1798178400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798178400000,
-          "end": 1798182000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798182000000,
-          "end": 1798185600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798185600000,
-          "end": 1798189200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798189200000,
-          "end": 1798192800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798192800000,
-          "end": 1798196400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798196400000,
-          "end": 1798200000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798200000000,
-          "end": 1798203600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798203600000,
-          "end": 1798207200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798207200000,
-          "end": 1798210800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798210800000,
-          "end": 1798214400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798214400000,
-          "end": 1798218000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798218000000,
-          "end": 1798221600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798221600000,
-          "end": 1798225200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798225200000,
-          "end": 1798228800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798228800000,
-          "end": 1798232400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798232400000,
-          "end": 1798236000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798236000000,
-          "end": 1798239600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798239600000,
-          "end": 1798243200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798243200000,
-          "end": 1798246800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798246800000,
-          "end": 1798250400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798250400000,
-          "end": 1798254000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798254000000,
-          "end": 1798257600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798257600000,
-          "end": 1798261200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Les précipitations continues depuis jeudi ont déclenché des glissements de terrain mortels et des inondations destructrices dans la province côtière d'Esmeraldas au nord-ouest de l'Équateur.",
-          "Le bilan provisoire communiqué par le gouvernement fait état d'au moins dix-sept personnes tuées par l'ensevelissement de leurs habitations."
-        ],
-        "centre": [
-          "Le phénomène climatique El Niño engendre des catastrophes naturelles meurtrières, incluant intempéries, crues et glissements de terrain, dans plusieurs pays d'Amérique du Sud comme l'Équateur, le Pérou et le Paraguay depuis le début du mois de décembre.",
-          "La nuit de Noël a été particulièrement tragique dans la province d'Esmeraldas au nord de l'Équateur, où des pluies diluviennes ont provoqué des inondations dans plusieurs villages et un bilan provisoire de dix-sept décès."
-        ]
-      },
-      "differences": [
-        "Le camp de gauche restreint son focus sur le bilan humain et matériel précis des intempéries en Équateur en citant les autorités locales.",
-        "Le camp central élargit la perspective géographique à l'ensemble du sous-continent sud-américain touché par le phénomène climatique global d'El Niño."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 3,
-      "summarizedAt": "2026-12-26T05:01:53.976Z"
-    },
-    {
       "id": "ace55bb6a8e3",
       "slug": "un-suspect-presente-a-un-juge-apres-la-mort-d-un-des-bebes",
       "title": "Bébés défenestrés à Pantin : le suspect présenté à un juge en vue de sa mise en examen",
@@ -14970,10 +14257,21 @@
           "frontPage": false,
           "kind": "news",
           "section": "misc"
+        },
+        {
+          "id": "741582b2cc6f",
+          "outletId": "europe-1",
+          "headline": "Bébés défenestrés à Pantin : le suspect présenté à un juge ce samedi en vue de sa mise en examen",
+          "url": "https://www.europe1.fr/police-justice/bebes-defenestres-a-pantin-le-suspect-presente-a-un-juge-ce-samedi-en-vue-de-sa-mise-en-examen-1263874?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-25T19:57:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Justice/damien_meyer_afp_6a299a5c9fb77.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
         }
       ],
       "topicId": "9b2f574e5aa5",
-      "titledArticleCount": 8,
+      "titledArticleCount": 10,
       "section": "misc",
       "everInEdition": true,
       "activity": [
@@ -15193,9 +14491,9 @@
           "counts": {
             "gauche": 0,
             "centre": 0,
-            "droite": 1
+            "droite": 2
           },
-          "total": 1
+          "total": 2
         },
         {
           "start": 1798228800000,
@@ -15220,27 +14518,29 @@
       ],
       "summaries": {
         "gauche": [
-          "Un homme de 48 ans est présenté à un juge d'instruction à la suite de la défenestration de deux bébés jumelles à Pantin.",
-          "Le suspect conteste les faits qui lui sont reprochés lors de sa garde à vue."
+          "Le suspect de 48 ans, identifié comme l'ancien compagnon de la mère, sera présenté samedi matin à un juge d'instruction en vue de sa mise en examen à la suite de la défenestration des deux jumelles de trois mois survenue mercredi à Pantin, en Seine-Saint-Denis.",
+          "L'une des nourrissons est décédée, tandis que la seconde demeure hospitalisée en réanimation avec un pronostic vital engagé.",
+          "Malgré des témoignages convergents l'incriminant directement, l'homme nie l'ensemble des faits qui lui sont reprochés."
         ],
         "centre": [
-          "Le suspect de la défenestration de jumelles de trois mois à Pantin est présenté à un magistrat pour une mise en examen.",
-          "L'homme nie l'ensemble des accusations formulées à son encontre tandis que le quartier exprime sa sidération."
+          "Le parquet de Bobigny a officialisé la présentation samedi devant un juge d'instruction de l'individu soupçonné d'avoir jeté par la fenêtre les deux bébés jumelles à Pantin.",
+          "Le drame a entraîné la mort de l'une des petites filles de trois mois, alors que sa sœur lutte toujours pour sa survie en service de réanimation.",
+          "Durant sa garde à vue, le suspect a rejeté en bloc les accusations formulées à son encontre."
         ],
         "droite": [
-          "Aboubacar G., soupçonné d'avoir défenestré deux jumelles à Pantin, est présenté à un juge en vue d'une mise en examen.",
-          "L'une des victimes est décédée et sa sœur demeure en réanimation avec un pronostic vital engagé, tandis que le mis en cause encourt la réclusion criminelle à perpétuité.",
-          "Le parquet de Bobigny précise les qualifications criminelles retenues, incluant l'homicide volontaire et les violences sur mineur de 15 ans."
+          "Aboubacar G., âgé de 48 ans et ancien compagnon de la mère, encourt la réclusion criminelle à perpétuité pour l'homicide d'une des jumelles et la tentative sur la seconde, ainsi que pour des violences commises sur son fils de 14 ans.",
+          "Le parquet de Bobigny a ouvert une information judiciaire et requis son placement en détention provisoire à l'issue de sa présentation au juge d'instruction ce samedi.",
+          "Le mis en cause conteste formellement sa participation aux faits malgré les éléments matériels et les témoignages concordants recueillis par les enquêteurs."
         ]
       },
       "differences": [
-        "La gauche privilégie un compte rendu synthétique et sobre des suites judiciaires immédiates de l'affaire.",
-        "Le centre met l'accent sur la dimension humaine du drame en rapportant l'émotion et la sidération des habitants du quartier.",
-        "La droite détaille avec précision les qualifications juridiques retenues par le parquet, les peines encourues ainsi que l'état de santé critique des victimes."
+        "La gauche privilégie une approche factuelle et sobre en insistant principalement sur la chronologie judiciaire et la gravité de l'état de santé des victimes.",
+        "Le centre livre un compte rendu neutre centré strictement sur les communiqués du parquet de Bobigny et les suites immédiates de l'enquête.",
+        "La droite adopte un angle résolument policier et judiciaire en nommant le suspect, en détaillant l'ensemble des qualifications pénales retenues par le parquet, ainsi qu'en mentionnant les violences exercées sur un autre enfant."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 8,
-      "summarizedAt": "2026-12-25T21:01:31.802Z"
+      "summarizedArticleCount": 10,
+      "summarizedAt": "2026-12-26T06:01:32.503Z"
     },
     {
       "id": "02697ac5b24f",
@@ -18324,969 +17624,58 @@
       "summarizedAt": "2026-12-25T18:01:36.800Z"
     },
     {
-      "id": "1d57a35387d0",
-      "slug": "le-pape-leon-xiv-celebre-un-reveillon-porteur-d-espoir-a",
-      "title": "Le pape Léon XIV célèbre le réveillon à Bethléem et prie pour la fin des ténèbres à Gaza, en Ukraine et au Soudan",
-      "createdAt": "2026-12-24T23:01:57.199Z",
-      "storyDay": "2026-12-24",
-      "articles": [
-        {
-          "id": "95763388e800",
-          "outletId": "le-jdd",
-          "headline": "Ce qu'il faut retenir du discours du pape Léon XIV à Noël : un cri d'alarme pour les enfants victimes de la guerre",
-          "url": "https://www.lejdd.fr/International/ce-quil-faut-retenir-du-discours-du-pape-leon-xiv-a-noel-un-cri-dalarme-pour-les-enfants-victimes-de-la-guerre-192186",
-          "publishedAt": "2026-12-25T16:36:27.000Z",
-          "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/25/17/sipa_01337008_000047.jpg?VersionId=OkQoCScewVtXGvAC.7Jq6vT3F1udY1aL",
-          "photoCredit": "CPP/ipa-agency.net",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "844406be484b",
-          "outletId": "tf1-info",
-          "headline": "Bénédiction de Noël : le pape Léon XIV a prié pour Gaza, l'Ukraine et le Soudan et appelé à mettre fin aux \"ténèbres de l'humanité\"",
-          "url": "https://www.tf1info.fr/societe/benediction-de-noel-le-pape-leon-xiv-a-prie-pour-gaza-l-ukraine-et-le-soudan-et-appele-a-mettre-fin-aux-tenebres-de-l-humanite-2484810.html",
-          "publishedAt": "2026-12-25T13:35:20.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/682/pape-leon-xiv-priere-noel-2026-74764d-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "4793335e8035",
-          "outletId": "rfi",
-          "headline": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
-          "url": "https://www.rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl",
-          "publishedAt": "2026-12-25T13:34:42.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/91f95774-0064-11f2-92d7-c96e65c7c051/w:1024/p:16x9/2026-12-25T113420Z-1283503884-RC2ZEPAH9254-RTRMADP-3-CHRISTMAS-SEASON-POPE.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "1a9e50a8e993",
-          "outletId": "france-24",
-          "headline": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine",
-          "publishedAt": "2026-12-25T13:30:12.000Z",
-          "imageUrl": "https://s.france24.com/media/display/2c5c2d46-0065-11f2-90f8-93f4f5b28d02/w:1024/p:16x9/FR-20261225-130325-130701-CS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "899fe49f619f",
-          "outletId": "le-parisien",
-          "headline": "Dans sa bénédiction de Noël, le pape Léon XIV prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine",
-          "url": "https://www.leparisien.fr/societe/religions/dans-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-25-12-2026-CI4ROZOGFRFEJGHTSPQHLNAVX4.php",
-          "publishedAt": "2026-12-25T13:01:29.132Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "0a08e6a23340",
-          "outletId": "la-croix",
-          "headline": "À Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
-          "url": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225",
-          "publishedAt": "2026-12-25T12:37:07.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/25/2622234-le-pape-leon-xiv-se-tient-au-balcon-principal-de-l.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "8006d535f0a7",
-          "outletId": "lopinion",
-          "headline": "Noël : lors de sa bénédiction, le pape appelle à la fin des « ténèbres » en Ukraine, à Gaza et au Soudan",
-          "url": "https://www.lopinion.fr/international/noel-lors-de-sa-benediction-le-pape-appelle-a-la-fin-des-tenebres-en-ukraine-a-gaza-et-au-soudan",
-          "publishedAt": "2026-12-25T12:30:37.000Z",
-          "imageUrl": "https://beymedias.brightspotcdn.com/53/36/c55a85004cd49b2dab13b44d568c/sipa-ap23082521-000049.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "0ebfce88efb8",
-          "outletId": "huffpost",
-          "headline": "Dans sa bénédiction de Noël, le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine",
-          "url": "https://www.huffingtonpost.fr/international/article/dans-sa-benediction-de-noel-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_378314.html",
-          "publishedAt": "2026-12-25T12:14:08.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2026/12/25/860/0/8256/4644/0/0/60/0/b6d9401_upload-1-fvyj16q5nx3g-afp-20261225-e3e73g7-v1-highres-vaticanreligionurbiorbichristmas.jpg",
-          "photoCredit": "ANDREAS SOLARO / AFP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "3681562214d2",
-          "outletId": "ouest-france",
-          "headline": "Le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
-          "url": "https://www.ouest-france.fr/societe/religions/pape-leon-xiv/le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel-bdbffc3c-0055-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-25T12:11:01.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWIxMjIzYmYzMmQ1MGU5NmY1MTFjZjhjYzMxYTEyNTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d7f24a39a973ee1297191b0666189f0d46edf11d2c6519299a30a1c0099ccc98",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "6a1f07c84ba2",
-          "outletId": "20-minutes",
-          "headline": "« Comme ces ténèbres résistent »… Le pape prie pour Gaza, l’Ukraine et le Soudan lors de sa bénédiction de Noël",
-          "url": "https://www.20minutes.fr/monde/4272096-20261225-comme-tenebres-resistent-pape-prie-gaza-ukraine-soudan-lors-benediction-noel?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-25T12:10:55.000Z",
-          "imageUrl": "https://img.20mn.fr/JROTfZ2nQJWA51ZxhEN3GSk/1200x768_ipa92740046-cite-du-vatican-italie-25-decembre-2026-le-pontife-donne-la-benediction-urbi-et-orbi-depuis-le-balcon-central-de-la-basilique-le-pape-leon-xiv-preside-sa-premiere-messe-de-noel-sur-l-autel-central-de-la-basilique-saint-pierre-au-vatican-lors-de-la-celebration-solennelle-qui-marque-le-debut-de-noel-pour-l-eglise-catholique-appelant-les-fideles-a-embrasser-le-message-de-paix-d-espoir-et-de-naissance-de-jesus-ipa-agency-net-ip-apressitaly-ipa92740046-credit-marco-iacobucci-ipa-agency-net-sipa-sipa-ipa-ipa-agency-net-sipa-ipa-ipa-ipa-agency-net-sipa-ipa-ipa-ipa-2612251250",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "3ced6369a93b",
-          "outletId": "franceinfo",
-          "headline": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-          "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-25T11:35:46.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/IDCmU5udZ9jNhCSLNlK2LfvQFSU/0x93:1801x1106/432x243/filters:format(jpg)/2026/12/25/6b2e5506bd2f0589913668.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "935c35191785",
-          "outletId": "bfmtv",
-          "headline": "Le pape Léon XIV pointe les \"nombreux conflits qui font rage\" dans le monde",
-          "url": "https://www.bfmtv.com/societe/video-le-pape-leon-xiv-pointe-les-nombreux-conflits-qui-font-rage-dans-le-monde_VN-202612250176.html",
-          "publishedAt": "2026-12-25T11:34:20.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/w7zTev5CcgbBKJhSQVIaZC71QZ8=/0x0:1280x720/800x0/images/Le-pape-Leon-XIV-pointe-les-nombreux-conflits-qui-font-rage-dans-le-monde-2407249.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "2c4e2c6a4247",
-          "outletId": "le-figaro",
-          "headline": "Ukraine, Gaza… Léon XIV lance un cri d’alarme pour les enfants victimes de la guerre dans son message de Noël",
-          "url": "https://www.lefigaro.fr/flash-actu/ukraine-gaza-leon-xiv-lance-un-cri-d-alarme-pour-les-enfants-victimes-de-la-guerre-dans-son-message-de-noel-20261225",
-          "publishedAt": "2026-12-25T11:25:04.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/2108x1405_crop/2026/12/25/b7a1281a39045244c2828bf7ab23ff1177c0bbe2bb636fa642609426c0358c22.jpg",
-          "photoCredit": "Remo Casilli / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "a4765cee531a",
-          "outletId": "la-croix",
-          "headline": "Messe de Noël à Bethléem : « Tout n’est pas résolu, mais tout n’est pas perdu »",
-          "url": "https://www.la-croix.com/religion/messe-de-noel-a-bethleem-tout-n-est-pas-resolu-mais-tout-nest-pas-perdu-20261225",
-          "publishedAt": "2026-12-25T11:20:39.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/25/2622138-le-cardinal-pierbattista-pizzaballa-chef-de-l-egli.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "3acfd292889d",
-          "outletId": "cnews",
-          "headline": "Soudan, Gaza, Ukraine… Le pape Léon XIV lance un cri d’alerte pour les enfants victimes de la guerre lors de sa bénédiction Urbi et Orbi",
-          "url": "https://www.cnews.fr/france/2026-12-25/soudan-gaza-ukraine-le-pape-leon-xiv-lance-un-cri-dalerte-pour-les-enfants",
-          "publishedAt": "2026-12-25T11:20:06.000Z",
-          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/pape_6b2e50f4575fc.jpeg?h=e3d9ac69&itok=Kul_73K9",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "cc5e6f3e1f02",
-          "outletId": "bfmtv",
-          "headline": "Le pape pointe \"les ténèbres de l'humanité\" à Gaza, au Soudan et en Ukraine",
-          "url": "https://www.bfmtv.com/societe/video-le-pape-pointe-les-tenebres-de-l-humanite-a-gaza-au-soudan-et-en-ukraine_VN-202612250173.html",
-          "publishedAt": "2026-12-25T11:18:43.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_APIw2q_H2lEi2ODh_oGGS_jgkw=/0x0:1280x720/800x0/images/Le-pape-pointe-les-tenebres-de-l-humanite-a-Gaza-au-Soudan-et-en-Ukraine-2407245.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "dbd967fc2632",
-          "outletId": "bfmtv",
-          "headline": "Le pape Léon XIV prie pour les enfants \"de Gaza et d'Ukraine\" dans sa bénédiction de Noël",
-          "url": "https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-prie-pour-les-enfants-de-gaza-et-d-ukraine-dans-sa-benediction-de-noel_AN-202612250169.html",
-          "publishedAt": "2026-12-25T11:12:20.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/PTBcM9Tf89PFOvBJlcDiBqQmxvg=/0x106:2048x1258/800x0/images/Le-pape-Leon-XIV-au-balcon-de-la-basilique-Saint-Pierre-le-25-decembre-2026-2407240.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "50e4b9ace7b3",
-          "outletId": "europe-1",
-          "headline": "Le pape Léon XIV prie pour «la paix de Noël» avant sa bénédiction",
-          "url": "https://www.europe1.fr/international/le-pape-leon-xiv-prie-pour-la-paix-de-noel-avant-sa-benediction-1263703?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2026-12-25T10:12:28.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/25/11/afp_20261225_aa_25122026_3098359_v1_highres_popeleoxivcelebrateschristmasevemas_1_6b2e415d6e6d1.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "5cc2118ef124",
-          "outletId": "tf1-info",
-          "headline": "Léon XIV prie pour que la \"paix de Noël se répande sur la terre\" lors de la messe du réveillon",
-          "url": "https://www.tf1info.fr/traditions-et-patrimoine/videos/video-leon-xiv-prie-pour-que-la-paix-de-noel-se-repande-sur-la-terre-lors-de-la-messe-du-reveillon-98458-2484774.html",
-          "publishedAt": "2026-12-25T09:30:08.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/576/leon-xiv-prie-pour-que-la-paix-de-noel-se-repande-sur-la-terre-lors-de-la-messe-du-reveillon-ba4106-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "3e1c96c6ecdc",
-          "outletId": "bfmtv",
-          "headline": "Le pape dit espérer que la \"paix de Noël\" se répande sur toute la Terre",
-          "url": "https://www.bfmtv.com/societe/video-le-pape-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_VN-202612250122.html",
-          "publishedAt": "2026-12-25T08:12:14.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TXPnOEOl3lkZzi4Lk2Aq0vBLJDc=/0x0:1280x720/800x0/images/Le-pape-dit-esperer-que-la-paix-de-Noel-se-repande-sur-toute-la-Terre-2407197.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "64f2fde54107",
-          "outletId": "bfmtv",
-          "headline": "Le pape Léon XIV dit espérer que \"la paix de Noël\" se répande sur toute la terre",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_VN-202612250081.html",
-          "publishedAt": "2026-12-25T07:00:16.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cm5gpE5xl0TlLqR94zo1G-lpUAU=/0x0:1280x720/800x0/images/Le-pape-Leon-XIV-dit-esperer-que-la-paix-de-Noel-se-repande-sur-toute-la-terre-2407169.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "1bcad3f4fabf",
-          "outletId": "franceinfo",
-          "headline": "Le pape Léon XIV espère que \"la paix de Noël\" se répandra sur toute la Terre",
-          "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-25T06:42:14.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/6DKM6ce-cwAspetkvGw9HVNkhzs/0x31:1024x607/432x243/filters:format(jpg)/2026/12/25/6b2e103d32a22117588436.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "23cfc3676f8a",
-          "outletId": "france-24",
-          "headline": "Le pape Léon XIV prie pour \"la paix de Noël\" avant sa bénédiction",
-          "url": "https://www.france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction",
-          "publishedAt": "2026-12-25T03:03:55.000Z",
-          "imageUrl": "https://s.france24.com/media/display/d1b5f2fa-000f-11f2-aacc-93f4f5b28d02/w:1024/p:16x9/9617a8b63e7981628108a754d613fc890ee61480.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "c83ff53d3d59",
-          "outletId": "bfmtv",
-          "headline": "Le pape Léon XIV dit espérer que \"la paix de Noël\" se répande sur toute la terre",
-          "url": "https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_AD-202612240555.html",
-          "publishedAt": "2026-12-24T23:00:38.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zhP1MBfzWaU8pEXt-Ea0444muXY=/0x106:2048x1258/800x0/images/pape-Leon-XIV-2381928.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "1a8afe33f7c3",
-          "outletId": "ouest-france",
-          "headline": "EN IMAGES. Le pape Léon XIV dit espérer que « la paix de Noël » se répande sur toute la terre, Bethléem fête le réveillon avec espoir",
-          "url": "https://www.ouest-france.fr/societe/fetes/noel/en-images-bethleem-a-donne-le-coup-denvoi-des-celebrations-de-noel-avant-la-messe-du-reveillon-dirigee-par-leon-xiv-4a868124-ffc3-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-24T22:57:04.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjgwZTc3M2ZjM2Q3MmRlOWUwZTA4OWUyNzA4MzBhYzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=239c62fe0f4d79896e0734f9161a49cca00b025b0be8e021d4931374e728510a",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "65ddc9431fd8",
-          "outletId": "le-figaro",
-          "headline": "Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre",
-          "url": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224",
-          "publishedAt": "2026-12-24T22:23:21.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/2848x2034_crop/2026/12/24/324cbc33fa0392729054045ee21b3652e3cff2e51832a8c6848a03bd654cb5c8.jpg",
-          "photoCredit": "Yara Nardi / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "society",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "1d57a35387d0",
-      "titledArticleCount": 25,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798131600000,
-          "end": 1798135200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798135200000,
-          "end": 1798138800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798138800000,
-          "end": 1798142400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798142400000,
-          "end": 1798146000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798146000000,
-          "end": 1798149600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798149600000,
-          "end": 1798153200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1798153200000,
-          "end": 1798156800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798156800000,
-          "end": 1798160400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798160400000,
-          "end": 1798164000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798164000000,
-          "end": 1798167600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798167600000,
-          "end": 1798171200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798171200000,
-          "end": 1798174800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798174800000,
-          "end": 1798178400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798178400000,
-          "end": 1798182000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798182000000,
-          "end": 1798185600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798185600000,
-          "end": 1798189200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798189200000,
-          "end": 1798192800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798192800000,
-          "end": 1798196400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798196400000,
-          "end": 1798200000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 4,
-            "droite": 2
-          },
-          "total": 7
-        },
-        {
-          "start": 1798200000000,
-          "end": 1798203600000,
-          "counts": {
-            "gauche": 2,
-            "centre": 2,
-            "droite": 1
-          },
-          "total": 5
-        },
-        {
-          "start": 1798203600000,
-          "end": 1798207200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 3,
-            "droite": 1
-          },
-          "total": 4
-        },
-        {
-          "start": 1798207200000,
-          "end": 1798210800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798210800000,
-          "end": 1798214400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798214400000,
-          "end": 1798218000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le pape Léon XIV a célébré la messe de Noël à la basilique Saint-Pierre de Rome et a dirigé ses prières vers les victimes des conflits.",
-          "Il a lancé un appel vibrant pour mettre fin aux « ténèbres de l'humanité », en citant notamment Gaza, le Soudan et l'Ukraine."
-        ],
-        "centre": [
-          "Lors de la bénédiction Urbi et Orbi, le souverain pontife a imploré la fin des « ténèbres » touchant les populations civiles à Gaza, au Soudan et en Ukraine.",
-          "Il a prononcé un plaidoyer pour un « réveil des consciences » face à la multiplication des conflits armés à travers le monde.",
-          "Plus tôt lors du réveillon, le pape avait exprimé le souhait que la « paix de Noël » se répande sur l'ensemble de la planète.",
-          "Les célébrations ont également eu lieu dans un contexte de recueillement à Bethléem, malgré des années de guerre au Proche-Orient."
-        ],
-        "droite": [
-          "Le pape Léon XIV a prononcé son message de Noël en lançant un cri d'alarme pour les enfants victimes des guerres en Ukraine, à Gaza et au Soudan.",
-          "Il a évoqué l'obscurité et les crises humanitaires lors de sa bénédiction Urbi et Orbi à Rome.",
-          "Les articles soulignent également le déroulement des célébrations de Noël à Bethléem, où les fidèles ont fait preuve de courage au milieu d'un Proche-Orient en guerre."
-        ]
-      },
-      "differences": [
-        "La gauche insiste en priorité sur la dimension humanitaire des prières papales pour les zones de conflits en reprenant les formules marquantes sur les « ténèbres ».",
-        "Le centre adopte une couverture factuelle très large articulée autour du double temps fort du réveillon et de la bénédiction Urbi et Orbi, en détaillant les zones géographiques mentionnées par le Vatican.",
-        "La droite met particulièrement en avant le sort des enfants meurtris par la guerre tout en insistant sur le contraste avec la situation à Bethléem."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 25,
-      "summarizedAt": "2026-12-25T17:01:34.987Z"
-    },
-    {
-      "id": "ef0df0ddbc6d",
-      "slug": "un-judoka-et-son-frere-sauvent-des-skieurs-emportes-par-une",
-      "title": "Un judoka et son frère sauvent des skieurs emportés par une avalanche en Savoie",
-      "createdAt": "2026-12-25T16:01:33.565Z",
-      "storyDay": "2026-12-25",
-      "articles": [
-        {
-          "id": "23f2d45cf78b",
-          "outletId": "ouest-france",
-          "headline": "« On a directement trouvé la tête » : grand espoir du judo, Dayyan Boulemtafes raconte le sauvetage miracle qu’il a réalisé en montagne",
-          "url": "https://www.ouest-france.fr/sport/on-a-directement-trouve-la-tete-grand-espoir-du-judo-dayyan-boulemtafes-raconte-le-sauvetage-miracle-quil-a-realise-en-montagne-1896db0e-00a0-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-25T21:16:28.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDg5NDNhM2Y3MDM2ZDNhNDBjNjFkZTk3ZDhkMzkyMzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc26d30295ea4b4365dc06a1f1cc7e403d502deb99555fe9fafdbe8e32d55d1b",
-          "frontPage": false,
-          "kind": "news",
-          "section": "sport",
-          "everFrontPage": true
-        },
-        {
-          "id": "5b3076bb79a6",
-          "outletId": "tf1-info",
-          "headline": "Avalanche en Savoie : l'incroyable sauvetage de Noël",
-          "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-avalanche-en-savoie-l-incroyable-sauvetage-de-noel-44490-2484873.html",
-          "publishedAt": "2026-12-25T19:50:17.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/576/avalanche-en-savoie-l-incroyable-sauvetage-de-noel-1-73852e-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "801968743bc6",
-          "outletId": "tf1-info",
-          "headline": "Avalanche en Savoie : l'incroyable sauvetage de Noël",
-          "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-avalanche-en-savoie-l-incroyable-sauvetage-de-noel-57710-2484869.html",
-          "publishedAt": "2026-12-25T19:25:08.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/576/avalanche-en-savoie-l-incroyable-sauvetage-de-noel-d9dc00-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "e88ef37f0a6b",
-          "outletId": "franceinfo",
-          "headline": "\"On a pu dégager les voies respiratoires\", le judoka français Dayyan Boulemtafes et son frère sauvent deux skieurs emportés par une avalanche",
-          "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-25T16:21:28.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/EM1VNx1LtXoLEK4hPyeyd6GYqvc/0x322:3091x2061/432x243/filters:format(jpg)/2026/12/25/6b2e8e8878805239144845.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "sport"
-        },
-        {
-          "id": "a14b63ec6499",
-          "outletId": "le-parisien",
-          "headline": "Dayyan Boulemtafes, judoka du PSG, et son frère Shain, 17 ans, sauvent deux randonneurs d’une avalanche en Savoie",
-          "url": "https://www.leparisien.fr/sports/dayyan-boulemtafes-judoka-du-psg-et-son-frere-shain-17-ans-sauvent-deux-randonneurs-dune-avalanche-en-savoie-25-12-2026-UP6AE5ED6ZF7FBVZ46O2H5X4LU.php",
-          "publishedAt": "2026-12-25T16:01:33.565Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "sport"
-        },
-        {
-          "id": "c9bcd5487776",
-          "outletId": "tf1-info",
-          "headline": "\"On peut parler de miracle\" : un grand espoir du judo et son frère sauvent des skieurs emportés par une avalanche en Savoie",
-          "url": "https://www.tf1info.fr/justice-faits-divers/video-reportage-on-peut-parler-de-miracle-un-grand-espoir-du-judo-et-son-frere-sauvent-des-skieurs-emportes-par-une-avalanche-en-savoie-2484818.html",
-          "publishedAt": "2026-12-25T15:45:36.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/578/avalanche-sauveteurs-b8125f-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "44ff18241750",
-          "outletId": "france-24",
-          "headline": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
-          "publishedAt": "2026-12-25T15:35:06.000Z",
-          "imageUrl": "https://s.france24.com/media/display/a5e92058-0077-11f2-a6d1-dda51d11c6f2/w:1024/p:16x9/FR-20261225-161050-161238-CS.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "f73ada73f72a",
-          "outletId": "ouest-france",
-          "headline": "La nouvelle pépite du judo français sauve deux skieurs emportés par une avalanche dans les Alpes",
-          "url": "https://www.ouest-france.fr/sport/judo/la-nouvelle-pepite-du-judo-francais-sauve-deux-skieurs-emportes-par-une-avalanche-dans-les-alpes-b06b7d06-0071-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-25T15:22:30.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWM0OTVkMDU1ZTM4ZjdlMDMwYTc4OWI3MjA2NTI3ZjI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2f44d6b5354654bb6a908ef02ee619b2141de4c654f9f9628d1f47dc5174a4e4",
-          "frontPage": false,
-          "kind": "news",
-          "section": "sport",
-          "everFrontPage": true
-        },
-        {
-          "id": "58f8e64e8d86",
-          "outletId": "franceinfo",
-          "headline": "Emportés par une avalanche, deux jeunes sauvent la vie de skieurs",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/emportes-par-une-avalanche-deux-jeunes-sauvent-la-vie-de-skieurs_8344310.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-25T12:49:04.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/9TylElxams3QeC9v-g5KwsfKbEA/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/25/6b2e65c614b0f199517860.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        }
-      ],
-      "topicId": "ef0df0ddbc6d",
-      "titledArticleCount": 8,
-      "section": "misc",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798149600000,
-          "end": 1798153200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798153200000,
-          "end": 1798156800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798156800000,
-          "end": 1798160400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798160400000,
-          "end": 1798164000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798164000000,
-          "end": 1798167600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798167600000,
-          "end": 1798171200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798171200000,
-          "end": 1798174800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798174800000,
-          "end": 1798178400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798178400000,
-          "end": 1798182000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798182000000,
-          "end": 1798185600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798185600000,
-          "end": 1798189200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798189200000,
-          "end": 1798192800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798192800000,
-          "end": 1798196400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798196400000,
-          "end": 1798200000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798200000000,
-          "end": 1798203600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798203600000,
-          "end": 1798207200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798207200000,
-          "end": 1798210800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798210800000,
-          "end": 1798214400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 1
-          },
-          "total": 3
-        },
-        {
-          "start": 1798214400000,
-          "end": 1798218000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1798218000000,
-          "end": 1798221600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798221600000,
-          "end": 1798225200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798225200000,
-          "end": 1798228800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 2
-          },
-          "total": 2
-        },
-        {
-          "start": 1798228800000,
-          "end": 1798232400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798232400000,
-          "end": 1798236000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le judoka Dayyan Boulemtafes et son petit frere ont porte secours a deux hommes lors d'une coulee de neige a Saint-Francois Longchamp en Savoie.",
-          "Equipes d'un detecteur de victimes d'avalanche, les deux Lyonnais ont localise et degage les voies respiratoires des skieurs.",
-          "L'une des victimes etait coincee sous pres de deux metres de neige mais a pu etre sauvee."
-        ],
-        "centre": [
-          "Le judoka Dayyan Boulemtafes, licencie au PSG, et son frere cadet Shain ont sauve deux randonneurs pris dans une avalanche en Savoie.",
-          "Les deux freres ont localise rapidement les victimes ensevelies grace a leur equipement de securite.",
-          "Les images en temps reel de ce sauvetage ont ete diffusees suite a cette intervention rapide."
-        ],
-        "droite": [
-          "Deux freres de 17 et 21 ans ont sauve deux skieurs emportes par une avalanche en Savoie dans un secteur hors-piste.",
-          "L'un des secouristes est decrit comme un grand espoir du judo francais.",
-          "Les sauveteurs ont utilise un detecteur de victimes d'avalanche et ont collabore avec la gendarmerie pour extraire les belligerants.",
-          "La seconde victime, blessee au femur et en hypothermie apres dix minutes sous deux metres de neige, a ete evacuee par helicoptere."
-        ]
-      },
-      "differences": [
-        "La gauche met l'accent sur l'origine lyonnaise des sauveteurs et l'action technique de liberation des voies respiratoires.",
-        "Le centre met en avant l'identite complete des freres et l'aspect visuel ou evenementiel du sauvetage.",
-        "La droite insiste sur le profil sportif d'elite de l'un des freres, le cadre technique de l'intervention en hors-piste et l'aide de la gendarmerie."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 8,
-      "summarizedAt": "2026-12-25T20:01:26.751Z"
-    },
-    {
       "id": "fa4d955beeca",
       "slug": "la-russie-a-abattu-852-drones-ukrainiens-a-l-approche-de-la",
       "title": "Guerre en Ukraine : la trêve de Noël touche à sa fin après avoir été globalement respectée malgré des violations mutuelles",
       "createdAt": "2026-12-23T07:01:31.724Z",
       "storyDay": "2026-12-23",
       "articles": [
+        {
+          "id": "596ed726ace1",
+          "outletId": "tf1-info",
+          "headline": "EN DIRECT - Guerre en Ukraine : Kiev frappée par des missiles russes dès la fin de la trêve de Noël, plusieurs blessés",
+          "url": "https://www.tf1info.fr/international/en-direct-guerre-en-ukraine-russie-des-explosions-a-kiev-des-la-fin-de-la-treve-de-noel-samedi-26-novembre-2026-2484908.html",
+          "publishedAt": "2026-12-26T05:45:00.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/682/kiev-ukraine-frappe-russe-2-juillet-2026-d58fa0-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "6281b1b365d7",
+          "outletId": "bfmtv",
+          "headline": "Guerre en Ukraine: la Russie frappe Kiev dès la fin de la trêve de Noël",
+          "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-russie-frappe-kiev-des-la-fin-de-la-treve-de-noel_AD-202612260022.html",
+          "publishedAt": "2026-12-26T05:35:20.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/rwP5d-fS6LORw9Q3RA8RLFZlMiU=/0x106:2048x1258/800x0/images/KIEV-2353489.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "99595871616b",
+          "outletId": "le-monde",
+          "headline": "EN DIRECT, guerre en Ukraine : la Russie a repris ses frappes sur l’Ukraine, après l’expiration de la première des trois trêves négociées",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
+          "publishedAt": "2026-12-26T05:26:00.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/24/546/0/6071/3035/644/322/60/0/53d2ba2_ftp-1-swnj0boqbbwb-2026-12-24t104240z-762478782-rc2vdpaxviv1-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
+          "photoCredit": "REUTERS",
+          "frontPage": true,
+          "kind": "live",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "8aecbd4a25f1",
+          "outletId": "bfmtv",
+          "headline": "Guerre en Ukraine: une infrastructure énergétique frappée par des missiles balistiques russes dans la nuit de vendredi à samedi",
+          "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-une-infrastructure-energetique-frappee-par-des-missiles-balistiques-russes-dans-la-nuit-de-vendredi-a-samedi_VN-202612260019.html",
+          "publishedAt": "2026-12-26T05:20:31.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-olcBJ1k_TiOBnh30b11p3kiMno=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-une-infrastructure-energetique-frappee-par-des-missiles-balistiques-russes-dans-la-nuit-de-vendredi-a-samedi-2407353.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
         {
           "id": "3cc605578fc1",
           "outletId": "ouest-france",
@@ -20673,11 +19062,11 @@
           "start": 1798239600000,
           "end": 1798326000000,
           "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 0
+            "gauche": 2,
+            "centre": 3,
+            "droite": 1
           },
-          "total": 2
+          "total": 6
         }
       ],
       "summaries": {
@@ -20705,6 +19094,963 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 107,
       "summarizedAt": "2026-12-25T15:01:36.301Z"
+    },
+    {
+      "id": "1d57a35387d0",
+      "slug": "le-pape-leon-xiv-celebre-un-reveillon-porteur-d-espoir-a",
+      "title": "Le pape Léon XIV célèbre le réveillon à Bethléem et prie pour la fin des ténèbres à Gaza, en Ukraine et au Soudan",
+      "createdAt": "2026-12-24T23:01:57.199Z",
+      "storyDay": "2026-12-24",
+      "articles": [
+        {
+          "id": "95763388e800",
+          "outletId": "le-jdd",
+          "headline": "Ce qu'il faut retenir du discours du pape Léon XIV à Noël : un cri d'alarme pour les enfants victimes de la guerre",
+          "url": "https://www.lejdd.fr/International/ce-quil-faut-retenir-du-discours-du-pape-leon-xiv-a-noel-un-cri-dalarme-pour-les-enfants-victimes-de-la-guerre-192186",
+          "publishedAt": "2026-12-25T16:36:27.000Z",
+          "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/25/17/sipa_01337008_000047.jpg?VersionId=OkQoCScewVtXGvAC.7Jq6vT3F1udY1aL",
+          "photoCredit": "CPP/ipa-agency.net",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "844406be484b",
+          "outletId": "tf1-info",
+          "headline": "Bénédiction de Noël : le pape Léon XIV a prié pour Gaza, l'Ukraine et le Soudan et appelé à mettre fin aux \"ténèbres de l'humanité\"",
+          "url": "https://www.tf1info.fr/societe/benediction-de-noel-le-pape-leon-xiv-a-prie-pour-gaza-l-ukraine-et-le-soudan-et-appele-a-mettre-fin-aux-tenebres-de-l-humanite-2484810.html",
+          "publishedAt": "2026-12-25T13:35:20.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/682/pape-leon-xiv-priere-noel-2026-74764d-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "4793335e8035",
+          "outletId": "rfi",
+          "headline": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
+          "url": "https://www.rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl",
+          "publishedAt": "2026-12-25T13:34:42.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/91f95774-0064-11f2-92d7-c96e65c7c051/w:1024/p:16x9/2026-12-25T113420Z-1283503884-RC2ZEPAH9254-RTRMADP-3-CHRISTMAS-SEASON-POPE.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "1a9e50a8e993",
+          "outletId": "france-24",
+          "headline": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine",
+          "publishedAt": "2026-12-25T13:30:12.000Z",
+          "imageUrl": "https://s.france24.com/media/display/2c5c2d46-0065-11f2-90f8-93f4f5b28d02/w:1024/p:16x9/FR-20261225-130325-130701-CS.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "899fe49f619f",
+          "outletId": "le-parisien",
+          "headline": "Dans sa bénédiction de Noël, le pape Léon XIV prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine",
+          "url": "https://www.leparisien.fr/societe/religions/dans-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-25-12-2026-CI4ROZOGFRFEJGHTSPQHLNAVX4.php",
+          "publishedAt": "2026-12-25T13:01:29.132Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "0a08e6a23340",
+          "outletId": "la-croix",
+          "headline": "À Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
+          "url": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225",
+          "publishedAt": "2026-12-25T12:37:07.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2026/12/25/2622234-le-pape-leon-xiv-se-tient-au-balcon-principal-de-l.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "8006d535f0a7",
+          "outletId": "lopinion",
+          "headline": "Noël : lors de sa bénédiction, le pape appelle à la fin des « ténèbres » en Ukraine, à Gaza et au Soudan",
+          "url": "https://www.lopinion.fr/international/noel-lors-de-sa-benediction-le-pape-appelle-a-la-fin-des-tenebres-en-ukraine-a-gaza-et-au-soudan",
+          "publishedAt": "2026-12-25T12:30:37.000Z",
+          "imageUrl": "https://beymedias.brightspotcdn.com/53/36/c55a85004cd49b2dab13b44d568c/sipa-ap23082521-000049.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "0ebfce88efb8",
+          "outletId": "huffpost",
+          "headline": "Dans sa bénédiction de Noël, le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine",
+          "url": "https://www.huffingtonpost.fr/international/article/dans-sa-benediction-de-noel-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_378314.html",
+          "publishedAt": "2026-12-25T12:14:08.000Z",
+          "imageUrl": "https://focus.huffingtonpost.fr/2026/12/25/860/0/8256/4644/0/0/60/0/b6d9401_upload-1-fvyj16q5nx3g-afp-20261225-e3e73g7-v1-highres-vaticanreligionurbiorbichristmas.jpg",
+          "photoCredit": "ANDREAS SOLARO / AFP",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "3681562214d2",
+          "outletId": "ouest-france",
+          "headline": "Le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
+          "url": "https://www.ouest-france.fr/societe/religions/pape-leon-xiv/le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel-bdbffc3c-0055-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-25T12:11:01.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWIxMjIzYmYzMmQ1MGU5NmY1MTFjZjhjYzMxYTEyNTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d7f24a39a973ee1297191b0666189f0d46edf11d2c6519299a30a1c0099ccc98",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "6a1f07c84ba2",
+          "outletId": "20-minutes",
+          "headline": "« Comme ces ténèbres résistent »… Le pape prie pour Gaza, l’Ukraine et le Soudan lors de sa bénédiction de Noël",
+          "url": "https://www.20minutes.fr/monde/4272096-20261225-comme-tenebres-resistent-pape-prie-gaza-ukraine-soudan-lors-benediction-noel?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-25T12:10:55.000Z",
+          "imageUrl": "https://img.20mn.fr/JROTfZ2nQJWA51ZxhEN3GSk/1200x768_ipa92740046-cite-du-vatican-italie-25-decembre-2026-le-pontife-donne-la-benediction-urbi-et-orbi-depuis-le-balcon-central-de-la-basilique-le-pape-leon-xiv-preside-sa-premiere-messe-de-noel-sur-l-autel-central-de-la-basilique-saint-pierre-au-vatican-lors-de-la-celebration-solennelle-qui-marque-le-debut-de-noel-pour-l-eglise-catholique-appelant-les-fideles-a-embrasser-le-message-de-paix-d-espoir-et-de-naissance-de-jesus-ipa-agency-net-ip-apressitaly-ipa92740046-credit-marco-iacobucci-ipa-agency-net-sipa-sipa-ipa-ipa-agency-net-sipa-ipa-ipa-ipa-agency-net-sipa-ipa-ipa-ipa-2612251250",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "3ced6369a93b",
+          "outletId": "franceinfo",
+          "headline": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+          "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-25T11:35:46.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/IDCmU5udZ9jNhCSLNlK2LfvQFSU/0x93:1801x1106/432x243/filters:format(jpg)/2026/12/25/6b2e5506bd2f0589913668.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "935c35191785",
+          "outletId": "bfmtv",
+          "headline": "Le pape Léon XIV pointe les \"nombreux conflits qui font rage\" dans le monde",
+          "url": "https://www.bfmtv.com/societe/video-le-pape-leon-xiv-pointe-les-nombreux-conflits-qui-font-rage-dans-le-monde_VN-202612250176.html",
+          "publishedAt": "2026-12-25T11:34:20.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/w7zTev5CcgbBKJhSQVIaZC71QZ8=/0x0:1280x720/800x0/images/Le-pape-Leon-XIV-pointe-les-nombreux-conflits-qui-font-rage-dans-le-monde-2407249.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "2c4e2c6a4247",
+          "outletId": "le-figaro",
+          "headline": "Ukraine, Gaza… Léon XIV lance un cri d’alarme pour les enfants victimes de la guerre dans son message de Noël",
+          "url": "https://www.lefigaro.fr/flash-actu/ukraine-gaza-leon-xiv-lance-un-cri-d-alarme-pour-les-enfants-victimes-de-la-guerre-dans-son-message-de-noel-20261225",
+          "publishedAt": "2026-12-25T11:25:04.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/2108x1405_crop/2026/12/25/b7a1281a39045244c2828bf7ab23ff1177c0bbe2bb636fa642609426c0358c22.jpg",
+          "photoCredit": "Remo Casilli / REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "a4765cee531a",
+          "outletId": "la-croix",
+          "headline": "Messe de Noël à Bethléem : « Tout n’est pas résolu, mais tout n’est pas perdu »",
+          "url": "https://www.la-croix.com/religion/messe-de-noel-a-bethleem-tout-n-est-pas-resolu-mais-tout-nest-pas-perdu-20261225",
+          "publishedAt": "2026-12-25T11:20:39.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2026/12/25/2622138-le-cardinal-pierbattista-pizzaballa-chef-de-l-egli.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "3acfd292889d",
+          "outletId": "cnews",
+          "headline": "Soudan, Gaza, Ukraine… Le pape Léon XIV lance un cri d’alerte pour les enfants victimes de la guerre lors de sa bénédiction Urbi et Orbi",
+          "url": "https://www.cnews.fr/france/2026-12-25/soudan-gaza-ukraine-le-pape-leon-xiv-lance-un-cri-dalerte-pour-les-enfants",
+          "publishedAt": "2026-12-25T11:20:06.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/pape_6b2e50f4575fc.jpeg?h=e3d9ac69&itok=Kul_73K9",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "cc5e6f3e1f02",
+          "outletId": "bfmtv",
+          "headline": "Le pape pointe \"les ténèbres de l'humanité\" à Gaza, au Soudan et en Ukraine",
+          "url": "https://www.bfmtv.com/societe/video-le-pape-pointe-les-tenebres-de-l-humanite-a-gaza-au-soudan-et-en-ukraine_VN-202612250173.html",
+          "publishedAt": "2026-12-25T11:18:43.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_APIw2q_H2lEi2ODh_oGGS_jgkw=/0x0:1280x720/800x0/images/Le-pape-pointe-les-tenebres-de-l-humanite-a-Gaza-au-Soudan-et-en-Ukraine-2407245.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "dbd967fc2632",
+          "outletId": "bfmtv",
+          "headline": "Le pape Léon XIV prie pour les enfants \"de Gaza et d'Ukraine\" dans sa bénédiction de Noël",
+          "url": "https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-prie-pour-les-enfants-de-gaza-et-d-ukraine-dans-sa-benediction-de-noel_AN-202612250169.html",
+          "publishedAt": "2026-12-25T11:12:20.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/PTBcM9Tf89PFOvBJlcDiBqQmxvg=/0x106:2048x1258/800x0/images/Le-pape-Leon-XIV-au-balcon-de-la-basilique-Saint-Pierre-le-25-decembre-2026-2407240.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "50e4b9ace7b3",
+          "outletId": "europe-1",
+          "headline": "Le pape Léon XIV prie pour «la paix de Noël» avant sa bénédiction",
+          "url": "https://www.europe1.fr/international/le-pape-leon-xiv-prie-pour-la-paix-de-noel-avant-sa-benediction-1263703?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-25T10:12:28.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/25/11/afp_20261225_aa_25122026_3098359_v1_highres_popeleoxivcelebrateschristmasevemas_1_6b2e415d6e6d1.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "5cc2118ef124",
+          "outletId": "tf1-info",
+          "headline": "Léon XIV prie pour que la \"paix de Noël se répande sur la terre\" lors de la messe du réveillon",
+          "url": "https://www.tf1info.fr/traditions-et-patrimoine/videos/video-leon-xiv-prie-pour-que-la-paix-de-noel-se-repande-sur-la-terre-lors-de-la-messe-du-reveillon-98458-2484774.html",
+          "publishedAt": "2026-12-25T09:30:08.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/576/leon-xiv-prie-pour-que-la-paix-de-noel-se-repande-sur-la-terre-lors-de-la-messe-du-reveillon-ba4106-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "3e1c96c6ecdc",
+          "outletId": "bfmtv",
+          "headline": "Le pape dit espérer que la \"paix de Noël\" se répande sur toute la Terre",
+          "url": "https://www.bfmtv.com/societe/video-le-pape-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_VN-202612250122.html",
+          "publishedAt": "2026-12-25T08:12:14.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TXPnOEOl3lkZzi4Lk2Aq0vBLJDc=/0x0:1280x720/800x0/images/Le-pape-dit-esperer-que-la-paix-de-Noel-se-repande-sur-toute-la-Terre-2407197.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "64f2fde54107",
+          "outletId": "bfmtv",
+          "headline": "Le pape Léon XIV dit espérer que \"la paix de Noël\" se répande sur toute la terre",
+          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_VN-202612250081.html",
+          "publishedAt": "2026-12-25T07:00:16.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cm5gpE5xl0TlLqR94zo1G-lpUAU=/0x0:1280x720/800x0/images/Le-pape-Leon-XIV-dit-esperer-que-la-paix-de-Noel-se-repande-sur-toute-la-terre-2407169.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "1bcad3f4fabf",
+          "outletId": "franceinfo",
+          "headline": "Le pape Léon XIV espère que \"la paix de Noël\" se répandra sur toute la Terre",
+          "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-25T06:42:14.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/6DKM6ce-cwAspetkvGw9HVNkhzs/0x31:1024x607/432x243/filters:format(jpg)/2026/12/25/6b2e103d32a22117588436.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "23cfc3676f8a",
+          "outletId": "france-24",
+          "headline": "Le pape Léon XIV prie pour \"la paix de Noël\" avant sa bénédiction",
+          "url": "https://www.france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction",
+          "publishedAt": "2026-12-25T03:03:55.000Z",
+          "imageUrl": "https://s.france24.com/media/display/d1b5f2fa-000f-11f2-aacc-93f4f5b28d02/w:1024/p:16x9/9617a8b63e7981628108a754d613fc890ee61480.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "c83ff53d3d59",
+          "outletId": "bfmtv",
+          "headline": "Le pape Léon XIV dit espérer que \"la paix de Noël\" se répande sur toute la terre",
+          "url": "https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_AD-202612240555.html",
+          "publishedAt": "2026-12-24T23:00:38.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zhP1MBfzWaU8pEXt-Ea0444muXY=/0x106:2048x1258/800x0/images/pape-Leon-XIV-2381928.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "1a8afe33f7c3",
+          "outletId": "ouest-france",
+          "headline": "EN IMAGES. Le pape Léon XIV dit espérer que « la paix de Noël » se répande sur toute la terre, Bethléem fête le réveillon avec espoir",
+          "url": "https://www.ouest-france.fr/societe/fetes/noel/en-images-bethleem-a-donne-le-coup-denvoi-des-celebrations-de-noel-avant-la-messe-du-reveillon-dirigee-par-leon-xiv-4a868124-ffc3-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-24T22:57:04.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjgwZTc3M2ZjM2Q3MmRlOWUwZTA4OWUyNzA4MzBhYzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=239c62fe0f4d79896e0734f9161a49cca00b025b0be8e021d4931374e728510a",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "65ddc9431fd8",
+          "outletId": "le-figaro",
+          "headline": "Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre",
+          "url": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224",
+          "publishedAt": "2026-12-24T22:23:21.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/2848x2034_crop/2026/12/24/324cbc33fa0392729054045ee21b3652e3cff2e51832a8c6848a03bd654cb5c8.jpg",
+          "photoCredit": "Yara Nardi / REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "society",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "1d57a35387d0",
+      "titledArticleCount": 25,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798131600000,
+          "end": 1798135200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798135200000,
+          "end": 1798138800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798138800000,
+          "end": 1798142400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798142400000,
+          "end": 1798146000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798146000000,
+          "end": 1798149600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798149600000,
+          "end": 1798153200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1798153200000,
+          "end": 1798156800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798156800000,
+          "end": 1798160400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798160400000,
+          "end": 1798164000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798164000000,
+          "end": 1798167600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798167600000,
+          "end": 1798171200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798171200000,
+          "end": 1798174800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798174800000,
+          "end": 1798178400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798178400000,
+          "end": 1798182000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798182000000,
+          "end": 1798185600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798185600000,
+          "end": 1798189200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798189200000,
+          "end": 1798192800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798192800000,
+          "end": 1798196400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798196400000,
+          "end": 1798200000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 4,
+            "droite": 2
+          },
+          "total": 7
+        },
+        {
+          "start": 1798200000000,
+          "end": 1798203600000,
+          "counts": {
+            "gauche": 2,
+            "centre": 2,
+            "droite": 1
+          },
+          "total": 5
+        },
+        {
+          "start": 1798203600000,
+          "end": 1798207200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 3,
+            "droite": 1
+          },
+          "total": 4
+        },
+        {
+          "start": 1798207200000,
+          "end": 1798210800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798210800000,
+          "end": 1798214400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798214400000,
+          "end": 1798218000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le pape Léon XIV a célébré la messe de Noël à la basilique Saint-Pierre de Rome et a dirigé ses prières vers les victimes des conflits.",
+          "Il a lancé un appel vibrant pour mettre fin aux « ténèbres de l'humanité », en citant notamment Gaza, le Soudan et l'Ukraine."
+        ],
+        "centre": [
+          "Lors de la bénédiction Urbi et Orbi, le souverain pontife a imploré la fin des « ténèbres » touchant les populations civiles à Gaza, au Soudan et en Ukraine.",
+          "Il a prononcé un plaidoyer pour un « réveil des consciences » face à la multiplication des conflits armés à travers le monde.",
+          "Plus tôt lors du réveillon, le pape avait exprimé le souhait que la « paix de Noël » se répande sur l'ensemble de la planète.",
+          "Les célébrations ont également eu lieu dans un contexte de recueillement à Bethléem, malgré des années de guerre au Proche-Orient."
+        ],
+        "droite": [
+          "Le pape Léon XIV a prononcé son message de Noël en lançant un cri d'alarme pour les enfants victimes des guerres en Ukraine, à Gaza et au Soudan.",
+          "Il a évoqué l'obscurité et les crises humanitaires lors de sa bénédiction Urbi et Orbi à Rome.",
+          "Les articles soulignent également le déroulement des célébrations de Noël à Bethléem, où les fidèles ont fait preuve de courage au milieu d'un Proche-Orient en guerre."
+        ]
+      },
+      "differences": [
+        "La gauche insiste en priorité sur la dimension humanitaire des prières papales pour les zones de conflits en reprenant les formules marquantes sur les « ténèbres ».",
+        "Le centre adopte une couverture factuelle très large articulée autour du double temps fort du réveillon et de la bénédiction Urbi et Orbi, en détaillant les zones géographiques mentionnées par le Vatican.",
+        "La droite met particulièrement en avant le sort des enfants meurtris par la guerre tout en insistant sur le contraste avec la situation à Bethléem."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 25,
+      "summarizedAt": "2026-12-25T17:01:34.987Z"
+    },
+    {
+      "id": "ef0df0ddbc6d",
+      "slug": "un-judoka-et-son-frere-sauvent-des-skieurs-emportes-par-une",
+      "title": "Un judoka et son frère sauvent des skieurs emportés par une avalanche en Savoie",
+      "createdAt": "2026-12-25T16:01:33.565Z",
+      "storyDay": "2026-12-25",
+      "articles": [
+        {
+          "id": "23f2d45cf78b",
+          "outletId": "ouest-france",
+          "headline": "« On a directement trouvé la tête » : grand espoir du judo, Dayyan Boulemtafes raconte le sauvetage miracle qu’il a réalisé en montagne",
+          "url": "https://www.ouest-france.fr/sport/on-a-directement-trouve-la-tete-grand-espoir-du-judo-dayyan-boulemtafes-raconte-le-sauvetage-miracle-quil-a-realise-en-montagne-1896db0e-00a0-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-25T21:16:28.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDg5NDNhM2Y3MDM2ZDNhNDBjNjFkZTk3ZDhkMzkyMzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc26d30295ea4b4365dc06a1f1cc7e403d502deb99555fe9fafdbe8e32d55d1b",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport",
+          "everFrontPage": true
+        },
+        {
+          "id": "5b3076bb79a6",
+          "outletId": "tf1-info",
+          "headline": "Avalanche en Savoie : l'incroyable sauvetage de Noël",
+          "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-avalanche-en-savoie-l-incroyable-sauvetage-de-noel-44490-2484873.html",
+          "publishedAt": "2026-12-25T19:50:17.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/576/avalanche-en-savoie-l-incroyable-sauvetage-de-noel-1-73852e-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "801968743bc6",
+          "outletId": "tf1-info",
+          "headline": "Avalanche en Savoie : l'incroyable sauvetage de Noël",
+          "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-avalanche-en-savoie-l-incroyable-sauvetage-de-noel-57710-2484869.html",
+          "publishedAt": "2026-12-25T19:25:08.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/576/avalanche-en-savoie-l-incroyable-sauvetage-de-noel-d9dc00-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "e88ef37f0a6b",
+          "outletId": "franceinfo",
+          "headline": "\"On a pu dégager les voies respiratoires\", le judoka français Dayyan Boulemtafes et son frère sauvent deux skieurs emportés par une avalanche",
+          "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-25T16:21:28.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/EM1VNx1LtXoLEK4hPyeyd6GYqvc/0x322:3091x2061/432x243/filters:format(jpg)/2026/12/25/6b2e8e8878805239144845.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
+          "id": "a14b63ec6499",
+          "outletId": "le-parisien",
+          "headline": "Dayyan Boulemtafes, judoka du PSG, et son frère Shain, 17 ans, sauvent deux randonneurs d’une avalanche en Savoie",
+          "url": "https://www.leparisien.fr/sports/dayyan-boulemtafes-judoka-du-psg-et-son-frere-shain-17-ans-sauvent-deux-randonneurs-dune-avalanche-en-savoie-25-12-2026-UP6AE5ED6ZF7FBVZ46O2H5X4LU.php",
+          "publishedAt": "2026-12-25T16:01:33.565Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
+          "id": "c9bcd5487776",
+          "outletId": "tf1-info",
+          "headline": "\"On peut parler de miracle\" : un grand espoir du judo et son frère sauvent des skieurs emportés par une avalanche en Savoie",
+          "url": "https://www.tf1info.fr/justice-faits-divers/video-reportage-on-peut-parler-de-miracle-un-grand-espoir-du-judo-et-son-frere-sauvent-des-skieurs-emportes-par-une-avalanche-en-savoie-2484818.html",
+          "publishedAt": "2026-12-25T15:45:36.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/578/avalanche-sauveteurs-b8125f-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "44ff18241750",
+          "outletId": "france-24",
+          "headline": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
+          "publishedAt": "2026-12-25T15:35:06.000Z",
+          "imageUrl": "https://s.france24.com/media/display/a5e92058-0077-11f2-a6d1-dda51d11c6f2/w:1024/p:16x9/FR-20261225-161050-161238-CS.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "f73ada73f72a",
+          "outletId": "ouest-france",
+          "headline": "La nouvelle pépite du judo français sauve deux skieurs emportés par une avalanche dans les Alpes",
+          "url": "https://www.ouest-france.fr/sport/judo/la-nouvelle-pepite-du-judo-francais-sauve-deux-skieurs-emportes-par-une-avalanche-dans-les-alpes-b06b7d06-0071-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-25T15:22:30.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWM0OTVkMDU1ZTM4ZjdlMDMwYTc4OWI3MjA2NTI3ZjI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2f44d6b5354654bb6a908ef02ee619b2141de4c654f9f9628d1f47dc5174a4e4",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport",
+          "everFrontPage": true
+        },
+        {
+          "id": "58f8e64e8d86",
+          "outletId": "franceinfo",
+          "headline": "Emportés par une avalanche, deux jeunes sauvent la vie de skieurs",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/emportes-par-une-avalanche-deux-jeunes-sauvent-la-vie-de-skieurs_8344310.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-25T12:49:04.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/9TylElxams3QeC9v-g5KwsfKbEA/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/25/6b2e65c614b0f199517860.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        }
+      ],
+      "topicId": "ef0df0ddbc6d",
+      "titledArticleCount": 8,
+      "section": "misc",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798149600000,
+          "end": 1798153200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798153200000,
+          "end": 1798156800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798156800000,
+          "end": 1798160400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798160400000,
+          "end": 1798164000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798164000000,
+          "end": 1798167600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798167600000,
+          "end": 1798171200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798171200000,
+          "end": 1798174800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798174800000,
+          "end": 1798178400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798178400000,
+          "end": 1798182000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798182000000,
+          "end": 1798185600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798185600000,
+          "end": 1798189200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798189200000,
+          "end": 1798192800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798192800000,
+          "end": 1798196400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798196400000,
+          "end": 1798200000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798200000000,
+          "end": 1798203600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798203600000,
+          "end": 1798207200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798207200000,
+          "end": 1798210800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798210800000,
+          "end": 1798214400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 1
+          },
+          "total": 3
+        },
+        {
+          "start": 1798214400000,
+          "end": 1798218000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1798218000000,
+          "end": 1798221600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798221600000,
+          "end": 1798225200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798225200000,
+          "end": 1798228800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 2
+          },
+          "total": 2
+        },
+        {
+          "start": 1798228800000,
+          "end": 1798232400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798232400000,
+          "end": 1798236000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le judoka Dayyan Boulemtafes et son petit frere ont porte secours a deux hommes lors d'une coulee de neige a Saint-Francois Longchamp en Savoie.",
+          "Equipes d'un detecteur de victimes d'avalanche, les deux Lyonnais ont localise et degage les voies respiratoires des skieurs.",
+          "L'une des victimes etait coincee sous pres de deux metres de neige mais a pu etre sauvee."
+        ],
+        "centre": [
+          "Le judoka Dayyan Boulemtafes, licencie au PSG, et son frere cadet Shain ont sauve deux randonneurs pris dans une avalanche en Savoie.",
+          "Les deux freres ont localise rapidement les victimes ensevelies grace a leur equipement de securite.",
+          "Les images en temps reel de ce sauvetage ont ete diffusees suite a cette intervention rapide."
+        ],
+        "droite": [
+          "Deux freres de 17 et 21 ans ont sauve deux skieurs emportes par une avalanche en Savoie dans un secteur hors-piste.",
+          "L'un des secouristes est decrit comme un grand espoir du judo francais.",
+          "Les sauveteurs ont utilise un detecteur de victimes d'avalanche et ont collabore avec la gendarmerie pour extraire les belligerants.",
+          "La seconde victime, blessee au femur et en hypothermie apres dix minutes sous deux metres de neige, a ete evacuee par helicoptere."
+        ]
+      },
+      "differences": [
+        "La gauche met l'accent sur l'origine lyonnaise des sauveteurs et l'action technique de liberation des voies respiratoires.",
+        "Le centre met en avant l'identite complete des freres et l'aspect visuel ou evenementiel du sauvetage.",
+        "La droite insiste sur le profil sportif d'elite de l'un des freres, le cadre technique de l'intervention en hors-piste et l'aide de la gendarmerie."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 8,
+      "summarizedAt": "2026-12-25T20:01:26.751Z"
     },
     {
       "id": "22e69ed01508",
@@ -21954,7 +21300,7 @@
           "url": "https://www.ouest-france.fr/monde/tchad/tchad-lourd-bilan-apres-une-attaque-de-boko-haram-contre-une-patrouille-b231a73c-00bc-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-26T00:47:35.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYzQ2Y2JkZDhlZjc1MTEwOGQ3YmVjYjkzODZlMWI3MWY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=10af1c4c8171a202a4ffd55088359f047d9d1dff060e9bee24b3f2b5c60912c1",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -23528,7 +22874,7 @@
           "publishedAt": "2026-12-25T19:45:02.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/b9bb0e3_ftp-1-zrtpxs2nxnfh-6fe1992c874e46c0ab741f0273fb3a49-0-ca9c01b44db74c1ca1b2988fc8977063.jpg",
           "photoCredit": "LLMAVOIMAT VIA AP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -24098,6 +23444,52 @@
       "createdAt": "2026-12-23T07:01:31.724Z",
       "storyDay": "2026-12-23",
       "articles": [
+        {
+          "id": "596ed726ace1",
+          "outletId": "tf1-info",
+          "headline": "EN DIRECT - Guerre en Ukraine : Kiev frappée par des missiles russes dès la fin de la trêve de Noël, plusieurs blessés",
+          "url": "https://www.tf1info.fr/international/en-direct-guerre-en-ukraine-russie-des-explosions-a-kiev-des-la-fin-de-la-treve-de-noel-samedi-26-novembre-2026-2484908.html",
+          "publishedAt": "2026-12-26T05:45:00.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/682/kiev-ukraine-frappe-russe-2-juillet-2026-d58fa0-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "6281b1b365d7",
+          "outletId": "bfmtv",
+          "headline": "Guerre en Ukraine: la Russie frappe Kiev dès la fin de la trêve de Noël",
+          "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-russie-frappe-kiev-des-la-fin-de-la-treve-de-noel_AD-202612260022.html",
+          "publishedAt": "2026-12-26T05:35:20.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/rwP5d-fS6LORw9Q3RA8RLFZlMiU=/0x106:2048x1258/800x0/images/KIEV-2353489.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "99595871616b",
+          "outletId": "le-monde",
+          "headline": "EN DIRECT, guerre en Ukraine : la Russie a repris ses frappes sur l’Ukraine, après l’expiration de la première des trois trêves négociées",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
+          "publishedAt": "2026-12-26T05:26:00.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/24/546/0/6071/3035/644/322/60/0/53d2ba2_ftp-1-swnj0boqbbwb-2026-12-24t104240z-762478782-rc2vdpaxviv1-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
+          "photoCredit": "REUTERS",
+          "frontPage": true,
+          "kind": "live",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "8aecbd4a25f1",
+          "outletId": "bfmtv",
+          "headline": "Guerre en Ukraine: une infrastructure énergétique frappée par des missiles balistiques russes dans la nuit de vendredi à samedi",
+          "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-une-infrastructure-energetique-frappee-par-des-missiles-balistiques-russes-dans-la-nuit-de-vendredi-a-samedi_VN-202612260019.html",
+          "publishedAt": "2026-12-26T05:20:31.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-olcBJ1k_TiOBnh30b11p3kiMno=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-une-infrastructure-energetique-frappee-par-des-missiles-balistiques-russes-dans-la-nuit-de-vendredi-a-samedi-2407353.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
         {
           "id": "3cc605578fc1",
           "outletId": "ouest-france",
@@ -25484,11 +24876,11 @@
           "start": 1798239600000,
           "end": 1798326000000,
           "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 0
+            "gauche": 2,
+            "centre": 3,
+            "droite": 1
           },
-          "total": 2
+          "total": 6
         }
       ],
       "summaries": {
@@ -26106,7 +25498,7 @@
           "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-26T02:20:20.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGE5OTkzMGUxZmFjYmJmM2IxNmM2MzhiODk5ZmUyNjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ed7c457592c4844b13ea980f70c02bcc95539fca26f68dbe7059a364626a486d",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -27640,7 +27032,7 @@
           "publishedAt": "2026-12-25T13:33:45.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/25/68/0/2930/1465/644/322/60/0/2ffd103_upload-1-dl5rebmqqwxo-capture-d-e-cran-2026-12-25-a-14-11-41.png",
           "photoCredit": "UNMEILLEURFUTUR/X",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "politics",
           "everFrontPage": true
@@ -30674,10 +30066,21 @@
           "frontPage": false,
           "kind": "news",
           "section": "misc"
+        },
+        {
+          "id": "741582b2cc6f",
+          "outletId": "europe-1",
+          "headline": "Bébés défenestrés à Pantin : le suspect présenté à un juge ce samedi en vue de sa mise en examen",
+          "url": "https://www.europe1.fr/police-justice/bebes-defenestres-a-pantin-le-suspect-presente-a-un-juge-ce-samedi-en-vue-de-sa-mise-en-examen-1263874?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-25T19:57:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Justice/damien_meyer_afp_6a299a5c9fb77.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
         }
       ],
       "topicId": "9b2f574e5aa5",
-      "titledArticleCount": 8,
+      "titledArticleCount": 10,
       "section": "misc",
       "everInEdition": true,
       "activity": [
@@ -30897,9 +30300,9 @@
           "counts": {
             "gauche": 0,
             "centre": 0,
-            "droite": 1
+            "droite": 2
           },
-          "total": 1
+          "total": 2
         },
         {
           "start": 1798228800000,
@@ -30924,27 +30327,29 @@
       ],
       "summaries": {
         "gauche": [
-          "Un homme de 48 ans est présenté à un juge d'instruction à la suite de la défenestration de deux bébés jumelles à Pantin.",
-          "Le suspect conteste les faits qui lui sont reprochés lors de sa garde à vue."
+          "Le suspect de 48 ans, identifié comme l'ancien compagnon de la mère, sera présenté samedi matin à un juge d'instruction en vue de sa mise en examen à la suite de la défenestration des deux jumelles de trois mois survenue mercredi à Pantin, en Seine-Saint-Denis.",
+          "L'une des nourrissons est décédée, tandis que la seconde demeure hospitalisée en réanimation avec un pronostic vital engagé.",
+          "Malgré des témoignages convergents l'incriminant directement, l'homme nie l'ensemble des faits qui lui sont reprochés."
         ],
         "centre": [
-          "Le suspect de la défenestration de jumelles de trois mois à Pantin est présenté à un magistrat pour une mise en examen.",
-          "L'homme nie l'ensemble des accusations formulées à son encontre tandis que le quartier exprime sa sidération."
+          "Le parquet de Bobigny a officialisé la présentation samedi devant un juge d'instruction de l'individu soupçonné d'avoir jeté par la fenêtre les deux bébés jumelles à Pantin.",
+          "Le drame a entraîné la mort de l'une des petites filles de trois mois, alors que sa sœur lutte toujours pour sa survie en service de réanimation.",
+          "Durant sa garde à vue, le suspect a rejeté en bloc les accusations formulées à son encontre."
         ],
         "droite": [
-          "Aboubacar G., soupçonné d'avoir défenestré deux jumelles à Pantin, est présenté à un juge en vue d'une mise en examen.",
-          "L'une des victimes est décédée et sa sœur demeure en réanimation avec un pronostic vital engagé, tandis que le mis en cause encourt la réclusion criminelle à perpétuité.",
-          "Le parquet de Bobigny précise les qualifications criminelles retenues, incluant l'homicide volontaire et les violences sur mineur de 15 ans."
+          "Aboubacar G., âgé de 48 ans et ancien compagnon de la mère, encourt la réclusion criminelle à perpétuité pour l'homicide d'une des jumelles et la tentative sur la seconde, ainsi que pour des violences commises sur son fils de 14 ans.",
+          "Le parquet de Bobigny a ouvert une information judiciaire et requis son placement en détention provisoire à l'issue de sa présentation au juge d'instruction ce samedi.",
+          "Le mis en cause conteste formellement sa participation aux faits malgré les éléments matériels et les témoignages concordants recueillis par les enquêteurs."
         ]
       },
       "differences": [
-        "La gauche privilégie un compte rendu synthétique et sobre des suites judiciaires immédiates de l'affaire.",
-        "Le centre met l'accent sur la dimension humaine du drame en rapportant l'émotion et la sidération des habitants du quartier.",
-        "La droite détaille avec précision les qualifications juridiques retenues par le parquet, les peines encourues ainsi que l'état de santé critique des victimes."
+        "La gauche privilégie une approche factuelle et sobre en insistant principalement sur la chronologie judiciaire et la gravité de l'état de santé des victimes.",
+        "Le centre livre un compte rendu neutre centré strictement sur les communiqués du parquet de Bobigny et les suites immédiates de l'enquête.",
+        "La droite adopte un angle résolument policier et judiciaire en nommant le suspect, en détaillant l'ensemble des qualifications pénales retenues par le parquet, ainsi qu'en mentionnant les violences exercées sur un autre enfant."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 8,
-      "summarizedAt": "2026-12-25T21:01:31.802Z"
+      "summarizedArticleCount": 10,
+      "summarizedAt": "2026-12-26T06:01:32.503Z"
     },
     {
       "id": "0741ef6f5190",
@@ -32623,7 +32028,7 @@
           "url": "https://www.ouest-france.fr/europe/russie/la-finlande-soupconne-un-avion-militaire-russe-davoir-viole-son-espace-aerien-le-soir-de-noel-fe2c27a0-00aa-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-25T21:46:01.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWExODBlMTYwOWY2MzMwYzEwZGI3ODE2YjZjYjI1YjI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a65042abab82ef7cdfaff89f203187deaf5bf7f336f4cc12f2f764dddafe1829",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
