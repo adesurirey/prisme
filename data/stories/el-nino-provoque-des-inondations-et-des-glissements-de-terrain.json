@@ -6,6 +6,29 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "d6d5dbb0210f",
+      "outletId": "rfi",
+      "headline": "Le phénomène climatique El Niño accable de nombreux pays d'Amérique latine",
+      "url": "https://www.rfi.fr/fr/environnement/20261226-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-accable-de-nombreux-pays-d-am%C3%A9rique-latine",
+      "publishedAt": "2026-12-26T16:42:09.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/3b31394c-fb79-11f1-8330-dda51d11c6f2/w:1024/p:16x9/AP26353033010104.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "6b1f51915cf8",
+      "outletId": "20-minutes",
+      "headline": "El Niño : Un glissement de terrain mortel en Équateur, une ville évacuée au Paraguay",
+      "url": "https://www.20minutes.fr/monde/4272155-20261226-el-nino-glissement-terrain-mortel-equateur-ville-evacuee-paraguay?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-26T16:41:22.000Z",
+      "imageUrl": "https://img.20mn.fr/1OTC6Dw6SXWc2mzDgwmtYik/1200x768_des-habitants-traversent-les-rues-inondees-a-la-suite-de-fortes-pluies-liees-a-el-nino-a-manta-en-equateur-le-vendredi-18-decembre-2026-ap-photo-ariel-ochoa-xrm103-26353032830893-2612242113",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "86886ffcf3b0",
       "outletId": "lobs",
       "headline": "Pluies diluviennes, inondations, canicule : les dégâts d’El Niño en Amérique du Sud se multiplient",
@@ -168,16 +191,6 @@
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798214400000,
-      "end": 1798218000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798218000000,
       "end": 1798221600000,
@@ -405,6 +418,16 @@
         "gauche": 1,
         "centre": 0,
         "droite": 1
+      },
+      "total": 2
+    },
+    {
+      "start": 1798300800000,
+      "end": 1798304400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
       },
       "total": 2
     }

@@ -1,10 +1,21 @@
 {
   "id": "81f6a1a1d8b4",
   "slug": "un-missile-houthi-intercepte-a-riyad-fait-deux-morts-et-des",
-  "title": "Un missile houthi intercepté à Riyad fait deux morts et des blessés en Arabie saoudite",
+  "title": "Arabie saoudite : deux femmes sont tuées et 24 personnes sont blessées à Riyad après l'interception d'un missile houthi",
   "createdAt": "2026-12-26T16:01:51.852Z",
   "storyDay": "2026-12-26",
   "articles": [
+    {
+      "id": "9ee81473725e",
+      "outletId": "rfi",
+      "headline": "Arabie saoudite: Riyad cible d'une nouvelle attaque houthie, deux morts et 24 blessés",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s",
+      "publishedAt": "2026-12-26T16:33:21.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/a676dbee-c8ac-11f1-9b76-2d1c143cdef3/w:1024/p:16x9/AP26287636573938.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "353a7abbc2c8",
       "outletId": "le-monde",
@@ -32,20 +43,10 @@
     }
   ],
   "topicId": "81f6a1a1d8b4",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798214400000,
-      "end": 1798218000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798218000000,
       "end": 1798221600000,
@@ -275,25 +276,40 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798300800000,
+      "end": 1798304400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Deux personnes ont perdu la vie et vingt-quatre autres ont été blessées à Riyad en raison de la chute de débris d'un projectile intercepté.",
-      "Le mouvement pro-iranien est désigné comme l'auteur de cette action armée.",
-      "Il s'agit du premier bilan mortel enregistré dans la capitale depuis l'attaque de l'aéroport en octobre."
+      "Deux femmes ont perdu la vie et 24 personnes ont été blessées à Riyad en raison de la chute de débris consécutive à l'interception d'un missile houthiste.",
+      "Le mouvement pro-iranien présente cette offensive comme une riposte aux bombardements saoudiens menés au Yémen.",
+      "Cet événement marque la première frappe mortelle dans la capitale saoudienne depuis l'attaque contre l'aéroport en octobre qui avait fait 14 morts."
+    ],
+    "centre": [
+      "Deux femmes ont été tuées et 24 personnes blessées à Riyad après l'interception d'un missile tiré par les Houthis pro-iraniens.",
+      "Le lancement de ce projectile constitue une riposte aux bombardements exécutés par le royaume saoudien sur le territoire yéménite."
     ],
     "droite": [
-      "Deux femmes ont succombé à leurs blessures et vingt-quatre personnes ont été touchées dans la capitale saoudienne.",
-      "La défense anti-aérienne a intercepté un missile tiré par les rebelles houthistement identifiés comme un mouvement pro-iranien.",
-      "Cet événement marque le premier bilan humain funeste à Riyad depuis la frappe d'octobre."
+      "La capitale saoudienne a été la cible d'une attaque de missiles menée par les Houthis pro-iraniens, entraînant la mort de deux femmes et faisant 24 blessés.",
+      "L'interception du projectile a provoqué la chute de débris meurtriers sur Riyad.",
+      "Il s'agit de la première attaque mortelle dans la ville depuis la frappe d'octobre contre l'aéroport qui avait causé la mort de 14 personnes."
     ]
   },
   "differences": [
-    "La gauche utilise l'appellation générique de deux morts pour relater le bilan humain sans préciser le genre des victimes.",
-    "La droite spécifie dès le titre qu'il s'agit de deux femmes tuées dans la capitale saoudienne."
+    "Le camp gauche insiste sur le caractère inédit de ce bilan humain en rappelant l'historique des attaques similaires d'octobre.",
+    "Le camp centre adopte une formulation sobre et directe en se concentrant strictement sur le bilan humain et l'origine de l'attaque.",
+    "Le camp droite met en valeur la dimension sécuritaire en qualifiant l'événement d'attaque ciblée contre la capitale."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-26T16:01:51.852Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-26T17:01:36.789Z"
 }
