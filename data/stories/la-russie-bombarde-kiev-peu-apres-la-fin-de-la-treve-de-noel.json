@@ -6,6 +6,27 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "1ccf1a446f87",
+      "outletId": "liberation",
+      "headline": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël",
+      "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/",
+      "publishedAt": "2026-12-26T07:45:17.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "0fca20f713e9",
+      "outletId": "lopinion",
+      "headline": "Guerre en Ukraine : les frappes de Moscou sur Kiev ont repris, à la suite de l’expiration de la première des trois trêves",
+      "url": "https://www.lopinion.fr/international/guerre-en-ukraine-les-frappes-de-moscou-sur-kiev-ont-repris-a-la-suite-de-lexpiration-de-la-premiere-des-trois-treves",
+      "publishedAt": "2026-12-26T07:44:52.000Z",
+      "imageUrl": "https://beymedias.brightspotcdn.com/8f/94/6322dede4d2b8083a4c73e28d572/sipa-01335840-000003.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "c845bbd2de81",
       "outletId": "le-parisien",
       "headline": "Guerre en Ukraine : Kiev frappée par des missiles russes dès la fin de la trêve de Noël de 48 heures",
@@ -52,7 +73,7 @@
     }
   ],
   "topicId": "fa4d955beeca",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -290,28 +311,36 @@
       "start": 1798268400000,
       "end": 1798272000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "La Russie a bombardé Kiev exactement une heure après la fin de la trêve de Noël.",
-      "Le premier bilan communiqué fait état de onze personnes blessées lors de ces frappes nocturnes."
+      "La capitale ukrainienne a subi des tirs de missiles russes soixante minutes après l'expiration du cessez-le-feu de Noël.",
+      "Le bilan provisoire communiqué par l'armée fait état de onze personnes blessées lors des explosions nocturnes.",
+      "Le maire Vitali Klitschko a signalé sur Telegram que la métropole était ciblée par des armements balistiques."
     ],
     "centre": [
-      "La capitale ukrainienne a été la cible de missiles balistiques russes immédiatement après l'expiration de la trêve de Noël.",
-      "La trêve elle-même avait été entachée de multiples violations signalées par les deux belligérants."
+      "Des frappes balistiques russes ont atteint Kiev dès la fin de la trêve de Noël fixée à quarante-huit heures.",
+      "L'attaque nocturne a entraîné des coupures de chauffage et d'eau pour une partie des habitants de la métropole.",
+      "Les deux belligérants ont fait état de multiples violations durant cette période de cessez-le-feu."
+    ],
+    "droite": [
+      "Les bombardements de Moscou ont repris sur Kiev immédiatement après la fin de la première trêve.",
+      "Le maire Vitali Klitschko a alerté sur les réseaux sociaux concernant l'utilisation de missiles balistiques.",
+      "Les habitants touchés se trouvent privés de chauffage et d'eau courante à la suite des dégâts."
     ]
   },
   "differences": [
-    "La gauche insiste sur la rapidité de la reprise des hostilités juste après la trêve et chiffre immédiatement les dégâts humains avec les onze blessés.",
-    "Le centre contextualise la frappe de missiles balistiques en mentionnant les nombreuses violations de la trêve observées par les deux camps."
+    "La gauche insiste sur le bilan humain immédiat de onze blessés en se basant sur les données de l'armée.",
+    "Le centre élargit la description des dégâts matériels en mentionnant explicitement les coupures de chauffage et d'eau.",
+    "La droite met en avant les déclarations du maire Vitali Klitschko et l'impact direct des frappes sur les infrastructures des habitants."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-26T07:01:53.377Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-26T08:01:35.810Z"
 }
