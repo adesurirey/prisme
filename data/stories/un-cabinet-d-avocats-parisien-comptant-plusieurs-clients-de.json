@@ -1,10 +1,42 @@
 {
   "id": "8f538c47e196",
   "slug": "un-cabinet-d-avocats-parisien-comptant-plusieurs-clients-de",
-  "title": "Un cabinet d’avocats parisien comptant plusieurs clients de renom victime d’une cyberattaque",
+  "title": "Cyberattaque contre un cabinet d'avocats parisien comptant Nicolas Sarkozy et Pavel Durov parmi ses clients",
   "createdAt": "2026-12-26T19:01:33.201Z",
   "storyDay": "2026-12-26",
   "articles": [
+    {
+      "id": "480c6d26ec23",
+      "outletId": "le-parisien",
+      "headline": "Nicolas Sarkozy et Pavel Durov en sont clients... Un grand cabinet d’avocats parisien victime d’une cyberattaque",
+      "url": "https://www.leparisien.fr/faits-divers/nicolas-sarkozy-et-pavel-durov-en-sont-clients-un-grand-cabinet-davocats-parisien-victime-dune-cyberattaque-26-12-2026-A7LMZFT2PNCGNFE5YR5WBAGMNQ.php",
+      "publishedAt": "2026-12-26T20:01:52.817Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "e2d387c335fa",
+      "outletId": "liberation",
+      "headline": "Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque",
+      "url": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/",
+      "publishedAt": "2026-12-26T19:28:57.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "b15d0622ab07",
+      "outletId": "tf1-info",
+      "headline": "Il compte Nicolas Sarkozy ou Pavel Durov parmi ses clients : un grand cabinet d'avocats victime d'une cyberattaque",
+      "url": "https://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html",
+      "publishedAt": "2026-12-26T19:17:41.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/698/500/justice-avocat-illustration-535ff9-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "9ff6306c195c",
       "outletId": "20-minutes",
@@ -43,30 +75,10 @@
     }
   ],
   "topicId": "8f538c47e196",
-  "titledArticleCount": 3,
+  "titledArticleCount": 6,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798225200000,
-      "end": 1798228800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798228800000,
-      "end": 1798232400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798232400000,
       "end": 1798236000000,
@@ -286,25 +298,51 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1798311600000,
+      "end": 1798315200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
+    },
+    {
+      "start": 1798315200000,
+      "end": 1798318800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le cabinet Darrois Villey Maillot Brochier a subi une cyberattaque touchant des personnalités telles que Nicolas Sarkozy, François Bayrou et Pavel Durov.",
-      "Les pirates informatiques revendiquent le vol de documents confidentiels et menacent de les diffuser en ligne.",
-      "Le cabinet spécialisé en droit des affaires a officialisé sa démarche en déposant plainte et en prévenant les clients concernés."
+      "Le cabinet parisien Darrois Villey Maillot Brochier, spécialisé en fusions-acquisitions, a subi une cyberattaque revendiquée par des cybercriminels.",
+      "Les attaquants affirment avoir dérobé des données confidentielles et menacent de les diffuser le 29 décembre.",
+      "Le cabinet a déposé plainte, informé ses clients et compte notamment Nicolas Sarkozy, Pavel Durov et François Bayrou parmi eux."
+    ],
+    "centre": [
+      "Le cabinet d'avocats Darrois Villey Maillot Brochier a été la cible d'une cyberattaque revendiquée par des hackers.",
+      "Nicolas Sarkozy et Pavel Durov figurent parmi les clients de cette structure parisienne.",
+      "Le cabinet a confirmé l'incident à l'AFP et a engagé des démarches judiciaires en déposant plainte."
     ],
     "droite": [
-      "Un important cabinet d’avocats parisien abritant des clients de premier plan a été la cible d'une intrusion informatique.",
-      "Les cybercriminels déclarent avoir subtilisé environ un téraoctet de données sensibles, incluant des pièces judiciaires, financières et commerciales.",
-      "L'attaque et l'ampleur du vol ont été révélées par le site spécialisé FrenchBreaches."
+      "Le cabinet d'avocats parisien Darrois Villey Maillot Brochier a confirmé avoir été victime d'une cyberattaque.",
+      "Selon le site spécialisé FrenchBreaches, les cybercriminels affirment avoir dérobé près d'un téraoctet de données.",
+      "Le volume dérobé comprend des documents judiciaires, financiers et commerciaux confidentiels concernant des entreprises et dirigeants, dont Nicolas Sarkozy."
     ]
   },
   "differences": [
-    "Les médias de gauche privilégient l'identification des clients prestigieux concernés et la menace concrète d'une publication imminente brandie par les pirates.",
-    "Les médias de droite axent leur traitement sur l'ampleur technique du vol de données chiffré en téraoctets et sur les révélations de la plateforme spécialisée FrenchBreaches."
+    "La gauche met en avant la menace précise de publication des données fixée au 29 décembre tout en élargissant la liste des clients notables à François Bayrou.",
+    "Le centre livre une synthèse sobre de l'attaque en se concentrant sur la confirmation officielle du cabinet et la notoriété de ses clients principaux.",
+    "La droite insiste particulièrement sur l'ampleur technique du piratage en reprenant l'estimation du volume de données dérobées fournie par FrenchBreaches."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-26T19:01:33.201Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-26T20:01:52.817Z"
 }

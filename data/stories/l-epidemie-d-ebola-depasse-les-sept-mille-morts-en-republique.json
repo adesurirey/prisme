@@ -1,10 +1,21 @@
 {
   "id": "65d04b7a107a",
   "slug": "l-epidemie-d-ebola-depasse-les-sept-mille-morts-en-republique",
-  "title": "L’épidémie d’Ebola dépasse les sept mille morts en République démocratique du Congo",
+  "title": "République démocratique du Congo : l'épidémie d'Ebola dépasse les 7 000 morts",
   "createdAt": "2026-12-26T19:01:33.201Z",
   "storyDay": "2026-12-26",
   "articles": [
+    {
+      "id": "4da1edc58d31",
+      "outletId": "franceinfo",
+      "headline": "L'épidémie d'Ebola a fait plus de 7 000 morts en Republique démocratique du Congo",
+      "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-26T19:18:49.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/LCNzEleA7m_UFvWMtlukdHvIbG0/0x300:5760x3540/432x243/filters:format(jpg)/2026/12/26/6b301246305b9958978844.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
     {
       "id": "49999e27d6ce",
       "outletId": "ouest-france",
@@ -31,20 +42,10 @@
     }
   ],
   "topicId": "65d04b7a107a",
-  "titledArticleCount": 2,
-  "section": "world",
+  "titledArticleCount": 3,
+  "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798225200000,
-      "end": 1798228800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798228800000,
       "end": 1798232400000,
@@ -274,23 +275,35 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798311600000,
+      "end": 1798315200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le directeur général de l'OMS, Tedros Adhanom Ghebreyesus, déplore que les conflits en République démocratique du Congo entravent l'acheminement des soins malgré les outils disponibles.",
-      "L'Organisation mondiale de la santé relève toutefois des \"signes positifs\" dans quatre provinces touchées par le virus."
+      "La République démocratique du Congo franchit le seuil des 7 000 décès dus au virus Ebola depuis la reprise de l'épidémie à la mi-mai.",
+      "Le taux de létalité de cette flambée épidémique atteint 50 % des cas confirmés.",
+      "Le directeur général de l'OMS, Tedros Adhanom Ghebreyesus, souligne que les violences armées dans quatre provinces entravent l'acheminement des soins malgré les outils disponibles."
     ],
     "centre": [
-      "L'épidémie d'Ebola a provoqué plus de 7 000 décès en République démocratique du Congo depuis le début de la propagation.",
-      "Le bilan actualisé fait état de près de 14 000 cas confirmés de contamination depuis la mi-mai dans le pays."
+      "L'épidémie d'Ebola en République démocratique du Congo dépasse la barre des 7 000 morts d'après les chiffres communiqués par l'AFP.",
+      "Près de 14 000 cas de contamination ont été officiellement recensés depuis la mi-mai sur le territoire congolais.",
+      "Le directeur général de l'OMS appelle au rétablissement de la paix pour enrayer la propagation du virus dans les foyers touchés."
     ]
   },
   "differences": [
-    "Le camp gauche met l'accent sur les déclarations du directeur général de l'OMS et sur les obstacles sécuritaires qui freinent la lutte contre l'épidémie.",
-    "Le camp centre se focalise sur les données chiffrées du bilan sanitaire et l'évolution globale de la mortalité en République démocratique du Congo."
+    "Les médias de gauche mettent l'accent sur les obstacles sécuritaires et les déclarations de l'OMS concernant les conflits armés dans les provinces touchées.",
+    "Les médias du centre adoptent une approche strictement factuelle en reprenant les bilans statistiques de l'AFP et le détail des cas confirmés."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-26T19:01:33.201Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-26T20:01:52.817Z"
 }

@@ -1,10 +1,20 @@
 {
   "id": "a4235a06af21",
   "slug": "la-reprise-du-trafic-du-rer-b-au-sud-de-paris-reste-incertaine",
-  "title": "La reprise du trafic du RER B au sud de Paris reste incertaine après un incendie",
+  "title": "RER B : la reprise du trafic au sud de Paris compromise pour plusieurs semaines après un incendie",
   "createdAt": "2026-12-26T19:01:33.201Z",
   "storyDay": "2026-12-26",
   "articles": [
+    {
+      "id": "3e3fd03b2271",
+      "outletId": "liberation",
+      "headline": "Pas de retour à la normale sur le RER B au sud de Paris en début de semaine prochaine",
+      "url": "https://www.liberation.fr/economie/transports/pas-de-retour-a-la-normale-sur-le-rer-b-au-sud-de-paris-en-debut-de-semaine-prochaine-20261226_IRZME3IFRJHMNGAVEITFMKKF3M/",
+      "publishedAt": "2026-12-26T19:34:46.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
     {
       "id": "60f2d968702a",
       "outletId": "le-parisien",
@@ -49,15 +59,15 @@
       "publishedAt": "2026-12-26T18:05:39.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/26/e3be5fde58a76a8b4c1c9f4baeb4d7f4870fe213effe0ddff97837531c6d4192.jpg",
       "photoCredit": "François BOUCHON / Le Figaro",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "other",
       "everFrontPage": true
     }
   ],
   "topicId": "9e87a79595b6",
-  "titledArticleCount": 4,
-  "section": "other",
+  "titledArticleCount": 5,
+  "section": "society",
   "everInEdition": true,
   "activity": [
     {
@@ -294,35 +304,35 @@
       "start": 1798311600000,
       "end": 1798315200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le trafic du RER B demeure totalement suspendu entre Antony et Le Guichet après un incendie survenu à Massy-Palaiseau, sept gares étant actuellement non desservies.",
-      "Le Monde indique que la RATP avait initialement évoqué une reprise potentielle au 28 décembre, mais cette échéance est désormais repoussée à une date indéterminée.",
-      "20 Minutes souligne que l'incident, provoqué par un sinistre il y a une semaine, a entraîné des dégâts matériels très importants sur les installations ferroviaires."
+      "Le trafic du RER B entre Antony et Le Guichet ne reprendra pas normalement au début de la semaine prochaine.",
+      "La date de réouverture reste indéterminée en raison des dégâts provoqués par un incendie le 19 décembre en gare de Massy-Palaiseau.",
+      "Le Monde et 20 Minutes précisent que sept gares sont non desservies en Île-de-France et que la RATP envisageait initialement une reprise au 28 décembre au plus tôt."
     ],
     "centre": [
-      "La circulation des trains sur la ligne B du RER reste interrompue au sud de Paris dans les départements des Hauts-de-Seine et de l'Essonne.",
-      "Le Parisien précise qu'aucune reprise n'est en vue entre les gares d'Antony et du Guichet, nécessitant « plusieurs semaines » pour un retour à la normale.",
-      "Le Monde rappelle que la RATP envisageait au plus tôt une reprise le 28 décembre, une perspective désormais caduque suite aux lourds dégâts causés par un incendie."
+      "Le trafic ferroviaire demeure interrompu pour plusieurs semaines sur une portion du RER B au sud de Paris.",
+      "Les perturbations font suite à un incendie survenu en gare de Massy-Palaiseau, dont la date exacte de résolution reste incertaine.",
+      "Le Parisien mentionne qu'il faudra plusieurs semaines pour un retour à la normale, tandis que Le Monde rappelle que la RATP visait le 28 décembre au plus tôt."
     ],
     "droite": [
-      "L'incendie survenu dans le secteur de Massy-Palaiseau maintient l'incertitude complète sur la date de reprise de la ligne B du RER au sud de la capitale.",
-      "Le Figaro note que la RATP avait prévenu d'une éventuelle réouverture le 28 décembre au plus tôt, sans que cette hypothèse ne puisse être confirmée face aux importants dégâts."
+      "La date de reprise du trafic sur la portion sud du RER B est rendue incertaine à la suite d'un incendie.",
+      "Le Figaro rappelle que la RATP avait initialement envisagé une reprise potentielle au 28 décembre au plus tôt sur cette ligne."
     ]
   },
   "differences": [
-    "Le camp gauche privilégie une approche globale de la crise en insistant sur l'interruption prolongée de sept gares et les lourds dégâts matériels constatés à Massy-Palaiseau.",
-    "Le camp centre adopte un angle factuel et pratique en insistant sur la durée estimée des perturbations et l'absence de perspectives de réouverture à court terme.",
-    "Le camp droite se focalise sur l'incertitude persistante du calendrier de reprise face aux prévisions initiales de la RATP."
+    "La gauche détaille l'impact local en listant précisément le nombre de gares hors service et l'horizon temporel des perturbations.",
+    "Le centre insiste sur la durée prolongée des perturbations en titrant sur la nécessité de plusieurs semaines pour rétablir la situation.",
+    "La droite adopte une approche plus synthétique en se focalisant sur l'incertitude calendaire communiquée par l'exploitant."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-26T19:01:33.201Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-26T20:01:52.817Z"
 }
