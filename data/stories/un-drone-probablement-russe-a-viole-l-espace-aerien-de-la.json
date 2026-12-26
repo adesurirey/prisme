@@ -1,10 +1,32 @@
 {
   "id": "2b1036b24a62",
   "slug": "un-drone-probablement-russe-a-viole-l-espace-aerien-de-la",
-  "title": "Un drone probablement russe a violé l’espace aérien de la Pologne",
+  "title": "Un drone probablement russe viole l'espace aérien de la Pologne et s'écraser près de la frontière ukrainienne",
   "createdAt": "2026-12-26T21:01:43.276Z",
   "storyDay": "2026-12-26",
   "articles": [
+    {
+      "id": "7437f05e163d",
+      "outletId": "bfmtv",
+      "headline": "\"Un drone probablement russe a violé l'espace aérien polonais\", annonce sur X le Premier ministre de la Pologne Donald Tusk",
+      "url": "https://www.bfmtv.com/international/asie/russie/video-un-drone-probablement-russe-a-viole-l-espace-aerien-polonais-annonce-sur-x-le-premier-ministre-de-la-pologne-donald-tusk_VN-202612260259.html",
+      "publishedAt": "2026-12-26T22:50:12.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TXgmCn8tCfCzbAWaF_7vAbueryQ=/0x0:1280x720/800x0/images/Un-drone-probablement-russe-a-viole-l-espace-aerien-polonais-annonce-sur-X-le-Premier-ministre-de-la-Pologne-Donald-Tusk-2407526.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "3d2949efdc98",
+      "outletId": "cnews",
+      "headline": "Guerre en Ukraine : un drone «très probablement russe» s'écrase en Pologne",
+      "url": "https://www.cnews.fr/monde/2026-12-26/guerre-en-ukraine-un-drone-tres-probablement-russe-secrase-en-pologne-1979266",
+      "publishedAt": "2026-12-26T22:19:01.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261122_zawrzel-coalitio261120_npg2c_v1_highres_coalitionofthewillingmilit_6b3038eeef85e.jpg?h=2df5591b&itok=ol7NH4-e",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "8be7beabb281",
       "outletId": "le-figaro",
@@ -31,20 +53,10 @@
     }
   ],
   "topicId": "2b1036b24a62",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798236000000,
-      "end": 1798239600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798239600000,
       "end": 1798243200000,
@@ -274,23 +286,34 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798322400000,
+      "end": 1798326000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "centre": [
-      "Le Premier ministre Donald Tusk a officialisé l'intrusion d'un aéronef non identifié dans l'espace national.",
-      "Les autorités ont ordonné l'activation des sirènes d'alerte dans plusieurs municipalités situées dans l'est du territoire."
+      "Un drone a violé l'espace aérien polonais ce samedi soir, déclenchant des alertes dans plusieurs localités de l'est du pays.",
+      "Le Premier ministre polonais Donald Tusk a annoncé sur X que l'appareil était « probablement russe »."
     ],
     "droite": [
-      "Les forces armées ont détecté l'entrée d'un drone aux origines vraisemblablement russes dans le ciel du pays.",
-      "L'engin aérien a traversé une distance d'une vingtaine de kilomètres avant de s'abîmer dans une zone inhabitée."
+      "Un drone « très probablement russe » s'est écrasé samedi soir dans un champ du sud-est de la Pologne, près de la frontière ukrainienne.",
+      "L'appareil a parcouru une vingtaine de kilomètres et a été « perturbé par l'armée ukrainienne », selon le ministre de la Défense Wladyslaw Kosiniak-Kamysz.",
+      "Des dispositifs d'interception électronique auraient neutralisé et dévié le drone de sa trajectoire, d'après les autorités locales."
     ]
   },
   "differences": [
-    "Le camp du centre met en avant la réaction institutionnelle immédiate et l'activation des dispositifs d'alerte sous l'égide de l'exécutif.",
-    "Le camp de droite privilégie le détail tactique de la trajectoire du projectile et l'évaluation technique de sa provenance."
+    "Le centre se concentre sur l'annonce officielle de la violation de l'espace aérien par Donald Tusk et le déclenchement des alertes dans l'est du pays.",
+    "La droite détaille précisément les circonstances de la chute du drone, l'intervention des dispositifs électroniques ukrainiens et la localisation exacte de l'impact."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-26T21:01:43.276Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-26T23:01:55.102Z"
 }
