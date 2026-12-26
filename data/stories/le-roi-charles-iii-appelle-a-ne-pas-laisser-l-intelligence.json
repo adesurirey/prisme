@@ -61,6 +61,18 @@
       "section": "world"
     },
     {
+      "id": "338eba7223cc",
+      "outletId": "20-minutes",
+      "headline": "Royaume-Uni : Le roi Charles III appelle à ne pas laisser l’IA « éclipser » notre humanité",
+      "url": "https://www.20minutes.fr/monde/royaume-uni/4272107-20261225-royaume-uni-roi-charles-iii-appelle-laisser-ia-eclipser-humanite?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-25T16:24:30.000Z",
+      "imageUrl": "https://img.20mn.fr/nD3uTbs0RmCvozek2zMNUCk/1200x768_credit-obligatoire-photo-d-aaron-chown-wpa-pool-shutterstock-17580653a-le-roi-charles-iii-lors-de-l-enregistrement-de-son-message-de-noel-a-highgrove-house-sa-residence-privee-a-tetbury-dans-le-gloucestershire-c-est-la-premiere-fois-qu-un-message-de-noel-est-enregistre-a-highgrove-date-d-emission-mercredi-23-decembre-2026-emission-de-noel-du-roi-charles-iii-highgrove-house-tetbury-gloucestershire-royaume-uni-23-decembre-2026-shutterstock-editorial-king-charles-iii-christmas-bro-17580653a-2612240946",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "56809572058f",
       "outletId": "la-croix",
       "headline": "Royaume-Uni : Charles III appelle à ne pas laisser l’IA « éclipser » notre humanité",
@@ -106,7 +118,7 @@
     }
   ],
   "topicId": "b239b88c7348",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "science",
   "everInEdition": true,
   "activity": [
@@ -294,11 +306,11 @@
       "start": 1798214400000,
       "end": 1798218000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 2,
         "droite": 1
       },
-      "total": 3
+      "total": 4
     },
     {
       "start": 1798218000000,
@@ -352,22 +364,27 @@
     }
   ],
   "summaries": {
+    "gauche": [
+      "Dans son message de Noël de six minutes diffusé le 25 décembre, le roi Charles III a consacré son allocution aux technologies.",
+      "Le souverain britannique a invité la population à préserver l'humanité face aux avancées rapides des outils numériques."
+    ],
     "centre": [
-      "Le roi Charles III a prononcé son traditionnel discours de Noël depuis sa résidence de Highgrove.",
-      "Il a mis en garde contre les développements de l'intelligence artificielle et des nouvelles technologies.",
-      "Le souverain a appelé à préserver la « lumière de l'humanité » face aux bouleversements technologiques."
+      "Le roi Charles III a prononcé son traditionnel discours de Noël depuis sa résidence de Highgrove, dans les Cotswolds.",
+      "Le monarque de 78 ans a mis en garde contre la puissance de l'intelligence artificielle, capable selon lui du meilleur comme du pire.",
+      "Il a exhorté le public à ne pas laisser le progrès technique étouffer la compassion et la générosité."
     ],
     "droite": [
-      "Le roi Charles III a prononcé son message de Noël en évoquant les inquiétudes liées à l'intelligence artificielle.",
-      "Il a souligné que les technologies possèdent une puissance capable de faire « énormément de bien mais aussi beaucoup de mal ».",
-      "Le monarque a exhorté à ne pas laisser les innovations technologiques éclipser l'humanité et la compassion."
+      "Le roi Charles III a prononcé un message de Noël axé sur les risques posés par l'intelligence artificielle.",
+      "Le souverain a souligné la double nature des technologies modernes, capables d'engendrer autant de bienfaits que de méfaits.",
+      "L'intervention du monarque intervient au terme d'une année émaillée de cyberattaques et d'incidents liés à l'IA, selon Europe 1."
     ]
   },
   "differences": [
-    "Les médias du centre se concentrent sur l'appel royal à protéger l'humanité face aux technologies en insistant sur la portée philosophique du message.",
-    "Les médias de droite élargissent l'angle en insistant sur le contexte d'une année marquée par des cyberattaques et sur la double nature, bénéfique et maléfique, des outils évoqués."
+    "La gauche livre un compte-rendu synthétique et direct, centré sur la durée de l'allocution royale et son appel général à la vigilance.",
+    "Le centre livre un récit circonstancié du message de Noël, insistant sur le décor, l'âge du souverain et la dimension morale de son appel.",
+    "La droite contextualise l'intervention royale en y associant le bilan sécuritaire de l'année écoulée en matière de cyberattaques et d'outils numériques."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-25T21:01:31.802Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-26T13:01:50.436Z"
 }
