@@ -6,6 +6,17 @@
   "storyDay": "2026-12-25",
   "articles": [
     {
+      "id": "97acb7cc88fa",
+      "outletId": "tf1-info",
+      "headline": "Finlande : Helsinki soupçonne une nouvelle violation de son espace aérien par la Russie",
+      "url": "https://www.tf1info.fr/international/finlande-helsinki-soupconne-une-nouvelle-violation-de-son-espace-aerien-par-la-russie-2484911.html",
+      "publishedAt": "2026-12-26T06:44:22.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/720/480/istock-finlande-2f8e52-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "f1b3bc46f497",
       "outletId": "rfi",
       "headline": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
@@ -110,30 +121,10 @@
     }
   ],
   "topicId": "c64a5189296f",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798174800000,
-      "end": 1798178400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798178400000,
-      "end": 1798182000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798182000000,
       "end": 1798185600000,
@@ -353,29 +344,49 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798261200000,
+      "end": 1798264800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798264800000,
+      "end": 1798268400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le ministère de la Défense finlandais indique qu'un avion militaire russe est soupçonné d'avoir pénétré dans l'espace aérien national le soir de Noël.",
-      "L'incident s'est produit au large de Porvoo en mer Baltique, déclenchant l'ouverture d'une enquête par les autorités locales."
+      "La Finlande annonce l'ouverture d'une enquête suite à une violation présumée de son espace aérien par un avion militaire russe.",
+      "L'incident s'est produit le vendredi 25 décembre 2026 au soir au large de Porvoo, dans la mer Baltique, selon le ministère de la Défense."
     ],
     "centre": [
-      "Le ministère de la Défense finlandais rapporte qu'un appareil militaire russe est soupçonné d'avoir violé l'espace aérien national vendredi soir au large de Porvoo.",
-      "Cet incident en mer Baltique survient deux jours après la neutralisation d'un probable missile de croisière russe dans le centre du pays.",
-      "Les autorités qualifient la situation de sérieuse et précisent qu'une enquête officielle a été ouverte."
+      "Le ministère de la Défense finlandais soupçonne un aéronef militaire de Moscou d'avoir pénétré dans l'espace aérien national le soir de Noël au large de Porvoo.",
+      "Cette incursion en mer Baltique intervient deux jours après qu'un engin identifié comme un missile de croisière russe a été abattu au centre du territoire.",
+      "Les autorités finlandaises soulignent la gravité de la situation et précisent qu'une enquête officielle a été immédiatement diligentée."
     ],
     "droite": [
-      "Les autorités finlandaises enquêtent sur une nouvelle incursion présumée d'un avion militaire russe en mer Baltique le soir de Noël.",
-      "Le Figaro souligne que cet événement intervient à peine quarante-huit heures après la destruction d'un engin identifié très probablement comme un missile russe."
+      "Helsinki suspecte un nouvel incident aérien impliquant les forces russes dans le golfe de Finlande le soir de Noël.",
+      "Le ministère de la Défense souligne le contexte tendu, marqué par la destruction récente d'un missile de croisière attribué à Moscou."
     ]
   },
   "differences": [
-    "Le camp de gauche met l'accent sur l'annonce officielle du ministère de la Défense concernant la violation de l'espace aérien au large de Porvoo.",
-    "Le camp centriste adopte un traitement factuel étendu en reliant cette incursion nocturne en mer Baltique au missile abattu deux jours plus tôt.",
-    "Le camp de droite insiste sur la chronologie tendue des incidents en soulignant la succession rapide des provocations russes en l'espace de deux jours."
+    "La gauche adopte un format factuel concis, centré sur l'annonce de l'enquête sans insister sur le contexte géopolitique global.",
+    "Le centre livre un récit détaillé reliant directement l'incident de Noël au missile abattu deux jours plus tôt et met en avant la réaction officielle des autorités.",
+    "La droite privilégie un angle axé sur la chronologie de l'escalade, soulignant le cumul des provocations russes en mer Baltique."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-25T23:01:29.149Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-26T07:01:53.377Z"
 }
