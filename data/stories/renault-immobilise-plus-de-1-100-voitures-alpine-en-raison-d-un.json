@@ -6,6 +6,17 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "bb26247790fc",
+      "outletId": "cnews",
+      "headline": "Plus de mille voitures Alpine immobilisées par Renault à cause d’un risque d’incendie",
+      "url": "https://www.cnews.fr/france/2026-12-26/plus-de-mille-voitures-alpine-immobilisees-par-renault-cause-dun-risque-dincendie",
+      "publishedAt": "2026-12-26T13:28:12.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20250110_aa_10012025_2022718_v1_highres_brussels101thmotorshowopening_6b2fa0214ffde.jpg?h=3995ad7d&itok=_AOEiqGg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "c832e0848c27",
       "outletId": "ouest-france",
       "headline": "Risque d’incendie : Renault immobilise plus de 1 100 voitures Alpine en raison d’un défaut moteur",
@@ -60,7 +71,7 @@
       "publishedAt": "2026-12-26T06:30:29.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/26/10cff53297ea66dc91189800ca3ae44ebba310d5264ff8032e39766e4112e392.jpg",
       "photoCredit": "LUDOVIC MARIN / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
@@ -71,16 +82,6 @@
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798203600000,
-      "end": 1798207200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798207200000,
       "end": 1798210800000,
@@ -310,6 +311,16 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1798290000000,
+      "end": 1798293600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
