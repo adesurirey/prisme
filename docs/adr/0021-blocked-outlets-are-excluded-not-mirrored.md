@@ -4,7 +4,10 @@ Some outlets' feeds sit behind bot walls that block CI egress regardless of
 client: Marianne's AWS WAF answered 405 (`x-amzn-waf-action: captcha`) to
 GitHub runner IPs in 144/144 CI runs since 2026-10-06, and 403 to datacenter
 IPs generally (probed through r.jina.ai), while the direct feed answers 200
-from residential egress. Les Échos answers 403 outright. For such outlets we
+from residential egress. Les Échos answers 403 outright. Slate.fr has answered 403 to Node's
+`fetch` from GitHub runners since 2026-12-06, whatever the User-Agent; curl
+still passes, but swapping clients to get past a bot filter is a workaround,
+not a source. For such outlets we
 exclude the Outlet from the Edition rather than route collection through an
 aggregator mirror — until the block lifts, when the Outlet comes back on
 its own feed.

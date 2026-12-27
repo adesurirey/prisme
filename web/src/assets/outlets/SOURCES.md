@@ -40,7 +40,6 @@ only (nominative use), like the page's disclaimer says.
 | Mediapart | `mediapart.svg` | [Wikipédia — Fichier:Mediapart logo.svg](https://fr.wikipedia.org/wiki/Fichier:Mediapart_logo.svg) | |
 | Ouest-France | `ouest-france.svg` | [Wikimedia Commons — File:Ouest-France logo.svg](https://commons.wikimedia.org/wiki/File:Ouest-France_logo.svg) | |
 | RFI | `rfi.svg` | [Wikimedia Commons — File:Rfi logo.svg](https://commons.wikimedia.org/wiki/File:Rfi_logo.svg) | |
-| Slate.fr | `slate-fr.png` | [Wikimedia Commons — File:Slate new logo.png](https://commons.wikimedia.org/wiki/File:Slate_new_logo.png) | same wordmark as Slate.fr's header |
 | TF1 Info | `tf1-info.png` | [Wikimedia Commons — File:Logo TF1Info 2023.png](https://commons.wikimedia.org/wiki/File:Logo_TF1Info_2023.png) | |
 | Valeurs actuelles | `valeurs-actuelles.svg` | [valeursactuelles.com](https://www.valeursactuelles.com/assets/themes/va-theme/images/logo/va-wordmark-black.svg) (site wordmark) | |
 | franceinfo | `franceinfo.svg` | [Wikimedia Commons — File:Franceinfo.svg](https://commons.wikimedia.org/wiki/File:Franceinfo.svg) | |

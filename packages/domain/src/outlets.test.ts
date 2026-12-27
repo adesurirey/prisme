@@ -101,15 +101,14 @@ describe('outlet config', () => {
     }
   });
 
-  it('uses exactly the five estimates verified in the reach research (issue #87)', () => {
-    // docs/research/reach-figures-issue85.md — nothing invented: these five
+  it('uses exactly the four estimates verified in the reach research (issue #87)', () => {
+    // docs/research/reach-figures-issue85.md — nothing invented: these four
     // rows are pinned to the research values. (Blast's Semrush estimate comes
     // from docs/research/outlet-leanings.md and is covered by the flag test
     // above.)
     const estimates: Record<string, number> = {
       'tf1-info': 11_960_000,
       mediapart: 5_500_000,
-      'slate-fr': 6_026_098,
       atlantico: 374_450,
       causeur: 315_089,
     };
@@ -201,22 +200,17 @@ describe('outlet config', () => {
     expect(lopinion!.tdm.reserved).toBe(false);
   });
 
-  it('adds Slate.fr (Centre gauche) to the Edition (issue #73)', () => {
-    const slate = outlets.find((outlet) => outlet.id === 'slate-fr');
-    expect(slate, 'slate-fr enters the Edition').toBeDefined();
-    expect(slate!.name).toBe('Slate.fr');
-    expect(slate!.leaning).toBe('centre-gauche');
-    expect(slate!.paywall).toBe('none');
-    expect(slate!.feeds.latest).toBe('https://slate.fr/rss.xml');
-    expect(slate!.feedChecks[0]!.checkedAt).toBe(OUTLETS_CHECKED_AT);
-    expect(slate!.feedChecks[0]!.status).toBe(200);
-    expect(slate!.tdm.reserved).toBe(false);
-    // Audience argument consigné sur #73 : podcasts certifiés ACPM (1er
-    // groupe), aucune certification site — inclusion retenue malgré tout.
-    expect(slate!.readership.evidence).toMatch(/podcasts/);
-    expect(excludedOutlets.map((excluded) => excluded.id)).not.toContain(
-      'slate-fr',
+  it('excludes Slate.fr while its bot filter blocks the CI fetcher (ADR-0021)', () => {
+    expect(
+      outlets.find((outlet) => outlet.id === 'slate-fr'),
+      'slate-fr leaves the Edition',
+    ).toBeUndefined();
+    const excluded = excludedOutlets.find(
+      (excluded) => excluded.id === 'slate-fr',
     );
+    expect(excluded, 'slate-fr is excluded with a reason').toBeDefined();
+    expect(excluded!.reason).toContain('403');
+    expect(excluded!.publicReason).not.toBe('');
   });
 
   it('adds Blast (Gauche) to the Edition (issue #71)', () => {

@@ -715,75 +715,6 @@ export const outlets: OutletConfig[] = [
   },
 
   {
-    id: 'slate-fr',
-    name: 'Slate.fr',
-    leaning: 'centre-gauche',
-    paywall: 'none',
-    site: 'https://www.slate.fr',
-    feeds: { latest: 'https://slate.fr/rss.xml' },
-    leaningSources: [
-      {
-        title:
-          "FrIdéo : où se situe Slate.fr ? (échelle d'idéologie de 30 médias français)",
-        author: 'Amr Sobhy, Le French News Lab (ICNLSP 2026)',
-        date: '2026',
-        url: 'https://frenchnewslab.org/fr/medias/slate-fr',
-        takeaway:
-          'Score de −0,53 (marge de −1,27 à +0,21), dans la zone « centre gauche ». La marge englobe le milieu de l’échelle et seules 4 familles d’indices sur 9 couvrent ce média. L’analyse du vocabulaire donne −1,02.',
-      },
-      {
-        title: 'Slate (article encyclopédique, édition française)',
-        author: 'Wikipédia (avec les articles cités en notes)',
-        date: '2026',
-        url: 'https://fr.wikipedia.org/wiki/Slate.fr',
-        takeaway:
-          '« Le magazine, de centre-gauche » : lancé en 2009 par Colombani, Leser, Hufnagel, Le Boucher et Attali, Slate.fr reprend le concept, la gratuité et la présentation de l’édition américaine.',
-      },
-      {
-        title: 'Slate.fr : jeune site, vieilles rengaines',
-        author: 'Acrimed (Matthieu Vincent)',
-        date: '2026',
-        url: 'https://www.acrimed.org/Slate-fr-jeune-site-vieilles-rengaines',
-        takeaway:
-          '« Il se présente comme un site non partisan d’information. Or il est parfaitement partisan » : selon Acrimed, le commentaire y prime sur l’enquête, et l’opinion sur les faits.',
-      },
-    ],
-    leaningNote:
-      'Classé au centre gauche d’après FrIdéo, sans certitude : sa marge d’incertitude englobe le milieu de l’échelle, et seules 4 familles d’indices sur 9 le couvrent. Les autres sources divergent : Wikipédia le décrit comme un magazine « de centre-gauche », Acrimed le juge « parfaitement partisan » malgré son affichage non partisan. L’analyse de son vocabulaire (−1,02), l’indice le plus direct ici, suggère une écriture marquée mais pas militante.',
-    readership: {
-      evidence:
-        'Pas de certification ACPM trouvée pour le site slate.fr. L’audience certifiée est celle de ses podcasts : le groupe Slate est le 1er groupe de podcasts classé par l’ACPM (2 395 428 téléchargements en France, septembre 2026). Faute de chiffres certifiés pour le site, c’est cette audience qui justifie sa présence.',
-      url: 'https://www.acpm.fr/classements/podcast-groups',
-    },
-    reach: {
-      value: 6026098,
-      unit: 'visits',
-      source: 'Hypestat (miroir Semrush)',
-      asOf: '2026-03',
-      estimated: true,
-    },
-    feedChecks: [
-      {
-        kind: 'latest',
-        url: 'https://slate.fr/rss.xml',
-        checkedAt: OUTLETS_CHECKED_AT,
-        status: 200,
-        items: 22,
-        covers: '~154 jours',
-        images: 'all',
-        note: 'Flux court mais pas rare : ~9 articles dans les dernières 24 h ; les anciens items restent dans le flux ~5 mois (154 jours couverts au total). Tous les champs sont entre CDATA. `slate.fr` redirige 301 vers `www.slate.fr` : même ressource.',
-      },
-    ],
-    tdm: {
-      reserved: false,
-      checkedAt: OUTLETS_CHECKED_AT,
-      note: 'Pas de tdmrep.json (404).',
-    },
-    imagePolicy: { display: 'shown', withdrawn: [] },
-    imagePermission: { status: 'not-asked' },
-  },
-
-  {
     id: 'franceinfo',
     name: 'franceinfo',
     leaning: 'centre-gauche',
@@ -2252,6 +2183,15 @@ export const excludedOutlets: ExcludedOutlet[] = [
     publicReason:
       'Le site de Marianne bloque automatiquement nos programmes de collecte, malgré de nombreuses tentatives. Nous l’ajouterons dès que ce blocage sera levé.',
     checkedAt: '2026-10-16',
+  },
+  {
+    id: 'slate-fr',
+    name: 'Slate.fr',
+    reason:
+      "Le filtre anti-robots de slate.fr (Cloudflare) répond 403 au client HTTP du pipeline (fetch de Node) depuis les runners GitHub : zéro contribution depuis le 2026-12-06. Sonde du 2026-12-27 sur 8 runners : 403 sur slate.fr/rss.xml comme sur www.slate.fr/rss.xml, quel que soit le User-Agent (navigateur, neutre ou celui de Node). curl passe depuis les mêmes runners, mais changer de client pour franchir un filtre serait un contournement ; le site ne propose aucun autre flux exploitable et les miroirs d'agrégateurs sont exclus (ADR-0021). Réintégrer avec https://www.slate.fr/rss.xml dès que fetch y reçoit 200 en CI, et re-sourcer le Leaning.",
+    publicReason:
+      'Le site de Slate.fr bloque nos programmes de collecte depuis début décembre 2026. Nous le réintégrerons dès que ce blocage sera levé.',
+    checkedAt: '2026-12-27',
   },
   {
     id: 'lesechos',
