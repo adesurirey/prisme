@@ -8,6 +8,8 @@ import appModeScript from '../app-mode.js?raw';
 import prismeWordmarkRaw from '../assets/brand/prisme-wordmark-nav.svg?raw';
 import { withBase } from '../data';
 import { PRISME_MARK_DARK, PRISME_MARK_LIGHT } from '../favicon';
+// Dead hotlinks: inlined verbatim in <head>, before any image can fail.
+import imageFallbackScript from '../image-fallback.js?raw';
 import { CARD_HEIGHT, CARD_WIDTH } from '../share-card';
 
 // Decorative inside the labelled link, sized to the old text's cap height.
@@ -166,6 +168,8 @@ const siteJsonLd = {
          pages at ?app=1 — mark <html> before first paint so the site
          chrome (data-app-hidden) never flashes. */}
     <script is:inline set:html={appModeScript} />
+    {/* A failed Outlet image gives way to the placeholder mark. */}
+    <script is:inline set:html={imageFallbackScript} />
     <script is:inline data-goatcounter="https://prisme.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </head>
   <body class="min-h-screen bg-canvas font-sans text-ink antialiased">

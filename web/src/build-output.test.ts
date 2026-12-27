@@ -1292,4 +1292,15 @@ describe('never copy an Outlet image (ADR-0046, issue #239)', () => {
     // The fixture's photo does show — the rules hold on a real hotlink.
     expect(seen.size).toBeGreaterThan(0);
   });
+
+  it('hides failed Outlet images from an inline <head> script, before any can fail', async () => {
+    const html = await readDist('index.html');
+    const head = html.slice(0, html.indexOf('</head>'));
+    const script = await readFile(
+      path.join(WEB_DIR, 'src/image-fallback.js'),
+      'utf8',
+    );
+    expect(head).toContain(`<script>${script}</script>`);
+    expect(html).toMatch(/<img\s[^>]*data-story-image/);
+  });
 });
