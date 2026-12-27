@@ -6,6 +6,17 @@
   "storyDay": "2026-12-27",
   "articles": [
     {
+      "id": "5c3ec578987d",
+      "outletId": "cnews",
+      "headline": "Football : une star du Real Madrid évacuée en urgence lors d’un concert en Côte d’Ivoire",
+      "url": "https://www.cnews.fr/sport/2026-12-27/football-une-star-du-real-madrid-evacuee-en-urgence-lors-dun-concert-en-cote",
+      "publishedAt": "2026-12-27T15:47:54.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/iconsport_380363_0019-taille1200_6b312be4da4cb.jpg?h=dff27f35&itok=ML_znA8O",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "1de75986596e",
       "outletId": "le-parisien",
       "headline": "L’ailier du Real Madrid Yan Diomandé piégé dans un mouvement de foule lors d’un concert du rappeur ivoirien Himra",
@@ -30,30 +41,10 @@
     }
   ],
   "topicId": "659b1fede129",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798293600000,
-      "end": 1798297200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798297200000,
-      "end": 1798300800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798300800000,
       "end": 1798304400000,
@@ -273,19 +264,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798380000000,
+      "end": 1798383600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798383600000,
+      "end": 1798387200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le joueur du Real Madrid Yan Diomandé a participé au concert du rappeur Himra à Abidjan ce samedi 26 décembre.",
-      "L'ailier a été pris dans une bousculade et extrait en urgence pour échapper à un mouvement de foule.",
-      "Il a été secouru à temps alors que des supporters essayaient de l'agripper."
+      "Le footballeur du Real Madrid Yan Diomandé a été pris dans une bousculade lors d'un concert d'Himra à Abidjan.",
+      "Le joueur a dû être extrait d'urgence de la foule pour ne pas être écrasé par les spectateurs."
+    ],
+    "droite": [
+      "Yan Diomandé, joueur du Real Madrid, a été évacué en urgence d'un concert du rappeur Himra en Côte d'Ivoire ce samedi 26 décembre.",
+      "L'international ivoirien de 20 ans se trouvait au premier rang de l'espace VIP du stade d'Ebimpé, qui accueillait 80 000 personnes.",
+      "Il a été extrait de la foule pour échapper à une bousculade provoquée par des fans s'approchant des barrières de sécurité."
     ]
   },
   "differences": [
-    "Le camp du centre se concentre sur l'incident en mettant en valeur l'intervention d'urgence pour sauver la star du Real Madrid d'une bousculade à Abidjan."
+    "Le centre relate l'incident de manière synthétique en insistant sur le mouvement de foule subi par le joueur.",
+    "La droite détaille précisément le contexte de l'événement, mentionnant le stade, la capacité d'affluence et la cohue des supporters."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-27T13:01:40.310Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-27T17:01:52.135Z"
 }

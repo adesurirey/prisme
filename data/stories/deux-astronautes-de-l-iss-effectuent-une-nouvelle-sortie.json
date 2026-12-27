@@ -6,6 +6,30 @@
   "storyDay": "2026-12-27",
   "articles": [
     {
+      "id": "4a365f8802a5",
+      "outletId": "le-figaro",
+      "headline": "Les images de la nouvelle sortie de deux astronautes dans l’espace pour réparer l’ISS",
+      "url": "https://www.lefigaro.fr/sciences/les-images-de-la-nouvelle-sortie-de-deux-astronautes-dans-l-espace-pour-reparer-l-iss-20261227",
+      "publishedAt": "2026-12-27T16:29:48.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/27/192784b9afea3a8df63d37719e7995534c3748db43f4cd008e362f7fb4a395e9.jpg",
+      "photoCredit": "NASA",
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
+    },
+    {
+      "id": "a55e9d17c850",
+      "outletId": "europe-1",
+      "headline": "Panne sur l'ISS : sortie dans l'espace de deux astronautes pour une réparation",
+      "url": "https://www.europe1.fr/international/panne-sur-liss-sortie-dans-lespace-de-deux-astronautes-pour-une-reparation-1264294?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-27T16:14:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/27/15/afp_20261224_e3db9ke_v1_highres_usspaceiss_1_6b2d47487e3ea_6b31245f75f8b.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "884f98cd3540",
       "outletId": "20-minutes",
       "headline": "Deux astronautes de l’ISS reprennent leur chantier de réparation dans l’espace",
@@ -54,40 +78,10 @@
     }
   ],
   "topicId": "1f87d3229f16",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798293600000,
-      "end": 1798297200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798297200000,
-      "end": 1798300800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798300800000,
-      "end": 1798304400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798304400000,
       "end": 1798308000000,
@@ -297,23 +291,61 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1798380000000,
+      "end": 1798383600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798383600000,
+      "end": 1798387200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798387200000,
+      "end": 1798390800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 2
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Deux astronautes ont mené une nouvelle intervention dominicale de six heures à quatre cents kilomètres d'altitude pour réparer un circuit thermique de l'ISS en panne.",
-      "Cette opération fait suite à une première tentative infructueuse menée la veille de Noël par l'Américain Anil Meson et le Canadien Joshua Kutryk."
+      "L'Américain Anil Menon et le Canadien Joshua Kutryk ont effectué une nouvelle sortie spatiale dimanche 27 décembre pour réparer un système de refroidissement de l'ISS.",
+      "Cette intervention intervient après une première tentative de six heures réalisée le 24 décembre par les deux astronautes.",
+      "Il s'agit d'une opération délicate menée à 400 kilomètres au-dessus de la Terre pour dégager la pompe défaillante et installer un nouvel appareil."
     ],
     "centre": [
-      "L'Américain Anil Menon et le Canadien Joshua Kutryk ont entamé une deuxième sortie extravéhiculaire en trois jours pour réparer un système de régulation thermique de la Station spatiale internationale.",
-      "Ces travaux de maintenance d'urgence ont débuté dimanche peu avant treize heures trente heure française, prolongeant des interventions menées à l'extérieur de l'ISS depuis jeudi."
+      "Les astronautes Anil Menon et Joshua Kutryk ont mené une nouvelle sortie dans l'espace ce dimanche pour réparer le système de refroidissement de la Station spatiale internationale.",
+      "Cette deuxième sortie en quelques jours fait suite à une première tentative infructueuse le 24 décembre, les travaux s'étant poursuivis depuis jeudi à l'extérieur du laboratoire.",
+      "Le public a pu suivre cette opération complexe en direct vidéo grâce aux rapports fournis par la Nasa."
+    ],
+    "droite": [
+      "L'Américain Anil Menon et le Canadien Joshua Kutryk ont réalisé ce dimanche 27 décembre une nouvelle sortie spatiale pour réparer l'ISS.",
+      "Les astronautes ont poursuivi les travaux sur un système de refroidissement défectueux du laboratoire orbital après une première sortie menée le 24 décembre.",
+      "Europe 1 précise qu'il s'agit de la 288e sortie spatiale consacrée à l'assemblage, à l'entretien et à la modernisation de l'ISS."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la difficulté technique et la durée des interventions successives des astronautes pour sauver le circuit thermique de la station.",
-    "Le centre privilégie un suivi en direct vidéo des opérations de maintenance en nommant explicitement les deux astronautes et les horaires précis de la mission."
+    "La gauche met l'accent sur la difficulté technique de l'intervention en insistant sur le contexte d'une opération menée à 400 kilomètres au-dessus de la Terre après une première tentative écourtée.",
+    "Le centre privilégie un suivi en direct des opérations en insistant sur la chronologie rapprochée des interventions successives des astronautes depuis le 24 décembre.",
+    "La droite adopte un angle descriptif et illustré en mettant en avant les images de la sortie spatiale et en contextualisant l'événement avec le volume total des missions de maintenance de l'ISS."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-27T14:01:34.574Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-27T17:01:52.135Z"
 }

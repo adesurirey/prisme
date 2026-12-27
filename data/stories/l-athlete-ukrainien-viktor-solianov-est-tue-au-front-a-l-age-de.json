@@ -6,6 +6,17 @@
   "storyDay": "2026-12-27",
   "articles": [
     {
+      "id": "466bafdef1ba",
+      "outletId": "cnews",
+      "headline": "Athlétisme : un champion ukrainien des haies décède sur le front à 29 ans",
+      "url": "https://www.cnews.fr/sport/2026-12-27/athletisme-un-champion-ukrainien-des-haies-decede-sur-le-front-29-ans-1979515",
+      "publishedAt": "2026-12-27T16:05:57.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/iconsport_083592_0004-taille1200_6b312a740126d.jpg?h=ac7d6b31&itok=LqNDZfuo",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "898e71dea2ce",
       "outletId": "bfmtv",
       "headline": "Guerre en Ukraine: le coureur triple champion d'Ukraine Viktor Solianov tué au combat à 29 ans",
@@ -54,20 +65,10 @@
     }
   ],
   "topicId": "d42d5059fc94",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798300800000,
-      "end": 1798304400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798304400000,
       "end": 1798308000000,
@@ -297,25 +298,34 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798387200000,
+      "end": 1798390800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Le sportif Viktor Solianov est mort à l'âge de 29 ans sur le front ukrainien.",
-      "La Fédération ukrainienne d'athlétisme a officialisé le décès du coureur, engagé auprès des forces militaires depuis presque deux ans.",
-      "L'athlète était un spécialiste du 110 mètres haies et triple champion d'Ukraine de sa discipline."
+      "Viktor Solianov, specialiste du 110 m haies et triple champion national, est mort au front à l'âge de 29 ans.",
+      "Engagé auprès des forces de défense ukrainiennes depuis près de deux ans, son décès a été officialisé par sa fédération."
     ],
     "droite": [
-      "Le spécialiste des haies ukrainien Viktor Solianov a perdu la vie au front à l'âge de 29 ans.",
-      "Il détenait le titre de triple champion national d'athlétisme.",
-      "Le sportif avait notamment pris part aux championnats d'Europe en salle au cours de l'année 2021."
+      "Le sportif ukrainien Viktor Solianov est décédé à l'âge de 29 ans sur le front de la guerre contre la Russie.",
+      "La Fédération ukrainienne d'athlétisme a rendu hommage à son courage et à son engagement pour le pays.",
+      "L'athlète avait notamment pris part aux Championnats d'Europe en salle en 2021."
     ]
   },
   "differences": [
-    "Le centre met en avant l'engagement militaire de longue date du sportif aux côtés des forces de défense ukrainiennes.",
-    "La droite insiste particulièrement sur le parcours sportif international du coureur en mentionnant sa participation aux championnats d'Europe en salle."
+    "Les médias du centre privilégient la concision en mettant immédiatement en avant le palmarès national de l'athlète et son engagement militaire prolongé.",
+    "Les médias de droite adoptent un ton plus solennel en citant les hommages officiels de la fédération ukrainienne et les faits d'armes sportifs internationaux du coureur."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-27T16:01:30.937Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-27T17:01:52.135Z"
 }
