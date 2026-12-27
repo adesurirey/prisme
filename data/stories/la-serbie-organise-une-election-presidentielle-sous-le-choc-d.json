@@ -18,6 +18,19 @@
       "section": "world"
     },
     {
+      "id": "77229d06cdc3",
+      "outletId": "le-monde",
+      "headline": "En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+      "publishedAt": "2026-12-26T19:31:07.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/25/805/0/6525/3262/644/322/60/0/b0ec26b_ftp-1-oepbdhfmfvke-00be1913fbeb4489a86af24f7a7f8480-0-d7cbfe9903304249b06f06a11ae035af.jpg",
+      "photoCredit": "DARKO VOJINOVIC/AP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "04302426a062",
       "outletId": "france-24",
       "headline": "Serbie : une présidentielle sous le choc des explosions meurtrières",
@@ -30,7 +43,7 @@
     }
   ],
   "topicId": "bc8df04714a6",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -178,11 +191,11 @@
       "start": 1798311600000,
       "end": 1798315200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 0,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1798315200000,
@@ -276,16 +289,22 @@
     }
   ],
   "summaries": {
+    "gauche": [
+      "Les électeurs serbes votent le dimanche 27 décembre pour élire un nouveau président lors d'un scrutin sans suspense.",
+      "Le mouvement étudiant présente le professeur Radomir Saicic comme grand favori après sa victoire historique aux législatives d'octobre.",
+      "Le principal enjeu de cette élection à la fonction essentiellement représentative réside dans le niveau de la participation."
+    ],
     "centre": [
-      "Les Serbes élisent leur président le 27 décembre lors d'un scrutin marqué par le choc des explosions survenues le 12 décembre dans une usine d'armement, faisant au moins vingt morts.",
-      "Radomir Saicic, candidat de la Liste étudiante et professeur de 65 ans, est le grand favori de cette élection présidentielle.",
-      "L'élection doit confirmer la domination de la Liste étudiante, qui est majoritaire au Parlement depuis octobre."
+      "La Serbie organise une élection présidentielle le dimanche 27 décembre pour confirmer la Liste étudiante, majoritaire au Parlement depuis octobre.",
+      "Le professeur Radomir Saicic, candidat adoubé par les étudiants, fait figure de grand favori d'un scrutin joué d'avance.",
+      "Le vote se déroule sous le choc d'explosions encore inexpliquées survenues le 12 décembre dans une usine d'armement et ayant fait au moins vingt morts."
     ]
   },
   "differences": [
-    "Le centre met en avant le contexte lourd des explosions meurtulières dans une usine d'armement tout en confirmant la domination politique de la Liste étudiante et le statut de grand favori de Radomir Saicic."
+    "Le centre gauche se focalise sur la dynamique du mouvement étudiant et l'enjeu démocratique de la participation pour un scrutin sans suspense.",
+    "Le centre met l'accent sur le contexte dramatique des explosions meurtulières dans une usine d'armement qui pèsent sur l'élection du nouveau président."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-27T05:01:41.333Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-27T06:01:35.525Z"
 }
