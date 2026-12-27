@@ -6,6 +6,17 @@
   "storyDay": "2026-12-27",
   "articles": [
     {
+      "id": "5319e0d3ab18",
+      "outletId": "bfmtv",
+      "headline": "Guerre en Ukraine: trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
+      "url": "https://www.bfmtv.com/international/europe/guerre-en-ukraine-trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_AD-202612270161.html",
+      "publishedAt": "2026-12-27T15:52:23.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fWMP1yux7E18zcjbVvJ4poTqLJM=/0x36:2048x1188/800x0/images/Moldavie-Chisinau-2017766.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "036878fd14b2",
       "outletId": "le-parisien",
       "headline": "Moldavie : trois drones « ressemblent » à des appareils russes détectés depuis l’Ukraine, une partie de l’espace aérien brièvement fermé",
@@ -54,30 +65,10 @@
     }
   ],
   "topicId": "d2d2731c0424",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798293600000,
-      "end": 1798297200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798297200000,
-      "end": 1798300800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798300800000,
       "end": 1798304400000,
@@ -297,29 +288,50 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798380000000,
+      "end": 1798383600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798383600000,
+      "end": 1798387200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La détection de trois objets volants non identifiés a provoqué la suspension temporaire d'une portion de l'espace aérien moldave.",
-      "franceinfo rapporte que des débris découverts sur place présentent de fortes similitudes avec le modèle d'attaque russe Geran, inspiré de la technologie iranienne Shahed."
+      "La fermeture temporaire de l'espace aérien moldave a fait suite à l'apparition de trois drones sur son territoire.",
+      "Les autorités ont indiqué que les fragments découverts s'apparentent aux appareils d'attaque russes Geran, des équivalents des drones iraniens Shahed."
     ],
     "centre": [
-      "Une zone aérienne septentrionale a été bouclée durant un quart d'heure à la suite du signalement de trois appareils suspectés d'être d'origine russe.",
-      "Les autorités locales évoquent des engins rappelant des équipements employés par Moscou en provenance du territoire ukrainien voisin.",
-      "Ouest-France précise par ailleurs que la Moldavie est un pays membre de l'Otan."
+      "Trois appareils non identifiés ont provoqué une restriction aérienne de courte durée dans le nord du pays.",
+      "Ces incidents s'inscrivent dans une récurrence observée depuis l'offensive russe déclenchée en février 2022, marquée par des chutes régulières de débris.",
+      "Des interrogations persistent sur l'origine exacte des équipements, certains articles évoquant des similitudes avec le matériel russe.",
+      "Le Figaro précise qu'une centaine d'incidents similaires ont été recensés depuis le début du conflit, illustrant l'exposition répétée des pays frontaliers."
     ],
     "droite": [
-      "L'espace aérien moldave a connu une interruption momentanée après l'apparition de trois drones assimilés à des matériels militaires russes.",
-      "Le Figaro souligne la récurrence de ces incidents en recensant plus de cent vingt violations similaires depuis le commencement du conflit ukrainien, dont vingt sur la seule période de novembre."
+      "Une brève restriction de l'espace aérien a été décrétée à la suite du repérage de trois engins volants.",
+      "Le journal Le Figaro rappelle qu'un bilan global de plus de cent vingt violations aériennes a été comptabilisé depuis le commencement des hostilités en Ukraine."
     ]
   },
   "differences": [
-    "Le camp gauche privilégie l'analyse technique des débris retrouvés en citant précisément le type d'appareil mentionné par les autorités.",
-    "Le camp centre adopte une approche chronologique factuelle en insistant sur la brève durée de la fermeture et sur la localisation géographique des engins.",
-    "Le camp droite élargit la perspective historique en replaçant cet événement dans une série statistique globale d'incidents enregistrés depuis le début de la guerre."
+    "Le camp de gauche met l'accent sur l'identification technique des débris en citant directement le modèle des engins incriminés.",
+    "Le camp central dresse un panorama historique des violations d'espace aérien recensées sur le territoire depuis le début du conflit armé.",
+    "Le camp de droite focalise son analyse sur la volumétrie globale des incidents aériens survenus en Moldavie depuis le déclenchement des hostilités."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-27T13:01:40.310Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-27T16:01:30.937Z"
 }

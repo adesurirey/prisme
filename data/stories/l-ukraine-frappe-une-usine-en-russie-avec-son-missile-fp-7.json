@@ -1,10 +1,21 @@
 {
   "id": "2f827bf47eb8",
   "slug": "l-ukraine-frappe-une-usine-en-russie-avec-son-missile-fp-7",
-  "title": "L'Ukraine frappe une usine en Russie avec son missile FP-7",
+  "title": "L'Ukraine frappe une usine en Russie avec son missile balistique FP-7",
   "createdAt": "2026-12-27T15:01:23.954Z",
   "storyDay": "2026-12-27",
   "articles": [
+    {
+      "id": "84afc58f1756",
+      "outletId": "europe-1",
+      "headline": "Guerre en Ukraine : Kiev revendique une frappe contre une usine russe avec son missile balistique FP-7",
+      "url": "https://www.europe1.fr/international/guerre-en-ukraine-kiev-revendique-une-frappe-contre-une-usine-russe-avec-son-missile-balistique-fp-7-1264288?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-27T15:53:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/27/15/afp_20261227_e3ft7we_v1_highres_ukrainerussiaconflictwar_1_6b311b3906985.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "03ef032906a3",
       "outletId": "franceinfo",
@@ -29,20 +40,10 @@
     }
   ],
   "topicId": "fa4d955beeca",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798297200000,
-      "end": 1798300800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798300800000,
       "end": 1798304400000,
@@ -272,24 +273,33 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798383600000,
+      "end": 1798387200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Volodymyr Zelensky annonce que l'arme balistique FP-7 a permis de frapper pour la première fois une usine sur le territoire russe.",
-      "Cette opération marque la volonté de Kiev de s'affranchir de sa dépendance aux armements fournis par les Occidentaux.",
-      "Le système ukrainien Flamingo, jugé trop vulnérable aux interceptions, est ainsi remplacé par cette nouvelle alternative."
+      "Volodymyr Zelensky a annoncé que l'Ukraine a atteint une usine en territoire russe à l'aide de son missile balistique FP-7.",
+      "Cette opération constitue une première pour Kiev dans le cadre de sa recherche d'alternatives aux armements occidentaux et au système Flamingo."
     ],
     "droite": [
-      "Le président ukrainien Volodymyr Zelensky officialise la toute première utilisation du missile balistique FP-7 contre un site industriel en Russie.",
-      "L'objectif touché par cette frappe est identifié comme un centre de production de composants pour l'armement russe."
+      "L'armée ukrainienne a mené sa première frappe en Russie avec le missile balistique national FP-7, visant une usine dans la région de Briansk.",
+      "Europe 1 souligne que cette action représente un tournant stratégique pour s'affranchir des limites des stocks occidentaux, tandis que TF1 Info précise que l'usine ciblée produit des composants pour les missiles russes."
     ]
   },
   "differences": [
-    "Le centre gauche met en perspective l'utilisation de ce nouveau missile par la nécessité pour Kiev de trouver des alternatives aux équipements occidentaux et au système Flamingo.",
-    "Le centre droit se focalise strictement sur l'annonce de la frappe par Volodymyr Zelensky et sur la nature militaire de l'usine visée."
+    "Le camp gauche, représenté par franceinfo, se focalise sur l'annonce de Volodymyr Zelensky et la recherche d'alternatives aux missiles occidentaux.",
+    "Le camp droite met en avant l'autonomie militaire et l'impact stratégique de l'opération, Europe 1 insistant sur le tournant face aux stocks occidentaux et TF1 Info sur la nature industrielle de la cible."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-27T15:01:23.954Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-27T16:01:30.937Z"
 }
