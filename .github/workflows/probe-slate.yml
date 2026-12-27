@@ -1,0 +1,21 @@
+name: Probe Slate feed
+# Temporary: does any Slate feed answer from runner IPs? Removed after use.
+on:
+  push:
+    branches: [claude/tender-knuth-51q4eq]
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - run: |
+          UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
+          for u in https://slate.fr/rss.xml https://www.slate.fr/rss.xml https://www.slate.fr/ https://www.slate.fr/sitemap.xml https://www.lejdd.fr/rss.xml; do
+            curl -sS -m 15 -A "$UA" -o body -D head -w "PROBE $u %{http_code} %{size_download}" "$u" || true
+            echo " mitigated=$(grep -i '^cf-mitigated' head | tr -d '\r' | cut -d' ' -f2) items=$(grep -o '<item>' body | wc -l)"
+          done
