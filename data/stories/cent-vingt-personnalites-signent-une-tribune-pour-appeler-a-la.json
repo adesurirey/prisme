@@ -6,6 +6,18 @@
   "storyDay": "2026-12-27",
   "articles": [
     {
+      "id": "d598db3e5e46",
+      "outletId": "20-minutes",
+      "headline": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin",
+      "url": "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-27T13:06:52.000Z",
+      "imageUrl": "https://img.20mn.fr/nAEIICg6Smm_6Hm4gb9xQCk/1200x768_dominique-de-villepin-derouda-2026-12-11-portrait-dominique-de-villepin-1-credit-franck-derouda-sipa-2612180906",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "e5cce097a0b5",
       "outletId": "le-parisien",
       "headline": "Présidentielle 2027 : un petit-neveu de De Gaulle, un médaillé olympique, un historien… 120 personnalités appellent à voter Dominique de Villepin",
@@ -29,7 +41,7 @@
     }
   ],
   "topicId": "045629690300",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "politics",
   "activity": [
     {
@@ -266,11 +278,29 @@
       "start": 1798376400000,
       "end": 1798380000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
-  ]
+  ],
+  "everInEdition": true,
+  "summaries": {
+    "gauche": [
+      "Soixante-trois élus, dont vingt-neuf maires, et cinquante-sept membres de la société civile ont publié une tribune dans La Tribune pour soutenir Dominique de Villepin en vue de l'élection présidentielle de 2027.",
+      "Les signataires invitent l'ensemble des maires à accorder leurs parrainages à l'ancien Premier ministre à l'approche du scrutin."
+    ],
+    "centre": [
+      "Cent vingt personnalités issues du monde politique et de la société civile, incluant un petit-neveu de De Gaulle, un médaillé olympique et un historien, appellent à la candidature de Dominique de Villepin pour 2027.",
+      "Le texte publié dans La Tribune dimanche qualifie l'ancien Premier ministre de « seul à pouvoir incarner une alternative » face à des candidats qui « opposent les Français entre eux »."
+    ]
+  },
+  "differences": [
+    "Le camp gauche met en avant l'ancrage local des signataires en insistant sur le nombre d'élus et de maires mobilisés pour les parrainages.",
+    "Le camp centre dresse le portrait hétéroclite des personnalités engagées et valorise la dimension rassembleuse et alternative du candidat face aux divisions politiques."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-27T14:01:34.574Z"
 }

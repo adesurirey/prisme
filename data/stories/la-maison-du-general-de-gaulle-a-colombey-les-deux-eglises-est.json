@@ -6,6 +6,40 @@
   "storyDay": "2026-12-27",
   "articles": [
     {
+      "id": "a955f30b853c",
+      "outletId": "la-croix",
+      "headline": "Patrimoine : La Boisserie, maison du général de Gaulle à Colombey, classée monument historique",
+      "url": "https://www.la-croix.com/la-maison-du-general-de-gaulle-a-colombey-classee-monument-historique-20261227",
+      "publishedAt": "2026-12-27T13:55:01.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/27/2622801-le-domaine-de-la-boisserie-l-ancienne-demeure-du-g.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
+      "id": "8aa3a5f283f9",
+      "outletId": "tf1-info",
+      "headline": "Colombey-les-Deux-Eglises : la maison du général de Gaulle, un \"lieu de mémoire emblématique\", classée monument historique",
+      "url": "https://www.tf1info.fr/traditions-et-patrimoine/colombey-les-deux-eglises-la-maison-du-general-de-gaulle-un-lieu-de-memoire-emblematique-classee-monument-historique-2485048.html",
+      "publishedAt": "2026-12-27T13:43:18.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/682/la-boisserie-charles-de-gaulle-2024-11-01-914bdd-1@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
+      "id": "b46f5fce5b3f",
+      "outletId": "ouest-france",
+      "headline": "Lieu chargé d’histoire, la demeure du général de Gaulle classée monument historique à Colombey-les-Deux-Églises",
+      "url": "https://www.ouest-france.fr/culture/patrimoine/lieu-charge-dhistoire-la-demeure-du-general-de-gaulle-classee-monument-historique-a-colombey-les-deux-eglises-6edf308a-01f7-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-27T13:28:16.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTcyNGNmMmMyY2ZjNTVkODRkMjIyYTdhODM5MmI0NWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=911eef9915b7164a25e6a3612e9067c6b24f553637667fa343f0bc0d26cb76f5",
+      "frontPage": true,
+      "kind": "news",
+      "section": "culture",
+      "everFrontPage": true
+    },
+    {
       "id": "f6ba75d480d5",
       "outletId": "huffpost",
       "headline": "La maison du général de Gaulle à Colombey-les-Deux-Églises classée « monument historique », voici ce que ça change",
@@ -90,20 +124,10 @@
     }
   ],
   "topicId": "6d894af5d745",
-  "titledArticleCount": 7,
+  "titledArticleCount": 10,
   "section": "culture",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798290000000,
-      "end": 1798293600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798293600000,
       "end": 1798297200000,
@@ -333,30 +357,41 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1798376400000,
+      "end": 1798380000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 2,
+        "droite": 1
+      },
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Le domaine familial de la Boisserie à Colombey-les-Deux-Églises est officiellement classé monument historique après l'accord des héritiers du général.",
-      "La protection accordée par le ministère de la Culture englobe la maison d'habitation ainsi que le parc, la prairie et les murs de la propriété.",
-      "Les petits-enfants de Charles de Gaulle conservent la pleine propriété des lieux malgré cette nouvelle mesure de sauvegarde."
+      "Le domaine de la Boisserie a été classé monument historique après l'accord donné par les petits-enfants de Charles de Gaulle.",
+      "Le classement de la maison et de ses abords à Colombey-les-Deux-Églises met un terme à des discussions de plusieurs années.",
+      "Les héritiers de la famille de Gaulle demeurent les propriétaires des lieux malgré cette protection institutionnelle."
     ],
     "centre": [
-      "La maison du général de Gaulle à Colombey-les-Deux-Églises obtient le label de monument historique qualifié de lieu de mémoire emblématique.",
-      "Les petits-enfants et propriétaires de la demeure avaient initialement manifesté leur opposition à cette initiative ministérielle."
+      "La ministre de la Culture a annoncé le classement au titre des monuments historiques du domaine de la Boisserie en Haute-Marne.",
+      "La propriété familiale de Charles de Gaulle accueille déjà près de 40 000 visiteurs par an.",
+      "BFMTV et Europe 1 rappellent que les trois petits-fils du général de Gaulle s'étaient initialement opposés à cette démarche administrative."
     ],
     "droite": [
-      "Le domaine de la Boisserie a été officiellement classé monument historique par la ministre de la Culture Catherine Pégard.",
-      "Les héritiers du général de Gaulle ont finalement donné leur accord après avoir été initialement opposés à cette démarche administrative.",
+      "L'ancienne demeure du général de Gaulle à Colombey-les-Deux-Églises est officiellement classée monument historique.",
+      "Les héritiers ont finalement accepté cette procédure après s'être d'abord opposés à l'initiative du ministère de la Culture.",
       "Le Figaro précise que le domaine faisait l'objet de tractations en vue d'un rachat par l'État ou le département."
     ]
   },
   "differences": [
-    "À gauche, les articles insistent sur le compromis trouvé avec la famille tout en confirmant le maintien de la propriété privée des héritiers.",
-    "Au centre, la couverture met en avant la valeur patrimoniale et symbolique de ce site mémoriel en Haute-Marne.",
-    "À droite, les médias soulignent les réticences initiales des propriétaires et mentionnent les tractations financières passées concernant le rachat potentiel du site."
+    "La gauche met l'accent sur l'aboutissement des discussions avec les héritiers et l'accord final des petits-enfants.",
+    "Le centre rapporte principalement l'annonce ministérielle et la fréquentation touristique du lieu de mémoire tout en mentionnant les réticences initiales des propriétaires.",
+    "La droite insiste sur le retournement des héritiers face à la procédure administrative et mentionne des tractations initiales concernant un éventuel rachat de la propriété."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2026-12-27T13:01:40.310Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-27T14:01:34.574Z"
 }

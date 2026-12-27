@@ -1,10 +1,33 @@
 {
   "id": "66249e5b5b54",
   "slug": "une-statue-de-la-vierge-est-degradee-devant-une-eglise-de-la",
-  "title": "Une statue de la Vierge est dégradée devant une église de La Seyne-sur-Mer dans le Var",
+  "title": "Une statue de la Vierge est dégradée devant une église de La Seyne-sur-Mer",
   "createdAt": "2026-12-27T13:01:40.310Z",
   "storyDay": "2026-12-27",
   "articles": [
+    {
+      "id": "188ac4b09a7d",
+      "outletId": "le-jdd",
+      "headline": "Vandalisme anti-chrétien : une statue de la Vierge défigurée à la Seyne-sur-Mer",
+      "url": "https://www.lejdd.fr/Societe/vandalisme-anti-chretien-une-statue-de-la-vierge-defiguree-a-la-seyne-sur-mer-192357",
+      "publishedAt": "2026-12-27T13:23:00.000Z",
+      "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/27/14/sipa_sipahub60230394_000233.jpg?VersionId=1WWkhwIL6wmbk6xKdjRJig8FxMk5cJDg",
+      "photoCredit": "Pascal Deloche/Godong",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "ebf6ac5f1604",
+      "outletId": "bfmtv",
+      "headline": "Une statue de la Vierge dégradée devant une église de La Seyne-sur-Mer, une enquête ouverte",
+      "url": "https://www.bfmtv.com/var/une-statue-de-la-vierge-degradee-devant-une-eglise-de-la-seyne-sur-mer-une-enquete-ouverte_AD-202612270139.html",
+      "publishedAt": "2026-12-27T13:19:55.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/e_Ugk3PFeJ6M_yLLexVw9WI6qrU=/129x4:1121x562/800x0/images/-190462.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "b08e5a91452f",
       "outletId": "le-figaro",
@@ -13,9 +36,10 @@
       "publishedAt": "2026-12-27T12:53:22.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/27/3f5ed7c655fec2c7ef03d6c88e95fcdaf8e6c2cbf18c1f98620b1677579836e2.jpg",
       "photoCredit": "Louis Beauchet / ADOBE STOCK",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "dc722d2cb796",
@@ -30,20 +54,10 @@
     }
   ],
   "topicId": "66249e5b5b54",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798290000000,
-      "end": 1798293600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798293600000,
       "end": 1798297200000,
@@ -273,19 +287,35 @@
         "droite": 2
       },
       "total": 2
+    },
+    {
+      "start": 1798376400000,
+      "end": 1798380000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
+    "centre": [
+      "Une statue de la Vierge située sur le parvis de l'église Notre-Dame de la Mer à La Seyne-sur-Mer a été retrouvée endommagée le lendemain de Noël.",
+      "TF1 Info précise que les visages des figures bibliques et le bras de l'Enfant ont été arrachés, selon un communiqué municipal.",
+      "Une enquête a été officiellement ouverte suite à ces dégradations."
+    ],
     "droite": [
-      "Une statue de la Vierge située devant une église de La Seyne-sur-Mer dans le Var a subie des dégradations constatées et signalées par le prêtre de la paroisse.",
-      "Les faits ont entraîné l'ouverture d'une enquête policière et des premières constatations sur place.",
-      "TF1 Info précise que les visages et un bras ont été mutilés sur cette représentation de la Vierge et l'Enfant."
+      "Une statue de la Vierge à l'Enfant a subi d'importantes dégradations sur le parvis d'une église à La Seyne-sur-Mer au lendemain de Noël.",
+      "Le JDD qualifie les faits de vandalisme anti-chrétien et relève la destruction des visages et d'un bras.",
+      "Le Figaro ajoute que le prêtre de la paroisse a prévenu les autorités samedi soir et que la police a effectué ses constatations."
     ]
   },
   "differences": [
-    "Le camp de droite met en avant les faits bruts de la dégradation religieuse, Le Figaro se concentrant sur l'intervention policière et l'alerte donnée par le prêtre, tandis que TF1 Info détaille les mutilations subies par la statue d'après le communiqué municipal."
+    "Les médias du centre se limitent à relater les faits bruts et l'ouverture de l'enquête concernant la dégradation de l'édifice religieux.",
+    "Les médias de droite qualifient explicitement l'acte de vandalisme anti-chrétien et détaillent davantage l'intervention de la police et du prêtre paroissial."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-27T13:01:40.310Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-27T14:01:34.574Z"
 }

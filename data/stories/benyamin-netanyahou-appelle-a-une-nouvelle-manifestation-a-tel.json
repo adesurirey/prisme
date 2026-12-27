@@ -6,6 +6,30 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "77177e03732b",
+      "outletId": "le-figaro",
+      "headline": "Israël : nouvelles scènes d’émeutes d’extrémistes de droite à Tel Aviv",
+      "url": "https://www.lefigaro.fr/international/israel-nouvelles-scenes-d-emeutes-d-extremistes-de-droite-a-tel-aviv-20261227",
+      "publishedAt": "2026-12-27T13:51:29.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/27/6b0b4954f1b35e8994d9d98f8108b164a05a0601b241b402cf6e1393b5d7bacb.jpg",
+      "photoCredit": "Nir Elias / REUTERS",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "aa264b45c67b",
+      "outletId": "tf1-info",
+      "headline": "Israël : manifestations violentes contre le gouvernement",
+      "url": "https://www.tf1info.fr/international/videos/video-israel-manifestations-violentes-contre-le-gouvernement-45107-2485052.html",
+      "publishedAt": "2026-12-27T13:30:17.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/israel-manifestations-violentes-contre-le-gouvernement-aaf18a-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "874c1a45fb82",
       "outletId": "le-monde",
       "headline": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
@@ -498,6 +522,16 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798376400000,
+      "end": 1798380000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 2
+      },
+      "total": 2
     }
   ],
   "summaries": {
