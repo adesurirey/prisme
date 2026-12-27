@@ -8,7 +8,7 @@ l'Édition quand les trois critères sont réunis —
 2. un flux RSS fonctionnel, vérifié avec un User-Agent de navigateur normal ;
 3. un Leaning sourcé selon la méthode ci-dessous (≥ 2 sources citées, désaccords écrits).
 
-À ce jour, **30 médias** y répondent (Marianne en est sortie le 2026-10-16 — voir son dossier et l'ADR-0021). La version typée de ce document est
+À ce jour, **29 médias** y répondent (Marianne en est sortie le 2026-10-16 et Slate.fr le 2026-12-27 — voir leurs dossiers et l'ADR-0021). La version typée de ce document est
 `packages/domain/src/outlets.ts`, importée par le pipeline et le site ; les deux doivent
 rester identiques (les tests du module font respecter les règles de preuve).
 
@@ -135,7 +135,7 @@ hebdomadaires du dimanche, magazine = presse magazine (classements ACPM 2025/202
 
 ---
 
-## Les 30 médias
+## Les 29 médias
 
 ### L'Obs — Gauche
 
@@ -460,6 +460,14 @@ mais les anciens items restent dans le flux ~5 mois (154 jours couverts au total
 **Paywall / TDM.** Gratuit : l'offre « Slate+ » (lancée en octobre 2016) vend des services
 et des contenus additionnels (podcasts, Transfert Club), les articles restent en accès
 libre. Pas de `tdmrep.json` (404).
+
+**Exclusion (2026-12-27, ADR-0021).** Slate.fr sort de l'Édition : depuis le 2026-12-06, son
+filtre anti-robots répond **403** au client HTTP du pipeline (`fetch` de Node) sur les runners
+GitHub — zéro contribution depuis. Sonde du 2026-12-27 sur 8 runners : 403 sur `slate.fr`
+comme sur `www.slate.fr`, quel que soit le User-Agent ; curl passe depuis les mêmes runners,
+mais changer de client pour franchir le filtre serait un contournement. Aucun autre flux
+exploitable sur le site. Le dossier ci-dessus et le Leaning sourcé sont conservés pour la
+réintégration, dès que `fetch` reçoit 200 en CI.
 
 ### franceinfo — Centre gauche
 
