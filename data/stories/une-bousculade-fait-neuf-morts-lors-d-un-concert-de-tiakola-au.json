@@ -6,6 +6,19 @@
   "storyDay": "2026-12-27",
   "articles": [
     {
+      "id": "b9307bf467c2",
+      "outletId": "le-figaro",
+      "headline": "Cameroun : au moins neuf morts dans une bousculade avant un concert du rappeur Tiakola",
+      "url": "https://www.lefigaro.fr/flash-actu/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227",
+      "publishedAt": "2026-12-27T04:27:18.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1296x828_crop/2026/12/27/e91e32dd6b8d0580cc6b29b9673f3e40ed31a830ae540fc8e5e1702a507083f3.png",
+      "photoCredit": "Capture écran/Le Figaro",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "e2bc5d1dee95",
       "outletId": "ouest-france",
       "headline": "Au Cameroun, un concert de Tiakola tourne une nouvelle fois au drame : une bousculade fait au moins neuf morts",
@@ -30,20 +43,10 @@
     }
   ],
   "topicId": "121fc43ec924",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798257600000,
-      "end": 1798261200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798261200000,
       "end": 1798264800000,
@@ -273,18 +276,34 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1798344000000,
+      "end": 1798347600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Au moins neuf personnes sont mortes samedi 26 décembre dans une bousculade au stade militaire de Yaoundé pour assister au concert du rappeur Tiakola.",
-      "Le concert a été annulé par l'artiste, qui avait déjà dû interrompre une représentation quelques jours plus tôt à Abidjan en raison de débordements similaires."
+      "Une bousculade a fait au moins neuf morts à Yaoundé samedi 26 décembre pour accéder au concert du rappeur Tiakola.",
+      "L'artiste a annulé sa représentation après ce drame, alors qu'il avait déjà dû interrompre un concert à Abidjan quelques jours plus tôt.",
+      "Le ministère de la Défense évoque de son côté un bilan d'au moins huit morts et plusieurs blessés au stade militaire, sans bilan officiel définitif."
+    ],
+    "droite": [
+      "Au moins neuf personnes ont perdu la vie dans une bousculade au Cameroun avant un concert du rappeur Tiakola.",
+      "Les mouvements de foule ont débuté aux alentours de 19H00 alors que des milliers de spectateurs essayaient d'accéder au site, selon un employé de l'organisation."
     ]
   },
   "differences": [
-    "Le camp du centre met l'accent sur le bilan tragique de la bousculade à Yaoundé et l'annulation de la représentation de Tiakola, tout en contextualisant l'événement avec les récents incidents survenus à Abidjan."
+    "Le camp centre contextualise le drame en rappelant l'annulation du concert et un incident similaire récent à Abidjan, tout en mentionnant l'incertitude du bilan officiel.",
+    "Le camp droite se focalise strictement sur les circonstances immédiates de la bousculade à Yaoundé en s'appuyant sur un témoignage de l'organisation."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-27T04:01:39.044Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-27T05:01:41.333Z"
 }
