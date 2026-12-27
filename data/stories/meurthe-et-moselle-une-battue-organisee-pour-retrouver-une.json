@@ -6,6 +6,19 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "7e39c25a4f27",
+      "outletId": "le-figaro",
+      "headline": "En Meurthe-et-Moselle, Joy, 15 ans, est toujours introuvable, la piste accidentelle «privilégiée»",
+      "url": "https://www.lefigaro.fr/faits-divers/en-meurthe-et-moselle-joy-15-ans-est-toujours-introuvable-la-piste-accidentelle-privilegiee-20261227",
+      "publishedAt": "2026-12-27T07:45:36.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/27/b895ceb0d736162afbd246994fcedd25cd5860f39945ac3d0635a0351331a7ca.jpg",
+      "photoCredit": "JEAN-CHRISTOPHE VERHAEGEN / AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "15ad7f395c5e",
       "outletId": "cnews",
       "headline": "L’hypothèse accidentelle privilégiée, un téléphone portable retrouvé... Ce que l'on sait de l'inquiétante disparition de Joy, 15 ans, en Meurthe-et-Moselle",
@@ -381,7 +394,7 @@
       "publishedAt": "2026-12-26T09:55:39.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/940x528_crop/2026/12/26/6c3c04031a0edc1f0084512fccb1c467209aaabae8923e5fec26652aaced4814.png",
       "photoCredit": "Capture d'écran Facebook Communauté de communes du Pays de Sânon.",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -760,6 +773,16 @@
     {
       "start": 1798351200000,
       "end": 1798354800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1798354800000,
+      "end": 1798358400000,
       "counts": {
         "gauche": 0,
         "centre": 0,
