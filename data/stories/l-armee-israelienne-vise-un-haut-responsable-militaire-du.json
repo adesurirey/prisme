@@ -6,6 +6,28 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "30bfc45662ba",
+      "outletId": "rfi",
+      "headline": "Liban: l'armée israélienne bombarde l'est du pays, le Hezbollah jure de poursuivre le combat",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261227-liban-l-arm%C3%A9e-isra%C3%A9lienne-bombarde-l-est-du-pays-le-hezbollah-jure-de-poursuivre-le-combat",
+      "publishedAt": "2026-12-27T22:27:26.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/1c84b252-0205-11f2-96ac-c96e65c7c051/w:1024/p:16x9/AFP-20261227-AA-27122026-3100449-v1-HighRes-IsraeliArmyBombsBuildingInLebanonIt.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "1e937b823207",
+      "outletId": "franceinfo",
+      "headline": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant tué par une frappe israélienne",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_8346281.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-27T22:04:09.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/W5d_TZBQnm8ZMwB04G6VvLucsUU/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/27/6b315fbb36e98267334051.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "58d46810cac7",
       "outletId": "le-figaro",
       "headline": "Liban : le Hezbollah jure de poursuivre le combat après la mort de son chef militaire",
@@ -13,7 +35,7 @@
       "publishedAt": "2026-12-27T21:38:44.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/27/db57456a97d6a0077d8202c427d1845340dc1dd91c23cf3d848054adaa80e1a2.jpg",
       "photoCredit": "Mohamed Azakir / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -30,6 +52,17 @@
       "kind": "news",
       "section": "world",
       "everFrontPage": true
+    },
+    {
+      "id": "84575f410f3a",
+      "outletId": "europe-1",
+      "headline": "Liban : le Hezbollah met en garde après la mort de son commandant",
+      "url": "https://www.europe1.fr/international/liban-le-hezbollah-met-en-garde-apres-la-mort-de-son-commandant-1264303?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-27T17:05:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/27/17/afp_20261227_e3fu26b_v1_highres_lebanonpoliticsprotesthezbollah_1_6b31369e0fe5c.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
     },
     {
       "id": "e0ae5b414a3b",
@@ -567,9 +600,9 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 0
+        "droite": 1
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1798394400000,
@@ -610,6 +643,16 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798408800000,
+      "end": 1798412400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
