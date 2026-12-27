@@ -1,10 +1,21 @@
 {
   "id": "d2d2731c0424",
   "slug": "trois-drones-sont-detectes-en-moldavie-entrainant-la-fermeture",
-  "title": "Trois drones sont détectés en Moldavie, entraînant la fermeture d'une partie de l'espace aérien",
+  "title": "Trois drones détectés en Moldavie entraînent la fermeture partielle de l'espace aérien",
   "createdAt": "2026-12-27T12:01:44.023Z",
   "storyDay": "2026-12-27",
   "articles": [
+    {
+      "id": "036878fd14b2",
+      "outletId": "le-parisien",
+      "headline": "Moldavie : trois drones « ressemblent » à des appareils russes détectés depuis l’Ukraine, une partie de l’espace aérien brièvement fermé",
+      "url": "https://www.leparisien.fr/international/ukraine/moldavie-trois-drones-ressemblent-a-des-appareils-russes-detectes-depuis-lukraine-une-partie-de-lespace-aerien-brievement-ferme-27-12-2026-5XRBMW3WZVG5ZIUT2ZJZJUJ7SE.php",
+      "publishedAt": "2026-12-27T13:01:40.310Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "e1cac17d6687",
       "outletId": "ouest-france",
@@ -36,37 +47,17 @@
       "publishedAt": "2026-12-27T11:00:56.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/27/d8e79a308a7f883dcc1a5010b8e94dfc75a64777a7bbabe2953f3a0c8548ab1d.jpg",
       "photoCredit": "OLEKSANDR GIMANOV / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
     }
   ],
   "topicId": "d2d2731c0424",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798286400000,
-      "end": 1798290000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798290000000,
-      "end": 1798293600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798293600000,
       "end": 1798297200000,
@@ -286,28 +277,49 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1798372800000,
+      "end": 1798376400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798376400000,
+      "end": 1798380000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La fermeture temporaire de l'espace aérien dans le nord de la Moldavie a été ordonnée ce dimanche à la suite de la détection de trois engins volants.",
-      "Les autorités moldaves estiment que des débris découverts sur place présentent de fortes similitudes avec les drones d'attaque russes Geran, inspirés du modèle iranien Shahed."
+      "La détection de trois objets volants non identifiés a provoqué la suspension temporaire d'une portion de l'espace aérien moldave.",
+      "franceinfo rapporte que des débris découverts sur place présentent de fortes similitudes avec le modèle d'attaque russe Geran, inspiré de la technologie iranienne Shahed."
     ],
     "centre": [
-      "L'espace aérien du nord de la moldavie a été brièvement fermé pendant une quinzaine de minutes ce dimanche 27 décembre.",
-      "Cette interruption du trafic aérien fait suite à la détection de deux drones en provenance de l'Ukraine voisine, pays en conflit avec la Russie."
+      "Une zone aérienne septentrionale a été bouclée durant un quart d'heure à la suite du signalement de trois appareils suspectés d'être d'origine russe.",
+      "Les autorités locales évoquent des engins rappelant des équipements employés par Moscou en provenance du territoire ukrainien voisin.",
+      "Ouest-France précise par ailleurs que la Moldavie est un pays membre de l'Otan."
     ],
     "droite": [
-      "Trois drones ont été repérés en Moldavie, entraînant une fermeture de courte durée d'une portion de l'espace aérien national.",
-      "Le Figaro rappelle que plus de 120 incidents impliquant des missiles ou des drones ont été recensés depuis le début du conflit ukrainien, dont 20 pour le seul mois de novembre."
+      "L'espace aérien moldave a connu une interruption momentanée après l'apparition de trois drones assimilés à des matériels militaires russes.",
+      "Le Figaro souligne la récurrence de ces incidents en recensant plus de cent vingt violations similaires depuis le commencement du conflit ukrainien, dont vingt sur la seule période de novembre."
     ]
   },
   "differences": [
-    "Le camp gauche met en avant l'origine technique des engins en citant le type de drone russe suspecté par les autorités.",
-    "Le camp centre se focalise sur la chronologie précise de l'incident et la brève durée de la fermeture aérienne liée au voisinage ukrainien.",
-    "Le camp droite contextualise l'événement en dressant un bilan chiffré des incidents aériens répétés enregistrés depuis le début de la guerre en Ukraine."
+    "Le camp gauche privilégie l'analyse technique des débris retrouvés en citant précisément le type d'appareil mentionné par les autorités.",
+    "Le camp centre adopte une approche chronologique factuelle en insistant sur la brève durée de la fermeture et sur la localisation géographique des engins.",
+    "Le camp droite élargit la perspective historique en replaçant cet événement dans une série statistique globale d'incidents enregistrés depuis le début de la guerre."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-27T12:01:44.023Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-27T13:01:40.310Z"
 }

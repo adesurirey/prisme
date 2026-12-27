@@ -1,10 +1,21 @@
 {
   "id": "e974ec3e16e9",
   "slug": "le-cycliste-kevin-geniets-agresse-par-un-automobiliste-lors-d",
-  "title": "Le cycliste Kevin Geniets agressé par un automobiliste lors d'un entraînement",
+  "title": "Le cycliste Kevin Geniets est agressé par un automobiliste lors d'un entraînement",
   "createdAt": "2026-12-26T22:01:42.194Z",
   "storyDay": "2026-12-26",
   "articles": [
+    {
+      "id": "a7ec2d314e65",
+      "outletId": "franceinfo",
+      "headline": "Le coureur de la Groupama-FDJ United Kevin Geniets agressé par un automobiliste lors d’une sortie sur route",
+      "url": "https://www.franceinfo.fr/sports/cyclisme/le-coureur-de-la-groupama-fdj-united-kevin-geniets-violemment-agresse-par-un-automobiliste-lors-d-une-sortie-sur-route_8345987.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-27T11:54:45.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/qJq4Fo7chVxgdw5EhJQ_dOVuyKg/0x5:1024x581/432x243/filters:format(jpg)/2026/12/27/6b30f68b46a02438460207.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
     {
       "id": "cd637da770f4",
       "outletId": "le-figaro",
@@ -43,40 +54,10 @@
     }
   ],
   "topicId": "e974ec3e16e9",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798275600000,
-      "end": 1798279200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798279200000,
-      "end": 1798282800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798282800000,
-      "end": 1798286400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798286400000,
       "end": 1798290000000,
@@ -286,25 +267,60 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798362000000,
+      "end": 1798365600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798365600000,
+      "end": 1798369200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798369200000,
+      "end": 1798372800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Le cycliste Kevin Geniets a subi une agression physique de la part d'un automobiliste lors d'une sortie sur route.",
+      "Le coureur de 29 ans a publié un cliché sur son compte Instagram montrant ses blessures consécutives à l'altercation.",
+      "L'athlète luxembourgeois a profité de cette publication pour exhorter les usagers de la route à davantage de vigilance et de respect envers les cyclistes."
+    ],
     "centre": [
-      "Le cycliste Kevin Geniets a subi une agression physique de la part d'un automobiliste pendant son entraînement samedi.",
-      "Le coureur de l'équipe Groupama-FDJ a publié sur Instagram une image montrant son visage ensanglanté.",
-      "La victime a lancé un appel au «respect» et à la «patience» sur la route à la suite de cet incident."
+      "Le cycliste Kevin Geniets a été pris à partie et frappé par un automobiliste alors qu'il effectuait une session d'entraînement.",
+      "L'athlète de l'équipe Groupama-FDJ a relayé une image de son visage ensanglanté sur les réseaux sociaux.",
+      "Le sportif a déclaré « Les cyclistes sont aussi des êtres humains » et a plaidé pour le respect et la prudence sur la voie publique."
     ],
     "droite": [
-      "Le coureur professionnel Kevin Geniets a été victime d'une agression violente de la part d'un automobiliste lors d'une séance d'entraînement ce samedi.",
-      "Le triple champion du Luxembourg a rappelé que «les cyclistes sont aussi des êtres humains» après avoir été agressé.",
-      "L'athlète insiste sur l'importance du «respect» et de la «patience» envers les usagers du vélo."
+      "Le coureur professionnel Kevin Geniets a été agressé physiquement par un conducteur lors d'une séance d'entraînement ce samedi.",
+      "Le sportif a partagé une image de ses blessures après l'agression et a réclamé du « respect » ainsi que de la « patience » sur les routes."
     ]
   },
   "differences": [
-    "Le camp centre met en avant le contexte sportif en nommant l'équipe Groupama-FDJ et détaille les canaux de communication de l'athlète avec la publication de sa photo.",
-    "Le camp droite insiste sur le statut de triple champion du Luxembourg du coureur et valorise sa citation appelant à la dignité des cyclistes."
+    "La gauche met l'accent sur l'appel à la vigilance partagé par le sportif après l'incident survenu sur route.",
+    "Le centre insiste sur la citation directe du coureur affirmant que les cyclistes sont des êtres humains tout en détaillant l'agression.",
+    "La droite privilégie un angle centré sur la citation du champion appelant à la patience et au respect face aux comportements routiers."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-27T09:01:37.135Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-27T13:01:40.310Z"
 }
