@@ -6,6 +6,27 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "9999876ecf5a",
+      "outletId": "tf1-info",
+      "headline": "Somme : touché par un tir, un adolescent de 17 ans décède lors d'une partie de chasse",
+      "url": "https://www.tf1info.fr/justice-faits-divers/somme-touche-par-un-tir-un-adolescent-de-17-ans-decede-lors-d-une-partie-de-chasse-2485032.html",
+      "publishedAt": "2026-12-27T11:54:37.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/720/480/chasseurs-foret-66514c-1@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "3fdfb20675bb",
+      "outletId": "liberation",
+      "headline": "Un adolescent de 17 ans meurt d’un accident de chasse dans la Somme",
+      "url": "https://www.liberation.fr/societe/police-justice/un-adolescent-de-17-ans-meurt-dun-accident-de-chasse-dans-la-somme-20261227_NKAC7ARU5ZEGRMDGRRZVASUDXY/",
+      "publishedAt": "2026-12-27T11:16:25.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "7b99f04e875a",
       "outletId": "le-monde",
       "headline": "Dans la Somme, un mineur trouve la mort lors d’une partie de chasse ; une enquête a été ouverte",
@@ -78,20 +99,10 @@
     }
   ],
   "topicId": "090de29c1f19",
-  "titledArticleCount": 5,
+  "titledArticleCount": 8,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798282800000,
-      "end": 1798286400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798286400000,
       "end": 1798290000000,
@@ -321,33 +332,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798369200000,
+      "end": 1798372800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Un adolescent de 17 ans a perdu la vie ce samedi 26 décembre au cours d'une sortie de chasse.",
-      "Le drame s'est déroulé dans la matinée sur la commune de Cannessières, localisée près d'Oisement dans le département de la Somme.",
-      "Les équipes de secours dépêchées sur place, notamment les pompiers, n'ont pas réussi à ranimer la victime.",
-      "Une enquête judiciaire a été ouverte pour faire la lumière sur les circonstances exactes de cet événement."
+      "Un adolescent de 17 ans a perdu la vie ce samedi matin lors d'une partie de chasse à Cannessières, dans la Somme.",
+      "Le drame s'est déroulé dans une cabane de chasse et la thèse accidentelle est privilégiée par les enquêteurs.",
+      "Selon le porte-parole de la Fédération des chasseurs de la Somme, la victime aurait été atteinte par le tir d'un fusil chargé tombé au sol."
     ],
     "centre": [
-      "Un jeune chasseur âgé de 17 ans est décédé lors d'une partie de chasse en famille organisée un samedi matin dans la Somme.",
-      "L'accident mortel s'est produit précisément à Cannessières, près d'Oisement.",
-      "D'après les premiers éléments rapportés par BFMTV et Le Parisien, le jeune homme aurait été mortellement touché par un tir provoqué par la chute accidentelle d'une arme chargée.",
-      "Les sapeurs-pompiers intervenus sur les lieux n'ont pu réanimer l'adolescent, et une enquête a été ouverte pour déterminer les faits."
+      "Un jeune homme de 17 ans est décédé samedi 26 décembre dans la Somme au cours d'une sortie de chasse en famille.",
+      "L'accident s'est produit à Cannessières, près d'Oisemont, malgré l'intervention rapide des pompiers qui n'ont pu ranimer la victime.",
+      "Les premiers éléments indiquent qu'une arme chargée aurait chuté, provoquant le tir mortel, et une enquête a été ouverte pour préciser les faits."
     ],
     "droite": [
-      "Un adolescent de 17 ans est décédé ce samedi lors d'une partie de chasse organisée dans le département de la Somme.",
-      "Le Figaro précise que le jeune homme aurait été mortellement atteint par un tir accidentel déclenché par la chute d'une arme.",
-      "Les autorités compétentes ont ouvert une enquête afin de clarifier les circonstances précises de ce drame."
+      "Un mineur de 17 ans est décédé samedi matin dans la Somme à la suite d'un accident survenu pendant une partie de chasse.",
+      "Le drame a eu lieu à Cannessières et aurait été déclenché par la chute fortuite d'une arme à feu.",
+      "Une enquête judiciaire a été ouverte afin d'établir les circonstances exactes de cet événement."
     ]
   },
   "differences": [
-    "Le camp gauche se focalise strictement sur le bilan humain et le lieu de l'intervention des secours sans s'avancer sur la cause précise du tir.",
-    "Le camp centre apporte des précisions contextuelles supplémentaires en mentionnant le cadre familial de la partie de chasse et l'hypothèse de la chute de l'arme.",
-    "Le camp droite met directement en avant l'hypothèse technique de l'arme tombée à l'origine du tir fatal."
+    "La gauche met en avant les précisions de la Fédération des chasseurs concernant l'hypothèse d'une chute d'arme chargée.",
+    "Le centre insiste sur le contexte familial du drame et l'intervention infructueuse des secours dépêchés sur place.",
+    "La droite adopte un compte-rendu factuel axé sur l'ouverture de l'enquête et la cause accidentelle liée à la chute d'une arme."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-27T10:01:52.000Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-27T12:01:44.023Z"
 }
