@@ -6,13 +6,26 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "7b99f04e875a",
+      "outletId": "le-monde",
+      "headline": "Dans la Somme, un mineur trouve la mort lors d’une partie de chasse ; une enquête a été ouverte",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html",
+      "publishedAt": "2026-12-27T10:34:55.000Z",
+      "imageUrl": "https://img.lemde.fr/2024/10/24/375/0/2250/1125/644/322/60/0/4e171be_1729786778722-frame-159.jpg",
+      "photoCredit": "« LE MONDE » D’APRÈS ISTOCK",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "480a94534952",
       "outletId": "ouest-france",
       "headline": "Un homme de 17 ans meurt lors d’une sortie de chasse dans la Somme, une enquête ouverte",
       "url": "https://www.ouest-france.fr/societe/faits-divers/un-homme-de-17-ans-meurt-lors-dune-sortie-de-chasse-dans-la-somme-une-enquete-ouverte-7a6f57f0-01d8-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-27T09:44:20.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODYzNDVlNzBlZTY1YjJiNGY0NWI5ZTUwMDM5ZDkxYWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0ded424d0d32b43150f4674573b3cc460b04558c6eb38badc82ff7be7f067650",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -36,7 +49,7 @@
       "publishedAt": "2026-12-27T07:41:35.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/27/270eb5aab04dc8b994d8e833950ffd8f7f18ee90614853c6ff61557b45a5c224.jpg",
       "photoCredit": "Jean-Christophe MARMARA / Le Figaro",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -69,16 +82,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798279200000,
-      "end": 1798282800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798282800000,
       "end": 1798286400000,
@@ -305,6 +308,16 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798365600000,
+      "end": 1798369200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
         "droite": 0
       },
       "total": 1
