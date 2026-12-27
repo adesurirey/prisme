@@ -9,9 +9,11 @@ import PrismeMark from './PrismeMark';
  * @prisme/domain), with its Photo credit line as the hover title; nothing
  * displayable draws the placeholder.
  *
- * Static fallback (issue #6): the page is never hydrated, so a dead hotlink
- * cannot be handled in JS. The placeholder shape sits behind the image and
- * shows through when it fails to load — the row keeps its form.
+ * Static fallback (issue #6): most images are never hydrated, so a dead
+ * hotlink cannot be handled in React. The placeholder shape sits behind the
+ * image, and an inline script (image-fallback.js, keyed on
+ * `data-story-image`) hides the image when it fails to load — the row keeps
+ * its form, without the browser's broken-image icon.
  */
 export default function StoryImage({
   image,
@@ -46,6 +48,7 @@ export default function StoryImage({
         <PlaceholderMark />
       </span>
       <img
+        data-story-image=""
         src={image.url}
         alt=""
         title={image.credit}
