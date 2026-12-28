@@ -6,6 +6,17 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "c8440ccf916b",
+      "outletId": "humanite",
+      "headline": "Cuba « est une nation de paix », rappelle le ministre des Affaires étrangères cubain, Bruno Rodriguez Parrilla",
+      "url": "https://www.humanite.fr/-/-/cuba-est-une-nation-de-paix-rappelle-le-ministre-des-affaires-etrangeres-cubain-bruno-rodriguez-parrilla",
+      "publishedAt": "2026-12-28T08:42:29.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "4cb56dec979d",
       "outletId": "huffpost",
       "headline": "Trump menace de lancer une offensive contre Cuba, les démocrates (et pas que) expriment leur colère",
@@ -114,7 +125,7 @@
       "publishedAt": "2026-12-28T01:07:18.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/28/56c1c1468d6e0b73fdd83e14ba54772c2c562bbfd3f4562f26de1c0001c06afb.jpg",
       "photoCredit": "Luisa Gonzalez / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -196,7 +207,7 @@
       "publishedAt": "2026-12-27T22:01:06.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1897_crop/2026/12/27/ef6e974d9dbcb9b69ecb66789d38cdfd99fbe8ce232d60b23a34387351c510d9.jpg",
       "photoCredit": "YAMIL LAGE / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -783,6 +794,26 @@
         "droite": 1
       },
       "total": 4
+    },
+    {
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798444800000,
+      "end": 1798448400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {

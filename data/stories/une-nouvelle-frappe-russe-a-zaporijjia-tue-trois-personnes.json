@@ -6,6 +6,29 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "b8ce2cd377f1",
+      "outletId": "franceinfo",
+      "headline": "En Ukraine, trois morts dans une frappe russe à Zaporijjia",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia_8346758.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-28T07:54:54.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/ctvqI3PsKpNWeF11P4bjtac9vNk/0x448:4300x2867/432x243/filters:format(jpg)/2026/12/28/6b3215968a130362934747.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "fd9cfcfa5755",
+      "outletId": "20-minutes",
+      "headline": "EN DIRECT Guerre en Ukraine : Trois morts dans une frappe russe à Zaporijjia...",
+      "url": "https://www.20minutes.fr/monde/russie/4272372-20261228-direct-guerre-ukraine-trois-morts-frappe-russe-zaporijjia?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-28T07:50:35.000Z",
+      "imageUrl": "https://img.20mn.fr/twisg7p_Qn2tAx71NLFU1yk/1200x768_27-decembre-2026-kiev-oblast-de-kiev-ukraine-des-pompiers-travaillent-dans-un-immeuble-residentiel-de-plusieurs-etages-endommage-par-une-frappe-de-drone-russe-dans-le-district-de-desnianskyi-a-kiev-la-frappe-a-provoque-un-incendie-et-endommage-la-facade-du-batiment-image-de-credit-nikos-kanistras-zuma-press-wire-20261227-zip-k201-006-zeus-2612271953",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "0d01dcc40c31",
       "outletId": "cnews",
       "headline": "Guerre en Ukraine : trois morts dans une frappe russe à Zaporijjia",
@@ -64,20 +87,10 @@
     }
   ],
   "topicId": "b3c5c99f90cb",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798354800000,
-      "end": 1798358400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798358400000,
       "end": 1798362000000,
@@ -307,28 +320,41 @@
         "droite": 2
       },
       "total": 3
+    },
+    {
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Une frappe nocturne sur la ville de Zaporijia a fait trois victimes selon un bilan fourni par Mykhaïlo Semikine.",
-      "Les équipes de secours ont fouillé les décombres pour retrouver les corps après la destruction d'habitations."
+      "Une frappe nocturne russe a touché la ville de Zaporijjia, provoquant la mort de trois personnes.",
+      "Le bombardement a détruit une habitation et endommagé plusieurs autres, déclenchant un incendie maîtrisé par la suite.",
+      "Les secours locaux ont extrait les corps de trois victimes des décombres selon les informations confirmées par les autorités régionales."
     ],
     "centre": [
-      "Une frappe aérienne russe a touché Zaporijia durant la nuit, entraînant la mort de trois personnes et détruisant des maisons.",
-      "La ville ukrainienne subit régulièrement des bombardements en raison de sa proximité avec la ligne de front."
+      "Un bombardement russe nocturne a causé la mort de trois individus à Zaporijjia, dans le sud ukrainien.",
+      "L'attaque aérienne a détruit et endommagé plusieurs habitations tout en provoquant un incendie d'après les rapports de terrain.",
+      "Les équipes d'intervention ont découvert deux corps supplémentaires sous les décombres après une première victime identifiée."
     ],
     "droite": [
-      "Un bombardement nocturne imputé à la Russie à Zaporijia a provoqué la mort de trois habitants et détruit entièrement une maison dans le quartier de Dniprovsky.",
-      "Les autorités locales confirment la découverte de corps sous les décombres tandis que la commune reste quotidiennement ciblée à cause de sa proximité avec le front."
+      "Une frappe nocturne menée par la Russie a fait au moins trois morts dans la ville de Zaporijjia au cours du week-end.",
+      "Le gouverneur par intérim Mykhaïlo Semikine a précisé que les secours ont découvert les corps sous les décombres dans le quartier de Dniprovsky.",
+      "Les médias de droite soulignent que cette agglomération de 700000 habitants subit des bombardements constants en raison de sa proximité avec la ligne de front."
     ]
   },
   "differences": [
-    "La gauche se concentre exclusivement sur les détails opérationnels des secours et l'identification des victimes par les autorités régionales.",
-    "Le centre livre un compte-rendu synthétique de l'attaque en soulignant le contexte sécuritaire difficile de la ville.",
-    "La droite détaille précisément les dégâts matériels et la localisation géographique de la frappe par rapport aux positions russes."
+    "La gauche se limite strictement au bilan humain immédiat de trois morts et aux dégâts matériels recensés lors de l'attaque nocturne.",
+    "Le centre livre un compte rendu factuel direct en privilégiant le déroulement chronologique des secours et la découverte des corps sans commentaires géopolitiques.",
+    "La droite contextualise l'événement en détaillant la situation géographique de Zaporijjia, la proximité du front et l'intensité des bombardements réguliers subis par la population."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-28T08:01:38.320Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-28T09:01:46.543Z"
 }

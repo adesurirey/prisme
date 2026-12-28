@@ -1,10 +1,22 @@
 {
   "id": "d3ac7c31cf06",
   "slug": "donald-trump-designe-la-banque-centrale-americaine-comme-le",
-  "title": "Donald Trump désigne la Banque centrale américaine comme le plus dangereux ennemi des États-Unis",
+  "title": "Donald Trump qualifie la Réserve fédérale américaine d'ennemi pire que la Chine ou la Russie",
   "createdAt": "2026-12-28T01:01:31.813Z",
   "storyDay": "2026-12-28",
   "articles": [
+    {
+      "id": "0ec5d92c666f",
+      "outletId": "20-minutes",
+      "headline": "Pour Trump, le pire ennemi des Etats-Unis n’est ni la Russie, ni la Chine, mais sa propre banque centrale",
+      "url": "https://www.20minutes.fr/monde/etats-unis/4272364-20261228-trump-pire-ennemi-etats-unis-russie-chine-propre-banque-centrale?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-28T06:39:11.000Z",
+      "imageUrl": "https://img.20mn.fr/qin-3w5hSQSf8c0hGhm5zik/1200x768_le-president-donald-trump-participe-a-un-appel-avec-des-militaires-au-domaine-de-mar-a-lago-a-palm-beach-en-floride-le-jeudi-24-decembre-2026-ap-photo-jacquelyn-martin-flpu592-26358833896783-2612250011",
+      "frontPage": true,
+      "kind": "opinion",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "a23b08bb5749",
       "outletId": "bfmtv",
@@ -42,20 +54,10 @@
     }
   ],
   "topicId": "d3ac7c31cf06",
-  "titledArticleCount": 3,
-  "section": "economy",
+  "titledArticleCount": 4,
+  "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798351200000,
-      "end": 1798354800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798354800000,
       "end": 1798358400000,
@@ -285,23 +287,39 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798437600000,
+      "end": 1798441200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Donald Trump désigne sa propre banque centrale comme le pire adversaire des États-Unis, devançant la Russie et la Chine.",
+      "Le chef de l'État s'attaque régulièrement à cette institution financière indépendante qui lui oppose de la résistance."
+    ],
     "centre": [
-      "Donald Trump qualifie la Réserve fédérale américaine de plus dangereux ennemi des États-Unis, surpassant selon lui la Chine et la Russie.",
-      "Le locataire de la Maison-Blanche critique la politique de l'institution, qui a augmenté ses taux directeurs à deux reprises en 2026 en opposition à sa volonté."
+      "Donald Trump qualifie la Réserve fédérale de « plus grand et plus dangereux ennemi » du pays, dépassant la Chine et la Russie.",
+      "L'institution a augmenté ses taux directeurs à deux reprises en 2026 en opposition aux souhaits du président américain.",
+      "Le dirigeant tente d'exercer une influence sur les choix de politique monétaire de la Fed depuis son accession à son second mandat."
     ],
     "droite": [
       "Donald Trump qualifie la Fed d'« ennemi » pire que la Russie ou la Chine.",
-      "Le président cherche à influencer la politique monétaire de la banque centrale depuis le début de son second mandat."
+      "Le président cherche à influencer les orientations de politique monétaire de l'institution depuis le début de son second mandat."
     ]
   },
   "differences": [
-    "Les médias du centre exposent la confrontation directe entre le président américain et la banque centrale en soulignant l'argument des taux directeurs.",
-    "Le média de droite se concentre sur la qualification choc de la Fed par Donald Trump et l'historique des pressions exercées sur l'institution depuis le début de son second mandat."
+    "Le camp gauche analyse la situation au travers d'une tribune critique en insistant sur l'indépendance de l'institution face aux attaques présidentielles.",
+    "Le camp centre adopte une approche factuelle en combinant les déclarations présidentielles avec le contexte des hausses de taux directeurs de 2026.",
+    "Le camp droite se focalise strictement sur les propos présidentiels et sur la volonté de peser dans les choix de politique monétaire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-28T06:01:35.656Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-28T09:01:46.543Z"
 }

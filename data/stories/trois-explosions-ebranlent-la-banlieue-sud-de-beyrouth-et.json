@@ -1,10 +1,21 @@
 {
   "id": "bb70db4742a6",
   "slug": "trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-et",
-  "title": "Trois explosions ébranlent la banlieue sud de Beyrouth et provoquent un incendie",
+  "title": "Trois explosions secouent la banlieue de Beyrouth, le Hezbollah évoque un accident",
   "createdAt": "2026-12-28T05:01:57.221Z",
   "storyDay": "2026-12-28",
   "articles": [
+    {
+      "id": "4dccb0655cfa",
+      "outletId": "bfmtv",
+      "headline": "Liban: explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+      "url": "https://www.bfmtv.com/international/moyen-orient/video-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel_VN-202612280174.html",
+      "publishedAt": "2026-12-28T08:36:07.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/NgtzPCajVlRqDWvlWvJE3RzGvWE=/0x0:1280x720/800x0/images/Liban-explosions-au-sud-de-Beyrouth-le-Hezbollah-invoque-un-accident-industriel-2407869.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "51de94458dbc",
       "outletId": "franceinfo",
@@ -86,30 +97,10 @@
     }
   ],
   "topicId": "bb70db4742a6",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798354800000,
-      "end": 1798358400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798358400000,
-      "end": 1798362000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798362000000,
       "end": 1798365600000,
@@ -329,25 +320,50 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798444800000,
+      "end": 1798448400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Trois puissantes explosions ont retenti tôt lundi dans la banlieue sud de Beyrouth, un immeuble prenant feu.",
+      "Le mouvement islamiste Hezbollah a affirmé qu'il s'agissait d'un accident industriel et non d'une attaque.",
+      "L'armée israélienne a formellement démenti avoir mené des frappes aériennes sur la capitale libanaise."
+    ],
     "centre": [
-      "Trois puissantes détonations ont retenti tôt le matin dans la banlieue sud de Beyrouth, un bastion du Hezbollah.",
-      "Le mouvement pro-iranien a attribué ces déflagrations à un accident industriel survenu dans une usine de chaussures.",
-      "L'armée israélienne a formellement démenti toute frappe aérienne ou intervention dans la capitale libanaise.",
-      "Des routes importantes ont été bloquées par le Hezbollah, provoquant confusion et inquiétude après des rumeurs initiales."
+      "La banlieue sud de Beyrouth a été secouée par trois explosions matinales suivies du blocage de routes stratégiques par le Hezbollah.",
+      "Le mouvement pro-iranien a attribué l'incident à une réaction chimique survenue dans une usine de chaussures.",
+      "Les autorités militaires israéliennes ainsi que des sources locales ont exclu toute frappe ou tout assassinat ciblés."
     ],
     "droite": [
-      "La banlieue sud de Beyrouth a été secouée par trois explosions qui ont provoqué l'incendie d'un immeuble.",
-      "Un député libanais membre du Hezbollah a expliqué que l'incident résultait d'une réaction chimique dans une usine de chaussures."
+      "Trois explosions majeures ont provoqué un incendie dans un immeuble de la banlieue sud de Beyrouth.",
+      "Le député Ibrahim Moussaoui, affilié au Hezbollah, a imputé le sinistre à une réaction chimique dans une usine de chaussures."
     ]
   },
   "differences": [
-    "Les médias du centre adoptent un format de suivi en direct pour décrire la confusion générale, les blocages routiers et les démentis officiels.",
-    "Les médias de droite se concentrent sur les dégâts matériels immédiats et relaient directement la version officielle d'un élu concernant l'usine de chaussures."
+    "La gauche insiste sur le contexte sécuritaire en rappelant explicitement le démenti de l'armée israélienne au lendemain de frappes ciblées.",
+    "Le centre livre un récit factuel et standardisé des événements en soulignant les perturbations de circulation dans la capitale libanaise.",
+    "La droite se focalise sur les déclarations institutionnelles locales en citant nommément un responsable politique du Hezbollah pour expliquer l'origine chimique des déflagrations."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-28T06:01:35.656Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-28T09:01:46.543Z"
 }
