@@ -6,6 +6,17 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "0f3cce111f06",
+      "outletId": "europe-1",
+      "headline": "Japon : le meurtrier de 19 handicapés mentaux exécuté par pendaison",
+      "url": "https://www.europe1.fr/international/japon-le-meurtrier-de-19-handicapes-mentaux-execute-par-pendaison-1264483?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-28T09:06:34.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Drapeaux/japon_credits_charly_triballeau_afp_69cb99d3e10ec.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "8ca4dc6d7bd3",
       "outletId": "tf1-info",
       "headline": "\"J'ai ordonné l'exécution après mûre réflexion\" : le Japon annonce la pendaison de deux condamnés à mort",
@@ -40,20 +51,10 @@
     }
   ],
   "topicId": "a130dc40bf4f",
-  "titledArticleCount": 3,
-  "section": "world",
+  "titledArticleCount": 4,
+  "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798362000000,
-      "end": 1798365600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798365600000,
       "end": 1798369200000,
@@ -283,23 +284,35 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798448400000,
+      "end": 1798452000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Japon a procédé à la pendaison de deux condamnés à mort.",
-      "Parmi les suppliciés figure Satoshi Uematsu, condamné en 2020 pour le meurtre de 19 résidents d'un établissement pour handicapés mentaux en 2016."
+      "Le Japon a procédé à la pendaison de deux condamnés à mort, dont Satoshi Uematsu.",
+      "Satoshi Uematsu avait été condamné en 2020 pour le meurtre de 19 résidents handicapés mentaux dans un établissement en 2016."
     ],
     "droite": [
-      "Deux prisonniers condamnés à mort ont été exécutés par pendaison sur décision du ministère de la Justice.",
-      "Cette pendaison inclut Satoshi Uematsu, responsable de l'assassinat de 19 personnes handicapées mentales à Sagamihara en 2016, constituant la deuxième et la troisième exécution de l'année 2026 sur l'archipel."
+      "Le Japon a exécuté par pendaison deux condamnés à mort, incluant l'auteur du massacre de Sagamihara en 2016.",
+      "Satoshi Uematsu avait tué 19 personnes en situation de handicap mental dans une résidence spécialisée.",
+      "Cette mesure constitue la seconde série d'exécutions sous le mandat de la Première ministre Sanae Takaichi."
     ]
   },
   "differences": [
-    "Le camp gauche se focalise spécifiquement sur le profil des criminels exécutés, notamment Satoshi Uematsu et la tuerie de l'établissement pour handicapés mentaux.",
-    "Le camp droite détaille le contexte pénal des exécutions en précisant qu'il s'agit des deuxième et troisième mises à mort de l'année 2026 et rappelle l'impact national de la tuerie de Sagamihara."
+    "Le camp gauche privilégie un rappel factuel et sobre du profil des condamnés et du bilan de la tuerie.",
+    "Le camp centre contextualise la décision en rappelant la position singulière du Japon au sein du G7 concernant la peine capitale.",
+    "Le camp droite insiste sur le contexte politique et sécuritaire des exécutions, mentionnant l'exécutif en place et l'impact de ce drame sur la société nippone."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-28T09:01:46.543Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-28T10:02:02.997Z"
 }
