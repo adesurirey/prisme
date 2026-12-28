@@ -1,10 +1,21 @@
 {
   "id": "0a56a35a7a26",
   "slug": "un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres",
-  "title": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres",
+  "title": "Un nouveau foyer de grippe aviaire est détecté dans les Deux-Sèvres et la France perd son statut indemne",
   "createdAt": "2026-12-28T13:01:36.314Z",
   "storyDay": "2026-12-28",
   "articles": [
+    {
+      "id": "1214b7bb8384",
+      "outletId": "bfmtv",
+      "headline": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son \"statut indemne\"",
+      "url": "https://www.bfmtv.com/animaux/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_AD-202612280298.html",
+      "publishedAt": "2026-12-28T13:01:39.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lRTpSI3lSJFSG3UU755HmCgkNKc=/0x39:768x471/800x0/images/La-France-ne-compte-plus-aucun-foyer-de-grippe-aviaire-dans-ses-elevages-de-volailles-a-affirme-jeudi-la-ministre-de-l-Agriculture-Annie-Genevard-mais-le-niveau-de-risque-reste-eleve-2406923.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
     {
       "id": "65f01d07afef",
       "outletId": "le-parisien",
@@ -13,6 +24,17 @@
       "publishedAt": "2026-12-28T13:01:36.314Z",
       "frontPage": false,
       "datedAtCollection": true,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "5fa192b5f140",
+      "outletId": "la-croix",
+      "headline": "Grippe aviaire : la France perd son « statut indemne » après la détection d’un nouveau foyer",
+      "url": "https://www.la-croix.com/economie/grippe-aviaire-la-france-perd-son-statut-indemne-apres-la-detection-d-un-nouveau-foyer-20261228",
+      "publishedAt": "2026-12-28T11:33:24.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/28/2623371-un-nouveau-foyer-de-grippe-aviaire-a-ete-detecte-a.jpg",
+      "frontPage": false,
       "kind": "news",
       "section": "science"
     },
@@ -29,7 +51,7 @@
     }
   ],
   "topicId": "0a56a35a7a26",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "science",
   "everInEdition": true,
   "activity": [
@@ -248,10 +270,10 @@
       "end": 1798459200000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1798459200000,
@@ -268,29 +290,29 @@
       "end": 1798466400000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "centre": [
-      "Un nouveau foyer de grippe aviaire a été découvert dans les Deux-Sèvres",
-      "Vingt mille volailles ont été euthanasiées à cette occasion",
-      "Les acteurs locaux espèrent qu'aucun autre cas ne sera déclaré"
+      "Vingt mille volailles d'un élevage de poules pondeuses de Neuil-les-Aubiers ont été euthanasiées sur site.",
+      "La France perd immédiatement son statut indemne de grippe aviaire qu'elle venait tout juste de retrouver.",
+      "La FNSEA a officialisé la perte de ce statut sanitaire national suite à l'intervention menée samedi."
     ],
     "droite": [
-      "Un foyer de grippe aviaire a touché un élevage de poules pondeuses à Neuil-les-Aubiers dans les Deux-Sèvres",
-      "Vingt mille volailles ont été abattues et envoyées à l'équarrissage samedi",
-      "Cet épisode fait perdre à la France son statut sanitaire indemne qu'elle venait de recouvrer, selon la FNSEA"
+      "Vingt mille poules pondeuses ont été abattues préventivement dans un élevage des Deux-Sèvres ce samedi.",
+      "La France perd son statut indemne de grippe aviaire retrouvé peu de temps auparavant, selon la FNSEA.",
+      "Les carcasses des volailles euthanasiées partent directement à l'équarrissage et l'inquiétude grandit localement."
     ]
   },
   "differences": [
-    "Le camp centre privilégie une approche synthétique et factuelle centrée sur l'ampleur immédiate des abattages et l'espoir d'endiguer la propagation.",
-    "Le camp droite adopte un angle plus institutionnel et alarmiste en soulignant la perte officielle du statut sanitaire indemne de la nation selon la FNSEA."
+    "Le camp centre privilégie une information institutionnelle et chronologique centrée sur l'abattage sanitaire et l'impact national de la perte du statut.",
+    "Le camp droite insiste davantage sur la détresse locale en mentionnant l'inquiétude des professionnels et les détails techniques de l'équarrissage."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-28T13:01:36.314Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-28T14:01:50.116Z"
 }
