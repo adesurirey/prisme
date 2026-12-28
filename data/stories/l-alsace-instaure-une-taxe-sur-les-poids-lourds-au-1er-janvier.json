@@ -6,6 +6,28 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "cb59d3571e90",
+      "outletId": "europe-1",
+      "headline": "L'Alsace va taxer les poids lourds au 1er janvier",
+      "url": "https://www.europe1.fr/societe/lalsace-va-taxer-les-poids-lourds-au-1er-janvier-1264489?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-28T10:05:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/28/11/afp_20241021_dpa-pa_241021-99-777391_dpai_v1_highres_alsacesetscoursefortruckto_1_6b3236174fa0e.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
+      "id": "844537b4ee62",
+      "outletId": "franceinfo",
+      "headline": "L'Alsace va taxer les poids lourds sur certaines routes à partir du 1er janvier",
+      "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/l-alsace-va-taxer-les-poids-lourds-a-partir-du-1er-janvier_8346845.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-28T09:59:13.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/3C4oF9UrLYInFHGxXl8MT05Fizk/0x595:5725x3816/432x243/filters:format(jpg)/2026/12/28/6b3232b1d3141295033075.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "d7fef11956c7",
       "outletId": "le-figaro",
       "headline": "Face aux camions qui «embolisent, polluent et abîment les routes», l'Alsace va taxer les poids lourds au 1er janvier",
@@ -31,30 +53,10 @@
     }
   ],
   "topicId": "60f027acbdf7",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798362000000,
-      "end": 1798365600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798365600000,
-      "end": 1798369200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798369200000,
       "end": 1798372800000,
@@ -274,20 +276,43 @@
         "droite": 2
       },
       "total": 2
+    },
+    {
+      "start": 1798448400000,
+      "end": 1798452000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798452000000,
+      "end": 1798455600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "La Collectivité européenne d'Alsace instaure le R-Pass dès le premier janvier pour taxer les camions d'au moins 3,5 tonnes sur environ deux cents kilomètres de routes, incluant l'autoroute A35 et une portion de l'A36.",
+      "Cette redevance ciblée sur le transport routier doit générer cinquante millions d'euros de recettes pour l'année 2027."
+    ],
     "droite": [
-      "La Collectivité européenne d'Alsace a validé définitivement le 19 octobre le projet du R-Pass pour instaurer une redevance sur les poids lourds dès le 1er janvier.",
-      "La taxe ciblera les camions d'au moins 3,5 tonnes sur environ 200 kilomètres de voies, principalement l'autoroute A35 et une portion de l'A36.",
-      "Le tarif moyen sera de 15 centimes au kilomètre avec une modulation selon le poids et les émissions polluantes des véhicules.",
-      "L'objectif affiché est de lutter contre les nuisances des camions et de contrer les reports de circulation en provenance de l'Allemagne."
+      "La Collectivité européenne d'Alsace a voté définitivement le dix-neuf octobre l'application du R-Pass à compter du premier janvier pour les véhicules de transport de marchandises de plus de 3,5 tonnes.",
+      "La mesure cible prioritairement les camions étrangers en transit sur les axes A35 et A36 afin de contrer ceux qui « embolisent, polluent et abîment les routes », tout en suscitant l'inquiétude des patrons quant à l'impact économique."
     ]
   },
   "differences": [
-    "Les médias de droite adoptent un angle centré sur les aspects techniques et pratiques de la mesure alsacienne en détaillant le fonctionnement du R-Pass, ses tarifs et son tracé tout en soulignant les inquiétudes des patrons pour l'économie."
+    "La gauche se focalise sur les aspects techniques et financiers du dispositif, mentionnant le tracé, le seuil de tonnage et le rendement budgétaire attendu pour 2027.",
+    "La droite met en avant les nuisances environnementales et routières provoquées par les camions étrangers en transit, tout en signalant les craintes exprimées par le patronat pour l'économie locale."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-28T09:01:46.543Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-28T12:01:33.047Z"
 }
