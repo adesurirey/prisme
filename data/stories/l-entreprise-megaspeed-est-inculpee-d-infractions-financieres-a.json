@@ -6,6 +6,19 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "0726baf3259d",
+      "outletId": "le-monde",
+      "headline": "Megaspeed, la société soupçonnée d’avoir détourné des puces Nvidia vers la Chine, inculpée d’infractions financières à Singapour",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html",
+      "publishedAt": "2026-12-28T07:07:13.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/28/258/0/5795/2897/644/322/60/0/49e7eb8_ftp-1-uera5jeievwa-afp-e3cd89e.jpg",
+      "photoCredit": "TARYN NG/AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "economy",
+      "everFrontPage": true
+    },
+    {
       "id": "3f91569b61e4",
       "outletId": "franceinfo",
       "headline": "L'entreprise Megaspeed inculpée d'infractions financières à Singapour",
@@ -54,20 +67,10 @@
     }
   ],
   "topicId": "0e5b89deff85",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798354800000,
-      "end": 1798358400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798358400000,
       "end": 1798362000000,
@@ -297,31 +300,42 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La justice de Singapour a inculpé l'entreprise Megaspeed pour des infractions financières.",
-      "La firme singapourienne est soupçonnée d'avoir permis à des sociétés chinoises de contourner les sanctions américaines.",
-      "Le contournement visait des puces avancées Nvidia destinées à l'intelligence artificielle."
+      "La firme singapourienne Megaspeed fait face à des accusations d'infractions financières à Singapour.",
+      "L'entreprise est soupçonnée d'avoir permis à des sociétés chinoises de contourner les embargos américains sur l'exportation de puces d'intelligence artificielle Nvidia.",
+      "Le journal Le Monde indique que le dossier met en cause Jensen Huang, PDG de Nvidia, en raison de ses liens avec Alice Huang, ex-dirigeante de Megaspeed que Washington soupçonne d'espionnage pour le compte de Pékin."
     ],
     "centre": [
-      "L'entreprise Megaspeed fait l'objet d'une inculpation pour des infractions financières à Singapour.",
-      "Cette procédure judiciaire s'inscrit au cœur du scandale entourant la firme technologique Nvidia.",
-      "La structure est accusée d'avoir aidé des acteurs chinois à acquérir des processeurs graphiques malgré les interdictions d'exportation des États-Unis."
+      "La société Megaspeed est poursuivie en justice à Singapour pour des irrégularités financières.",
+      "Le parquet local a prononcé ces inculpations le lundi 28 décembre.",
+      "Les investigations soulignent le rôle potentiel de la firme dans le contournement des sanctions américaines interdisant la livraison de semi-conducteurs graphiques Nvidia avancés vers le marché chinois.",
+      "Le Parisien rapporte par ailleurs que le scandale touche indirectement Jensen Huang, le dirigeant de Nvidia."
     ],
     "droite": [
-      "Le parquet de Singapour a inculpé la société Megaspeed dans le cadre d'une affaire d'infractions financières.",
-      "Le Figaro précise que ce dossier éclabousse Jensen Huang, le patron de Nvidia.",
-      "Une liaison est pointée entre le dirigeant et Alice Huang, ancienne responsable de Megaspeed visée par les services de renseignement américains pour des soupçons d'espionnage chinois."
+      "L'entreprise Megaspeed a été officiellement inculpée à Singapour pour des délits d'ordre financier.",
+      "Le journal Le Figaro souligne que cette procédure judiciaire fragilise Jensen Huang, le dirigeant de Nvidia.",
+      "Cette vulnérabilité découle de la relation qu'entretient ce dernier avec Alice Huang, ancienne cadre dirigeante de Megaspeed et suspectée par le renseignement américain d'espionnage au profit de la Chine."
     ]
   },
   "differences": [
-    "La gauche se focalise strictement sur les faits judiciaires et techniques liés à l'inculpation de Megaspeed et au contournement des sanctions sur les puces Nvidia.",
-    "Le centre adopte une perspective synthétique reliant directement les infractions financières de Megaspeed aux répercussions globales du scandale Nvidia.",
-    "La droite se singularise en élargissant l'affaire aux sphères personnelles et géopolitiques à travers la mise en cause directe du PDG de Nvidia et les soupçons d'espionnage chinois."
+    "La gauche met l'accent sur les implications géopolitiques majeures et les soupçons d'espionnage chinois pesant sur la direction de Megaspeed, tout en impliquant directement le patron de Nvidia.",
+    "Le centre adopte une approche strictement factuelle et institutionnelle en détaillant le calendrier judiciaire de l'inculpation à Singapour et les infractions financières reprochées à la firme.",
+    "La droite focalise son traitement sur le retentissement personnel du scandale pour le PDG de Nvidia, en insistant particulièrement sur les connexions de l'ancienne direction avec les services de renseignement américains."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-28T07:01:39.959Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-28T08:01:38.320Z"
 }

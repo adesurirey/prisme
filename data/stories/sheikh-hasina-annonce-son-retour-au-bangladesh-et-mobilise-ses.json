@@ -6,6 +6,19 @@
   "storyDay": "2026-12-27",
   "articles": [
     {
+      "id": "a240f904ff22",
+      "outletId": "le-monde",
+      "headline": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, déclare vouloir rentrer dans son pays pour « rétablir la démocratie »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+      "publishedAt": "2026-12-28T07:39:37.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/28/181/0/6648/3324/644/322/60/0/cdd2a21_ftp-1-nzy5lrqxbpzo-08fa3fbb33aa430892dad80c4b7e4676-1-91ff2b8c113b4ba3aca58d4c7746a0dc.jpg",
+      "photoCredit": "BIKAS DAS/AP PHOTO",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "091fb1c7004f",
       "outletId": "france-24",
       "headline": "L'ex-Première ministre exilée Sheikh Hasina dit vouloir \"rétablir la démocratie\" au Bangladesh",
@@ -51,19 +64,9 @@
     }
   ],
   "topicId": "4361699327c8",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "activity": [
-    {
-      "start": 1798354800000,
-      "end": 1798358400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798358400000,
       "end": 1798362000000,
@@ -293,21 +296,35 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "everInEdition": true,
   "summaries": {
+    "gauche": [
+      "Sheikh Hasina, ancienne première ministre du Bangladesh en exil en Inde, a annoncé son intention de rentrer pour rétablir la démocratie.",
+      "Âgée de 79 ans et condamnée à mort par contumace pour crimes contre l'humanité, elle est apparue à un poste-frontière pour la première fois depuis son départ en 2024."
+    ],
     "centre": [
-      "L'ancienne Première ministre Sheikh Hasina est arrivée à un poste-frontière entre l'Inde et le Bangladesh pour rentrer dans son pays après plus de deux ans d'exil.",
-      "Elle affiche sa volonté de rétablir la démocratie au Bangladesh alors qu'elle fait face à une condamnation à mort par contumace et à une menace d'arrestation immédiate.",
-      "Son retour annoncé provoque de vives tensions politiques entre ses partisans et les autorités bangladaises, qui exigent son extradition.",
-      "Un dispositif de sécurité maximal a été déployé par les autorités des deux pays au poste-frontière de Petrapole."
+      "L'ex-dirigeante bangladaise Sheikh Hasina est arrivée lundi à un poste-frontière avec l'Inde après plus de deux ans d'exil, défiant une condamnation à mort.",
+      "Ce retour annoncé a provoqué un regain de tension, marqué par un déploiement de sécurité maximal de part et d'autre de la frontière et des rassemblements de partisans.",
+      "Le gouvernement de Dacca conteste la réalité de sa démarche et exige son extradition, tandis que les autorités indiennes et bangladaises renforcent les contrôles."
     ]
   },
   "differences": [
-    "Les médias du centre adoptent un angle centré sur l'événement géopolitique et sécuritaire, insistant sur le contraste entre la mise en scène du retour de l'ex-dirigeante et la menace judiciaire qui pèse sur elle à Dacca."
+    "Les médias de gauche adoptent un angle strictement factuel en se focalisant sur la démarche personnelle de Sheikh Hasina, son âge et sa condamnation judiciaire.",
+    "Les médias du centre élargissent l'analyse aux répercussions géopolitiques et sécuritaires, en insistant sur la mobilisation des partisans, la réaction des autorités de Dacca et le renforcement des dispositifs frontaliers."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-28T07:01:39.959Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-28T08:01:38.320Z"
 }

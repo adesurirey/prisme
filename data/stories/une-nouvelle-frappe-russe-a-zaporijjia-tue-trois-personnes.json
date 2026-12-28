@@ -6,6 +6,17 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "0d01dcc40c31",
+      "outletId": "cnews",
+      "headline": "Guerre en Ukraine : trois morts dans une frappe russe à Zaporijjia",
+      "url": "https://www.cnews.fr/monde/2026-12-28/guerre-en-ukraine-trois-morts-dans-une-frappe-russe-zaporijjia-1979707",
+      "publishedAt": "2026-12-28T06:42:25.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-21t175531z_25184974_rc2gcpazs9vo_rtrmadp_3_ukraine-crisis-attack-zaporizhzhia-taille2500_6b3200862d92b.jpg?itok=VhlB6bgu",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "eb368fdbc715",
       "outletId": "le-figaro",
       "headline": "Guerre en Ukraine : trois morts dans une frappe russe à Zaporijjia",
@@ -53,7 +64,7 @@
     }
   ],
   "topicId": "b3c5c99f90cb",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -293,34 +304,31 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 1
+        "droite": 2
       },
-      "total": 2
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Une frappe nocturne a frappé Zaporijjia entre dimanche et lundi, faisant trois victimes fatales.",
-      "Les équipes de secours ont extrait deux corps supplémentaires ensevelis sous les décombres après avoir repéré une première victime.",
-      "L'information est confirmée par Mykhaïlo Semikine, chef par intérim de l'administration militaire régionale."
+      "Une frappe nocturne sur la ville de Zaporijia a fait trois victimes selon un bilan fourni par Mykhaïlo Semikine.",
+      "Les équipes de secours ont fouillé les décombres pour retrouver les corps après la destruction d'habitations."
     ],
     "centre": [
-      "Un bombardement russe nocturne a entraîné la mort de trois individus à Zaporijjia, dans la zone méridionale ukrainienne.",
-      "L'action militaire a provoqué l'embrasement et la destruction partielle ou totale de plusieurs logements résidentiels.",
-      "La ville subit régulièrement des attaques en raison de sa proximité avec les lignes de front."
+      "Une frappe aérienne russe a touché Zaporijia durant la nuit, entraînant la mort de trois personnes et détruisant des maisons.",
+      "La ville ukrainienne subit régulièrement des bombardements en raison de sa proximité avec la ligne de front."
     ],
     "droite": [
-      "Trois personnes ont perdu la vie lors d'une attaque aérienne menée par Moscou dans la nuit de dimanche à lundi.",
-      "Le drame s'est produit à Zaporijjia, municipalité du sud ukrainien située à proximité immédiate des positions militaires russes.",
-      "La population locale subit continuellement des bombardements destructeurs dans cette zone de conflit."
+      "Un bombardement nocturne imputé à la Russie à Zaporijia a provoqué la mort de trois habitants et détruit entièrement une maison dans le quartier de Dniprovsky.",
+      "Les autorités locales confirment la découverte de corps sous les décombres tandis que la commune reste quotidiennement ciblée à cause de sa proximité avec le front."
     ]
   },
   "differences": [
-    "Le Monde adopte un suivi en direct en privilégiant les détails opérationnels et les déclarations des secours locaux concernant la découverte des corps.",
-    "Le Parisien et BFMTV livrent des synthèses rapides soulignant l'impact direct des destructions matérielles et l'incendie provoqué par l'attaque.",
-    "Le Figaro met en avant la vulnérabilité géographique de la ville située à proximité des positions russes pour contextualiser la récurrence des frappes."
+    "La gauche se concentre exclusivement sur les détails opérationnels des secours et l'identification des victimes par les autorités régionales.",
+    "Le centre livre un compte-rendu synthétique de l'attaque en soulignant le contexte sécuritaire difficile de la ville.",
+    "La droite détaille précisément les dégâts matériels et la localisation géographique de la frappe par rapport aux positions russes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-28T07:01:39.959Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-28T08:01:38.320Z"
 }

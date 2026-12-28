@@ -6,6 +6,18 @@
   "storyDay": "2026-12-26",
   "articles": [
     {
+      "id": "9b8f880fe3a6",
+      "outletId": "huffpost",
+      "headline": "En Serbie, Radomir Saicic remporte la présidentielle dès le premier tour",
+      "url": "https://www.huffingtonpost.fr/international/article/en-serbie-radomir-saicic-remporte-la-presidentielle-des-le-premier-tour_379601.html",
+      "publishedAt": "2026-12-28T07:19:18.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/28/62/0/1200/675/0/0/60/0/17af5ab_upload-1-i2fyeiyukjli-afp-20261227-e3gn6t3-v1-midres-serbiapoliticselection.jpg",
+      "photoCredit": "ARMEND NIMANI / AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "157126307233",
       "outletId": "la-croix",
       "headline": "Serbie : le candidat des étudiants Radomir Saicic élu président",
@@ -81,7 +93,7 @@
       "publishedAt": "2026-12-27T21:19:04.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg",
       "photoCredit": "ARMEND NIMANI/AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -727,6 +739,16 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
         "droite": 0
       },
       "total": 1

@@ -6,6 +6,40 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "19ac0daf1675",
+      "outletId": "bfmtv",
+      "headline": "Six personnes hospitalisées après une fusillade dans un temple sikh en Californie",
+      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/six-personnes-hospitalisees-apres-une-fusillade-dans-un-temple-sikh-en-californie_AD-202612280097.html",
+      "publishedAt": "2026-12-28T07:17:09.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/e5JGQChdwDX8iY257IUdTCYEM20=/3x3:1251x705/800x0/images/-366671.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "31ca6c72b3a0",
+      "outletId": "ouest-france",
+      "headline": "Fusillade sanglante dans un temple sikh aux États-Unis : six personnes hospitalisées en Californie",
+      "url": "https://www.ouest-france.fr/societe/faits-divers/fusillade-sanglante-dans-un-temple-sikh-aux-etats-unis-six-personnes-hospitalisees-en-californie-5cfa057c-028b-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-28T07:15:51.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjQzZDg2NjRlM2MyNDMxMmQyZmY0M2EyNzBkZWYzNjQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5f74e646d23363dcf271e8a0e0b0d70af94e14fd6769d67071387614f958b126",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
+      "id": "68b4e94320c0",
+      "outletId": "cnews",
+      "headline": "Etats-Unis : six personnes hospitalisées après une fusillade dans un temple religieux de Californie",
+      "url": "https://www.cnews.fr/monde/2026-12-28/etats-unis-six-personnes-hospitalisees-apres-une-fusillade-dans-un-temple",
+      "publishedAt": "2026-12-28T07:14:04.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20260603_aa_03062026_2811198_v2_highres_lawenforcementrespondstohostagesitu_6b32027599011.jpg?h=3004876f&itok=T2SDq-c3",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "445748b70dc7",
       "outletId": "le-parisien",
       "headline": "Californie : une fusillade dans un temple sikh fait six blessés",
@@ -30,7 +64,7 @@
     }
   ],
   "topicId": "9d5ce638d6f3",
-  "titledArticleCount": 2,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -269,27 +303,27 @@
       "end": 1798444800000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "centre": 3,
+        "droite": 1
       },
-      "total": 1
+      "total": 4
     }
   ],
   "summaries": {
     "centre": [
-      "Une fusillade a éclaté dans un temple sikh situé en Californie.",
-      "L'attaque a fait un total de six blessés."
+      "Une fusillade survenue dimanche dans un temple sikh de French Camp, en Californie, a fait six blessés.",
+      "Toutes les victimes ont été hospitalisées à la suite de cet événement."
     ],
     "droite": [
-      "Six personnes ont été blessées par balle dimanche dans un temple sikh du comté de San Joaquin, en Californie.",
-      "Un suspect a été interpellé par les forces de l'ordre, tandis que l'enquête se poursuit pour établir les circonstances précises des faits."
+      "Six personnes ont été blessées par balle dimanche dans le comté de San Joaquin, au sein d'un temple sikh.",
+      "Un suspect a été appréhendé par les forces de l'ordre tandis que l'enquête se poursuit pour établir les circonstances des faits."
     ]
   },
   "differences": [
-    "Le camp centre se contente d'une mention synthétique et laconique de l'événement et du nombre de victimes, sans détails additionnels.",
-    "Le camp droite fournit davantage de précisions contextuelles en localisant l'attaque dans le comté de San Joaquin et en mentionnant l'arrestation d'un suspect."
+    "Le camp centre va à l'essentiel en signalant l'attaque et le nombre de blessés hospitalisés sans détailler le contexte de l'enquête.",
+    "Le camp droite apporte davantage de précisions contextuelles, en mentionnant l'arrestation d'un suspect et l'intervention du shérif du comté de San Joaquin."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-28T07:01:39.959Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-28T08:01:38.320Z"
 }
