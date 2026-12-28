@@ -6,6 +6,17 @@
   "storyDay": "2026-12-27",
   "articles": [
     {
+      "id": "bbc0b75f4bc1",
+      "outletId": "cnews",
+      "headline": "Football : une joueuse brésilienne de beach soccer libérée après 16 mois de prison en Russie pour possession de marijuana",
+      "url": "https://www.cnews.fr/sport/2026-12-28/football-une-joueuse-bresilienne-de-beach-soccer-liberee-apres-16-mois-de-prison",
+      "publishedAt": "2026-12-28T10:54:21.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/iconsport_148619_0006-taille1200_6b323cae8378f.jpg?h=e30f55c3&itok=fbzvt2DU",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "c1dca405006b",
       "outletId": "le-parisien",
       "headline": "Après 16 mois de prison en Russie pour possession de marijuana, la footballeuse brésilienne Leticia Villar libérée",
@@ -42,30 +53,10 @@
     }
   ],
   "topicId": "ede096ed69bf",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798362000000,
-      "end": 1798365600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798365600000,
-      "end": 1798369200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798369200000,
       "end": 1798372800000,
@@ -285,23 +276,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798448400000,
+      "end": 1798452000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798452000000,
+      "end": 1798455600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Leticia Villar, footballeuse brésilienne, a recouvré la liberté après une incarcération de seize mois en territoire russe.",
-      "La sportive avait été interpellée pour détention de marijuana.",
-      "Son retour au Brésil a eu lieu un dimanche, rendu possible par un échange avec un prisonnier russe détenu sur le sol brésilien selon l'annonce de Brasilia."
+      "La footballeuse brésilienne Leticia Villar a été libérée après 16 mois de détention en Russie pour possession de marijuana.",
+      "Sa libération s'inscrit dans le cadre d'un échange avec un citoyen russe détenu au Brésil."
     ],
     "droite": [
-      "La joueuse de beach soccer brésilienne Leticia Villar a été libérée suite à une détention de seize mois en Russie.",
-      "Elle avait été écrouée à la fin du mois de juillet 2025 lors d'une tentative d'entrée sur le territoire russe en possession de six grammes de haschisch."
+      "Leticia Villar, joueuse de beach soccer de 33 ans, a purgé 16 mois de prison en Russie suite à son arrestation en juillet 2025 pour avoir transporté 6 grammes de haschich.",
+      "Elle a pu regagner le Brésil ce dimanche aux côtés de cinq autres ressortissants brésiliens après des tractations diplomatiques.",
+      "Le retour de l'athlète a été rendu possible par un échange incluant Sergey Cherkasov, identifié par la police fédérale comme un espion russe."
     ]
   },
   "differences": [
-    "Le camp centre met en avant les modalités diplomatiques de la libération en mentionnant l'échange avec un détenu russe et le retour de la joueuse au pays, tandis que le camp droite se focalise sur les circonstances factuelles et temporelles de l'interpellation initiale en Russie."
+    "Le centre se limite à relater sobrement la libération de l'athlète après sa peine en Russie.",
+    "La droite détaille les circonstances de l'arrestation, la quantité de haschich saisie et mentionne le contexte des négociations diplomatiques ainsi que l'implication de Sergey Cherkasov."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-28T08:01:38.320Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-28T13:01:36.314Z"
 }

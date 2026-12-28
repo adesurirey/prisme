@@ -6,6 +6,17 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "c248269affcf",
+      "outletId": "humanite",
+      "headline": "Japon : deuxième vague d’executions de détenus condamnés à mort depuis l’arrivée au pouvoir de la nouvelle première ministre",
+      "url": "https://www.humanite.fr/monde/japon/japon-deuxieme-vague-dexecutions-de-detenus-condamnes-a-mort-depuis-larrivee-au-pouvoir-de-la-nouvelle-premiere-ministre",
+      "publishedAt": "2026-12-28T11:11:00.000Z",
+      "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/JAPON-PEINE-DE-MORT.jpg?w=1200",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "0f3cce111f06",
       "outletId": "europe-1",
       "headline": "Japon : le meurtrier de 19 handicapés mentaux exécuté par pendaison",
@@ -51,30 +62,10 @@
     }
   ],
   "topicId": "a130dc40bf4f",
-  "titledArticleCount": 4,
-  "section": "misc",
+  "titledArticleCount": 5,
+  "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798365600000,
-      "end": 1798369200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798369200000,
-      "end": 1798372800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798372800000,
       "end": 1798376400000,
@@ -294,25 +285,45 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798452000000,
+      "end": 1798455600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798455600000,
+      "end": 1798459200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Japon a procédé à la pendaison de deux condamnés à mort, dont Satoshi Uematsu.",
-      "Satoshi Uematsu avait été condamné en 2020 pour le meurtre de 19 résidents handicapés mentaux dans un établissement en 2016."
+      "Le Japon a procédé à la pendaison de deux détenus condamnés à mort, dont Satoshi Uematsu, auteur du massacre de 19 personnes dans un centre pour handicapés en 2016.",
+      "L'Humanité souligne qu'il s'agit de la deuxième vague d'exécutions depuis l'arrivée au pouvoir de la nouvelle Première ministre.",
+      "franceinfo rappelle que l'attaque s'était produite dans un établissement accueillant des pensionnaires handicapés mentaux."
     ],
     "droite": [
-      "Le Japon a exécuté par pendaison deux condamnés à mort, incluant l'auteur du massacre de Sagamihara en 2016.",
-      "Satoshi Uematsu avait tué 19 personnes en situation de handicap mental dans une résidence spécialisée.",
-      "Cette mesure constitue la seconde série d'exécutions sous le mandat de la Première ministre Sanae Takaichi."
+      "Le ministère de la Justice japonais a annoncé l'exécution par pendaison de deux condamnés à mort, dont le meurtrier de 19 handicapés mentaux à Sagamihara.",
+      "Europe 1 et CNews précisent qu'il s'agit de la deuxième vague d'exécutions depuis l'entrée en fonction de la Première ministre Sanae Takaichi.",
+      "CNews indique que le premier condamné exécuté est Satoshi Uematsu, qui avait attaqué à l'arme blanche une résidence adaptée où il avait travaillé."
     ]
   },
   "differences": [
-    "Le camp gauche privilégie un rappel factuel et sobre du profil des condamnés et du bilan de la tuerie.",
-    "Le camp centre contextualise la décision en rappelant la position singulière du Japon au sein du G7 concernant la peine capitale.",
-    "Le camp droite insiste sur le contexte politique et sécuritaire des exécutions, mentionnant l'exécutif en place et l'impact de ce drame sur la société nippone."
+    "La gauche insiste sur le contexte politique en mettant en avant la récurrence des exécutions sous la nouvelle cheffe du gouvernement.",
+    "La droite privilégie le rappel de l'horreur des crimes commis, en insistant particulièrement sur le profil de Satoshi Uematsu et l'impact de l'affaire au Japon."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-28T10:02:02.997Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-28T13:01:36.314Z"
 }

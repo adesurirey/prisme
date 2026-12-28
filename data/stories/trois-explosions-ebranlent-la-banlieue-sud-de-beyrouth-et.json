@@ -6,6 +6,29 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "af5a2bc94af9",
+      "outletId": "le-figaro",
+      "headline": "Liban : les images de l’incendie déclenché après des explosions à Beyrouth, le Hezbollah évoque un «accident industriel»",
+      "url": "https://www.lefigaro.fr/flash-actu/liban-les-images-de-l-incendie-declenche-apres-des-explosions-a-beyrouth-le-hezbollah-evoque-un-accident-industriel-20261228",
+      "publishedAt": "2026-12-28T10:39:00.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/28/e13bdc1cf6f372243f19369c9e03135eacc37772936c72b5c0b90424865ba2f1.jpg",
+      "photoCredit": "AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "8f8e7d5b842a",
+      "outletId": "france-24",
+      "headline": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+      "publishedAt": "2026-12-28T10:31:36.000Z",
+      "imageUrl": "https://s.france24.com/media/display/2537554c-0270-11f2-ab99-93f4f5b28d02/w:1024/p:16x9/AP26362080189255.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "4dccb0655cfa",
       "outletId": "bfmtv",
       "headline": "Liban: explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
@@ -97,30 +120,10 @@
     }
   ],
   "topicId": "bb70db4742a6",
-  "titledArticleCount": 8,
+  "titledArticleCount": 10,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798362000000,
-      "end": 1798365600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798365600000,
-      "end": 1798369200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798369200000,
       "end": 1798372800000,
@@ -340,30 +343,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798448400000,
+      "end": 1798452000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798452000000,
+      "end": 1798455600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Trois puissantes explosions ont retenti tôt lundi dans la banlieue sud de Beyrouth, un immeuble prenant feu.",
-      "Le mouvement islamiste Hezbollah a affirmé qu'il s'agissait d'un accident industriel et non d'une attaque.",
-      "L'armée israélienne a formellement démenti avoir mené des frappes aériennes sur la capitale libanaise."
+      "Trois détonations ont retenti dans la banlieue sud de Beyrouth, entraînant l'incendie d'un bâtiment.",
+      "Le mouvement islamiste qualifie l'événement d'accident industriel.",
+      "L'armée israélienne a nié toute implication, deux jours après avoir abattu un haut responsable militaire de l'organisation."
     ],
     "centre": [
-      "La banlieue sud de Beyrouth a été secouée par trois explosions matinales suivies du blocage de routes stratégiques par le Hezbollah.",
-      "Le mouvement pro-iranien a attribué l'incident à une réaction chimique survenue dans une usine de chaussures.",
-      "Les autorités militaires israéliennes ainsi que des sources locales ont exclu toute frappe ou tout assassinat ciblés."
+      "La banlieue sud de Beyrouth a été secouée par trois puissantes explosions dans un bastion du mouvement pro-iranien.",
+      "Le Hezbollah a attribué l'incident à un problème chimique survenu dans une usine de chaussures après avoir bloqué des axes routiers majeurs.",
+      "L'armée israélienne a formellement démenti toute frappe aérienne ou opération militaire dans la capitale libanaise.",
+      "Le Parisien évoque une situation de confusion marquée par de vives craintes initiales concernant d'éventuelles frappes ou assassinats."
     ],
     "droite": [
-      "Trois explosions majeures ont provoqué un incendie dans un immeuble de la banlieue sud de Beyrouth.",
-      "Le député Ibrahim Moussaoui, affilié au Hezbollah, a imputé le sinistre à une réaction chimique dans une usine de chaussures."
+      "Des détonations ont secoué la banlieue sud de Beyrouth et provoqué d'importants incendies.",
+      "Un député affilié au Hezbollah et le mouvement lui-même ont évoqué une réaction chimique accidentelle dans une usine de chaussures."
     ]
   },
   "differences": [
-    "La gauche insiste sur le contexte sécuritaire en rappelant explicitement le démenti de l'armée israélienne au lendemain de frappes ciblées.",
-    "Le centre livre un récit factuel et standardisé des événements en soulignant les perturbations de circulation dans la capitale libanaise.",
-    "La droite se focalise sur les déclarations institutionnelles locales en citant nommément un responsable politique du Hezbollah pour expliquer l'origine chimique des déflagrations."
+    "La gauche met l'accent sur le contexte sécuritaire immédiat en rappelant l'élimination récente du chef militaire du Hezbollah par Israël.",
+    "Le centre détaille les perturbations de circulation, la panique initiale et les démentis israéliens tout en soulignant la version officielle d'un incident dans une usine de chaussures.",
+    "La droite privilégie un compte rendu factuel et visuel des incendies tout en relayant directement les déclarations des représentants du Hezbollah sur l'origine chimique de l'accident."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-28T09:01:46.543Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-28T13:01:36.314Z"
 }
