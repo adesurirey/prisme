@@ -1,10 +1,22 @@
 {
   "id": "9edf7549fa06",
   "slug": "une-nouvelle-frappe-russe-a-zaporijjia-tue-trois-personnes",
-  "title": "Une nouvelle frappe russe à Zaporijjia tue trois personnes",
+  "title": "Une frappe russe à Zaporijjia fait trois morts",
   "createdAt": "2026-12-28T06:01:35.656Z",
   "storyDay": "2026-12-28",
   "articles": [
+    {
+      "id": "eb368fdbc715",
+      "outletId": "le-figaro",
+      "headline": "Guerre en Ukraine : trois morts dans une frappe russe à Zaporijjia",
+      "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia-20261228",
+      "publishedAt": "2026-12-28T06:23:25.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2040_crop/2026/12/28/17b41a54ee110665845333d973596c8782bd7c796d3d8d866fec3514b7fc1a41.jpg",
+      "photoCredit": "Stringer / REUTERS",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "043a66dbf19b",
       "outletId": "le-parisien",
@@ -41,7 +53,7 @@
     }
   ],
   "topicId": "b3c5c99f90cb",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -281,26 +293,34 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le Monde relate une frappe nocturne à Zaporijjia survenue entre dimanche et lundi.",
-      "Le bilan humain s'établit à trois décès après la découverte de deux corps supplémentaires sous les décombres, selon l'administration militaire régionale."
+      "Une frappe nocturne a frappé Zaporijjia entre dimanche et lundi, faisant trois victimes fatales.",
+      "Les équipes de secours ont extrait deux corps supplémentaires ensevelis sous les décombres après avoir repéré une première victime.",
+      "L'information est confirmée par Mykhaïlo Semikine, chef par intérim de l'administration militaire régionale."
     ],
     "centre": [
-      "Trois personnes ont perdu la vie dans une nouvelle frappe menée par la Russie à Zaporijjia.",
-      "Le bombardement nocturne a ravagé ou endommagé plusieurs résidences et déclenché un incendie dans la localité."
+      "Un bombardement russe nocturne a entraîné la mort de trois individus à Zaporijjia, dans la zone méridionale ukrainienne.",
+      "L'action militaire a provoqué l'embrasement et la destruction partielle ou totale de plusieurs logements résidentiels.",
+      "La ville subit régulièrement des attaques en raison de sa proximité avec les lignes de front."
+    ],
+    "droite": [
+      "Trois personnes ont perdu la vie lors d'une attaque aérienne menée par Moscou dans la nuit de dimanche à lundi.",
+      "Le drame s'est produit à Zaporijjia, municipalité du sud ukrainien située à proximité immédiate des positions militaires russes.",
+      "La population locale subit continuellement des bombardements destructeurs dans cette zone de conflit."
     ]
   },
   "differences": [
-    "Le camp gauche, représenté par Le Monde, détaille minutieusement la découverte progressive des victimes sous les décombres par les secours régionaux.",
-    "Le camp centre, illustré par Le Parisien et BFMTV, se focalise sur l'aspect destructeur de l'attaque nocturne en insistant sur les habitations touchées et l'incendie provoqué."
+    "Le Monde adopte un suivi en direct en privilégiant les détails opérationnels et les déclarations des secours locaux concernant la découverte des corps.",
+    "Le Parisien et BFMTV livrent des synthèses rapides soulignant l'impact direct des destructions matérielles et l'incendie provoqué par l'attaque.",
+    "Le Figaro met en avant la vulnérabilité géographique de la ville située à proximité des positions russes pour contextualiser la récurrence des frappes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-28T06:01:35.656Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-28T07:01:39.959Z"
 }

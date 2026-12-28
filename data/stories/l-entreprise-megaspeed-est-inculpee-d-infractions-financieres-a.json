@@ -6,6 +6,17 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "3f91569b61e4",
+      "outletId": "franceinfo",
+      "headline": "L'entreprise Megaspeed inculpée d'infractions financières à Singapour",
+      "url": "https://www.franceinfo.fr/internet/nvidia/l-entreprise-megaspeed-inculpee-d-infractions-financieres-a-singapour_8346620.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-28T06:48:45.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/zf07eDvR5g3bZQ3-NhJ5vzub6B8/0x491:6240x4001/432x243/filters:format(jpg)/2026/12/28/6b320636333ee607055024.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "d3b7793b8db8",
       "outletId": "le-parisien",
       "headline": "Éclaboussé par le scandale Nvidia, Megaspeed également dans la tourmente à Singapour, pour des infractions financières",
@@ -24,7 +35,7 @@
       "publishedAt": "2026-12-28T04:49:11.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2004_crop/2026/12/28/aa6d505f14ee89f976bd2c9758e65f38296dd94f997ac575118c1276892e9bb4.jpg",
       "photoCredit": "SUHAIMI ABDULLAH / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
@@ -36,27 +47,17 @@
       "url": "https://www.ouest-france.fr/societe/justice/lentreprise-megaspeed-au-cur-du-scandale-de-nvidia-inculpee-a-singapour-pour-des-infractions-financieres-8d3af6c2-026f-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-28T03:43:49.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjYyOGM5ZmMwMTNlY2Q3NGYyMzEwNzY2MTU4Zjk2M2Q?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a878121b201d598ced382a1c67c24591cac689681578211921dac7d581f6e4ca",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
     }
   ],
   "topicId": "0e5b89deff85",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798351200000,
-      "end": 1798354800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798354800000,
       "end": 1798358400000,
@@ -286,23 +287,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798437600000,
+      "end": 1798441200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "La justice de Singapour a inculpé l'entreprise Megaspeed pour des infractions financières.",
+      "La firme singapourienne est soupçonnée d'avoir permis à des sociétés chinoises de contourner les sanctions américaines.",
+      "Le contournement visait des puces avancées Nvidia destinées à l'intelligence artificielle."
+    ],
     "centre": [
-      "L'entreprise Megaspeed a été inculpée à Singapour pour des infractions financières en lien avec le scandale de Nvidia.",
-      "La société est soupçonnée d'avoir aidé des firmes chinoises à contourner les restrictions américaines sur l'exportation de puces d'intelligence artificielle."
+      "L'entreprise Megaspeed fait l'objet d'une inculpation pour des infractions financières à Singapour.",
+      "Cette procédure judiciaire s'inscrit au cœur du scandale entourant la firme technologique Nvidia.",
+      "La structure est accusée d'avoir aidé des acteurs chinois à acquérir des processeurs graphiques malgré les interdictions d'exportation des États-Unis."
     ],
     "droite": [
-      "Megaspeed a été inculpée à Singapour pour des infractions financières.",
-      "Le parquet local poursuit l'entreprise tandis que l'affaire éclabousse le patron de Nvidia à cause de ses liens avec Alice Huang, ancienne dirigeante soupçonnée d'espionnage chinois par les services américains."
+      "Le parquet de Singapour a inculpé la société Megaspeed dans le cadre d'une affaire d'infractions financières.",
+      "Le Figaro précise que ce dossier éclabousse Jensen Huang, le patron de Nvidia.",
+      "Une liaison est pointée entre le dirigeant et Alice Huang, ancienne responsable de Megaspeed visée par les services de renseignement américains pour des soupçons d'espionnage chinois."
     ]
   },
   "differences": [
-    "Le centre se concentre sur les aspects financiers et le contournement des restrictions technologiques américaines.",
-    "La droite lie directement l'inculpation financière aux accusations d'espionnage chinois pesant sur l'ancienne dirigeante et aux répercussions sur le patron de Nvidia."
+    "La gauche se focalise strictement sur les faits judiciaires et techniques liés à l'inculpation de Megaspeed et au contournement des sanctions sur les puces Nvidia.",
+    "Le centre adopte une perspective synthétique reliant directement les infractions financières de Megaspeed aux répercussions globales du scandale Nvidia.",
+    "La droite se singularise en élargissant l'affaire aux sphères personnelles et géopolitiques à travers la mise en cause directe du PDG de Nvidia et les soupçons d'espionnage chinois."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-28T05:01:57.221Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-28T07:01:39.959Z"
 }
