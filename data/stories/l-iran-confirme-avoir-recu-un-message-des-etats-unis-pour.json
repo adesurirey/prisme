@@ -6,6 +6,17 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "ede4496ee27f",
+      "outletId": "rfi",
+      "headline": "Iran: Washington propose un dialogue direct, Téhéran dénonce une «guerre psychologique»",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261228-iran-washington-propose-un-dialogue-direct-t%C3%A9h%C3%A9ran-d%C3%A9nonce-une-guerre-psychologique",
+      "publishedAt": "2026-12-28T15:39:39.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/d318f2ce-02d4-11f2-b894-c96e65c7c051/w:1024/p:16x9/AFP-20261228-E3HC8VA-v2-HighRes-IranUsIsraelWarBillboard.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "6cedfde40c29",
       "outletId": "franceinfo",
       "headline": "L'Iran confirme avoir reçu un \"message\" du vice-président américain, J.D. Vance, pour instaurer des négociations directes",
@@ -30,40 +41,10 @@
     }
   ],
   "topicId": "67091d0e25a0",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798376400000,
-      "end": 1798380000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798380000000,
-      "end": 1798383600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798383600000,
-      "end": 1798387200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798387200000,
       "end": 1798390800000,
@@ -273,19 +254,55 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798462800000,
+      "end": 1798466400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798466400000,
+      "end": 1798470000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798470000000,
+      "end": 1798473600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "L'Iran a confirmé la réception d'un message émanant du vice-président américain J.D. Vance concernant l'ouverture de négociations directes.",
-      "Téhéran a qualifié cette initiative de « guerre cognitive et psychologique », l'accusant de chercher à inverser la réalité sur la volonté de dialogue.",
-      "Les communications mentionnent également une intervention conjointe du secrétaire au Trésor Scott Bessent pour éviter une escalade régionale."
+      "L'Iran a confirmé avoir reçu un message du vice-président américain J.D. Vance concernant des pourparlers bilatéraux.",
+      "Téhéran a qualifié cette démarche de « guerre cognitive et psychologique », accusant Washington d'inverser la réalité diplomatique.",
+      "Le vice-président J.D. Vance et le secrétaire au Trésor Scott Bessent ont estimé que des contacts directs s'avéraient nécessaires pour briser le statu quo."
+    ],
+    "centre": [
+      "Les États-Unis ont proposé début décembre à l'Iran d'engager des négociations face à face par l'intermédiaire d'une offre discrète révélée par Axios.",
+      "La République islamique a accueilli cette initiative avec froideur, rappelant des antécédents d'attaques subies en pleines discussions.",
+      "Téhéran a officiellement confirmé la réception du message transmis par le vice-président J.D. Vance tout en dénonçant une « guerre psychologique »."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le rejet iranien de la proposition américaine, perçue comme une manœuvre de manipulation psychologique, tout en soulignant l'appel conjoint de J.D. Vance et Scott Bessent pour éviter une escalade."
+    "La gauche met l'accent sur la confrontation rhétorique et la dénonciation par Téhéran d'une manœuvre psychologique orchestrée par le duo Vance-Bessent.",
+    "Le centre privilégie l'analyse géopolitique de l'offre américaine révélée par la presse en insistant sur le scepticisme persistant de l'Iran."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-28T14:01:50.116Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-28T23:01:52.483Z"
 }
