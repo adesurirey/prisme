@@ -1,7 +1,7 @@
 {
   "id": "22a1b46cbd42",
   "slug": "deux-hommes-ont-ete-interpelles-apres-la-profanation-d-une",
-  "title": "Deux hommes ont été interpellés après la profanation d'une église et d'un cimetière dans les Côtes-d'Armor",
+  "title": "Deux hommes sont interpellés après la profanation d'une église et d'un cimetière dans les Côtes-d'Armor",
   "createdAt": "2026-12-29T14:01:39.171Z",
   "storyDay": "2026-12-29",
   "articles": [
@@ -13,6 +13,30 @@
       "publishedAt": "2026-12-29T14:01:39.171Z",
       "frontPage": false,
       "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "57db6a439c17",
+      "outletId": "le-jdd",
+      "headline": "Côtes-d'Armor: une église profanée, trois personnes mises en fuite par des employés des pompes funèbres",
+      "url": "https://www.lejdd.fr/Societe/cotes-darmor-une-eglise-profanee-trois-personnes-mises-en-fuite-par-des-employes-des-pompes-funebres-192471",
+      "publishedAt": "2026-12-29T13:49:46.000Z",
+      "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/29/14/sipa_sipahub60230394_000256.jpg?VersionId=dl_ODhc7pnIBYVTTLECG8pX4PdZF8hvf",
+      "photoCredit": "Pascal Deloche/Godong",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "46a309f102b8",
+      "outletId": "le-figaro",
+      "headline": "Côtes-d’Armor : deux hommes interpellés après la profanation d'une église et d’un cimetière",
+      "url": "https://www.lefigaro.fr/faits-divers/cotes-d-armor-deux-hommes-interpelles-apres-la-profanation-d-une-eglise-et-d-un-cimetiere-20261229",
+      "publishedAt": "2026-12-29T13:16:11.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/fac177968dc1633853f810cac953997a200ed0600132169e65dd1715aff967e8.JPG",
+      "photoCredit": "BreizhAtao / ADOBE STOCK",
+      "frontPage": false,
       "kind": "news",
       "section": "misc"
     },
@@ -29,7 +53,7 @@
     }
   ],
   "topicId": "22a1b46cbd42",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -259,9 +283,9 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 1
+        "droite": 3
       },
-      "total": 1
+      "total": 3
     },
     {
       "start": 1798552800000,
@@ -276,20 +300,20 @@
   ],
   "summaries": {
     "centre": [
-      "Une enquête a été ouverte dans les Côtes-d'Armor suite aux actes de vandalisme commis dans une église.",
-      "Deux individus ont été appréhendés par les forces de l'ordre après ces faits de profanation."
+      "Une enquête a été ouverte après des profanations commises dans une église des Côtes-d'Armor.",
+      "Deux individus ont été interpellés à la suite des dégradations constatées."
     ],
     "droite": [
-      "Un lieu de culte et le cimetière attenant de Plérin ont subis des dégradations ce lundi.",
-      "Des cierges disposés en cercle autour de l'autel et des profanations de tombes ont été constatés.",
-      "Le maire de la commune a confirmé l'interpellation de deux hommes mardi par les autorités."
+      "Deux hommes ont été interpellés après la profanation d'une église et d'un cimetière à Plérin, dans les Côtes-d'Armor.",
+      "Des employés des pompes funèbres ont mis en fuite des individus qui s'en prenaient à un crucifix.",
+      "Des faits de dégradations ont été commis, incluant des cierges allumés en cercle devant l'autel et des tombes saccagées."
     ]
   },
   "differences": [
-    "Le centre se focalise sur l'ouverture de l'enquête judiciaire et l'interpellation des suspects sans entrer dans les détails précis des dégradations.",
-    "La droite dresse un inventaire précis des faits constatés à Plérin, incluant la description des objets profanés et la chronologie des arrestations."
+    "Le centre se limite à une brève annonce factuelle sur l'ouverture d'une enquête et les interpellations.",
+    "La droite détaille précisément les faits constatés, le rôle des employés des pompes funèbres et le déroulement de l'intervention à Plérin."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-29T14:01:39.171Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-29T15:01:44.060Z"
 }
