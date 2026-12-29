@@ -6,6 +6,18 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "d3b84ab56d3a",
+      "outletId": "le-monde",
+      "headline": "Monoprix visé par une cyberattaque",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/29/monoprix-vise-par-une-cyberattaque_6826318_4408996.html",
+      "publishedAt": "2026-12-29T22:38:39.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/29/800/0/5225/2612/644/322/60/0/83b7015_upload-1-zvwhvwqygbm3-2019-11-21t000000z-613796691-rc2ufd9mtyol-rtrmadp-3-monoprix-results.JPG",
+      "photoCredit": "Gonzalo Fuentes/REUTERS",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "206130cf0b7a",
       "outletId": "le-parisien",
       "headline": "L’enseigne Monoprix elle aussi touchée par une cyberattaque, l’incident « désormais maîtrisé »",
@@ -54,7 +66,7 @@
     }
   ],
   "topicId": "2a91b752b4ee",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -292,28 +304,36 @@
       "start": 1798581600000,
       "end": 1798585200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
+    "gauche": [
+      "L'entreprise Monoprix a officialisé avoir subi une cyberattaque informatique.",
+      "L'enseigne a tenu à rassurer en indiquant que l'incident se trouve sous contrôle.",
+      "Les informations bancaires ainsi que les mots de passe des utilisateurs sont exclus de cette violation."
+    ],
     "centre": [
-      "L'entreprise Monoprix a officialisé avoir subi une cyberattaque dont l'incident est qualifié de désormais maîtrisé.",
-      "L'enseigne rejoint la liste de plusieurs entreprises françaises ciblées par des pirates informatiques peu de temps avant les fêtes de fin d'année."
+      "L'entreprise Monoprix a été touchée par une cyberattaque informatique gérée depuis.",
+      "Cette intrusion survient après une série d'attaques similaires ayant touché plusieurs entreprises françaises peu avant les fêtes de fin d'année.",
+      "La marque a confirmé que la situation est redevenue maîtrisée à la suite de l'incident."
     ],
     "droite": [
-      "Monoprix confirme être la cible d'une intrusion informatique ayant pu compromettre les informations relatives au compte de fidélité ainsi que l'identité, les adresses postale et électronique et les numéros de téléphone des clients.",
-      "TF1 Info précise que les mots de passe et les données bancaires demeurent épargnés tandis que le volume global des personnes impactées demeure indéterminé."
+      "L'enseigne Monoprix a communiqué sur une cyberattaque dont elle a fait l'objet.",
+      "De nombreuses données personnelles, comprenant notamment l'identité, les coordonnées et les informations liées au compte fidélité, risquent d'avoir été compromises.",
+      "Le volume exact de personnes concernées par cette fuite demeure pour le moment indéterminé."
     ]
   },
   "differences": [
-    "Le centre contextualise l'attaque de Monoprix dans une série de cyberattaques récentes touchant les entreprises françaises à l'approche de Noël.",
-    "La droite détaille précisément la nature des données personnelles potentiellement compromises tout en rassurant sur l'absence de menace pour les comptes bancaires."
+    "La gauche se focalise essentiellement sur la sécurisation des données sensibles des clients, affirmant que les accès bancaires et les mots de passe ont été épargnés.",
+    "Le centre élargit la perspective en rattachant l'événement aux vagues d'attaques subies par d'autres sociétés françaises à la même période.",
+    "La droite insiste particulièrement sur la liste exhaustive des informations personnelles potentiellement dérobées, mettant en lumière l'incertitude quant au nombre de victimes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-29T22:01:33.386Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-29T23:01:35.713Z"
 }

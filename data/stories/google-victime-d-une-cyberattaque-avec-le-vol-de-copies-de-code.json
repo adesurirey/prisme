@@ -6,6 +6,17 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "28450e6b31ae",
+      "outletId": "franceinfo",
+      "headline": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
+      "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-29T22:55:45.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "b5aab277d283",
       "outletId": "le-parisien",
       "headline": "IA : Google victime d’une cyberattaque, les copies de code de deux modèles de Gemini dérobées",
@@ -31,20 +42,10 @@
     }
   ],
   "topicId": "cf41747ba609",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798495200000,
-      "end": 1798498800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798498800000,
       "end": 1798502400000,
@@ -274,21 +275,37 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798581600000,
+      "end": 1798585200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "La maison mère de Google a qualifié l'incident d'important sur le plan boursier après le vol de secrets de fabrication.",
+      "Un pirate informatique est parvenu à dérober des copies de code appartenant aux modèles Gemini 4 Hydrogen et Gemini 4 Charbon."
+    ],
     "centre": [
-      "Google a subi une cyberattaque entraînant le vol des copies de code de deux modèles de son intelligence artificielle Gemini."
+      "La firme technologique Google a subi une intrusion informatique ayant conduit au vol des codes de deux versions de son IA, Gemini."
     ],
     "droite": [
-      "Le géant technologique Google a confirmé le vol des codes de ses IA Gemini 4 Carbon et Gemini 4 Hydrogen lors d'un piratage informatique survenu pendant les fêtes de Noël."
+      "Le géant technologique a officialisé via un communiqué une intrusion survenue le jour de Noël.",
+      "Le piratage a permis aux hackers de s'emparer des copies de code des IA Gemini 4 Carbon et Gemini 4 Hydrogen, désormais dans la nature."
     ]
   },
   "differences": [
-    "Le camp centre aborde l'événement sous un angle factuel et général, en mentionnant sobrement le vol des codes de l'intelligence artificielle Gemini.",
-    "Le camp droite précise le calendrier du piratage pendant Noël et nomme explicitement les deux versions dérobées, Gemini 4 Carbon et Gemini 4 Hydrogen."
+    "La gauche insiste sur l'impact financier en mentionnant la classification boursière de l'incident par la maison mère.",
+    "Le centre opte pour une formulation synthétique et directe, se focalisant sur le vol des codes des modèles Gemini.",
+    "La droite théâtralise l'événement en précisant la date du piratage à Noël et en soulignant que les codes se trouvent désormais dans la nature."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-29T21:01:35.023Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-29T23:01:35.713Z"
 }

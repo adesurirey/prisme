@@ -6,6 +6,18 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "1d00dc4999ef",
+      "outletId": "20-minutes",
+      "headline": "Le prix des cigarettes va encore augmenter au 1er janvier pour dépasser souvent les 13,50 euros",
+      "url": "https://www.20minutes.fr/economie/4272589-20261229-prix-cigarettes-va-encore-augmenter-1er-janvier-depasser-souvent-13-50-euros?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-29T14:13:21.000Z",
+      "imageUrl": "https://img.20mn.fr/PH0YRuUHT6eeMe09uchJdyk/1200x768_la-confederation-des-buralistes-reclame-un-blocage-du-prix-du-tabac-nice-france-13-09-2026-syspeo-sys-a005-credit-syspeo-sipa-2609161645",
+      "frontPage": true,
+      "kind": "news",
+      "section": "economy",
+      "everFrontPage": true
+    },
+    {
       "id": "6fb61bcb6108",
       "outletId": "le-parisien",
       "headline": "Le prix des cigarettes va (encore) augmenter au 1er janvier 2027",
@@ -54,7 +66,7 @@
     }
   ],
   "topicId": "1cd9310cd0d1",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "economy",
   "everInEdition": true,
   "activity": [
@@ -292,30 +304,35 @@
       "start": 1798552800000,
       "end": 1798556400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
+    "gauche": [
+      "Les tarifs des paquets de cigarettes vont s'accroître dès le premier janvier pour franchir fréquemment le seuil de 13,50 euros.",
+      "Certaines marques, à l'instar des Gauloises, verront leurs prix croître de 20 à 50 centimes."
+    ],
     "centre": [
-      "Le tarif des paquets de cigarettes progressera de nouveau au 1er janvier 2027 avec des hausses maximales s'élevant à 1,40 euro.",
-      "Le tabagisme demeure la première cause de décès évitable en France avec environ 68000 décès annuels et un coût direct pour l'Assurance maladie compris entre 20 et 26 milliards d'euros.",
-      "Les augmentations concernent notamment les marques premium telles que Sterling SuperKing dans le cadre d'un programme national visant un plancher tarifaire de 13 euros d'ici 2027.",
-      "La Confédération des buralistes exprime son inquiétude face au risque de voir se développer le trafic et la contrefaçon en raison des écarts grandissants avec les pays frontaliers."
+      "Le coût des paquets de cigarettes connaîtra une nouvelle majoration pouvant atteindre jusqu'à 1,40 euro au premier janvier 2027.",
+      "Le tabagisme demeure la première cause de décès évitable avec environ 68 000 décès annuels en France et un coût pour l'Assurance maladie évalué entre 20 et 26 milliards d'euros par an.",
+      "Le programme national de lutte contre le tabagisme du gouvernement vise un tarif plancher de 13 euros par paquet pour 2027.",
+      "La Confédération des buralistes exprime son inquiétude face à un différentiel grandissant avec les pays voisins, susceptible d'encourager le trafic et la contrefaçon."
     ],
     "droite": [
-      "Les services des Douanes ont officialisé la grille des nouveaux tarifs applicables dès le début de l'année prochaine.",
-      "Plusieurs marques verront leurs tarifs s'accroître dans une fourchette allant de 20 centimes à 1,40 euro par paquet."
+      "Une actualisation des tarifs publiée par les Douanes officialise la hausse des prix du tabac au premier janvier.",
+      "Les augmentations s'échelonnent de 20 centimes à 1,40 euro de plus par paquet selon les marques concernées."
     ]
   },
   "differences": [
-    "Le camp centre privilégie une approche globale intégrant les enjeux de santé publique chiffrés par l'Assurance maladie ainsi que les répercussions économiques et les craintes des syndicats professionnels face au marché noir.",
-    "Le camp droite se focalise strictement sur les données administratives fournies par les Douanes en détaillant l'ampleur exacte des hausses tarifaires par marque sans aborder les dimensions sanitaires ou politiques."
+    "La gauche se focalise strictement sur l'évolution concrète des tarifs par marque et le franchissement de seuils de prix élevés.",
+    "Le centre contextualise la mesure tarifaire par les enjeux de santé publique et les répercussions économiques, tout en relayant les inquiétudes des buralistes sur le marché noir.",
+    "La droite adopte un angle purement factuel et administratif en relayant la publication officielle des nouveaux tarifs par les Douanes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-29T14:01:39.171Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-29T23:01:35.713Z"
 }

@@ -6,6 +6,17 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "16e17a5b6f90",
+      "outletId": "cnews",
+      "headline": "Rappel de produit : attention à ce saumon fumé qui ne doit surtout pas être consommé",
+      "url": "https://www.cnews.fr/sante/2026-12-29/rappel-de-produit-attention-ce-saumon-fume-qui-ne-doit-surtout-pas-etre-consomme",
+      "publishedAt": "2026-12-29T21:48:07.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/adobestock_390310646_6b3422643fc32.jpg?h=a4b240fc&itok=7XbbSJXt",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "913542083661",
       "outletId": "tf1-info",
       "headline": "Rappel produit : ne consommez pas ce saumon fumé vendu pendant les fêtes, il présente un risque de listériose",
@@ -30,20 +41,10 @@
     }
   ],
   "topicId": "afc6ab74f7d7",
-  "titledArticleCount": 2,
-  "section": "economy",
+  "titledArticleCount": 3,
+  "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798491600000,
-      "end": 1798495200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798495200000,
       "end": 1798498800000,
@@ -273,18 +274,30 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798578000000,
+      "end": 1798581600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "droite": [
-      "Un lot de saumon fumé de la marque « Capitaine Cook » fait l'objet d'un rappel national dans les magasins Intermarché.",
-      "Le produit concerné est un conditionnement de deux tranches correspondant au lot numéro 34753B27."
+      "Un lot de saumon fumé de la marque «Capitaine Cook» fait l'objet d'un rappel national en raison d'une contamination par la bactérie Listeria monocytogenes.",
+      "Le produit concerné, correspondant au lot N.34753B27 contenant deux tranches, a été commercialisé dans tous les magasins Intermarché entre le 2 et le 18 décembre.",
+      "L'alerte a été diffusée par le site gouvernemental Rappel Conso en cette période de festivités face aux risques d'infection de listériose.",
+      "Les clients ayant acheté ce poisson sont invités à ne pas le consommer et à le rapporter en point de vente."
     ]
   },
   "differences": [
-    "Le camp de droite met l'accent sur la dimension nationale du rappel de saumon fumé chez Intermarché et précise le conditionnement exact du produit incriminé."
+    "La droite privilégie une couverture factuelle et préventive du rappel de saumon fumé chez Intermarché, en insistant sur l'alerte de Rappel Conso et les détails pratiques pour les consommateurs en période de fêtes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-29T21:01:35.023Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-29T23:01:35.713Z"
 }

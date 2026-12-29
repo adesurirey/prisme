@@ -6,6 +6,17 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "65dc6f0b8672",
+      "outletId": "franceinfo",
+      "headline": "L'économiste Paul Jorion, qui avait anticipé la crise de 2008, est mort",
+      "url": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-29T22:41:07.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/yr2WMh7vzThTncwHFRHWr8oMKxo/0x207:3872x2385/432x243/filters:format(jpg)/2026/12/29/6b3436d427651022244672.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "b00e731a7a4a",
       "outletId": "le-parisien",
       "headline": "L’économiste Paul Jorion, qui avait anticipé la crise des subprimes en 2008, est décédé à l’âge de 80 ans",
@@ -40,20 +51,10 @@
     }
   ],
   "topicId": "f1c48bf9affe",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798495200000,
-      "end": 1798498800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798498800000,
       "end": 1798502400000,
@@ -283,23 +284,39 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798581600000,
+      "end": 1798585200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "L'économiste Paul Jorion est mort mardi à Vannes à l'âge de 80 ans des suites d'un cancer.",
+      "Il avait prévu la crise des subprimes aux États-Unis dans un livre avant qu'elle n'éclate."
+    ],
     "centre": [
-      "L'anthropologue et économiste Paul Jorion est mort à Vannes à l'âge de 80 ans des suites d'un cancer.",
-      "Il s'était fait connaître pour avoir anticipé dès 2007 la crise des subprimes et la tourmente financière de 2008."
+      "L'anthropologue et économiste belge Paul Jorion est décédé à 80 ans des suites d'un cancer à Vannes.",
+      "Il avait acquis une renommée internationale pour avoir anticipé dès 2007 la crise financière liée au marché immobilier américain."
     ],
     "droite": [
-      "Le décès de l'économiste et anthropologue belge Paul Jorion est survenu mardi à Vannes à l'âge de 80 ans des suites d'un cancer.",
-      "Ayant travaillé dans le secteur bancaire américain entre 1998 et 2007, il avait acquis une renommée internationale en prédisant la crise des subprimes."
+      "Le Belge Paul Jorion, anthropologue et économiste, est mort à Vannes à l'âge de 80 ans d'un cancer.",
+      "Il avait travaillé dans le secteur bancaire américain entre 1998 et 2007 après avoir enseigné l'anthropologie sociale à Bruxelles et à Cambridge.",
+      "Il était connu internationalement pour avoir prédit la crise des subprimes."
     ]
   },
   "differences": [
-    "Le centre met principalement en avant son statut d'analyste visionnaire et rare ayant anticipé la crise financière de 2008.",
-    "La droite complète l'annonce en détaillant son parcours biographique, notamment sa nationalité belge, son passage dans le secteur bancaire américain et les circonstances précises de sa mort."
+    "Les médias de gauche mettent sobrement l'accent sur sa disparition et son anticipation documentée de la crise des subprimes.",
+    "Les médias du centre insistent sur sa renommée internationale et son statut de précurseur très rare de la crise financière de 2008.",
+    "Les médias de droite développent plus largement sa trajectoire biographique, détaillant son parcours universitaire à Bruxelles et Cambridge ainsi que son expérience concrète dans le secteur bancaire américain."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-29T21:01:35.023Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-29T23:01:35.713Z"
 }

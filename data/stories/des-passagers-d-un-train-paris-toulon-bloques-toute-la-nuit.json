@@ -6,6 +6,17 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "de3c77550b65",
+      "outletId": "franceinfo",
+      "headline": "\"On commençait à avoir très chaud\" : le témoignage des passagers du TGV Paris-Toulon retardé de 8 heures",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-29T22:07:11.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/d8xuXA0UxhY9I6wTzmoMVLIENEo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b34079dbf0a8787829560.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "864cd669a9ea",
       "outletId": "tf1-info",
       "headline": "Un TGV bloqué depuis 24 heures, la grande galère des passagers",
@@ -157,20 +168,10 @@
     }
   ],
   "topicId": "60498d5e1fd3",
-  "titledArticleCount": 11,
+  "titledArticleCount": 14,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798495200000,
-      "end": 1798498800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798498800000,
       "end": 1798502400000,
@@ -400,29 +401,41 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798581600000,
+      "end": 1798585200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Un incident technique survenu lundi en Saône-et-Loire a immobilisé un TGV reliant Paris à Toulon.",
-      "Près de cinq cents passagers ont dû patienter durant la nuit avant d'arriver à destination avec huit heures de retard."
+      "Environ 450 à 500 passagers du train Paris-Toulon ont passé la nuit bloqués en Saône-et-Loire à cause d'une avarie matérielle.",
+      "Le trajet a duré environ douze heures au lieu de quatre, les voyageurs subissant huit heures de retard à l'arrivée.",
+      "Le trafic est resté fortement perturbé sur la ligne à grande vitesse Sud-Est entre Paris et la province."
     ],
     "centre": [
-      "La circulation des trains est fortement perturbée sur la ligne à grande vitesse Sud-Est à la suite d'une panne survenue entre Le Creusot et Mâcon.",
-      "Les voyageurs du convoi Paris-Toulon ont subi huit heures de retard et la compagnie promet un remboursement exceptionnel de 150 %.",
-      "Le trafic demeure ralenti toute la journée avec des retards notables et des déviations prévues sur le réseau."
+      "Une avarie survenue entre Le Creusot et Mâcon paralyse la ligne à grande vitesse Sud-Est ce mardi.",
+      "Les usagers à bord de la liaison Paris-Toulon ont connu une immobilisation nocturne et un retard notable de huit heures.",
+      "La compagnie ferroviaire annonce des perturbations généralisées et des retards d'une à deux heures sur l'ensemble de l'axe."
     ],
     "droite": [
-      "Environ 500 usagers ont été concernés par l'arrêt prolongé d'une rame en Saône-et-Loire durant la nuit de lundi à mardi.",
-      "La SNCF annonce un dédommagement de 150 % pour les passagers touchés et signale des retards généralisés oscillant entre une et deux heures sur la ligne Sud-Est."
+      "Un incident technique sur la ligne Sud-Est a immobilisé un train Paris-Toulon pendant toute la nuit en Saône-et-Loire.",
+      "La compagnie promet un dédommagement exceptionnel de 150 % aux voyageurs concernés par cette nuit de blocage.",
+      "Le trafic global subit des retards allant de 90 à 100 minutes, avec des déviations sur les voies classiques."
     ]
   },
   "differences": [
-    "La gauche se focalise strictement sur les conditions éprouvantes du voyage nocturne et l'importante durée du retard subi par les usagers.",
-    "Le centre d'oriente vers les aspects logistiques de la perturbation ferroviaire tout en détaillant les mesures commerciales de compensation promises par la direction.",
-    "La droite insiste à la fois sur l'ampleur des répercussions sur l'ensemble de la ligne Sud-Est et sur les annonces financières de la compagnie, Europe 1 précisant la hauteur exacte du remboursement."
+    "La gauche insiste sur les conditions éprouvantes des passagers et la durée totale du trajet atteignant douze heures.",
+    "Le centre privilégie l'information technique en direct sur les perturbations de trafic et l'origine géographique de la panne.",
+    "La droite met en avant les mesures commerciales de la compagnie, notamment le remboursement exceptionnel de 150 %."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 11,
-  "summarizedAt": "2026-12-29T12:01:35.319Z"
+  "summarizedArticleCount": 14,
+  "summarizedAt": "2026-12-29T23:01:35.713Z"
 }
