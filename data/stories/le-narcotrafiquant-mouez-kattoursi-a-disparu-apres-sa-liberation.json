@@ -6,6 +6,30 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "7aa5e954890e",
+      "outletId": "le-figaro",
+      "headline": "Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé",
+      "url": "https://www.lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229",
+      "publishedAt": "2026-12-29T09:55:01.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/908de196b1666f42918e6a658a7b708739624ca9d155cb52a4b450b89b051fb7.JPG",
+      "photoCredit": "JEAN-FRANCOIS MONIER / AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
+      "id": "9b113892ee63",
+      "outletId": "europe-1",
+      "headline": "Le narcotrafiquant Mouez Kattoursi, libéré suite à une erreur des magistrats, a pris la fuite",
+      "url": "https://www.europe1.fr/police-justice/le-narcotrafiquant-mouez-kattoursi-libere-suite-a-une-erreur-des-magistrats-a-pris-la-fuite-1265158?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-29T09:20:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/29/09/afp_20210520_hl_tdurand_1456165_v1_highres_francehautesalpeselectronicmonitorin_1_6b338190ea3db.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "4d0f8dff44db",
       "outletId": "le-parisien",
       "headline": "Le narcotrafiquant assigné à résidence Mouez Kattoursi a disparu, son bracelet électronique ne répond plus",
@@ -63,7 +87,7 @@
     }
   ],
   "topicId": "bc1e6d7293c5",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -303,34 +327,31 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 2
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "Mouez Kattoursi, âgé de 47 ans, a été remis en liberté mi-décembre en raison d'une erreur judiciaire des magistrats et placé sous assignation à résidence avec un bracelet électronique.",
-      "Le narcotrafiquant a disparu après la cessation du fonctionnement de son dispositif de surveillance électronique, signalée le 24 décembre.",
-      "Il purgeait une condamnation à 12 ans de prison pour trafic de stupéfiants."
+      "Mouez Kattoursi, condamné à douze ans de réclusion pour trafic de stupéfiants, a vu son bracelet électronique cesser d'émettre le 24 décembre.",
+      "Il bénéficiait d'un placement sous contrôle judiciaire depuis la mi-décembre en raison d'une erreur de procédure commise par des magistrats en région parisienne."
     ],
     "centre": [
-      "Le narcotrafiquant Mouez Kattoursi, assigné à résidence sous bracelet électronique, s'est évaporé.",
-      "Sa libération initiale découle d'une erreur commise par des magistrats.",
-      "Le signal de son dispositif de contrôle ne répond plus, actant sa fuite."
+      "Le narcotrafiquant Mouez Kattoursi, assigné à résidence en région parisienne après une erreur des magistrats, a disparu.",
+      "Son bracelet électronique ne répond plus depuis la soirée du 24 décembre."
     ],
     "droite": [
-      "L'un des principaux importateurs de cocaïne en France, Mouez Kattoursi, s'est soustrait à ses obligations judiciaires.",
-      "Il avait été remis en liberté le 10 décembre suite à une grossière erreur de procédure des magistrats.",
-      "Une inspection avait déjà été diligentée par la Chancellerie concernant ce dossier."
+      "Mouez Kattoursi, considéré comme l'un des principaux importateurs de cocaïne en France, s'est volatilisé après une erreur judiciaire.",
+      "Remis en liberté le 10 décembre, son bracelet électronique ne répond plus depuis le 24 décembre et un mandat d'arrêt a été émis."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur l'erreur judiciaire à l'origine de la libération et détaille la chronologie de la disparition du narcotrafiquant.",
-    "Le centre adopte un format factuel et direct, qualifiant la disparition du délinquant de fuite sans s'attarder sur le contexte procédural.",
-    "La droite qualifie le magistrat de responsable d'une « grossière erreur » et souligne l'envergure criminelle du fuyard en tant que principal importateur de cocaïne."
+    "Le camp de gauche met l'accent sur la qualification judiciaire et le parcours carcéral de Mouez Kattoursi tout en soulignant l'origine procédurale de l'erreur.",
+    "Le centre livre un compte-rendu factuel axé sur la disparition technique du suspect et le dysfonctionnement de son bracelet électronique.",
+    "La droite insiste sur le profil criminel d'envergure du suspect et qualifie l'erreur judiciaire de grossière tout en évoquant la Chancellerie."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-29T09:01:39.516Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-29T10:01:36.694Z"
 }

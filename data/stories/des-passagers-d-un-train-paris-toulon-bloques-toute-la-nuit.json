@@ -6,6 +6,17 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "f1c4fe3ec0b3",
+      "outletId": "europe-1",
+      "headline": "Un TGV immobilisé toute la nuit, des passagers à bout... La SNCF annonce un remboursement exceptionnel",
+      "url": "https://www.europe1.fr/societe/un-tgv-immobilise-toute-la-nuit-des-passagers-a-bout-la-sncf-annonce-un-remboursement-exceptionnel-1265146?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-29T09:06:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/29/09/afp_20251229_hl_nguyonnet_3004273_v1_highres_francetransporttrainsncfparistrain_1_6b3377426baa7.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "b09a7f231e8d",
       "outletId": "le-parisien",
       "headline": "Les passagers d’un TGV Paris-Toulon bloqués toute la nuit en raison d’une panne, le trafic encore perturbé ce mardi sur la ligne Sud-Est",
@@ -29,7 +40,7 @@
     }
   ],
   "topicId": "60498d5e1fd3",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "society",
   "everInEdition": true,
   "activity": [
@@ -269,27 +280,33 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Des voyageurs ont passé toute la nuit bloqués à bord d'un TGV de la SNCF.",
-      "Le trafic est resté perturbé le mardi sur la ligne ferroviaire Sud-Est.",
-      "La compagnie ferroviaire a annoncé un dédommagement de 150 pour cent pour les huit heures de retard subies."
+      "franceinfo rapporte qu'un TGV Paris-Toulon a immobilisé des voyageurs durant la nuit.",
+      "Les passagers ont subi huit heures de retard au total selon franceinfo.",
+      "La compagnie ferroviaire prévoit un dédommagement de 150 % pour les usagers concernés."
     ],
     "centre": [
-      "Un train à grande vitesse effectuant la liaison entre Paris et Toulon a été immobilisé durant toute la nuit à cause d'une panne.",
-      "Les perturbations sur le trafic de la ligne Sud-Est se sont prolongées au cours de la journée du mardi."
+      "Le Parisien indique qu'un train reliant Paris à Toulon est resté bloqué toute la nuit à cause d'une panne.",
+      "Le trafic ferroviaire demeure perturbé ce mardi sur l'axe Sud-Est."
+    ],
+    "droite": [
+      "Europe 1 mentionne une panne matérielle dans le secteur du Creusot-Montceau-les-Mines-Montchanin en Saône-et-Loire.",
+      "La SNCF annonce des retards estimés entre 90 et 100 minutes ainsi que des déviations sur les lignes classiques.",
+      "La direction promet un remboursement exceptionnel de 150 % aux passagers du train immobilisé."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur l'ampleur du retard total et les modalités financières du dédommagement promis par la compagnie.",
-    "Le centre se focalise principalement sur la description logistique de l'événement nocturne et sur la persistance des perturbations sur la ligne."
+    "La gauche insiste principalement sur l'ampleur du temps perdu avec un volume horaire précis de huit heures de retard.",
+    "Le centre livre un compte-rendu synthétique centré sur l'immobilisation nocturne et les perturbations de trafic en découlant.",
+    "La droite privilégie les détails techniques et logistiques de l'incident, de la localisation exacte de la panne aux recommandations de la SNCF."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-29T09:01:39.516Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-29T10:01:36.694Z"
 }

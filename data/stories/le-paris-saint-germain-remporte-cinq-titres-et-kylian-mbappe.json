@@ -6,6 +6,18 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "d714b8f2a7dd",
+      "outletId": "le-figaro",
+      "headline": "«Sois libre de rêver» : le discours inspirant de Kylian Mbappé, élu joueur de la saison aux Globe Soccer Awards",
+      "url": "https://www.lefigaro.fr/sports/football/sois-libre-de-rever-le-discours-inspirant-de-kylian-mbappe-elu-joueur-de-la-saison-aux-globe-soccer-awards-20261229",
+      "publishedAt": "2026-12-29T09:49:55.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/2131x1199_crop/2026/12/29/3879baf2901432c6a92db6bda0999ea606df694dcee3a50b6fb91c58508ba210.JPG",
+      "photoCredit": "Zuma / Icon Sport",
+      "frontPage": false,
+      "kind": "news",
+      "section": "sport"
+    },
+    {
       "id": "5721fb5dfe25",
       "outletId": "france-24",
       "headline": "Kylian Mbappé récompensé pour sa saison aux Globe Soccer Awards à Dubaï",
@@ -75,30 +87,10 @@
     }
   ],
   "topicId": "6baa30e37a2c",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "sport",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798444800000,
-      "end": 1798448400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798448400000,
-      "end": 1798452000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798452000000,
       "end": 1798455600000,
@@ -318,25 +310,45 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798531200000,
+      "end": 1798534800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798534800000,
+      "end": 1798538400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "La 17e édition des Globe Soccer Awards s'est tenue ce lundi 28 décembre à Dubaï.",
-      "Kylian Mbappé a été sacré meilleur joueur du monde lors de cet événement.",
-      "Le Paris Saint-Germain a remporté cinq distinctions au total au cours de la soirée."
+      "Kylian Mbappé a remporté les titres de meilleur joueur et meilleur attaquant de l'année aux Globe Soccer Awards à Dubaï.",
+      "Le Paris Saint-Germain a réalisé une razzia en obtenant cinq trophées lors de cette 17e édition.",
+      "D'autres personnalités comme Cristiano Ronaldo, Lamine Yamal ou Luis Enrique ont également été récompensées au cours de la cérémonie."
     ],
     "droite": [
-      "Kylian Mbappé a reçu le trophée du meilleur joueur de l'année à Dubaï.",
-      "Le Paris Saint-Germain a réalisé une razzia en obtenant cinq trophées lors de cette cérémonie.",
-      "Le palmarès complet inclut également des récompenses pour Cristiano Ronaldo, Lamine Yamal et Luis Enrique."
+      "Kylian Mbappé a été sacré meilleur joueur et meilleur attaquant de la saison lors des Globe Soccer Awards à Dubaï.",
+      "Le capitaine de l'équipe de France a prononcé un discours inspirant en recevant sa distinction.",
+      "Le Paris Saint-Germain a dominé le palmarès de l'événement en remportant cinq récompenses au total."
     ]
   },
   "differences": [
-    "Les médias du centre relaient l'événement en mettant en avant le triomphe global du Paris Saint-Germain et le sacre de Kylian Mbappé.",
-    "Les médias de droite détaillent de manière exhaustive le palmarès de la cérémonie tout en soulignant la domination du Paris Saint-Germain et la distinction de Kylian Mbappé."
+    "Les médias du centre adoptent un ton factuel et exhaustif, détaillant l'ensemble du palmarès et listant les différents lauréats de la cérémonie en insistant sur le succès global du PSG.",
+    "Les médias de droite focalisent davantage leur attention sur la figure de Kylian Mbappé, en mettant en avant ses déclarations et son statut de capitaine de l'équipe de France tout en saluant la performance du club parisien."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2026-12-28T21:01:43.649Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-29T10:01:36.694Z"
 }
