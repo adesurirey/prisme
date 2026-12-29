@@ -6,6 +6,17 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "d01053a5efdb",
+      "outletId": "rfi",
+      "headline": "L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers",
+      "url": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
+      "publishedAt": "2026-12-29T12:54:36.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/00949f76-f9d6-11f1-92a0-216aed18483f/w:1024/p:16x9/AFP-20261216-E2P76WF-v1-MidRes-UkraineRussiaConflictWar.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "e0b4d07a3d22",
       "outletId": "la-croix",
       "headline": "Guerre en Ukraine : un échange de 700 prisonniers prévu ; frappes mortelles sur Zaporijjia",
@@ -39,20 +50,10 @@
     }
   ],
   "topicId": "b3c5c99f90cb",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798459200000,
-      "end": 1798462800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798462800000,
       "end": 1798466400000,
@@ -282,24 +283,35 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798545600000,
+      "end": 1798549200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Kyiv et Moscou prévoient le rapatriement de 700 détenus entre mercredi et jeudi d'après l'annonce faite lundi 28 décembre par les belligérants.",
-      "Une frappe menée par les forces russes a provoqué la mort de trois civils dans le nord-est ukrainien durant la même journée."
+      "Kyiv et Moscou ont convenu d'un échange global de 700 prisonniers de guerre.",
+      "Le rapatriement des personnes concernées doit s'étaler du mercredi au jeudi.",
+      "Une frappe menée par les forces russes a provoqué la mort de trois civils dans le nord-est ukrainien."
     ],
     "centre": [
-      "Les belligérants ukrainien et russe ont validé les listes pour un prochain échange de 700 prisonniers de guerre.",
-      "L'opération de libération est programmée en milieu de semaine selon les autorités des deux pays.",
-      "Des frappes meurtrières attribuées à la Russie ont frappé Zaporijjia, faisant trois victimes fatales et huit blessés."
+      "Un échange prévoyant la libération de 700 prisonniers a été officialisé par l'Ukraine et la Russie.",
+      "L'opération de libération est programmée pour se dérouler entre mercredi et jeudi selon les sources.",
+      "Des bombardements russes sur Zaporijjia ont causé la mort de trois personnes et fait huit blessés."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le calendrier précis des libérations et relève le lieu exact de l'attaque meurtissante dans le nord-est.",
-    "Le centre associe directement l'échange de prisonniers aux bombardements précis recensés à Zaporijjia."
+    "Libération adopte un angle centré sur le déroulement temporel de l'échange et mentionne une frappe mortelle dans le nord-est de l'Ukraine sans préciser sa localisation exacte.",
+    "Les médias du centre associent l'annonce de l'échange de prisonniers aux frappes spécifiques qui ont touché la ville de Zaporijjia en faisant un bilan précis des victimes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-29T12:01:35.319Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-29T13:01:39.474Z"
 }
