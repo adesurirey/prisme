@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-28T23:01:52.483Z",
+  "builtAt": "2026-12-29T00:01:55.356Z",
   "latestStories": [
     {
       "id": "9dfe111bafc1",
@@ -1457,6 +1457,17 @@
           "section": "world"
         },
         {
+          "id": "34b481030dc3",
+          "outletId": "france-24",
+          "headline": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
+          "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+          "publishedAt": "2026-12-28T20:49:51.000Z",
+          "imageUrl": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
           "id": "3494b816550a",
           "outletId": "rfi",
           "headline": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
@@ -1699,10 +1710,10 @@
           "end": 1798491600000,
           "counts": {
             "gauche": 0,
-            "centre": 0,
+            "centre": 1,
             "droite": 0
           },
-          "total": 0
+          "total": 1
         },
         {
           "start": 1798491600000,
@@ -5822,7 +5833,7 @@
           "url": "https://www.ouest-france.fr/societe/faits-divers/fusillade-sanglante-dans-un-temple-sikh-aux-etats-unis-six-personnes-hospitalisees-en-californie-5cfa057c-028b-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-28T07:15:51.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjQzZDg2NjRlM2MyNDMxMmQyZmY0M2EyNzBkZWYzNjQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5f74e646d23363dcf271e8a0e0b0d70af94e14fd6769d67071387614f958b126",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -6835,6 +6846,39 @@
       "storyDay": "2026-12-28",
       "articles": [
         {
+          "id": "18b36eb32775",
+          "outletId": "bfmtv",
+          "headline": "Cuba frappée: le Brésil, le Canada et le Mexique exhortent Washington à éviter de \"nouvelles actions militaires\"",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-frappee-le-bresil-le-canada-et-le-mexique-exhortent-washington-a-eviter-de-nouvelles-actions-militaires_VN-202612280523.html",
+          "publishedAt": "2026-12-28T23:38:35.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/n-TOtbiUcBj8CIcwvuoDxHD3zvw=/0x0:1280x720/800x0/images/Cuba-frappee-le-Bresil-le-Canada-et-le-Mexique-exhortent-Washington-a-eviter-de-nouvelles-actions-militaires-2408147.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "56e497087766",
+          "outletId": "bfmtv",
+          "headline": "Cuba: des manifestants à New York dénoncent les frappes des États-Unis à Cuba",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-des-manifestants-a-new-york-denoncent-les-frappes-des-etats-unis-a-cuba_VN-202612280522.html",
+          "publishedAt": "2026-12-28T23:30:46.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dCQL2z_X2ZVlZCv7O_7KzUKRD40=/0x0:1280x720/800x0/images/Cuba-des-manifestants-a-New-York-denoncent-les-frappes-des-Etats-Unis-a-Cuba-2408146.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "07fe3c09ea5b",
+          "outletId": "bfmtv",
+          "headline": "Frappes à Cuba: manifestation à New York contre l'intervention américaine",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-a-cuba-manifestation-a-new-york-contre-l-intervention-americaine_VN-202612280520.html",
+          "publishedAt": "2026-12-28T23:17:04.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OgO_lwqMjYml-EsZMNtNlpiN1lc=/0x0:1280x720/800x0/images/Frappes-a-Cuba-manifestation-a-New-York-contre-l-intervention-americaine-2408145.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
           "id": "8c87f83dbdc8",
           "outletId": "bfmtv",
           "headline": "Frappes sur Cuba: des miliers de manifestants se rassemblent dans les capitales européenne pour dénoncer l'attaque américaine",
@@ -11080,16 +11124,6 @@
       "everInEdition": true,
       "activity": [
         {
-          "start": 1798412400000,
-          "end": 1798416000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
           "start": 1798416000000,
           "end": 1798419600000,
           "counts": {
@@ -11318,6 +11352,16 @@
             "droite": 1
           },
           "total": 11
+        },
+        {
+          "start": 1798498800000,
+          "end": 1798502400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 3,
+            "droite": 0
+          },
+          "total": 3
         }
       ],
       "summaries": {
@@ -12124,331 +12168,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 10,
       "summarizedAt": "2026-12-28T13:01:36.314Z"
-    },
-    {
-      "id": "d3ac7c31cf06",
-      "slug": "donald-trump-designe-la-banque-centrale-americaine-comme-le",
-      "title": "Donald Trump qualifie la Réserve fédérale américaine d'ennemi pire que la Chine ou la Russie",
-      "createdAt": "2026-12-28T01:01:31.813Z",
-      "storyDay": "2026-12-28",
-      "articles": [
-        {
-          "id": "0ec5d92c666f",
-          "outletId": "20-minutes",
-          "headline": "Pour Trump, le pire ennemi des Etats-Unis n’est ni la Russie, ni la Chine, mais sa propre banque centrale",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4272364-20261228-trump-pire-ennemi-etats-unis-russie-chine-propre-banque-centrale?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-28T06:39:11.000Z",
-          "imageUrl": "https://img.20mn.fr/qin-3w5hSQSf8c0hGhm5zik/1200x768_le-president-donald-trump-participe-a-un-appel-avec-des-militaires-au-domaine-de-mar-a-lago-a-palm-beach-en-floride-le-jeudi-24-decembre-2026-ap-photo-jacquelyn-martin-flpu592-26358833896783-2612250011",
-          "frontPage": false,
-          "kind": "opinion",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "a23b08bb5749",
-          "outletId": "bfmtv",
-          "headline": "Donald Trump cible à nouveau la Réserve fédérale américaine, qu'il qualifie d'\"ennemi\" pire que la Russie ou la Chine",
-          "url": "https://www.bfmtv.com/economie/international/donald-trump-s-en-prend-a-nouveau-a-la-reserve-federale-americaine-qu-il-qualifie-d-ennemi-pire-que-la-russie-ou-la-chine_AD-202612280037.html",
-          "publishedAt": "2026-12-28T05:38:53.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/j4y40pZZBnt1FjSCfNB8PGET8Fc=/0x106:2048x1258/800x0/images/Donald-Trump-a-Mar-a-Lago-en-Floride-le-24-decembre-2026-2407129.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        },
-        {
-          "id": "a3599fcdca0e",
-          "outletId": "le-parisien",
-          "headline": "« Pas la Chine ni la Russie » : Donald Trump estime que le « plus dangereux ennemi » des États-Unis est… sa Banque Centrale",
-          "url": "https://www.leparisien.fr/international/etats-unis/pas-la-chine-ni-la-russie-donald-trump-estime-que-le-plus-dangereux-ennemi-des-etats-unis-est-sa-banque-centrale-28-12-2026-ZQZ6RSUBNBEEPJ7TDUAD4VFKSU.php",
-          "publishedAt": "2026-12-28T01:01:31.813Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "d856af7195b3",
-          "outletId": "le-figaro",
-          "headline": "Trump qualifie la Fed d'«ennemi» pire que la Russie ou la Chine",
-          "url": "https://www.lefigaro.fr/international/trump-qualifie-la-fed-d-ennemi-pire-que-la-russie-ou-la-chine-20261228",
-          "publishedAt": "2026-12-27T23:09:09.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/28/fa892e6430550e2d1c24d965cf63ee7a612002217e592978b95eae604ce88e5f.jpg",
-          "photoCredit": "Nathan Howard / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "d3ac7c31cf06",
-      "titledArticleCount": 4,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798354800000,
-          "end": 1798358400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798358400000,
-          "end": 1798362000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798362000000,
-          "end": 1798365600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798365600000,
-          "end": 1798369200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798369200000,
-          "end": 1798372800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798372800000,
-          "end": 1798376400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798376400000,
-          "end": 1798380000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798380000000,
-          "end": 1798383600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798383600000,
-          "end": 1798387200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798387200000,
-          "end": 1798390800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798390800000,
-          "end": 1798394400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798394400000,
-          "end": 1798398000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798398000000,
-          "end": 1798401600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798401600000,
-          "end": 1798405200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798405200000,
-          "end": 1798408800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798408800000,
-          "end": 1798412400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798412400000,
-          "end": 1798416000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798416000000,
-          "end": 1798419600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798419600000,
-          "end": 1798423200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798423200000,
-          "end": 1798426800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798426800000,
-          "end": 1798430400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798430400000,
-          "end": 1798434000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798434000000,
-          "end": 1798437600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798437600000,
-          "end": 1798441200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Donald Trump désigne sa propre banque centrale comme le pire adversaire des États-Unis, devançant la Russie et la Chine.",
-          "Le chef de l'État s'attaque régulièrement à cette institution financière indépendante qui lui oppose de la résistance."
-        ],
-        "centre": [
-          "Donald Trump qualifie la Réserve fédérale de « plus grand et plus dangereux ennemi » du pays, dépassant la Chine et la Russie.",
-          "L'institution a augmenté ses taux directeurs à deux reprises en 2026 en opposition aux souhaits du président américain.",
-          "Le dirigeant tente d'exercer une influence sur les choix de politique monétaire de la Fed depuis son accession à son second mandat."
-        ],
-        "droite": [
-          "Donald Trump qualifie la Fed d'« ennemi » pire que la Russie ou la Chine.",
-          "Le président cherche à influencer les orientations de politique monétaire de l'institution depuis le début de son second mandat."
-        ]
-      },
-      "differences": [
-        "Le camp gauche analyse la situation au travers d'une tribune critique en insistant sur l'indépendance de l'institution face aux attaques présidentielles.",
-        "Le camp centre adopte une approche factuelle en combinant les déclarations présidentielles avec le contexte des hausses de taux directeurs de 2026.",
-        "Le camp droite se focalise strictement sur les propos présidentiels et sur la volonté de peser dans les choix de politique monétaire."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 4,
-      "summarizedAt": "2026-12-28T09:01:46.543Z"
     }
   ],
   "feedStories": [
@@ -12459,6 +12178,39 @@
       "createdAt": "2026-12-28T08:01:38.320Z",
       "storyDay": "2026-12-28",
       "articles": [
+        {
+          "id": "18b36eb32775",
+          "outletId": "bfmtv",
+          "headline": "Cuba frappée: le Brésil, le Canada et le Mexique exhortent Washington à éviter de \"nouvelles actions militaires\"",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-frappee-le-bresil-le-canada-et-le-mexique-exhortent-washington-a-eviter-de-nouvelles-actions-militaires_VN-202612280523.html",
+          "publishedAt": "2026-12-28T23:38:35.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/n-TOtbiUcBj8CIcwvuoDxHD3zvw=/0x0:1280x720/800x0/images/Cuba-frappee-le-Bresil-le-Canada-et-le-Mexique-exhortent-Washington-a-eviter-de-nouvelles-actions-militaires-2408147.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "56e497087766",
+          "outletId": "bfmtv",
+          "headline": "Cuba: des manifestants à New York dénoncent les frappes des États-Unis à Cuba",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-des-manifestants-a-new-york-denoncent-les-frappes-des-etats-unis-a-cuba_VN-202612280522.html",
+          "publishedAt": "2026-12-28T23:30:46.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dCQL2z_X2ZVlZCv7O_7KzUKRD40=/0x0:1280x720/800x0/images/Cuba-des-manifestants-a-New-York-denoncent-les-frappes-des-Etats-Unis-a-Cuba-2408146.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "07fe3c09ea5b",
+          "outletId": "bfmtv",
+          "headline": "Frappes à Cuba: manifestation à New York contre l'intervention américaine",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-a-cuba-manifestation-a-new-york-contre-l-intervention-americaine_VN-202612280520.html",
+          "publishedAt": "2026-12-28T23:17:04.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OgO_lwqMjYml-EsZMNtNlpiN1lc=/0x0:1280x720/800x0/images/Frappes-a-Cuba-manifestation-a-New-York-contre-l-intervention-americaine-2408145.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
         {
           "id": "8c87f83dbdc8",
           "outletId": "bfmtv",
@@ -16705,16 +16457,6 @@
       "everInEdition": true,
       "activity": [
         {
-          "start": 1798412400000,
-          "end": 1798416000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
           "start": 1798416000000,
           "end": 1798419600000,
           "counts": {
@@ -16943,6 +16685,16 @@
             "droite": 1
           },
           "total": 11
+        },
+        {
+          "start": 1798498800000,
+          "end": 1798502400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 3,
+            "droite": 0
+          },
+          "total": 3
         }
       ],
       "summaries": {
@@ -18260,6 +18012,17 @@
           "section": "world"
         },
         {
+          "id": "34b481030dc3",
+          "outletId": "france-24",
+          "headline": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
+          "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+          "publishedAt": "2026-12-28T20:49:51.000Z",
+          "imageUrl": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
           "id": "3494b816550a",
           "outletId": "rfi",
           "headline": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
@@ -18502,10 +18265,10 @@
           "end": 1798491600000,
           "counts": {
             "gauche": 0,
-            "centre": 0,
+            "centre": 1,
             "droite": 0
           },
-          "total": 0
+          "total": 1
         },
         {
           "start": 1798491600000,
@@ -26727,7 +26490,7 @@
           "url": "https://www.ouest-france.fr/societe/faits-divers/fusillade-sanglante-dans-un-temple-sikh-aux-etats-unis-six-personnes-hospitalisees-en-californie-5cfa057c-028b-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-28T07:15:51.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjQzZDg2NjRlM2MyNDMxMmQyZmY0M2EyNzBkZWYzNjQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5f74e646d23363dcf271e8a0e0b0d70af94e14fd6769d67071387614f958b126",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -27624,6 +27387,39 @@
       "createdAt": "2026-12-28T08:01:38.320Z",
       "storyDay": "2026-12-28",
       "articles": [
+        {
+          "id": "18b36eb32775",
+          "outletId": "bfmtv",
+          "headline": "Cuba frappée: le Brésil, le Canada et le Mexique exhortent Washington à éviter de \"nouvelles actions militaires\"",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-frappee-le-bresil-le-canada-et-le-mexique-exhortent-washington-a-eviter-de-nouvelles-actions-militaires_VN-202612280523.html",
+          "publishedAt": "2026-12-28T23:38:35.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/n-TOtbiUcBj8CIcwvuoDxHD3zvw=/0x0:1280x720/800x0/images/Cuba-frappee-le-Bresil-le-Canada-et-le-Mexique-exhortent-Washington-a-eviter-de-nouvelles-actions-militaires-2408147.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "56e497087766",
+          "outletId": "bfmtv",
+          "headline": "Cuba: des manifestants à New York dénoncent les frappes des États-Unis à Cuba",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-des-manifestants-a-new-york-denoncent-les-frappes-des-etats-unis-a-cuba_VN-202612280522.html",
+          "publishedAt": "2026-12-28T23:30:46.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dCQL2z_X2ZVlZCv7O_7KzUKRD40=/0x0:1280x720/800x0/images/Cuba-des-manifestants-a-New-York-denoncent-les-frappes-des-Etats-Unis-a-Cuba-2408146.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "07fe3c09ea5b",
+          "outletId": "bfmtv",
+          "headline": "Frappes à Cuba: manifestation à New York contre l'intervention américaine",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-a-cuba-manifestation-a-new-york-contre-l-intervention-americaine_VN-202612280520.html",
+          "publishedAt": "2026-12-28T23:17:04.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OgO_lwqMjYml-EsZMNtNlpiN1lc=/0x0:1280x720/800x0/images/Frappes-a-Cuba-manifestation-a-New-York-contre-l-intervention-americaine-2408145.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
         {
           "id": "8c87f83dbdc8",
           "outletId": "bfmtv",
@@ -31870,16 +31666,6 @@
       "everInEdition": true,
       "activity": [
         {
-          "start": 1798412400000,
-          "end": 1798416000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
           "start": 1798416000000,
           "end": 1798419600000,
           "counts": {
@@ -32108,6 +31894,16 @@
             "droite": 1
           },
           "total": 11
+        },
+        {
+          "start": 1798498800000,
+          "end": 1798502400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 3,
+            "droite": 0
+          },
+          "total": 3
         }
       ],
       "summaries": {
@@ -39153,300 +38949,115 @@
       "summarizedAt": "2026-12-28T09:01:46.543Z"
     },
     {
-      "id": "f7cf4cef87c5",
-      "slug": "donald-trump-laisse-entrer-en-vigueur-la-loi-restreignant-les",
-      "title": "Donald Trump laisse entrer en vigueur la loi restreignant les exportations de puces",
-      "createdAt": "2026-12-28T00:01:46.942Z",
-      "storyDay": "2026-12-27",
+      "id": "23f83ea52d85",
+      "slug": "le-ministere-de-la-sante-annonce-que-le-bilan-des-morts-a-gaza",
+      "title": "Le ministère de la Santé annonce que le bilan des morts à Gaza a atteint 75.000 depuis octobre 2023",
+      "createdAt": "2026-12-28T22:01:42.930Z",
+      "storyDay": "2026-12-28",
       "articles": [
         {
-          "id": "bf224d10f042",
-          "outletId": "tf1-info",
-          "headline": "Restriction des exportations de puces : Donald Trump juge la loi \"extrêmement dangereuse\" mais la laissera entrer en vigueur",
-          "url": "https://www.tf1info.fr/international/restriction-des-exportations-de-puces-donald-trump-juge-la-loi-extremement-dangereuse-mais-la-laissera-entrer-en-vigueur-2485129.html",
-          "publishedAt": "2026-12-28T06:59:17.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/720/480/donald-trump-mar-a-lago-decembre-2026-6a601b-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "1f61c75c4f38",
-          "outletId": "bfmtv",
-          "headline": "Donald Trump dit qu'il ne signera pas la loi de restriction des exportations de puces américaines, adoptée par le Congrès (mais il la laissera quand même entrer en vigueur le 2 janvier)",
-          "url": "https://www.bfmtv.com/economie/international/donald-trump-dit-qu-il-ne-signera-pas-la-loi-de-restriction-des-exportations-de-puces-americaines-adoptee-par-le-congres-mais-il-la-laissera-quand-meme-entrer-en-vigueur-le-2-janvier_AD-202612280057.html",
-          "publishedAt": "2026-12-28T06:11:38.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bgvZXQouF5a-63027DvwHBMZIns=/0x0:2048x1152/800x0/images/Trump-Xi-NVIDIA-Puces-2406467.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "f3166c87aa07",
-          "outletId": "le-monde",
-          "headline": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
-          "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
-          "publishedAt": "2026-12-28T01:08:12.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/24/118/0/8256/4128/644/322/60/0/75973b5_ftp-1-wsjhtzcog9im-afp-e3dr3rt.jpg",
-          "photoCredit": "SAUL LOEB/AFP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "d11896b52b0b",
+          "id": "e795c35a7da4",
           "outletId": "le-parisien",
-          "headline": "« Un affrontement avec la Chine qui pourrait déboucher sur une 3e guerre mondiale » : Trump furieux au sujet de la loi sur les exportations de puces",
-          "url": "https://www.leparisien.fr/international/etats-unis/un-affrontement-avec-la-chine-qui-pourrait-deboucher-sur-une-3e-guerre-mondiale-trump-furieux-au-sujet-de-la-loi-sur-les-exportations-de-puces-28-12-2026-27BHNMGUZ5ABDOBV4TY6CL2DWY.php",
-          "publishedAt": "2026-12-28T00:01:46.942Z",
+          "headline": "Guerre à Gaza : le ministère de la Santé annonce un bilan de 75 000 morts depuis le 7 octobre 2023",
+          "url": "https://www.leparisien.fr/international/israel/guerre-a-gaza-le-ministere-de-la-sante-annonce-un-bilan-de-75-000-morts-depuis-le-7-octobre-2023-28-12-2026-PABSP4HAXJDZVD7X63RHRV3A3Y.php",
+          "publishedAt": "2026-12-28T22:01:42.930Z",
           "frontPage": false,
           "datedAtCollection": true,
           "kind": "news",
           "section": "world"
         },
         {
-          "id": "63087f1f6dc2",
-          "outletId": "ouest-france",
-          "headline": "Donald Trump annonce que la loi limitant les ventes de puces d’IA entrera en vigueur sans sa signature",
-          "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump-annonce-que-la-loi-limitant-les-ventes-de-puces-dia-entrera-en-vigueur-sans-sa-signature-d3bbeb2c-0249-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-27T23:22:37.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWMwOGEyNWQ2MWY4YzA4YTFlODAwYjQxYzk0MTAwYWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6522b0e46a8f70c6ede72205e870328690faea5e405ab8895b0061b593c726f5",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "2aa8b102cf1f",
-          "outletId": "rfi",
-          "headline": "Trump refuse de signer la loi de restriction des exportations de puces, mais la laissera entrer en vigueur",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-trump-refuse-de-signer-la-loi-de-restriction-des-exportations-de-puces-mais-la-laissera-entrer-en-vigueur",
-          "publishedAt": "2026-12-27T23:17:07.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "58a4199db888",
-          "outletId": "france-24",
-          "headline": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
-          "publishedAt": "2026-12-27T23:16:02.000Z",
-          "imageUrl": "https://s.france24.com/media/display/51b8dcc8-024b-11f2-837e-93f4f5b28d02/w:1024/p:16x9/AP26358862978609.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "e7c66c94b544",
+          "id": "65ba0ef32516",
           "outletId": "le-figaro",
-          "headline": "Donald Trump refuse de signer la loi restreignant les exportations de puces d’IA mais la laissera entrer en vigueur",
-          "url": "https://www.lefigaro.fr/international/donald-trump-refuse-de-signer-la-loi-restreignant-les-exportations-de-puces-d-ia-mais-la-laissera-entrer-en-vigueur-20261227",
-          "publishedAt": "2026-12-27T22:50:52.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/27/5462d034f7036c133d4818c8ea0cd777c31ef336f263ac0665cdb19dc3780bd7.jpg",
-          "photoCredit": "Nathan Howard / REUTERS",
-          "frontPage": false,
+          "headline": "Guerre à Gaza : le seuil des 75.000 morts atteint, selon le ministère de la Santé",
+          "url": "https://www.lefigaro.fr/flash-actu/guerre-a-gaza-le-seuil-des-75-000-morts-atteint-selon-le-ministere-de-la-sante-20261228",
+          "publishedAt": "2026-12-28T21:37:42.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/28/467ef7b4643ea1faeeb3392b2b253c00883568efa7147aa0d2d173efa0a2dd91.jpg",
+          "photoCredit": "Ramadan Abed / REUTERS",
+          "frontPage": true,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
+        },
+        {
+          "id": "01539d8b0c26",
+          "outletId": "la-croix",
+          "headline": "Gaza : le bilan des morts atteint 75 000, selon le ministère de la santé",
+          "url": "https://www.la-croix.com/international/gaza-le-bilan-des-morts-atteint-75-000-selon-le-ministere-de-la-sante-20261228",
+          "publishedAt": "2026-12-28T21:30:08.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2026/12/28/2623795-deux-hommes-palestiniens-fouillent-les-decombres-d.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "34b481030dc3",
+          "outletId": "france-24",
+          "headline": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
+          "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+          "publishedAt": "2026-12-28T20:49:51.000Z",
+          "imageUrl": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "3494b816550a",
+          "outletId": "rfi",
+          "headline": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+          "publishedAt": "2026-12-28T18:13:08.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/1ad3d2ae-02ea-11f2-9bf5-216aed18483f/w:1024/p:16x9/AP26360551906710.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "f32c2dc5c6a6",
+          "outletId": "franceinfo",
+          "headline": "A Gaza, 75 000 Palestiniens ont été tués dans les opérations militaires israéliennes depuis octobre 2023, des \"milliers d'autres sont toujours portés disparus\"",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-milliers-de-personnes-toujours-portees-disparues-le-nombre-de-palestiniens-tues-a-gaza-atteint-75-000-selon-le-decompte-du-ministere-de-la-sante-de-l-enclave_8347403.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-28T17:21:14.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/n2gRNa0beunzZmsyQXWRmEUIp_c/0x516:4961x3307/432x243/filters:format(jpg)/2026/12/28/6b3293cec2b3d881949431.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
         }
       ],
-      "topicId": "cdf567eab083",
-      "titledArticleCount": 8,
+      "topicId": "23f83ea52d85",
+      "titledArticleCount": 5,
       "section": "world",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798354800000,
-          "end": 1798358400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798358400000,
-          "end": 1798362000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798362000000,
-          "end": 1798365600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798365600000,
-          "end": 1798369200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798369200000,
-          "end": 1798372800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798372800000,
-          "end": 1798376400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798376400000,
-          "end": 1798380000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798380000000,
-          "end": 1798383600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798383600000,
-          "end": 1798387200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798387200000,
-          "end": 1798390800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798390800000,
-          "end": 1798394400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798394400000,
-          "end": 1798398000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798398000000,
-          "end": 1798401600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798401600000,
-          "end": 1798405200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798405200000,
-          "end": 1798408800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798408800000,
-          "end": 1798412400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
         {
           "start": 1798412400000,
           "end": 1798416000000,
           "counts": {
             "gauche": 0,
-            "centre": 3,
+            "centre": 0,
             "droite": 0
           },
-          "total": 3
+          "total": 0
         },
         {
           "start": 1798416000000,
           "end": 1798419600000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
+            "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1798419600000,
           "end": 1798423200000,
           "counts": {
-            "gauche": 1,
+            "gauche": 0,
             "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1798423200000,
@@ -39493,34 +39104,196 @@
           "end": 1798441200000,
           "counts": {
             "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798441200000,
+          "end": 1798444800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798444800000,
+          "end": 1798448400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798448400000,
+          "end": 1798452000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798452000000,
+          "end": 1798455600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798455600000,
+          "end": 1798459200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798459200000,
+          "end": 1798462800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798462800000,
+          "end": 1798466400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798466400000,
+          "end": 1798470000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798470000000,
+          "end": 1798473600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798473600000,
+          "end": 1798477200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798477200000,
+          "end": 1798480800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798480800000,
+          "end": 1798484400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798484400000,
+          "end": 1798488000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798488000000,
+          "end": 1798491600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798491600000,
+          "end": 1798495200000,
+          "counts": {
+            "gauche": 0,
             "centre": 1,
             "droite": 1
           },
           "total": 2
+        },
+        {
+          "start": 1798495200000,
+          "end": 1798498800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
       ],
       "summaries": {
         "gauche": [
-          "Le Monde rapporte que Donald Trump juge le texte \"extrêmement néfaste et dangereux\" pour les relations entre Washington et Pékin.",
-          "Le président américain a choisi de ne pas signer la loi restreignant les exportations de puces informatiques tout en la laissant \"suivre son cours\" sans veto."
+          "Les autorités de l'enclave recensent 75.000 Palestiniens tués dans les opérations militaires israéliennes depuis octobre 2023.",
+          "Le décompte officiel exclut les décès imputés au froid, à la malnutrition, aux maladies ou à l'effondrement des bâtiments.",
+          "Des milliers de personnes demeurent portées disparues sous les décombres de la bande de Gaza."
         ],
         "centre": [
-          "Donald Trump a annoncé qu'il ne signerait pas le projet de loi du Congrès durcissant les restrictions sur les exportations de puces d'intelligence artificielle.",
-          "Le président américain a qualifié cette mesure de dangereuse pour les États-Unis et redoute un affrontement avec la Chine pouvant mener à une troisième guerre mondiale selon Le Parisien, mais il permettra son entrée en vigueur sans opposition de veto le 2 janvier."
+          "Le bilan global du conflit israélo-palestinien atteint 75.000 morts depuis le 7 octobre 2023, selon le ministère de la Santé.",
+          "La Croix précise que ce décompte ne comptabilise pas les victimes de la malnutrition et des maladies.",
+          "RFI indique que le travail des secours reste entravé par le manque de moyens pour fouiller les zones détruites."
         ],
         "droite": [
-          "Le Figaro indique que Donald Trump refuse de signer le texte limitant les exportations de puces d'IA, qu'il qualifie \"d'extrêmement néfaste et dangereux\" pour la sécurité nationale.",
-          "Le président américain laisse tout de même entrer la loi en vigueur tout en exprimant de vives inquiétudes quant à ses répercussions sur les relations diplomatiques avec Pékin."
+          "Le ministère de la Santé du Hamas annonce que le seuil des 75.000 morts a été franchi depuis le 7 octobre 2023.",
+          "Le Figaro relève qu'au moins 1.849 personnes ont péri depuis l'entrée en vigueur du cessez-le-feu en octobre 2025."
         ]
       },
       "differences": [
-        "La gauche met l'accent sur les inquiétudes diplomatiques entre Washington et Pékin en citant directement les qualificatifs employés par Donald Trump.",
-        "Le centre dramatise l'événement en évoquant le risque d'un affrontement majeur avec la Chine tout en détaillant le calendrier exact de l'entrée en vigueur de la loi.",
-        "La droite centre son analyse sur la menace que représente la loi pour la sécurité nationale américaine et les répercussions directes sur les relations avec Pékin."
+        "La gauche met exclusivement l'accent sur les opérations militaires israéliennes pour imputer les pertes humaines tout en soulignant la persistance de milliers de disparus.",
+        "Le centre livre un état des lieux factuel et détaillé des restrictions méthodologiques du décompte ainsi que des difficultés matérielles des secours.",
+        "La droite attribue explicitement le bilan au ministère de la Santé du Hamas et met en avant la poursuite des décès malgré le cessez-le-feu de 2025."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 8,
-      "summarizedAt": "2026-12-28T07:01:39.959Z"
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2026-12-28T22:01:42.930Z"
     },
     {
       "id": "40fa69ff61d2",
@@ -40973,7 +40746,7 @@
           "url": "https://www.ouest-france.fr/societe/faits-divers/fusillade-sanglante-dans-un-temple-sikh-aux-etats-unis-six-personnes-hospitalisees-en-californie-5cfa057c-028b-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-28T07:15:51.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjQzZDg2NjRlM2MyNDMxMmQyZmY0M2EyNzBkZWYzNjQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5f74e646d23363dcf271e8a0e0b0d70af94e14fd6769d67071387614f958b126",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -41276,342 +41049,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 5,
       "summarizedAt": "2026-12-28T08:01:38.320Z"
-    },
-    {
-      "id": "23f83ea52d85",
-      "slug": "le-ministere-de-la-sante-annonce-que-le-bilan-des-morts-a-gaza",
-      "title": "Le ministère de la Santé annonce que le bilan des morts à Gaza a atteint 75.000 depuis octobre 2023",
-      "createdAt": "2026-12-28T22:01:42.930Z",
-      "storyDay": "2026-12-28",
-      "articles": [
-        {
-          "id": "e795c35a7da4",
-          "outletId": "le-parisien",
-          "headline": "Guerre à Gaza : le ministère de la Santé annonce un bilan de 75 000 morts depuis le 7 octobre 2023",
-          "url": "https://www.leparisien.fr/international/israel/guerre-a-gaza-le-ministere-de-la-sante-annonce-un-bilan-de-75-000-morts-depuis-le-7-octobre-2023-28-12-2026-PABSP4HAXJDZVD7X63RHRV3A3Y.php",
-          "publishedAt": "2026-12-28T22:01:42.930Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "65ba0ef32516",
-          "outletId": "le-figaro",
-          "headline": "Guerre à Gaza : le seuil des 75.000 morts atteint, selon le ministère de la Santé",
-          "url": "https://www.lefigaro.fr/flash-actu/guerre-a-gaza-le-seuil-des-75-000-morts-atteint-selon-le-ministere-de-la-sante-20261228",
-          "publishedAt": "2026-12-28T21:37:42.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/28/467ef7b4643ea1faeeb3392b2b253c00883568efa7147aa0d2d173efa0a2dd91.jpg",
-          "photoCredit": "Ramadan Abed / REUTERS",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "01539d8b0c26",
-          "outletId": "la-croix",
-          "headline": "Gaza : le bilan des morts atteint 75 000, selon le ministère de la santé",
-          "url": "https://www.la-croix.com/international/gaza-le-bilan-des-morts-atteint-75-000-selon-le-ministere-de-la-sante-20261228",
-          "publishedAt": "2026-12-28T21:30:08.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/28/2623795-deux-hommes-palestiniens-fouillent-les-decombres-d.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "3494b816550a",
-          "outletId": "rfi",
-          "headline": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
-          "publishedAt": "2026-12-28T18:13:08.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/1ad3d2ae-02ea-11f2-9bf5-216aed18483f/w:1024/p:16x9/AP26360551906710.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "f32c2dc5c6a6",
-          "outletId": "franceinfo",
-          "headline": "A Gaza, 75 000 Palestiniens ont été tués dans les opérations militaires israéliennes depuis octobre 2023, des \"milliers d'autres sont toujours portés disparus\"",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-milliers-de-personnes-toujours-portees-disparues-le-nombre-de-palestiniens-tues-a-gaza-atteint-75-000-selon-le-decompte-du-ministere-de-la-sante-de-l-enclave_8347403.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-28T17:21:14.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/n2gRNa0beunzZmsyQXWRmEUIp_c/0x516:4961x3307/432x243/filters:format(jpg)/2026/12/28/6b3293cec2b3d881949431.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "23f83ea52d85",
-      "titledArticleCount": 5,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798412400000,
-          "end": 1798416000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798416000000,
-          "end": 1798419600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798419600000,
-          "end": 1798423200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798423200000,
-          "end": 1798426800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798426800000,
-          "end": 1798430400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798430400000,
-          "end": 1798434000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798434000000,
-          "end": 1798437600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798437600000,
-          "end": 1798441200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798441200000,
-          "end": 1798444800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798444800000,
-          "end": 1798448400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798448400000,
-          "end": 1798452000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798452000000,
-          "end": 1798455600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798455600000,
-          "end": 1798459200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798459200000,
-          "end": 1798462800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798462800000,
-          "end": 1798466400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798466400000,
-          "end": 1798470000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798470000000,
-          "end": 1798473600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798473600000,
-          "end": 1798477200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798477200000,
-          "end": 1798480800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798480800000,
-          "end": 1798484400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798484400000,
-          "end": 1798488000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798488000000,
-          "end": 1798491600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798491600000,
-          "end": 1798495200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        },
-        {
-          "start": 1798495200000,
-          "end": 1798498800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Les autorités de l'enclave recensent 75.000 Palestiniens tués dans les opérations militaires israéliennes depuis octobre 2023.",
-          "Le décompte officiel exclut les décès imputés au froid, à la malnutrition, aux maladies ou à l'effondrement des bâtiments.",
-          "Des milliers de personnes demeurent portées disparues sous les décombres de la bande de Gaza."
-        ],
-        "centre": [
-          "Le bilan global du conflit israélo-palestinien atteint 75.000 morts depuis le 7 octobre 2023, selon le ministère de la Santé.",
-          "La Croix précise que ce décompte ne comptabilise pas les victimes de la malnutrition et des maladies.",
-          "RFI indique que le travail des secours reste entravé par le manque de moyens pour fouiller les zones détruites."
-        ],
-        "droite": [
-          "Le ministère de la Santé du Hamas annonce que le seuil des 75.000 morts a été franchi depuis le 7 octobre 2023.",
-          "Le Figaro relève qu'au moins 1.849 personnes ont péri depuis l'entrée en vigueur du cessez-le-feu en octobre 2025."
-        ]
-      },
-      "differences": [
-        "La gauche met exclusivement l'accent sur les opérations militaires israéliennes pour imputer les pertes humaines tout en soulignant la persistance de milliers de disparus.",
-        "Le centre livre un état des lieux factuel et détaillé des restrictions méthodologiques du décompte ainsi que des difficultés matérielles des secours.",
-        "La droite attribue explicitement le bilan au ministère de la Santé du Hamas et met en avant la poursuite des décès malgré le cessez-le-feu de 2025."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2026-12-28T22:01:42.930Z"
     },
     {
       "id": "aa9d2779fc12",
@@ -43642,6 +43079,317 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 7,
       "summarizedAt": "2026-12-28T10:02:02.997Z"
+    },
+    {
+      "id": "9dfe111bafc1",
+      "slug": "cristiano-ronaldo-lance-un-appel-a-la-paix-aux-dirigeants-du",
+      "title": "Cristiano Ronaldo lance un appel à la paix aux dirigeants du monde pour 2027",
+      "createdAt": "2026-12-28T21:01:43.649Z",
+      "storyDay": "2026-12-28",
+      "articles": [
+        {
+          "id": "7a476a77a06f",
+          "outletId": "cnews",
+          "headline": "«Arrêtez les guerres» : le message poignant de Cristiano Ronaldo lors des Globe Soccer Awards",
+          "url": "https://www.cnews.fr/sport/2026-12-28/arretez-les-guerres-le-message-poignant-de-cristiano-ronaldo-lors-des-globe-soccer",
+          "publishedAt": "2026-12-28T21:28:37.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-20t162539z_559671266_up1emck19mpyd_rtrmadp_3_soccer-saudi-nsr-khl_6b32cb1f397a6.jpg?h=d7735fbe&itok=TJM9IR11",
+          "frontPage": false,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
+          "id": "970dffcb7299",
+          "outletId": "le-parisien",
+          "headline": "« S’il vous plaît, les grands de ce monde… » : l’appel à la paix de Cristiano Ronaldo aux dirigeants pour 2027",
+          "url": "https://www.leparisien.fr/sports/football/sil-vous-plait-les-grands-de-ce-monde-lappel-a-la-paix-de-cristiano-ronaldo-aux-dirigeants-pour-2027-28-12-2026-WROO2SJA5VE53HHMUUQDEQ6FQU.php",
+          "publishedAt": "2026-12-28T21:01:43.649Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "sport"
+        },
+        {
+          "id": "5f39a51854c1",
+          "outletId": "20-minutes",
+          "headline": "« Les gens ont besoin de paix » : Cristiano Ronaldo lance un appel « aux dirigeants du monde »",
+          "url": "https://www.20minutes.fr/sport/football/4272484-20261228-gens-besoin-paix-cristiano-ronaldo-lance-appel-dirigeants-monde?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-28T19:59:03.000Z",
+          "imageUrl": "https://img.20mn.fr/ABZCiNmHSSqUElQX4JbmzSk/1200x768_la-star-du-tennis-novak-djokovic-a-droite-recoit-un-prix-des-mains-de-la-star-du-football-portugais-cristiano-ronaldo-lors-de-la-17e-edition-des-globe-soccer-awards-a-atlantis-the-palm-a-dubai-aux-emirats-arabes-unis-le-lundi-28-decembre-2026-fabio-ferrari-la-presse-via-ap-th804-26362618536762-italie-sortie-credit-obligatoire-2612282048",
+          "frontPage": true,
+          "kind": "news",
+          "section": "sport",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "9dfe111bafc1",
+      "titledArticleCount": 3,
+      "section": "sport",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798408800000,
+          "end": 1798412400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798412400000,
+          "end": 1798416000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798416000000,
+          "end": 1798419600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798419600000,
+          "end": 1798423200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798423200000,
+          "end": 1798426800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798426800000,
+          "end": 1798430400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798430400000,
+          "end": 1798434000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798434000000,
+          "end": 1798437600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798437600000,
+          "end": 1798441200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798441200000,
+          "end": 1798444800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798444800000,
+          "end": 1798448400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798448400000,
+          "end": 1798452000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798452000000,
+          "end": 1798455600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798455600000,
+          "end": 1798459200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798459200000,
+          "end": 1798462800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798462800000,
+          "end": 1798466400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798466400000,
+          "end": 1798470000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798470000000,
+          "end": 1798473600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798473600000,
+          "end": 1798477200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798477200000,
+          "end": 1798480800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798480800000,
+          "end": 1798484400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798484400000,
+          "end": 1798488000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798488000000,
+          "end": 1798491600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798491600000,
+          "end": 1798495200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Cristiano Ronaldo a profité de la cérémonie des Globe Soccer Awards à Dubaï pour exhorter les dirigeants mondiaux à cesser les conflits armés.",
+          "Cette intervention publique de l'attaquant portugais fait suite à l'offensive menée par les États-Unis à Cuba."
+        ],
+        "centre": [
+          "Durant la remise des prix des Globe Soccer Awards, Cristiano Ronaldo a imploré les responsables politiques mondiaux de privilégier la paix pour l'année 2027.",
+          "Le footballeur de 41 ans a prononcé un discours insistant sur le besoin de paix pour les populations, peu de temps après l'opération militaire américaine à Cuba."
+        ],
+        "droite": [
+          "Lors des Globe Soccer Awards à Dubaï, l'attaquant portugais Cristiano Ronaldo a lancé un appel direct aux dirigeants de la planète pour stopper les guerres.",
+          "Ce message intervient quelques heures après l'offensive américaine lancée par Donald Trump contre Cuba, alors que le joueur recevait le trophée du plus grand joueur de l'histoire."
+        ]
+      },
+      "differences": [
+        "Le camp gauche privilégie une approche sobre et factuelle des déclarations du joueur en lien avec l'actualité internationale.",
+        "Le centre met l'accent sur la dimension solennelle et prospective de cet appel adressé aux dirigeants pour 2027.",
+        "La droite insiste particulièrement sur le contexte géopolitique immédiat et la figure de Donald Trump à l'origine de l'offensive contre Cuba."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 3,
+      "summarizedAt": "2026-12-28T22:01:42.930Z"
     }
   ]
 }
