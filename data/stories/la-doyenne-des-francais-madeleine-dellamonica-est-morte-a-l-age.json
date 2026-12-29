@@ -6,6 +6,17 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "c9172188da60",
+      "outletId": "franceinfo",
+      "headline": "La doyenne connue des Français, Madeleine Dellamonica, est morte à 114 ans",
+      "url": "https://www.franceinfo.fr/societe/la-doyenne-connue-des-francais-madeleine-dellamonica-est-morte-a-114-ans_8348306.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-29T08:23:44.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/PQFJwVlaeFrrTFABCSfky9_DZ6Y/0x0:588x330/432x243/filters:format(jpg)/2026/12/29/6b336da876798115418408.png",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "6b8b0bfc319a",
       "outletId": "bfmtv",
       "headline": "La doyenne des Français Madeleine Dellamonica est morte à l'âge de 114 ans",
@@ -132,20 +143,10 @@
     }
   ],
   "topicId": "55758799e095",
-  "titledArticleCount": 9,
+  "titledArticleCount": 12,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798444800000,
-      "end": 1798448400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798448400000,
       "end": 1798452000000,
@@ -375,34 +376,44 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798531200000,
+      "end": 1798534800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Madeleine Dellamonica est morte au Vésinet, dans les Yvelines, à l'âge de 114 ans.",
-      "Elle était reconnue comme la doyenne des Français et était également égyptologue.",
-      "Le maire de sa commune a salué « une femme de savoir et de passion » et une « mémoire vivante ».",
-      "Libération souligne à cette occasion que les centenaires sont de plus en plus nombreux en France."
+      "Madeleine Dellamonica, reconnue comme la doyenne des Français, est morte à l'âge de 114 ans.",
+      "L'égyptologue s'est éteinte au Vésinet, dans les Yvelines, où elle résidait depuis plusieurs années.",
+      "Le maire de sa commune a salué « une femme de savoir et de passion » ainsi qu'« une mémoire vivante de notre histoire ».",
+      "Les articles signalent par ailleurs que la population des centenaires tend à croître en France."
     ],
     "centre": [
-      "Madeleine Dellamonica est décédée à l'âge de 114 ans, détenant le titre de doyenne des Français depuis le mois de février.",
-      "Née en 1912, elle possédait la double nationalité et était également la doyenne des Suisses.",
-      "Elle résidait au Vésinet, dans les Yvelines, où elle a exercé en tant qu'historienne et spécialiste de l'égyptologie.",
-      "Le maire de la commune a rendu hommage à « une femme de savoir et de passion »."
+      "Madeleine Dellamonica est décédée à l'âge de 114 ans, succédant en février à Marie-Rose Tessier dans le titre de doyenne des Français.",
+      "Elle possédait également la double nationalité et détenait le titre de doyenne des Suisses.",
+      "L'ancienne historienne et passionnée d'égyptologie vivait depuis des décennies au Vésinet, dans les Yvelines.",
+      "Le maire de la commune a rendu hommage à son parcours et à sa vie qualifiée de hors du commun."
     ],
     "droite": [
-      "Madeleine Dellamonica est morte lundi 28 décembre à l'âge de 114 ans au Vésinet, dans les Yvelines.",
-      "Elle portait le titre de doyenne des Français depuis le 10 février dernier.",
-      "Le maire de la commune a annoncé sa disparition sur les réseaux sociaux.",
-      "Le Point précise qu'elle était spécialiste de l'Égypte antique et possédait la double nationalité franco-suisse."
+      "La doyenne des Français et de Suisse, Madeleine Dellamonica, est décédée lundi au Vésinet dans les Yvelines à l'âge de 114 ans.",
+      "L'information a été officiellement annoncée par le maire de la commune, Thibaut Gripoix.",
+      "Née en 1912 et spécialiste de l'Égypte antique, elle portait ce titre depuis le décès en février de Marie-Rose Tessier.",
+      "Le premier édile a salué une « femme de savoir et de passion » et une « mémoire vivante de notre histoire »."
     ]
   },
   "differences": [
-    "La gauche met en avant son parcours d'égyptologue tout en élargissant la perspective sur la démographie des centenaires en France.",
-    "Le centre dresse un portrait biographique complet en rappelant sa double nationalité franco-suisse et son titre de doyenne des Suisses.",
-    "La droite adopte un ton factuel axé sur l'annonce institutionnelle du maire du Vésinet et la date précise de son décès."
+    "La gauche privilégie une approche sociétale en mentionnant la progression du nombre de centenaires tout en rappelant le parcours d'égyptologue de la défunte.",
+    "Le centre livre un récit factuel et centré sur la double nationalité suisse de la doyenne et sa succession en février.",
+    "La droite adopte un ton plus solennel et local, s'appuyant longuement sur les citations hommages du maire du Vésinet."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 9,
-  "summarizedAt": "2026-12-28T20:01:33.060Z"
+  "summarizedArticleCount": 12,
+  "summarizedAt": "2026-12-29T09:01:39.516Z"
 }
