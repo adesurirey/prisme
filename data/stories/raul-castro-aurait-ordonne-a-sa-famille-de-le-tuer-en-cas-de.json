@@ -6,6 +6,18 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "1bedf3491456",
+      "outletId": "le-point",
+      "headline": "Raul Castro aurait donné pour consigne à sa famille de le tuer si les États-Unis tentaient de le capturer vivant",
+      "url": "https://www.lepoint.fr/monde/cuba-raul-castro-a-donne-pour-consigne-a-sa-famille-de-le-tuer-si-les-etats-unis-tentaient-de-le-6GTFWN3N6ND7NEZXU2N4BDDLJM/",
+      "publishedAt": "2026-12-29T15:00:22.000Z",
+      "imageUrl": "https://www.lepoint.fr/resizer/v2/S3U44LX7GJBA7EUUGKVXXRJPPY.jpg?auth=2c3ad7c7cf70d72c4665d2f7a26e50ba04892afb4ac36b9d3c4cbd25e86158d4&smart=true&width=1200&height=900",
+      "photoCredit": "Jorge Rey/MediaPunch/Shutterstock/SIPA",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "d9c4a84ec80c",
       "outletId": "bfmtv",
       "headline": "Cuba: l’ancien président Raúl Castro aurait demandé à sa famille de le tuer s’il risquait d'être capturé par les États-Unis",
@@ -42,30 +54,10 @@
     }
   ],
   "topicId": "b5555cfa1e97",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798466400000,
-      "end": 1798470000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798470000000,
-      "end": 1798473600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798473600000,
       "end": 1798477200000,
@@ -285,23 +277,43 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798552800000,
+      "end": 1798556400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798556400000,
+      "end": 1798560000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Selon des informations de presse, l'ancien dirigeant cubain Raúl Castro aurait donné instruction à ses proches de lui ôter la vie en cas de risque de capture par Washington.",
-      "L'ex-président chercherait ainsi à éviter le sort subi par Nicolás Maduro, actuellement incarcéré à New York."
+      "Raúl Castro aurait demandé à ses proches de l'abattre si les États-Unis tentaient de l'interpeller",
+      "Âgé de 95 ans et sous le coup d'un mandat d'arrêt américain, l'ancien dirigeant cubain refuse de finir incarcéré à New York comme Nicolás Maduro"
     ],
     "droite": [
-      "D'après les révélations du quotidien The Telegraph, l'ancien chef d'État cubain Raúl Castro aurait exigé de sa famille qu'elle l'achève s'il risquait d'être arrêté par les autorités américaines.",
-      "Cette directive viserait à échapper à une incarcération similaire à celle que subit actuellement le Vénézuélien Nicolás Maduro dans une prison new-yorkaise."
+      "Selon The Telegraph, Raúl Castro aurait ordonné à sa famille de mettre fin à ses jours pour éviter toute capture par Washington",
+      "L'ancien chef de l'État cubain, visé par la justice américaine à 95 ans, cherche à fuir le sort du Vénézuélien Nicolás Maduro"
     ]
   },
   "differences": [
-    "Le camp du centre expose l'information de manière neutre en se focalisant sur l'injonction prêtée à l'ancien dirigeant cubain et sa volonté d'échapper à une détention américaine.",
-    "Le camp de droite adopte un angle similaire fondé sur la même source, en insistant davantage sur la comparaison directe avec le cas de Nicolás Maduro pour souligner la peur de la capture."
+    "Le centre contextualise l'information en rappelant la situation de Nicolás Maduro à New York tout en soulignant le profil de l'ancien dirigeant cubain.",
+    "La droite privilégie une narration axée sur la menace américaine et cite explicitement les révélations de The Telegraph pour appuyer les craintes de capture de Raúl Castro."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-29T14:01:39.171Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-29T16:01:57.146Z"
 }

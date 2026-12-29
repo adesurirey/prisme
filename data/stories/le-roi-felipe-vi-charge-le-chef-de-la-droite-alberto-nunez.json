@@ -36,7 +36,7 @@
       "publishedAt": "2026-12-29T14:27:16.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/29/260/0/3120/1560/644/322/60/0/c365dd3_ftp-1-tdqj9mjbdo9s-afp-e3l29cq.jpg",
       "photoCredit": "ANDRES BALLESTEROS/AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -298,5 +298,30 @@
       },
       "total": 3
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le roi Felipe VI a chargé Alberto Núñez Feijóo de former un gouvernement après les élections législatives.",
+      "La session d'investiture du dirigeant du Partido Popular ne possède pas encore de date officielle.",
+      "Le Monde met en avant que cette tentative de formation d'un exécutif est garantie par le soutien du parti d'extrême droite Vox."
+    ],
+    "centre": [
+      "Le roi Felipe VI a officiellement mandaté Alberto Núñez Feijóo, président du Partido Popular, pour former un gouvernement en Espagne.",
+      "Le chef de la droite est arrivé en tête du scrutin lors des élections législatives un mois plus tôt.",
+      "La date de la session d'investiture du dirigeant de droite reste pour l'instant inconnue."
+    ],
+    "droite": [
+      "Le roi Felipe VI a officiellement chargé Alberto Núñez Feijóo de former un gouvernement.",
+      "Le parti populaire, de droite, s'est placé devant la majorité socialiste sortante lors des élections.",
+      "Le président du parti est mandaté pour former une majorité au Parlement afin de pouvoir gouverner."
+    ]
+  },
+  "differences": [
+    "Le Monde insiste particulièrement sur les négociations et le soutien de l'extrême droite Vox pour garantir l'investiture du dirigeant.",
+    "La Croix et BFMTV adoptent une approche strictement institutionnelle en détaillant le mandat royal d'Alberto Núñez Feijóo suite aux élections législatives.",
+    "Le Figaro valorise la victoire électorale du parti populaire face aux socialistes sortants et son rôle central pour bâtir une majorité parlementaire."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-29T16:01:57.146Z"
 }

@@ -6,6 +6,17 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "3bf8fcd03b86",
+      "outletId": "tf1-info",
+      "headline": "Remis en liberté après une erreur, le trafiquant disparaît",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-remis-en-liberte-apres-une-erreur-le-trafiquant-disparait-1523-2485440.html",
+      "publishedAt": "2026-12-29T15:15:07.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/remis-en-liberte-apres-une-erreur-le-trafiquant-disparait-1-6546ec-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "63689ec6c584",
       "outletId": "le-monde",
       "headline": "Remis en liberté à la suite d’une erreur des juges, Mouez Kattoursi, un narcotrafiquant d’envergure, est considéré comme en fuite",
@@ -13,9 +24,10 @@
       "publishedAt": "2026-12-29T14:59:22.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg",
       "photoCredit": "JEAN-FRANCOIS MONIER/AFP",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "misc"
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "2ccfdaeffd09",
@@ -81,7 +93,7 @@
       "publishedAt": "2026-12-29T09:55:01.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/908de196b1666f42918e6a658a7b708739624ca9d155cb52a4b450b89b051fb7.JPG",
       "photoCredit": "JEAN-FRANCOIS MONIER / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -408,6 +420,16 @@
         "gauche": 1,
         "centre": 0,
         "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798556400000,
+      "end": 1798560000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
       },
       "total": 1
     }
