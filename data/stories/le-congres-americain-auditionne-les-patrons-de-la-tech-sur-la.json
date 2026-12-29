@@ -6,6 +6,17 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "6b4c0b66c073",
+      "outletId": "europe-1",
+      "headline": "IA : les patrons de Meta, Anthropic, OpenAI, SpaceX et Google convoqués par le Congrès américain le 9 février",
+      "url": "https://www.europe1.fr/technologies/ia-les-patrons-de-meta-anthropic-openai-spacex-et-google-convoques-par-le-congres-americain-le-9-fevrier-1265509?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-29T19:21:53.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/29/19/afp_20261207_boivin-photoill261207_npajm_v1_highres_photoillustrationsnsareport_1_6b33f9673b53a.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "bcdfcc7abb12",
       "outletId": "le-parisien",
       "headline": "« Fixer les règles du jeu » : Zuckerberg, Altman, Musk… les grands patrons de l’IA seront auditionnés par le Congrès américain",
@@ -53,20 +64,10 @@
     }
   ],
   "topicId": "188dac60c08f",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798484400000,
-      "end": 1798488000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798488000000,
       "end": 1798491600000,
@@ -296,31 +297,38 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798570800000,
+      "end": 1798574400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Les dirigeants des principales entreprises technologiques mondiales ont été convoqués pour une audition parlementaire aux États-Unis.",
-      "L'objectif de cette réunion au Congrès est de recueillir l'avis des industriels sur l'encadrement juridique de l'intelligence artificielle.",
-      "Un parlementaire démocrate a souligné la volonté d'écouter les acteurs du secteur avant de légiférer."
+      "Les dirigeants de Meta, OpenAI, SpaceX, Google et Anthropic ont rendez-vous au Congrès le 9 février.",
+      "L'audition vise à recueillir l'avis des industriels sur l'encadrement de l'intelligence artificielle."
     ],
     "centre": [
-      "Le Congrès américain a convoqué pour le 9 février plusieurs figures majeures de l'industrie technologique.",
-      "Mark Zuckerberg, Sam Altman, Elon Musk, Sundar Pichai et Dario Amodei devront discuter de la régulation de l'intelligence artificielle.",
-      "Les dirigeants des groupes Meta, Alphabet, OpenAI, SpaceX et Anthropic sont directement concernés par cette convocation."
+      "Le Congrès américain convoque les principaux responsables de la tech le 9 février pour débattre de la régulation de l'intelligence artificielle.",
+      "Mark Zuckerberg, Sam Altman, Elon Musk, Sundar Pichai et Dario Amodei devront s'expliquer devant les parlementaires pour fixer les règles du jeu."
     ],
     "droite": [
-      "Les principaux patrons de la tech ont reçu une convocation officielle pour comparaître devant le Congrès américain.",
-      "L'audition, fixée au 9 février, réunira les dirigeants de Meta, Alphabet, OpenAI, SpaceX et Anthropic.",
-      "Les élus américains entendent interroger ces industriels sur les enjeux liés au contrôle de l'intelligence artificielle."
+      "Les démocrates à la tête du Congrès imposent une audition aux grands noms de la tech le 9 février prochain.",
+      "L'objectif est d'obtenir des limites solides et opposables afin de structurer l'encadrement juridique de l'intelligence artificielle."
     ]
   },
   "differences": [
-    "Le camp gauche, à travers franceinfo, adopte un angle institutionnel en insistant sur la volonté des parlementaires démocrates d'écouter les acteurs technologiques.",
-    "Le camp centre adopte une couverture factuelle et exhaustive en listant précisément l'ensemble des dirigeants et des entreprises conviés par le Congrès.",
-    "Le camp droite, représenté par Le Figaro qui place le sujet à sa une, met en avant la dimension coercitive de la convocation des géants de la tech par les élus américains."
+    "La gauche met sobrement en avant la convocation des technologues par les parlementaires pour aborder l'encadrement de l'intelligence artificielle.",
+    "Le centre insiste sur la volonté de fixer des règles claires pour la filière en citant directement les principaux dirigeants convoqués.",
+    "La droite souligne l'initiative des démocrates pour imposer des limites strictes aux entreprises de pointe."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-29T18:01:38.943Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-29T20:01:41.753Z"
 }

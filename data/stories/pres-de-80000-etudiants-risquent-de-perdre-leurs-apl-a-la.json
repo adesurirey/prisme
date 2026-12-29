@@ -1,10 +1,21 @@
 {
   "id": "aaca610c7e7a",
   "slug": "pres-de-80000-etudiants-risquent-de-perdre-leurs-apl-a-la",
-  "title": "Près de 80000 étudiants risquent de perdre leurs APL à la rentrée 2027 en raison d'un projet de recentrage",
+  "title": "Près de 80 000 étudiants risquent de perdre leurs APL à la rentrée 2027 en raison d'un projet de recentrage",
   "createdAt": "2026-12-29T19:01:38.409Z",
   "storyDay": "2026-12-29",
   "articles": [
+    {
+      "id": "56b4fc9d1217",
+      "outletId": "le-parisien",
+      "headline": "APL des étudiants : aide suspendue, avantage fiscal perdu... 150 000 jeunes concernés par un durcissement des règles dès septembre",
+      "url": "https://www.leparisien.fr/societe/apl-des-etudiants-aide-suspendue-avantage-fiscal-perdu-150-000-jeunes-concernes-par-un-durcissement-des-regles-des-septembre-29-12-2026-423MH56BUNB37PTFGGECFE6O5E.php",
+      "publishedAt": "2026-12-29T20:01:41.753Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "society"
+    },
     {
       "id": "8447ae0eec79",
       "outletId": "tf1-info",
@@ -29,30 +40,10 @@
     }
   ],
   "topicId": "aaca610c7e7a",
-  "titledArticleCount": 2,
-  "section": "politics",
+  "titledArticleCount": 3,
+  "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798484400000,
-      "end": 1798488000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798488000000,
-      "end": 1798491600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798491600000,
       "end": 1798495200000,
@@ -272,23 +263,45 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798570800000,
+      "end": 1798574400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798574400000,
+      "end": 1798578000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "A partir de septembre 2027, les étudiants de plus de 20 ans de foyers aisés devront choisir entre les aides au logement et le rattachement fiscal parental.",
-      "Cette mesure budgétaire vise environ 150000 jeunes, dont près de 80000 pourraient perdre le bénéfice de leurs APL."
+      "Le projet de budget pour septembre 2027 instaure une obligation de choix pour les foyers fiscaux aisés entre le maintien des APL pour leur enfant de plus de 20 ans et la conservation de l'avantage fiscal lié au rattachement.",
+      "Environ 150 000 jeunes sont englobés par ce durcissement des critères d'attribution selon les publications du Parisien et de BFMTV.",
+      "Le gouvernement évalue à environ 80 000 le nombre d'étudiants qui perdront effectivement le bénéfice des aides personnelles au logement en raison de ce recentrage."
     ],
     "droite": [
-      "Le projet de budget 2027 instaure une obligation de choix pour les familles les plus aisées entre les avantages fiscaux liés à un étudiant à charge et les APL.",
-      "Le gouvernement estime que ce durcissement réglementaire concernera 150000 étudiants et privera environ 80000 d'entre eux de leurs aides personnelles au logement dès septembre 2027."
+      "Le budget 2027 officialise un dispositif de recentrage obligeant les familles les plus aisées à arbitrer entre le versement des APL à leur étudiant à charge et la conservation d'avantages fiscaux.",
+      "TF1 Info précise que cette règle de cumul interdit touchera près de 150 000 étudiants dès le mois de septembre.",
+      "Les services gouvernementaux estiment que cette réforme entraînera la perte des APL pour environ 80 000 étudiants."
     ]
   },
   "differences": [
-    "Le centre met l'accent sur la situation individuelle des étudiants de plus de 20 ans contraints de modifier leur organisation financière.",
-    "La droite privilégie l'angle budgétaire et technique du recentrage des aides en ciblant explicitement les foyers les plus aisés."
+    "Le centre met en avant l'impact global de la mesure en exposant l'alternative imposée aux familles aisées et le volume précis de jeunes concernés.",
+    "La droite privilégie une approche budgétaire en insistant sur le principe de recentrage des aides publiques et la double contrainte fiscale pesant sur les foyers aisés."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-29T19:01:38.409Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-29T20:01:41.753Z"
 }
