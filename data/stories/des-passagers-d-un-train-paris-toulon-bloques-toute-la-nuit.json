@@ -6,6 +6,17 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "79d0f480619b",
+      "outletId": "bfmtv",
+      "headline": "SNCF: des retards de TGV vers le Sud-Est en raison de la panne d'un train",
+      "url": "https://www.bfmtv.com/societe/video-sncf-des-retards-de-tgv-vers-le-sud-est-en-raison-de-la-panne-d-un-train_VN-202612290285.html",
+      "publishedAt": "2026-12-29T12:37:57.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/sOcdcCKZh9Hw5O_JY_jlbKgLCpM=/0x0:1280x720/800x0/images/SNCF-des-retards-de-TGV-vers-le-Sud-Est-en-raison-de-la-panne-d-un-train-2408334.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "other"
+    },
+    {
       "id": "d62dfe45cb6c",
       "outletId": "huffpost",
       "headline": "Bloqué toute la nuit, un TGV Paris-Toulon arrive avec près de huit heures de retard",
@@ -47,7 +58,7 @@
       "publishedAt": "2026-12-29T10:40:24.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/7e6001ffd3726dee7e83b6c13c121c77efc292d595f90eb93862fa1616bd736f.JPG",
       "photoCredit": "François BOUCHON / Le Figaro",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "society",
       "everFrontPage": true
@@ -139,16 +150,6 @@
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798459200000,
-      "end": 1798462800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798462800000,
       "end": 1798466400000,
@@ -378,6 +379,16 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1798545600000,
+      "end": 1798549200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
