@@ -6,6 +6,42 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "dd4a240e1d16",
+      "outletId": "ouest-france",
+      "headline": "Google annonce qu’un pirate a copié des secrets de fabrication de son Intelligence Artificielle",
+      "url": "https://www.ouest-france.fr/high-tech/google/google-annonce-quun-pirate-a-copie-des-secrets-de-fabrication-de-son-intelligence-artificielle-7e28d414-03dd-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-29T23:41:04.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWQwMzJkYzFkNjUxNDgyOTEwMmE5M2M3ODllMzg0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ae079cba1e2a8d151058177109dda4c059c7883f283c4e2d32e4c4fdbbfa2558",
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
+    },
+    {
+      "id": "e02d3c3998f8",
+      "outletId": "20-minutes",
+      "headline": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
+      "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-29T23:36:15.000Z",
+      "imageUrl": "https://img.20mn.fr/nOtOp8QqTXeMagjCP-4liyk/1200x768_nanjing-chine-4-novembre-sur-cette-illustration-photo-le-logo-de-google-gemini-est-affiche-le-4-novembre-2026-a-nanjing-dans-la-province-chinoise-du-jiangsu-photo-de-vcg-vcg-photo-publiee-via-newscom-vcg-photos477887-vcg-newscom-sipa-2611060925",
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
+    },
+    {
+      "id": "eceb2090498e",
+      "outletId": "le-monde",
+      "headline": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+      "publishedAt": "2026-12-29T22:59:23.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG",
+      "photoCredit": "Annegret Hilse/REUTERS",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "28450e6b31ae",
       "outletId": "franceinfo",
       "headline": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
@@ -42,20 +78,10 @@
     }
   ],
   "topicId": "cf41747ba609",
-  "titledArticleCount": 3,
+  "titledArticleCount": 6,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798498800000,
-      "end": 1798502400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798502400000,
       "end": 1798506000000,
@@ -280,32 +306,48 @@
       "start": 1798581600000,
       "end": 1798585200000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 0,
         "droite": 0
       },
-      "total": 1
+      "total": 2
+    },
+    {
+      "start": 1798585200000,
+      "end": 1798588800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "La maison mère de Google a qualifié l'incident d'important sur le plan boursier après le vol de secrets de fabrication.",
-      "Un pirate informatique est parvenu à dérober des copies de code appartenant aux modèles Gemini 4 Hydrogen et Gemini 4 Charbon."
+      "Alphabet a averti d'une cyberattaque survenue à la période de Noël visant l'intelligence artificielle.",
+      "Le pirate est parvenu à dérober le code de deux modèles, dont la version la plus puissante baptisée Gemini 4.",
+      "Franceinfo précise que les versions dérobées se nomment Gemini 4 Hydrogen et Gemini 4 Charbon.",
+      "Le géant technologique collabore avec le FBI et a classé cet accès illicite dans les incidents boursiers dits importants.",
+      "L'intrus a réussi à pénétrer un espace de test en ligne isolé en tirant parti d'une faille liée à un identifiant d'employé."
     ],
     "centre": [
-      "La firme technologique Google a subi une intrusion informatique ayant conduit au vol des codes de deux versions de son IA, Gemini."
+      "La maison mère de Google, Alphabet, a officialisé le vol de codes informatiques liés à son intelligence artificielle.",
+      "La violation de données concerne les instructions de fabrication de deux versions distinctes de Gemini.",
+      "L'entreprise américaine a rendu publique cette intrusion informatique survenue au cours des fêtes de fin d'année."
     ],
     "droite": [
-      "Le géant technologique a officialisé via un communiqué une intrusion survenue le jour de Noël.",
-      "Le piratage a permis aux hackers de s'emparer des copies de code des IA Gemini 4 Carbon et Gemini 4 Hydrogen, désormais dans la nature."
+      "Le groupe Google a publié un communiqué pour officialiser le piratage informatique de deux de ses IA.",
+      "Les codes sources des modèles nommés Gemini 4 Carbon et Gemini 4 Hydrogen se trouvent désormais dans la nature.",
+      "L'attaque s'est déroulée pendant la période de Noël et a permis le vol de copies des instructions de ces technologies."
     ]
   },
   "differences": [
-    "La gauche insiste sur l'impact financier en mentionnant la classification boursière de l'incident par la maison mère.",
-    "Le centre opte pour une formulation synthétique et directe, se focalisant sur le vol des codes des modèles Gemini.",
-    "La droite théâtralise l'événement en précisant la date du piratage à Noël et en soulignant que les codes se trouvent désormais dans la nature."
+    "Le camp gauche privilégie un compte rendu technique et institutionnel détaillé, mentionnant les noms précis des versions de Gemini, l'implication du FBI et la faille d'authentification exploitée.",
+    "Le camp centre opte pour une synthèse sobre et factuelle se limitant aux aspects généraux de l'annonce d'Alphabet concernant le vol des codes de son intelligence artificielle.",
+    "Le camp droite adopte un angle axé sur l'impact de l'incident en soulignant de manière spectaculaire que les copies se retrouvent dans la nature à la suite du piratage de Noël."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-29T23:01:35.713Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-30T00:01:38.563Z"
 }
