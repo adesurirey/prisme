@@ -6,6 +6,18 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "d7fe347c719b",
+      "outletId": "le-monde",
+      "headline": "Décès de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html",
+      "publishedAt": "2026-12-30T00:56:50.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/30/113/0/4256/2128/644/322/60/0/484cc79_upload-1-xrjobb1ubyvn-afp-20101208-par3649548-v2001-highres-interneteconomiefinance.jpg",
+      "photoCredit": "FRANK PERRY/AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "65dc6f0b8672",
       "outletId": "franceinfo",
       "headline": "L'économiste Paul Jorion, qui avait anticipé la crise de 2008, est mort",
@@ -51,30 +63,10 @@
     }
   ],
   "topicId": "f1c48bf9affe",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798498800000,
-      "end": 1798502400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798502400000,
-      "end": 1798506000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798506000000,
       "end": 1798509600000,
@@ -294,29 +286,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798585200000,
+      "end": 1798588800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798588800000,
+      "end": 1798592400000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "L'économiste Paul Jorion est mort mardi à Vannes à l'âge de 80 ans des suites d'un cancer.",
-      "Il avait prévu la crise des subprimes aux États-Unis dans un livre avant qu'elle n'éclate."
+      "L'économiste et anthropologue belge Paul Jorion est mort à l'âge de 80 ans des suites d'un cancer à Vannes, selon son fils Sylvestre Sbille.",
+      "Il s'était fait connaître pour avoir anticipé la crise financière des subprimes aux États-Unis.",
+      "Avant de se tourner vers la finance, il avait enseigné l'anthropologie sociale dans les universités de Bruxelles et de Cambridge."
     ],
     "centre": [
-      "L'anthropologue et économiste belge Paul Jorion est décédé à 80 ans des suites d'un cancer à Vannes.",
-      "Il avait acquis une renommée internationale pour avoir anticipé dès 2007 la crise financière liée au marché immobilier américain."
+      "Paul Jorion, reconnu pour avoir prédit dès 2007 la crise des subprimes, est décédé à l'âge de 80 ans.",
+      "L'anthropologue et économiste belge a succombé à un cancer mardi à Vannes.",
+      "Il possédait un parcours atypique, ayant débuté comme enseignant en anthropologie sociale avant d'intégrer le secteur bancaire américain."
     ],
     "droite": [
-      "Le Belge Paul Jorion, anthropologue et économiste, est mort à Vannes à l'âge de 80 ans d'un cancer.",
-      "Il avait travaillé dans le secteur bancaire américain entre 1998 et 2007 après avoir enseigné l'anthropologie sociale à Bruxelles et à Cambridge.",
-      "Il était connu internationalement pour avoir prédit la crise des subprimes."
+      "L'économiste et anthropologue belge Paul Jorion est décédé mardi à Vannes à l'âge de 80 ans des suites d'un cancer.",
+      "Il avait acquis une renommée internationale en anticipant la crise des subprimes après avoir travaillé dans le secteur bancaire américain.",
+      "Son parcours universitaire l'avait conduit à enseigner l'anthropologie sociale à Bruxelles et à Cambridge."
     ]
   },
   "differences": [
-    "Les médias de gauche mettent sobrement l'accent sur sa disparition et son anticipation documentée de la crise des subprimes.",
-    "Les médias du centre insistent sur sa renommée internationale et son statut de précurseur très rare de la crise financière de 2008.",
-    "Les médias de droite développent plus largement sa trajectoire biographique, détaillant son parcours universitaire à Bruxelles et Cambridge ainsi que son expérience concrète dans le secteur bancaire américain."
+    "Le camp gauche privilégie une notice biographique sobre articulant son parcours académique initial et sa prédiction financière majeure.",
+    "Le camp centre met en avant le caractère précoce et isolé de sa prédiction de la crise immobilière de 2008.",
+    "Le camp droite insiste davantage sur son expérience concrète au sein du secteur bancaire américain pour expliquer sa renommée internationale."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-29T23:01:35.713Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-30T01:01:32.369Z"
 }
