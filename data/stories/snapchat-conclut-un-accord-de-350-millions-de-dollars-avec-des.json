@@ -6,6 +6,16 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "0171bd2c7093",
+      "outletId": "liberation",
+      "headline": "Aux Etats-Unis, Snapchat accepte à son tour de restreindre l’accès des adolescents à son application",
+      "url": "https://www.liberation.fr/economie/economie-numerique/aux-etats-unis-snapchat-accepte-a-son-tour-de-restreindre-lacces-des-adolescents-a-son-application-20261230_44O6NRNKL5CD7OHKJAWLLWLHSM/",
+      "publishedAt": "2026-12-30T19:28:55.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "7d6ec24bc619",
       "outletId": "le-parisien",
       "headline": "Après Meta, Snapchat conclut aussi un accord financier avec des États américains sur la protection des mineurs",
@@ -41,20 +51,10 @@
     }
   ],
   "topicId": "125c0d7cdee7",
-  "titledArticleCount": 3,
-  "section": "economy",
+  "titledArticleCount": 4,
+  "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798570800000,
-      "end": 1798574400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798574400000,
       "end": 1798578000000,
@@ -284,25 +284,35 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798657200000,
+      "end": 1798660800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Snapchat instaure une limite quotidienne de quatre-vingt-dix minutes pour les adolescents dans une grande partie des États-Unis",
-      "L'accès aux contenus de la plateforme est interdit aux utilisateurs mineurs de minuit à six heures du matin",
-      "La messagerie est exclue de ces restrictions que seuls les parents ont la possibilité d'assouplir"
+      "Snapchat a conclu un accord aux Etats-Unis pour limiter l'accès des mineurs de moins de 18 ans à une durée maximale de 90 minutes par jour par défaut.",
+      "L'application bloque l'accès aux contenus pour ce public entre minuit et 6 heures du matin.",
+      "Cet accord renforce la pression sur ses concurrents TikTok et YouTube."
     ],
     "centre": [
-      "Snapchat verse 350 millions de dollars pour solder un litige avec des États américains et éviter un procès",
-      "La plateforme emboîte le pas à Meta en acceptant de protéger les mineurs par des restrictions d'usage",
-      "Le temps d'écran des adolescents est plafonné à 90 minutes par jour avec une coupure nocturne de minuit à 6 heures"
+      "Snapchat signe un accord financier de 350 millions de dollars avec des États américains pour éviter un procès lié à la protection des mineurs.",
+      "Les utilisateurs de moins de 18 ans subissent une limitation de 90 minutes par jour et une coupure des contenus de minuit à 6h.",
+      "La messagerie est exclue de ces restrictions, que seuls les parents peuvent modifier."
     ]
   },
   "differences": [
-    "La gauche se focalise sur les modalités techniques des restrictions d'usage imposées aux mineurs et sur l'exclusion de la messagerie de ces mesures.",
-    "Le centre met l'accent sur l'accord financier de 350 millions de dollars et la comparaison avec Meta pour éviter un procès."
+    "La gauche met l'accent sur les mesures concrètes de restriction pour les mineurs et la pression exercée sur les concurrents comme TikTok et YouTube.",
+    "Le centre insiste sur l'aspect financier de l'accord de 350 millions de dollars pour éviter un procès ainsi que sur les modalités exactes des restrictions."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-30T18:01:43.078Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-30T20:01:35.297Z"
 }
