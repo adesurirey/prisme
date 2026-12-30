@@ -6,6 +6,17 @@
   "storyDay": "2026-12-28",
   "articles": [
     {
+      "id": "f4b0731cb7fe",
+      "outletId": "france-24",
+      "headline": "En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
+      "publishedAt": "2026-12-30T02:52:14.000Z",
+      "imageUrl": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg",
+      "frontPage": false,
+      "kind": "live",
+      "section": "world"
+    },
+    {
       "id": "e5a14a95e804",
       "outletId": "france-24",
       "headline": "Des canaux de discussions entre les États-Unis et Cuba",
@@ -36,9 +47,10 @@
       "publishedAt": "2026-12-30T00:44:11.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg",
       "photoCredit": "MANDEL NGAN/AFP",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "live",
-      "section": "world"
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "3e9547b39503",
@@ -260,7 +272,7 @@
       "publishedAt": "2026-12-29T19:00:05.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/28/426/0/5109/2554/644/322/60/0/ff401a0_ftp-1-6fg2mpvx9pbj-a9e375e8d9eb468f8b53cdf4f1126a87-0-19fdd2d02ce2464399266a5660543d6b.jpg",
       "photoCredit": "REBECCA BLACKWELL/AP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -7614,6 +7626,16 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798596000000,
+      "end": 1798599600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
