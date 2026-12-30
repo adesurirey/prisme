@@ -61,6 +61,16 @@
       "section": "politics"
     },
     {
+      "id": "8ab7909f2b73",
+      "outletId": "valeurs-actuelles",
+      "headline": "Cyberattaque contre l’Assemblée nationale : quand les institutions françaises vacillent de nouveau face aux piratages informatiques",
+      "url": "https://www.valeursactuelles.com/politique/cyberattaque-contre-lassemblee-nationale-quand-les-institutions-francaises-vacillent-de-nouveau-face-aux-piratages-informatiques",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "8e535bd05773",
       "outletId": "le-parisien",
       "headline": "« Une industrialisation des attaques » : face à une vague de cyberattaques « sans précédent », Lecornu veut « accélérer » la sécurisation",
@@ -322,7 +332,7 @@
     }
   ],
   "topicId": "dcfd46914655",
-  "titledArticleCount": 23,
+  "titledArticleCount": 29,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -522,9 +532,9 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 0
+        "droite": 1
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1798642800000,
@@ -569,30 +579,27 @@
   ],
   "summaries": {
     "gauche": [
-      "Les sites internet de l'Assemblée nationale et du portail des élections législatives ont été mis hors service par une cyberattaque.",
-      "La signature « 0xRuby » ainsi qu'une image ont été affichées sur les pages rendues inaccessibles.",
-      "Le site spécialisé FrenchBreaches attribue l'attaque au même auteur que celui du piratage du fisc intervenu dans la nuit du 23 au 24 décembre.",
-      "Le Premier ministre Sébastien Lecornu a déclaré qu'il fallait accepter des interruptions temporaires des services de l'État."
+      "Les sites internet officiels de l'Assemblée nationale et du portail des élections législatives ont été mis hors service par une cyberattaque dans la nuit du 29 au 30 décembre.",
+      "Le pirate informatique se faisant appeler 0xRuby est également soupçonné d'être à l'origine du vol de données ayant touché la Direction générale des Finances publiques quelques jours plus tôt.",
+      "Le Premier ministre Sébastien Lecornu a prévenu qu'il conviendrait d'« accepter des interruptions temporaires » des services numériques de l'État face à l'ampleur des attaques."
     ],
     "centre": [
-      "Le site officiel de l'Assemblée nationale et la plateforme des élections législatives ont subi une cyberattaque dans la nuit de mardi à mercredi.",
-      "Les plateformes sont restées inaccessibles et affichaient un message ainsi que le pseudonyme du pirate.",
-      "Sébastien Lecornu a qualifié la situation de vague de cyberattaques d'une ampleur sans précédent favorisée par l'intelligence artificielle.",
-      "Le chef du gouvernement a annoncé sa volonté d'accélérer la sécurisation des systèmes informatiques."
+      "Les plateformes web de l'Assemblée nationale et des élections législatives ont subi un piratage informatique dans la nuit de mardi à mercredi, devenant immédiatement inaccessibles.",
+      "La présidente de l'Assemblée nationale, Yaël Braun-Pivet, a annoncé qu'une plainte serait déposée à l'issue des investigations, tandis qu'une enquête a été ouverte par le parquet de Paris.",
+      "Le Premier ministre Sébastien Lecornu a qualifié la situation de « vague de cyberattaques sans précédent » et a affirmé sa volonté d'accélérer la sécurisation des systèmes informatiques étatiques."
     ],
     "droite": [
-      "Les plateformes numériques de l'Assemblée nationale et des élections législatives ont été piratées et rendues indisponibles.",
-      "Le pirate à l'origine de l'intrusion serait le même que celui qui a visé le cadastre français selon des sources spécialisées.",
-      "Matignon prévoit de fixer dès janvier des priorités pour sécuriser les outils des administrations au détriment de nouvelles fonctionnalités.",
-      "Le député LR Pierre Henriet a souligné sur X que la sécurité numérique de l'institution constitue un enjeu de souveraineté à l'approche de 2027."
+      "Les sites institutionnels de l'Assemblée nationale et du portail des élections législatives ont été compromis et rendus indisponibles par des hackers.",
+      "Le pirate présumé, identifié comme étant lié à des vols de données récents visant le cadastre français, a signé son intrusion par un message et le pseudonyme 0xRuby.",
+      "Le gouvernement, par la voix de Sébastien Lecornu, prévoit de sommer les ministres d'accélérer la sécurisation des outils administratifs dès le mois de janvier en priorisant la protection face au développement de nouvelles fonctionnalités."
     ]
   },
   "differences": [
-    "La presse de gauche met en avant la stratégie gouvernementale d'interruption volontaire des services et le détail de la revendication visuelle des pirates.",
-    "La presse du centre insiste sur les déclarations du Premier ministre face à l'industrialisation des cyberattaques et l'accélération de la cybersécurité.",
-    "La presse de droite met l'accent sur les mesures exigées de Matignon pour les ministères dès janvier et relaie la réaction politique d'élus Les Républicains."
+    "La gauche privilégie un angle technique et chronologique, en reliant immédiatement l'attaque de l'Assemblée nationale au piratage récent du fisc et en soulignant les déclarations de l'exécutif sur la vulnérabilité des services de l'État.",
+    "Le centre adopte une approche institutionnelle et judiciaire rigoureuse, en insistant sur les suites pénales engagées, l'ouverture d'une enquête par le parquet et les mesures globales de cybersécurité annoncées par le Premier ministre.",
+    "La droite insiste sur la vulnérabilité répétée des institutions françaises et sur la nécessité urgente pour Matignon d'imposer des priorités strictes de sécurisation aux différents ministères face à une menace persistante."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 23,
-  "summarizedAt": "2026-12-30T13:01:38.781Z"
+  "summarizedArticleCount": 29,
+  "summarizedAt": "2026-12-30T23:01:35.501Z"
 }

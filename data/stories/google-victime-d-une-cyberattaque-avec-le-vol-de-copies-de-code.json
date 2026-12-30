@@ -27,6 +27,18 @@
       "section": "science"
     },
     {
+      "id": "653e77c54a9a",
+      "outletId": "courrier-international",
+      "headline": "Gemini, l’IA de Google, victime d’une cyberattaque",
+      "url": "https://www.courrierinternational.com/article/tech-gemini-l-ia-de-google-victime-d-une-cyberattaque_298927",
+      "publishedAt": "2026-12-30T12:00:11.000Z",
+      "imageUrl": "https://focus.courrierinternational.com/2026/02/17/0/0/6285/4190/644/0/60/0/dcb50dd_upload-1-pxqqxh0iufi4-075-radecka-illustra250920-npd3g.jpg",
+      "photoCredit": "KLAUDIA RADECKA/NurPhoto/AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "bb4e50abe1b6",
       "outletId": "france-24",
       "headline": "Des secrets de l'IA de Google dérobés, l'ampleur du vol inconnue",
@@ -144,7 +156,7 @@
     }
   ],
   "topicId": "cf41747ba609",
-  "titledArticleCount": 10,
+  "titledArticleCount": 13,
   "section": "science",
   "everInEdition": true,
   "activity": [
@@ -333,10 +345,10 @@
       "end": 1798635600000,
       "counts": {
         "gauche": 0,
-        "centre": 0,
+        "centre": 1,
         "droite": 0
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1798635600000,
@@ -391,27 +403,27 @@
   ],
   "summaries": {
     "gauche": [
-      "Google a subi une cyberattaque à Noël entraînant le vol de codes de deux modèles de son intelligence artificielle, dont Gemini 4.",
-      "Le pirate a exploité une vulnérabilité liée à un identifiant d'employé pour s'introduire dans un espace de test isolé.",
-      "La maison mère Alphabet collabore avec le FBI pour identifier l'auteur de l'intrusion, classée comme un incident de cybersécurité important."
+      "Un pirate informatique a dérobé des copies de code des modèles Gemini 4 Hydrogen et Gemini 4 Carbon lors d'une cyberattaque les 24 et 25 décembre.",
+      "Google collabore avec le FBI pour retrouver l'auteur de l'intrusion qui a exploité une vulnérabilité liée à un identifiant d'employé dans un espace de test isolé.",
+      "La maison mère de l'entreprise a classé cet événement parmi les incidents de cybersécurité importants sur le plan boursier."
     ],
     "centre": [
-      "Google a révélé qu'un pirate informatique a dérobé des secrets de fabrication et des copies de code de ses modèles d'intelligence artificielle Gemini.",
-      "L'attaque a visé des versions avancées, nommées Gemini 4 Hydrogène et Carbone, en exploitant un identifiant d'employé dans un espace de test.",
-      "Cet incident remet en lumière les risques liés à la protection de cette technologie hautement convoitée."
+      "Google a révélé qu'un intrus était parvenu à exfiltrer des secrets de fabrication et des copies de code de ses modèles d'intelligence artificielle Gemini, dont le plus puissant.",
+      "L'attaque a été menée pendant la période de Noël en exploitant une vulnérabilité reposant sur un identifiant d'employé pour pénétrer un espace de test en ligne.",
+      "Le Wall Street Journal souligne que cet incident représente l'un des premiers cas connus d'accès direct au code d'une grande entreprise technologique.",
+      "L'ampleur exacte du vol reste indéterminée, ce qui ravive les inquiétudes concernant la protection de cette technologie convoitée par les États et les criminels."
     ],
     "droite": [
-      "Le géant Google a annoncé dans un communiqué que deux de ses modèles d'intelligence artificielle, Gemini 4 Carbon et Gemini 4 Hydrogen, ont été piratés à Noël.",
-      "Des copies de leur code source se trouvent dans la nature après un incident qualifié de sérieux par le groupe.",
-      "TF1 Info précise que l'ampleur exacte de ce vol de secrets de fabrication reste pour l'instant indéterminée."
+      "Google a qualifié d'incident sérieux le vol de copies de code de fabrication appartenant à deux de ses modèles d'intelligence artificielle.",
+      "Le géant de la tech a officialisé l'attaque intervenue pendant les fêtes de Noël, bien que l'ampleur exacte des données subtilisées demeure pour l'instant inconnue."
     ]
   },
   "differences": [
-    "La gauche insiste sur l'enquête en cours menée en collaboration avec le FBI et la qualification boursière de l'incident.",
-    "Le centre dresse un panorama technique de l'attaque en détaillant le mode opératoire du hacker et la sensibilité des modèles visés.",
-    "La droite adopte un ton plus alarmiste en mettant en avant la fuite dans la nature des codes sources dérobés à Noël."
+    "La gauche insiste sur les aspects techniques et procéduraux de l'enquête, en soulignant l'intervention du FBI et le classement boursier de l'incident.",
+    "Le centre adopte un angle global en soulignant la rareté de l'événement dans la tech et en insistant sur la menace stratégique que représente le vol pour ces technologies convoitées.",
+    "La droite privilégie une approche synthétique axée sur la gravité de la brèche et le caractère encore incertain de l'ampleur du vol."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 10,
-  "summarizedAt": "2026-12-30T09:01:39.427Z"
+  "summarizedArticleCount": 13,
+  "summarizedAt": "2026-12-30T23:01:35.501Z"
 }

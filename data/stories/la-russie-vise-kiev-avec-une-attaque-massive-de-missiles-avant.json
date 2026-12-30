@@ -6,6 +6,28 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "5f4e4e498a7f",
+      "outletId": "franceinfo",
+      "headline": "Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2026-12-30T22:19:08.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/1YHUYhNeTuPSohhl92YFlJh3vvM/0x572:5499x3666/432x243/filters:format(jpg)/2026/12/30/6b3582201aa61033711710.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "17fa99afae99",
+      "outletId": "bfmtv",
+      "headline": "La trêve du Nouvel An entre l'Ukraine et la Russie débute après des \"frappes massives\" ces dernières heures",
+      "url": "https://www.bfmtv.com/international/europe/ukraine/la-treve-du-nouvel-an-entre-l-ukraine-et-la-russie-debute-apres-des-frappes-massives-ces-dernieres-heures_AD-202612300543.html",
+      "publishedAt": "2026-12-30T22:18:56.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/btpNCAQFHnCsvobjkrfc7GnCNjo=/0x106:2048x1258/800x0/images/Ukraine-Guerre-Soldats-Conflits-2397014.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "b35f097045c2",
       "outletId": "le-figaro",
       "headline": "Guerre en Ukraine : la trêve du Nouvel an a commencé",
@@ -164,7 +186,7 @@
     }
   ],
   "topicId": "fa4d955beeca",
-  "titledArticleCount": 12,
+  "titledArticleCount": 16,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -407,29 +429,41 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798668000000,
+      "end": 1798671600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Quatre fortes explosions ont retenti à Kiev peu avant minuit, provoquant des coupures d'électricité dans plusieurs régions.",
-      "Le président Volodymyr Zelensky a mis en garde contre une attaque imminente de grande ampleur, tandis que l'Ukraine redoute que la situation internationale ne détourne l'attention de sa défense."
+      "Une trêve de 48 heures négociée par les États-Unis est entrée en vigueur entre Moscou et Kiev, après des frappes intenses menées par la Russie.",
+      "La capitale ukrainienne a subi de multiples explosions et des coupures d'électricité suite à des attaques de missiles nocturnes.",
+      "Volodymyr Zelensky avait averti que la Russie préparait une offensive d'envergure, tandis que l'Ukraine craint que la situation internationale ne détourne l'attention de son conflit."
     ],
     "centre": [
-      "La Russie a intensifié ses frappes aériennes, combinant missiles et drones, à quelques heures de l'entrée en vigueur de la trêve du Nouvel An négociée par les États-Unis.",
-      "Les attaques ont touché plusieurs régions, notamment la capitale Kiev, Zaporijia où cinq personnes ont péri, et Kryvyï Rig où des mineurs ont été bloqués sous terre.",
-      "Le président Volodymyr Zelensky a dénoncé les préparatifs de Moscou pour cette offensive massive, accusant le Kremlin d'exploiter les pauses dans les combats pour reconstituer ses stocks."
+      "Une trêve de 48 heures pour le Nouvel An a débuté entre l'Ukraine et la Russie, précédée de bombardements massifs et meurtriers de part et d'autre.",
+      "À Kiev, des explosions ont retenti peu après minuit à la suite d'alertes aériennes, touchant plusieurs sites et provoquant des dégâts.",
+      "Ces hostilités s'inscrivent dans une série de pauses négociées par les États-Unis, alors qu'un échange de prisonniers est également prévu."
     ],
     "droite": [
-      "Le président ukrainien Volodymyr Zelensky a alerté le public sur le risque imminent d'une nouvelle frappe russe massive d'envergure, similaire à celle survenue avant Noël.",
-      "Cette offensive est redoutée par Kiev juste avant le Nouvel An et le lancement de la deuxième phase du cessez-le-feu négocié entre les belligérants."
+      "Un rare cessez-le-feu négocié entre l'armée russe et l'armée ukrainienne a commencé, devant s'étendre jusqu'au 1er janvier.",
+      "Ce début de trêve fait suite à des offensives et des frappes massives menées par la Russie contre plusieurs villes ukrainiennes.",
+      "Le Figaro souligne le caractère exceptionnel de cette pause dans les combats."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur les conséquences matérielles directes des frappes à Kiev, telles que les coupures d'électricité, et insiste sur les inquiétudes géopolitiques de l'Ukraine.",
-    "Le centre privilégie un panorama global et chiffré des attaques nocturnes à travers le pays, en articulant les bilans humains et les déclarations officielles autour des trêves en cours.",
-    "La droite se concentre principalement sur les alertes préventives du président ukrainien Volodymyr Zelensky concernant la menace imminente d'une offensive russe d'envergure."
+    "La presse de gauche met l'accent sur les inquiétudes ukrainiennes concernant le risque d'un détournement de l'attention internationale et détaille les coupures d'électricité provoquées à Kiev.",
+    "La presse du centre adopte un format de suivi en direct en insistant sur le bilan humain global des frappes et sur le contexte des trêves négociées par les États-Unis.",
+    "La presse de droite, incarnée par Le Figaro, se focalise principalement sur l'effectivité du cessez-le-feu et sa durée précise jusqu'au 1er janvier."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 12,
-  "summarizedAt": "2026-12-30T11:01:43.284Z"
+  "summarizedArticleCount": 16,
+  "summarizedAt": "2026-12-30T23:01:35.501Z"
 }
