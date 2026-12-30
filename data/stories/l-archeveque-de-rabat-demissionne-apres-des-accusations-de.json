@@ -6,6 +6,19 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "cbe2d4bdc248",
+      "outletId": "le-monde",
+      "headline": "L’archevêque de Rabat, le cardinal Cristobal Lopez Romero, démissionne après des accusations de violences sexuelles",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/30/l-archeveque-de-rabat-le-cardinal-cristobal-lopez-romero-demissionne-apres-des-accusations-de-violences-sexuelles_6826587_3224.html",
+      "publishedAt": "2026-12-30T12:38:20.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/07/08/209/0/2675/1337/644/322/60/0/7093278_ftp-1-3okgui34mlsu-5565905-01-06.jpg",
+      "photoCredit": "ANDREAS SOLARO/AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
+    },
+    {
       "id": "5e6bfdcece4d",
       "outletId": "le-parisien",
       "headline": "Maroc : l’archevêque de Rabat démissionne après des accusations de violences sexuelles",
@@ -24,7 +37,7 @@
       "publishedAt": "2026-12-30T11:43:58.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/30/3f492702492764d20508d874e95835e251d1be7dd05e29212a4344e172d073a8.jpg",
       "photoCredit": "TIZIANA FABI / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -41,7 +54,7 @@
     }
   ],
   "topicId": "30ce09c2ee13",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "society",
   "everInEdition": true,
   "activity": [
@@ -279,32 +292,34 @@
       "start": 1798632000000,
       "end": 1798635600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le cardinal Cristóbal López Romero quitte ses fonctions religieuses au Maroc à l'âge de 74 ans.",
-      "Il fait l'objet d'accusations de la part d'au moins cinq femmes concernant des faits de violences sexuelles et des gestes déplacés."
+      "Le cardinal Cristóbal López Romero quitte ses fonctions au Maroc à la suite d'allégations formulées par au moins cinq femmes.",
+      "L'ecclésiastique espagnol âgé de 74 ans fait l'objet de mises en cause pour des agissements inappropriés et des agressions.",
+      "Libération précise le nombre de plaignantes, tandis que Le Monde rappelle le profil du dignitaire qui était pressenti pour le pontificat."
     ],
     "centre": [
-      "L'archevêque de Rabat au Maroc quitte ses fonctions après avoir été mis en cause dans une affaire de violences sexuelles."
+      "Le cardinal Cristóbal López Romero quitte ses fonctions ecclésiastiques dans le royaume chérifien.",
+      "Le Monde et Le Parisien rapportent la démission de l'archevêque visé par des investigations pour des agressions."
     ],
     "droite": [
-      "Cristóbal López Romero quitte sa charge d'archevêque de Rabat exercée depuis 2018.",
-      "Plusieurs plaignantes l'impliquent dans des affaires de violences sexuelles, des accusations qu'il avait contestées avant de se mettre en retrait."
+      "Cristóbal López Romero quitte la tête de l'archidiocèse marocain après avoir été mis en cause par plusieurs plaignantes.",
+      "Le Figaro rappelle que le cardinal contestait les faits qui lui sont reprochés tout en s'étant déjà mis en retrait."
     ]
   },
   "differences": [
-    "La gauche privilégie un compte-rendu centré sur l'identité du cardinal espagnol, son âge et le nombre précis de plaignantes.",
-    "Le centre livre un résumé factuel minimal se limitant à l'annonce de la démission en lien avec les accusations.",
-    "La droite insiste sur la chronologie institutionnelle en rappelant la date de prise de fonction, le démenti initial du mis en cause et sa mise en retrait préalable."
+    "La gauche élargit le dossier en quantifiant précisément les témoignages et en soulignant le profil potentiel de papabile du cardinal déchu.",
+    "Le centre livre un compte-rendu factuel et synthétique de la démission de l'archevêque sans s'attarder sur les détails biographiques.",
+    "La droite insiste sur les dénégations initiales de l'ecclésiastique et sa mise en retrait préventive intervenue avant sa démission officielle."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-30T12:01:39.362Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-30T13:01:38.781Z"
 }
