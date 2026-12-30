@@ -6,6 +6,17 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "44b6665a0664",
+      "outletId": "tf1-info",
+      "headline": "Narcotrafic à Valence : un père de famille tué dans une rafale de balles destinées à \"intimider la population\"",
+      "url": "https://www.tf1info.fr/justice-faits-divers/narcotrafic-a-valence-un-pere-de-famille-tue-dans-une-rafale-de-balles-destinees-a-intimider-la-population-2485660.html",
+      "publishedAt": "2026-12-30T20:51:13.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/720/480/police-illustration-2026-5f04de-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "1666068ac90a",
       "outletId": "bfmtv",
       "headline": "\"L'ouverture du feu avait pour but l'intimidation\": trois jeunes placés en détention provisoire après la mort d'un homme à Valence",
@@ -78,16 +89,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798574400000,
-      "end": 1798578000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798578000000,
       "end": 1798581600000,
@@ -317,30 +318,41 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1798660800000,
+      "end": 1798664400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Trois hommes de 18 à 21 ans doivent comparaître devant un juge d'instruction ce mercredi 30 décembre pour meurtre en bande organisée à Valence.",
-      "Le parquet a requis le placement en détention provisoire des trois suspects après le décès d'un père de famille lors de tirs liés au narcotrafic."
+      "Un père de famille a été tué par des tirs au cours d'une fusillade survenue dimanche dans le quartier de Fontbarlettes à Valence.",
+      "Trois jeunes hommes, dont le recrutement a été effectué via une messagerie cryptée, s'apprêtent à être mis en examen.",
+      "D'après les investigations, ces tirs armés avaient pour objectif d'instaurer un climat d'intimidation auprès des habitants sur fond de trafic de stupéfiants."
     ],
     "centre": [
-      "Un père de famille a été tué par balles à Valence lors d'une fusillade à l'arme automatique sur fond de trafic de stupéfiants.",
-      "Trois individus ont été interpellés après les faits survenus dans un quartier connu comme un point de deal.",
-      "Selon le procureur, ces tirs mortels visaient à « intimider la population »."
+      "Trois suspects ont été mis en examen et placés en détention provisoire à la suite de la mort d'un homme à Valence.",
+      "Le parquet a requis cette incarcération dans le cadre d'une information judiciaire ouverte pour meurtre en bande organisée et association de malfaiteurs.",
+      "Les investigations démontrent que l'ouverture du feu à l'arme automatique avait pour finalité d'intimider la population dans un secteur touché par le narcotrafic."
     ],
     "droite": [
-      "Un homme a été mortellement blessé par balles dimanche en fin d'après-midi à Valence.",
-      "Trois personnes ont été placées en garde à vue dans le cadre de l'enquête sur ce meurtre.",
-      "D'après les suspects, les tirs mortels visaient à « intimider la population »."
+      "Trois individus ont été placés en garde à vue après la mort par balles d'un homme, survenue dimanche en fin d'après-midi à Valence.",
+      "Le drame s'inscrit dans un contexte de criminalité liée au trafic de stupéfiants.",
+      "Les investigations indiquent que ces tirs mortels étaient destinés à « intimider la population », selon les déclarations des suspects."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur les suites judiciaires immédiates avec la présentation des trois suspects à un juge d'instruction et les réquisitions du parquet.",
-    "Le centre insiste sur le contexte global du narcotrafic et reprend les déclarations officielles du procureur concernant la volonté d'intimider la population.",
-    "La droite se focalise sur les faits bruts du drame et attribue directement le mobile des tirs aux déclarations des suspects en garde à vue."
+    "La gauche met l'accent sur les détails de l'enquête locale, notamment le mode de recrutement des suspects via une messagerie cryptée et la localisation précise des faits à Fontbarlettes.",
+    "Le centre adopte un angle strictement judiciaire et institutionnel, en détaillant les qualifications pénales retenues par le parquet ainsi que les mesures de placement en détention provisoire.",
+    "La droite privilégie une approche synthétique axée sur le déroulement immédiat des faits et l'exploitation des déclarations des suspects recueillies en garde à vue."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-30T19:01:36.166Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2026-12-30T21:01:41.653Z"
 }

@@ -47,7 +47,7 @@
       "publishedAt": "2026-12-30T18:18:42.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/29/164/0/3095/1547/644/322/60/0/730ec34_ftp-1-vq4wuhkvd21q-afp-e3kz7nr.jpg",
       "photoCredit": "ANTONIO SEMPERE/AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "society",
       "everFrontPage": true
@@ -310,5 +310,28 @@
       },
       "total": 2
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "Le Haut-Commissariat des nutions unies pour les réfugiés recense 4400 décès ou disparitions de personnes migrantes en mer en 2026.",
+      "Le Monde souligne que la route de la Méditerranée orientale connaît une forte augmentation, avec un quasi-doublement des victimes entre janvier et novembre par rapport à l'année précédente."
+    ],
+    "centre": [
+      "L'agence onusienne publie un bilan s'élevant à au moins 4400 morts ou disparus sur les trajets maritimes migratoires sur l'ensemble de l'année.",
+      "Les publications notent que ce volume macabre correspond à une moyenne d'environ 90 personnes par semaine.",
+      "La Croix précise que ce drame humanitaire survient malgré une diminution de 32 pour cent des arrivées constatées en Méditerranée et dans l'Atlantique ouest-africain."
+    ],
+    "droite": [
+      "Le Haut-Commissariat des Nations unies pour les réfugiés alerte sur un total de 4400 décès ou disparitions de migrants en mer depuis le début de l'année 2026.",
+      "Le Figaro relève que cette mortalité accrue intervient en dépit d'une diminution des traversées maritimes constatées."
+    ]
+  },
+  "differences": [
+    "Le camp gauche insiste particulièrement sur la gravité de la situation en Méditerranée orientale en relevant l'explosion des chiffres sur cette route spécifique.",
+    "Le camp centre adopte une approche globale chiffrée en mettant en balance le recul général des arrivées et la hausse simultanée du nombre de victimes.",
+    "Le camp droite met en relief le paradoxe entre la baisse du flux migratoire par voie maritime et l'accroissement continu du nombre de disparitions."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-30T21:01:41.653Z"
 }

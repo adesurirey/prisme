@@ -6,6 +6,17 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "2afd6f48813a",
+      "outletId": "challenges",
+      "headline": "Cet héritier Hermès réclamait 14 milliards d’euros à LVMH : Nicolas Puech et le géant du luxe enterrent la hache de guerre",
+      "url": " https://www.challenges.fr/entreprise/fin-des-procedures-judiciaires-entre-lvmh-et-lheritier-nicolas-puech_647851 ",
+      "publishedAt": "2026-12-30T20:12:00.000Z",
+      "imageUrl": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F67077.HR_0.jpg%3FVersionId%3DXtqsZaj84QhDFbFVwAM2dHw8NYGSvH8_",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "2d29e2d323d7",
       "outletId": "bfmtv",
       "headline": "L'héritier d'Hermès s'estimait dépossédé de 14 milliards d'euros d'actions: LVMH et Nicolas Puech ont conclu un accord mettant fin à leur litige",
@@ -34,7 +45,7 @@
       "publishedAt": "2026-12-30T19:38:37.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2250_crop/2026/12/30/ff15fa07728ab509d2144c3ac1fd3528908417f03459ab9a538a5b6ce9ad7f2e.JPG",
       "photoCredit": "piter2121 / ADOBE STOCK",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
@@ -54,20 +65,10 @@
     }
   ],
   "topicId": "3de78e7f8f11",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798574400000,
-      "end": 1798578000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798578000000,
       "end": 1798581600000,
@@ -297,6 +298,40 @@
         "droite": 1
       },
       "total": 4
+    },
+    {
+      "start": 1798660800000,
+      "end": 1798664400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "summaries": {
+    "gauche": [
+      "LVMH et l'héritier Nicolas Puech mettent un terme à leurs procédures judiciaires concernant des millions de titres Hermès.",
+      "Le descendant du fondateur réclamait plus de 14 milliards d'euros au groupe dirigé par Bernard Arnault.",
+      "Une enquête pénale se poursuit parallèlement pour faire la lumière sur la disparition de six millions d'actions."
+    ],
+    "centre": [
+      "Un accord issu d'une médiation met fin au litige opposant LVMH et Nicolas Puech sur des actions Hermès.",
+      "L'héritier estimait avoir été dépossédé de 14 milliards d'euros par son ancien gestionnaire de fortune au profit du géant du luxe.",
+      "Les zones d'ombre persistent autour des titres disparus malgré la conclusion de cet accord."
+    ],
+    "droite": [
+      "Nicolas Puech et LVMH concluent un accord à l'issue d'une médiation pour solder leur différend judiciaire.",
+      "L'assignation au civil déposée en 2025 ciblait LVMH et Bernard Arnault pour des actions supposément spoliées d'une valeur de 14 milliards d'euros."
+    ]
+  },
+  "differences": [
+    "La gauche insiste particulièrement sur l'existence d'une enquête pénale en cours concernant la disparition des titres.",
+    "Le centre met en avant le parcours judiciaire du litige, les accusations de dépossession et les interrogations qui subsistent sur les actions.",
+    "La droite adopte un angle strictement factuel et juridique sur la résolution du conflit par la voie de la médiation."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-30T21:01:41.653Z"
 }
