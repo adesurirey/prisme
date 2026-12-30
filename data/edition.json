@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-30T05:01:47.210Z",
+  "builtAt": "2026-12-30T06:01:46.098Z",
   "latestStories": [
     {
       "id": "cd86052d9367",
@@ -9,13 +9,24 @@
       "storyDay": "2026-12-30",
       "articles": [
         {
+          "id": "34c5b5d7749a",
+          "outletId": "bfmtv",
+          "headline": "Guerre en Ukraine: une panne totale d'électricité frappe le centre du pays, 223 mineurs bloqués sous terre",
+          "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-une-panne-totale-d-electricite-frappe-le-centre-du-pays-223-mineurs-bloques-sous-terre_AD-202612300035.html",
+          "publishedAt": "2026-12-30T05:21:01.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/orBX26h_f6OGtiNX2ESHcjICDfY=/0x105:2048x1257/800x0/images/Un-drapeau-ukrainien-hisse-a-Stoyanka-pres-de-Kiev-en-Ukraine-le-4-mars-2022-1381859.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
           "id": "ecb27ea40407",
           "outletId": "ouest-france",
           "headline": "Une frappe russe cause une panne d’électricité totale dans le centre de l’Ukraine, 223 mineurs bloqués sous terre",
           "url": "https://www.ouest-france.fr/europe/ukraine/une-frappe-russe-cause-une-panne-delectricite-totale-dans-le-centre-de-lukraine-223-mineurs-bloques-sous-terre-c5ee7c4c-0403-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-30T04:16:37.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2FiYTZmNzRlZjdkNDZjZDQ1NmI5ZTBmNDc0N2RlZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6e131926e5cb877b7417aaaae1302bcefbd0d7edbe869c76a496f1313dd7fee5",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -34,20 +45,10 @@
         }
       ],
       "topicId": "cd86052d9367",
-      "titledArticleCount": 2,
+      "titledArticleCount": 3,
       "section": "world",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798524000000,
           "end": 1798527600000,
@@ -277,27 +278,37 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1798606800000,
+          "end": 1798610400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
       ],
       "summaries": {
         "centre": [
-          "Une frappe russe provoque une coupure générale de courant à Kryvy Rig",
-          "Deux cent vingt-trois mineurs sont restés prisonniers des galeries souterraines",
-          "Les autorités locales confirment l'origine énergétique des attaques"
+          "Une ville industrielle ukrainienne subit une interruption complète de son alimentation électrique à la suite de bombardements visant les infrastructures énergétiques.",
+          "Deux cent vingt-trois travailleurs des mines se trouvent piégés sous la surface à cause de cette coupure totale d'énergie.",
+          "Ces attaques surviennent peu avant l'entrée en vigueur annoncée d'une trêve avec les forces russes."
         ],
         "droite": [
-          "Les infrastructures énergétiques de l'Ukraine subissent de nouvelles frappes russes",
-          "Kryvy Rig et Kharkiv connaissent d'importantes interruptions d'électricité",
-          "Deux cent vingt-trois mineurs se retrouvent bloqués sous terre"
+          "Des frappes menées par la Russie contre les réseaux électriques ukrainiens génèrent des coupures majeures de courant.",
+          "Deux cent vingt-trois mineurs se retrouvent bloqués sous terre en raison de ces perturbations sur les infrastructures énergétiques.",
+          "Les localités de Kryvy Rig et de Kharkiv subissent particulièrement les conséquences de ces bombardements."
         ]
       },
       "differences": [
-        "Le centre se focalise sur la situation critique et locale de Kryvy Rig, insistant sur la coupure totale et les mineurs piégés sous terre.",
-        "La droite élargit la perspective aux frappes nationales touchant plusieurs grandes villes tout en mentionnant le sort des mineurs."
+        "Le camp du centre met en avant la dimension critique du moment en associant la coupure totale d'électricité à l'approche imminente d'une trêve avec la Russie, tout en insistant sur le sort des mineurs piégés.",
+        "Le camp de droite élargit la focale géographique en mentionnant explicitement plusieurs villes touchées, dont Kharkiv, pour illustrer l'impact des frappes russes sur le réseau électrique."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 2,
-      "summarizedAt": "2026-12-30T05:01:47.210Z"
+      "summarizedArticleCount": 3,
+      "summarizedAt": "2026-12-30T06:01:46.098Z"
     },
     {
       "id": "f3da01021a95",
@@ -313,7 +324,7 @@
           "url": "https://www.ouest-france.fr/high-tech/facebook/le-patron-de-lia-de-meta-sexcuse-apres-avoir-qualifie-les-humains-d-attardes-0380e0da-0400-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-30T03:51:54.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjc4OTQ0OGU1MWY0ZWM2ZTY4MWFiYzZhNjk4MmU2Nzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=62f6b8df6574615c63fedbc8ea120f2110e011a9ecfe5503fab84f043444c0e4",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -337,7 +348,7 @@
           "publishedAt": "2026-12-30T02:43:42.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/11b23140754fb2af033182dbcaf06ba5d47c3840e138b125ccd65efe4aeac2f6.jpg",
           "photoCredit": "Dado Ruvic / REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -633,7 +644,7 @@
           "url": "https://www.ouest-france.fr/monde/etats-unis/la-californie-retient-son-souffle-et-sattend-a-essuyer-de-violentes-tempetes-b22c60a6-03f0-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-30T03:18:02.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk1N2U0NjhkM2FjNzM0ZWM3ZmMzMzYxODM1ZGNiOTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e2a77dea5bb234b8fc5c4725553acd15d8d2e26ecd71380ae3cc4d10de7c7d28",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -657,7 +668,7 @@
           "publishedAt": "2026-12-30T01:02:38.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/2768x1848_crop/2026/12/30/8d735e9b57aabc831d38d0249b8040a03ca0da662d0657ce241894058755a8c1.jpg",
           "photoCredit": "Arafat Barbakh / REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -2686,7 +2697,7 @@
           "publishedAt": "2026-12-30T01:14:45.000Z",
           "imageUrl": "https://img.lemde.fr/2020/07/03/133/0/4818/2409/644/322/60/0/17da4aa_275716713-RTS1R0C9.JPG",
           "photoCredit": "ROCH BOUKA/REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -3279,10 +3290,22 @@
     {
       "id": "668fbf82ccd9",
       "slug": "la-coree-du-nord-vole-7-milliards-de-dollars-en-cryptomonnaies",
-      "title": "La Corée du Nord vole 7 milliards de dollars en cryptomonnaies selon les services de renseignement sud-coréens",
+      "title": "La Corée du Nord vole 7 milliards de dollars en cryptomonnaies en 2026 selon Séoul",
       "createdAt": "2026-12-30T01:01:32.369Z",
       "storyDay": "2026-12-29",
       "articles": [
+        {
+          "id": "00544bca1f73",
+          "outletId": "le-monde",
+          "headline": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+          "publishedAt": "2026-12-30T05:04:35.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/30/0/0/7977/3988/644/322/60/0/d8e3b13_upload-1-9oey2resln9i-2026-11-04t034248z-137470403-rc2qgoa5hrpg-rtrmadp-3-finance-crypto-binance-northkorea.JPG",
+          "photoCredit": "Kim Hong-Ji/REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
         {
           "id": "d7d1b18f044e",
           "outletId": "le-parisien",
@@ -3320,50 +3343,10 @@
         }
       ],
       "topicId": "668fbf82ccd9",
-      "titledArticleCount": 3,
+      "titledArticleCount": 4,
       "section": "world",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798509600000,
-          "end": 1798513200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798513200000,
-          "end": 1798516800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798516800000,
-          "end": 1798520400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798524000000,
           "end": 1798527600000,
@@ -3563,25 +3546,72 @@
             "droite": 0
           },
           "total": 1
+        },
+        {
+          "start": 1798596000000,
+          "end": 1798599600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798599600000,
+          "end": 1798603200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798603200000,
+          "end": 1798606800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798606800000,
+          "end": 1798610400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
         }
       ],
       "summaries": {
+        "gauche": [
+          "Séoul impute à la Corée du Nord un vol record de sept milliards de dollars en cryptomonnaies pour l'année 2026.",
+          "Le FBI met en cause Pyongyang pour avoir activement ciblé les professionnels du Web3 et des cryptomonnaies via l'ingénierie sociale.",
+          "Le Monde signale un piratage d'envergure ayant frappé la plateforme d'échange Binance."
+        ],
         "centre": [
-          "La Corée du Sud impute à son voisin sept milliards de dollars de cryptomonnaies dérobées au cours de l'année écoulée.",
-          "Séoul qualifie ce montant de butin record jamais atteint dans ce domaine par le régime de Pyongyang."
+          "Les services sud-coréens estiment que le régime nord-coréen a orchestré le dérobement de sept milliards de dollars en actifs numériques en 2026.",
+          "Le Parisien qualifie cette opération de butin le plus important jamais enregistré en cryptomonnaies.",
+          "Ouest-France chiffre les pertes accumulées au cours de l'année écoulée à au moins sept milliards de dollars."
         ],
         "droite": [
-          "Les services de renseignement sud-coréens estiment que la Corée du Nord a amassé 6,52 milliards d'euros en cryptomonnaies volées en 2026.",
-          "Le Figaro précise que la majeure partie provient de la cyberattaque historique contre la plateforme d'échange Binance le 29 octobre 2026."
+          "Le Figaro évalue à 6,52 milliards d'euros le montant des cryptomonnaies subtilisées par la Corée du Nord en 2026 selon Séoul.",
+          "Le quotidien attribue la majeure partie de ce butin historique à la cyberattaque subie par la plateforme d'échange Binance le 29 octobre 2026."
         ]
       },
       "differences": [
-        "Le camp centre insiste sur l'ampleur générale et le caractère record du vol évalué à sept milliards de dollars par Séoul.",
-        "Le camp droite chiffre le butin en euros et détaille l'origine précise de la somme en mentionnant la cyberattaque de Binance."
+        "La gauche met l'accent sur les modes opératoires ciblés du FBI et mentionne le piratage de Binance.",
+        "Le centre insiste sur l'ampleur inédite du montant dérobé qualifié de butin record.",
+        "La droite chiffre le butin en euros et met en avant la cyberattaque historique contre Binance comme cause principale."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 3,
-      "summarizedAt": "2026-12-30T01:01:32.369Z"
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-30T06:01:46.098Z"
     },
     {
       "id": "7985581604da",
@@ -3940,6 +3970,17 @@
       "storyDay": "2026-12-29",
       "articles": [
         {
+          "id": "1bf5999fe979",
+          "outletId": "bfmtv",
+          "headline": "\"C'est un incident sérieux\": Google révèle qu'un pirate a copié des secrets de fabrication de ses modèles d'IA",
+          "url": "https://www.bfmtv.com/tech/cybersecurite/c-est-un-incident-serieux-google-revele-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-ses-modeles-d-ia_AD-202612300052.html",
+          "publishedAt": "2026-12-30T05:45:13.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6we3ljzojbkirgcjiKVS1Pi_2Vo=/0x40:768x472/800x0/images/Depuis-le-23-juillet-ou-Google-a-deploye-ses-apercus-IA-on-a-ete-submerges-par-une-brutale-augmentation-de-notre-activite-jusqu-a-plus-de-100-2391003.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
           "id": "dd4a240e1d16",
           "outletId": "ouest-france",
           "headline": "Google annonce qu’un pirate a copié des secrets de fabrication de son Intelligence Artificielle",
@@ -4017,66 +4058,6 @@
       "section": "science",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798502400000,
-          "end": 1798506000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798506000000,
-          "end": 1798509600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798509600000,
-          "end": 1798513200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798513200000,
-          "end": 1798516800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798516800000,
-          "end": 1798520400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798524000000,
           "end": 1798527600000,
@@ -4256,6 +4237,66 @@
             "droite": 0
           },
           "total": 2
+        },
+        {
+          "start": 1798588800000,
+          "end": 1798592400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798592400000,
+          "end": 1798596000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798596000000,
+          "end": 1798599600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798599600000,
+          "end": 1798603200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798603200000,
+          "end": 1798606800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798606800000,
+          "end": 1798610400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
       ],
       "summaries": {
@@ -4624,9 +4665,10 @@
           "publishedAt": "2026-12-30T00:56:50.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/30/113/0/4256/2128/644/322/60/0/484cc79_upload-1-xrjobb1ubyvn-afp-20101208-par3649548-v2001-highres-interneteconomiefinance.jpg",
           "photoCredit": "FRANK PERRY/AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "economy"
+          "section": "economy",
+          "everFrontPage": true
         },
         {
           "id": "65dc6f0b8672",
@@ -6321,7 +6363,7 @@
           "publishedAt": "2026-12-29T21:48:57.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x1891_crop/2026/12/29/de5f2f3aefb9a7e3f1e02cd7b80091db9e8d395568421701a1cb9c63f1cc3bbd.jpg",
           "photoCredit": "BENOIT PEYRUCQ / AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -6492,7 +6534,7 @@
           "publishedAt": "2026-12-29T17:46:13.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x1529_crop/2026/12/29/364797effb2dfecc986e72d16b68643ec6ea18a0754648cd23c8b7c0abc26c0e.jpg",
           "photoCredit": "REPRODUCTION / AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -12142,7 +12184,7 @@
           "publishedAt": "2026-12-29T14:11:41.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/28/238/0/2853/1426/644/322/60/0/379eae6_ftp-1-z1ckcktnrymx-afp-e3hg2r4.jpg",
           "photoCredit": "SEBASTIEN BOZON/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -15319,333 +15361,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 14,
       "summarizedAt": "2026-12-29T23:01:35.713Z"
-    },
-    {
-      "id": "ffbdb4126e41",
-      "slug": "kyiv-et-moscou-annoncent-un-echange-de-700-prisonniers-lors-de",
-      "title": "L'Ukraine et la Russie annoncent un échange de 700 prisonniers lors de frappes à Zaporijjia",
-      "createdAt": "2026-12-29T12:01:35.319Z",
-      "storyDay": "2026-12-29",
-      "articles": [
-        {
-          "id": "d01053a5efdb",
-          "outletId": "rfi",
-          "headline": "L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers",
-          "url": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
-          "publishedAt": "2026-12-29T12:54:36.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/00949f76-f9d6-11f1-92a0-216aed18483f/w:1024/p:16x9/AFP-20261216-E2P76WF-v1-MidRes-UkraineRussiaConflictWar.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "e0b4d07a3d22",
-          "outletId": "la-croix",
-          "headline": "Guerre en Ukraine : un échange de 700 prisonniers prévu ; frappes mortelles sur Zaporijjia",
-          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1770-point-conflit-ukrainien-poutine-aujourdhui-20261229",
-          "publishedAt": "2026-12-29T11:04:26.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/29/2623919-des-militaires-ukrainiens-circulant-sur-une-route-.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "ed44783856bc",
-          "outletId": "liberation",
-          "headline": "Kyiv et Moscou annoncent un échange de 700 prisonniers cette semaine",
-          "url": "https://www.liberation.fr/international/europe/kyiv-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229_SRDTY2JLIFB4XPKO443QKCGHZQ/",
-          "publishedAt": "2026-12-29T07:31:46.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "01594a5c633a",
-          "outletId": "20-minutes",
-          "headline": "EN DIRECT Guerre en Ukraine : Au moins quatre morts dans des attaques russes à Zaporijjia, un nouvel échange de prisonniers se prépare…",
-          "url": "https://www.20minutes.fr/monde/ukraine/4272469-20261229-direct-guerre-ukraine-kiev-redoute-bombardements-massifs-juste-avant-nouvel-an?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-29T06:30:31.000Z",
-          "imageUrl": "https://img.20mn.fr/zW6V2EgGSW6ORpqLFnNeBik/1200x768_les-secouristes-deposent-des-sacs-mortuaires-contenant-une-mere-et-ses-filles-agees-de-11-et-13-ans-au-sol-apres-avoir-recupere-leurs-ossements-dans-un-batiment-touche-par-une-frappe-aerienne-russe-a-zaporizhzhia-en-ukraine-le-mercredi-23-decembre-2026-ap-photo-kateryna-klochko-mal116-26357324541700-2612231017",
-          "frontPage": true,
-          "kind": "live",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "933fc29825ce",
-          "outletId": "france-24",
-          "headline": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
-          "url": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
-          "publishedAt": "2026-12-29T05:16:16.000Z",
-          "imageUrl": "https://s.france24.com/media/display/f9273e7c-0346-11f2-82a4-595a5dbdf734/w:1024/p:16x9/f6fd2e9b31e5989e3ef696f203600787aeef235b.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "b3c5c99f90cb",
-      "titledArticleCount": 5,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798462800000,
-          "end": 1798466400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798466400000,
-          "end": 1798470000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798470000000,
-          "end": 1798473600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798473600000,
-          "end": 1798477200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798477200000,
-          "end": 1798480800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798480800000,
-          "end": 1798484400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798484400000,
-          "end": 1798488000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798488000000,
-          "end": 1798491600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798491600000,
-          "end": 1798495200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798495200000,
-          "end": 1798498800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798498800000,
-          "end": 1798502400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798502400000,
-          "end": 1798506000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798506000000,
-          "end": 1798509600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798509600000,
-          "end": 1798513200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798513200000,
-          "end": 1798516800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798516800000,
-          "end": 1798520400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798524000000,
-          "end": 1798527600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798527600000,
-          "end": 1798531200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798531200000,
-          "end": 1798534800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798534800000,
-          "end": 1798538400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798538400000,
-          "end": 1798542000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798542000000,
-          "end": 1798545600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798545600000,
-          "end": 1798549200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Kyiv et Moscou ont officialisé un échange portant sur 700 détenus, dont le rapatriement est planifié entre mercredi et jeudi.",
-          "Une frappe aérienne russe a causé la mort de trois civils dans le nord-est du territoire ukrainien au cours de la même journée."
-        ],
-        "centre": [
-          "Les autorités ukrainiennes et russes ont validé un échange de 700 prisonniers de guerre prévu pour le mercredi 30 décembre.",
-          "Des bombardements russes ont touché la ville de Zaporijjia, entraînant la mort de trois à quatre personnes et faisant plusieurs blessés."
-        ]
-      },
-      "differences": [
-        "La gauche met l'accent sur le calendrier précis des rapatriements entre mercredi et jeudi tout en mentionnant les frappes meurtulières sans cibler explicitement Zaporijjia.",
-        "Le centre associe systématiquement l'annonce de l'échange de prisonniers aux bilans humains et matériels des frappes russes meurtrières sur la ville de Zaporijjia."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2026-12-29T16:01:57.146Z"
     }
   ],
   "feedStories": [
@@ -15688,7 +15403,7 @@
           "publishedAt": "2026-12-29T21:48:57.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x1891_crop/2026/12/29/de5f2f3aefb9a7e3f1e02cd7b80091db9e8d395568421701a1cb9c63f1cc3bbd.jpg",
           "photoCredit": "BENOIT PEYRUCQ / AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -15859,7 +15574,7 @@
           "publishedAt": "2026-12-29T17:46:13.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x1529_crop/2026/12/29/364797effb2dfecc986e72d16b68643ec6ea18a0754648cd23c8b7c0abc26c0e.jpg",
           "photoCredit": "REPRODUCTION / AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -16546,12 +16261,479 @@
       "summarizedAt": "2026-12-30T05:01:47.210Z"
     },
     {
+      "id": "cf41747ba609",
+      "slug": "google-victime-d-une-cyberattaque-avec-le-vol-de-copies-de-code",
+      "title": "Google victime d'une cyberattaque avec le vol de copies de code de deux modèles de l'IA Gemini",
+      "createdAt": "2026-12-29T21:01:35.023Z",
+      "storyDay": "2026-12-29",
+      "articles": [
+        {
+          "id": "1bf5999fe979",
+          "outletId": "bfmtv",
+          "headline": "\"C'est un incident sérieux\": Google révèle qu'un pirate a copié des secrets de fabrication de ses modèles d'IA",
+          "url": "https://www.bfmtv.com/tech/cybersecurite/c-est-un-incident-serieux-google-revele-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-ses-modeles-d-ia_AD-202612300052.html",
+          "publishedAt": "2026-12-30T05:45:13.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6we3ljzojbkirgcjiKVS1Pi_2Vo=/0x40:768x472/800x0/images/Depuis-le-23-juillet-ou-Google-a-deploye-ses-apercus-IA-on-a-ete-submerges-par-une-brutale-augmentation-de-notre-activite-jusqu-a-plus-de-100-2391003.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "dd4a240e1d16",
+          "outletId": "ouest-france",
+          "headline": "Google annonce qu’un pirate a copié des secrets de fabrication de son Intelligence Artificielle",
+          "url": "https://www.ouest-france.fr/high-tech/google/google-annonce-quun-pirate-a-copie-des-secrets-de-fabrication-de-son-intelligence-artificielle-7e28d414-03dd-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-29T23:41:04.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWQwMzJkYzFkNjUxNDgyOTEwMmE5M2M3ODllMzg0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ae079cba1e2a8d151058177109dda4c059c7883f283c4e2d32e4c4fdbbfa2558",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "e02d3c3998f8",
+          "outletId": "20-minutes",
+          "headline": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
+          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-29T23:36:15.000Z",
+          "imageUrl": "https://img.20mn.fr/nOtOp8QqTXeMagjCP-4liyk/1200x768_nanjing-chine-4-novembre-sur-cette-illustration-photo-le-logo-de-google-gemini-est-affiche-le-4-novembre-2026-a-nanjing-dans-la-province-chinoise-du-jiangsu-photo-de-vcg-vcg-photo-publiee-via-newscom-vcg-photos477887-vcg-newscom-sipa-2611060925",
+          "frontPage": true,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "eceb2090498e",
+          "outletId": "le-monde",
+          "headline": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+          "publishedAt": "2026-12-29T22:59:23.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG",
+          "photoCredit": "Annegret Hilse/REUTERS",
+          "frontPage": true,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "28450e6b31ae",
+          "outletId": "franceinfo",
+          "headline": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
+          "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-29T22:55:45.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "b5aab277d283",
+          "outletId": "le-parisien",
+          "headline": "IA : Google victime d’une cyberattaque, les copies de code de deux modèles de Gemini dérobées",
+          "url": "https://www.leparisien.fr/high-tech/ia-google-victime-dune-cyberattaque-les-copies-de-code-de-deux-modeles-de-gemini-derobees-29-12-2026-BORLDBGKJFE57BTK3AHJC2WF6U.php",
+          "publishedAt": "2026-12-29T21:01:35.023Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "350bfcaed302",
+          "outletId": "le-figaro",
+          "headline": "Deux IA de Google se font pirater, des «copies» de leur code dans la nature",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/deux-ia-de-google-se-font-pirater-des-copies-de-leur-code-dans-la-nature-20261229",
+          "publishedAt": "2026-12-29T19:24:21.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/aa5ab68063ff0860ec1855b1afbdaf3e084800c55ef511734c7126792f1a7a30.jpg",
+          "photoCredit": "Backcountry Media / ADOBE STOCK",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "cf41747ba609",
+      "titledArticleCount": 6,
+      "section": "science",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798524000000,
+          "end": 1798527600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798527600000,
+          "end": 1798531200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798531200000,
+          "end": 1798534800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798534800000,
+          "end": 1798538400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798538400000,
+          "end": 1798542000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798542000000,
+          "end": 1798545600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798545600000,
+          "end": 1798549200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798549200000,
+          "end": 1798552800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798552800000,
+          "end": 1798556400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798556400000,
+          "end": 1798560000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798560000000,
+          "end": 1798563600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798563600000,
+          "end": 1798567200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798567200000,
+          "end": 1798570800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798570800000,
+          "end": 1798574400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798574400000,
+          "end": 1798578000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798578000000,
+          "end": 1798581600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798581600000,
+          "end": 1798585200000,
+          "counts": {
+            "gauche": 2,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1798585200000,
+          "end": 1798588800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1798588800000,
+          "end": 1798592400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798592400000,
+          "end": 1798596000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798596000000,
+          "end": 1798599600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798599600000,
+          "end": 1798603200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798603200000,
+          "end": 1798606800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798606800000,
+          "end": 1798610400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Alphabet a averti d'une cyberattaque survenue à la période de Noël visant l'intelligence artificielle.",
+          "Le pirate est parvenu à dérober le code de deux modèles, dont la version la plus puissante baptisée Gemini 4.",
+          "Franceinfo précise que les versions dérobées se nomment Gemini 4 Hydrogen et Gemini 4 Charbon.",
+          "Le géant technologique collabore avec le FBI et a classé cet accès illicite dans les incidents boursiers dits importants.",
+          "L'intrus a réussi à pénétrer un espace de test en ligne isolé en tirant parti d'une faille liée à un identifiant d'employé."
+        ],
+        "centre": [
+          "La maison mère de Google, Alphabet, a officialisé le vol de codes informatiques liés à son intelligence artificielle.",
+          "La violation de données concerne les instructions de fabrication de deux versions distinctes de Gemini.",
+          "L'entreprise américaine a rendu publique cette intrusion informatique survenue au cours des fêtes de fin d'année."
+        ],
+        "droite": [
+          "Le groupe Google a publié un communiqué pour officialiser le piratage informatique de deux de ses IA.",
+          "Les codes sources des modèles nommés Gemini 4 Carbon et Gemini 4 Hydrogen se trouvent désormais dans la nature.",
+          "L'attaque s'est déroulée pendant la période de Noël et a permis le vol de copies des instructions de ces technologies."
+        ]
+      },
+      "differences": [
+        "Le camp gauche privilégie un compte rendu technique et institutionnel détaillé, mentionnant les noms précis des versions de Gemini, l'implication du FBI et la faille d'authentification exploitée.",
+        "Le camp centre opte pour une synthèse sobre et factuelle se limitant aux aspects généraux de l'annonce d'Alphabet concernant le vol des codes de son intelligence artificielle.",
+        "Le camp droite adopte un angle axé sur l'impact de l'incident en soulignant de manière spectaculaire que les copies se retrouvent dans la nature à la suite du piratage de Noël."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-30T00:01:38.563Z"
+    },
+    {
       "id": "e25593638fd0",
       "slug": "donald-trump-annonce-une-frappe-americaine-contre-cuba",
       "title": "Les États-Unis mènent des frappes militaires à Cuba et La Havane rompt ses relations diplomatiques",
       "createdAt": "2026-12-28T08:01:38.320Z",
       "storyDay": "2026-12-28",
       "articles": [
+        {
+          "id": "5d5a28a0db2f",
+          "outletId": "le-parisien",
+          "headline": "Frappes sur La Havane : des « discussions extrêmement bonnes », les États-Unis en pourparlers avec Cuba, affirme Donald Trump",
+          "url": "https://www.leparisien.fr/international/cuba/frappes-americaines-sur-cuba-des-discussions-extremement-bonnes-les-etats-unis-en-pourparlers-avec-la-havane-affirme-donald-trump-30-12-2026-PGQNRIVH7NAYFFJKT4BLFSM2GY.php",
+          "publishedAt": "2026-12-30T06:01:46.098Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "c87f4e65dd16",
+          "outletId": "le-figaro",
+          "headline": "EN DIRECT - Cuba : «Le peuple cubain mérite […] de pouvoir déterminer qui le dirige et quelle direction son pays peut prendre», affirme Marco Rubio",
+          "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230",
+          "publishedAt": "2026-12-30T06:01:02.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/587e6967fffdd338ba60331dde8a16b88093de1ef047828dbeec78d3d876a8bd.jpg",
+          "photoCredit": "Eric Lee / REUTERS",
+          "frontPage": true,
+          "kind": "live",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "ccf3580e47b9",
+          "outletId": "europe-1",
+          "headline": "En direct - Attaque américaine à Cuba : Donald Trump qualifie d'«extrêmement bonnes» les «discussions» avec le gouvernement cubain",
+          "url": "https://www.europe1.fr/international/en-direct-attaque-americaine-a-cuba-donald-trump-qualifie-dextremement-bonnes-les-discussions-avec-le-gouvernement-cubain-1265671?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-30T05:50:17.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/30/06/afp_20261230_e3m6382_v1_highres_uspoliticsdiplomacytrump_1_6b349924c65f3.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "cec716808877",
+          "outletId": "bfmtv",
+          "headline": "Frappes américaines à Cuba: Donald Trump affirme que Washington mène des \"discussions extrêmement bonnes\" avec La Havane",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/frappes-americaines-a-cuba-donald-trump-affirme-que-washington-mene-des-discussions-extremement-bonnes-avec-la-havane_AD-202612300053.html",
+          "publishedAt": "2026-12-30T05:45:20.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1GDVTAGJk4ZPH5gIVUJ79XoQia4=/0x106:2048x1258/800x0/images/Donald-Trump-Marco-Rubio-2180944.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "bfb81c6aa195",
+          "outletId": "bfmtv",
+          "headline": "DIRECT. Frappes américaines sur Cuba: Donald Trump assure que les États-Unis mènent des \"discussions extrêmement bonnes\" avec le régime",
+          "url": "https://www.bfmtv.com/international/amerique-latine/direct-frappes-americaines-sur-cuba-donald-trump-assure-que-les-etats-unis-menent-des-discussions-extremement-bonnes-avec-le-regime_LN-202612300043.html",
+          "publishedAt": "2026-12-30T05:36:29.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/wFqXoalwhPTIY5bSSydaihUeODA=/0x106:2048x1258/800x0/images/Donald-Trump-Marco-Rubio-et-Pete-Hegseth-a-Mar-a-Lago-a-Palm-Beach-le-28-decembre-2026-2408015.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "1a0f077e19f4",
+          "outletId": "franceinfo",
+          "headline": "Frappes américaines à Cuba : les Etats-Unis sont en pourparlers avec l'île, affirme Donald Trump",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-30T05:32:18.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/QZ-Z4Pd4xgEqO6EPNK80L942ebg/0x64:1200x739/432x243/filters:format(jpg)/2026/12/30/6b34971e15e55670736073.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "14b2ee08af58",
+          "outletId": "ouest-france",
+          "headline": "Donald Trump affirme que les États-Unis sont en pourparlers avec Cuba après les frappes",
+          "url": "https://www.ouest-france.fr/monde/cuba/donald-trump-affirme-que-les-etats-unis-sont-en-pourparlers-avec-cuba-apres-les-frappes-ded9434e-040e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-30T05:31:52.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGUxZjlkM2Y3YTI0MWQyYWY5NjNjYjU4ZTljYWVmN2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9ef1035aca8c9cb927f9cd59365d0eaee481b450ed9e45ace65cd1e8868c779a",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "42f3de3e7fec",
+          "outletId": "bfmtv",
+          "headline": "Donald Trump évoque des \"discussions extrêmement bonnes\" avec Cuba",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-donald-trump-evoque-des-discussions-extremement-bonnes-avec-cuba_VN-202612300034.html",
+          "publishedAt": "2026-12-30T05:19:27.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Xhrw5ApKwHP3GzxIHgOCTke2IoU=/0x0:1280x720/800x0/images/Donald-Trump-evoque-des-discussions-extremement-bonnes-avec-Cuba-2408526.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "0260492179ee",
+          "outletId": "rfi",
+          "headline": "DIRECT - Frappes états-uniennes à Cuba: Washington affirme être en pourparlers avec La Havane",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
+          "publishedAt": "2026-12-30T05:18:49.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/10fda404-0410-11f2-98fa-59ec80bf33d0/w:1024/p:16x9/2026-12-30T024037Z-2099517158-RC21IPAB7REQ-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
         {
           "id": "7dd6c9aa4022",
           "outletId": "causeur",
@@ -16616,7 +16798,7 @@
           "publishedAt": "2026-12-30T01:29:19.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/9736da5ce98e6f96a97df67296fd7063b2693f1f2a4cc87f5764a71b80b4dfc3.jpg",
           "photoCredit": "Eric Lee / REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -16629,7 +16811,7 @@
           "publishedAt": "2026-12-30T00:44:11.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg",
           "photoCredit": "MANDEL NGAN/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "live",
           "section": "world",
           "everFrontPage": true
@@ -19085,7 +19267,7 @@
           "publishedAt": "2026-12-29T05:58:02.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/149d41acf0c54bb046e194a6fd8f3317ad827bb817620281b614aec7f6f7c055.jpg",
           "photoCredit": "Norlys Perez / REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "live",
           "section": "world",
           "everFrontPage": true
@@ -23784,11 +23966,11 @@
           "start": 1798585200000,
           "end": 1798671600000,
           "counts": {
-            "gauche": 1,
-            "centre": 7,
-            "droite": 2
+            "gauche": 2,
+            "centre": 13,
+            "droite": 4
           },
-          "total": 10
+          "total": 19
         }
       ],
       "summaries": {
@@ -24203,7 +24385,7 @@
           "url": "https://www.ouest-france.fr/monde/etats-unis/la-californie-retient-son-souffle-et-sattend-a-essuyer-de-violentes-tempetes-b22c60a6-03f0-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-30T03:18:02.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk1N2U0NjhkM2FjNzM0ZWM3ZmMzMzYxODM1ZGNiOTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e2a77dea5bb234b8fc5c4725553acd15d8d2e26ecd71380ae3cc4d10de7c7d28",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -24227,7 +24409,7 @@
           "publishedAt": "2026-12-30T01:02:38.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/2768x1848_crop/2026/12/30/8d735e9b57aabc831d38d0249b8040a03ca0da662d0657ce241894058755a8c1.jpg",
           "photoCredit": "Arafat Barbakh / REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -24832,6 +25014,315 @@
       "summarizedAt": "2026-12-30T05:01:47.210Z"
     },
     {
+      "id": "cd86052d9367",
+      "slug": "une-frappe-russe-prive-le-centre-de-l-ukraine-d-electricite-et",
+      "title": "Une frappe russe prive le centre de l'Ukraine d'électricité et bloque 223 mineurs sous terre",
+      "createdAt": "2026-12-30T05:01:47.210Z",
+      "storyDay": "2026-12-30",
+      "articles": [
+        {
+          "id": "34c5b5d7749a",
+          "outletId": "bfmtv",
+          "headline": "Guerre en Ukraine: une panne totale d'électricité frappe le centre du pays, 223 mineurs bloqués sous terre",
+          "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-une-panne-totale-d-electricite-frappe-le-centre-du-pays-223-mineurs-bloques-sous-terre_AD-202612300035.html",
+          "publishedAt": "2026-12-30T05:21:01.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/orBX26h_f6OGtiNX2ESHcjICDfY=/0x105:2048x1257/800x0/images/Un-drapeau-ukrainien-hisse-a-Stoyanka-pres-de-Kiev-en-Ukraine-le-4-mars-2022-1381859.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "ecb27ea40407",
+          "outletId": "ouest-france",
+          "headline": "Une frappe russe cause une panne d’électricité totale dans le centre de l’Ukraine, 223 mineurs bloqués sous terre",
+          "url": "https://www.ouest-france.fr/europe/ukraine/une-frappe-russe-cause-une-panne-delectricite-totale-dans-le-centre-de-lukraine-223-mineurs-bloques-sous-terre-c5ee7c4c-0403-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-30T04:16:37.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2FiYTZmNzRlZjdkNDZjZDQ1NmI5ZTBmNDc0N2RlZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6e131926e5cb877b7417aaaae1302bcefbd0d7edbe869c76a496f1313dd7fee5",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "62d39f1b4e74",
+          "outletId": "le-figaro",
+          "headline": "Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+          "publishedAt": "2026-12-30T03:48:17.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/b98393357ce519bc7fa6435b9ad24271ed21691d3d460e9d0b5bcffe443b0bd6.jpg",
+          "photoCredit": "Figaro Live",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "cd86052d9367",
+      "titledArticleCount": 3,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798524000000,
+          "end": 1798527600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798527600000,
+          "end": 1798531200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798531200000,
+          "end": 1798534800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798534800000,
+          "end": 1798538400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798538400000,
+          "end": 1798542000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798542000000,
+          "end": 1798545600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798545600000,
+          "end": 1798549200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798549200000,
+          "end": 1798552800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798552800000,
+          "end": 1798556400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798556400000,
+          "end": 1798560000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798560000000,
+          "end": 1798563600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798563600000,
+          "end": 1798567200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798567200000,
+          "end": 1798570800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798570800000,
+          "end": 1798574400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798574400000,
+          "end": 1798578000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798578000000,
+          "end": 1798581600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798581600000,
+          "end": 1798585200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798585200000,
+          "end": 1798588800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798588800000,
+          "end": 1798592400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798592400000,
+          "end": 1798596000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798596000000,
+          "end": 1798599600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798599600000,
+          "end": 1798603200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798603200000,
+          "end": 1798606800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798606800000,
+          "end": 1798610400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "centre": [
+          "Une ville industrielle ukrainienne subit une interruption complète de son alimentation électrique à la suite de bombardements visant les infrastructures énergétiques.",
+          "Deux cent vingt-trois travailleurs des mines se trouvent piégés sous la surface à cause de cette coupure totale d'énergie.",
+          "Ces attaques surviennent peu avant l'entrée en vigueur annoncée d'une trêve avec les forces russes."
+        ],
+        "droite": [
+          "Des frappes menées par la Russie contre les réseaux électriques ukrainiens génèrent des coupures majeures de courant.",
+          "Deux cent vingt-trois mineurs se retrouvent bloqués sous terre en raison de ces perturbations sur les infrastructures énergétiques.",
+          "Les localités de Kryvy Rig et de Kharkiv subissent particulièrement les conséquences de ces bombardements."
+        ]
+      },
+      "differences": [
+        "Le camp du centre met en avant la dimension critique du moment en associant la coupure totale d'électricité à l'approche imminente d'une trêve avec la Russie, tout en insistant sur le sort des mineurs piégés.",
+        "Le camp de droite élargit la focale géographique en mentionnant explicitement plusieurs villes touchées, dont Kharkiv, pour illustrer l'impact des frappes russes sur le réseau électrique."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 3,
+      "summarizedAt": "2026-12-30T06:01:46.098Z"
+    },
+    {
       "id": "27cd57faca18",
       "slug": "trois-personnes-sont-mises-en-examen-pour-homicide-involontaire",
       "title": "Trois personnes sont mises en examen pour homicide involontaire après la mort d'une fillette dans un manège à La Grande-Motte",
@@ -25226,6 +25717,332 @@
       "summarizedAt": "2026-12-29T20:01:41.753Z"
     },
     {
+      "id": "668fbf82ccd9",
+      "slug": "la-coree-du-nord-vole-7-milliards-de-dollars-en-cryptomonnaies",
+      "title": "La Corée du Nord vole 7 milliards de dollars en cryptomonnaies en 2026 selon Séoul",
+      "createdAt": "2026-12-30T01:01:32.369Z",
+      "storyDay": "2026-12-29",
+      "articles": [
+        {
+          "id": "00544bca1f73",
+          "outletId": "le-monde",
+          "headline": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+          "publishedAt": "2026-12-30T05:04:35.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/30/0/0/7977/3988/644/322/60/0/d8e3b13_upload-1-9oey2resln9i-2026-11-04t034248z-137470403-rc2qgoa5hrpg-rtrmadp-3-finance-crypto-binance-northkorea.JPG",
+          "photoCredit": "Kim Hong-Ji/REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "d7d1b18f044e",
+          "outletId": "le-parisien",
+          "headline": "« Le plus important butin en cryptomonnaies jamais obtenu » : la Corée du Sud accuse son voisin du Nord d’avoir volé 7 milliards de dollars",
+          "url": "https://www.leparisien.fr/international/le-plus-important-butin-en-cryptomonnaies-jamais-obtenu-la-coree-du-sud-accuse-son-voisin-du-nord-davoir-vole-7-milliards-de-dollars-30-12-2026-5EJLCMS66ZDLFA5YEDGYF6UDNU.php",
+          "publishedAt": "2026-12-30T01:01:32.369Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "bfe7e537c9ef",
+          "outletId": "ouest-france",
+          "headline": "La Corée du Nord aurait volé le montant record de 7 milliards de dollars en cryptomonnaies en 2026, selon Séoul",
+          "url": "https://www.ouest-france.fr/economie/cryptomonnaie/la-coree-du-nord-aurait-vole-le-montant-record-de-7-milliards-de-dollars-en-cryptomonnaies-en-2026-selon-seoul-9a140dfc-03e1-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-30T00:02:46.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjI3NDg0MDE1ZWQwZjNiZmQ2YTcyOTgyMmVkOGU3YWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cd5d7dbc4f779839e57018f7fc3c2e66994291ec9beaaf3b3b57a293c03a0e77",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "5c94fec04778",
+          "outletId": "le-figaro",
+          "headline": "La Corée du Nord a accumulé un butin record de 6,52 milliards d’euros de cryptomonnaies volées en 2026, selon les renseignements sud-coréens",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/la-coree-du-nord-a-accumule-un-butin-record-de-6-52-milliards-d-euros-de-cryptomonnaies-volees-en-2026-selon-les-renseignements-sud-coreens-20261229",
+          "publishedAt": "2026-12-29T19:38:16.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1993_crop/2026/12/29/9272dba2705e83f5944f607d72206915fb1b6449fa21f4991db94de718ecf0c2.JPG",
+          "photoCredit": "KCNA / REUTERS",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "668fbf82ccd9",
+      "titledArticleCount": 4,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798524000000,
+          "end": 1798527600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798527600000,
+          "end": 1798531200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798531200000,
+          "end": 1798534800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798534800000,
+          "end": 1798538400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798538400000,
+          "end": 1798542000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798542000000,
+          "end": 1798545600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798545600000,
+          "end": 1798549200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798549200000,
+          "end": 1798552800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798552800000,
+          "end": 1798556400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798556400000,
+          "end": 1798560000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798560000000,
+          "end": 1798563600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798563600000,
+          "end": 1798567200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798567200000,
+          "end": 1798570800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798570800000,
+          "end": 1798574400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798574400000,
+          "end": 1798578000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798578000000,
+          "end": 1798581600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798581600000,
+          "end": 1798585200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798585200000,
+          "end": 1798588800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798588800000,
+          "end": 1798592400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798592400000,
+          "end": 1798596000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798596000000,
+          "end": 1798599600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798599600000,
+          "end": 1798603200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798603200000,
+          "end": 1798606800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798606800000,
+          "end": 1798610400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Séoul impute à la Corée du Nord un vol record de sept milliards de dollars en cryptomonnaies pour l'année 2026.",
+          "Le FBI met en cause Pyongyang pour avoir activement ciblé les professionnels du Web3 et des cryptomonnaies via l'ingénierie sociale.",
+          "Le Monde signale un piratage d'envergure ayant frappé la plateforme d'échange Binance."
+        ],
+        "centre": [
+          "Les services sud-coréens estiment que le régime nord-coréen a orchestré le dérobement de sept milliards de dollars en actifs numériques en 2026.",
+          "Le Parisien qualifie cette opération de butin le plus important jamais enregistré en cryptomonnaies.",
+          "Ouest-France chiffre les pertes accumulées au cours de l'année écoulée à au moins sept milliards de dollars."
+        ],
+        "droite": [
+          "Le Figaro évalue à 6,52 milliards d'euros le montant des cryptomonnaies subtilisées par la Corée du Nord en 2026 selon Séoul.",
+          "Le quotidien attribue la majeure partie de ce butin historique à la cyberattaque subie par la plateforme d'échange Binance le 29 octobre 2026."
+        ]
+      },
+      "differences": [
+        "La gauche met l'accent sur les modes opératoires ciblés du FBI et mentionne le piratage de Binance.",
+        "Le centre insiste sur l'ampleur inédite du montant dérobé qualifié de butin record.",
+        "La droite chiffre le butin en euros et met en avant la cyberattaque historique contre Binance comme cause principale."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-30T06:01:46.098Z"
+    },
+    {
       "id": "f3da01021a95",
       "slug": "le-directeur-de-l-ia-chez-meta-s-excuse-apres-avoir-qualifie",
       "title": "Le directeur de l'IA chez Meta s'excuse après avoir qualifié les humains d'attardés",
@@ -25239,7 +26056,7 @@
           "url": "https://www.ouest-france.fr/high-tech/facebook/le-patron-de-lia-de-meta-sexcuse-apres-avoir-qualifie-les-humains-d-attardes-0380e0da-0400-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-30T03:51:54.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjc4OTQ0OGU1MWY0ZWM2ZTY4MWFiYzZhNjk4MmU2Nzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=62f6b8df6574615c63fedbc8ea120f2110e011a9ecfe5503fab84f043444c0e4",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -25263,7 +26080,7 @@
           "publishedAt": "2026-12-30T02:43:42.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/11b23140754fb2af033182dbcaf06ba5d47c3840e138b125ccd65efe4aeac2f6.jpg",
           "photoCredit": "Dado Ruvic / REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -25535,360 +26352,6 @@
       "summarizedAt": "2026-12-30T04:01:35.814Z"
     },
     {
-      "id": "cf41747ba609",
-      "slug": "google-victime-d-une-cyberattaque-avec-le-vol-de-copies-de-code",
-      "title": "Google victime d'une cyberattaque avec le vol de copies de code de deux modèles de l'IA Gemini",
-      "createdAt": "2026-12-29T21:01:35.023Z",
-      "storyDay": "2026-12-29",
-      "articles": [
-        {
-          "id": "dd4a240e1d16",
-          "outletId": "ouest-france",
-          "headline": "Google annonce qu’un pirate a copié des secrets de fabrication de son Intelligence Artificielle",
-          "url": "https://www.ouest-france.fr/high-tech/google/google-annonce-quun-pirate-a-copie-des-secrets-de-fabrication-de-son-intelligence-artificielle-7e28d414-03dd-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-29T23:41:04.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWQwMzJkYzFkNjUxNDgyOTEwMmE5M2M3ODllMzg0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ae079cba1e2a8d151058177109dda4c059c7883f283c4e2d32e4c4fdbbfa2558",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "e02d3c3998f8",
-          "outletId": "20-minutes",
-          "headline": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
-          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-29T23:36:15.000Z",
-          "imageUrl": "https://img.20mn.fr/nOtOp8QqTXeMagjCP-4liyk/1200x768_nanjing-chine-4-novembre-sur-cette-illustration-photo-le-logo-de-google-gemini-est-affiche-le-4-novembre-2026-a-nanjing-dans-la-province-chinoise-du-jiangsu-photo-de-vcg-vcg-photo-publiee-via-newscom-vcg-photos477887-vcg-newscom-sipa-2611060925",
-          "frontPage": true,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "eceb2090498e",
-          "outletId": "le-monde",
-          "headline": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
-          "publishedAt": "2026-12-29T22:59:23.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG",
-          "photoCredit": "Annegret Hilse/REUTERS",
-          "frontPage": true,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "28450e6b31ae",
-          "outletId": "franceinfo",
-          "headline": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
-          "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-29T22:55:45.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "b5aab277d283",
-          "outletId": "le-parisien",
-          "headline": "IA : Google victime d’une cyberattaque, les copies de code de deux modèles de Gemini dérobées",
-          "url": "https://www.leparisien.fr/high-tech/ia-google-victime-dune-cyberattaque-les-copies-de-code-de-deux-modeles-de-gemini-derobees-29-12-2026-BORLDBGKJFE57BTK3AHJC2WF6U.php",
-          "publishedAt": "2026-12-29T21:01:35.023Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "350bfcaed302",
-          "outletId": "le-figaro",
-          "headline": "Deux IA de Google se font pirater, des «copies» de leur code dans la nature",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/deux-ia-de-google-se-font-pirater-des-copies-de-leur-code-dans-la-nature-20261229",
-          "publishedAt": "2026-12-29T19:24:21.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/aa5ab68063ff0860ec1855b1afbdaf3e084800c55ef511734c7126792f1a7a30.jpg",
-          "photoCredit": "Backcountry Media / ADOBE STOCK",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "cf41747ba609",
-      "titledArticleCount": 6,
-      "section": "science",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798502400000,
-          "end": 1798506000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798506000000,
-          "end": 1798509600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798509600000,
-          "end": 1798513200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798513200000,
-          "end": 1798516800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798516800000,
-          "end": 1798520400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798524000000,
-          "end": 1798527600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798527600000,
-          "end": 1798531200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798531200000,
-          "end": 1798534800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798534800000,
-          "end": 1798538400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798538400000,
-          "end": 1798542000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798542000000,
-          "end": 1798545600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798545600000,
-          "end": 1798549200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798549200000,
-          "end": 1798552800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798552800000,
-          "end": 1798556400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798556400000,
-          "end": 1798560000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798560000000,
-          "end": 1798563600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798563600000,
-          "end": 1798567200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798567200000,
-          "end": 1798570800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798570800000,
-          "end": 1798574400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798574400000,
-          "end": 1798578000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798578000000,
-          "end": 1798581600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798581600000,
-          "end": 1798585200000,
-          "counts": {
-            "gauche": 2,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1798585200000,
-          "end": 1798588800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Alphabet a averti d'une cyberattaque survenue à la période de Noël visant l'intelligence artificielle.",
-          "Le pirate est parvenu à dérober le code de deux modèles, dont la version la plus puissante baptisée Gemini 4.",
-          "Franceinfo précise que les versions dérobées se nomment Gemini 4 Hydrogen et Gemini 4 Charbon.",
-          "Le géant technologique collabore avec le FBI et a classé cet accès illicite dans les incidents boursiers dits importants.",
-          "L'intrus a réussi à pénétrer un espace de test en ligne isolé en tirant parti d'une faille liée à un identifiant d'employé."
-        ],
-        "centre": [
-          "La maison mère de Google, Alphabet, a officialisé le vol de codes informatiques liés à son intelligence artificielle.",
-          "La violation de données concerne les instructions de fabrication de deux versions distinctes de Gemini.",
-          "L'entreprise américaine a rendu publique cette intrusion informatique survenue au cours des fêtes de fin d'année."
-        ],
-        "droite": [
-          "Le groupe Google a publié un communiqué pour officialiser le piratage informatique de deux de ses IA.",
-          "Les codes sources des modèles nommés Gemini 4 Carbon et Gemini 4 Hydrogen se trouvent désormais dans la nature.",
-          "L'attaque s'est déroulée pendant la période de Noël et a permis le vol de copies des instructions de ces technologies."
-        ]
-      },
-      "differences": [
-        "Le camp gauche privilégie un compte rendu technique et institutionnel détaillé, mentionnant les noms précis des versions de Gemini, l'implication du FBI et la faille d'authentification exploitée.",
-        "Le camp centre opte pour une synthèse sobre et factuelle se limitant aux aspects généraux de l'annonce d'Alphabet concernant le vol des codes de son intelligence artificielle.",
-        "Le camp droite adopte un angle axé sur l'impact de l'incident en soulignant de manière spectaculaire que les copies se retrouvent dans la nature à la suite du piratage de Noël."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 6,
-      "summarizedAt": "2026-12-30T00:01:38.563Z"
-    },
-    {
       "id": "f1c48bf9affe",
       "slug": "l-economiste-et-anthropologue-paul-jorion-qui-avait-anticipe-la",
       "title": "L'économiste et anthropologue Paul Jorion, qui avait anticipé la crise financière de 2008, est mort à 80 ans",
@@ -25903,9 +26366,10 @@
           "publishedAt": "2026-12-30T00:56:50.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/30/113/0/4256/2128/644/322/60/0/484cc79_upload-1-xrjobb1ubyvn-afp-20101208-par3649548-v2001-highres-interneteconomiefinance.jpg",
           "photoCredit": "FRANK PERRY/AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "economy"
+          "section": "economy",
+          "everFrontPage": true
         },
         {
           "id": "65dc6f0b8672",
@@ -28052,304 +28516,6 @@
       "summarizedAt": "2026-12-29T23:01:35.713Z"
     },
     {
-      "id": "cd86052d9367",
-      "slug": "une-frappe-russe-prive-le-centre-de-l-ukraine-d-electricite-et",
-      "title": "Une frappe russe prive le centre de l'Ukraine d'électricité et bloque 223 mineurs sous terre",
-      "createdAt": "2026-12-30T05:01:47.210Z",
-      "storyDay": "2026-12-30",
-      "articles": [
-        {
-          "id": "ecb27ea40407",
-          "outletId": "ouest-france",
-          "headline": "Une frappe russe cause une panne d’électricité totale dans le centre de l’Ukraine, 223 mineurs bloqués sous terre",
-          "url": "https://www.ouest-france.fr/europe/ukraine/une-frappe-russe-cause-une-panne-delectricite-totale-dans-le-centre-de-lukraine-223-mineurs-bloques-sous-terre-c5ee7c4c-0403-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-30T04:16:37.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2FiYTZmNzRlZjdkNDZjZDQ1NmI5ZTBmNDc0N2RlZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6e131926e5cb877b7417aaaae1302bcefbd0d7edbe869c76a496f1313dd7fee5",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "62d39f1b4e74",
-          "outletId": "le-figaro",
-          "headline": "Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
-          "publishedAt": "2026-12-30T03:48:17.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/b98393357ce519bc7fa6435b9ad24271ed21691d3d460e9d0b5bcffe443b0bd6.jpg",
-          "photoCredit": "Figaro Live",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "cd86052d9367",
-      "titledArticleCount": 2,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798524000000,
-          "end": 1798527600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798527600000,
-          "end": 1798531200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798531200000,
-          "end": 1798534800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798534800000,
-          "end": 1798538400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798538400000,
-          "end": 1798542000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798542000000,
-          "end": 1798545600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798545600000,
-          "end": 1798549200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798549200000,
-          "end": 1798552800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798552800000,
-          "end": 1798556400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798556400000,
-          "end": 1798560000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798560000000,
-          "end": 1798563600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798563600000,
-          "end": 1798567200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798567200000,
-          "end": 1798570800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798570800000,
-          "end": 1798574400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798574400000,
-          "end": 1798578000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798578000000,
-          "end": 1798581600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798581600000,
-          "end": 1798585200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798585200000,
-          "end": 1798588800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798588800000,
-          "end": 1798592400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798592400000,
-          "end": 1798596000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798596000000,
-          "end": 1798599600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798599600000,
-          "end": 1798603200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798603200000,
-          "end": 1798606800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "centre": [
-          "Une frappe russe provoque une coupure générale de courant à Kryvy Rig",
-          "Deux cent vingt-trois mineurs sont restés prisonniers des galeries souterraines",
-          "Les autorités locales confirment l'origine énergétique des attaques"
-        ],
-        "droite": [
-          "Les infrastructures énergétiques de l'Ukraine subissent de nouvelles frappes russes",
-          "Kryvy Rig et Kharkiv connaissent d'importantes interruptions d'électricité",
-          "Deux cent vingt-trois mineurs se retrouvent bloqués sous terre"
-        ]
-      },
-      "differences": [
-        "Le centre se focalise sur la situation critique et locale de Kryvy Rig, insistant sur la coupure totale et les mineurs piégés sous terre.",
-        "La droite élargit la perspective aux frappes nationales touchant plusieurs grandes villes tout en mentionnant le sort des mineurs."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 2,
-      "summarizedAt": "2026-12-30T05:01:47.210Z"
-    },
-    {
       "id": "188dac60c08f",
       "slug": "le-congres-americain-auditionne-les-patrons-de-la-tech-sur-la",
       "title": "Le Congrès américain auditionne les patrons de la tech sur la régulation de l'IA",
@@ -29537,7 +29703,7 @@
           "publishedAt": "2026-12-29T14:11:41.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/28/238/0/2853/1426/644/322/60/0/379eae6_ftp-1-z1ckcktnrymx-afp-e3hg2r4.jpg",
           "photoCredit": "SEBASTIEN BOZON/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -29941,7 +30107,7 @@
           "publishedAt": "2026-12-30T01:14:45.000Z",
           "imageUrl": "https://img.lemde.fr/2020/07/03/133/0/4818/2409/644/322/60/0/17da4aa_275716713-RTS1R0C9.JPG",
           "photoCredit": "ROCH BOUKA/REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -30583,313 +30749,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 6,
       "summarizedAt": "2026-12-29T22:01:33.386Z"
-    },
-    {
-      "id": "668fbf82ccd9",
-      "slug": "la-coree-du-nord-vole-7-milliards-de-dollars-en-cryptomonnaies",
-      "title": "La Corée du Nord vole 7 milliards de dollars en cryptomonnaies selon les services de renseignement sud-coréens",
-      "createdAt": "2026-12-30T01:01:32.369Z",
-      "storyDay": "2026-12-29",
-      "articles": [
-        {
-          "id": "d7d1b18f044e",
-          "outletId": "le-parisien",
-          "headline": "« Le plus important butin en cryptomonnaies jamais obtenu » : la Corée du Sud accuse son voisin du Nord d’avoir volé 7 milliards de dollars",
-          "url": "https://www.leparisien.fr/international/le-plus-important-butin-en-cryptomonnaies-jamais-obtenu-la-coree-du-sud-accuse-son-voisin-du-nord-davoir-vole-7-milliards-de-dollars-30-12-2026-5EJLCMS66ZDLFA5YEDGYF6UDNU.php",
-          "publishedAt": "2026-12-30T01:01:32.369Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "bfe7e537c9ef",
-          "outletId": "ouest-france",
-          "headline": "La Corée du Nord aurait volé le montant record de 7 milliards de dollars en cryptomonnaies en 2026, selon Séoul",
-          "url": "https://www.ouest-france.fr/economie/cryptomonnaie/la-coree-du-nord-aurait-vole-le-montant-record-de-7-milliards-de-dollars-en-cryptomonnaies-en-2026-selon-seoul-9a140dfc-03e1-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-30T00:02:46.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjI3NDg0MDE1ZWQwZjNiZmQ2YTcyOTgyMmVkOGU3YWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cd5d7dbc4f779839e57018f7fc3c2e66994291ec9beaaf3b3b57a293c03a0e77",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "5c94fec04778",
-          "outletId": "le-figaro",
-          "headline": "La Corée du Nord a accumulé un butin record de 6,52 milliards d’euros de cryptomonnaies volées en 2026, selon les renseignements sud-coréens",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/la-coree-du-nord-a-accumule-un-butin-record-de-6-52-milliards-d-euros-de-cryptomonnaies-volees-en-2026-selon-les-renseignements-sud-coreens-20261229",
-          "publishedAt": "2026-12-29T19:38:16.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1993_crop/2026/12/29/9272dba2705e83f5944f607d72206915fb1b6449fa21f4991db94de718ecf0c2.JPG",
-          "photoCredit": "KCNA / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "668fbf82ccd9",
-      "titledArticleCount": 3,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798509600000,
-          "end": 1798513200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798513200000,
-          "end": 1798516800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798516800000,
-          "end": 1798520400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798524000000,
-          "end": 1798527600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798527600000,
-          "end": 1798531200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798531200000,
-          "end": 1798534800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798534800000,
-          "end": 1798538400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798538400000,
-          "end": 1798542000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798542000000,
-          "end": 1798545600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798545600000,
-          "end": 1798549200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798549200000,
-          "end": 1798552800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798552800000,
-          "end": 1798556400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798556400000,
-          "end": 1798560000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798560000000,
-          "end": 1798563600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798563600000,
-          "end": 1798567200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798567200000,
-          "end": 1798570800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798570800000,
-          "end": 1798574400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798574400000,
-          "end": 1798578000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798578000000,
-          "end": 1798581600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798581600000,
-          "end": 1798585200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798585200000,
-          "end": 1798588800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798588800000,
-          "end": 1798592400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798592400000,
-          "end": 1798596000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "centre": [
-          "La Corée du Sud impute à son voisin sept milliards de dollars de cryptomonnaies dérobées au cours de l'année écoulée.",
-          "Séoul qualifie ce montant de butin record jamais atteint dans ce domaine par le régime de Pyongyang."
-        ],
-        "droite": [
-          "Les services de renseignement sud-coréens estiment que la Corée du Nord a amassé 6,52 milliards d'euros en cryptomonnaies volées en 2026.",
-          "Le Figaro précise que la majeure partie provient de la cyberattaque historique contre la plateforme d'échange Binance le 29 octobre 2026."
-        ]
-      },
-      "differences": [
-        "Le camp centre insiste sur l'ampleur générale et le caractère record du vol évalué à sept milliards de dollars par Séoul.",
-        "Le camp droite chiffre le butin en euros et détaille l'origine précise de la somme en mentionnant la cyberattaque de Binance."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 3,
-      "summarizedAt": "2026-12-30T01:01:32.369Z"
     },
     {
       "id": "6aa9b62cb42e",
@@ -31594,6 +31453,108 @@
       "storyDay": "2026-12-28",
       "articles": [
         {
+          "id": "5d5a28a0db2f",
+          "outletId": "le-parisien",
+          "headline": "Frappes sur La Havane : des « discussions extrêmement bonnes », les États-Unis en pourparlers avec Cuba, affirme Donald Trump",
+          "url": "https://www.leparisien.fr/international/cuba/frappes-americaines-sur-cuba-des-discussions-extremement-bonnes-les-etats-unis-en-pourparlers-avec-la-havane-affirme-donald-trump-30-12-2026-PGQNRIVH7NAYFFJKT4BLFSM2GY.php",
+          "publishedAt": "2026-12-30T06:01:46.098Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "c87f4e65dd16",
+          "outletId": "le-figaro",
+          "headline": "EN DIRECT - Cuba : «Le peuple cubain mérite […] de pouvoir déterminer qui le dirige et quelle direction son pays peut prendre», affirme Marco Rubio",
+          "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230",
+          "publishedAt": "2026-12-30T06:01:02.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/587e6967fffdd338ba60331dde8a16b88093de1ef047828dbeec78d3d876a8bd.jpg",
+          "photoCredit": "Eric Lee / REUTERS",
+          "frontPage": true,
+          "kind": "live",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "ccf3580e47b9",
+          "outletId": "europe-1",
+          "headline": "En direct - Attaque américaine à Cuba : Donald Trump qualifie d'«extrêmement bonnes» les «discussions» avec le gouvernement cubain",
+          "url": "https://www.europe1.fr/international/en-direct-attaque-americaine-a-cuba-donald-trump-qualifie-dextremement-bonnes-les-discussions-avec-le-gouvernement-cubain-1265671?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-30T05:50:17.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/30/06/afp_20261230_e3m6382_v1_highres_uspoliticsdiplomacytrump_1_6b349924c65f3.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "cec716808877",
+          "outletId": "bfmtv",
+          "headline": "Frappes américaines à Cuba: Donald Trump affirme que Washington mène des \"discussions extrêmement bonnes\" avec La Havane",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/frappes-americaines-a-cuba-donald-trump-affirme-que-washington-mene-des-discussions-extremement-bonnes-avec-la-havane_AD-202612300053.html",
+          "publishedAt": "2026-12-30T05:45:20.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1GDVTAGJk4ZPH5gIVUJ79XoQia4=/0x106:2048x1258/800x0/images/Donald-Trump-Marco-Rubio-2180944.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "bfb81c6aa195",
+          "outletId": "bfmtv",
+          "headline": "DIRECT. Frappes américaines sur Cuba: Donald Trump assure que les États-Unis mènent des \"discussions extrêmement bonnes\" avec le régime",
+          "url": "https://www.bfmtv.com/international/amerique-latine/direct-frappes-americaines-sur-cuba-donald-trump-assure-que-les-etats-unis-menent-des-discussions-extremement-bonnes-avec-le-regime_LN-202612300043.html",
+          "publishedAt": "2026-12-30T05:36:29.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/wFqXoalwhPTIY5bSSydaihUeODA=/0x106:2048x1258/800x0/images/Donald-Trump-Marco-Rubio-et-Pete-Hegseth-a-Mar-a-Lago-a-Palm-Beach-le-28-decembre-2026-2408015.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "1a0f077e19f4",
+          "outletId": "franceinfo",
+          "headline": "Frappes américaines à Cuba : les Etats-Unis sont en pourparlers avec l'île, affirme Donald Trump",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-30T05:32:18.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/QZ-Z4Pd4xgEqO6EPNK80L942ebg/0x64:1200x739/432x243/filters:format(jpg)/2026/12/30/6b34971e15e55670736073.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "14b2ee08af58",
+          "outletId": "ouest-france",
+          "headline": "Donald Trump affirme que les États-Unis sont en pourparlers avec Cuba après les frappes",
+          "url": "https://www.ouest-france.fr/monde/cuba/donald-trump-affirme-que-les-etats-unis-sont-en-pourparlers-avec-cuba-apres-les-frappes-ded9434e-040e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-30T05:31:52.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGUxZjlkM2Y3YTI0MWQyYWY5NjNjYjU4ZTljYWVmN2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9ef1035aca8c9cb927f9cd59365d0eaee481b450ed9e45ace65cd1e8868c779a",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "42f3de3e7fec",
+          "outletId": "bfmtv",
+          "headline": "Donald Trump évoque des \"discussions extrêmement bonnes\" avec Cuba",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-donald-trump-evoque-des-discussions-extremement-bonnes-avec-cuba_VN-202612300034.html",
+          "publishedAt": "2026-12-30T05:19:27.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Xhrw5ApKwHP3GzxIHgOCTke2IoU=/0x0:1280x720/800x0/images/Donald-Trump-evoque-des-discussions-extremement-bonnes-avec-Cuba-2408526.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "0260492179ee",
+          "outletId": "rfi",
+          "headline": "DIRECT - Frappes états-uniennes à Cuba: Washington affirme être en pourparlers avec La Havane",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
+          "publishedAt": "2026-12-30T05:18:49.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/10fda404-0410-11f2-98fa-59ec80bf33d0/w:1024/p:16x9/2026-12-30T024037Z-2099517158-RC21IPAB7REQ-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
           "id": "7dd6c9aa4022",
           "outletId": "causeur",
           "headline": "Et si les États-Unis attaquaient Cuba par l’Est : quelles sont les options militaires pour Donald Trump ?",
@@ -31657,7 +31618,7 @@
           "publishedAt": "2026-12-30T01:29:19.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/9736da5ce98e6f96a97df67296fd7063b2693f1f2a4cc87f5764a71b80b4dfc3.jpg",
           "photoCredit": "Eric Lee / REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -31670,7 +31631,7 @@
           "publishedAt": "2026-12-30T00:44:11.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg",
           "photoCredit": "MANDEL NGAN/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "live",
           "section": "world",
           "everFrontPage": true
@@ -34126,7 +34087,7 @@
           "publishedAt": "2026-12-29T05:58:02.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/149d41acf0c54bb046e194a6fd8f3317ad827bb817620281b614aec7f6f7c055.jpg",
           "photoCredit": "Norlys Perez / REUTERS",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "live",
           "section": "world",
           "everFrontPage": true
@@ -38825,11 +38786,11 @@
           "start": 1798585200000,
           "end": 1798671600000,
           "counts": {
-            "gauche": 1,
-            "centre": 7,
-            "droite": 2
+            "gauche": 2,
+            "centre": 13,
+            "droite": 4
           },
-          "total": 10
+          "total": 19
         }
       ],
       "summaries": {
@@ -38900,7 +38861,7 @@
           "publishedAt": "2026-12-29T21:48:57.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x1891_crop/2026/12/29/de5f2f3aefb9a7e3f1e02cd7b80091db9e8d395568421701a1cb9c63f1cc3bbd.jpg",
           "photoCredit": "BENOIT PEYRUCQ / AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -39071,7 +39032,7 @@
           "publishedAt": "2026-12-29T17:46:13.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x1529_crop/2026/12/29/364797effb2dfecc986e72d16b68643ec6ea18a0754648cd23c8b7c0abc26c0e.jpg",
           "photoCredit": "REPRODUCTION / AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -39525,7 +39486,7 @@
           "publishedAt": "2026-12-29T14:11:41.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/28/238/0/2853/1426/644/322/60/0/379eae6_ftp-1-z1ckcktnrymx-afp-e3hg2r4.jpg",
           "photoCredit": "SEBASTIEN BOZON/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -42916,6 +42877,371 @@
       "summarizedAt": "2026-12-29T23:01:35.713Z"
     },
     {
+      "id": "cf41747ba609",
+      "slug": "google-victime-d-une-cyberattaque-avec-le-vol-de-copies-de-code",
+      "title": "Google victime d'une cyberattaque avec le vol de copies de code de deux modèles de l'IA Gemini",
+      "createdAt": "2026-12-29T21:01:35.023Z",
+      "storyDay": "2026-12-29",
+      "articles": [
+        {
+          "id": "1bf5999fe979",
+          "outletId": "bfmtv",
+          "headline": "\"C'est un incident sérieux\": Google révèle qu'un pirate a copié des secrets de fabrication de ses modèles d'IA",
+          "url": "https://www.bfmtv.com/tech/cybersecurite/c-est-un-incident-serieux-google-revele-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-ses-modeles-d-ia_AD-202612300052.html",
+          "publishedAt": "2026-12-30T05:45:13.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6we3ljzojbkirgcjiKVS1Pi_2Vo=/0x40:768x472/800x0/images/Depuis-le-23-juillet-ou-Google-a-deploye-ses-apercus-IA-on-a-ete-submerges-par-une-brutale-augmentation-de-notre-activite-jusqu-a-plus-de-100-2391003.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "dd4a240e1d16",
+          "outletId": "ouest-france",
+          "headline": "Google annonce qu’un pirate a copié des secrets de fabrication de son Intelligence Artificielle",
+          "url": "https://www.ouest-france.fr/high-tech/google/google-annonce-quun-pirate-a-copie-des-secrets-de-fabrication-de-son-intelligence-artificielle-7e28d414-03dd-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-29T23:41:04.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWQwMzJkYzFkNjUxNDgyOTEwMmE5M2M3ODllMzg0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ae079cba1e2a8d151058177109dda4c059c7883f283c4e2d32e4c4fdbbfa2558",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "e02d3c3998f8",
+          "outletId": "20-minutes",
+          "headline": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
+          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-29T23:36:15.000Z",
+          "imageUrl": "https://img.20mn.fr/nOtOp8QqTXeMagjCP-4liyk/1200x768_nanjing-chine-4-novembre-sur-cette-illustration-photo-le-logo-de-google-gemini-est-affiche-le-4-novembre-2026-a-nanjing-dans-la-province-chinoise-du-jiangsu-photo-de-vcg-vcg-photo-publiee-via-newscom-vcg-photos477887-vcg-newscom-sipa-2611060925",
+          "frontPage": true,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "eceb2090498e",
+          "outletId": "le-monde",
+          "headline": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+          "publishedAt": "2026-12-29T22:59:23.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG",
+          "photoCredit": "Annegret Hilse/REUTERS",
+          "frontPage": true,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "28450e6b31ae",
+          "outletId": "franceinfo",
+          "headline": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
+          "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-29T22:55:45.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "b5aab277d283",
+          "outletId": "le-parisien",
+          "headline": "IA : Google victime d’une cyberattaque, les copies de code de deux modèles de Gemini dérobées",
+          "url": "https://www.leparisien.fr/high-tech/ia-google-victime-dune-cyberattaque-les-copies-de-code-de-deux-modeles-de-gemini-derobees-29-12-2026-BORLDBGKJFE57BTK3AHJC2WF6U.php",
+          "publishedAt": "2026-12-29T21:01:35.023Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "350bfcaed302",
+          "outletId": "le-figaro",
+          "headline": "Deux IA de Google se font pirater, des «copies» de leur code dans la nature",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/deux-ia-de-google-se-font-pirater-des-copies-de-leur-code-dans-la-nature-20261229",
+          "publishedAt": "2026-12-29T19:24:21.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/aa5ab68063ff0860ec1855b1afbdaf3e084800c55ef511734c7126792f1a7a30.jpg",
+          "photoCredit": "Backcountry Media / ADOBE STOCK",
+          "frontPage": false,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "cf41747ba609",
+      "titledArticleCount": 6,
+      "section": "science",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798524000000,
+          "end": 1798527600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798527600000,
+          "end": 1798531200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798531200000,
+          "end": 1798534800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798534800000,
+          "end": 1798538400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798538400000,
+          "end": 1798542000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798542000000,
+          "end": 1798545600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798545600000,
+          "end": 1798549200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798549200000,
+          "end": 1798552800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798552800000,
+          "end": 1798556400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798556400000,
+          "end": 1798560000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798560000000,
+          "end": 1798563600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798563600000,
+          "end": 1798567200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798567200000,
+          "end": 1798570800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798570800000,
+          "end": 1798574400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798574400000,
+          "end": 1798578000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798578000000,
+          "end": 1798581600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798581600000,
+          "end": 1798585200000,
+          "counts": {
+            "gauche": 2,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1798585200000,
+          "end": 1798588800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 2
+        },
+        {
+          "start": 1798588800000,
+          "end": 1798592400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798592400000,
+          "end": 1798596000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798596000000,
+          "end": 1798599600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798599600000,
+          "end": 1798603200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798603200000,
+          "end": 1798606800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798606800000,
+          "end": 1798610400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Alphabet a averti d'une cyberattaque survenue à la période de Noël visant l'intelligence artificielle.",
+          "Le pirate est parvenu à dérober le code de deux modèles, dont la version la plus puissante baptisée Gemini 4.",
+          "Franceinfo précise que les versions dérobées se nomment Gemini 4 Hydrogen et Gemini 4 Charbon.",
+          "Le géant technologique collabore avec le FBI et a classé cet accès illicite dans les incidents boursiers dits importants.",
+          "L'intrus a réussi à pénétrer un espace de test en ligne isolé en tirant parti d'une faille liée à un identifiant d'employé."
+        ],
+        "centre": [
+          "La maison mère de Google, Alphabet, a officialisé le vol de codes informatiques liés à son intelligence artificielle.",
+          "La violation de données concerne les instructions de fabrication de deux versions distinctes de Gemini.",
+          "L'entreprise américaine a rendu publique cette intrusion informatique survenue au cours des fêtes de fin d'année."
+        ],
+        "droite": [
+          "Le groupe Google a publié un communiqué pour officialiser le piratage informatique de deux de ses IA.",
+          "Les codes sources des modèles nommés Gemini 4 Carbon et Gemini 4 Hydrogen se trouvent désormais dans la nature.",
+          "L'attaque s'est déroulée pendant la période de Noël et a permis le vol de copies des instructions de ces technologies."
+        ]
+      },
+      "differences": [
+        "Le camp gauche privilégie un compte rendu technique et institutionnel détaillé, mentionnant les noms précis des versions de Gemini, l'implication du FBI et la faille d'authentification exploitée.",
+        "Le camp centre opte pour une synthèse sobre et factuelle se limitant aux aspects généraux de l'annonce d'Alphabet concernant le vol des codes de son intelligence artificielle.",
+        "Le camp droite adopte un angle axé sur l'impact de l'incident en soulignant de manière spectaculaire que les copies se retrouvent dans la nature à la suite du piratage de Noël."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 6,
+      "summarizedAt": "2026-12-30T00:01:38.563Z"
+    },
+    {
       "id": "43a0db2dd116",
       "slug": "la-serie-harry-potter-sur-hbo-bat-tous-les-records-d-audience",
       "title": "La série Harry Potter bat tous les records d'audience pour son lancement sur HBO Max malgré les appels au boycott",
@@ -43632,360 +43958,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 7,
       "summarizedAt": "2026-12-30T05:01:47.210Z"
-    },
-    {
-      "id": "cf41747ba609",
-      "slug": "google-victime-d-une-cyberattaque-avec-le-vol-de-copies-de-code",
-      "title": "Google victime d'une cyberattaque avec le vol de copies de code de deux modèles de l'IA Gemini",
-      "createdAt": "2026-12-29T21:01:35.023Z",
-      "storyDay": "2026-12-29",
-      "articles": [
-        {
-          "id": "dd4a240e1d16",
-          "outletId": "ouest-france",
-          "headline": "Google annonce qu’un pirate a copié des secrets de fabrication de son Intelligence Artificielle",
-          "url": "https://www.ouest-france.fr/high-tech/google/google-annonce-quun-pirate-a-copie-des-secrets-de-fabrication-de-son-intelligence-artificielle-7e28d414-03dd-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2026-12-29T23:41:04.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWQwMzJkYzFkNjUxNDgyOTEwMmE5M2M3ODllMzg0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ae079cba1e2a8d151058177109dda4c059c7883f283c4e2d32e4c4fdbbfa2558",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "e02d3c3998f8",
-          "outletId": "20-minutes",
-          "headline": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
-          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-29T23:36:15.000Z",
-          "imageUrl": "https://img.20mn.fr/nOtOp8QqTXeMagjCP-4liyk/1200x768_nanjing-chine-4-novembre-sur-cette-illustration-photo-le-logo-de-google-gemini-est-affiche-le-4-novembre-2026-a-nanjing-dans-la-province-chinoise-du-jiangsu-photo-de-vcg-vcg-photo-publiee-via-newscom-vcg-photos477887-vcg-newscom-sipa-2611060925",
-          "frontPage": true,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "eceb2090498e",
-          "outletId": "le-monde",
-          "headline": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
-          "publishedAt": "2026-12-29T22:59:23.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG",
-          "photoCredit": "Annegret Hilse/REUTERS",
-          "frontPage": true,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        },
-        {
-          "id": "28450e6b31ae",
-          "outletId": "franceinfo",
-          "headline": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
-          "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2026-12-29T22:55:45.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "b5aab277d283",
-          "outletId": "le-parisien",
-          "headline": "IA : Google victime d’une cyberattaque, les copies de code de deux modèles de Gemini dérobées",
-          "url": "https://www.leparisien.fr/high-tech/ia-google-victime-dune-cyberattaque-les-copies-de-code-de-deux-modeles-de-gemini-derobees-29-12-2026-BORLDBGKJFE57BTK3AHJC2WF6U.php",
-          "publishedAt": "2026-12-29T21:01:35.023Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "350bfcaed302",
-          "outletId": "le-figaro",
-          "headline": "Deux IA de Google se font pirater, des «copies» de leur code dans la nature",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/deux-ia-de-google-se-font-pirater-des-copies-de-leur-code-dans-la-nature-20261229",
-          "publishedAt": "2026-12-29T19:24:21.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/aa5ab68063ff0860ec1855b1afbdaf3e084800c55ef511734c7126792f1a7a30.jpg",
-          "photoCredit": "Backcountry Media / ADOBE STOCK",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "cf41747ba609",
-      "titledArticleCount": 6,
-      "section": "science",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798502400000,
-          "end": 1798506000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798506000000,
-          "end": 1798509600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798509600000,
-          "end": 1798513200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798513200000,
-          "end": 1798516800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798516800000,
-          "end": 1798520400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798524000000,
-          "end": 1798527600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798527600000,
-          "end": 1798531200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798531200000,
-          "end": 1798534800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798534800000,
-          "end": 1798538400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798538400000,
-          "end": 1798542000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798542000000,
-          "end": 1798545600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798545600000,
-          "end": 1798549200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798549200000,
-          "end": 1798552800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798552800000,
-          "end": 1798556400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798556400000,
-          "end": 1798560000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798560000000,
-          "end": 1798563600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798563600000,
-          "end": 1798567200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798567200000,
-          "end": 1798570800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798570800000,
-          "end": 1798574400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798574400000,
-          "end": 1798578000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798578000000,
-          "end": 1798581600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798581600000,
-          "end": 1798585200000,
-          "counts": {
-            "gauche": 2,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1798585200000,
-          "end": 1798588800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Alphabet a averti d'une cyberattaque survenue à la période de Noël visant l'intelligence artificielle.",
-          "Le pirate est parvenu à dérober le code de deux modèles, dont la version la plus puissante baptisée Gemini 4.",
-          "Franceinfo précise que les versions dérobées se nomment Gemini 4 Hydrogen et Gemini 4 Charbon.",
-          "Le géant technologique collabore avec le FBI et a classé cet accès illicite dans les incidents boursiers dits importants.",
-          "L'intrus a réussi à pénétrer un espace de test en ligne isolé en tirant parti d'une faille liée à un identifiant d'employé."
-        ],
-        "centre": [
-          "La maison mère de Google, Alphabet, a officialisé le vol de codes informatiques liés à son intelligence artificielle.",
-          "La violation de données concerne les instructions de fabrication de deux versions distinctes de Gemini.",
-          "L'entreprise américaine a rendu publique cette intrusion informatique survenue au cours des fêtes de fin d'année."
-        ],
-        "droite": [
-          "Le groupe Google a publié un communiqué pour officialiser le piratage informatique de deux de ses IA.",
-          "Les codes sources des modèles nommés Gemini 4 Carbon et Gemini 4 Hydrogen se trouvent désormais dans la nature.",
-          "L'attaque s'est déroulée pendant la période de Noël et a permis le vol de copies des instructions de ces technologies."
-        ]
-      },
-      "differences": [
-        "Le camp gauche privilégie un compte rendu technique et institutionnel détaillé, mentionnant les noms précis des versions de Gemini, l'implication du FBI et la faille d'authentification exploitée.",
-        "Le camp centre opte pour une synthèse sobre et factuelle se limitant aux aspects généraux de l'annonce d'Alphabet concernant le vol des codes de son intelligence artificielle.",
-        "Le camp droite adopte un angle axé sur l'impact de l'incident en soulignant de manière spectaculaire que les copies se retrouvent dans la nature à la suite du piratage de Noël."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 6,
-      "summarizedAt": "2026-12-30T00:01:38.563Z"
     },
     {
       "id": "7985581604da",
@@ -46425,9 +46397,10 @@
           "publishedAt": "2026-12-30T00:56:50.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/30/113/0/4256/2128/644/322/60/0/484cc79_upload-1-xrjobb1ubyvn-afp-20101208-par3649548-v2001-highres-interneteconomiefinance.jpg",
           "photoCredit": "FRANK PERRY/AFP",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "economy"
+          "section": "economy",
+          "everFrontPage": true
         },
         {
           "id": "65dc6f0b8672",
@@ -47759,71 +47732,74 @@
       "summarizedAt": "2026-12-29T23:01:35.713Z"
     },
     {
-      "id": "ffbdb4126e41",
-      "slug": "kyiv-et-moscou-annoncent-un-echange-de-700-prisonniers-lors-de",
-      "title": "L'Ukraine et la Russie annoncent un échange de 700 prisonniers lors de frappes à Zaporijjia",
+      "id": "60d4e44b312e",
+      "slug": "le-gouvernement-gele-en-2027-les-tarifs-des-trains-paris",
+      "title": "Le gouvernement gèle en 2027 les tarifs des trains Paris-Clermont et POLT",
       "createdAt": "2026-12-29T12:01:35.319Z",
       "storyDay": "2026-12-29",
       "articles": [
         {
-          "id": "d01053a5efdb",
-          "outletId": "rfi",
-          "headline": "L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers",
-          "url": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
-          "publishedAt": "2026-12-29T12:54:36.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/00949f76-f9d6-11f1-92a0-216aed18483f/w:1024/p:16x9/AFP-20261216-E2P76WF-v1-MidRes-UkraineRussiaConflictWar.jpg",
+          "id": "37d3cb5701d6",
+          "outletId": "le-monde",
+          "headline": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse resteront gelés en 2027",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/29/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-resteront-geles-en-2027_6826250_3234.html",
+          "publishedAt": "2026-12-29T12:01:54.000Z",
+          "imageUrl": "https://img.lemde.fr/2024/06/27/312/0/2500/1250/644/322/60/0/a73ba17_1719508797616-intercite-de-jour-credit-alex-profit-pour-sncf-voyageurs-2-validei-web.jpg",
+          "photoCredit": "ALEX PROFIT / SNCF VOYAGEURS",
           "frontPage": false,
           "kind": "news",
-          "section": "world"
+          "section": "economy"
         },
         {
-          "id": "e0b4d07a3d22",
-          "outletId": "la-croix",
-          "headline": "Guerre en Ukraine : un échange de 700 prisonniers prévu ; frappes mortelles sur Zaporijjia",
-          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1770-point-conflit-ukrainien-poutine-aujourdhui-20261229",
-          "publishedAt": "2026-12-29T11:04:26.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/29/2623919-des-militaires-ukrainiens-circulant-sur-une-route-.jpg",
+          "id": "cbc4729fc87e",
+          "outletId": "europe-1",
+          "headline": "Les tarifs des trains Intercités Paris-Clermont et POLT gelés en 2027 pour la deuxième année consécutive",
+          "url": "https://www.europe1.fr/societe/les-tarifs-des-trains-intercites-paris-clermont-et-polt-geles-en-2027-pour-la-deuxieme-annee-consecutive-1265203?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2026-12-29T11:46:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/29/12/afp_20260804_hl_quentindegroeve_3248873_v1_highres_francetransportstraveltrain_1_6b339759bac2f.jpg",
           "frontPage": false,
           "kind": "news",
-          "section": "world"
+          "section": "politics"
         },
         {
-          "id": "ed44783856bc",
-          "outletId": "liberation",
-          "headline": "Kyiv et Moscou annoncent un échange de 700 prisonniers cette semaine",
-          "url": "https://www.liberation.fr/international/europe/kyiv-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229_SRDTY2JLIFB4XPKO443QKCGHZQ/",
-          "publishedAt": "2026-12-29T07:31:46.000Z",
+          "id": "6afad9bf9897",
+          "outletId": "le-figaro",
+          "headline": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés en 2027, annonce le gouvernement",
+          "url": "https://www.lefigaro.fr/societes/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027-annonce-le-gouvernement-20261229",
+          "publishedAt": "2026-12-29T11:45:59.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/aca442a4962acc8cedb770a82770b111c431b225df3bdc372a13cab5ebfd27e2.jpg",
+          "photoCredit": "Cerib / ADOBE STOCK",
           "frontPage": false,
           "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "01594a5c633a",
-          "outletId": "20-minutes",
-          "headline": "EN DIRECT Guerre en Ukraine : Au moins quatre morts dans des attaques russes à Zaporijjia, un nouvel échange de prisonniers se prépare…",
-          "url": "https://www.20minutes.fr/monde/ukraine/4272469-20261229-direct-guerre-ukraine-kiev-redoute-bombardements-massifs-juste-avant-nouvel-an?at_medium=display&at_campaign=149",
-          "publishedAt": "2026-12-29T06:30:31.000Z",
-          "imageUrl": "https://img.20mn.fr/zW6V2EgGSW6ORpqLFnNeBik/1200x768_les-secouristes-deposent-des-sacs-mortuaires-contenant-une-mere-et-ses-filles-agees-de-11-et-13-ans-au-sol-apres-avoir-recupere-leurs-ossements-dans-un-batiment-touche-par-une-frappe-aerienne-russe-a-zaporizhzhia-en-ukraine-le-mercredi-23-decembre-2026-ap-photo-kateryna-klochko-mal116-26357324541700-2612231017",
-          "frontPage": true,
-          "kind": "live",
-          "section": "world",
+          "section": "politics",
           "everFrontPage": true
         },
         {
-          "id": "933fc29825ce",
-          "outletId": "france-24",
-          "headline": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
-          "url": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
-          "publishedAt": "2026-12-29T05:16:16.000Z",
-          "imageUrl": "https://s.france24.com/media/display/f9273e7c-0346-11f2-82a4-595a5dbdf734/w:1024/p:16x9/f6fd2e9b31e5989e3ef696f203600787aeef235b.jpg",
+          "id": "0942da3476b2",
+          "outletId": "franceinfo",
+          "headline": "Le gouvernement annonce un gel des tarifs en 2027 pour les usagers des lignes POLT et Paris-Clermont-Ferrand",
+          "url": "https://www.franceinfo.fr/economie/transports/sncf/le-gouvernement-annonce-un-gel-des-tarifs-en-2027-pour-les-usagers-des-lignes-polt-et-paris-clermont-ferrand_8348444.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-29T10:46:08.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/bXDtjs3eW3LznTOXuVx1g5Xm8bs/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/29/6b338f3b14099500495646.jpg",
           "frontPage": false,
           "kind": "news",
-          "section": "world"
+          "section": "economy"
+        },
+        {
+          "id": "43de71aa1a2a",
+          "outletId": "cnews",
+          "headline": "SNCF : les prix des billets gelés en 2027 sur les lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse",
+          "url": "https://www.cnews.fr/france/2026-12-29/sncf-les-prix-des-billets-geles-en-2027-sur-les-lignes-paris-clermont-ferrand-et",
+          "publishedAt": "2026-12-29T10:45:06.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20240127_34gz49v_v1_highres_francepoliticstransportdemo-taille1200_6b338ab0040f5.jpg?h=2c36f5c3&itok=D82Dphq1",
+          "frontPage": false,
+          "kind": "news",
+          "section": "economy"
         }
       ],
-      "topicId": "b3c5c99f90cb",
+      "topicId": "60d4e44b312e",
       "titledArticleCount": 5,
-      "section": "world",
+      "section": "economy",
       "everInEdition": true,
       "activity": [
         {
@@ -47991,30 +47967,30 @@
           "end": 1798524000000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
+            "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1798524000000,
           "end": 1798527600000,
           "counts": {
-            "gauche": 1,
+            "gauche": 0,
             "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1798527600000,
           "end": 1798531200000,
           "counts": {
-            "gauche": 1,
+            "gauche": 0,
             "centre": 0,
             "droite": 0
           },
-          "total": 1
+          "total": 0
         },
         {
           "start": 1798531200000,
@@ -48040,28 +48016,28 @@
           "start": 1798538400000,
           "end": 1798542000000,
           "counts": {
-            "gauche": 0,
+            "gauche": 1,
             "centre": 0,
-            "droite": 0
+            "droite": 1
           },
-          "total": 0
+          "total": 2
         },
         {
           "start": 1798542000000,
           "end": 1798545600000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
-            "droite": 0
+            "centre": 0,
+            "droite": 2
           },
-          "total": 1
+          "total": 2
         },
         {
           "start": 1798545600000,
           "end": 1798549200000,
           "counts": {
-            "gauche": 0,
-            "centre": 1,
+            "gauche": 1,
+            "centre": 0,
             "droite": 0
           },
           "total": 1
@@ -48069,21 +48045,21 @@
       ],
       "summaries": {
         "gauche": [
-          "Kyiv et Moscou ont officialisé un échange portant sur 700 détenus, dont le rapatriement est planifié entre mercredi et jeudi.",
-          "Une frappe aérienne russe a causé la mort de trois civils dans le nord-est du territoire ukrainien au cours de la même journée."
+          "Le gouvernement reconduit pour 2027 le gel tarifaire des Intercités Paris-Clermont et Paris-Toulouse pour protéger les quatre millions d'usagers annuels.",
+          "La hausse de l'inflation ne sera pas répercutée sur ces lignes en dépit d'une persistance des incidents et des retards malgré les chantiers de rénovation."
         ],
-        "centre": [
-          "Les autorités ukrainiennes et russes ont validé un échange de 700 prisonniers de guerre prévu pour le mercredi 30 décembre.",
-          "Des bombardements russes ont touché la ville de Zaporijjia, entraînant la mort de trois à quatre personnes et faisant plusieurs blessés."
+        "droite": [
+          "Le ministre des Transports Philippe Tabarot officialise le gel des tarifs des lignes Paris-Clermont-Ferrand et POLT pour la deuxième année consécutive face aux retards récurrents.",
+          "La mesure épargne aux quatre millions de voyageurs annuels l'impact d'une inflation estimée à 1,9 % et complète une politique d'investissements massifs amorcée en 2018."
         ]
       },
       "differences": [
-        "La gauche met l'accent sur le calendrier précis des rapatriements entre mercredi et jeudi tout en mentionnant les frappes meurtulières sans cibler explicitement Zaporijjia.",
-        "Le centre associe systématiquement l'annonce de l'échange de prisonniers aux bilans humains et matériels des frappes russes meurtrières sur la ville de Zaporijjia."
+        "La gauche met l'accent sur la persistance des incidents et des retards en dépit du gel tarifaire accordé aux usagers des deux lignes.",
+        "La droite insiste sur la répétition de la mesure pour la deuxième année consécutive sous l'égide du ministre Philippe Tabarot et la relie à un investissement massif depuis 2018."
       ],
       "promptVersion": "sum-7",
       "summarizedArticleCount": 5,
-      "summarizedAt": "2026-12-29T16:01:57.146Z"
+      "summarizedAt": "2026-12-29T15:01:44.060Z"
     }
   ]
 }
