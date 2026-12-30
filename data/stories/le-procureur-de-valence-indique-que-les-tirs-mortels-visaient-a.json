@@ -6,6 +6,16 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "d7083864933d",
+      "outletId": "liberation",
+      "headline": "Valence : un père de famille tué lors de tirs visant «l’intimidation de la population», sur fond de narcotrafic",
+      "url": "https://www.liberation.fr/societe/police-justice/valence-un-pere-de-famille-tue-lors-de-tirs-visant-lintimidation-de-la-population-sur-fond-de-narcotrafic-20261230_VNR2GOYCZJFYXFJKDEBX6M6DGE/",
+      "publishedAt": "2026-12-30T18:06:22.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "6e25fc444d7a",
       "outletId": "le-parisien",
       "headline": "Père de famille tué à Valence : les tirs à l’arme automatique visaient à « intimider la population » dans un quartier en proie au narcotrafic",
@@ -23,7 +33,7 @@
       "url": "https://www.ouest-france.fr/societe/faits-divers/homme-tue-par-balles-a-valence-les-tirs-visaient-a-intimider-la-population-sur-fond-de-narcotrafic-selon-le-procureur-8d1f8c9a-0470-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-30T17:54:46.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTRkM2E5YjMyNTI1MGEzNjZiY2JlNmUyYmYyMDYwYjg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bfe577869f5f9623991eaab4d34aea7008b2fd53c7e06afcde95d9db1bdd16c2",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -42,7 +52,7 @@
     }
   ],
   "topicId": "55d9e75f36c2",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -280,30 +290,35 @@
       "start": 1798653600000,
       "end": 1798657200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
+    "gauche": [
+      "Trois hommes de 18 à 21 ans doivent comparaître devant un juge d'instruction ce mercredi 30 décembre pour meurtre en bande organisée à Valence.",
+      "Le parquet a requis le placement en détention provisoire des trois suspects après le décès d'un père de famille lors de tirs liés au narcotrafic."
+    ],
     "centre": [
-      "Un père de famille a été tué par des tirs d'arme automatique à Valence, dimanche 27 décembre.",
-      "Trois hommes ont été interpellés et placés en garde à vue dans le cadre de cette enquête.",
-      "Le procureur indique que la fusillade visait à « intimider la population » dans un quartier miné par le narcotrafic."
+      "Un père de famille a été tué par balles à Valence lors d'une fusillade à l'arme automatique sur fond de trafic de stupéfiants.",
+      "Trois individus ont été interpellés après les faits survenus dans un quartier connu comme un point de deal.",
+      "Selon le procureur, ces tirs mortels visaient à « intimider la population »."
     ],
     "droite": [
-      "Un homme a été mortellement blessé par balles dimanche en fin d'après-midi dans un quartier de Valence.",
-      "Trois suspects ont été interpellés et placés en garde à vue après les faits.",
-      "Les investigations révèlent que les tirs mortels avaient pour objectif d'« intimider la population », selon les déclarations des suspects."
+      "Un homme a été mortellement blessé par balles dimanche en fin d'après-midi à Valence.",
+      "Trois personnes ont été placées en garde à vue dans le cadre de l'enquête sur ce meurtre.",
+      "D'après les suspects, les tirs mortels visaient à « intimider la population »."
     ]
   },
   "differences": [
-    "Le centre met l'accent sur les déclarations du procureur et le contexte global de narcotrafic dans le quartier.",
-    "La droite se focalise principalement sur le drame humain et les aveux des suspects concernant leur volonté d'intimidation."
+    "La gauche met l'accent sur les suites judiciaires immédiates avec la présentation des trois suspects à un juge d'instruction et les réquisitions du parquet.",
+    "Le centre insiste sur le contexte global du narcotrafic et reprend les déclarations officielles du procureur concernant la volonté d'intimider la population.",
+    "La droite se focalise sur les faits bruts du drame et attribue directement le mobile des tirs aux déclarations des suspects en garde à vue."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-30T18:01:43.078Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-30T19:01:36.166Z"
 }

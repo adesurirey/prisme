@@ -6,6 +6,28 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "bc5973011407",
+      "outletId": "mediapart",
+      "headline": "«Trop facile»: l’Assemblée nationale piratée en quelques minutes",
+      "url": "https://www.mediapart.fr/journal/politique/301226/trop-facile-l-assemblee-nationale-piratee-en-quelques-minutes",
+      "publishedAt": "2026-12-30T18:01:12.000Z",
+      "imageUrl": "https://static.mediapart.fr/etmagine/default/files/2026/12/30/261230-img-site-assemblee-nationale-hacke.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "c339079ebb6f",
+      "outletId": "bfmtv",
+      "headline": "Cyberattaque des sites de l'Assemblée nationale: Yaël Braun-Pivet annonce qu'une plainte sera déposée \"à l'issue des investigations\"",
+      "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/cyberattaque-des-sites-de-l-assemblee-nationale-yael-braun-pivet-annonce-qu-une-plainte-sera-deposee-a-l-issue-des-investigations_AD-202612300429.html",
+      "publishedAt": "2026-12-30T17:24:50.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4SvEIMM3DiwzMnyGwzrCvgNHJZ4=/0x106:2048x1258/800x0/images/Yael-Braun-Pivet-2241216.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "5f1fe98c476f",
       "outletId": "le-parisien",
       "headline": "Cyberattaque : le parquet ouvre une enquête après le piratage des sites de l’Assemblée nationale",
@@ -90,7 +112,7 @@
       "publishedAt": "2026-12-30T12:08:36.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/980fe91a8d490033d453e2a398574c18842934875e13567b5e48f080e9027a65.JPG",
       "photoCredit": "Benoit Tessier / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -304,26 +326,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798563600000,
-      "end": 1798567200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798567200000,
-      "end": 1798570800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798570800000,
       "end": 1798574400000,
@@ -540,6 +542,26 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798650000000,
+      "end": 1798653600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798653600000,
+      "end": 1798657200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
         "droite": 0
       },
       "total": 1
