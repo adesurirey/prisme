@@ -6,6 +6,17 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "19bed7bcb95e",
+      "outletId": "rfi",
+      "headline": "France: le site de l'Assemblée nationale inaccessible après une cyberattaque",
+      "url": "https://www.rfi.fr/fr/france/20261230-france-le-site-de-l-assembl%C3%A9e-nationale-inaccessible-apr%C3%A8s-une-cyberattaque",
+      "publishedAt": "2026-12-30T08:28:00.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/1dd2b2e4-0426-11f2-af32-dda51d11c6f2/w:1024/p:16x9/Capture-d-e%CC%81cran-2026-12-30-a%CC%80-08-50-10.png",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "93978c09a03b",
       "outletId": "le-parisien",
       "headline": "Le site Internet de l’Assemblée nationale victime d’un piratage et inaccessible ce mercredi",
@@ -115,7 +126,7 @@
       "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-30T07:20:43.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjcwZjc4YzBmNTAzMWFjZGJjZGFlNTQ4ZDU0NTYwOGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a931ff23ec954a9d443ffa3a17fa60427d76408abc336ab8a4f5774a04404237",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -132,6 +143,16 @@
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
+    },
+    {
+      "id": "dd50b1596fc2",
+      "outletId": "liberation",
+      "headline": "Piratage du site de l’Assemblée nationale, pourparlers entre Washington et La Havane selon Trump, Kyiv attaqué avant la trêve… L’actu du mercredi 30 décembre au matin",
+      "url": "https://www.liberation.fr/international/europe/piratage-du-site-de-lassemblee-nationale-pourparlers-entre-washington-et-la-havane-selon-trump-lukraine-bombardee-avant-la-treve-lactu-du-mercredi-30-decembre-au-matin-20261230_JFH4UBF2PZH67FJUGN34RYU6QE/",
+      "publishedAt": "2026-12-30T06:49:05.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
     },
     {
       "id": "b631aacda556",
@@ -397,11 +418,11 @@
       "start": 1798610400000,
       "end": 1798614000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 0,
         "droite": 3
       },
-      "total": 3
+      "total": 4
     },
     {
       "start": 1798614000000,
@@ -418,10 +439,10 @@
       "end": 1798621200000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {

@@ -1,10 +1,43 @@
 {
   "id": "cf41747ba609",
   "slug": "google-victime-d-une-cyberattaque-avec-le-vol-de-copies-de-code",
-  "title": "Google victime d'une cyberattaque avec le vol de copies de code de deux modèles de l'IA Gemini",
+  "title": "Google subit un piratage avec le vol de codes de ses modèles d'intelligence artificielle",
   "createdAt": "2026-12-29T21:01:35.023Z",
   "storyDay": "2026-12-29",
   "articles": [
+    {
+      "id": "bb4e50abe1b6",
+      "outletId": "france-24",
+      "headline": "Des secrets de l'IA de Google dérobés, l'ampleur du vol inconnue",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261230-des-secrets-de-l-ia-de-google-d%C3%A9rob%C3%A9s-l-ampleur-du-vol-inconnue",
+      "publishedAt": "2026-12-30T08:31:18.000Z",
+      "imageUrl": "https://s.france24.com/media/display/ee6a32d8-0426-11f2-b1be-59ec80bf33d0/w:1024/p:16x9/AP26350633032865.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "ee99b34f1618",
+      "outletId": "bfmtv",
+      "headline": "Google : un pirate dérobe les secrets de son IA",
+      "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-google-un-pirate-derobe-les-secrets-de-son-ia_VN-202612300172.html",
+      "publishedAt": "2026-12-30T07:44:17.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/DFJKqLWWqIQPn37pe1biaQ9IzX8=/0x0:1280x720/800x0/images/Google-un-pirate-derobe-les-secrets-de-son-IA-2408620.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "912b679ef577",
+      "outletId": "tf1-info",
+      "headline": "\"Un incident sérieux\" : des secrets de fabrication de l'IA de Google copiés par un pirate",
+      "url": "https://www.tf1info.fr/high-tech/un-incident-serieux-des-secrets-de-fabrication-de-l-ia-de-google-copies-par-un-pirate-2485510.html",
+      "publishedAt": "2026-12-30T07:30:24.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/683/google-2108-6ab00c-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
     {
       "id": "1bf5999fe979",
       "outletId": "bfmtv",
@@ -48,7 +81,7 @@
       "publishedAt": "2026-12-29T22:59:23.000Z",
       "imageUrl": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG",
       "photoCredit": "Annegret Hilse/REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
@@ -90,40 +123,10 @@
     }
   ],
   "topicId": "cf41747ba609",
-  "titledArticleCount": 6,
+  "titledArticleCount": 10,
   "section": "science",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798524000000,
-      "end": 1798527600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798527600000,
-      "end": 1798531200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798531200000,
-      "end": 1798534800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798534800000,
       "end": 1798538400000,
@@ -333,33 +336,61 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798610400000,
+      "end": 1798614000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798614000000,
+      "end": 1798617600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
+    },
+    {
+      "start": 1798617600000,
+      "end": 1798621200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Alphabet a averti d'une cyberattaque survenue à la période de Noël visant l'intelligence artificielle.",
-      "Le pirate est parvenu à dérober le code de deux modèles, dont la version la plus puissante baptisée Gemini 4.",
-      "Franceinfo précise que les versions dérobées se nomment Gemini 4 Hydrogen et Gemini 4 Charbon.",
-      "Le géant technologique collabore avec le FBI et a classé cet accès illicite dans les incidents boursiers dits importants.",
-      "L'intrus a réussi à pénétrer un espace de test en ligne isolé en tirant parti d'une faille liée à un identifiant d'employé."
+      "Google a subi une cyberattaque à Noël entraînant le vol de codes de deux modèles de son intelligence artificielle, dont Gemini 4.",
+      "Le pirate a exploité une vulnérabilité liée à un identifiant d'employé pour s'introduire dans un espace de test isolé.",
+      "La maison mère Alphabet collabore avec le FBI pour identifier l'auteur de l'intrusion, classée comme un incident de cybersécurité important."
     ],
     "centre": [
-      "La maison mère de Google, Alphabet, a officialisé le vol de codes informatiques liés à son intelligence artificielle.",
-      "La violation de données concerne les instructions de fabrication de deux versions distinctes de Gemini.",
-      "L'entreprise américaine a rendu publique cette intrusion informatique survenue au cours des fêtes de fin d'année."
+      "Google a révélé qu'un pirate informatique a dérobé des secrets de fabrication et des copies de code de ses modèles d'intelligence artificielle Gemini.",
+      "L'attaque a visé des versions avancées, nommées Gemini 4 Hydrogène et Carbone, en exploitant un identifiant d'employé dans un espace de test.",
+      "Cet incident remet en lumière les risques liés à la protection de cette technologie hautement convoitée."
     ],
     "droite": [
-      "Le groupe Google a publié un communiqué pour officialiser le piratage informatique de deux de ses IA.",
-      "Les codes sources des modèles nommés Gemini 4 Carbon et Gemini 4 Hydrogen se trouvent désormais dans la nature.",
-      "L'attaque s'est déroulée pendant la période de Noël et a permis le vol de copies des instructions de ces technologies."
+      "Le géant Google a annoncé dans un communiqué que deux de ses modèles d'intelligence artificielle, Gemini 4 Carbon et Gemini 4 Hydrogen, ont été piratés à Noël.",
+      "Des copies de leur code source se trouvent dans la nature après un incident qualifié de sérieux par le groupe.",
+      "TF1 Info précise que l'ampleur exacte de ce vol de secrets de fabrication reste pour l'instant indéterminée."
     ]
   },
   "differences": [
-    "Le camp gauche privilégie un compte rendu technique et institutionnel détaillé, mentionnant les noms précis des versions de Gemini, l'implication du FBI et la faille d'authentification exploitée.",
-    "Le camp centre opte pour une synthèse sobre et factuelle se limitant aux aspects généraux de l'annonce d'Alphabet concernant le vol des codes de son intelligence artificielle.",
-    "Le camp droite adopte un angle axé sur l'impact de l'incident en soulignant de manière spectaculaire que les copies se retrouvent dans la nature à la suite du piratage de Noël."
+    "La gauche insiste sur l'enquête en cours menée en collaboration avec le FBI et la qualification boursière de l'incident.",
+    "Le centre dresse un panorama technique de l'attaque en détaillant le mode opératoire du hacker et la sensibilité des modèles visés.",
+    "La droite adopte un ton plus alarmiste en mettant en avant la fuite dans la nature des codes sources dérobés à Noël."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-30T00:01:38.563Z"
+  "summarizedArticleCount": 10,
+  "summarizedAt": "2026-12-30T09:01:39.427Z"
 }
