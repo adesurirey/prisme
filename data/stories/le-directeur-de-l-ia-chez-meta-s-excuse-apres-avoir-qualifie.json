@@ -6,6 +6,18 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "18b55568013c",
+      "outletId": "ouest-france",
+      "headline": "Le patron de l’IA de Meta s’excuse après avoir qualifié les humains d’« attardés »",
+      "url": "https://www.ouest-france.fr/high-tech/facebook/le-patron-de-lia-de-meta-sexcuse-apres-avoir-qualifie-les-humains-d-attardes-0380e0da-0400-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2026-12-30T03:51:54.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjc4OTQ0OGU1MWY0ZWM2ZTY4MWFiYzZhNjk4MmU2Nzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=62f6b8df6574615c63fedbc8ea120f2110e011a9ecfe5503fab84f043444c0e4",
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
+    },
+    {
       "id": "ebd5916fa087",
       "outletId": "le-parisien",
       "headline": "« On est tellement stupides » : après avoir qualifié les humains « d’attardés », le directeur de l’IA chez Meta contraint de s’excuser",
@@ -24,13 +36,14 @@
       "publishedAt": "2026-12-30T02:43:42.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/11b23140754fb2af033182dbcaf06ba5d47c3840e138b125ccd65efe4aeac2f6.jpg",
       "photoCredit": "Dado Ruvic / REUTERS",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "science"
+      "section": "science",
+      "everFrontPage": true
     }
   ],
   "topicId": "f3da01021a95",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "science",
   "everInEdition": true,
   "activity": [
@@ -269,26 +282,28 @@
       "end": 1798603200000,
       "counts": {
         "gauche": 0,
-        "centre": 1,
+        "centre": 2,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "centre": [
-      "Le responsable de l'intelligence artificielle chez Meta a présenté ses excuses après avoir qualifié les humains « d'attardés ».",
-      "Ses déclarations initiales affirmaient : « On est tellement stupides »."
+      "Alexandr Wang, responsable de l'intelligence artificielle chez Meta, a publié des excuses publiques sur les réseaux sociaux suite à des enregistrements clandestins.",
+      "Le dirigeant avait déclaré en privé « On est tellement stupides » et qualifié l'humanité d'« attardés », provoquant une controverse."
     ],
     "droite": [
-      "Alexandr Wang, patron de l'IA chez Meta, a publié ses excuses suite à des propos polémiques tenus lors d'une rencontre privée.",
-      "Il a affirmé que ses propos avaient été sortis de leur contexte par le New York Times après avoir prédit la supériorité de l'intelligence artificielle."
+      "Alexandr Wang a présenté ses excuses mardi après la divulgation de ses propos tenus lors d'une rencontre privée où il prédisait la suprématie de l'IA sur les entrepreneurs.",
+      "Le responsable de l'IA chez Meta a affirmé que le New York Times avait extrait ses déclarations de leur contexte d'origine."
     ]
   },
   "differences": [
-    "Le centre rapporte principalement les propos bruts du responsable de Meta et ses excuses en reprenant la formule choc, tandis que la droite contextualise l'incident en précisant l'événement privé d'origine et la mise en cause du New York Times par le protagoniste."
+    "La gauche ne couvre pas le sujet.",
+    "Les médias du centre relatent l'incident sous l'angle de la consternation immédiate, en mettant en avant la formulation polémique et les excuses obligées du responsable.",
+    "Les médias de la droite adoptent un angle plus contextuel en précisant la nature de la réunion privée et en mentionnant la mise en cause du New York Times par le dirigeant."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-30T03:01:32.265Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-30T04:01:35.814Z"
 }

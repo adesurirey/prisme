@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-30T03:01:32.265Z",
+  "builtAt": "2026-12-30T04:01:35.814Z",
   "latestStories": [
     {
       "id": "f3da01021a95",
@@ -8,6 +8,18 @@
       "createdAt": "2026-12-30T03:01:32.265Z",
       "storyDay": "2026-12-30",
       "articles": [
+        {
+          "id": "18b55568013c",
+          "outletId": "ouest-france",
+          "headline": "Le patron de l’IA de Meta s’excuse après avoir qualifié les humains d’« attardés »",
+          "url": "https://www.ouest-france.fr/high-tech/facebook/le-patron-de-lia-de-meta-sexcuse-apres-avoir-qualifie-les-humains-d-attardes-0380e0da-0400-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-30T03:51:54.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjc4OTQ0OGU1MWY0ZWM2ZTY4MWFiYzZhNjk4MmU2Nzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=62f6b8df6574615c63fedbc8ea120f2110e011a9ecfe5503fab84f043444c0e4",
+          "frontPage": true,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
         {
           "id": "ebd5916fa087",
           "outletId": "le-parisien",
@@ -27,13 +39,14 @@
           "publishedAt": "2026-12-30T02:43:42.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/11b23140754fb2af033182dbcaf06ba5d47c3840e138b125ccd65efe4aeac2f6.jpg",
           "photoCredit": "Dado Ruvic / REUTERS",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "science"
+          "section": "science",
+          "everFrontPage": true
         }
       ],
       "topicId": "f3da01021a95",
-      "titledArticleCount": 2,
+      "titledArticleCount": 3,
       "section": "science",
       "everInEdition": true,
       "activity": [
@@ -272,28 +285,30 @@
           "end": 1798603200000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
+            "centre": 2,
             "droite": 0
           },
-          "total": 1
+          "total": 2
         }
       ],
       "summaries": {
         "centre": [
-          "Le responsable de l'intelligence artificielle chez Meta a présenté ses excuses après avoir qualifié les humains « d'attardés ».",
-          "Ses déclarations initiales affirmaient : « On est tellement stupides »."
+          "Alexandr Wang, responsable de l'intelligence artificielle chez Meta, a publié des excuses publiques sur les réseaux sociaux suite à des enregistrements clandestins.",
+          "Le dirigeant avait déclaré en privé « On est tellement stupides » et qualifié l'humanité d'« attardés », provoquant une controverse."
         ],
         "droite": [
-          "Alexandr Wang, patron de l'IA chez Meta, a publié ses excuses suite à des propos polémiques tenus lors d'une rencontre privée.",
-          "Il a affirmé que ses propos avaient été sortis de leur contexte par le New York Times après avoir prédit la supériorité de l'intelligence artificielle."
+          "Alexandr Wang a présenté ses excuses mardi après la divulgation de ses propos tenus lors d'une rencontre privée où il prédisait la suprématie de l'IA sur les entrepreneurs.",
+          "Le responsable de l'IA chez Meta a affirmé que le New York Times avait extrait ses déclarations de leur contexte d'origine."
         ]
       },
       "differences": [
-        "Le centre rapporte principalement les propos bruts du responsable de Meta et ses excuses en reprenant la formule choc, tandis que la droite contextualise l'incident en précisant l'événement privé d'origine et la mise en cause du New York Times par le protagoniste."
+        "La gauche ne couvre pas le sujet.",
+        "Les médias du centre relatent l'incident sous l'angle de la consternation immédiate, en mettant en avant la formulation polémique et les excuses obligées du responsable.",
+        "Les médias de la droite adoptent un angle plus contextuel en précisant la nature de la réunion privée et en mentionnant la mise en cause du New York Times par le dirigeant."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 2,
-      "summarizedAt": "2026-12-30T03:01:32.265Z"
+      "summarizedArticleCount": 3,
+      "summarizedAt": "2026-12-30T04:01:35.814Z"
     },
     {
       "id": "2ecc398da362",
@@ -321,9 +336,10 @@
           "publishedAt": "2026-12-30T01:02:38.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/2768x1848_crop/2026/12/30/8d735e9b57aabc831d38d0249b8040a03ca0da662d0657ce241894058755a8c1.jpg",
           "photoCredit": "Arafat Barbakh / REUTERS",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "world"
+          "section": "world",
+          "everFrontPage": true
         }
       ],
       "topicId": "2ecc398da362",
@@ -1292,7 +1308,7 @@
           "url": "https://www.ouest-france.fr/societe/cyberattaque/lenseigne-monoprix-a-son-tour-ciblee-par-une-cyberattaque-f51389d8-03ca-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-29T21:12:17.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzIyMWMyYjUzMjk2MTkyYzQ0MTEzNGI1Mzc4M2FlM2Q?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a0bac460d853cac909ae61deb29171677ee69ccfcbd431f2c986afc532a3f872",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "economy",
           "everFrontPage": true
@@ -3614,7 +3630,7 @@
           "publishedAt": "2026-12-29T19:24:21.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/aa5ab68063ff0860ec1855b1afbdaf3e084800c55ef511734c7126792f1a7a30.jpg",
           "photoCredit": "Backcountry Media / ADOBE STOCK",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -4858,10 +4874,22 @@
     {
       "id": "afc6ab74f7d7",
       "slug": "un-lot-de-saumon-fume-vendu-pour-les-fetes-fait-l-objet-d-un",
-      "title": "Un lot de saumon fumé vendu pour les fêtes fait l'objet d'un rappel en raison d'un risque de listériose",
+      "title": "Intermarché rappelle un lot de saumon fumé vendu dans toute la France en raison d'un risque de listériose",
       "createdAt": "2026-12-29T21:01:35.023Z",
       "storyDay": "2026-12-29",
       "articles": [
+        {
+          "id": "4f77766995e5",
+          "outletId": "20-minutes",
+          "headline": "Listeria : Intermarché rappelle un lot de saumon fumé vendu dans toute la France",
+          "url": "https://www.20minutes.fr/consommation/4272674-20261230-listeria-intermarche-rappelle-lot-saumon-fume-vendu-toute-france?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-30T02:07:35.000Z",
+          "imageUrl": "https://img.20mn.fr/FF1_wYKESkCm4jStGgS6eCk/1200x768_collecte-nationale-des-restos-du-coeur-equipes-de-benevoles-presentes-dans-plus-de-7000-supermarches-dans-toute-la-france-pour-collecter-des-denrees-alimentaires-et-des-produits-d-hygiene-magasin-intermarche-saint-laurent-du-var-france-04-03-2023-syspeo-sys-b041-credit-syspeo-sipa-2303051621",
+          "frontPage": true,
+          "kind": "news",
+          "section": "economy",
+          "everFrontPage": true
+        },
         {
           "id": "16e17a5b6f90",
           "outletId": "cnews",
@@ -4898,60 +4926,10 @@
         }
       ],
       "topicId": "afc6ab74f7d7",
-      "titledArticleCount": 3,
+      "titledArticleCount": 4,
       "section": "society",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798495200000,
-          "end": 1798498800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798498800000,
-          "end": 1798502400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798502400000,
-          "end": 1798506000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798506000000,
-          "end": 1798509600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798509600000,
-          "end": 1798513200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798513200000,
           "end": 1798516800000,
@@ -5141,22 +5119,76 @@
             "droite": 1
           },
           "total": 1
+        },
+        {
+          "start": 1798581600000,
+          "end": 1798585200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798585200000,
+          "end": 1798588800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798588800000,
+          "end": 1798592400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798592400000,
+          "end": 1798596000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798596000000,
+          "end": 1798599600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
         }
       ],
       "summaries": {
+        "gauche": [
+          "Rappel national d'un lot de saumon fumé de la marque Capitaine Cook distribué par Intermarché.",
+          "La mesure fait suite à la découverte de la bactérie Listeria lors de contrôles microbiologiques."
+        ],
         "droite": [
-          "Un lot de saumon fumé de la marque «Capitaine Cook» fait l'objet d'un rappel national en raison d'une contamination par la bactérie Listeria monocytogenes.",
-          "Le produit concerné, correspondant au lot N.34753B27 contenant deux tranches, a été commercialisé dans tous les magasins Intermarché entre le 2 et le 18 décembre.",
-          "L'alerte a été diffusée par le site gouvernemental Rappel Conso en cette période de festivités face aux risques d'infection de listériose.",
+          "Intermarché procède au rappel de saumon fumé Capitaine Cook vendu partout en France en raison d'une contamination à la Listeria.",
+          "Le produit concerné, comportant le numéro de lot 34753B27 et vendu entre le 2 et le 18 décembre, présente un danger sanitaire notable en cette période de fêtes.",
           "Les clients ayant acheté ce poisson sont invités à ne pas le consommer et à le rapporter en point de vente."
         ]
       },
       "differences": [
-        "La droite privilégie une couverture factuelle et préventive du rappel de saumon fumé chez Intermarché, en insistant sur l'alerte de Rappel Conso et les détails pratiques pour les consommateurs en période de fêtes."
+        "Le camp gauche, à travers son média unique, se concentre strictement sur l'annonce institutionnelle du rappel de produit ordonné par les autorités.",
+        "Le camp droite, incluant la droite et le centre droit, insiste davantage sur la dangerosité sanitaire de la bactérie et sur le contexte particulièrement critique des fêtes de fin d'année."
       ],
       "promptVersion": "sum-7",
-      "summarizedArticleCount": 3,
-      "summarizedAt": "2026-12-29T23:01:35.713Z"
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-30T04:01:35.814Z"
     },
     {
       "id": "27cd57faca18",
@@ -16120,9 +16152,10 @@
           "publishedAt": "2026-12-30T01:29:19.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/9736da5ce98e6f96a97df67296fd7063b2693f1f2a4cc87f5764a71b80b4dfc3.jpg",
           "photoCredit": "Eric Lee / REUTERS",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "world"
+          "section": "world",
+          "everFrontPage": true
         },
         {
           "id": "db1c16009c30",
@@ -16257,6 +16290,17 @@
           "frontPage": false,
           "datedAtCollection": true,
           "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "e4b720c92eee",
+          "outletId": "france-24",
+          "headline": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
+          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
+          "publishedAt": "2026-12-29T20:52:58.000Z",
+          "imageUrl": "https://s.france24.com/media/display/055b21ec-03c7-11f2-a9df-595a5dbdf734/w:1024/p:16x9/FR-20261229-210640-211114-CS.jpg",
+          "frontPage": false,
+          "kind": "live",
           "section": "world"
         },
         {
@@ -23657,10 +23701,10 @@
           "end": 1798578000000,
           "counts": {
             "gauche": 0,
-            "centre": 2,
+            "centre": 3,
             "droite": 0
           },
-          "total": 2
+          "total": 3
         },
         {
           "start": 1798578000000,
@@ -23753,6 +23797,315 @@
       "summarizedAt": "2026-12-29T20:01:41.753Z"
     },
     {
+      "id": "f3da01021a95",
+      "slug": "le-directeur-de-l-ia-chez-meta-s-excuse-apres-avoir-qualifie",
+      "title": "Le directeur de l'IA chez Meta s'excuse après avoir qualifié les humains d'attardés",
+      "createdAt": "2026-12-30T03:01:32.265Z",
+      "storyDay": "2026-12-30",
+      "articles": [
+        {
+          "id": "18b55568013c",
+          "outletId": "ouest-france",
+          "headline": "Le patron de l’IA de Meta s’excuse après avoir qualifié les humains d’« attardés »",
+          "url": "https://www.ouest-france.fr/high-tech/facebook/le-patron-de-lia-de-meta-sexcuse-apres-avoir-qualifie-les-humains-d-attardes-0380e0da-0400-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2026-12-30T03:51:54.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjc4OTQ0OGU1MWY0ZWM2ZTY4MWFiYzZhNjk4MmU2Nzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=62f6b8df6574615c63fedbc8ea120f2110e011a9ecfe5503fab84f043444c0e4",
+          "frontPage": true,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        },
+        {
+          "id": "ebd5916fa087",
+          "outletId": "le-parisien",
+          "headline": "« On est tellement stupides » : après avoir qualifié les humains « d’attardés », le directeur de l’IA chez Meta contraint de s’excuser",
+          "url": "https://www.leparisien.fr/high-tech/on-est-tellement-stupides-apres-avoir-qualifie-les-humains-dattardes-le-directeur-de-lia-chez-meta-contraint-de-sexcuser-30-12-2026-TODMESENTFAHHNUY5VVFP4CB3Q.php",
+          "publishedAt": "2026-12-30T03:01:32.265Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "science"
+        },
+        {
+          "id": "4d3eae3403e3",
+          "outletId": "le-figaro",
+          "headline": "«Les humains sont vraiment des attardés» : le patron de l’IA chez Meta s’excuse après des propos polémiques",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/les-humains-sont-vraiment-des-attardes-le-patron-de-l-ia-chez-meta-s-excuse-apres-des-propos-polemiques-20261230",
+          "publishedAt": "2026-12-30T02:43:42.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/11b23140754fb2af033182dbcaf06ba5d47c3840e138b125ccd65efe4aeac2f6.jpg",
+          "photoCredit": "Dado Ruvic / REUTERS",
+          "frontPage": true,
+          "kind": "news",
+          "section": "science",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "f3da01021a95",
+      "titledArticleCount": 3,
+      "section": "science",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798516800000,
+          "end": 1798520400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798520400000,
+          "end": 1798524000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798524000000,
+          "end": 1798527600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798527600000,
+          "end": 1798531200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798531200000,
+          "end": 1798534800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798534800000,
+          "end": 1798538400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798538400000,
+          "end": 1798542000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798542000000,
+          "end": 1798545600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798545600000,
+          "end": 1798549200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798549200000,
+          "end": 1798552800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798552800000,
+          "end": 1798556400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798556400000,
+          "end": 1798560000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798560000000,
+          "end": 1798563600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798563600000,
+          "end": 1798567200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798567200000,
+          "end": 1798570800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798570800000,
+          "end": 1798574400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798574400000,
+          "end": 1798578000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798578000000,
+          "end": 1798581600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798581600000,
+          "end": 1798585200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798585200000,
+          "end": 1798588800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798588800000,
+          "end": 1798592400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798592400000,
+          "end": 1798596000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798596000000,
+          "end": 1798599600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798599600000,
+          "end": 1798603200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 2,
+            "droite": 0
+          },
+          "total": 2
+        }
+      ],
+      "summaries": {
+        "centre": [
+          "Alexandr Wang, responsable de l'intelligence artificielle chez Meta, a publié des excuses publiques sur les réseaux sociaux suite à des enregistrements clandestins.",
+          "Le dirigeant avait déclaré en privé « On est tellement stupides » et qualifié l'humanité d'« attardés », provoquant une controverse."
+        ],
+        "droite": [
+          "Alexandr Wang a présenté ses excuses mardi après la divulgation de ses propos tenus lors d'une rencontre privée où il prédisait la suprématie de l'IA sur les entrepreneurs.",
+          "Le responsable de l'IA chez Meta a affirmé que le New York Times avait extrait ses déclarations de leur contexte d'origine."
+        ]
+      },
+      "differences": [
+        "La gauche ne couvre pas le sujet.",
+        "Les médias du centre relatent l'incident sous l'angle de la consternation immédiate, en mettant en avant la formulation polémique et les excuses obligées du responsable.",
+        "Les médias de la droite adoptent un angle plus contextuel en précisant la nature de la réunion privée et en mentionnant la mise en cause du New York Times par le dirigeant."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 3,
+      "summarizedAt": "2026-12-30T04:01:35.814Z"
+    },
+    {
       "id": "cf41747ba609",
       "slug": "google-victime-d-une-cyberattaque-avec-le-vol-de-copies-de-code",
       "title": "Google victime d'une cyberattaque avec le vol de copies de code de deux modèles de l'IA Gemini",
@@ -23826,7 +24179,7 @@
           "publishedAt": "2026-12-29T19:24:21.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/aa5ab68063ff0860ec1855b1afbdaf3e084800c55ef511734c7126792f1a7a30.jpg",
           "photoCredit": "Backcountry Media / ADOBE STOCK",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -25910,6 +26263,325 @@
       "summarizedAt": "2026-12-29T21:01:35.023Z"
     },
     {
+      "id": "afc6ab74f7d7",
+      "slug": "un-lot-de-saumon-fume-vendu-pour-les-fetes-fait-l-objet-d-un",
+      "title": "Intermarché rappelle un lot de saumon fumé vendu dans toute la France en raison d'un risque de listériose",
+      "createdAt": "2026-12-29T21:01:35.023Z",
+      "storyDay": "2026-12-29",
+      "articles": [
+        {
+          "id": "4f77766995e5",
+          "outletId": "20-minutes",
+          "headline": "Listeria : Intermarché rappelle un lot de saumon fumé vendu dans toute la France",
+          "url": "https://www.20minutes.fr/consommation/4272674-20261230-listeria-intermarche-rappelle-lot-saumon-fume-vendu-toute-france?at_medium=display&at_campaign=149",
+          "publishedAt": "2026-12-30T02:07:35.000Z",
+          "imageUrl": "https://img.20mn.fr/FF1_wYKESkCm4jStGgS6eCk/1200x768_collecte-nationale-des-restos-du-coeur-equipes-de-benevoles-presentes-dans-plus-de-7000-supermarches-dans-toute-la-france-pour-collecter-des-denrees-alimentaires-et-des-produits-d-hygiene-magasin-intermarche-saint-laurent-du-var-france-04-03-2023-syspeo-sys-b041-credit-syspeo-sipa-2303051621",
+          "frontPage": true,
+          "kind": "news",
+          "section": "economy",
+          "everFrontPage": true
+        },
+        {
+          "id": "16e17a5b6f90",
+          "outletId": "cnews",
+          "headline": "Rappel de produit : attention à ce saumon fumé qui ne doit surtout pas être consommé",
+          "url": "https://www.cnews.fr/sante/2026-12-29/rappel-de-produit-attention-ce-saumon-fume-qui-ne-doit-surtout-pas-etre-consomme",
+          "publishedAt": "2026-12-29T21:48:07.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/adobestock_390310646_6b3422643fc32.jpg?h=a4b240fc&itok=7XbbSJXt",
+          "frontPage": false,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "913542083661",
+          "outletId": "tf1-info",
+          "headline": "Rappel produit : ne consommez pas ce saumon fumé vendu pendant les fêtes, il présente un risque de listériose",
+          "url": "https://www.tf1info.fr/sante/rappel-produit-ne-consommez-pas-ce-saumon-fume-vendu-pendant-les-fetes-il-presente-un-risque-de-listeriose-2485481.html",
+          "publishedAt": "2026-12-29T20:53:12.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/683/saumon-fume-c778a4-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "71c47a32ff66",
+          "outletId": "le-figaro",
+          "headline": "Un lot de saumon fumé vendu par Intermarché rappelé dans toute la France, en raison d’un risque de listériose",
+          "url": "https://www.lefigaro.fr/conso/un-lot-de-saumon-fume-vendu-par-intermarche-rappele-dans-toute-la-france-en-raison-d-un-risque-de-listeriose-20261229",
+          "publishedAt": "2026-12-29T18:36:09.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/4412ecf97f2bd8e1c34973bdf33aeae7f6f5bb2a09c0e35bf79b5ff26a9f9e51.JPG",
+          "photoCredit": "Sunny Forest / ADOBE STOCK",
+          "frontPage": false,
+          "kind": "news",
+          "section": "economy"
+        }
+      ],
+      "topicId": "afc6ab74f7d7",
+      "titledArticleCount": 4,
+      "section": "society",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798513200000,
+          "end": 1798516800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798516800000,
+          "end": 1798520400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798520400000,
+          "end": 1798524000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798524000000,
+          "end": 1798527600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798527600000,
+          "end": 1798531200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798531200000,
+          "end": 1798534800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798534800000,
+          "end": 1798538400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798538400000,
+          "end": 1798542000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798542000000,
+          "end": 1798545600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798545600000,
+          "end": 1798549200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798549200000,
+          "end": 1798552800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798552800000,
+          "end": 1798556400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798556400000,
+          "end": 1798560000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798560000000,
+          "end": 1798563600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798563600000,
+          "end": 1798567200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798567200000,
+          "end": 1798570800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798570800000,
+          "end": 1798574400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798574400000,
+          "end": 1798578000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798578000000,
+          "end": 1798581600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798581600000,
+          "end": 1798585200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798585200000,
+          "end": 1798588800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798588800000,
+          "end": 1798592400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798592400000,
+          "end": 1798596000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798596000000,
+          "end": 1798599600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Rappel national d'un lot de saumon fumé de la marque Capitaine Cook distribué par Intermarché.",
+          "La mesure fait suite à la découverte de la bactérie Listeria lors de contrôles microbiologiques."
+        ],
+        "droite": [
+          "Intermarché procède au rappel de saumon fumé Capitaine Cook vendu partout en France en raison d'une contamination à la Listeria.",
+          "Le produit concerné, comportant le numéro de lot 34753B27 et vendu entre le 2 et le 18 décembre, présente un danger sanitaire notable en cette période de fêtes.",
+          "Les clients ayant acheté ce poisson sont invités à ne pas le consommer et à le rapporter en point de vente."
+        ]
+      },
+      "differences": [
+        "Le camp gauche, à travers son média unique, se concentre strictement sur l'annonce institutionnelle du rappel de produit ordonné par les autorités.",
+        "Le camp droite, incluant la droite et le centre droit, insiste davantage sur la dangerosité sanitaire de la bactérie et sur le contexte particulièrement critique des fêtes de fin d'année."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 4,
+      "summarizedAt": "2026-12-30T04:01:35.814Z"
+    },
+    {
       "id": "7985581604da",
       "slug": "deux-astronautes-reussissent-a-reparer-le-systeme-de",
       "title": "Deux astronautes réussissent à réparer le système de refroidissement de l'ISS après une sortie dans l'espace",
@@ -26319,7 +26991,7 @@
           "url": "https://www.ouest-france.fr/societe/cyberattaque/lenseigne-monoprix-a-son-tour-ciblee-par-une-cyberattaque-f51389d8-03ca-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-29T21:12:17.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzIyMWMyYjUzMjk2MTkyYzQ0MTEzNGI1Mzc4M2FlM2Q?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a0bac460d853cac909ae61deb29171677ee69ccfcbd431f2c986afc532a3f872",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "economy",
           "everFrontPage": true
@@ -28485,300 +29157,6 @@
       "summarizedAt": "2026-12-30T02:01:34.976Z"
     },
     {
-      "id": "f3da01021a95",
-      "slug": "le-directeur-de-l-ia-chez-meta-s-excuse-apres-avoir-qualifie",
-      "title": "Le directeur de l'IA chez Meta s'excuse après avoir qualifié les humains d'attardés",
-      "createdAt": "2026-12-30T03:01:32.265Z",
-      "storyDay": "2026-12-30",
-      "articles": [
-        {
-          "id": "ebd5916fa087",
-          "outletId": "le-parisien",
-          "headline": "« On est tellement stupides » : après avoir qualifié les humains « d’attardés », le directeur de l’IA chez Meta contraint de s’excuser",
-          "url": "https://www.leparisien.fr/high-tech/on-est-tellement-stupides-apres-avoir-qualifie-les-humains-dattardes-le-directeur-de-lia-chez-meta-contraint-de-sexcuser-30-12-2026-TODMESENTFAHHNUY5VVFP4CB3Q.php",
-          "publishedAt": "2026-12-30T03:01:32.265Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "science"
-        },
-        {
-          "id": "4d3eae3403e3",
-          "outletId": "le-figaro",
-          "headline": "«Les humains sont vraiment des attardés» : le patron de l’IA chez Meta s’excuse après des propos polémiques",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/les-humains-sont-vraiment-des-attardes-le-patron-de-l-ia-chez-meta-s-excuse-apres-des-propos-polemiques-20261230",
-          "publishedAt": "2026-12-30T02:43:42.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/11b23140754fb2af033182dbcaf06ba5d47c3840e138b125ccd65efe4aeac2f6.jpg",
-          "photoCredit": "Dado Ruvic / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "science"
-        }
-      ],
-      "topicId": "f3da01021a95",
-      "titledArticleCount": 2,
-      "section": "science",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798516800000,
-          "end": 1798520400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798524000000,
-          "end": 1798527600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798527600000,
-          "end": 1798531200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798531200000,
-          "end": 1798534800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798534800000,
-          "end": 1798538400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798538400000,
-          "end": 1798542000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798542000000,
-          "end": 1798545600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798545600000,
-          "end": 1798549200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798549200000,
-          "end": 1798552800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798552800000,
-          "end": 1798556400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798556400000,
-          "end": 1798560000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798560000000,
-          "end": 1798563600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798563600000,
-          "end": 1798567200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798567200000,
-          "end": 1798570800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798570800000,
-          "end": 1798574400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798574400000,
-          "end": 1798578000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798578000000,
-          "end": 1798581600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798581600000,
-          "end": 1798585200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798585200000,
-          "end": 1798588800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798588800000,
-          "end": 1798592400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798592400000,
-          "end": 1798596000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798596000000,
-          "end": 1798599600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798599600000,
-          "end": 1798603200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "centre": [
-          "Le responsable de l'intelligence artificielle chez Meta a présenté ses excuses après avoir qualifié les humains « d'attardés ».",
-          "Ses déclarations initiales affirmaient : « On est tellement stupides »."
-        ],
-        "droite": [
-          "Alexandr Wang, patron de l'IA chez Meta, a publié ses excuses suite à des propos polémiques tenus lors d'une rencontre privée.",
-          "Il a affirmé que ses propos avaient été sortis de leur contexte par le New York Times après avoir prédit la supériorité de l'intelligence artificielle."
-        ]
-      },
-      "differences": [
-        "Le centre rapporte principalement les propos bruts du responsable de Meta et ses excuses en reprenant la formule choc, tandis que la droite contextualise l'incident en précisant l'événement privé d'origine et la mise en cause du New York Times par le protagoniste."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 2,
-      "summarizedAt": "2026-12-30T03:01:32.265Z"
-    },
-    {
       "id": "45782b699253",
       "slug": "la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel",
       "title": "Un garçon de 11 ans devient le chef spirituel du bouddhisme mongol",
@@ -29782,9 +30160,10 @@
           "publishedAt": "2026-12-30T01:02:38.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/2768x1848_crop/2026/12/30/8d735e9b57aabc831d38d0249b8040a03ca0da662d0657ce241894058755a8c1.jpg",
           "photoCredit": "Arafat Barbakh / REUTERS",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "world"
+          "section": "world",
+          "everFrontPage": true
         }
       ],
       "topicId": "2ecc398da362",
@@ -30782,309 +31161,6 @@
       "summarizedAt": "2026-12-29T16:01:57.146Z"
     },
     {
-      "id": "afc6ab74f7d7",
-      "slug": "un-lot-de-saumon-fume-vendu-pour-les-fetes-fait-l-objet-d-un",
-      "title": "Un lot de saumon fumé vendu pour les fêtes fait l'objet d'un rappel en raison d'un risque de listériose",
-      "createdAt": "2026-12-29T21:01:35.023Z",
-      "storyDay": "2026-12-29",
-      "articles": [
-        {
-          "id": "16e17a5b6f90",
-          "outletId": "cnews",
-          "headline": "Rappel de produit : attention à ce saumon fumé qui ne doit surtout pas être consommé",
-          "url": "https://www.cnews.fr/sante/2026-12-29/rappel-de-produit-attention-ce-saumon-fume-qui-ne-doit-surtout-pas-etre-consomme",
-          "publishedAt": "2026-12-29T21:48:07.000Z",
-          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/adobestock_390310646_6b3422643fc32.jpg?h=a4b240fc&itok=7XbbSJXt",
-          "frontPage": false,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "913542083661",
-          "outletId": "tf1-info",
-          "headline": "Rappel produit : ne consommez pas ce saumon fumé vendu pendant les fêtes, il présente un risque de listériose",
-          "url": "https://www.tf1info.fr/sante/rappel-produit-ne-consommez-pas-ce-saumon-fume-vendu-pendant-les-fetes-il-presente-un-risque-de-listeriose-2485481.html",
-          "publishedAt": "2026-12-29T20:53:12.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/683/saumon-fume-c778a4-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "71c47a32ff66",
-          "outletId": "le-figaro",
-          "headline": "Un lot de saumon fumé vendu par Intermarché rappelé dans toute la France, en raison d’un risque de listériose",
-          "url": "https://www.lefigaro.fr/conso/un-lot-de-saumon-fume-vendu-par-intermarche-rappele-dans-toute-la-france-en-raison-d-un-risque-de-listeriose-20261229",
-          "publishedAt": "2026-12-29T18:36:09.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/4412ecf97f2bd8e1c34973bdf33aeae7f6f5bb2a09c0e35bf79b5ff26a9f9e51.JPG",
-          "photoCredit": "Sunny Forest / ADOBE STOCK",
-          "frontPage": false,
-          "kind": "news",
-          "section": "economy"
-        }
-      ],
-      "topicId": "afc6ab74f7d7",
-      "titledArticleCount": 3,
-      "section": "society",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798495200000,
-          "end": 1798498800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798498800000,
-          "end": 1798502400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798502400000,
-          "end": 1798506000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798506000000,
-          "end": 1798509600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798509600000,
-          "end": 1798513200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798513200000,
-          "end": 1798516800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798516800000,
-          "end": 1798520400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798520400000,
-          "end": 1798524000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798524000000,
-          "end": 1798527600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798527600000,
-          "end": 1798531200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798531200000,
-          "end": 1798534800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798534800000,
-          "end": 1798538400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798538400000,
-          "end": 1798542000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798542000000,
-          "end": 1798545600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798545600000,
-          "end": 1798549200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798549200000,
-          "end": 1798552800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798552800000,
-          "end": 1798556400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798556400000,
-          "end": 1798560000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798560000000,
-          "end": 1798563600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798563600000,
-          "end": 1798567200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798567200000,
-          "end": 1798570800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798570800000,
-          "end": 1798574400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798574400000,
-          "end": 1798578000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798578000000,
-          "end": 1798581600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "droite": [
-          "Un lot de saumon fumé de la marque «Capitaine Cook» fait l'objet d'un rappel national en raison d'une contamination par la bactérie Listeria monocytogenes.",
-          "Le produit concerné, correspondant au lot N.34753B27 contenant deux tranches, a été commercialisé dans tous les magasins Intermarché entre le 2 et le 18 décembre.",
-          "L'alerte a été diffusée par le site gouvernemental Rappel Conso en cette période de festivités face aux risques d'infection de listériose.",
-          "Les clients ayant acheté ce poisson sont invités à ne pas le consommer et à le rapporter en point de vente."
-        ]
-      },
-      "differences": [
-        "La droite privilégie une couverture factuelle et préventive du rappel de saumon fumé chez Intermarché, en insistant sur l'alerte de Rappel Conso et les détails pratiques pour les consommateurs en période de fêtes."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 3,
-      "summarizedAt": "2026-12-29T23:01:35.713Z"
-    },
-    {
       "id": "bc1e6d7293c5",
       "slug": "le-narcotrafiquant-mouez-kattoursi-a-disparu-apres-sa-liberation",
       "title": "Le narcotrafiquant Mouez Kattoursi est introuvable après sa libération consécutive à une erreur judiciaire",
@@ -31646,9 +31722,10 @@
           "publishedAt": "2026-12-30T01:29:19.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/9736da5ce98e6f96a97df67296fd7063b2693f1f2a4cc87f5764a71b80b4dfc3.jpg",
           "photoCredit": "Eric Lee / REUTERS",
-          "frontPage": false,
+          "frontPage": true,
           "kind": "news",
-          "section": "world"
+          "section": "world",
+          "everFrontPage": true
         },
         {
           "id": "db1c16009c30",
@@ -31783,6 +31860,17 @@
           "frontPage": false,
           "datedAtCollection": true,
           "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "e4b720c92eee",
+          "outletId": "france-24",
+          "headline": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
+          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
+          "publishedAt": "2026-12-29T20:52:58.000Z",
+          "imageUrl": "https://s.france24.com/media/display/055b21ec-03c7-11f2-a9df-595a5dbdf734/w:1024/p:16x9/FR-20261229-210640-211114-CS.jpg",
+          "frontPage": false,
+          "kind": "live",
           "section": "world"
         },
         {
@@ -39183,10 +39271,10 @@
           "end": 1798578000000,
           "counts": {
             "gauche": 0,
-            "centre": 2,
+            "centre": 3,
             "droite": 0
           },
-          "total": 2
+          "total": 3
         },
         {
           "start": 1798578000000,
@@ -43370,7 +43458,7 @@
           "publishedAt": "2026-12-29T19:24:21.000Z",
           "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/aa5ab68063ff0860ec1855b1afbdaf3e084800c55ef511734c7126792f1a7a30.jpg",
           "photoCredit": "Backcountry Media / ADOBE STOCK",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "science",
           "everFrontPage": true
@@ -46464,7 +46552,7 @@
           "url": "https://www.ouest-france.fr/societe/cyberattaque/lenseigne-monoprix-a-son-tour-ciblee-par-une-cyberattaque-f51389d8-03ca-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2026-12-29T21:12:17.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzIyMWMyYjUzMjk2MTkyYzQ0MTEzNGI1Mzc4M2FlM2Q?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a0bac460d853cac909ae61deb29171677ee69ccfcbd431f2c986afc532a3f872",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "economy",
           "everFrontPage": true

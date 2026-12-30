@@ -35,9 +35,10 @@
       "publishedAt": "2026-12-30T01:29:19.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/9736da5ce98e6f96a97df67296fd7063b2693f1f2a4cc87f5764a71b80b4dfc3.jpg",
       "photoCredit": "Eric Lee / REUTERS",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "world"
+      "section": "world",
+      "everFrontPage": true
     },
     {
       "id": "db1c16009c30",
@@ -172,6 +173,17 @@
       "frontPage": false,
       "datedAtCollection": true,
       "kind": "news",
+      "section": "world"
+    },
+    {
+      "id": "e4b720c92eee",
+      "outletId": "france-24",
+      "headline": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
+      "publishedAt": "2026-12-29T20:52:58.000Z",
+      "imageUrl": "https://s.france24.com/media/display/055b21ec-03c7-11f2-a9df-595a5dbdf734/w:1024/p:16x9/FR-20261229-210640-211114-CS.jpg",
+      "frontPage": false,
+      "kind": "live",
       "section": "world"
     },
     {
@@ -7572,10 +7584,10 @@
       "end": 1798578000000,
       "counts": {
         "gauche": 0,
-        "centre": 2,
+        "centre": 3,
         "droite": 0
       },
-      "total": 2
+      "total": 3
     },
     {
       "start": 1798578000000,
