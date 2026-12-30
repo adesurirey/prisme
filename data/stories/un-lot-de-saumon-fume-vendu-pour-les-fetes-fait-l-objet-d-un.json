@@ -6,6 +6,17 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "426596d972e8",
+      "outletId": "bfmtv",
+      "headline": "Ce saumon fumé vendu chez Intermarché contient de la listeria et peut vous provoquer fièvre et courbatures",
+      "url": "https://rmc.bfmtv.com/conso/alimentation/rappels-de-lots/ce-saumon-fume-vendu-chez-intermarche-contient-de-la-listeria-et-peut-vous-provoquer-fievre-et-courbatures_AN-202612300019.html",
+      "publishedAt": "2026-12-30T04:03:00.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SVmztiO4FS_4cDhLmZjW6hrdiOs=/34x1:546x289/800x0/images/-65750.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "4f77766995e5",
       "outletId": "20-minutes",
       "headline": "Listeria : Intermarché rappelle un lot de saumon fumé vendu dans toute la France",
@@ -53,30 +64,10 @@
     }
   ],
   "topicId": "afc6ab74f7d7",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798513200000,
-      "end": 1798516800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798516800000,
-      "end": 1798520400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798520400000,
       "end": 1798524000000,
@@ -296,24 +287,48 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798599600000,
+      "end": 1798603200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798603200000,
+      "end": 1798606800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Rappel national d'un lot de saumon fumé de la marque Capitaine Cook distribué par Intermarché.",
-      "La mesure fait suite à la découverte de la bactérie Listeria lors de contrôles microbiologiques."
+      "Rappel Conso a annoncé le rappel national d'un lot de saumon fumé de la marque Capitaine Cook vendu chez Intermarché.",
+      "Le produit contient la bactérie Listeria, responsable de la listériose."
+    ],
+    "centre": [
+      "Intermarché procède au rappel d'un lot de saumon fumé vendu dans toute la France en raison d'une contamination par la listeria.",
+      "Les consommateurs ayant acheté ce produit de fête sont invités à surveiller l'apparition de symptômes tels que la fièvre et les courbatures."
     ],
     "droite": [
-      "Intermarché procède au rappel de saumon fumé Capitaine Cook vendu partout en France en raison d'une contamination à la Listeria.",
-      "Le produit concerné, comportant le numéro de lot 34753B27 et vendu entre le 2 et le 18 décembre, présente un danger sanitaire notable en cette période de fêtes.",
-      "Les clients ayant acheté ce poisson sont invités à ne pas le consommer et à le rapporter en point de vente."
+      "Un lot de saumon atlantique fumé Label Rouge de la marque Capitaine Cook a été rappelé par le site Rappel Conso.",
+      "La présence de Listeria monocytogenes a été détectée lors d'un contrôle microbiologique sur des produits commercialisés du 2 au 18 décembre."
     ]
   },
   "differences": [
-    "Le camp gauche, à travers son média unique, se concentre strictement sur l'annonce institutionnelle du rappel de produit ordonné par les autorités.",
-    "Le camp droite, incluant la droite et le centre droit, insiste davantage sur la dangerosité sanitaire de la bactérie et sur le contexte particulièrement critique des fêtes de fin d'année."
+    "La gauche, représentée par 20 Minutes, adopte un angle factuel et institutionnel centré sur l'annonce de Rappel Conso.",
+    "Le centre, couvrant BFMTV, met l'accent sur les risques sanitaires immédiats et les symptômes pour les consommateurs en cette période de fêtes.",
+    "La droite, associant CNews, TF1 Info et Le Figaro, détaille précisément les caractéristiques techniques du produit concerné, de la marque Capitaine Cook au Label Rouge, en insistant sur la période de commercialisation de décembre."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-30T04:01:35.814Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-30T05:01:47.210Z"
 }
