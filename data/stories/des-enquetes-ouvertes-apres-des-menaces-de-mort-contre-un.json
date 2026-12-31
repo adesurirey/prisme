@@ -1,10 +1,20 @@
 {
   "id": "bab371d92413",
   "slug": "des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-un",
-  "title": "Plusieurs enquêtes s'ouvrent après des menaces de mort contre un leader lycéen",
+  "title": "Plusieurs enquêtes sont ouvertes après des menaces de mort visant un leader lycéen",
   "createdAt": "2026-12-31T17:01:50.973Z",
   "storyDay": "2026-12-31",
   "articles": [
+    {
+      "id": "332a74edac6d",
+      "outletId": "liberation",
+      "headline": "Quatre enquêtes ouvertes après des menaces de mort contre une figure du mouvement lycéen",
+      "url": "https://www.liberation.fr/societe/police-justice/quatre-enquetes-ouvertes-apres-des-menaces-de-mort-contre-une-figure-du-mouvement-lyceen-20261231_42WVENXRUFAGNJYMDEYEDU2CEE/",
+      "publishedAt": "2026-12-31T18:26:25.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "cc2d2cff5ee8",
       "outletId": "huffpost",
@@ -42,20 +52,10 @@
     }
   ],
   "topicId": "bab371d92413",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798653600000,
-      "end": 1798657200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798657200000,
       "end": 1798660800000,
@@ -285,25 +285,34 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798740000000,
+      "end": 1798743600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Trois enquêtes ont été ouvertes à la suite de cinq plaintes déposées par Nathanaël Combary, figure de la mobilisation lycéenne de cet automne.",
-      "Le parquet de Paris s'est saisi d'investigations pour des faits de dégradations et de menaces de mort réitérées.",
-      "Le jeune militant déclare publiquement qu'il ne cédera pas face aux pressions subies."
+      "Quatre enquêtes ont été ouvertes après les plaintes de Nathanaël Combary, figure de la contestation lycéenne et représentant de Renouveau lycéen, victime de cinq plaintes déposées depuis l'automne.",
+      "Le jeune homme fait l'objet d'intimidations à caractère raciste et homophobe, ayant notamment découvert des douilles et une balle devant chez lui.",
+      "Nathanaël Combary déclare qu'il ne « cédera pas aux menaces » malgré ces agressions."
     ],
     "droite": [
-      "Le représentant du mouvement Renouveau lycéen, Nathanaël Combary, fait l'objet d'actes d'intimidation à son domicile.",
-      "Les menaces de mort reçues par le responsable lycéen revêtent un caractère raciste et homophobe.",
-      "Plusieurs procédures judiciaires ont été engagées pour instruire ces infractions."
+      "Plusieurs enquêtes sont ouvertes après des menaces de mort visant Nathanaël Combary, l'un des représentants du mouvement Renouveau lycéen.",
+      "L'intéressé affirme avoir reçu des menaces à caractère raciste et homophobe ainsi que des intimidations directement à son domicile."
     ]
   },
   "differences": [
-    "La gauche met en avant la détermination personnelle de Nathanaël Combary face aux pressions et insiste sur le volume des plaintes déposées.",
-    "La droite privilégie la qualification précise des infractions subies en mentionnant la nature raciste et homophobe des attaques ainsi que l'organisation lycéenne impliquée."
+    "La gauche met l'accent sur la multiplication des procédures judiciaires en recensant précisément quatre enquêtes et insiste sur les détails matériels des menaces subies par le responsable lycéen.",
+    "La droite adopte un angle plus sobre et synthétique en se focalisant sur l'ouverture de plusieurs enquêtes suite aux intimidations à caractère discriminatoire visant le représentant de Renouveau lycéen."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-31T18:01:34.823Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-31T19:01:55.348Z"
 }

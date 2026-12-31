@@ -1,10 +1,21 @@
 {
   "id": "6f443f77ca4e",
   "slug": "la-prefecture-de-police-de-paris-interdit-les-rassemblements",
-  "title": "La préfecture de police de Paris interdit les rassemblements près des lycées et universités",
+  "title": "La préfecture de police de Paris interdit les rassemblements près des lycées et universités dès lundi",
   "createdAt": "2026-12-31T18:01:34.823Z",
   "storyDay": "2026-12-31",
   "articles": [
+    {
+      "id": "35ade1a7232f",
+      "outletId": "le-parisien",
+      "headline": "Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
+      "url": "https://www.leparisien.fr/paris-75/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-31-12-2026-D3VPKUYFJBGC5A3W4FAFUVUP5U.php",
+      "publishedAt": "2026-12-31T19:01:55.348Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "society"
+    },
     {
       "id": "599d16514651",
       "outletId": "le-figaro",
@@ -13,9 +24,10 @@
       "publishedAt": "2026-12-31T18:00:10.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/063cf14e54cfaf73e5a684f4e053b2723df13785a71ae8eeb7e0e99915ce76d4.jpg",
       "photoCredit": "Gonzalo Fuentes / REUTERS",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "society"
+      "section": "society",
+      "everFrontPage": true
     },
     {
       "id": "2189c5d6ceeb",
@@ -40,20 +52,10 @@
     }
   ],
   "topicId": "6f443f77ca4e",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798657200000,
-      "end": 1798660800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798660800000,
       "end": 1798664400000,
@@ -283,31 +285,38 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798743600000,
+      "end": 1798747200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Libération signale l'interdiction de tout rassemblement non déclaré par la préfecture de police de Paris pour la rentrée du 4 janvier.",
-      "La mesure concerne précisément 20 lycées et 15 sites universitaires parisiens jusqu'au vendredi inclus, selon des arrêtés publiés jeudi.",
-      "Le journal relaye le contexte de blocages et de manifestations des étudiants et lycéens qui motivent ces dispositions."
+      "La préfecture de police de Paris interdit tout rassemblement non déclaré à proximité de 20 lycées et de 15 sites universitaires du 4 au 8 janvier.",
+      "Cette mesure préfectorale fait suite aux risques de blocages et de manifestations des étudiants et lycéens lors de la rentrée."
     ],
     "centre": [
-      "La Croix rapporte l'interdiction par la préfecture de police de Paris de tout rassemblement non déclaré aux abords de 20 lycées et 15 sites universitaires.",
-      "L'application de cette mesure est fixée dès le lundi 4 janvier, date de la rentrée, jusqu'au vendredi 8 janvier inclus d'après des arrêtés parus jeudi 31 décembre.",
-      "L'institution préfectorale justifie cette décision en invoquant des risques précis de blocages en cette période de rentrée."
+      "Deux arrêtés publiés le 31 décembre interdisent les rassemblements non déclarés aux abords de 20 lycées et de 15 sites universitaires parisiens.",
+      "La préfecture de police motive cette décision par la nécessité d'éviter les blocages prévus pour la rentrée du lundi 4 janvier."
     ],
     "droite": [
-      "Le Figaro annonce l'interdiction des rassemblements non déclarés par la préfecture de police de Paris dès le lundi de la rentrée, le 4 janvier.",
-      "Le dispositif restrictif s'applique aux abords de 20 lycées et de 15 sites universitaires dans la capitale.",
-      "Cette interdiction préfectorale est maintenue jusqu'au vendredi 8 janvier inclus."
+      "La préfecture de police de Paris prend des arrêtés pour interdire les rassemblements non déclarés près de 20 lycées et 15 sites universitaires.",
+      "L'interdiction s'applique dès la rentrée du lundi 4 janvier et est maintenue jusqu'au vendredi 8 janvier inclus."
     ]
   },
   "differences": [
-    "Libération choisit un angle syndical et protestataire en associant d'emblée la mesure aux « blocages et manifestations des étudiants ».",
-    "La Croix adopte une perspective institutionnelle et explicative en mettant en avant les motifs sécuritaires invoqués par l'administration, notamment les « risques de blocages ».",
-    "Le Figaro livre un compte-rendu purement factuel et chronologique, centré strictement sur les dates et le périmètre géographique des interdictions."
+    "La gauche met l'accent sur la conflictualité en associant l'interdiction aux blocages et manifestations des étudiants.",
+    "Le centre adopte une approche factuelle et institutionnelle en soulignant la publication des arrêtés dès le 31 décembre.",
+    "La droite se focalise sur le calendrier précis de la mesure pour encadrer la semaine de rentrée scolaire et universitaire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-31T18:01:34.823Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-31T19:01:55.348Z"
 }
