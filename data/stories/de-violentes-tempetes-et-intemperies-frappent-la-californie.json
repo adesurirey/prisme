@@ -1,10 +1,23 @@
 {
   "id": "09a0435b6820",
   "slug": "de-violentes-tempetes-et-intemperies-frappent-la-californie",
-  "title": "De violentes tempêtes et intempéries frappent la Californie pour le Nouvel An",
+  "title": "De violentes tempêtes frappent la Californie et perturbent les célébrations du Nouvel An",
   "createdAt": "2026-12-31T03:01:32.101Z",
   "storyDay": "2026-12-30",
   "articles": [
+    {
+      "id": "50e231a0b128",
+      "outletId": "le-monde",
+      "headline": "La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
+      "publishedAt": "2026-12-31T03:20:19.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/30/684/0/6192/3096/644/322/60/0/9d6b86b_ftp-1-v2t6n62o0j19-a1b51c2d3e7047d98cb528d21cce7b21-2-1db195d9e66044f7809476fc72487a2b.jpg",
+      "photoCredit": "NIC COURY/AP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
     {
       "id": "911089135fdd",
       "outletId": "le-figaro",
@@ -30,19 +43,9 @@
     }
   ],
   "topicId": "09a0435b6820",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "world",
   "activity": [
-    {
-      "start": 1798599600000,
-      "end": 1798603200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798603200000,
       "end": 1798606800000,
@@ -272,6 +275,39 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798686000000,
+      "end": 1798689600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
-  ]
+  ],
+  "everInEdition": true,
+  "summaries": {
+    "gauche": [
+      "Les services météorologiques américains préviennent qu'un risque élevé de crues soudaines et d'inondations urbaines menacera particulièrement les vies humaines dès vendredi.",
+      "Ces violentes intempéries perturbent les préparatifs et les célébrations du Nouvel An à travers l'État."
+    ],
+    "centre": [
+      "Des tempêtes qualifiées d'implacables frappent de plein fouet la Californie à l'approche du Nouvel An.",
+      "Les prévisions annoncent des rafales atteignant 115 km/h et jusqu'à 3 mètres de neige dans certaines localités."
+    ],
+    "droite": [
+      "De violentes tempêtes s'abattent sur la Californie et perturbent les festivités prévues pour le réveillon du Nouvel An.",
+      "L'ampleur des intempéries pousse plusieurs municipalités à annuler purement et simplement les célébrations."
+    ]
+  },
+  "differences": [
+    "La gauche insiste en priorité sur le danger mortel des inondations et des crues soudaines en se basant sur les alertes officielles.",
+    "Le centre met l'accent sur la violence extrême des éléments en détaillant les chiffres précis des chutes de neige et de la vitesse du vent.",
+    "La droite se focalise sur les conséquences pratiques des intempéries en soulignant l'annulation des festivités par les municipalités."
+  ],
+  "promptVersion": "sum-7",
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-31T04:01:42.962Z"
 }
