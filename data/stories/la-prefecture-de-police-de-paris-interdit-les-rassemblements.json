@@ -6,6 +6,17 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "802cae05171f",
+      "outletId": "europe-1",
+      "headline": "Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
+      "url": "https://www.europe1.fr/societe/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-1266865?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-31T20:33:58.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2026/12/31/19/afp_20230910_hl_xbouzas_2145401_v1_highres_franceillustrationofthecityofparis_1_6b36a2d79427c.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "35ade1a7232f",
       "outletId": "le-parisien",
       "headline": "Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
@@ -52,20 +63,10 @@
     }
   ],
   "topicId": "6f443f77ca4e",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798660800000,
-      "end": 1798664400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798664400000,
       "end": 1798668000000,
@@ -295,28 +296,38 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798747200000,
+      "end": 1798750800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La préfecture de police de Paris interdit tout rassemblement non déclaré à proximité de 20 lycées et de 15 sites universitaires du 4 au 8 janvier.",
-      "Cette mesure préfectorale fait suite aux risques de blocages et de manifestations des étudiants et lycéens lors de la rentrée."
+      "La préfecture de police de Paris interdit tout rassemblement non déclaré près de vingt lycées et quinze sites universitaires du 4 au 8 janvier.",
+      "Ces arrêtés pris pour la rentrée font suite à des précédents arrêtés qui avaient été suspendus par la justice."
     ],
     "centre": [
-      "Deux arrêtés publiés le 31 décembre interdisent les rassemblements non déclarés aux abords de 20 lycées et de 15 sites universitaires parisiens.",
-      "La préfecture de police motive cette décision par la nécessité d'éviter les blocages prévus pour la rentrée du lundi 4 janvier."
+      "La préfecture de police de Paris publie deux arrêtés pour interdire les rassemblements non déclarés aux abords de vingt lycées et quinze sites universitaires.",
+      "Cette mesure s'applique du lundi 4 au vendredi 8 janvier afin de prévenir des risques de blocages au moment de la rentrée."
     ],
     "droite": [
-      "La préfecture de police de Paris prend des arrêtés pour interdire les rassemblements non déclarés près de 20 lycées et 15 sites universitaires.",
-      "L'interdiction s'applique dès la rentrée du lundi 4 janvier et est maintenue jusqu'au vendredi 8 janvier inclus."
+      "La préfecture de police de Paris prend des arrêtés pour interdire les rassemblements non déclarés autour de vingt lycées et quinze sites universitaires entre le 4 et le 8 janvier.",
+      "Cette interdiction est justifiée par la nécessité de contrer les risques de blocages et de débordements attendus pour la rentrée scolaire et universitaire, après l'annulation de mesures similaires par la justice."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la conflictualité en associant l'interdiction aux blocages et manifestations des étudiants.",
-    "Le centre adopte une approche factuelle et institutionnelle en soulignant la publication des arrêtés dès le 31 décembre.",
-    "La droite se focalise sur le calendrier précis de la mesure pour encadrer la semaine de rentrée scolaire et universitaire."
+    "La gauche met en avant le contexte social des mouvements étudiants et le passif des décisions préfectorales retoquées par la justice.",
+    "Le centre livre un compte-rendu factuel et synthétique des arrêtés pris par la préfecture pour la rentrée.",
+    "La droite insiste particulièrement sur la nécessité de prévenir les débordements et les blocages redoutés à l'occasion de la rentrée."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-31T19:01:55.348Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-31T21:01:51.477Z"
 }

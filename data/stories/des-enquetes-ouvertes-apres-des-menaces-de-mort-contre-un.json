@@ -6,6 +6,17 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "801165fdeb41",
+      "outletId": "bfmtv",
+      "headline": "\"On va être là pour te retrouver\": des enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, figure du mouvement lycéen",
+      "url": "https://www.bfmtv.com/police-justice/on-va-etre-la-pour-te-retrouver-des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-nathanael-combary-figure-du-mouvement-lyceen_AD-202612310485.html",
+      "publishedAt": "2026-12-31T20:50:27.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/O0zqIl7plSP7qhgiDlxEl3fCzkY=/0x107:2048x1259/800x0/images/Nathanael-Combary-2359457.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "332a74edac6d",
       "outletId": "liberation",
       "headline": "Quatre enquêtes ouvertes après des menaces de mort contre une figure du mouvement lycéen",
@@ -52,30 +63,10 @@
     }
   ],
   "topicId": "bab371d92413",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798657200000,
-      "end": 1798660800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798660800000,
-      "end": 1798664400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798664400000,
       "end": 1798668000000,
@@ -295,24 +286,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798743600000,
+      "end": 1798747200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798747200000,
+      "end": 1798750800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Quatre enquêtes ont été ouvertes après les plaintes de Nathanaël Combary, figure de la contestation lycéenne et représentant de Renouveau lycéen, victime de cinq plaintes déposées depuis l'automne.",
-      "Le jeune homme fait l'objet d'intimidations à caractère raciste et homophobe, ayant notamment découvert des douilles et une balle devant chez lui.",
-      "Nathanaël Combary déclare qu'il ne « cédera pas aux menaces » malgré ces agressions."
+      "Nathanaël Combary, représentant de Renouveau lycéen, a déposé cinq plaintes depuis l'automne pour des intimidations racistes et homophobes.",
+      "Le jeune militant indique avoir découvert des douilles et une balle devant chez lui.",
+      "Plusieurs enquêtes, dont le nombre exact varie selon les titres de presse, ont été ouvertes par la justice.",
+      "La victime affirme qu'elle ne cédera pas face aux pressions exercées."
+    ],
+    "centre": [
+      "Le parquet de Paris a ouvert des enquêtes après les plaintes de Nathanaël Combary, figure de la mobilisation lycéenne.",
+      "L'étudiant fait face à des actes d'intimidation ainsi qu'à des menaces de mort à connotation raciste et homophobe."
     ],
     "droite": [
-      "Plusieurs enquêtes sont ouvertes après des menaces de mort visant Nathanaël Combary, l'un des représentants du mouvement Renouveau lycéen.",
-      "L'intéressé affirme avoir reçu des menaces à caractère raciste et homophobe ainsi que des intimidations directement à son domicile."
+      "Nathanaël Combary, représentant du mouvement Renouveau lycéen, rapporte avoir subi des menaces de mort et des intimidations à son domicile.",
+      "Ces actes ciblés possèdent un caractère raciste et homophobe selon le militant.",
+      "Plusieurs enquêtes judiciaires ont été enclenchées à la suite de cette affaire."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la multiplication des procédures judiciaires en recensant précisément quatre enquêtes et insiste sur les détails matériels des menaces subies par le responsable lycéen.",
-    "La droite adopte un angle plus sobre et synthétique en se focalisant sur l'ouverture de plusieurs enquêtes suite aux intimidations à caractère discriminatoire visant le représentant de Renouveau lycéen."
+    "La gauche détaille le contenu précis des menaces en mentionnant la découverte d'une balle et de douilles devant le domicile.",
+    "Le centre livre un compte-rendu factuel et synthétique centré sur les annonces du parquet de Paris concernant l'ouverture des investigations.",
+    "La droite se focalise sur la fonction institutionnelle de la victime et la qualification précise des faits sans entrer dans les détails matériels des intimidations."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-31T19:01:55.348Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-31T21:01:51.477Z"
 }
