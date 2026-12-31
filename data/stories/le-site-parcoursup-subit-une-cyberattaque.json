@@ -1,10 +1,34 @@
 {
   "id": "4562603c5609",
   "slug": "le-site-parcoursup-subit-une-cyberattaque",
-  "title": "Le site Parcoursup subit une cyberattaque",
+  "title": "Le site d’information de Parcoursup victime d’une cyberattaque sans vol de données personnelles",
   "createdAt": "2026-12-31T14:01:37.611Z",
   "storyDay": "2026-12-31",
   "articles": [
+    {
+      "id": "d5fe1a754ff0",
+      "outletId": "tf1-info",
+      "headline": "Parcoursup ciblé par une cyberattaque : les données personnelles des candidats n'ont pas été volées",
+      "url": "https://www.tf1info.fr/societe/parcoursup-cible-par-une-cyberattaque-les-donnees-personnelles-des-candidats-n-ont-pas-ete-volees-2485808.html",
+      "publishedAt": "2026-12-31T14:55:59.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/682/parcoursup-illustr-2-94370a-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
+      "id": "83fdf43b93fc",
+      "outletId": "le-figaro",
+      "headline": "Cyberattaque : le site d’information de Parcoursup ciblé à son tour",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-d-information-de-parcoursup-cible-a-son-tour-20261231",
+      "publishedAt": "2026-12-31T14:54:29.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x1689_crop/2026/12/31/24d2c9f0bf79714817f2d18667c7947a4b0122a0e4ef6003d053adddeb10f5e6.jpg",
+      "photoCredit": "maurice norbert / ADOBE STOCK",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
+    },
     {
       "id": "78f74c3120e9",
       "outletId": "ouest-france",
@@ -12,7 +36,7 @@
       "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-apres-le-site-de-lassemblee-nationale-le-hackeur-oxruby-revendique-le-piratage-de-parcoursup-5e13c7ac-0517-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-31T13:53:18.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWY2NDNmNmRkNzNkZDU3NWM3NzQ5NmU4NGU4ODQyODY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=028a50a9426fda4ce4d360acf82f1e62e675bdc2933674e9c923aa26f6366de7",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -30,20 +54,10 @@
     }
   ],
   "topicId": "4562603c5609",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798639200000,
-      "end": 1798642800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798642800000,
       "end": 1798646400000,
@@ -273,20 +287,36 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1798725600000,
+      "end": 1798729200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 2
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "centre": [
-      "Le site d'information publique de Parcoursup a subi une cyberattaque revendiquée par le hacker « OxRuby », qui a également ciblé l'Assemblée nationale et le plan cadastral.",
-      "Le ministère de l'Enseignement supérieur a confirmé l'attaque informatique ce jeudi 31 décembre et a annoncé qu'il allait porter plainte.",
-      "Aucune donnée personnelle de candidat n'a été compromise lors de cette opération.",
-      "Le site internet est rendu inaccessible depuis le matin et le restera jusqu'au début de la semaine prochaine."
+      "Le site d'information de Parcoursup a subi une cyberattaque le jeudi 31 décembre, rendant la plateforme inaccessible jusqu'au début de la semaine prochaine.",
+      "Le ministère de l'Enseignement supérieur a confirmé l'intrusion informatique et annoncé qu'il allait porter plainte.",
+      "Les autorités ont assuré qu'aucune donnée personnelle des lycéens candidats n'avait été volée.",
+      "Le hacker connu sous le pseudonyme d'OxRuby a revendiqué cette action qui s'inscrit dans une série d'attaques visant des sites institutionnels."
+    ],
+    "droite": [
+      "Le site d'information de Parcoursup a fait l'objet d'une intrusion informatique le jeudi 31 décembre.",
+      "Le ministère a garanti que les dossiers et les données personnelles des candidats n'avaient pas été touchés.",
+      "Le Figaro précise que des informations concernant des personnels et des prestataires ont en revanche été compromises."
     ]
   },
   "differences": [
-    "Le camp du centre met l'accent sur la nature technique de l'attaque informatique contre Parcoursup, en détaillant l'indisponibilité prolongée du site d'information publique et en rassurant sur l'absence de fuite des données personnelles des candidats tout en mentionnant le dépôt de plainte imminent du ministère."
+    "Le camp centre choisit de relier l'incident à une vague plus large d'attaques revendiquées par le hacker OxRuby et mentionne le dépôt de plainte ainsi que l'indisponibilité du site.",
+    "Le camp droite se focalise sur la nature technique des brèches en signalant, selon Le Figaro, que des personnels et des prestataires ont été affectés tout en rassurant sur l'immunité des dossiers des candidats."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-31T14:01:37.611Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-31T15:01:38.369Z"
 }
