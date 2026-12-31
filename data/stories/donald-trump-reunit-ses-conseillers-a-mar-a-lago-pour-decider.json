@@ -6,6 +6,17 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "5f234222c6ea",
+      "outletId": "lopinion",
+      "headline": "Après Cuba, Donald Trump tenté par de nouvelles frappes majeures contre l’Iran",
+      "url": "https://www.lopinion.fr/international/apres-cuba-donald-trump-tente-par-de-nouvelles-frappes-majeures-contre-liran",
+      "publishedAt": "2026-12-31T10:47:39.000Z",
+      "imageUrl": "https://beymedias.brightspotcdn.com/d2/ec/0f0db0f740d4bcaa398d0121f9ea/sipa-ap23082794-000017.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "13285648b0a8",
       "outletId": "courrier-international",
       "headline": "“Plus enclin à passer à l’action”, Trump envisage de nouvelles frappes contre l’Iran",
@@ -138,16 +149,6 @@
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798624800000,
-      "end": 1798628400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798628400000,
       "end": 1798632000000,
@@ -377,29 +378,38 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798711200000,
+      "end": 1798714800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "20 Minutes rapporte que Donald Trump envisage une nouvelle salve de frappes contre l'Iran, sur fond de tensions persistantes dans le détroit d'Ormuz.",
-      "La presse américaine, relayée par ce média, mentionne ces projets d'attaques ce mercredi."
+      "20 Minutes rapporte que Donald Trump envisage une nouvelle salve de frappes contre l'Iran, sur fond de persistance des tensions dans le détroit d'Ormuz."
     ],
     "centre": [
-      "Donald Trump envisage de nouvelles frappes d'envergure sur l'Iran, tandis que les attaques iraniennes se poursuivent dans le détroit d'Ormuz malgré une proposition de négociation de Washington restée sans réponse.",
-      "Le sujet a été abordé lors d'une réunion à Mar-a-Lago entre le président américain et ses conseillers de sécurité nationale, incluant le vice-président JD Vance et le chef de la diplomatie Marco Rubio, selon des informations d'Axios.",
-      "Cette éventuelle reprise d'opérations intervient une semaine après que le dirigeant américain a affirmé ne pas vouloir relancer immédiatement la guerre contre Téhéran."
+      "Donald Trump a réuni ses conseillers à Mar-a-Lago, dont le vice-président JD Vance et le chef de la diplomatie Marco Rubio, pour examiner l'éventualité de nouvelles frappes massives en Iran.",
+      "Plusieurs médias américains soulignent que cette option militaire est étudiée face à l'impasse des négociations diplomatiques et à la poursuite des attaques iraniennes dans le détroit d'Ormuz.",
+      "Aucune décision officielle n'aurait encore été arrêtée, selon des informations de presse rapportées par TF1 Info et France 24."
     ],
     "droite": [
-      "Le Figaro et TF1 Info rapportent que Donald Trump envisage de lancer une nouvelle série de frappes contre l'Iran.",
-      "Le président américain a convoqué de hauts responsables en Floride à Mar-a-Lago pour étudier la situation, bien qu'aucune décision officielle n'ait encore été prise selon les médias américains."
+      "L'Iran se dit prêt à une possible reprise des hostilités avec les États-Unis, selon les déclarations relayées par Le Figaro.",
+      "Donald Trump a convoqué ses conseillers en Floride pour envisager de nouvelles frappes contre Téhéran, ravivant les craintes d'une escalade militaire."
     ]
   },
   "differences": [
-    "La gauche, représentée par le centre-gauche, ancre immédiatement le projet d'attaques dans la continuité des tensions en cours dans le détroit d'Ormuz.",
-    "Le centre détaille précisément le contexte diplomatique et militaire en mentionnant l'absence de réponse aux offres de négociation et la composition exacte de l'équipe de sécurité nationale réunie à Mar-a-Lago.",
-    "La droite, avec Le Figaro et TF1 Info, met l'accent sur le lieu de la réunion en Floride et insiste sur l'absence de décision définitive arrêtée par le président américain."
+    "La gauche se concentre exclusivement sur l'annonce de la menace de frappes et la persistance des tensions dans le détroit d'Ormuz, sans mentionner les divisions internes à Washington.",
+    "Le centre détaille précisément les réunions de sécurité nationale à Mar-a-Lago, cite les responsables impliqués et met en balance l'impasse diplomatique et les attaques maritimes.",
+    "La droite, représentée par Le Figaro, met en avant la réaction officielle de Téhéran face au risque de reprise de la guerre tout en pointant le contexte des réunions de Donald Trump en Floride."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 8,
-  "summarizedAt": "2026-12-31T08:01:40.163Z"
+  "summarizedArticleCount": 12,
+  "summarizedAt": "2026-12-31T11:01:32.860Z"
 }
