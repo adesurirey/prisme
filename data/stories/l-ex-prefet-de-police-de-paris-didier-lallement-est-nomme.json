@@ -1,10 +1,22 @@
 {
   "id": "4785bf8b7477",
   "slug": "l-ex-prefet-de-police-de-paris-didier-lallement-est-nomme",
-  "title": "L'ex-préfet de police de Paris Didier Lallement est nommé expert à la commission de qualification des émeutes",
+  "title": "L'ex-préfet de police Didier Lallement est nommé expert à la commission de qualification des émeutes",
   "createdAt": "2026-12-30T21:01:41.653Z",
   "storyDay": "2026-12-30",
   "articles": [
+    {
+      "id": "ed8191bc4f8d",
+      "outletId": "huffpost",
+      "headline": "L’ex-préfet Didier Lallement intègre une commission sur les émeutes, une « provocation » pour la gauche",
+      "url": "https://www.huffingtonpost.fr/politique/article/l-ex-prefet-didier-lallement-integre-une-commission-sur-les-emeutes-une-provocation-pour-la-gauche_381086.html",
+      "publishedAt": "2026-12-31T09:26:33.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/12/31/60/0/1799/1011/0/0/60/0/4761a2c_upload-1-akclhtbrb2hd-afp-20220714-32ed7cj-v2-midres-francebastilledayparade.jpg",
+      "photoCredit": "LUDOVIC MARIN / AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "4faf3cf9a8d6",
       "outletId": "bfmtv",
@@ -86,20 +98,10 @@
     }
   ],
   "topicId": "4785bf8b7477",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798621200000,
-      "end": 1798624800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798624800000,
       "end": 1798628400000,
@@ -329,31 +331,41 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798707600000,
+      "end": 1798711200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Didier Lallement est nommé expert en sécurité publique auprès de la commission de qualification des émeutes pour un mandat de trois ans à compter du 1er janvier.",
-      "Le Monde et Libération rappellent qu'il fait l'objet de vives critiques concernant le maintien de l'ordre lors du mouvement des gilets jaunes.",
-      "Libération et L'Humanité évoquent une demande judiciaire visant à examiner sa responsabilité pénale dans la mutilation d'un manifestant."
+      "L'ancien préfet de police Didier Lallement est nommé pour une durée de trois ans en tant qu'expert en sécurité publique au sein de la commission de qualification des émeutes.",
+      "Cette nomination est qualifiée de provocation par la gauche, qui rappelle sa gestion brutale du maintien de l'ordre lors des manifestations des gilets jaunes et de la finale de la Ligue des Champions.",
+      "La justice avait demandé en décembre 2025 que sa responsabilité pénale soit examinée dans la mutilation d'un manifestant."
     ],
     "centre": [
-      "Didier Lallement a été désigné en qualité d'expert au sein de la nouvelle commission de qualification des émeutes.",
-      "Cette instance, prévue pour entrer en vigueur le 1er janvier, aura pour rôle d'encadrer l'indemnisation des dégradations liées aux manifestations.",
-      "Le Monde mentionne les critiques relatives à sa gestion passée des manifestations à Paris ainsi que ses mises en cause judiciaires."
+      "Le ministre de l'Intérieur Laurent Nuñez a nommé Didier Lallement au sein de la nouvelle commission de qualification des émeutes pour un mandat de trois ans.",
+      "L'instance, dont l'entrée en vigueur est fixée au 1er janvier 2027, est chargée d'encadrer l'indemnisation des dégâts subis par les collectivités et les commerçants.",
+      "Le ministre de l'Intérieur défend cette décision en affirmant qu'un ancien préfet de police possède les qualifications requises pour siéger comme expert."
     ],
     "droite": [
-      "L'ancien préfet de police de Paris a été nommé expert en matière de sécurité publique par le ministre de l'Intérieur Laurent Nuñez.",
-      "Il siégera au sein de la commission de qualification des émeutes pour une durée de trois ans à compter du 1er janvier 2027.",
-      "Cette instance a pour mission d'encadrer l'indemnisation des dégâts et des dégradations survenus lors des manifestations."
+      "L'ancien préfet de police Didier Lallement intègre en tant qu'expert la commission de qualification des émeutes à compter du 1er janvier 2027.",
+      "Cette nomination pour une durée de trois ans a été officialisée par un arrêté du ministre de l'Intérieur Laurent Nuñez publié au Journal officiel.",
+      "La commission a pour mission d'encadrer l'indemnisation des dégâts et des dégradations matérielles survenus lors des manifestations."
     ]
   },
   "differences": [
-    "La gauche cible vertement le passé de Didier Lallement en le qualifiant de responsable de violences policières et en soulignant ses poursuites judiciaires.",
-    "Le centre adopte un ton strictement informatif sur la création de la commission et la nomination de l'ancien préfet tout en glissant une mention sur ses contestations passées.",
-    "La droite se focalise exclusivement sur les aspects institutionnels et administratifs de la mesure sans mentionner les controverses entourant le parcours de l'intéressé."
+    "La gauche cible violemment le passé et les méthodes controversées de Didier Lallement, qualifiant sa nomination de provocation.",
+    "Le centre expose de manière neutre la décision ministérielle et relaie la justification officielle de Laurent Nuñez.",
+    "La droite se focalise strictement sur les aspects administratifs, juridiques et techniques de la nomination sans mentionner les polémiques passées."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2026-12-30T21:01:41.653Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2026-12-31T10:01:34.844Z"
 }
