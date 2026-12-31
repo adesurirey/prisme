@@ -6,6 +6,17 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "0688d94bc4c4",
+      "outletId": "cnews",
+      "headline": "RER B interrompu : voici combien les usagers concernés vont toucher à titre de dédommagement",
+      "url": "https://www.cnews.fr/france/2026-12-31/rer-b-interrompu-voici-combien-les-usagers-concernes-vont-toucher-titre-de",
+      "publishedAt": "2026-12-31T21:58:10.000Z",
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/rer_b_6b36cc1ce172e.jpg?itok=k_bt9giW",
+      "frontPage": false,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "cc431af953a2",
       "outletId": "tf1-info",
       "headline": "Pyrénées-Atlantiques : un carambolage fait une trentaine de blessés dont deux dans un état grave",
@@ -23,7 +34,7 @@
       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-reveillon-annule-dernieres-places-de-bus-avec-la-suspension-du-trafic-des-trains-ces-voyageurs-ont-du-sadapter-d0f49cdc-052c-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-31T18:01:03.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzY5YzAxZWYwZmM0YTU5YjYxMzQwNTRhYmRkOWFkYmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b9d6eff50046a7be74a42aaeb0956859ba5670a4833ae08b8fe7ed4610a54f6c",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "society",
       "everFrontPage": true
@@ -1120,6 +1131,16 @@
     {
       "start": 1798747200000,
       "end": 1798750800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1798750800000,
+      "end": 1798754400000,
       "counts": {
         "gauche": 0,
         "centre": 0,
