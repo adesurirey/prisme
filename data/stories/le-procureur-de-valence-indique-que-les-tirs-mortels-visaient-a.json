@@ -6,6 +6,17 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "19d9d1968d52",
+      "outletId": "le-parisien",
+      "headline": "« Mort pour rien » : à Valence, l’insondable détresse des proches du père de famille tué par des narcotrafiquants",
+      "url": "https://www.leparisien.fr/faits-divers/mort-pour-rien-a-valence-linsondable-detresse-des-proches-du-pere-de-famille-tue-par-des-narcotrafiquants-31-12-2026-EVJOCGFLENGE7FSKY6A7FEVMTM.php",
+      "publishedAt": "2026-12-31T18:01:34.823Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "a2417f702f14",
       "outletId": "valeurs-actuelles",
       "headline": "« Intimider la population » : un père de famille innocent tué par balle dans une fusillade liée au narcotrafic à Valence",
@@ -133,16 +144,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798646400000,
-      "end": 1798650000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798650000000,
       "end": 1798653600000,
@@ -372,31 +373,61 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798732800000,
+      "end": 1798736400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798736400000,
+      "end": 1798740000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798740000000,
+      "end": 1798743600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Trois hommes âgés de 18 à 21 ans ont été présentés à un juge d'instruction à Valence pour être mis en examen, notamment pour meurtre en bande organisée.",
-      "Le parquet a requis le placement en détention provisoire de ces suspects suite à la mort d'un père de famille dans le quartier de Fontbarlettes.",
-      "Les tirs mortels sur fond de narcotrafic visaient l'intimidation de la population locale."
+      "Un homme de 51 ans a été tué à Valence dimanche 27 décembre dans le quartier de Fontbarlettes.",
+      "Trois hommes âgés de 18 à 21 ans ont été présentés à un juge d'instruction en vue de leur mise en examen pour meurtre en bande organisée.",
+      "Le parquet a requis le placement en détention provisoire des suspects, qui ont déclaré avoir agi sur fond de narcotrafic."
     ],
     "centre": [
-      "Trois jeunes ont été placés en détention provisoire et mis en examen pour meurtre en bande organisée et association de malfaiteurs criminelle après la fusillade mortelle de Valence.",
-      "Le procureur a indiqué que les tirs à l'arme automatique dans le quartier de Fontbarlettes avaient pour but avoué d'intimider la population sur fond de narcotrafic.",
-      "Un père de famille de 51 ans a été tué par balles devant une boulangerie tandis que les suspects affirment avoir été recrutés via une messagerie cryptée."
+      "Un père de famille a été mortellement touché par des tirs d'armes automatiques dans le quartier de Fontbarlettes à Valence.",
+      "Le procureur de la République a indiqué que les coups de feu visaient à intimider la population locale sur fond de trafic de stupéfiants.",
+      "Trois jeunes suspects recrutés via une messagerie cryptée ont été mis en examen et placés en détention provisoire."
     ],
     "droite": [
-      "Un père de famille de 51 ans, prénommé Thierry, a été tué par balle en pleine rue dans le quartier de Fontbarlettes à Valence.",
-      "Trois jeunes hommes recrutés via une messagerie cryptée pour mener cette attaque ont été mis en examen.",
-      "Selon le procureur Laurent de Caigny, l'ouverture du feu à l'arme automatique était une opération d'intimidation de la population sur fond de narcotrafic."
+      "Un père de famille innocent de 51 ans a été abattu en pleine rue à Valence, en marge d'un trafic de stupéfiants.",
+      "Selon l'enquête et les aveux des suspects, l'attaque menée par trois jeunes hommes avait pour objectif direct d'intimider la population.",
+      "Un journaliste spécialisé alerte sur un franchissement de cap dans la violence des narcotrafiquants, qui ciblent désormais les habitants."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur la procédure judiciaire en cours, citant l'âge des mis en cause et les qualifications retenues par la justice sans s'attarder sur le profil de la victime.",
-    "Le centre livre un récit factuel détaillé en insistant sur le mode opératoire des suspects, les déclarations du procureur et le contexte de la fusillade dans un quartier gangrené par le trafic de drogue.",
-    "La droite humanise le drame en nommant la victime et en soulignant le caractère prémédité et violent de l'attaque commanditée via des messageries cryptées."
+    "La gauche livre un compte-rendu strictement factuel et judiciaire de l'affaire, centré sur la qualification des faits et les suites procédurales.",
+    "Le centre adopte une couverture factuelle et institutionnelle en reprenant les déclarations précises du parquet sur le mode opératoire des suspects.",
+    "La droite dramatise l'événement en insistant sur l'innocence de la victime et en relayant l'analyse d'experts qui y voient un basculement inédit de la violence criminelle."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 9,
-  "summarizedAt": "2026-12-31T10:01:34.844Z"
+  "summarizedArticleCount": 12,
+  "summarizedAt": "2026-12-31T18:01:34.823Z"
 }

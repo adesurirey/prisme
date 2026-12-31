@@ -6,6 +6,29 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "8df44084c16e",
+      "outletId": "le-point",
+      "headline": "« Vous en êtes certain ? » : comment Laurent Nuñez s’est avancé un peu vite après le piratage de France Titres (ANTS)",
+      "url": "https://www.lepoint.fr/high-tech-internet/vous-en-etes-certain-comment-laurent-nunez-sest-avance-un-peu-vite-apres-le-piratage-de-france-GKAQFPQ2NVHG7G4HSIHRNTOREA/",
+      "publishedAt": "2026-12-31T17:36:32.000Z",
+      "imageUrl": "https://www.lepoint.fr/resizer/v2/E6V75TOLING73IXYWCYEBDUMIA.jpg?auth=5e2fe0f132d341cf72bcf55d463578c904388937a7352fdf6286fea25cb342cf&smart=true&width=1200&height=900",
+      "photoCredit": "GUILLAUME SALIGOT",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "6ad57cf0ba69",
+      "outletId": "bfmtv",
+      "headline": "Cyberattaque: le site France Titres (ex-ANTS) sera fermé pendant les trois prochains jours, annonce Laurent Nuñez",
+      "url": "https://www.bfmtv.com/police-justice/video-cyberattaque-le-site-france-titres-ex-ants-sera-ferme-pendant-les-trois-prochains-jours-annonce-laurent-nunez_VN-202612310410.html",
+      "publishedAt": "2026-12-31T17:13:23.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SB24NGR3VRXp57Si1dbVZqYT7ZU=/0x0:1280x720/800x0/images/Cyberattaque-le-site-France-Titres-ex-ANTS-sera-ferme-pendant-les-trois-prochains-jours-annonce-Laurent-Nunez-2409230.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "b43e3db418d5",
       "outletId": "europe-1",
       "headline": "Cyberattaque : le site qui gère les papiers d'identité suspendu après un vol de données, annonce le ministère de l'Intérieur",
@@ -24,7 +47,19 @@
       "publishedAt": "2026-12-31T15:52:18.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/267231a1271b0d513247a65290a9aba534a99b022177ca685f4941db954dae0d.JPG",
       "photoCredit": "FRED TANNEAU / AFP",
-      "frontPage": false,
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
+    },
+    {
+      "id": "a804b698f133",
+      "outletId": "20-minutes",
+      "headline": "Cyberattaques : Cartes d’identité, passeports… Le site France Titres suspendu à son tour",
+      "url": "https://www.20minutes.fr/high-tech/4272956-20261231-cyberattaques-cartes-identite-passeports-site-france-titres-suspendu-tour?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-31T15:50:55.000Z",
+      "imageUrl": "https://img.20mn.fr/SK7ao2R-SUyUzRvOXEwSEik/1200x768_le-site-france-titres-est-suspendu-apres-une-nouvelle-cyberattaque",
+      "frontPage": true,
       "kind": "news",
       "section": "science",
       "everFrontPage": true
@@ -196,27 +231,17 @@
       "url": "https://www.ouest-france.fr/societe/cyberattaque/le-site-de-traitement-des-permis-de-conduire-suspendu-par-prevention-apres-une-suspicion-de-cyberattaque-5c1893c0-04f3-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-31T08:36:32.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjRiOWY2MTI3NWI4NjEzZTY0ZmMyN2RjOGFiNjc3Mjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7bed74cc539c3d912d3f703ab91809c6a670fb5bf76e6b4eb4289995400684e0",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
       "section": "society",
       "everFrontPage": true
     }
   ],
   "topicId": "c5fd5194ad0b",
-  "titledArticleCount": 16,
+  "titledArticleCount": 20,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798650000000,
-      "end": 1798653600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798653600000,
       "end": 1798657200000,
@@ -431,11 +456,11 @@
       "start": 1798729200000,
       "end": 1798732800000,
       "counts": {
-        "gauche": 1,
+        "gauche": 2,
         "centre": 1,
         "droite": 1
       },
-      "total": 3
+      "total": 4
     },
     {
       "start": 1798732800000,
@@ -446,31 +471,41 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798736400000,
+      "end": 1798740000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le site de France Titres a été suspendu par mesure de précaution après une intrusion informatique signalée par le ministère.",
-      "Le ministère confirme que des données personnelles ont pu être dérobées lors de cet incident.",
-      "Des photographies de cartes d'identité et des informations sur les demandeurs de permis de conduire figurent parmi les éléments visés par la fuite."
+      "Le site public France Titres a été suspendu à la suite d'un piratage informatique affectant les pièces d'identité et les permis de conduire.",
+      "Le ministère de l'Intérieur a validé l'existence d'une intrusion et le vol potentiel de données personnelles sensibles.",
+      "Le journal Le Monde a révélé la présence en ligne d'éléments dérobés comprenant des photographies de cartes d'identité et des coordonnées de demandeurs."
     ],
     "centre": [
-      "Le ministre de l'Intérieur Laurent Nuñez a officialisé la suspension temporaire de la plateforme gérant les permis de conduire.",
-      "La coupure du service est intervenue dès mercredi soir à la suite d'une suspicion d'attaque informatique.",
-      "Des vérifications sont actuellement menées pour déterminer l'origine et l'ampleur exacte de la compromission des systèmes."
+      "Le ministre de l'Intérieur Laurent Nuñez a officialisé la mise hors ligne préventive du système France Titres après une cyberattaque.",
+      "La suspension des démarches en ligne concerne les cartes d'identité, les passeports, les cartes grises et les permis de conduire.",
+      "L'administration a confirmé qu'une compromission de données personnelles avait pu être caractérisée lors de cet incident."
     ],
     "droite": [
-      "La plateforme France Titres a été mise hors ligne de manière préventive après une intrusion dans ses systèmes.",
-      "Le ministre de l'Intérieur a initialement assuré qu'aucune exfiltration de données n'avait été constatée sur les demandes de permis.",
-      "L'événement relance des interrogations sur la vulnérabilité globale des infrastructures numériques de l'État."
+      "Le site France Titres gérant les documents officiels a subi une suspension temporaire ordonnée par le ministère de l'Intérieur après un vol de données.",
+      "Les autorités ont initialement affirmé qu'aucune exfiltration n'avait eu lieu avant qu'un pirate ne contredise cette version en revendiquant le vol de données de millions de personnes.",
+      "Une enquête technique a été engagée pour identifier l'origine et l'ampleur de la faille de sécurité."
     ]
   },
   "differences": [
-    "La gauche insiste sur la réalité d'un vol avéré de données personnelles en s'appuyant sur des fuites constatées.",
-    "Le centre adopte un ton strictement institutionnel en se focalisant sur l'annonce de la suspension préventive par le ministre.",
-    "La droite met en avant les déclarations rassurantes initiales du gouvernement tout en élargissant le débat à la sécurité numérique nationale."
+    "La gauche insiste sur la gravité de la fuite des données personnelles en s'appuyant sur des documents piratés mis en ligne.",
+    "Le centre se focalise sur les annonces officielles du ministère et sur la mise en place de mesures préventives pour sécuriser les plateformes.",
+    "La droite met en lumière le décalage chronologique entre les premières déclarations rassurantes du ministre et la revendication ultérieure du vol massif de données."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 16,
-  "summarizedAt": "2026-12-31T16:01:42.867Z"
+  "summarizedArticleCount": 20,
+  "summarizedAt": "2026-12-31T18:01:34.823Z"
 }

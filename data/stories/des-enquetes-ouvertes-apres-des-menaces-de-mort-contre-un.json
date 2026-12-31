@@ -1,10 +1,22 @@
 {
   "id": "bab371d92413",
   "slug": "des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-un",
-  "title": "Des enquêtes ouvertes après des menaces de mort contre un leader lycéen",
+  "title": "Plusieurs enquêtes s'ouvrent après des menaces de mort contre un leader lycéen",
   "createdAt": "2026-12-31T17:01:50.973Z",
   "storyDay": "2026-12-31",
   "articles": [
+    {
+      "id": "cc2d2cff5ee8",
+      "outletId": "huffpost",
+      "headline": "Trois enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, visage de la mobilisation lycéenne",
+      "url": "https://www.huffingtonpost.fr/france/article/trois-enquetes-ouvertes-apres-des-menaces-de-mort-contre-nathanael-combary-visage-de-la-mobilisation-lyceenne_381417.html",
+      "publishedAt": "2026-12-31T17:40:21.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2026/10/04/231/0/8192/4608/0/0/60/0/c7f03e0_upload-1-nskhkfqy6qqi-afp-20261002-d22m77e-v1-highres-francepoliticseducationstudents.jpg",
+      "photoCredit": "LUDOVIC MARIN / AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
     {
       "id": "54841b5586b7",
       "outletId": "franceinfo",
@@ -30,20 +42,10 @@
     }
   ],
   "topicId": "bab371d92413",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798650000000,
-      "end": 1798653600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798653600000,
       "end": 1798657200000,
@@ -273,23 +275,35 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798736400000,
+      "end": 1798740000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le parquet de Paris a ouvert trois enquêtes à la suite de plaintes déposées par Nathanaël Combary.",
-      "Les investigations concernent des faits de menaces de mort réitérées et de dégradations."
+      "Trois enquêtes ont été ouvertes à la suite de cinq plaintes déposées par Nathanaël Combary, figure de la mobilisation lycéenne de cet automne.",
+      "Le parquet de Paris s'est saisi d'investigations pour des faits de dégradations et de menaces de mort réitérées.",
+      "Le jeune militant déclare publiquement qu'il ne cédera pas face aux pressions subies."
     ],
     "droite": [
-      "Plusieurs enquêtes judiciaires ont été initiées après les plaintes de Nathanaël Combary, porte-parole du Renouveau lycéen.",
-      "Le représentant lycéen dénonce des menaces de mort ciblant son origine et son orientation sexuelle, ainsi que des intimidations à son domicile."
+      "Le représentant du mouvement Renouveau lycéen, Nathanaël Combary, fait l'objet d'actes d'intimidation à son domicile.",
+      "Les menaces de mort reçues par le responsable lycéen revêtent un caractère raciste et homophobe.",
+      "Plusieurs procédures judiciaires ont été engagées pour instruire ces infractions."
     ]
   },
   "differences": [
-    "La gauche se concentre strictement sur l'annonce institutionnelle du parquet de Paris concernant l'ouverture de trois enquêtes pour menaces et dégradations.",
-    "La droite contextualise l'affaire en précisant l'appartenance syndicale de la victime et la nature raciste et homophobe des menaces rapportées."
+    "La gauche met en avant la détermination personnelle de Nathanaël Combary face aux pressions et insiste sur le volume des plaintes déposées.",
+    "La droite privilégie la qualification précise des infractions subies en mentionnant la nature raciste et homophobe des attaques ainsi que l'organisation lycéenne impliquée."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-31T17:01:50.973Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-31T18:01:34.823Z"
 }
