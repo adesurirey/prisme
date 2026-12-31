@@ -6,6 +6,17 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "f1e838a555a1",
+      "outletId": "tf1-info",
+      "headline": "Le budget 2027 promulgué au Journal officiel avant le 1er janvier, une première depuis 2004",
+      "url": "https://www.tf1info.fr/politique/le-budget-2027-promulgue-au-journal-officiel-avant-le-1er-janvier-une-premiere-depuis-2004-2485703.html",
+      "publishedAt": "2026-12-31T07:48:33.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/720/480/lecornu-motions-de-confiance-paris-16-decembre-2026-791c3d-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "0786a67aee39",
       "outletId": "le-parisien",
       "headline": "Le budget 2027 promulgué au Journal officiel",
@@ -24,7 +35,7 @@
       "publishedAt": "2026-12-31T06:40:34.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/1f592b3958c673e91807cc0ed1750b6e0a424b42fa051912ca8fa47103a339a2.jpg",
       "photoCredit": "Benoit Tessier / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -263,7 +274,7 @@
       "publishedAt": "2026-12-30T18:29:29.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1927_crop/2026/12/30/5e202adaa6e4b198a0292e408de57615f31da6532516b8eda23e289cbc63d1f7.jpg",
       "photoCredit": "Sébastien SORIANO / Le Figaro",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -545,9 +556,9 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {

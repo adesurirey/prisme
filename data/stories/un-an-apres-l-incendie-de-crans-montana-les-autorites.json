@@ -6,6 +6,30 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "b1f35b8fa656",
+      "outletId": "france-24",
+      "headline": "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes",
+      "url": "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation",
+      "publishedAt": "2026-12-31T07:16:05.000Z",
+      "imageUrl": "https://s.france24.com/media/display/55238e8c-04e7-11f2-8197-dda51d11c6f2/w:1024/p:16x9/AP26358562293173.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "182e0be38bd7",
+      "outletId": "le-figaro",
+      "headline": "«J’ai une revanche à prendre sur la vie» : l’inébranlable détermination d’Hugo Hare, footballeur grand brûlé de Crans-Montana",
+      "url": "https://www.lefigaro.fr/actualite-france/j-ai-une-revanche-a-prendre-sur-la-vie-l-inebranlable-determination-d-hugo-hare-footballeur-grand-brule-de-crans-montana-20261231",
+      "publishedAt": "2026-12-31T07:00:00.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/21/279bb9e8153ee0843fc186bb6652ed1fd1b1753e44d2e3695c8fd124aabf2594.jpg",
+      "photoCredit": "SEBASTIEN SORIANO / Le Figaro",
+      "frontPage": true,
+      "kind": "news",
+      "section": "sport",
+      "everFrontPage": true
+    },
+    {
       "id": "58ea41bbc1c7",
       "outletId": "bfmtv",
       "headline": "Incendie de Crans-Montana: Bachar, 18 ans, rescapé, témoigne un an après les faits",
@@ -121,16 +145,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798614000000,
-      "end": 1798617600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798617600000,
       "end": 1798621200000,
@@ -360,6 +374,16 @@
         "droite": 0
       },
       "total": 3
+    },
+    {
+      "start": 1798700400000,
+      "end": 1798704000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {

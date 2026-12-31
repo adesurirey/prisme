@@ -6,6 +6,18 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "b4423641883d",
+      "outletId": "le-monde",
+      "headline": "En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/en-turquie-la-chute-d-un-autocar-de-tourisme-dans-un-ravin-fait-23-morts-et-25-blesses_6826954_3210.html",
+      "publishedAt": "2026-12-31T07:47:46.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/135/0/3000/1500/644/322/60/0/7ac678d_ftp-1-qsrow5dksbcx-afp-e3pk4t4.jpg",
+      "photoCredit": "Demiroren News Agency/AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "2d62dcd3ceb7",
       "outletId": "tf1-info",
       "headline": "Turquie : 23 morts et 25 blessés après la chute d'un autocar de tourisme dans un ravin",
@@ -54,20 +66,10 @@
     }
   ],
   "topicId": "78e872183c14",
-  "titledArticleCount": 4,
-  "section": "world",
+  "titledArticleCount": 5,
+  "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798614000000,
-      "end": 1798617600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798617600000,
       "end": 1798621200000,
@@ -297,23 +299,38 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798700400000,
+      "end": 1798704000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Un autocar assurant une liaison vers la Géorgie s'est abîmé dans un ravin jeudi à l'aube.",
+      "Le véhicule a glissé sur une portion de route rendue verglacée par les températures, entraînant la mort de vingt-trois personnes et blessant vingt-cinq autres."
+    ],
     "centre": [
-      "Un autocar a fait une chute dans un ravin sur une route enneigée et escarpée entre Erzurum et Artvin, dans le nord-est de la Turquie.",
-      "Le bilan provisoire de la catastrophe s'établit à 23 passagers tués et 25 blessés, selon les indications du ministre de l'Intérieur turc."
+      "Un bus transportant des passagers a basculé dans un ravin sur une voie escarpée et enneigée entre Erzurum et Artvin.",
+      "Le ministre de l'Intérieur turc a officialisé un bilan de vingt-trois tués et vingt-cinq blessés, précisant que le drame s'est produit dans le district de Tortum sur une route verglacée."
     ],
     "droite": [
-      "Un autocar de tourisme s'est renversé dans un fossé sur une autoroute du nord-est de la Turquie, près de la Géorgie, faisant 23 morts et 25 blessés.",
-      "Le ministre de l'Intérieur a confirmé le bilan de cet accident de la route survenu jeudi."
+      "Un autocar s'est immobilisé au fond d'un fossé autoroutier dans le secteur nord-est de la Turquie, à proximité de la frontière géorgienne.",
+      "Selon le ministre de l'Intérieur, la perte de contrôle sur une chaussée verglacée a provoqué un bilan de vingt-trois décès et vingt-cinq blessés."
     ]
   },
   "differences": [
-    "Le centre insiste sur les conditions climatiques et géographiques difficiles de la région montagneuse entre Erzurum et Artvin.",
-    "La droite privilégie une approche synthétique en mentionnant la proximité de la frontière géorgienne et le communiqué ministériel."
+    "Le centre gauche insiste sur le projet de voyage transfrontalier vers la Géorgie prévu pour les célébrations de fin d'année.",
+    "La presse du centre adopte une approche strictement factuelle en localisant précisément le lieu du drame à Erzurum et Tortum d'après les autorités.",
+    "La droite mentionne la proximité géographique avec la frontière géorgienne tout en reprenant fidèlement le bilan officiel communiqué par le gouvernement turc."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-31T07:01:54.504Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2026-12-31T08:01:40.163Z"
 }
