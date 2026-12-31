@@ -6,6 +6,18 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "e4cfd63931f8",
+      "outletId": "20-minutes",
+      "headline": "Guerre au Moyen-Orient : Trump envisage une nouvelle salve de frappes contre l’Iran",
+      "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-31T02:12:55.000Z",
+      "imageUrl": "https://img.20mn.fr/Bge1VAktQyKOT_zfqFMrRCk/1200x768_le-president-donald-trump-ecoute-david-star-frere-du-regrette-major-richard-star-prendre-la-parole-lors-de-la-signature-d-un-projet-de-loi-sur-les-anciens-combattants-a-mar-a-lago-le-lundi-28-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flpu518-26362594027182-2612281731",
+      "frontPage": true,
+      "kind": "news",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
       "id": "ba511f51eb45",
       "outletId": "le-parisien",
       "headline": "Donald Trump envisagerait une nouvelle salve de frappes… en Iran, alors que les négociations sont au point mort",
@@ -42,7 +54,7 @@
     }
   ],
   "topicId": "a98b030b3cad",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "world",
   "everInEdition": true,
   "activity": [
@@ -280,28 +292,33 @@
       "start": 1798682400000,
       "end": 1798686000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
+    "gauche": [
+      "Donald Trump envisage une nouvelle salve de frappes contre l’Iran.",
+      "Ces préparatifs interviennent sur fond de tensions persistantes dans le détroit d’Ormuz."
+    ],
     "centre": [
-      "Donald Trump envisage de ordonner de nouvelles frappes en Iran suite à l'enlisement des discussions diplomatiques.",
-      "Une réunion de crise doit se tenir ce mercredi à Mar-a-Lago avec l'équipe de sécurité nationale."
+      "Donald Trump envisage de nouvelles frappes en Iran alors que les négociations sont au point mort.",
+      "Le président américain réunit son équipe de sécurité nationale à Mar-a-Lago pour une réunion d'urgence."
     ],
     "droite": [
-      "Donald Trump a convoqué ses plus hauts responsables à Mar-a-Lago pour étudier l'éventualité de nouvelles frappes contre l'Iran.",
-      "D'après les informations d'Axios et de CBS, aucune décision définitive n'a encore été entérinée lors de cette réunion en Floride."
+      "Donald Trump a convoqué de hauts responsables mercredi en Floride pour examiner une éventuelle action militaire.",
+      "Selon Axios et CBS cités par Le Figaro, aucune décision définitive n'aurait encore été arrêtée par le président américain."
     ]
   },
   "differences": [
-    "Le centre met l'accent sur l'échec des négociations diplomatiques qui précède cette réunion de crise.",
-    "La droite privilégie une approche prudente en soulignant, d'après ses sources, l'absence de décision arrêtée à ce stade."
+    "La gauche met principalement l'accent sur la menace imminente d'une escalade militaire et la persistance des tensions géopolitiques dans le détroit d'Ormuz.",
+    "Le centre insiste sur l'impasse diplomatique actuelle en qualifiant la réunion de sécurité nationale d'urgence.",
+    "La droite privilégie une approche prudente en citant explicitement ses sources américaines pour souligner qu'aucune décision n'a encore été formellement validée."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-31T02:01:34.833Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-31T03:01:32.101Z"
 }
