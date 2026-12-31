@@ -6,6 +6,18 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "47bf3a326cc8",
+      "outletId": "le-monde",
+      "headline": "Philomena Lee, militante pour les droits des victimes d’adoptions forcées en Irlande, est morte",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/philomena-lee-militante-pour-les-droits-des-victimes-d-adoptions-forcees-en-irlande-est-morte-a-l-age-de-93-ans_6826647_3210.html",
+      "publishedAt": "2026-12-30T23:12:55.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/30/77/0/3500/1750/644/322/60/0/69e8cd4_ftp-1-rm41no3sgvli-2026-12-30t075537z-1608691933-rc27ipankr0e-rtrmadp-3-people-philomena-lee.JPG",
+      "photoCredit": "Alessandro Bianchi/REUTERS",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "0d6527051d7c",
       "outletId": "le-parisien",
       "headline": "Décès de la militante irlandaise pour les droits des personnes adoptées qui a inspiré le film « Philomena »",
@@ -42,20 +54,10 @@
     }
   ],
   "topicId": "0024c7e6e1af",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "society",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798585200000,
-      "end": 1798588800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798588800000,
       "end": 1798592400000,
@@ -285,25 +287,38 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798671600000,
+      "end": 1798675200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Philomena Lee s'est éteinte après avoir consacré sa vie à défendre les victimes d'adoptions forcées en Irlande.",
+      "Sa jeunesse a été marquée par le placement de son nouveau-né dans une institution catholique et son adoption aux Etats-Unis contre sa volonté."
+    ],
     "centre": [
-      "Philomena Lee est morte à l'âge de 93 ans.",
-      "Elle était une figure irlandaise de la défense des droits des personnes adoptées.",
-      "Son combat personnel avait inspiré le film homonyme."
+      "Philomena Lee, dont le combat pour retrouver son enfant a inspiré un film césarisé et nommé aux Oscars, est morte à l'âge de 93 ans.",
+      "Elle était devenue une figure centrale de la lutte contre les retraits d'enfants subis par les mères célibataires dans l'Irlande du siècle dernier."
     ],
     "droite": [
-      "Le Point rapporte le décès de Philomena Lee à l'âge de 93 ans.",
-      "La militante s'était battue contre les adoptions forcées en Irlande.",
-      "Son parcours tragique avait été adapté au cinéma avec Judi Dench en 2013 et nommé quatre fois aux Oscars."
+      "Décès à 93 ans de Philomena Lee, dont la tragique recherche de son fils a été portée à l'écran par Judi Dench.",
+      "L'Irlandaise a mené un long combat pour les droits des personnes adoptées et contre le système des foyers pour mères célibataires."
     ]
   },
   "differences": [
-    "Le camp centre adopte une approche sobre et factuelle en insistant sur le profil général de la militante et son combat pour l'adoption.",
-    "Le camp droite, par la voix du Point, met en avant la dimension cinématographique internationale de son destin tragique et l'ampleur des nominations aux Oscars."
+    "Le camp gauche privilégie l'engagement politique de la militante et la dénonciation des injustices commises en Irlande.",
+    "Le camp centre insiste sur l'impact culturel de son histoire et sa portée cinématographique internationale.",
+    "Le camp droite met en valeur la dimension dramatique et humaine de sa quête personnelle incarnée à l'écran."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-30T23:01:35.501Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-31T00:01:41.051Z"
 }
