@@ -1,10 +1,22 @@
 {
   "id": "66079ffb2031",
   "slug": "emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026",
-  "title": "Emmanuel Macron publie une vidéo rétrospective de l'année 2026",
+  "title": "Emmanuel Macron publie une vidéo rétrospective de l'année 2026 sur les réseaux sociaux",
   "createdAt": "2026-12-31T12:01:38.362Z",
   "storyDay": "2026-12-31",
   "articles": [
+    {
+      "id": "403b9a4d376c",
+      "outletId": "20-minutes",
+      "headline": "Dans un clip sur X, Emmanuel Macron met en scène ce qu’il retient de l’année 2026",
+      "url": "https://www.20minutes.fr/politique/assemblee_nationale/4272919-20261231-clip-x-emmanuel-macron-met-scene-retient-annee-2026?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-31T12:37:34.000Z",
+      "imageUrl": "https://img.20mn.fr/no10BPQpR5-_awA_E-YbMSk/1200x768_emmanuel-macron-quitte-l-aeroport-de-beyrouth-au-liban-le-22-decembre-2026",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
     {
       "id": "429ec6362782",
       "outletId": "franceinfo",
@@ -24,26 +36,17 @@
       "publishedAt": "2026-12-31T11:41:48.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1280x720_crop/2026/12/31/640a8a4f91ce2ea99bb2afc0acf905e4a22b714aabb0423d0d337623d10abaad.jpg",
       "photoCredit": "Emmanuel Macron / X",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "politics"
+      "section": "politics",
+      "everFrontPage": true
     }
   ],
   "topicId": "66079ffb2031",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798632000000,
-      "end": 1798635600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798635600000,
       "end": 1798639200000,
@@ -273,25 +276,33 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798718400000,
+      "end": 1798722000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le chef de l'État a diffusé sur ses réseaux sociaux une vidéo musicale rétrospective de l'année 2026.",
-      "La séquence revient sur des événements majeurs comme la situation en Iran et en Ukraine ou la visite du pape.",
-      "franceinfo qualifie cette publication d'opération de communication de l'Élysée."
+      "Emmanuel Macron a diffusé sur la plateforme X un clip musical dressant un bilan très positif de l'année 2026 avant ses vœux officiels.",
+      "Cette séquence orchestrée par l'Élysée en musique met en scène les moments marquants de l'année passée, notamment les dossiers internationaux comme l'Iran et l'Ukraine ainsi que la visite du pape."
     ],
     "droite": [
-      "Emmanuel Macron a partagé une vidéo résumant son année 2026 peu avant ses vœux de fin d'année.",
-      "Le montage musical utilise la chanson Le Chasseur de Michel Delpech.",
-      "Le Figaro relève l'intégration du fameux «For Sure» au sein de la vidéo."
+      "À quelques heures des vœux de fin d'année, le chef de l'État a partagé sur les réseaux sociaux une vidéo rétrospective de 2026 illustrée par la chanson Le Chasseur de Michel Delpech.",
+      "La publication intègre également la séquence devenue célèbre de son expression en anglais « For Sure »."
     ]
   },
   "differences": [
-    "La gauche, via franceinfo, aborde la vidéo rétrospective sous l'angle d'une stratégie de communication institutionnelle de l'Élysée en listant les crises internationales évoquées.",
-    "La droite, par Le Figaro, se focalise sur les aspects culturels et anecdotiques de la séquence en soulignant le choix musical de Michel Delpech et l'intégration du «For Sure»."
+    "Les médias de gauche privilégient l'analyse d'une opération de communication institutionnelle orchestrée par l'Élysée autour des grands dossiers internationaux.",
+    "Les médias de droite adoptent un angle plus culturel et décalé en mettant en avant les choix musicaux de Michel Delpech et l'utilisation de l'expression anglaise du président."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2026-12-31T12:01:38.362Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2026-12-31T16:01:42.867Z"
 }

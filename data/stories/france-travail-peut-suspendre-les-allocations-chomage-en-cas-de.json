@@ -6,6 +6,17 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "768d5d718f3b",
+      "outletId": "europe-1",
+      "headline": "Allocations chômage : suspension, fraude, délais de recours… Ce que prévoit la nouvelle loi entrée en vigueur",
+      "url": "https://www.europe1.fr/economie/allocations-chomage-suspension-fraude-delais-de-recours-ce-que-prevoit-la-nouvelle-loi-entree-en-vigueur-1266703?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2026-12-31T14:24:52.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/France%20travail/carine_schmitt_hans_lucas_hans_lucas_via_afp_699ed851956e0.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "3c86f88fef8a",
       "outletId": "challenges",
       "headline": "Jusqu’à 3 mois de chômage suspendu en cas de soupçon de fraude : la nouvelle arme de France Travail pour récupérer des millions d’euros",
@@ -39,20 +50,10 @@
     }
   ],
   "topicId": "11b2ff1fe729",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798639200000,
-      "end": 1798642800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798642800000,
       "end": 1798646400000,
@@ -282,28 +283,40 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1798725600000,
+      "end": 1798729200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "La législation anti-fraude autorise l'interruption des versements aux demandeurs d'emploi dès l'apparition d'indices sérieux de manœuvres frauduleuses.",
-      "La mesure de suspension provisoire est fixée à une durée maximale de trois mois pendant le contrôle de la situation."
+      "La loi anti-fraude autorise France Travail à interrompre le versement des allocations chômage sur la base de simples soupçons.",
+      "La mesure s'applique pour une durée maximale de trois mois en présence d'indices sérieux de manœuvres frauduleuses, le temps d'examiner la situation des demandeurs d'emploi."
     ],
     "centre": [
-      "La loi permettant de suspendre temporairement l'allocation-chômage en cas de suspicion de fraude est entrée en vigueur mercredi 30 décembre.",
-      "Le dispositif prévoit un délai maximal de trois mois et s'accompagne de sanctions en cas de faute avérée."
+      "Le décret d'application de la loi anti-fraude est entré en vigueur pour permettre à France Travail de suspendre temporairement les allocations chômage.",
+      "La mesure vise à récupérer des millions d'euros en cas de soupçon de fraude et fixe des sanctions pour les cas avérés ainsi qu'un délai maximum d'exécution.",
+      "Le dispositif nécessite des indices sérieux de manœuvres frauduleuses pour que France Travail puisse enclencher la procédure."
     ],
     "droite": [
-      "Le décret d'application de la loi contre les fraudes sociales et fiscales adoptée en juin concrétise la suspension temporaire des allocations.",
-      "Cette interruption de versement requiert des indices sérieux de manœuvres frauduleuses et ne peut excéder trois mois."
+      "La loi anti-fraude permettant de suspendre les allocations chômage jusqu'à trois mois en cas de suspicion de fraude est entrée en vigueur mercredi.",
+      "Un décret précise les modalités de mise en œuvre par France Travail, notamment la désignation des agents chargés des mesures conservatoires.",
+      "Les demandeurs d'emploi concernés disposent d'un délai de 14 jours pour présenter leurs observations suite à la notification de la mesure."
     ]
   },
   "differences": [
-    "La gauche emploie un vocabulaire critique soulignant la brutalité de la mesure en insistant sur la suspension immédiate prononcée sur de simples soupçons.",
-    "Le centre adopte une approche strictement factuelle en exposant chronologiquement les modalités pratiques et les délais de la procédure de contrôle.",
-    "La droite met en avant l'aboutissement législatif de la lutte contre les fraudes sociales tout en détaillant les garanties encadrant l'application du décret."
+    "La gauche qualifie la mesure de suspension sur de simples soupçons pour souligner la précarité de la situation des demandeurs d'emploi.",
+    "Le centre met l'accent sur l'arme financière et l'objectif de récupération de millions d'euros pour justifier le bien-fondé de la loi.",
+    "La droite détaille l'appareil technique et réglementaire du décret en insistant sur les délais et les procédures applicables par France Travail."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-31T14:01:37.611Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2026-12-31T16:01:42.867Z"
 }
