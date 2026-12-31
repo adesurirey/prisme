@@ -6,6 +6,16 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "9c80f117e3b8",
+      "outletId": "liberation",
+      "headline": "Le budget 2027 promulgué au «Journal officiel» ce jeudi",
+      "url": "https://www.liberation.fr/economie/le-budget-2027-promulgue-au-journal-officiel-ce-jeudi-20261231_G424DH7TBNBWNNIZE6T2LVBAPI/",
+      "publishedAt": "2026-12-31T08:22:32.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "f1e838a555a1",
       "outletId": "tf1-info",
       "headline": "Le budget 2027 promulgué au Journal officiel avant le 1er janvier, une première depuis 2004",
@@ -58,7 +68,7 @@
       "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/loi-de-finances-2027-publiee-au-journal-officiel-la-france-aura-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-deux-ans-99f94a7a-04e1-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2026-12-31T06:31:17.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTcxODRmZWY1OTdmZWE0YTNhYTViMTExYmI0MjdmZDM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=59102b9b259d1f5d962354e5d37030d9a3b12a91dc64c9bb8887841107467bc3",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -321,16 +331,6 @@
   "everInEdition": true,
   "activity": [
     {
-      "start": 1798617600000,
-      "end": 1798621200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
       "start": 1798621200000,
       "end": 1798624800000,
       "counts": {
@@ -559,6 +559,16 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798704000000,
+      "end": 1798707600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
