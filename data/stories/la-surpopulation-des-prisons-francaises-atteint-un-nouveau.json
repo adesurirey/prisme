@@ -6,6 +6,29 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "08a822fdae9e",
+      "outletId": "20-minutes",
+      "headline": "Prisons : Avec 91.606 détenus, la France bat un énième record carcéral",
+      "url": "https://www.20minutes.fr/societe/4272981-20261231-prisons-91-606-detenus-france-bat-enieme-record-carceral?at_medium=display&at_campaign=149",
+      "publishedAt": "2026-12-31T21:55:30.000Z",
+      "imageUrl": "https://img.20mn.fr/uLmXPjnLTrSylNrClcZkZyk/1200x768_greve-des-surveillants-penitentiaires-devant-la-maison-d-arret-de-douai-le-16-octobre-2026-greuezfrancois-14070523-credit-francois-greuez-sipa-2610161612",
+      "frontPage": true,
+      "kind": "news",
+      "section": "society",
+      "everFrontPage": true
+    },
+    {
+      "id": "91d8f7454aef",
+      "outletId": "tf1-info",
+      "headline": "La population carcérale continue : 2026 se conclut sur un nouveau record de surpopulation dans les prisons françaises",
+      "url": "https://www.tf1info.fr/justice-faits-divers/la-population-carcerale-explose-2026-se-conclut-sur-un-nouveau-record-de-surpopulation-dans-les-prisons-francaises-2485882.html",
+      "publishedAt": "2026-12-31T21:47:52.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/683/prison-reau-13-octobre-2025-89e016-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "society"
+    },
+    {
       "id": "d2e96b7ff139",
       "outletId": "le-parisien",
       "headline": "Surpopulation carcérale : nouveau record dans les prisons françaises avec 91 606 détenus pour 63 481 places",
@@ -53,7 +76,7 @@
     }
   ],
   "topicId": "c14961efeab3",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "society",
   "everInEdition": true,
   "activity": [
@@ -291,33 +314,36 @@
       "start": 1798750800000,
       "end": 1798754400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 3
     }
   ],
   "summaries": {
     "gauche": [
-      "La surpopulation des prisons françaises franchit le seuil inédit de 91 606 personnes incarcérées au premier décembre.",
-      "La densité globale dans les établissements pénitentiaires du pays s'établit à 144,3 % selon les données relayées par France Inter."
+      "Les prisons françaises comptent 91 606 détenus pour 63 481 places au 1er décembre.",
+      "Près de 9 500 personnes incarcérées dorment sur des matelas posés au sol.",
+      "La densité carcérale globale s'établit à 144,3 % selon les données rapportées."
     ],
     "centre": [
-      "Les prisons françaises enregistrent un nouveau record avec 91 606 détenus recensés pour une capacité limitée à 63 481 places.",
-      "La surpopulation carcérale dépasse le seuil de 144 % sur l'ensemble du territoire national d'après les chiffres officiels."
+      "Le nombre total de prisonniers atteint 91 606 individus, établissant un nouveau sommet historique de surpopulation.",
+      "La capacité opérationnelle totale des établissements pénitentiaires est de 63 481 places.",
+      "Le taux d'occupation global des structures pénitentiaires dépasse le seuil de 144 %."
     ],
     "droite": [
-      "Le nombre de détenus dans les établissements pénitentiaires français atteint un sommet historique fixé à 91 606 personnes.",
-      "Le déficit capacitaire du système pénitentiaire atteint près de 30 000 places face à un taux de surpopulation de 144,3 %."
+      "La population totale des détenus atteint 91 606 personnes à la fin de l'année 2026.",
+      "Le système pénitentiaire fait face à un déficit de près de 30 000 places.",
+      "Les tensions géographiques se concentrent particulièrement en Île-de-France, dans la région toulousaine et dans les départements d'outre-mer."
     ]
   },
   "differences": [
-    "Le camp gauche met en avant l'origine des données diffusées par le service public radiophonique pour documenter l'ampleur de la situation.",
-    "Le camp centre met en balance le volume global des incarcérations avec la capacité totale d'accueil des structures pénitentiaires.",
-    "Le camp droite insiste sur le volume du déficit en sièges de détention pour illustrer la gravité de la surcharge carcérale."
+    "La gauche insiste sur les conditions matérielles de détention en mettant en avant le nombre de matelas au sol.",
+    "Le centre livre un constat purement quantitatif en opposant le volume des incarcérations à la capacité totale des places.",
+    "La droite pointe l'ampleur du déficit capacitaire global et localise précisément les zones géographiques les plus tendues."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2026-12-31T21:01:51.477Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2026-12-31T22:01:39.908Z"
 }
