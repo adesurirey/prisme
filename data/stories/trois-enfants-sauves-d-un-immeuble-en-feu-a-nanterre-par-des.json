@@ -1,10 +1,22 @@
 {
   "id": "44fa041616d6",
   "slug": "trois-enfants-sauves-d-un-immeuble-en-feu-a-nanterre-par-des",
-  "title": "Trois enfants sauvés d'un immeuble en feu à Nanterre par des agents municipaux",
+  "title": "Des agents municipaux sauvent trois enfants d'un immeuble en feu à Nanterre",
   "createdAt": "2027-01-01T17:01:33.522Z",
   "storyDay": "2027-01-01",
   "articles": [
+    {
+      "id": "a72c56c6fe01",
+      "outletId": "huffpost",
+      "headline": "À Nanterre, trois enfants sauvés après avoir sauté du quatrième étage pour échapper aux flammes",
+      "url": "https://www.huffingtonpost.fr/france/article/a-nanterre-trois-enfants-sauves-apres-avoir-saute-du-quatrieme-etage-pour-echapper-aux-flammes_382010.html",
+      "publishedAt": "2027-01-01T18:47:13.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2027/01/01/231/0/526/295/0/0/60/0/ecfa6ed_upload-1-dhb7owaceekf-989475300-1591837052706760-2132357200881425493-n.jpg",
+      "photoCredit": "Raphaël Adam, maire de Nanterre",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "36283c62f6f1",
       "outletId": "ouest-france",
@@ -30,30 +42,10 @@
     }
   ],
   "topicId": "44fa041616d6",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798736400000,
-      "end": 1798740000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798740000000,
-      "end": 1798743600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798743600000,
       "end": 1798747200000,
@@ -273,20 +265,45 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1798822800000,
+      "end": 1798826400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798826400000,
+      "end": 1798830000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Trois enfants ont sauté du quatrième étage d'un immeuble en feu à Nanterre.",
+      "La famille a pu échapper aux flammes en sautant dans le vide.",
+      "Les enfants ont été récupérés sains et saufs en bas du bâtiment."
+    ],
     "centre": [
-      "Jeudi 31 décembre à Nanterre, un incendie s'est déclaré au sein d'un immeuble vers 17 heures.",
-      "Trois enfants ont sauté du quatrième étage pour fuir les flammes et ont été rattrapés vivants par des agents municipaux.",
-      "L'intervention des agents municipaux a permis de sauver les enfants, qualifiée d'acte héroïque.",
-      "Le bilan global de l'incendie fait état de sept personnes blessées."
+      "Un incendie s'est déclaré le jeudi 31 décembre dans un immeuble de Nanterre.",
+      "Trois enfants ont dû sauter du quatrième étage pour fuir les flammes et ont été sauvés par des agents municipaux.",
+      "L'intervention est qualifiée d'acte héroïque et sept personnes ont été blessées au total."
     ]
   },
   "differences": [
-    "Les médias du centre adoptent un angle factuel et laudatif en saluant l'héroïsme d'agents municipaux et en détaillant le sauvetage spectaculaire de trois enfants."
+    "La gauche se focalise strictement sur le sauvetage périlleux des enfants ayant sauté du quatrième étage pour échapper aux flammes.",
+    "Le centre met en avant le caractère héroïque de l'intervention des agents municipaux tout en précisant le bilan global de sept blessés."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2027-01-01T17:01:33.522Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2027-01-01T19:01:34.612Z"
 }
