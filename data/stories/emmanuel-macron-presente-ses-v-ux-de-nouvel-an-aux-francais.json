@@ -6,6 +6,19 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "4d52228c3f97",
+      "outletId": "le-monde",
+      "headline": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+      "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+      "publishedAt": "2026-12-31T23:41:17.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/107/0/6278/3139/644/322/60/0/88da5c0_ftp-1-smnlwsia6yru-afp-e3qw3r6.jpg",
+      "photoCredit": "BLANCA CRUZ/AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "75bc95754723",
       "outletId": "le-figaro",
       "headline": "«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron",
@@ -13,9 +26,10 @@
       "publishedAt": "2026-12-31T22:55:20.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1770x995_crop/2026/12/31/e67c1efe3f6bf3f8d1c487fddf41e2fba1b04eec380dd3e997090a5c56cf975e.jpg",
       "photoCredit": "Sarah Meyssonnier / REUTERS",
-      "frontPage": false,
+      "frontPage": true,
       "kind": "news",
-      "section": "politics"
+      "section": "politics",
+      "everFrontPage": true
     },
     {
       "id": "c0e8b38f8f91",
@@ -485,7 +499,7 @@
       "publishedAt": "2026-12-31T19:09:43.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/31/0/0/2880/1440/644/322/60/0/c92f499_upload-1-xmwnv6ysmaop-capture-d-e-cran-2026-12-31-a-20-01-15.png",
       "photoCredit": "TF1",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "politics",
       "everFrontPage": true
@@ -643,16 +657,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798671600000,
-      "end": 1798675200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798675200000,
       "end": 1798678800000,
@@ -882,6 +886,16 @@
         "droite": 2
       },
       "total": 3
+    },
+    {
+      "start": 1798758000000,
+      "end": 1798761600000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {

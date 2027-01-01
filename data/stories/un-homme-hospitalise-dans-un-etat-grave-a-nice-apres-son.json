@@ -1,10 +1,23 @@
 {
   "id": "82b9702882ef",
   "slug": "un-homme-hospitalise-dans-un-etat-grave-a-nice-apres-son",
-  "title": "Un homme hospitalisé dans un état grave à Nice après son interpellations par la police municipale",
+  "title": "Un homme hospitalisé en réanimation à Nice après son interpellation par la police municipale",
   "createdAt": "2026-12-31T19:01:55.348Z",
   "storyDay": "2026-12-31",
   "articles": [
+    {
+      "id": "2196e3b5305d",
+      "outletId": "le-figaro",
+      "headline": "Nice : un homme hospitalisé en réanimation après une interpellation par la police municipale",
+      "url": "https://www.lefigaro.fr/nice/nice-un-homme-hospitalise-en-reanimation-apres-une-interpellation-par-la-police-municipale-20261231",
+      "publishedAt": "2026-12-31T22:48:31.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/3f127920292f50d2afbe9c79b82f8418648fa19caa73c0ca8693ecb2f589bf1f.jpg",
+      "photoCredit": "ALF photo / ADOBE STOCK",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
     {
       "id": "611b390baa5e",
       "outletId": "le-parisien",
@@ -41,40 +54,10 @@
     }
   ],
   "topicId": "82b9702882ef",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798660800000,
-      "end": 1798664400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798664400000,
-      "end": 1798668000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798668000000,
-      "end": 1798671600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798671600000,
       "end": 1798675200000,
@@ -284,23 +267,60 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798747200000,
+      "end": 1798750800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798750800000,
+      "end": 1798754400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798754400000,
+      "end": 1798758000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Un homme de vingt-cinq ans a subi un arrêt cardiaque au cours de son interpellation par la police municipale à Nice.",
-      "Le pronostic vital de la victime hospitalisée en urgence demeure engagé."
+      "Un homme âgé de vingt-cinq ans a subi un arrêt cardiaque à Nice lors d'une intervention de la police municipale.",
+      "La victime se trouve actuellement hospitalisée en réanimation avec un pronostic vital engagé après les faits survenus jeudi."
     ],
     "centre": [
-      "Un individu a été hospitalisé dans un état critique à la suite d'une intervention de la police municipale niçoise.",
-      "La victime a présenté une défaillance cardiaque le trente-et-un décembre lors de son arrestation."
+      "À Nice, un individu a fait un arrêt cardiaque au cours d'une opération menée par la police municipale.",
+      "Le jeune homme de vingt-cinq ans a été admis en réanimation dans un état critique.",
+      "Le parquet niçois a saisi les services compétents pour ouvrir une enquête sur cet incident."
+    ],
+    "droite": [
+      "Un individu de vingt-cinq ans a été victime d'un arrêt cardiaque alors qu'il était immobilisé au sol par des agents de la police municipale à Nice.",
+      "L'intéressé a été hospitalisé en service de réanimation à la suite de son interpellation pour un vol présumé de téléphone portable.",
+      "Le parquet de Nice a procédé à l'ouverture d'une procédure judiciaire pour élucider les circonstances de l'événement."
     ]
   },
   "differences": [
-    "Le camp gauche, représenté par 20 Minutes, choisit de placer l'information en une et insiste immédiatement sur l'état de santé critique de la victime âgée de vingt-cinq ans.",
-    "Le camp centre adopte une tonalité factuelle similaire tout en situant précisément l'incident au trente-et-un décembre, sans dramatisation excessive."
+    "La gauche met l'accent sur la gravité de l'état de santé de la victime, qualifiant la situation de pronostic engagé dès le titre.",
+    "Le centre adopte une formulation neutre et factuelle en reprenant sobrement les informations communiquées sur l'intervention et l'hospitalisation.",
+    "La droite contextualise l'intervention en mentionnant le motif initial du contrôle, à savoir le vol présumé d'un téléphone, et détaille la technique de maîtrise au sol."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2026-12-31T19:01:55.348Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2027-01-01T00:01:36.840Z"
 }
