@@ -6,6 +6,18 @@
   "storyDay": "2027-01-01",
   "articles": [
     {
+      "id": "c1ec4930a279",
+      "outletId": "le-point",
+      "headline": "« Nous surmonterons tous les obstacles » : la première déclaration de Raul Castro depuis la frappe américaine sur Cuba",
+      "url": "https://www.lepoint.fr/monde/nous-surmonterons-tous-les-obstacles-la-premiere-declaration-de-raul-castro-depuis-la-frappe-A7MM3F7T7NBG7KXHM3M5KZT7EY/",
+      "publishedAt": "2027-01-01T12:10:32.000Z",
+      "imageUrl": "https://www.lepoint.fr/resizer/v2/S3U44LX7GJBA7EUUGKVXXRJPPY.jpg?auth=2c3ad7c7cf70d72c4665d2f7a26e50ba04892afb4ac36b9d3c4cbd25e86158d4&smart=true&width=1200&height=900",
+      "photoCredit": "Jorge Rey/MediaPunch/Shutterstock/SIPA",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "f87a5bb5d82c",
       "outletId": "liberation",
       "headline": "Cuba peut «surmonter tous les obstacles», affirme Raúl Castro dans son premier message depuis la frappe américaine",
@@ -98,30 +110,10 @@
     }
   ],
   "topicId": "a75499728fa7",
-  "titledArticleCount": 7,
+  "titledArticleCount": 9,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798714800000,
-      "end": 1798718400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798718400000,
-      "end": 1798722000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798722000000,
       "end": 1798725600000,
@@ -341,31 +333,51 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1798801200000,
+      "end": 1798804800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798804800000,
+      "end": 1798808400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Raul Castro a brisé le silence dans un message officiel relayé par la presse officielle pour affirmer que l'île communiste surmontera toutes les épreuves.",
-      "L'ancien président âgé de quatre-vingt-quinze ans appelle à l'union autour des devoirs et des principes après le raid américain.",
-      "Le Monde rappelle que la famille Castro a dirigé cette nation durant six décennies et conserve une forte influence malgré son départ du pouvoir."
+      "Dans un message de Nouvel An diffusé par les médias d'État, Raúl Castro affirme que Cuba surmontera tous les obstacles après l'attaque américaine.",
+      "L'ancien président de 95 ans s'est exprimé pour la première fois depuis cette frappe survenue le 28 décembre 2026, soulignant l'importance de l'unité face à la pression.",
+      "Libération souligne les déclarations de Donald Trump exigeant le départ de la famille Castro et évoquant des discussions démenties par La Havane.",
+      "Le Monde rappelle que Raúl Castro conserve une forte influence bien qu'il ait quitté la présidence en 2018."
     ],
     "centre": [
-      "L'ancien dirigeant cubain a prononcé ses premiers mots depuis les frappes militaires menées par les États-Unis fin décembre.",
-      "Il a adressé ses vœux de Nouvel An à la population en déclarant que son pays triomphera de toutes les difficultés.",
-      "France 24 précise que cette intervention intervient sur fond de tensions accrues après l'opération menée contre le port de La Havane."
+      "L'ancien président cubain Raúl Castro est sorti de son silence dans un message de Nouvel An pour affirmer que l'île surmontera tous les obstacles.",
+      "Cette prise de parole fait suite à l'attaque militaire menée par les États-Unis sur le port de La Havane.",
+      "France 24 et Le Parisien rappellent que la famille Castro a dirigé le pays pendant près de six décennies."
     ],
     "droite": [
-      "L'ancien chef d'État s'est adressé aux citoyens cubains pour la toute première fois depuis l'attaque menée le vingt-huit décembre deux mille vingt-six.",
-      "Il a exprimé sa certitude que la cohésion face aux devoirs permettra de surmonter les obstacles actuels.",
-      "TF1 Info qualifie l'intervenant d'ancien dirigeant tandis que Le Figaro lui attribue le titre d'ancien président."
+      "Raúl Castro a brisé le silence dans un message de Nouvel An pour déclarer que Cuba surmontera tous les obstacles après l'offensive américaine.",
+      "Le Figaro et Le Point précisent que l'ex-dirigeant de 95 ans s'exprime ainsi pour la première fois depuis la frappe menée fin décembre 2026 contre l'île."
     ]
   },
   "differences": [
-    "La gauche met en avant le contexte historique de la famille Castro et la longévité de son influence politique sur l'île.",
-    "Le centre insiste sur la chronologie immédiate des événements en qualifiant le message de vœux de Nouvel An consécutifs aux frappes.",
-    "La droite adopte un ton strictement factuel en datant précisément l'attaque du vingt-huit décembre."
+    "La gauche élargit le spectre en intégrant les réactions de Donald Trump et le démenti du gouvernement cubain sur de prétendues négociations.",
+    "Le centre adopte un angle factuel centré sur l'allocution de Nouvel An et l'impact de l'attaque américaine sur le port de La Havane.",
+    "La droite se focalise strictement sur le message de résilience de Raúl Castro et le contexte chronologique de sa première intervention depuis la frappe."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 7,
-  "summarizedAt": "2027-01-01T10:01:20.461Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2027-01-01T13:01:29.485Z"
 }
