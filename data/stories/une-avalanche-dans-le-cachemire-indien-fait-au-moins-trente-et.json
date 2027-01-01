@@ -1,10 +1,21 @@
 {
   "id": "d57b3bb63313",
   "slug": "une-avalanche-dans-le-cachemire-indien-fait-au-moins-trente-et",
-  "title": "Une avalanche dans le Cachemire indien fait 31 morts et 26 disparus",
+  "title": "Des avalanches dans le Cachemire indien font plus de 70 morts et une dizaine de disparus",
   "createdAt": "2027-01-01T14:01:26.616Z",
   "storyDay": "2027-01-01",
   "articles": [
+    {
+      "id": "1614d1b39946",
+      "outletId": "europe-1",
+      "headline": "Avalanches dans le Cachemire indien : au moins 72 morts et 10 disparus",
+      "url": "https://www.europe1.fr/international/avalanches-dans-le-cachemire-indien-au-moins-72-morts-et-10-disparus-1267414?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2027-01-01T21:24:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2027/01/01/22/afp_20270101_nazir-notitle270101_npykw_v1_highres_freshavalancheinjammuandkashm_1_6b381c1fc7f3d.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
     {
       "id": "33084fe34cf5",
       "outletId": "le-monde",
@@ -52,40 +63,10 @@
     }
   ],
   "topicId": "4d78624c743c",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798743600000,
-      "end": 1798747200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798747200000,
-      "end": 1798750800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798750800000,
-      "end": 1798754400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798754400000,
       "end": 1798758000000,
@@ -295,24 +276,61 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798830000000,
+      "end": 1798833600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798833600000,
+      "end": 1798837200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798837200000,
+      "end": 1798840800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Une avalanche majeure a frappé le Cachemire indien, causant la mort de 31 personnes et laissant 26 individus portés disparus.",
-      "La région subit la pire tempête hivernale de ces cinquante dernières journées, marquée par des chutes de neige historiques et des précipitations records.",
-      "Plusieurs localités se trouvent isolées du reste du territoire en raison de la coupure des communications, ce qui a retardé la transmission de l'alerte aux autorités."
+      "Des avalanches survenues dans le Cachemire indien ont fait 31 morts et 26 disparus selon un premier bilan rapporté par Libération.",
+      "Le Monde indique que la vallée de Gurez a été frappée par des avalanches historiques ayant coûté la vie à au moins 72 personnes.",
+      "La région subit depuis fin décembre sa pire tempête hivernale depuis plus d'un demi-siècle, coupant plusieurs villages du monde."
     ],
     "centre": [
-      "Des avalanches survenues dans le Cachemire indien ont provoqué la mort d'au moins 60 à 72 personnes, selon les bilans.",
-      "Les équipes de secours indiennes poursuivent activement les opérations de recherche pour retrouver d'éventuels survivants dans les zones touchées."
+      "Des chutes de neige historiques dans le Cachemire indien ont déclenché des avalanches meurtrières.",
+      "Le bilan provisoire communiqué fait état d'au moins 72 décès et d'une dizaine de personnes portées disparues.",
+      "Les équipes de secours poursuivent leurs opérations pour tenter de retrouver des survivants."
+    ],
+    "droite": [
+      "Les services de police font état d'un nouveau bilan s'élevant à 72 corps retrouvés et 10 disparus.",
+      "Les secouristes ont mené des opérations de recherche dans des villages isolés ensevelis sous une épaisse couche de neige.",
+      "La zone himalayenne fait face à des intempéries qualifiées de plus fortes chutes de neige depuis 1990."
     ]
   },
   "differences": [
-    "La gauche insiste sur les causes climatiques exceptionnelles et l'isolement des villages qui expliquent le retard des secours.",
-    "Le centre se focalise sur l'ampleur du bilan humain et la mobilisation des secouristes sur place."
+    "La gauche met l'accent sur la durée de la tempête hivernale et l'isolement des villages, Libération publiant un bilan initial inférieur tandis que Le Monde retvient les bilans les plus lourds.",
+    "Le centre livre un suivi factuel et global des recherches en cours face au bilan s'élevant à plus de 70 victimes.",
+    "La droite insiste sur la gravité météorologique inédite depuis 1990 et détaille l'évolution progressive des bilans de la police."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2027-01-01T18:01:56.736Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2027-01-01T22:01:51.752Z"
 }

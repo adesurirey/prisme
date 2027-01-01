@@ -1,10 +1,21 @@
 {
   "id": "022750ec1f34",
   "slug": "une-femme-a-ete-tuee-en-haute-savoie-pendant-la-nuit-du-nouvel",
-  "title": "Une femme a été tuée en Haute-Savoie pendant la nuit du Nouvel An et son conjoint a été placé en garde à vue",
+  "title": "Une femme est tuée en Haute-Savoie pendant la nuit du Nouvel An et son conjoint est placé en garde à vue",
   "createdAt": "2027-01-01T18:01:56.736Z",
   "storyDay": "2027-01-01",
   "articles": [
+    {
+      "id": "b9dce227ee5a",
+      "outletId": "cnews",
+      "headline": "Haute-Savoie : une femme tuée pendant la nuit du réveillon, son conjoint en garde à vue",
+      "url": "https://www.cnews.fr/faits-divers/2027-01-01/haute-savoie-une-femme-tuee-pendant-la-nuit-du-reveillon-son-conjoint-en",
+      "publishedAt": "2027-01-01T21:19:31.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/adobestock_129062045_6b33a74bd0444-1_6b380943179e8.jpg?h=809b093c&itok=-KAb0JNr",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "f18cd049655a",
       "outletId": "le-parisien",
@@ -42,40 +53,10 @@
     }
   ],
   "topicId": "022750ec1f34",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798743600000,
-      "end": 1798747200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798747200000,
-      "end": 1798750800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798750800000,
-      "end": 1798754400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798754400000,
       "end": 1798758000000,
@@ -285,24 +266,54 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798830000000,
+      "end": 1798833600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798833600000,
+      "end": 1798837200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798837200000,
+      "end": 1798840800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Une habitante d'Annemasse a succombé à des blessures par arme blanche au cours de la nuit du Nouvel An.",
-      "Le conjoint de la victime a été arrêté et placé en garde à vue."
+      "Une habitante d'Annemasse a succombé à des blessures par arme blanche au cours de la nuit du réveillon du Nouvel An en Haute-Savoie.",
+      "Le conjoint de la victime a été interpellé puis placé en garde à vue à la suite de ce drame."
     ],
     "droite": [
-      "Une femme a été découverte sans vie à son domicile d'Annemasse lors de la soirée du jeudi 31 décembre.",
-      "La victime portait de multiples blessures à la gorge.",
-      "Le conjoint de la défunte a été interpellé alors qu'il se trouvait en état d'ébriété."
+      "Une femme a été mortellement agressée à l'arme blanche au niveau de la gorge à son domicile d'Annemasse peu après minuit.",
+      "Son conjoint de nationalité serbe a été interpellé en état d'ébriété manifeste et placé en garde à vue.",
+      "Le suspect interpellé était déjà connu des services de police selon une source policière."
     ]
   },
   "differences": [
-    "Les médias du centre relatent les faits de manière sobre en se concentrant sur le décès de la victime à Annemasse et l'interpellation rapide de son conjoint.",
-    "Le média de droite dramatise le récit en mentionnant explicitement la nature des blessures à la gorge et l'état d'ébriété du conjoint au moment de son arrestation."
+    "Le centre relate l'homicide conjugal d'Annemasse avec concision en s'en tenant aux informations factuelles essentielles de l'enquête.",
+    "La droite détaille davantage les circonstances du drame en insistant sur l'état d'ébriété du conjoint interpellé, sa nationalité serbe et son passif judiciaire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2027-01-01T18:01:56.736Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2027-01-01T22:01:51.752Z"
 }

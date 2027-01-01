@@ -1,10 +1,32 @@
 {
   "id": "73b36938366b",
   "slug": "un-camion-explose-a-new-york-faisant-plusieurs-blesses",
-  "title": "Un camion explose au cœur de Manhattan à New York et fait plusieurs blessés",
+  "title": "Un camion explose à New York : au moins cinq personnes blessées dont deux gravement",
   "createdAt": "2027-01-01T20:01:39.552Z",
   "storyDay": "2027-01-01",
   "articles": [
+    {
+      "id": "27993010e961",
+      "outletId": "tf1-info",
+      "headline": "New York : huit personnes blessées après l'explosion d'un camion, la piste accidentelle privilégiée",
+      "url": "https://www.tf1info.fr/international/new-york-huit-personnes-blessees-apres-l-explosion-d-un-camion-la-piste-accidentelle-privilegiee-2486058.html",
+      "publishedAt": "2027-01-01T21:53:08.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/640/480/explosion-east-village-new-york-2027-66ced9-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "4b0d3274a0e2",
+      "outletId": "cnews",
+      "headline": "Plusieurs blessés à New York après l'explosion d'un camion",
+      "url": "https://www.cnews.fr/faits-divers/2027-01-01/plusieurs-blesses-new-york-apres-lexplosion-dun-camion-1982287",
+      "publishedAt": "2027-01-01T20:53:43.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/13a089736ce83072bb0a59cb5446f011_6b37fc72dea49.jpg?h=df3c6bf4&itok=t_3ECtMf",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "c2246988deca",
       "outletId": "europe-1",
@@ -53,20 +75,10 @@
     }
   ],
   "topicId": "73b36938366b",
-  "titledArticleCount": 4,
+  "titledArticleCount": 6,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798750800000,
-      "end": 1798754400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798754400000,
       "end": 1798758000000,
@@ -293,28 +305,38 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
+        "droite": 2
+      },
+      "total": 3
+    },
+    {
+      "start": 1798837200000,
+      "end": 1798840800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
         "droite": 1
       },
-      "total": 2
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Une déflagration impliquant un véhicule utilitaire à Manhattan a fait de multiples blessés ce vendredi.",
-      "Le bilan provisoire fait état de cinq victimes touchées, dont deux se trouvent dans un état critique.",
-      "L'origine de l'incident est considérée comme accidentelle par les premiers éléments rapportés."
+      "Une explosion a secoué le quartier d'East Village à New York ce vendredi matin, faisant plusieurs blessés après la détonation d'un camion provoquée par une bouteille de propane.",
+      "La police locale privilégie la piste accidentelle et écarte pour l'instant toute intention malveillante.",
+      "Le bilan des blessés s'élève à au moins cinq victimes selon certains médias, et jusqu'à huit selon d'autres, tandis que le souffle a brisé des fenêtres alentour."
     ],
     "droite": [
-      "Un camion a sauté à Manhattan dans la métropole new-yorkaise, provoquant des dégâts matériels et des blessés.",
-      "Plusieurs sources policières évoquent un réchaud portable comme cause potentielle de la déflagration.",
-      "Trois personnes ont été atteintes, parmi lesquelles deux souffrent de blessures graves."
+      "Un camion a explosé dans le quartier de Manhattan à New York, faisant au moins trois blessés dont deux grièvement.",
+      "L'origine du sinistre serait accidentelle et pourrait être liée à l'utilisation d'un réchaud portable par le conducteur qui vivait dans le véhicule.",
+      "Les pompiers de New York ont publié des images des vestiges du véhicule et des débris projetés dans la rue."
     ]
   },
   "differences": [
-    "Le centre met en avant le bilan total de cinq victimes et qualifie l'événement de manière directe à la une.",
-    "La droite se focalise sur les détails techniques de l'enquête policière en mentionnant l'hypothèse du réchaud portable."
+    "Le centre détaille l'impact global dans le quartier d'East Village en insistant sur le nombre total de blessés et la nature de la bouteille de propane.",
+    "La droite se focalise sur Manhattan et le scénario précis du réchaud portable utilisé par le conducteur, s'appuyant sur les publications des pompiers sur le réseau social X."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2027-01-01T21:01:32.027Z"
+  "summarizedArticleCount": 6,
+  "summarizedAt": "2027-01-01T22:01:51.752Z"
 }
