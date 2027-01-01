@@ -6,6 +6,27 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "4b1ed004aeeb",
+      "outletId": "liberation",
+      "headline": "Pour les derniers vœux de Macron, une audience moyenne et des héritiers mutiques",
+      "url": "https://www.liberation.fr/politique/pour-les-derniers-voeux-de-macron-une-audience-moyenne-et-des-heritiers-mutiques-20270101_QJI5WM5SZBGHXKUPW64G57HCVQ/",
+      "publishedAt": "2027-01-01T13:24:05.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "a33ff80c4307",
+      "outletId": "france-24",
+      "headline": "Macron clame sa \"fidélité à la France\" dans ses derniers voeux de président",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
+      "publishedAt": "2027-01-01T11:38:49.000Z",
+      "imageUrl": "https://s.france24.com/media/display/b04c57c6-05d7-11f2-a63a-59ec80bf33d0/w:1024/p:16x9/capture-c3b43617.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "6b1feeeb8d85",
       "outletId": "rfi",
       "headline": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
@@ -115,7 +136,7 @@
       "publishedAt": "2027-01-01T08:50:19.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/3f2db2caba591609d2752e7ef34821dce835bcfefab8e7dd84ff32f0323c8ac3.jpg",
       "photoCredit": "KENZO TRIBOUILLARD / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -152,7 +173,7 @@
       "publishedAt": "2026-12-31T22:55:20.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1770x995_crop/2026/12/31/e67c1efe3f6bf3f8d1c487fddf41e2fba1b04eec380dd3e997090a5c56cf975e.jpg",
       "photoCredit": "Sarah Meyssonnier / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -446,7 +467,7 @@
       "headline": "Avez-vous été convaincu par les derniers vœux d'Emmanuel Macron ?",
       "url": "https://www.lefigaro.fr/politique/avez-vous-ete-convaincu-par-les-derniers-voeux-d-emmanuel-macron-20261231",
       "publishedAt": "2026-12-31T19:49:07.000Z",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "opinion",
       "section": "politics",
       "everFrontPage": true
@@ -784,36 +805,6 @@
   "everInEdition": true,
   "activity": [
     {
-      "start": 1798714800000,
-      "end": 1798718400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798718400000,
-      "end": 1798722000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798722000000,
-      "end": 1798725600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
       "start": 1798725600000,
       "end": 1798729200000,
       "counts": {
@@ -1022,6 +1013,36 @@
         "droite": 1
       },
       "total": 4
+    },
+    {
+      "start": 1798801200000,
+      "end": 1798804800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798804800000,
+      "end": 1798808400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798808400000,
+      "end": 1798812000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {

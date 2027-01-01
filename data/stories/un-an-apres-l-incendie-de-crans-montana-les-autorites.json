@@ -6,6 +6,50 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "3f940408d3c5",
+      "outletId": "tf1-info",
+      "headline": "L'émotion à Crans-Montana",
+      "url": "https://www.tf1info.fr/societe/videos/video-l-emotion-a-crans-montana-71286-2485988.html",
+      "publishedAt": "2027-01-01T13:50:17.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/l-emotion-a-crans-montana-8ab80f-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "74884c63a766",
+      "outletId": "tf1-info",
+      "headline": "\"C’est extrêmement important pour avancer\" : l'hommage à Crans-Montana, un moyen d'aider les victimes ? L’analyse d’une psychologue",
+      "url": "https://www.tf1info.fr/international/video-hommage-a-crans-montana-un-moyen-d-aider-les-victimes-l-analyse-d-une-psychologue-2485954.html",
+      "publishedAt": "2027-01-01T13:31:29.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/576/c-est-extremement-important-pour-avancer-l-hommage-a-crans-montana-un-moyen-d-aider-les-victimes-l-analyse-d-une-psychologue-9d6d6e-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "81d7e89e6a1c",
+      "outletId": "europe-1",
+      "headline": "Crans-Montana : un an après l'incendie meurtrier, le président suisse promet «vérité» et «justice» aux familles",
+      "url": "https://www.europe1.fr/international/crans-montana-un-an-apres-lincendie-meurtrier-le-president-suisse-promet-verite-et-justice-aux-familles-1267240?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2027-01-01T13:30:16.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2027/01/01/14/afp_20270101_e3rn9xd_v1_highres_switzerlandfranceitalyfireannniversary_1_6b37aa1fb2c80.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "f42718ded2a5",
+      "outletId": "franceinfo",
+      "headline": "\"Aujourd'hui, j'ai peur du noir, d'une foule, d'une simple bougie\", témoigne Charlotte, rescapée de l'incendie de Crans-Montana, lors d'une cérémonie de commémoration en Suisse",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2027-01-01T12:40:06.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/hj4JAcsOi_Pm0us15_OTPvDoV0c/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b3795c64abd4578514121.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "1da953724350",
       "outletId": "bfmtv",
       "headline": "\"Aujourd'hui j'ai peur d'une simple bougie\": Charlotte, rescapée de l'incendie de Crans-Montana, témoigne lors de la cérémonie d'hommage",
@@ -23,7 +67,7 @@
       "url": "https://www.ouest-france.fr/faits-divers/incendie/en-images-nos-vies-ont-bascule-sans-prevenir-un-an-apres-la-suisse-rend-hommage-aux-victimes-de-lincendie-de-crans-montana-99325c4e-05d1-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2027-01-01T11:51:16.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzQ5NmQ5ZGY3MWJjYWNlNjYzZjM3ZDhlZWYyODQxYzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b7071eb61a4c1a9ed35f82899fb4b4d4edae00e991aa26cb91f79d2d4be11ac3",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -1194,11 +1238,21 @@
       "start": 1798804800000,
       "end": 1798808400000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
+    },
+    {
+      "start": 1798808400000,
+      "end": 1798812000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 3
+      },
+      "total": 3
     }
   ],
   "summaries": {

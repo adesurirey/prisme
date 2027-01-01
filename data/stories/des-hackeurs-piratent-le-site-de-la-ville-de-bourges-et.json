@@ -6,6 +6,18 @@
   "storyDay": "2027-01-01",
   "articles": [
     {
+      "id": "e91757437e6b",
+      "outletId": "huffpost",
+      "headline": "Ciblé via une cyberattaque contre la mairie de Bourges, Laurent Nunez répond aux hackeurs",
+      "url": "https://www.huffingtonpost.fr/france/article/cible-via-une-cyberattaque-contre-la-mairie-de-bourges-laurent-nunez-repond-aux-hackeurs_381812.html",
+      "publishedAt": "2027-01-01T10:32:06.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2027/01/01/0/0/8256/4644/0/0/60/0/522c94e_upload-1-k2u6hda3zien-afp-20261231-e3qn9z7-v1-highres-francepoliticsnewyearsecurity.jpg",
+      "photoCredit": "LOU BENOIST / AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "1025597412a2",
       "outletId": "le-parisien",
       "headline": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? » : le site de la ville de Bourges victime d’une cyberattaque, le ministre de l’Intérieur interpellé",
@@ -55,20 +67,10 @@
     }
   ],
   "topicId": "dcfd46914655",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798711200000,
-      "end": 1798714800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798714800000,
       "end": 1798718400000,
@@ -298,25 +300,34 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798797600000,
+      "end": 1798801200000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le site institutionnel de la ville de Bourges a été la cible d'une intrusion informatique revendiquée par l'individu nommé « 0xRuby ».",
-      "Une phrase provocatrice visant directement le ministre de l’Intérieur Laurent Nuñez est apparue sur la page d’accueil du portail communal.",
-      "Le message affiché faisait allusion aux attaches personnelles du membre du gouvernement avec la municipalité berrichonne."
+      "Le site internet de la ville de Bourges a été la cible d'une cyberattaque revendiquée par le pirate 0xRuby.",
+      "Le hacker a affiché un message provocateur interpellant directement le ministre de l'Intérieur Laurent Nuñez.",
+      "Le parquet de Paris soupçonne cet auteur d'être responsable d'une série d'attaques similaires contre des infrastructures gouvernementales."
     ],
     "centre": [
-      "La plateforme web officielle de la commune de Bourges a subi une cyberattaque au cours de laquelle le ministre de l'Intérieur Laurent Nuñez a été pris à partie.",
-      "Les publications en ligne arboraient la provocation « Salut Laurent Nuñez, c’est ici que tu as grandi ? » pendant de nombreuses heures.",
-      "L'acte malveillant est attribué au même acteur suspecté d’avoir compromis d'autres infrastructures institutionnelles au cours de la même semaine."
+      "La page d'accueil de la commune de Bourges a affiché une interpellation directe à l'attention de Laurent Nuñez.",
+      "Le ministre de l'Intérieur a répondu à cette action malveillante menée par le même pirate visé par les enquêtes sur les récents piratages de sites officiels."
     ]
   },
   "differences": [
-    "La gauche se focalise sur l'identification précise du pirate « 0xRuby » et l'utilisation de pseudonymes numériques pour défier le gouvernement.",
-    "Le centre met l'accent sur la récurrence de ces agressions informatiques ciblant les institutions nationales et la dimension provocatrice du message adressé à Laurent Nuñez."
+    "La gauche met l'accent sur le profil judiciaire du hacker et sa mise en cause préalable par la justice pour des actes similaires.",
+    "Le centre privilégie la dimension théâtrale de la provocation en reprenant en titre la citation directe adressée au ministre de l'Intérieur."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2027-01-01T09:01:34.213Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2027-01-01T14:01:26.616Z"
 }
