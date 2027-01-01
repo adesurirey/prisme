@@ -1,10 +1,21 @@
 {
   "id": "73b36938366b",
   "slug": "un-camion-explose-a-new-york-faisant-plusieurs-blesses",
-  "title": "Un camion explose à New York : au moins cinq personnes blessées dont deux gravement",
+  "title": "Un camion explose à New York : au moins huit personnes blessées",
   "createdAt": "2027-01-01T20:01:39.552Z",
   "storyDay": "2027-01-01",
   "articles": [
+    {
+      "id": "0791c75cb113",
+      "outletId": "bfmtv",
+      "headline": "Huit personnes blessées dans l'explosion d'un camion en pleine rue à New York",
+      "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/huit-personnes-blessees-dans-l-explosion-d-un-camion-en-pleine-rue-a-new-york_AD-202701010378.html",
+      "publishedAt": "2027-01-01T22:29:01.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2olbOX30u9xihKiod4CafK4aqAY=/0x192:2048x1344/800x0/images/Un-camion-a-explose-sur-la-10e-rue-Est-dans-l-arrondissement-de-Manhattan-a-New-York-le-1er-janvier-2027-2409570.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "27993010e961",
       "outletId": "tf1-info",
@@ -26,6 +37,18 @@
       "frontPage": false,
       "kind": "news",
       "section": "misc"
+    },
+    {
+      "id": "0c8572c65cb2",
+      "outletId": "20-minutes",
+      "headline": "Etats-Unis : L’explosion d’un camion fait huit blessés, dont deux graves, dans les rues de New York",
+      "url": "https://www.20minutes.fr/monde/etats-unis/4273037-20270101-etats-unis-explosion-camion-fait-huit-blesses-dont-deux-graves-rues-new-york?at_medium=display&at_campaign=149",
+      "publishedAt": "2027-01-01T20:19:17.000Z",
+      "imageUrl": "https://img.20mn.fr/OdZm5tdxTrWRbC7MoYozlik/1200x768_le-souffle-de-l-explosion-d-un-camion-a-manhattan-a-brise-les-vitres-de-plusieurs-immeubles-et-projete-des-debris-dans-les-rues-ce-vendredi",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "c2246988deca",
@@ -75,20 +98,10 @@
     }
   ],
   "topicId": "73b36938366b",
-  "titledArticleCount": 6,
+  "titledArticleCount": 8,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798754400000,
-      "end": 1798758000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798758000000,
       "end": 1798761600000,
@@ -303,11 +316,11 @@
       "start": 1798833600000,
       "end": 1798837200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 2
       },
-      "total": 3
+      "total": 4
     },
     {
       "start": 1798837200000,
@@ -318,25 +331,39 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798840800000,
+      "end": 1798844400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Un camion a explosé à Manhattan, à New York, ce vendredi, faisant huit blessés dont deux graves.",
+      "L'origine de la déflagration pourrait provenir d'une bouteille de propane présente sur les lieux."
+    ],
     "centre": [
-      "Une explosion a secoué le quartier d'East Village à New York ce vendredi matin, faisant plusieurs blessés après la détonation d'un camion provoquée par une bouteille de propane.",
-      "La police locale privilégie la piste accidentelle et écarte pour l'instant toute intention malveillante.",
-      "Le bilan des blessés s'élève à au moins cinq victimes selon certains médias, et jusqu'à huit selon d'autres, tandis que le souffle a brisé des fenêtres alentour."
+      "Une explosion accidentelle de camion s'est produite en pleine rue à New York, blessant huit personnes selon les autorités.",
+      "Plusieurs médias font état de blessés, dont deux cas graves, suite à cet incident survenu un premier janvier."
     ],
     "droite": [
-      "Un camion a explosé dans le quartier de Manhattan à New York, faisant au moins trois blessés dont deux grièvement.",
-      "L'origine du sinistre serait accidentelle et pourrait être liée à l'utilisation d'un réchaud portable par le conducteur qui vivait dans le véhicule.",
-      "Les pompiers de New York ont publié des images des vestiges du véhicule et des débris projetés dans la rue."
+      "Plusieurs personnes ont été blessées après l'explosion d'un camion dans le quartier de Manhattan à New York.",
+      "L'origine du sinistre serait accidentelle et pourrait être liée à l'utilisation d'un réchaud portable par le conducteur vivant dans son véhicule.",
+      "Les pompiers de New York ont diffusé sur le réseau social X des photographies montrant les restes du véhicule et les débris environnants."
     ]
   },
   "differences": [
-    "Le centre détaille l'impact global dans le quartier d'East Village en insistant sur le nombre total de blessés et la nature de la bouteille de propane.",
-    "La droite se focalise sur Manhattan et le scénario précis du réchaud portable utilisé par le conducteur, s'appuyant sur les publications des pompiers sur le réseau social X."
+    "La gauche met l'accent sur le bilan précis de huit blessés, dont deux graves, à la suite de l'explosion du camion à Manhattan.",
+    "Le centre rapporte les faits en insistant sur le caractère accidentel confirmé par les autorités locales et la présence d'une bouteille de propane.",
+    "La droite détaille davantage les causes matérielles en évoquant un réchaud portable et intègre des éléments visuels communiqués par les pompiers sur X."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2027-01-01T22:01:51.752Z"
+  "summarizedArticleCount": 8,
+  "summarizedAt": "2027-01-01T23:01:29.960Z"
 }
