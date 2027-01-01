@@ -6,6 +6,18 @@
   "storyDay": "2027-01-01",
   "articles": [
     {
+      "id": "4eb8a474fed8",
+      "outletId": "ouest-france",
+      "headline": "Au moins 20 blessés, dont six graves, dans l’Oise après l’allumage d’un feu de joie à Montataire",
+      "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2027-01-01T03:40:36.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzg1MjZlNGY4NTVkNThmMjBhOGRkYzNiNGNlMDBiZTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=889f863b9ff5f44aa934d60e26d37914d293bf6b8911f05d8fe9319221a34ce0",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "b413d88aa51c",
       "outletId": "le-figaro",
       "headline": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
@@ -32,20 +44,10 @@
     }
   ],
   "topicId": "50a1416a5188",
-  "titledArticleCount": 2,
+  "titledArticleCount": 3,
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798686000000,
-      "end": 1798689600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798689600000,
       "end": 1798693200000,
@@ -275,25 +277,38 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798772400000,
+      "end": 1798776000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Une vingtaine de personnes ont été blessées lors de l'allumage d'un feu de joie à Montataire.",
-      "Le drame s'est produit peu avant minuit la nuit de jeudi.",
-      "Une cellule de crise a été ouverte pour gérer la situation à la suite de l'explosion."
+      "Une explosion survenue peu avant minuit à Montataire dans l'Oise lors d'un feu de joie a blessé vingt personnes.",
+      "Une cellule de crise a été ouverte pour faire face à cet accident des festivités du Nouvel An."
+    ],
+    "centre": [
+      "Un feu de joie incontrôlé allumé lors des festivités du Nouvel an à Montataire dans l'Oise a fait au moins vingt blessés, dont six graves.",
+      "Plus d'une centaine de pompiers et policiers ont été mobilisés sur place pour secourir les victimes."
     ],
     "droite": [
-      "Vingt personnes ont été blessées, dont six se trouvent dans un état grave, après une explosion lors d'un feu de joie dans l'Oise.",
-      "D'importants moyens de secours ont été déployés sur place à Montataire, près de Creil.",
-      "La préfecture de l'Oise indique que l'origine de l'explosion demeure inconnue pour le moment."
+      "Vingt personnes ont été blessées, dont six grièvement, par l'explosion d'un feu de joie à Montataire, près de Creil.",
+      "D'importants moyens de secours ont été déployés tandis que l'origine de l'explosion reste indéterminée selon la préfecture de l'Oise."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le déroulement temporel et la mise en place immédiate d'une cellule de crise à Montataire.",
-    "La droite insiste sur la gravité des blessures de plusieurs victimes et sur le déploiement massif des secours face à une origine encore indéterminée."
+    "Le camp de gauche met l'accent sur l'ouverture d'une cellule de crise suite à l'explosion survenue avant minuit.",
+    "Le camp du centre met en avant le bilan précis de l'intervention avec l'engagement de plus d'une centaine de secouristes.",
+    "Le camp de droite insiste sur l'importance des secours déployés près de Creil et sur l'incertitude quant à l'origine de l'explosion."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2027-01-01T03:01:35.094Z"
+  "summarizedArticleCount": 3,
+  "summarizedAt": "2027-01-01T04:01:36.221Z"
 }

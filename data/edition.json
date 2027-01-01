@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T03:01:35.094Z",
+  "builtAt": "2027-01-01T04:01:36.221Z",
   "latestStories": [
     {
       "id": "50a1416a5188",
@@ -8,6 +8,18 @@
       "createdAt": "2027-01-01T03:01:35.094Z",
       "storyDay": "2027-01-01",
       "articles": [
+        {
+          "id": "4eb8a474fed8",
+          "outletId": "ouest-france",
+          "headline": "Au moins 20 blessés, dont six graves, dans l’Oise après l’allumage d’un feu de joie à Montataire",
+          "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2027-01-01T03:40:36.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzg1MjZlNGY4NTVkNThmMjBhOGRkYzNiNGNlMDBiZTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=889f863b9ff5f44aa934d60e26d37914d293bf6b8911f05d8fe9319221a34ce0",
+          "frontPage": true,
+          "kind": "news",
+          "section": "misc",
+          "everFrontPage": true
+        },
         {
           "id": "b413d88aa51c",
           "outletId": "le-figaro",
@@ -35,20 +47,10 @@
         }
       ],
       "topicId": "50a1416a5188",
-      "titledArticleCount": 2,
+      "titledArticleCount": 3,
       "section": "misc",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798686000000,
-          "end": 1798689600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798689600000,
           "end": 1798693200000,
@@ -278,27 +280,335 @@
             "droite": 1
           },
           "total": 2
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
         }
       ],
       "summaries": {
         "gauche": [
-          "Une vingtaine de personnes ont été blessées lors de l'allumage d'un feu de joie à Montataire.",
-          "Le drame s'est produit peu avant minuit la nuit de jeudi.",
-          "Une cellule de crise a été ouverte pour gérer la situation à la suite de l'explosion."
+          "Une explosion survenue peu avant minuit à Montataire dans l'Oise lors d'un feu de joie a blessé vingt personnes.",
+          "Une cellule de crise a été ouverte pour faire face à cet accident des festivités du Nouvel An."
+        ],
+        "centre": [
+          "Un feu de joie incontrôlé allumé lors des festivités du Nouvel an à Montataire dans l'Oise a fait au moins vingt blessés, dont six graves.",
+          "Plus d'une centaine de pompiers et policiers ont été mobilisés sur place pour secourir les victimes."
         ],
         "droite": [
-          "Vingt personnes ont été blessées, dont six se trouvent dans un état grave, après une explosion lors d'un feu de joie dans l'Oise.",
-          "D'importants moyens de secours ont été déployés sur place à Montataire, près de Creil.",
-          "La préfecture de l'Oise indique que l'origine de l'explosion demeure inconnue pour le moment."
+          "Vingt personnes ont été blessées, dont six grièvement, par l'explosion d'un feu de joie à Montataire, près de Creil.",
+          "D'importants moyens de secours ont été déployés tandis que l'origine de l'explosion reste indéterminée selon la préfecture de l'Oise."
         ]
       },
       "differences": [
-        "La gauche met l'accent sur le déroulement temporel et la mise en place immédiate d'une cellule de crise à Montataire.",
-        "La droite insiste sur la gravité des blessures de plusieurs victimes et sur le déploiement massif des secours face à une origine encore indéterminée."
+        "Le camp de gauche met l'accent sur l'ouverture d'une cellule de crise suite à l'explosion survenue avant minuit.",
+        "Le camp du centre met en avant le bilan précis de l'intervention avec l'engagement de plus d'une centaine de secouristes.",
+        "Le camp de droite insiste sur l'importance des secours déployés près de Creil et sur l'incertitude quant à l'origine de l'explosion."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 3,
+      "summarizedAt": "2027-01-01T04:01:36.221Z"
+    },
+    {
+      "id": "9eaa2043a2b4",
+      "slug": "une-commission-d-urbanisme-approuve-le-projet-de-golf-de-donald",
+      "title": "Une commission d'urbanisme approuve le projet de golf de Donald Trump à Washington",
+      "createdAt": "2027-01-01T04:01:36.221Z",
+      "storyDay": "2027-01-01",
+      "articles": [
+        {
+          "id": "91eeb9e73c71",
+          "outletId": "ouest-france",
+          "headline": "Le projet de golf haut de gamme de Donald Trump à Washington approuvé par une commission d’urbanisme",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/le-projet-de-golf-haut-de-gamme-de-donald-trump-a-washington-approuve-par-une-commission-durbanisme-5abf4802-057f-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2027-01-01T03:21:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMGIxZWVhOWM5NTAyODQ3MGVlNTMxOGFlZTg4NTVkNGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5b6800aea5bb4b0b3c12e6776318e64a7b3e7bac3e4de8bf7bb9f3e4a1496985",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "eeb010615e9d",
+          "outletId": "20-minutes",
+          "headline": "Etats-Unis : Le projet de golf haut de gamme de Trump à Washington approuvé",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272996-20270101-etats-unis-projet-golf-haut-gamme-trump-washington-approuve?at_medium=display&at_campaign=149",
+          "publishedAt": "2027-01-01T01:38:02.000Z",
+          "imageUrl": "https://img.20mn.fr/hKm4-HM0T1OqSMtIQ9pGuCk/1200x768_l-ancien-president-donald-trump-vu-en-train-de-jouer-au-golf-a-doral-en-floride-le-27-octobre-2022-les-autorites-ont-annonce-le-dimanche-15-septembre-2024-avoir-arrete-un-homme-arme-qui-voulait-assassiner-l-ancien-president-a-l-aide-d-un-fusil-d-assaut-sur-son-parcours-de-golf-de-west-palm-beach-photo-d-al-diaz-miami-herald-tns-sipa-etats-unis-55962726-chris-lafortune-2605151823",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "9eaa2043a2b4",
+      "titledArticleCount": 2,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798689600000,
+          "end": 1798693200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798693200000,
+          "end": 1798696800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798696800000,
+          "end": 1798700400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798700400000,
+          "end": 1798704000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798704000000,
+          "end": 1798707600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798707600000,
+          "end": 1798711200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798711200000,
+          "end": 1798714800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798714800000,
+          "end": 1798718400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798718400000,
+          "end": 1798722000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798722000000,
+          "end": 1798725600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798725600000,
+          "end": 1798729200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798729200000,
+          "end": 1798732800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798732800000,
+          "end": 1798736400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798736400000,
+          "end": 1798740000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798740000000,
+          "end": 1798743600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798743600000,
+          "end": 1798747200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798747200000,
+          "end": 1798750800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798750800000,
+          "end": 1798754400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798754400000,
+          "end": 1798758000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798758000000,
+          "end": 1798761600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798761600000,
+          "end": 1798765200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798765200000,
+          "end": 1798768800000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le projet de golf de Donald Trump à Washington a reçu l'approbation d'une commission publique.",
+          "Cette décision intervient malgré une décision de justice préalable et à l'approche de l'arrivée des démocrates à la tête du Congrès."
+        ],
+        "centre": [
+          "Une commission fédérale d’urbanisme a validé la transformation du parc public East Potomac en golf haut de gamme, un projet soutenu par Donald Trump."
+        ]
+      },
+      "differences": [
+        "La gauche met en perspective l'approbation du projet avec le contexte institutionnel tendu, en insistant sur le passage imminent du Congrès aux démocrates et sur l'existence d'une décision de justice contraire.",
+        "Le centre livre un compte-rendu factuel et centré sur la nature du projet d'aménagement urbain à Washington, sans s'attarder sur les implications politiques ou judiciaires."
       ],
       "promptVersion": "sum-7",
       "summarizedArticleCount": 2,
-      "summarizedAt": "2027-01-01T03:01:35.094Z"
+      "summarizedAt": "2027-01-01T04:01:36.221Z"
     },
     {
       "id": "4126e610a799",
@@ -7023,7 +7333,7 @@
           "publishedAt": "2026-12-31T16:38:02.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/31/407/0/5934/2967/644/322/60/0/685b112_ftp-1-xcrnre3gj60x-afp-e3qd4fb.jpg",
           "photoCredit": "ROMEO BOETZLE/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -12459,313 +12769,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 2,
       "summarizedAt": "2026-12-31T05:01:35.817Z"
-    },
-    {
-      "id": "602532ec321c",
-      "slug": "donald-trump-oppose-son-veto-a-une-loi-protegeant-des-sites",
-      "title": "Donald Trump oppose son veto à une loi protégeant des sites amérindiens",
-      "createdAt": "2026-12-31T04:01:42.962Z",
-      "storyDay": "2026-12-31",
-      "articles": [
-        {
-          "id": "9f9b5ab91990",
-          "outletId": "humanite",
-          "headline": "Donald Trump oppose son véto à la protection des sites amérindiens",
-          "url": "https://www.humanite.fr/monde/donald-trump/donald-trump-oppose-son-veto-a-la-protection-des-sites-amerindiens",
-          "publishedAt": "2026-12-31T14:48:34.000Z",
-          "imageUrl": "https://www.humanite.fr/wp-content/uploads/2026/12/2026-12-30T030259Z_662537310_RC20IPARSFON_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY.jpg?w=1200",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "2b24c2b39a3b",
-          "outletId": "le-parisien",
-          "headline": "Avant même le nouveau Congrès, Donald Trump use déjà de son veto, et ce sont les sites sacrés amérindiens qui en font les frais",
-          "url": "https://www.leparisien.fr/international/etats-unis/avant-meme-le-nouveau-congres-donald-trump-use-deja-de-son-veto-et-ce-sont-les-sites-sacres-amerindiens-qui-en-font-les-frais-31-12-2026-4PYS53GQPZF6LIJCA7TAQT75O4.php",
-          "publishedAt": "2026-12-31T04:01:42.962Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "d6511114557e",
-          "outletId": "le-figaro",
-          "headline": "Donald Trump oppose son veto à une loi protégeant des sites amérindiens",
-          "url": "https://www.lefigaro.fr/international/donald-trump-oppose-son-veto-a-une-loi-protegeant-des-sites-amerindiens-20261231",
-          "publishedAt": "2026-12-31T03:14:29.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2062_crop/2026/12/31/d8623897b48bbd548cd2b45e5d289da34ea461133723d00e1b888be9ed26e5dc.jpg",
-          "photoCredit": "Eric Lee / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "602532ec321c",
-      "titledArticleCount": 3,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798642800000,
-          "end": 1798646400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798646400000,
-          "end": 1798650000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798650000000,
-          "end": 1798653600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798653600000,
-          "end": 1798657200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798657200000,
-          "end": 1798660800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798660800000,
-          "end": 1798664400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798664400000,
-          "end": 1798668000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798668000000,
-          "end": 1798671600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798671600000,
-          "end": 1798675200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798675200000,
-          "end": 1798678800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798678800000,
-          "end": 1798682400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798682400000,
-          "end": 1798686000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798686000000,
-          "end": 1798689600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798689600000,
-          "end": 1798693200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798693200000,
-          "end": 1798696800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798696800000,
-          "end": 1798700400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798700400000,
-          "end": 1798704000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798704000000,
-          "end": 1798707600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798707600000,
-          "end": 1798711200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798711200000,
-          "end": 1798714800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798714800000,
-          "end": 1798718400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798718400000,
-          "end": 1798722000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798722000000,
-          "end": 1798725600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798725600000,
-          "end": 1798729200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "centre": [
-          "Donald Trump a exercé son droit de veto sur un texte de loi destiné à protéger des sites sacrés amérindiens.",
-          "Le président sortant a pris cette décision juste avant l'installation du nouveau Congrès."
-        ],
-        "droite": [
-          "Donald Trump a opposé mercredi son veto à un texte législatif visant à protéger des sites amérindiens.",
-          "Le président américain a bloqué cette mesure adoptée à l'unanimité par les deux chambres du Congrès, à l'approche de l'entrée en fonction de la nouvelle majorité démocrate."
-        ]
-      },
-      "differences": [
-        "Le centre contextualise l'usage du veto par Donald Trump à la veille du renouvellement du Congrès.",
-        "La droite met en avant le caractère unanime du vote au Congrès et l'échéance de l'arrivée de la nouvelle majorité démocrate pour souligner la portée politique du veto de Donald Trump."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 2,
-      "summarizedAt": "2026-12-31T04:01:42.962Z"
     }
   ],
   "feedStories": [
@@ -14565,6 +14568,320 @@
       "summarizedAt": "2026-12-31T23:01:42.299Z"
     },
     {
+      "id": "50a1416a5188",
+      "slug": "une-explosion-lors-d-un-feu-de-joie-blesse-vingt-personnes-dans",
+      "title": "Une explosion lors d'un feu de joie blesse vingt personnes dans l'Oise",
+      "createdAt": "2027-01-01T03:01:35.094Z",
+      "storyDay": "2027-01-01",
+      "articles": [
+        {
+          "id": "4eb8a474fed8",
+          "outletId": "ouest-france",
+          "headline": "Au moins 20 blessés, dont six graves, dans l’Oise après l’allumage d’un feu de joie à Montataire",
+          "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2027-01-01T03:40:36.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzg1MjZlNGY4NTVkNThmMjBhOGRkYzNiNGNlMDBiZTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=889f863b9ff5f44aa934d60e26d37914d293bf6b8911f05d8fe9319221a34ce0",
+          "frontPage": true,
+          "kind": "news",
+          "section": "misc",
+          "everFrontPage": true
+        },
+        {
+          "id": "b413d88aa51c",
+          "outletId": "le-figaro",
+          "headline": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
+          "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
+          "publishedAt": "2027-01-01T02:56:07.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/1936x1494_crop/2027/01/01/997a9dd388b4665fae65b06d909e859e45153744825d2ce422b6d498ae7e193d.jpg",
+          "photoCredit": "Capture d'écran / X",
+          "frontPage": true,
+          "kind": "news",
+          "section": "misc",
+          "everFrontPage": true
+        },
+        {
+          "id": "ff01277b41f7",
+          "outletId": "20-minutes",
+          "headline": "Oise : Une explosion lors d’un feu de joie fait une vingtaine de blessés",
+          "url": "https://www.20minutes.fr/faits_divers/4272998-20270101-oise-explosion-lors-feu-joie-fait-vingtaine-blesses?at_medium=display&at_campaign=149",
+          "publishedAt": "2027-01-01T02:08:50.000Z",
+          "imageUrl": "https://img.20mn.fr/vcEzZevLQdyq6ghmHI4jcyk/1200x768_photo-illustration-logo-sapeurs-pompiers-du-puy-de-dome-07allilimages-dsc-5116-credit-mourad-allili-sipa-2605061520",
+          "frontPage": true,
+          "kind": "news",
+          "section": "misc",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "50a1416a5188",
+      "titledArticleCount": 3,
+      "section": "misc",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798689600000,
+          "end": 1798693200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798693200000,
+          "end": 1798696800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798696800000,
+          "end": 1798700400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798700400000,
+          "end": 1798704000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798704000000,
+          "end": 1798707600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798707600000,
+          "end": 1798711200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798711200000,
+          "end": 1798714800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798714800000,
+          "end": 1798718400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798718400000,
+          "end": 1798722000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798722000000,
+          "end": 1798725600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798725600000,
+          "end": 1798729200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798729200000,
+          "end": 1798732800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798732800000,
+          "end": 1798736400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798736400000,
+          "end": 1798740000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798740000000,
+          "end": 1798743600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798743600000,
+          "end": 1798747200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798747200000,
+          "end": 1798750800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798750800000,
+          "end": 1798754400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798754400000,
+          "end": 1798758000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798758000000,
+          "end": 1798761600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798761600000,
+          "end": 1798765200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798765200000,
+          "end": 1798768800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 2
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Une explosion survenue peu avant minuit à Montataire dans l'Oise lors d'un feu de joie a blessé vingt personnes.",
+          "Une cellule de crise a été ouverte pour faire face à cet accident des festivités du Nouvel An."
+        ],
+        "centre": [
+          "Un feu de joie incontrôlé allumé lors des festivités du Nouvel an à Montataire dans l'Oise a fait au moins vingt blessés, dont six graves.",
+          "Plus d'une centaine de pompiers et policiers ont été mobilisés sur place pour secourir les victimes."
+        ],
+        "droite": [
+          "Vingt personnes ont été blessées, dont six grièvement, par l'explosion d'un feu de joie à Montataire, près de Creil.",
+          "D'importants moyens de secours ont été déployés tandis que l'origine de l'explosion reste indéterminée selon la préfecture de l'Oise."
+        ]
+      },
+      "differences": [
+        "Le camp de gauche met l'accent sur l'ouverture d'une cellule de crise suite à l'explosion survenue avant minuit.",
+        "Le camp du centre met en avant le bilan précis de l'intervention avec l'engagement de plus d'une centaine de secouristes.",
+        "Le camp de droite insiste sur l'importance des secours déployés près de Creil et sur l'incertitude quant à l'origine de l'explosion."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 3,
+      "summarizedAt": "2027-01-01T04:01:36.221Z"
+    },
+    {
       "id": "6e059f9666c8",
       "slug": "la-tempete-eric-perturbe-les-transports-et-apporte-de-fortes",
       "title": "La tempête Éric perturbe les transports et place 63 départements en vigilance orange",
@@ -14681,6 +14998,17 @@
           "kind": "news",
           "section": "society",
           "everFrontPage": true
+        },
+        {
+          "id": "862350e13b8d",
+          "outletId": "franceinfo",
+          "headline": "Un double carambolage fait une trentaine de blessés dont 10 graves sur l'A64 dans les Pyrénées-Atlantiques",
+          "url": "https://www.franceinfo.fr/faits-divers/accident/un-double-carambolage-fait-une-trentaine-de-blesses-dont-10-graves-sur-l-a64-dans-les-pyrenees-atlantiques_8351747.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-31T17:41:21.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/VkXOVSVI9mKI_mmd3_bMnAJ3voA/0x339:4300x2758/432x243/filters:format(jpg)/2026/12/31/6b3692df64323059804706.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
         },
         {
           "id": "6aa49f796b41",
@@ -15745,11 +16073,11 @@
           "start": 1798736400000,
           "end": 1798740000000,
           "counts": {
-            "gauche": 0,
+            "gauche": 1,
             "centre": 1,
             "droite": 1
           },
-          "total": 2
+          "total": 3
         },
         {
           "start": 1798740000000,
@@ -15875,7 +16203,7 @@
           "publishedAt": "2026-12-31T16:38:02.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/31/407/0/5934/2967/644/322/60/0/685b112_ftp-1-xcrnre3gj60x-afp-e3qd4fb.jpg",
           "photoCredit": "ROMEO BOETZLE/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
@@ -17835,53 +18163,42 @@
       "summarizedAt": "2027-01-01T02:01:27.300Z"
     },
     {
-      "id": "50a1416a5188",
-      "slug": "une-explosion-lors-d-un-feu-de-joie-blesse-vingt-personnes-dans",
-      "title": "Une explosion lors d'un feu de joie blesse vingt personnes dans l'Oise",
-      "createdAt": "2027-01-01T03:01:35.094Z",
+      "id": "9eaa2043a2b4",
+      "slug": "une-commission-d-urbanisme-approuve-le-projet-de-golf-de-donald",
+      "title": "Une commission d'urbanisme approuve le projet de golf de Donald Trump à Washington",
+      "createdAt": "2027-01-01T04:01:36.221Z",
       "storyDay": "2027-01-01",
       "articles": [
         {
-          "id": "b413d88aa51c",
-          "outletId": "le-figaro",
-          "headline": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
-          "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
-          "publishedAt": "2027-01-01T02:56:07.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/1936x1494_crop/2027/01/01/997a9dd388b4665fae65b06d909e859e45153744825d2ce422b6d498ae7e193d.jpg",
-          "photoCredit": "Capture d'écran / X",
+          "id": "91eeb9e73c71",
+          "outletId": "ouest-france",
+          "headline": "Le projet de golf haut de gamme de Donald Trump à Washington approuvé par une commission d’urbanisme",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/le-projet-de-golf-haut-de-gamme-de-donald-trump-a-washington-approuve-par-une-commission-durbanisme-5abf4802-057f-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2027-01-01T03:21:03.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMGIxZWVhOWM5NTAyODQ3MGVlNTMxOGFlZTg4NTVkNGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5b6800aea5bb4b0b3c12e6776318e64a7b3e7bac3e4de8bf7bb9f3e4a1496985",
           "frontPage": true,
           "kind": "news",
-          "section": "misc",
+          "section": "world",
           "everFrontPage": true
         },
         {
-          "id": "ff01277b41f7",
+          "id": "eeb010615e9d",
           "outletId": "20-minutes",
-          "headline": "Oise : Une explosion lors d’un feu de joie fait une vingtaine de blessés",
-          "url": "https://www.20minutes.fr/faits_divers/4272998-20270101-oise-explosion-lors-feu-joie-fait-vingtaine-blesses?at_medium=display&at_campaign=149",
-          "publishedAt": "2027-01-01T02:08:50.000Z",
-          "imageUrl": "https://img.20mn.fr/vcEzZevLQdyq6ghmHI4jcyk/1200x768_photo-illustration-logo-sapeurs-pompiers-du-puy-de-dome-07allilimages-dsc-5116-credit-mourad-allili-sipa-2605061520",
+          "headline": "Etats-Unis : Le projet de golf haut de gamme de Trump à Washington approuvé",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272996-20270101-etats-unis-projet-golf-haut-gamme-trump-washington-approuve?at_medium=display&at_campaign=149",
+          "publishedAt": "2027-01-01T01:38:02.000Z",
+          "imageUrl": "https://img.20mn.fr/hKm4-HM0T1OqSMtIQ9pGuCk/1200x768_l-ancien-president-donald-trump-vu-en-train-de-jouer-au-golf-a-doral-en-floride-le-27-octobre-2022-les-autorites-ont-annonce-le-dimanche-15-septembre-2024-avoir-arrete-un-homme-arme-qui-voulait-assassiner-l-ancien-president-a-l-aide-d-un-fusil-d-assaut-sur-son-parcours-de-golf-de-west-palm-beach-photo-d-al-diaz-miami-herald-tns-sipa-etats-unis-55962726-chris-lafortune-2605151823",
           "frontPage": true,
           "kind": "news",
-          "section": "misc",
+          "section": "world",
           "everFrontPage": true
         }
       ],
-      "topicId": "50a1416a5188",
+      "topicId": "9eaa2043a2b4",
       "titledArticleCount": 2,
-      "section": "misc",
+      "section": "world",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798686000000,
-          "end": 1798689600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798689600000,
           "end": 1798693200000,
@@ -18096,6 +18413,16 @@
           "start": 1798765200000,
           "end": 1798768800000,
           "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
             "gauche": 0,
             "centre": 0,
             "droite": 0
@@ -18103,35 +18430,32 @@
           "total": 0
         },
         {
-          "start": 1798768800000,
-          "end": 1798772400000,
+          "start": 1798772400000,
+          "end": 1798776000000,
           "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 1
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
           },
-          "total": 2
+          "total": 1
         }
       ],
       "summaries": {
         "gauche": [
-          "Une vingtaine de personnes ont été blessées lors de l'allumage d'un feu de joie à Montataire.",
-          "Le drame s'est produit peu avant minuit la nuit de jeudi.",
-          "Une cellule de crise a été ouverte pour gérer la situation à la suite de l'explosion."
+          "Le projet de golf de Donald Trump à Washington a reçu l'approbation d'une commission publique.",
+          "Cette décision intervient malgré une décision de justice préalable et à l'approche de l'arrivée des démocrates à la tête du Congrès."
         ],
-        "droite": [
-          "Vingt personnes ont été blessées, dont six se trouvent dans un état grave, après une explosion lors d'un feu de joie dans l'Oise.",
-          "D'importants moyens de secours ont été déployés sur place à Montataire, près de Creil.",
-          "La préfecture de l'Oise indique que l'origine de l'explosion demeure inconnue pour le moment."
+        "centre": [
+          "Une commission fédérale d’urbanisme a validé la transformation du parc public East Potomac en golf haut de gamme, un projet soutenu par Donald Trump."
         ]
       },
       "differences": [
-        "La gauche met l'accent sur le déroulement temporel et la mise en place immédiate d'une cellule de crise à Montataire.",
-        "La droite insiste sur la gravité des blessures de plusieurs victimes et sur le déploiement massif des secours face à une origine encore indéterminée."
+        "La gauche met en perspective l'approbation du projet avec le contexte institutionnel tendu, en insistant sur le passage imminent du Congrès aux démocrates et sur l'existence d'une décision de justice contraire.",
+        "Le centre livre un compte-rendu factuel et centré sur la nature du projet d'aménagement urbain à Washington, sans s'attarder sur les implications politiques ou judiciaires."
       ],
       "promptVersion": "sum-7",
       "summarizedArticleCount": 2,
-      "summarizedAt": "2027-01-01T03:01:35.094Z"
+      "summarizedAt": "2027-01-01T04:01:36.221Z"
     },
     {
       "id": "82b9702882ef",
@@ -23775,348 +24099,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 2,
       "summarizedAt": "2027-01-01T01:02:02.531Z"
-    },
-    {
-      "id": "4d78624c743c",
-      "slug": "une-avalanche-fait-65-morts-et-des-dizaines-de-disparus-dans-le",
-      "title": "Une avalanche fait 65 morts dans le Cachemire indien",
-      "createdAt": "2026-12-31T12:01:38.362Z",
-      "storyDay": "2026-12-31",
-      "articles": [
-        {
-          "id": "235ab56762bb",
-          "outletId": "tf1-info",
-          "headline": "Avalanche au Cachemire indien : au moins 28 morts et 60 disparus",
-          "url": "https://www.tf1info.fr/international/avalanche-au-cachemire-indien-au-moins-28-morts-et-60-disparus-2485834.html",
-          "publishedAt": "2026-12-31T17:05:01.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/720/480/avalanche-cachemire-indien-sauvetage-902ec3-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "586d37d3d726",
-          "outletId": "rfi",
-          "headline": "Inde: une avalanche dans la région du Cachemire fait de nombreux morts, des dizaines de personnes portées disparues",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261231-inde-une-avalanche-dans-la-r%C3%A9gion-du-cachemire-fait-de-nombreux-morts-des-dizaines-de-personnes-port%C3%A9es-disparues",
-          "publishedAt": "2026-12-31T15:44:38.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/0d8ea742-0531-11f2-b606-dda51d11c6f2/w:1024/p:16x9/2026-12-31T095949Z-165608527-RC2XIPAQD297-RTRMADP-3-ASIA-WEATHER-INDIA.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "0bf687849248",
-          "outletId": "france-24",
-          "headline": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire",
-          "publishedAt": "2026-12-31T15:16:30.000Z",
-          "imageUrl": "https://s.france24.com/media/display/a80832dc-052e-11f2-9063-dda51d11c6f2/w:1024/p:16x9/Screenshot-2026-12-31-162656.png",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "4371e1068c98",
-          "outletId": "bfmtv",
-          "headline": "Une avalanche fait au moins 60 morts dans le Cachemire indien",
-          "url": "https://www.bfmtv.com/international/asie/inde/video-une-avalanche-fait-au-moins-60-morts-dans-le-cachemire-indien_VN-202612310316.html",
-          "publishedAt": "2026-12-31T11:59:14.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dO9VgOJmy15i1qaF6bQGgrnKl9s=/0x0:1280x720/800x0/images/Une-avalanche-fait-au-moins-60-morts-dans-le-Cachemire-indien-2409140.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "807ff85608a2",
-          "outletId": "le-monde",
-          "headline": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
-          "publishedAt": "2026-12-31T11:47:02.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/31/223/0/3578/1789/644/322/60/0/c2ab86a_ftp-1-cuj5bc1cpoqt-2026-12-31t095947z-1581180658-rc2xipauudlf-rtrmadp-3-asia-weather-india.JPG",
-          "photoCredit": "INDIAN ARMY VIA REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "dc82200cc996",
-          "outletId": "la-croix",
-          "headline": "Cachemire indien : 28 morts et plus de 60 disparus dans une avalanche",
-          "url": "https://www.la-croix.com/international/cachemire-indien-28-morts-et-plus-de-60-disparus-dans-une-avalanche-20261231",
-          "publishedAt": "2026-12-31T11:20:07.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2026/12/31/2625409-des-hommes-deblayent-la-neige-dans-la-capitale-d-e.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        }
-      ],
-      "topicId": "4d78624c743c",
-      "titledArticleCount": 5,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798653600000,
-          "end": 1798657200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798657200000,
-          "end": 1798660800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798660800000,
-          "end": 1798664400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798664400000,
-          "end": 1798668000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798668000000,
-          "end": 1798671600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798671600000,
-          "end": 1798675200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798675200000,
-          "end": 1798678800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798678800000,
-          "end": 1798682400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798682400000,
-          "end": 1798686000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798686000000,
-          "end": 1798689600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798689600000,
-          "end": 1798693200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798693200000,
-          "end": 1798696800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798696800000,
-          "end": 1798700400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798700400000,
-          "end": 1798704000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798704000000,
-          "end": 1798707600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798707600000,
-          "end": 1798711200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798711200000,
-          "end": 1798714800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798714800000,
-          "end": 1798718400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 3
-        },
-        {
-          "start": 1798718400000,
-          "end": 1798722000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798722000000,
-          "end": 1798725600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798725600000,
-          "end": 1798729200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798729200000,
-          "end": 1798732800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1798732800000,
-          "end": 1798736400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798736400000,
-          "end": 1798740000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le Monde indique qu'une avalanche dans le Cachemire a provoqué la mort d'au moins 65 personnes selon le ministre des sciences indien.",
-          "Le quotidien précise que la catastrophe a frappé un village dès le dimanche, mais qu'une coupure des communications a retardé l'alerte des autorités.",
-          "La région est affectée par une tempête hivernale intense qui avait déjà entraîné 30 décès."
-        ],
-        "centre": [
-          "Plusieurs médias rapportent qu'une avalanche dans le village de Gurez, au Cachemire indien, a fait entre 28 et 65 morts selon les bilans.",
-          "Des dizaines de personnes restent portées disparues suite à cet événement dramatique.",
-          "La zone subit sa pire tempête hivernale depuis plus de cinquante ans, marquée par d'importantes chutes de neige."
-        ]
-      },
-      "differences": [
-        "Le Monde adopte un angle centré sur le bilan humain le plus lourd et l'origine institutionnelle des chiffres tout en mettant en lumière le problème logistique de la coupure des communications.",
-        "Les médias du centre se focalisent sur la confirmation d'un bilan variable et soulignent l'ampleur historique de la tempête hivernale frappant la région."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2026-12-31T16:01:42.867Z"
     }
   ],
   "stories": [
@@ -25163,6 +25145,17 @@
           "kind": "news",
           "section": "society",
           "everFrontPage": true
+        },
+        {
+          "id": "862350e13b8d",
+          "outletId": "franceinfo",
+          "headline": "Un double carambolage fait une trentaine de blessés dont 10 graves sur l'A64 dans les Pyrénées-Atlantiques",
+          "url": "https://www.franceinfo.fr/faits-divers/accident/un-double-carambolage-fait-une-trentaine-de-blesses-dont-10-graves-sur-l-a64-dans-les-pyrenees-atlantiques_8351747.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2026-12-31T17:41:21.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/VkXOVSVI9mKI_mmd3_bMnAJ3voA/0x339:4300x2758/432x243/filters:format(jpg)/2026/12/31/6b3692df64323059804706.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
         },
         {
           "id": "6aa49f796b41",
@@ -26227,11 +26220,11 @@
           "start": 1798736400000,
           "end": 1798740000000,
           "counts": {
-            "gauche": 0,
+            "gauche": 1,
             "centre": 1,
             "droite": 1
           },
-          "total": 2
+          "total": 3
         },
         {
           "start": 1798740000000,
@@ -27409,7 +27402,7 @@
           "publishedAt": "2026-12-31T16:38:02.000Z",
           "imageUrl": "https://img.lemde.fr/2026/12/31/407/0/5934/2967/644/322/60/0/685b112_ftp-1-xcrnre3gj60x-afp-e3qd4fb.jpg",
           "photoCredit": "ROMEO BOETZLE/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "misc",
           "everFrontPage": true
