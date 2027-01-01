@@ -6,6 +6,17 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "e4f2dd46f71f",
+      "outletId": "bfmtv",
+      "headline": "Cyberattaques: Sébastien Lecornu présidera une cellule interministérielle de crise lundi matin",
+      "url": "https://www.bfmtv.com/police-justice/cyberattaques-sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-lundi-matin_AD-202701010179.html",
+      "publishedAt": "2027-01-01T09:59:51.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/NTTKkp_mwJ_hxqObOLNZ82hiU_U=/0x4:2048x1156/800x0/images/Sebastien-Lecornu-le-10-septembre-2026-a-l-Elysee-2351827.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "698b9610c45c",
       "outletId": "la-croix",
       "headline": "Cyberattaques : Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
@@ -259,30 +270,10 @@
     }
   ],
   "topicId": "dcfd46914655",
-  "titledArticleCount": 18,
+  "titledArticleCount": 23,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798704000000,
-      "end": 1798707600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798707600000,
-      "end": 1798711200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798711200000,
       "end": 1798714800000,
@@ -502,31 +493,51 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798790400000,
+      "end": 1798794000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798794000000,
+      "end": 1798797600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Une série de cyberattaques et de vols de données a touché plusieurs administrations, dont l’Assemblée nationale et Parcoursup, entre Noël et le Nouvel An.",
-      "Le parquet de Paris enquête sur ces intrusions tandis que le pirate 0xRuby revendique l'accès aux systèmes de deux ministères.",
-      "La ministre du Numérique, Anne Le Hénanff, défend l'action du gouvernement Lecornu en affirmant que l'État n'est pas dépassé."
+      "Le parquet de Paris regroupe les enquêtes après une série de cyberattaques menées contre l'Assemblée nationale, le cadastre, Parcoursup et l'ANTS par le pirate 0xRuby.",
+      "Le gouvernement assure que l'État n'est pas dépassé par cette vague de piratages massifs qui touche également des services privés et des collectivités locales.",
+      "Le Premier ministre Sébastien Lecornu annonce la tenue d'une réunion de crise interministérielle lundi matin et demande à l'Anssi de réévaluer la sécurité du vote électronique."
     ],
     "centre": [
-      "Le parquet de Paris soupçonne un même acteur malveillant, le hacker 0xRuby, d’être à l’origine des cyberattaques contre l’Assemblée nationale, Parcoursup, le cadastre et l’ANTS.",
-      "Les investigations portant sur ces piratages de sites publics ont été regroupées en une seule enquête confiée à l'Ofac.",
-      "Sébastien Lecornu présidera une cellule interministérielle de crise pour faire face à cette vague de piratages."
+      "Une cellule interministérielle de crise sera présidée lundi matin par Sébastien Lecornu suite à des cyberattaques d'une ampleur sans précédent visant les services publics.",
+      "Les investigations de l'Office anti-cybercriminalité ciblent un même acteur malveillant, le pirate 0xRuby, qui revendique des intrusions dans deux grands ministères.",
+      "Plusieurs portails administratifs et gouvernementaux ont été suspendus temporairement par mesure de précaution pour corriger les failles informatiques."
     ],
     "droite": [
-      "Sébastien Lecornu présidera une cellule interministérielle de crise face à la multiplication des cyberattaques visant les services publics.",
-      "Le premier ministre a demandé à l’Anssi de réévaluer la sécurité du vote électronique en vue des prochaines échéances électorales.",
-      "Le parquet de Paris privilégie la piste d’un unique acteur malveillant, surnommé 0xRuby, après les piratages de l'Assemblée nationale, de Parcoursup et du cadastre."
+      "Le Premier ministre Sébastien Lecornu présidera une cellule interministérielle de crise lundi à la suite d'une semaine noire marquée par des intrusions informatiques en série.",
+      "Le parquet de Paris privilégie la piste d'un hacker unique, désigné sous le pseudonyme 0xRuby et déjà mis en cause pour le piratage de l'Assemblée nationale et de Parcoursup.",
+      "L'exécutif demande à l'Anssi de réexaminer la sécurité du vote électronique en vue des prochaines échéances électorales face à la faiblesse des défenses publiques."
     ]
   },
   "differences": [
-    "La gauche insiste sur l'ampleur des vols de données et des piratages en série fin décembre tout en rapportant la défense du gouvernement par la ministre du Numérique.",
-    "Le centre focalise son traitement sur les avancées de l'enquête judiciaire menée par le parquet de Paris et l'identification du hacker 0xRuby.",
-    "La droite met en avant la réponse politique et sécuritaire de l'exécutif, soulignant la convocation d'une cellule de crise par Sébastien Lecornu et les consignes données sur le vote électronique."
+    "La gauche insiste sur la vulnérabilité des données personnelles dérobées et met en avant la défense de la ministre du Numérique affirmant que l'État n'est pas dépassé.",
+    "Le centre privilégie un suivi factuel et institutionnel des mesures prises par l'exécutif, insistant sur la coordination des services de police et la suspension temporaire des sites.",
+    "La droite qualifie l'événement de semaine noire pour les services publics et met l'accent sur la faiblesse des défenses de l'État et la sécurité du futur vote électronique."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 18,
-  "summarizedAt": "2027-01-01T00:01:36.840Z"
+  "summarizedArticleCount": 23,
+  "summarizedAt": "2027-01-01T10:01:20.461Z"
 }
