@@ -6,6 +6,17 @@
   "storyDay": "2027-01-01",
   "articles": [
     {
+      "id": "036260854cb3",
+      "outletId": "le-parisien",
+      "headline": "Six blessés graves dans l’explosion à Montataire : c’est quoi cette tradition des feux de joie qui devait être la dernière dans la commune ?",
+      "url": "https://www.leparisien.fr/faits-divers/six-blesses-graves-dans-lexplosion-a-montataire-cest-quoi-cette-tradition-des-feux-de-joie-qui-devait-etre-la-derniere-dans-la-commune-01-01-2027-KI5JWCAM2NCX7NVIPA4LWTEAH4.php",
+      "publishedAt": "2027-01-01T12:01:55.945Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "333e8cf86437",
       "outletId": "tf1-info",
       "headline": "Feu de joie, explosion, nombreux blessés... que s'est-il passé lors du réveillon du Nouvel An dans l'Oise ?",
@@ -34,7 +45,7 @@
       "url": "https://www.ouest-france.fr/societe/faits-divers/blesses-immeubles-endommages-ce-que-lon-sait-apres-lexplosion-dun-feu-de-joie-pour-le-nouvel-an-dans-loise-66f889ac-05b2-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2027-01-01T10:34:48.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNTQ4Mjg2MzQyYmE4ZjE3M2I5NDM5Y2ZmOWJhNGIxYzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0516b602e95472889db226f4a79944439af4a6d3e39f76970b4c27a11e6ae77a",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -228,16 +239,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798718400000,
-      "end": 1798722000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798722000000,
       "end": 1798725600000,
@@ -465,6 +466,16 @@
         "gauche": 0,
         "centre": 0,
         "droite": 1
+      },
+      "total": 1
+    },
+    {
+      "start": 1798804800000,
+      "end": 1798808400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
       },
       "total": 1
     }

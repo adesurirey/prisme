@@ -6,6 +6,29 @@
   "storyDay": "2026-12-29",
   "articles": [
     {
+      "id": "4e40a3609d27",
+      "outletId": "le-monde",
+      "headline": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+      "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
+      "publishedAt": "2027-01-01T10:19:12.000Z",
+      "imageUrl": "https://img.lemde.fr/2027/01/01/1377/0/6424/3212/644/322/60/0/0b933f5_upload-1-cngne1dxzofm-sitararajh-lemonde-4.jpg",
+      "photoCredit": "SITARA CELINA RAJH POUR « LE MONDE »",
+      "frontPage": true,
+      "kind": "live",
+      "section": "world",
+      "everFrontPage": true
+    },
+    {
+      "id": "aa7ad6895a04",
+      "outletId": "lobs",
+      "headline": "Guerre en Ukraine : frappes de drones russes, six Ukrainiens tués… La fragile trêve du Nouvel An",
+      "url": "https://www.nouvelobs.com/monde/20270101.OBS351182/guerre-en-ukraine-frappes-de-drones-russes-six-ukrainiens-tues-la-fragile-treve-du-nouvel-an.html",
+      "publishedAt": "2027-01-01T10:02:23.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "472f7ab4f316",
       "outletId": "la-croix",
       "headline": "Guerre en Ukraine : six civils tués pendant la trêve ; le front figé en 2026",
@@ -116,7 +139,7 @@
       "url": "https://www.20minutes.fr/monde/ukraine/4272949-20261231-guerre-ukraine-treve-globalement-respectee-ukrainiens-redoutent-frappes?at_medium=display&at_campaign=149",
       "publishedAt": "2026-12-31T18:07:32.000Z",
       "imageUrl": "https://img.20mn.fr/AkoIXlU1TpOAKZj5y3p1vik/1200x768_russie-region-de-moscou-31-decembre-2026-des-militaires-sortent-d-un-avion-apres-un-echange-de-prisonniers-de-guerre-entre-la-russie-et-l-ukraine-image-de-credit-vladimir-gerdo-tass-via-zuma-press-20261231-zaa-t113-174-zeus-2612311809",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -464,11 +487,11 @@
       "start": 1798758000000,
       "end": 1798844400000,
       "counts": {
-        "gauche": 2,
+        "gauche": 4,
         "centre": 4,
         "droite": 1
       },
-      "total": 7
+      "total": 9
     }
   ],
   "summaries": {

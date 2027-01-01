@@ -6,6 +6,17 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "6b1feeeb8d85",
+      "outletId": "rfi",
+      "headline": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
+      "url": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique",
+      "publishedAt": "2027-01-01T10:15:47.000Z",
+      "imageUrl": "https://s.rfi.fr/media/display/d1210a58-e766-11f1-ad05-13439ca2fe89/w:1024/p:16x9/000-D8CW322.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "bf4c7e214af5",
       "outletId": "20-minutes",
       "headline": "Les derniers vœux d’Emmanuel Macron suivis par 9,5 millions de téléspectateurs",
@@ -108,6 +119,17 @@
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
+    },
+    {
+      "id": "fa0f1303f957",
+      "outletId": "europe-1",
+      "headline": "Vœux d'Emmanuel Macron : «Je l'ai trouvé très dans l'autosatisfaction», confie Xavier Melki",
+      "url": "https://www.europe1.fr/politique/voeux-demmanuel-macron-je-lai-trouve-tres-dans-lautosatisfaction-confie-xavier-melki-1267051?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2027-01-01T07:46:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2027/01/01/08/untitled_3_6b375af7066b0.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
     },
     {
       "id": "4d52228c3f97",
@@ -967,9 +989,9 @@
       "counts": {
         "gauche": 0,
         "centre": 0,
-        "droite": 0
+        "droite": 1
       },
-      "total": 0
+      "total": 1
     },
     {
       "start": 1798790400000,
@@ -996,10 +1018,10 @@
       "end": 1798801200000,
       "counts": {
         "gauche": 1,
-        "centre": 1,
+        "centre": 2,
         "droite": 1
       },
-      "total": 3
+      "total": 4
     }
   ],
   "summaries": {

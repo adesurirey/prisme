@@ -6,6 +6,17 @@
   "storyDay": "2027-01-01",
   "articles": [
     {
+      "id": "20522bc48a58",
+      "outletId": "le-parisien",
+      "headline": "« Un cap a été franchi » : les ventes de voitures neuves ont bondi de 6,55 % en 2026, portées par l’électrique",
+      "url": "https://www.leparisien.fr/automobile/un-cap-a-ete-franchi-les-ventes-de-voitures-neuves-ont-bondi-de-655-en-2026-portees-par-lelectrique-01-01-2027-GJEAA5GEV5AFDCLBOQVORCQUCI.php",
+      "publishedAt": "2027-01-01T12:01:55.945Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "economy"
+    },
+    {
       "id": "60d5c6d7d994",
       "outletId": "bfmtv",
       "headline": "L'électrique relance le marché automobile français: après plusieurs années de recul, les ventes de voitures neuves bondissent de 6,55% en France en 2026",
@@ -23,7 +34,7 @@
       "url": "https://www.ouest-france.fr/economie/automobile/la-vente-de-voitures-neuves-rebondit-en-2026-en-france-lelectrique-represente-desormais-un-tiers-des-immatriculations-752a7a96-05c4-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2027-01-01T09:55:29.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYTY2NzBjZDU0OTdiMDQzNTVlMDZkNDMyOWFjNzdlYjM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8d055299a89c7f45916223a2453da4f7b08631646df0b10658334f121cab6e2a",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
@@ -76,30 +87,10 @@
     }
   ],
   "topicId": "fa75727afcd9",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "economy",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798714800000,
-      "end": 1798718400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798718400000,
-      "end": 1798722000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798722000000,
       "end": 1798725600000,
@@ -319,25 +310,45 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798801200000,
+      "end": 1798804800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798804800000,
+      "end": 1798808400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "centre": [
-      "Les ventes de voitures neuves en France ont augmenté de 6,55 % en 2026, atteignant environ 1,7 million d'immatriculations.",
-      "Le rebond du marché est soutenu par la popularité croissante des véhicules électriques, qui constituent désormais environ un tiers des nouvelles immatriculations.",
-      "La dynamique du secteur profite particulièrement aux constructeurs chinois selon TF1 Info."
+      "Le marché français des voitures neuves a progressé de 6,55 % en 2026, atteignant environ 1,7 million de véhicules immatriculés.",
+      "Cette hausse met fin à plusieurs années de recul et s'explique principalement par le dynamisme des ventes de véhicules électriques.",
+      "Les voitures électriques représentent désormais un tiers des nouvelles immatriculations en France."
     ],
     "droite": [
-      "La Plateforme automobile a recensé 1.739.059 immatriculations de voitures particulières en 2026 en France, en hausse de 6,55 % par rapport à l'année précédente.",
-      "Les véhicules électriques ont représenté 34,9 % des ventes en 2026, se trouvant derrière les hybrides qui atteignent 47,2 %.",
-      "Les immatriculations du mois de décembre ont connu une forte hausse de 18,3 % pour atteindre 204.597 unités, et cette reprise profite davantage aux constructeurs étrangers qu'européens."
+      "Les immatriculations de voitures neuves ont progressé de 6,55 % en France en 2026, totalisant 1.739.059 unités contre 1.632.140 en 2025 selon la Plateforme automobile.",
+      "Ce rebond est soutenu par une forte hausse des ventes en décembre et par l'essor des véhicules électriques, qui représentent 34,9 % des immatriculations derrière les hybrides à 47,2 %.",
+      "Les médias soulignent que cette dynamique profite davantage aux constructeurs étrangers qu'aux constructeurs européens dans un contexte marqué par la flambée des prix des carburants."
     ]
   },
   "differences": [
-    "Le centre met en avant la reprise globale du marché automobile français et la progression notable de l'électrique à travers une approche synthétique.",
-    "La droite détaille précisément les volumes chiffrés de la Plateforme automobile, met en perspective la part des hybrides face aux électriques et insiste sur l'avantage tiré par les constructeurs étrangers dans un contexte de flambée des prix des carburants."
+    "Les médias du centre se focalisent sur la reprise globale du marché automobile après des années de baisse, en mettant en avant la part importante atteinte par les véhicules électriques.",
+    "Les médias de droite adoptent une approche plus technique et détaillée en publiant les chiffres exacts de la Plateforme automobile, les parts de marché des différentes motorisations et en soulignant que le rebond profite principalement aux constructeurs étrangers."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2027-01-01T10:01:20.461Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2027-01-01T12:01:55.945Z"
 }
