@@ -6,6 +6,17 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "04a03a41b72e",
+      "outletId": "le-parisien",
+      "headline": "« Je m’en veux de n’être brûlée qu’à 30 % » : les victimes du drame de Crans-Montana entre culpabilité et exigence de justice",
+      "url": "https://www.leparisien.fr/faits-divers/je-men-veux-de-netre-brulee-qua-30-les-victimes-du-drame-de-crans-montana-entre-culpabilite-et-exigence-de-justice-01-01-2027-7M55IZFCZJFUJOTBNGRT4TFDOM.php",
+      "publishedAt": "2027-01-01T15:01:38.613Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "3f940408d3c5",
       "outletId": "tf1-info",
       "headline": "L'émotion à Crans-Montana",
@@ -314,7 +325,7 @@
       "publishedAt": "2027-01-01T09:15:16.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2027/01/01/6ae03fe6e9a2cae1261fc489f7bfca65f7d3e197a575886d0165216c75fa6104.jpg",
       "photoCredit": "Figaro Live",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -393,7 +404,7 @@
       "publishedAt": "2027-01-01T06:50:28.000Z",
       "imageUrl": "https://img.lemde.fr/2027/01/01/528/0/6340/3170/644/322/60/0/634c29e_ftp-1-eihjon06vix2-8ae9fec1ae7b4a7ab2f20fba97f9a2b2-0-0567385d732b41009fbea85c3f1582f6.jpg",
       "photoCredit": "JEAN-CHRISTOPHE BOTT/JEAN-CHRISTOPHE BOTT/KEYSTONE VIA AP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -599,7 +610,7 @@
       "publishedAt": "2026-12-31T15:06:08.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/31/bb4bf8e07ccb19c9c6bfeb5c5070a2a46a4b0f70f28fbd6d31ea0c7929837742.jpg",
       "photoCredit": "Denis Balibouse / REUTERS, Maxime Schmid / AFP, 3D et montage Le Figaro",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -1253,6 +1264,26 @@
         "droite": 3
       },
       "total": 3
+    },
+    {
+      "start": 1798812000000,
+      "end": 1798815600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798815600000,
+      "end": 1798819200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {

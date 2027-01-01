@@ -6,6 +6,30 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "6312e190d797",
+      "outletId": "ouest-france",
+      "headline": "Tempête Éric. « Nous avons 8 cm d’eau dans le garage à cause de la pluie » : des sous-sols inondés, sept maisons touchées dans cette commune",
+      "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-nous-avons-8-cm-deau-dans-le-garage-a-cause-de-la-pluie-des-sous-sols-inondes-sept-maisons-touchees-dans-cette-commune-0634857a-05ef-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2027-01-01T14:49:25.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzUwNzY1NDcwOTM1OTdiM2Q4MTJjMTJmYzFkM2M3MzA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9eeb74a152c33f264d48f47c76cdd371c5c4678f0873e85cf61d03d48f57731f",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
+      "id": "5de608269657",
+      "outletId": "ouest-france",
+      "headline": "EN IMAGES. Rafales de vent, mer forte… La tempête Éric souffle sur la France et sa côte Atlantique ce vendredi 1er janvier",
+      "url": "https://www.ouest-france.fr/meteo/tempete/en-images-rafales-de-vent-mer-forte-la-tempete-eric-souffle-sur-la-france-et-sa-cote-atlantique-ce-vendredi-1er-janvier-fb278e16-05df-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2027-01-01T14:47:21.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxODJjYTI1MzIyMTZkZjU1YjgyMTMzMTUyNjY4MWNmZmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c16a3588f4a34f57ee41c31571f2853761a728a5bca3134410eb213b49099fcc",
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
+    },
+    {
       "id": "4fa5fdbd24fe",
       "outletId": "le-parisien",
       "headline": "Tempête Éric : vent, pluie… Pourquoi une si grande partie du pays est touchée",
@@ -26,6 +50,17 @@
       "datedAtCollection": true,
       "kind": "news",
       "section": "other"
+    },
+    {
+      "id": "719f14386c28",
+      "outletId": "bfmtv",
+      "headline": "Toiture arrachée, fortes vagues... Les images de la tempête Éric qui balaie la France",
+      "url": "https://www.bfmtv.com/meteo/intemperies/toiture-arrachee-fortes-vagues-les-images-de-la-tempete-eric-qui-balaie-la-france_AV-202701010244.html",
+      "publishedAt": "2027-01-01T14:01:13.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XAO19AAHxKncrxj7yJ4WX650QCU=/0x106:2048x1258/800x0/images/Les-vagues-provoquees-par-la-tempete-Eric-a-Granville-le-1er-janvier-2027-2409475.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
     },
     {
       "id": "fb98935b67cb",
@@ -103,7 +138,7 @@
       "url": "https://www.ouest-france.fr/sport/rugby/rugby-club-vannes/rc-vannes-avec-la-tempete-eric-le-depart-des-vannetais-pour-le-match-de-top-14-a-clermont-se-complique-12353676-05db-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2027-01-01T12:52:30.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxOWY2Yzc2MzM1YmZiZDQ0OTQxMjZlMmEyNDY3Yjc2NzE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8655dd2998993329cdaf43d68c8b1ce9a69ba7588f5404eb56b83aa659e88991",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "sport",
       "everFrontPage": true
@@ -215,7 +250,7 @@
       "publishedAt": "2027-01-01T11:33:59.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2027/01/01/493c12a94b71b74534c65bbc2c86f159383b6a0ae0d0ba114f2c6b2a8c93806c.jpg",
       "photoCredit": "OceanProd / ADOBE STOCK",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "economy",
       "everFrontPage": true
@@ -2025,10 +2060,10 @@
       "end": 1798815600000,
       "counts": {
         "gauche": 0,
-        "centre": 2,
+        "centre": 5,
         "droite": 0
       },
-      "total": 2
+      "total": 5
     }
   ],
   "summaries": {
