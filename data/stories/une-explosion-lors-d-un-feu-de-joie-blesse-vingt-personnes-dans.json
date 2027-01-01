@@ -6,6 +6,17 @@
   "storyDay": "2027-01-01",
   "articles": [
     {
+      "id": "34980e26d49b",
+      "outletId": "tf1-info",
+      "headline": "Vingt blessés dans l'explosion d'un feu de joie : les images impressionnantes des dégâts à Montataire",
+      "url": "https://www.tf1info.fr/justice-faits-divers/reportage-les-images-impressionnantes-des-degats-apres-l-explosion-d-un-feu-de-joie-qui-a-fait-20-blesses-a-montataire-dans-l-oise-2485971.html",
+      "publishedAt": "2027-01-01T15:27:02.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/960/540/montataire-oise-explosion-jta-f72862-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
       "id": "a7d9cb05457d",
       "outletId": "tf1-info",
       "headline": "Explosion lors d'un feu de joie du Nouvel An dans l'Oise : retour sur une tradition qui perdure depuis 50 ans dans ce quartier de Montataire",
@@ -34,6 +45,17 @@
       "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-explosion-d-un-feu-de-joie-des-blesses-et-des-immeubles-touches-90020-2485972.html",
       "publishedAt": "2027-01-01T13:15:17.000Z",
       "imageUrl": "https://photos.tf1info.fr/images/1024/576/explosion-d-un-feu-de-joie-des-blesses-et-des-immeubles-touches-017500-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "86257e2d059a",
+      "outletId": "franceinfo",
+      "headline": "\"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
+      "url": "https://www.franceinfo.fr/faits-divers/accident/reportage-on-aurait-dit-une-bombe-dans-l-oise-les-habitants-de-montataire-choques-apres-l-explosion-durant-un-traditionnel-feu-du-nouvel-an_8352413.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2027-01-01T13:13:07.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/N-vXkQDR1e41hEtPPlWq5Ul-9DQ/0x1:1196x673/432x243/filters:format(jpg)/2027/01/01/6b37ab0ec4096068304454.jpg",
       "frontPage": false,
       "kind": "news",
       "section": "misc"
@@ -283,7 +305,7 @@
       "url": "https://www.20minutes.fr/faits_divers/4272998-20270101-oise-explosion-lors-feu-joie-fait-vingtaine-blesses?at_medium=display&at_campaign=149",
       "publishedAt": "2027-01-01T02:08:50.000Z",
       "imageUrl": "https://img.20mn.fr/vcEzZevLQdyq6ghmHI4jcyk/1200x768_photo-illustration-logo-sapeurs-pompiers-du-puy-de-dome-07allilimages-dsc-5116-credit-mourad-allili-sipa-2605061520",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "misc",
       "everFrontPage": true
@@ -294,16 +316,6 @@
   "section": "misc",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798729200000,
-      "end": 1798732800000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798732800000,
       "end": 1798736400000,
@@ -518,11 +530,11 @@
       "start": 1798808400000,
       "end": 1798812000000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 1
       },
-      "total": 2
+      "total": 3
     },
     {
       "start": 1798812000000,
@@ -533,6 +545,16 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798815600000,
+      "end": 1798819200000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 1
+      },
+      "total": 1
     }
   ],
   "summaries": {

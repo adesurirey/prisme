@@ -1,10 +1,20 @@
 {
   "id": "aad5a6780870",
   "slug": "des-hackeurs-piratent-le-site-de-la-ville-de-bourges-et",
-  "title": "Le site de la ville de Bourges subit une cyberattaque et le hacker interpelle Laurent Nuñez",
+  "title": "Le site de la ville de Bourges subit une cyberattaque et le hacker 0xRuby interpelle Laurent Nuñez",
   "createdAt": "2027-01-01T08:01:31.693Z",
   "storyDay": "2027-01-01",
   "articles": [
+    {
+      "id": "980bd135c02b",
+      "outletId": "liberation",
+      "headline": "«Salut Laurent Nuñez, c’est ici que tu as grandi ?» : le pirate à l’origine des attaques sur des sites gouvernementaux hacke celui de la ville de Bourges",
+      "url": "https://www.liberation.fr/economie/economie-numerique/salut-laurent-nunez-cest-ici-que-tu-as-grandi-le-pirate-a-lorigine-des-attaques-sur-des-sites-gouvernementaux-hacke-celui-de-la-ville-de-bourges-20270101_VXQZWU5SV5DELM4FY4CLZBJLK4/",
+      "publishedAt": "2027-01-01T15:18:34.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "d8afb8368ff7",
       "outletId": "le-parisien",
@@ -78,7 +88,7 @@
     }
   ],
   "topicId": "dcfd46914655",
-  "titledArticleCount": 5,
+  "titledArticleCount": 7,
   "section": "politics",
   "everInEdition": true,
   "activity": [
@@ -316,29 +326,30 @@
       "start": 1798815600000,
       "end": 1798819200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "gauche": [
-      "Le site internet de la ville de Bourges a été la cible d'une cyberattaque revendiquée par le pirate 0xRuby.",
-      "Le hacker a affiché un message provocateur interpellant directement le ministre de l'Intérieur Laurent Nuñez.",
-      "Le parquet de Paris soupçonne cet auteur d'être responsable d'une série d'attaques similaires contre des infrastructures gouvernementales."
+      "Le site internet de la ville de Bourges a été la cible d'une cyberattaque perpétrée par le pirate 0xRuby.",
+      "Le hacker a affiché un message provocateur s'adressant directement au ministre de l'Intérieur Laurent Nuñez.",
+      "Cette action s'inscrit dans une série de piratages visant des infrastructures étatiques comme l'Assemblée nationale ou Parcoursup."
     ],
     "centre": [
-      "La page d'accueil de la commune de Bourges a affiché une interpellation directe à l'attention de Laurent Nuñez.",
-      "Le ministre de l'Intérieur a répondu à cette action malveillante menée par le même pirate visé par les enquêtes sur les récents piratages de sites officiels."
+      "Le site municipal de Bourges a subi un piratage informatique revendiqué par le hacker 0xRuby.",
+      "Le ministre de l'Intérieur Laurent Nuñez a été personnellement interpellé par un message affiché sur la page d'accueil.",
+      "Les autorités enquêtent sur ce pirate informatique déjà suspecté d'être à l'origine d'une vague d'attaques contre plusieurs services de l'État."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur le profil judiciaire du hacker et sa mise en cause préalable par la justice pour des actes similaires.",
-    "Le centre privilégie la dimension théâtrale de la provocation en reprenant en titre la citation directe adressée au ministre de l'Intérieur."
+    "La gauche insiste particulièrement sur le parcours politique de Laurent Nuñez en rappelant ses attaches locales à Bourges pour souligner la portée symbolique de l'attaque.",
+    "Le centre privilégie une approche centrée sur le profil du hacker 0xRuby et l'analyse de sa méthode pour défier les services de l'État."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 5,
-  "summarizedAt": "2027-01-01T14:01:26.616Z"
+  "summarizedArticleCount": 7,
+  "summarizedAt": "2027-01-01T16:01:34.934Z"
 }
