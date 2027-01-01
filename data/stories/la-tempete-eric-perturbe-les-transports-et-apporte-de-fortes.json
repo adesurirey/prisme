@@ -6,6 +6,51 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "115994347557",
+      "outletId": "liberation",
+      "headline": "EN DIRECT – Tempête Eric : la France balayée par des vents violents, 64 départements en vigilance orange",
+      "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
+      "publishedAt": "2027-01-01T07:52:51.000Z",
+      "frontPage": false,
+      "kind": "live",
+      "section": "science"
+    },
+    {
+      "id": "49901a594d11",
+      "outletId": "la-croix",
+      "headline": "Tempête Éric : des vents violents balaient la France ; 64 départements en vigilance orange",
+      "url": "https://www.la-croix.com/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-l-an-20261231",
+      "publishedAt": "2027-01-01T07:49:32.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2026/12/31/2625576-des-passants-devant-une-mer-agitee-a-l-arrivee-de-.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "61fff8abc583",
+      "outletId": "20-minutes",
+      "headline": "Vents violents, fortes pluies, neige… La tempête Eric s’abat sur la France",
+      "url": "https://www.20minutes.fr/societe/4273008-20270101-vents-violents-fortes-pluies-neige-tempete-eric-abat-france?at_medium=display&at_campaign=149",
+      "publishedAt": "2027-01-01T07:39:24.000Z",
+      "imageUrl": "https://img.20mn.fr/InQl4SBMTJC5CteU_7VKTik/1200x768_un-pieton-tente-de-securiser-un-parapluie-alors-qu-il-marche-sous-la-pluie-et-le-vent-alors-qu-une-tempete-du-nord-est-arrive-le-lundi-28-decembre-2026-a-new-york-le-nord-est-frappe-les-trois-etats-avec-de-fortes-pluies-des-vents-violents-et-des-inondations-cotieres-les-pluies-s-intensifieront-et-resteront-fortes-jusqu-a-midi-et-jusque-tard-dans-l-apres-midi-photo-de-john-angelillo-upi-photo-via-newscom-upi-photos-three187083-upi-newscom-sipa-2612281628",
+      "frontPage": true,
+      "kind": "news",
+      "section": "science",
+      "everFrontPage": true
+    },
+    {
+      "id": "63fb3ea411b1",
+      "outletId": "le-point",
+      "headline": "La tempête Éric traverse la France : 64 départements concernés, des rafales jusqu’à 130 km/h",
+      "url": "https://www.lepoint.fr/societe/la-tempete-eric-traverse-la-france-64-departements-concernes-des-rafales-jusqua-130-kmh-CY5OUPAEOFBHJFQ2S5YF25QSQE/",
+      "publishedAt": "2027-01-01T07:32:13.000Z",
+      "imageUrl": "https://www.lepoint.fr/resizer/v2/QTFGQWFM6ZCPPNNFEFIHJ4NARE.jpg?auth=de10dcccd5f3f43502bed126491dd6fce7e714b1ab5aec9c737665f8d9c0f648&smart=true&width=1200&height=900",
+      "photoCredit": "ROMAIN PERROCHEAU",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
       "id": "827f190c10e3",
       "outletId": "le-parisien",
       "headline": "DIRECT. Tempête Éric : 64 départements en vigilance orange, des rafales à 118 km/h déjà enregistrées sur les côtes de Bretagne",
@@ -556,7 +601,7 @@
       "publishedAt": "2026-12-31T15:36:07.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/d091327cdf96e6e6a9dc26d4a33724a792630bfeb85fbd1addae08b13b7f4470.JPG",
       "photoCredit": "Benoit Tessier / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -1522,11 +1567,11 @@
       "start": 1798786800000,
       "end": 1798790400000,
       "counts": {
-        "gauche": 0,
-        "centre": 1,
-        "droite": 0
+        "gauche": 2,
+        "centre": 2,
+        "droite": 1
       },
-      "total": 1
+      "total": 5
     }
   ],
   "summaries": {
