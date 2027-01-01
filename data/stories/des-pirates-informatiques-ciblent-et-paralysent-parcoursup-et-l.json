@@ -6,6 +6,19 @@
   "storyDay": "2026-12-31",
   "articles": [
     {
+      "id": "23bdfc9e42e9",
+      "outletId": "le-monde",
+      "headline": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+      "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+      "publishedAt": "2027-01-01T01:32:30.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/12/31/453/0/5434/2717/644/322/60/0/5296972_ftp-1-62oqnm2qzv5u-afp-e3qh2cr.jpg",
+      "photoCredit": "CHARLOTTE SIEMON/AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "e2d1d03732eb",
       "outletId": "le-parisien",
       "headline": "Série de cyberattaques en France : Sébastien Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
@@ -217,16 +230,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798678800000,
-      "end": 1798682400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798682400000,
       "end": 1798686000000,
@@ -453,6 +456,16 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798765200000,
+      "end": 1798768800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
         "droite": 0
       },
       "total": 1
