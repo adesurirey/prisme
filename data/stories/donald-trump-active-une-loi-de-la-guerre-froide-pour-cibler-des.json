@@ -6,6 +6,17 @@
   "storyDay": "2027-01-01",
   "articles": [
     {
+      "id": "7a3bb10a7935",
+      "outletId": "la-croix",
+      "headline": "Frappes sur Cuba : le « Communist Control Act », cette loi de la guerre froide que Trump veut exhumer",
+      "url": "https://www.la-croix.com/international/frappes-sur-cuba-le-communist-control-act-cette-loi-de-la-guerre-froide-que-trump-veut-exhumer-20270101",
+      "publishedAt": "2027-01-01T17:10:11.000Z",
+      "imageUrl": "https://i.la-croix.com/x/2027/01/01/2626078-donald-trump-a-demande-jeudi-31-decembre-2026-a-so.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "0daaaa8d9dfd",
       "outletId": "huffpost",
       "headline": "Trump justifie la frappe à Cuba… grâce à une loi de 1954 contre les communistes",
@@ -25,7 +36,7 @@
       "publishedAt": "2027-01-01T16:39:07.000Z",
       "imageUrl": "https://img.lemde.fr/2026/12/28/458/0/5500/2750/644/322/60/0/73339e0_ftp-1-fov33padxtsb-2026-12-28t155502z-955804671-rc23hpaz5k3e-rtrmadp-3-usa-trump.JPG",
       "photoCredit": "ERIC LEE/REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -60,7 +71,7 @@
       "publishedAt": "2027-01-01T14:02:22.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/192be108d2c04f66de23c7a93c3a5f72b31f3ead3dcd4c70b35d30419c44339d.jpg",
       "photoCredit": "Eric Lee / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -71,16 +82,6 @@
   "section": "world",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798736400000,
-      "end": 1798740000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798740000000,
       "end": 1798743600000,
@@ -310,6 +311,16 @@
         "droite": 0
       },
       "total": 2
+    },
+    {
+      "start": 1798822800000,
+      "end": 1798826400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
