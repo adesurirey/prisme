@@ -1,10 +1,21 @@
 {
   "id": "73b36938366b",
   "slug": "un-camion-explose-a-new-york-faisant-plusieurs-blesses",
-  "title": "Un camion explose à New York faisant plusieurs blessés",
+  "title": "Un camion explose au cœur de Manhattan à New York et fait plusieurs blessés",
   "createdAt": "2027-01-01T20:01:39.552Z",
   "storyDay": "2027-01-01",
   "articles": [
+    {
+      "id": "c2246988deca",
+      "outletId": "europe-1",
+      "headline": "États-Unis : plusieurs blessés à New York après l'explosion d'un camion",
+      "url": "https://www.europe1.fr/international/etats-unis-plusieurs-blesses-a-new-york-apres-lexplosion-dun-camion-1267384?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2027-01-01T20:11:00.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Drapeaux/etats_unis_credits_matthias_balk_dpa_dpa_picture-alliance_via_afp_69b2fce2cdebe.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "389b836f158a",
       "outletId": "le-parisien",
@@ -42,7 +53,7 @@
     }
   ],
   "topicId": "73b36938366b",
-  "titledArticleCount": 3,
+  "titledArticleCount": 4,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -282,27 +293,28 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
     "centre": [
-      "Cinq personnes ont été blessées ce vendredi 1er janvier à New York lors de l'explosion d'un camion.",
-      "Deux victimes se trouvent dans un état grave.",
-      "L'origine de cet incident à New York est jugée a priori accidentelle par les médias américains."
+      "Une déflagration impliquant un véhicule utilitaire à Manhattan a fait de multiples blessés ce vendredi.",
+      "Le bilan provisoire fait état de cinq victimes touchées, dont deux se trouvent dans un état critique.",
+      "L'origine de l'incident est considérée comme accidentelle par les premiers éléments rapportés."
     ],
     "droite": [
-      "Trois personnes ont été blessées à la suite de l'explosion d'un camion au cœur de Manhattan à New York.",
-      "Des sources policières relayées par ABC News évoquent l'utilisation potentielle d'un réchaud portable à l'intérieur du véhicule comme cause de l'incident."
+      "Un camion a sauté à Manhattan dans la métropole new-yorkaise, provoquant des dégâts matériels et des blessés.",
+      "Plusieurs sources policières évoquent un réchaud portable comme cause potentielle de la déflagration.",
+      "Trois personnes ont été atteintes, parmi lesquelles deux souffrent de blessures graves."
     ]
   },
   "differences": [
-    "Le centre met en avant un bilan de cinq blessés dont deux graves et retient une origine a priori accidentelle.",
-    "La droite focalise son traitement sur le lieu précis de l'incident à Manhattan et mentionne la piste spécifique d'un réchaud portable."
+    "Le centre met en avant le bilan total de cinq victimes et qualifie l'événement de manière directe à la une.",
+    "La droite se focalise sur les détails techniques de l'enquête policière en mentionnant l'hypothèse du réchaud portable."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2027-01-01T20:01:39.552Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2027-01-01T21:01:32.027Z"
 }
