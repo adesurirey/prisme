@@ -6,6 +6,17 @@
   "storyDay": "2027-01-01",
   "articles": [
     {
+      "id": "4aea2120b9e4",
+      "outletId": "cnews",
+      "headline": "«Je m’insurge complètement» : la veuve de Michel Delpech dénonce l'utilisation de la chanson «Le Chasseur» par Emmanuel Macron",
+      "url": "https://www.cnews.fr/culture/2027-01-01/je-minsurge-completement-la-veuve-de-michel-delpech-denonce-lutilisation-de-la",
+      "publishedAt": "2027-01-01T16:27:49.000Z",
+      "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/capture_d_e_cran_2027-01-01_a_17.13.01-taille1200_6b37d0a378d93.jpg?h=a95e7d95&itok=vVMc4T06",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
+    },
+    {
       "id": "edd204a4c51b",
       "outletId": "le-parisien",
       "headline": "« J’aurais dit non » : la veuve de Michel Delpech s’insurge contre l’utilisation du titre « Le chasseur » par Emmanuel Macron",
@@ -24,10 +35,22 @@
       "publishedAt": "2027-01-01T15:31:02.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/2850x1604_crop/2027/01/01/ee9f8c94423d9ba673026979776ab31774acc088b06cbf36137d3c4b20b16d72.jpg",
       "photoCredit": "ERIC FEFERBERG / AFP",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "culture",
       "everFrontPage": true
+    },
+    {
+      "id": "23b68b0cdd16",
+      "outletId": "huffpost",
+      "headline": "« J’aurais dit non » : La veuve de ce chanteur iconique s’en prend à Emmanuel Macron",
+      "url": "https://www.huffingtonpost.fr/culture/article/j-aurais-dit-non-la-veuve-de-ce-chanteur-iconique-s-en-prend-a-emmanuel-macron_381944.html",
+      "publishedAt": "2027-01-01T14:55:31.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2027/01/01/39/0/1800/1012/0/0/60/0/bbd7c71_upload-1-ejyoqbgkgsw9-afp-20260120-93cy7vc-v2-midres-switzerlandpoliticseconomydiplomacy.jpg",
+      "photoCredit": "FABRICE COFFRINI / AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "culture"
     },
     {
       "id": "f528df441ec2",
@@ -43,7 +66,7 @@
     }
   ],
   "topicId": "66079ffb2031",
-  "titledArticleCount": 3,
+  "titledArticleCount": 5,
   "section": "culture",
   "everInEdition": true,
   "activity": [
@@ -261,11 +284,11 @@
       "start": 1798812000000,
       "end": 1798815600000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 0,
         "droite": 1
       },
-      "total": 1
+      "total": 2
     },
     {
       "start": 1798815600000,
@@ -283,28 +306,33 @@
       "counts": {
         "gauche": 0,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
+    "gauche": [
+      "Le HuffPost rapporte que Geneviève Delpech s'en prend à Emmanuel Macron après la diffusion de sa rétrospective annuelle.",
+      "La veuve de Michel Delpech critique l'usage de la chanson « Le Chasseur » sur Instagram.",
+      "Elle affirme qu'elle aurait refusé cette utilisation si son accord avait été sollicité."
+    ],
     "centre": [
-      "Geneviève Delpech critique publiquement Emmanuel Macron suite à l'emploi de la chanson « Le chasseur ».",
-      "La veuve affirme que son époux Michel Delpech « n'aurait pas apprécié » cet usage par l'Élysée.",
-      "Elle précise qu'elle aurait refusé d'accorder son autorisation si elle avait été consultée en amont."
+      "Le Parisien indique que Geneviève Delpech s'insurge contre l'utilisation du titre « Le chasseur » par l'Élysée.",
+      "La veuve du chanteur déclare qu'elle aurait opposé un refus si la question lui avait été posée."
     ],
     "droite": [
-      "Geneviève Delpech dénonce sur Instagram la diffusion de la chanson « Le chasseur » dans la rétrospective de l'Élysée.",
-      "Le Figaro précise que la veuve juge son mari « très peu politisé » pour expliquer son désaccord.",
-      "Le JDD insiste sur le fait qu'aucun accord préalable n'a été demandé pour l'utilisation de ce titre."
+      "CNews et Le Figaro précisent que Geneviève Delpech conteste l'usage de la chanson « Le Chasseur » dans le bilan vidéo de l'année 2026.",
+      "Le JDD ajoute que la veuve du musicien n'a accordé aucune autorisation pour ce choix musical.",
+      "Le Figaro souligne les propos de Geneviève Delpech estimant que son époux « était très peu politisé »."
     ]
   },
   "differences": [
-    "Le camp centre expose sobrement les faits en se concentrant sur les déclarations de Geneviève Delpech et son opposition à la démarche présidentielle.",
-    "Le camp droite accentue la dimension personnelle et politique en relayant des précisions sur le positionnement de l'artiste et en qualifiant vigoureusement la réaction de sa veuve."
+    "La gauche met principalement l'accent sur la confrontation entre la veuve et le chef de l'État à travers une formulation incisive.",
+    "Le centre privilégie un angle centré sur la citation directe de Geneviève Delpech exprimant son refus potentiel.",
+    "La droite détaille plus longuement le contexte de la contestation, en insistant sur l'absence d'accord et le manque de politisation supposé de l'artiste."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 3,
-  "summarizedAt": "2027-01-01T16:01:34.934Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2027-01-01T17:01:33.522Z"
 }
