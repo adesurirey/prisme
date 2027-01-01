@@ -6,6 +6,16 @@
   "storyDay": "2027-01-01",
   "articles": [
     {
+      "id": "f87a5bb5d82c",
+      "outletId": "liberation",
+      "headline": "Cuba peut «surmonter tous les obstacles», affirme Raúl Castro dans son premier message depuis la frappe américaine",
+      "url": "https://www.liberation.fr/international/amerique/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-son-premier-message-depuis-la-frappe-americaine-20270101_ULX5WL6KTNDUXGY3DGSGUOHDDQ/",
+      "publishedAt": "2027-01-01T10:36:09.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "world"
+    },
+    {
       "id": "c6ca26decaf1",
       "outletId": "le-parisien",
       "headline": "Cuba : « Nous surmonterons tous les obstacles », le message du Nouvel An de l’ancien président Raúl Castro après l’attaque américaine",
@@ -48,7 +58,7 @@
       "publishedAt": "2027-01-01T08:55:39.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2126_crop/2027/01/01/fd95d5a9cf9d014861120dc62f09c859e67b5c892336bdca34c3296046f0c928.jpg",
       "photoCredit": "Norlys Perez / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "world",
       "everFrontPage": true
@@ -326,11 +336,11 @@
       "start": 1798797600000,
       "end": 1798801200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 1,
         "droite": 0
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
