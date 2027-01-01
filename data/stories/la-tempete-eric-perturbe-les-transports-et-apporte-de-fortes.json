@@ -6,6 +6,30 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "7da51b15e3ed",
+      "outletId": "20-minutes",
+      "headline": "EN DIRECT Tempête Eric : Déjà des vents à plus de 120 km/h à Ouessant… Le pire est à venir…",
+      "url": "https://www.20minutes.fr/societe/4273009-20270101-direct-tempete-eric-deja-venst-plus-120-km-h-ouessant-pire-venir?at_medium=display&at_campaign=149",
+      "publishedAt": "2027-01-01T08:32:09.000Z",
+      "imageUrl": "https://img.20mn.fr/c3KF2G-2T-SRgL4AmEU5OCk/1200x768_des-vagues-s-ecrasent-au-dessus-de-la-jetee-et-du-phare-de-porthcawl-dans-le-sud-du-pays-de-galles-le-dernier-jour-de-2026-alors-que-la-tempete-eric-apporte-des-vents-violents-au-royaume-uni-ou-pays-de-galles-royaume-uni-quand-31-decembre-2026-credit-andrew-bartlett-images-de-couverture-cover56268392-andrew-bartlett-cover-images-sipa-2612311423",
+      "frontPage": true,
+      "kind": "live",
+      "section": "other",
+      "everFrontPage": true
+    },
+    {
+      "id": "4ecdeadbdad6",
+      "outletId": "huffpost",
+      "headline": "La tempête Éric a commencé à balayer la France, 64 départements en vigilance orange",
+      "url": "https://www.huffingtonpost.fr/france/article/la-tempete-eric-a-commence-a-balayer-la-france-64-departements-en-vigilance-orange_381714.html",
+      "publishedAt": "2027-01-01T08:21:47.000Z",
+      "imageUrl": "https://focus.huffingtonpost.fr/2027/01/01/625/0/6000/3375/0/0/60/0/49ef316_upload-1-ts7v5inphtxo-afp-20261231-e3q727l-v8-highres-correctionfranceweather.jpg",
+      "photoCredit": "ROMAIN PERROCHEAU / AFP",
+      "frontPage": false,
+      "kind": "news",
+      "section": "other"
+    },
+    {
       "id": "115994347557",
       "outletId": "liberation",
       "headline": "EN DIRECT – Tempête Eric : la France balayée par des vents violents, 64 départements en vigilance orange",
@@ -374,6 +398,18 @@
       "frontPage": false,
       "kind": "news",
       "section": "society"
+    },
+    {
+      "id": "01ddf0b656d9",
+      "outletId": "le-jdd",
+      "headline": "Tempête Éric : 67 départements en vigilance orange, des vents à 140 km/h attendus ce vendredi",
+      "url": "https://www.lejdd.fr/Societe/tempete-eric-67-departements-en-vigilance-orange-des-vents-a-140-km-h-attendus-ce-vendredi-192600",
+      "publishedAt": "2026-12-31T17:21:43.000Z",
+      "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/31/17/sipa_sipausa31729910_000002.jpg?VersionId=AgJ_v46pXs_iQsgapdSZMNu88e0Ytp1i",
+      "photoCredit": "Andrew Bartlett/Cover Images/SIPA",
+      "frontPage": false,
+      "kind": "news",
+      "section": "other"
     },
     {
       "id": "077c55c9d7a2",
@@ -1429,9 +1465,9 @@
       "counts": {
         "gauche": 1,
         "centre": 1,
-        "droite": 1
+        "droite": 2
       },
-      "total": 3
+      "total": 4
     },
     {
       "start": 1798740000000,
@@ -1572,6 +1608,16 @@
         "droite": 1
       },
       "total": 5
+    },
+    {
+      "start": 1798790400000,
+      "end": 1798794000000,
+      "counts": {
+        "gauche": 2,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 2
     }
   ],
   "summaries": {

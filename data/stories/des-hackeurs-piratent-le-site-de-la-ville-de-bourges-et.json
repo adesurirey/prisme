@@ -1,10 +1,33 @@
 {
   "id": "aad5a6780870",
   "slug": "des-hackeurs-piratent-le-site-de-la-ville-de-bourges-et",
-  "title": "Des hackeurs piratent le site de la ville de Bourges et interpellent Laurent Nuñez",
+  "title": "Le site de la ville de Bourges subit une cyberattaque et le hacker interpelle Laurent Nuñez",
   "createdAt": "2027-01-01T08:01:31.693Z",
   "storyDay": "2027-01-01",
   "articles": [
+    {
+      "id": "1025597412a2",
+      "outletId": "le-parisien",
+      "headline": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? » : le site de la ville de Bourges victime d’une cyberattaque, le ministre de l’Intérieur interpellé",
+      "url": "https://www.leparisien.fr/high-tech/salut-laurent-nunez-cest-ici-que-tu-as-grandi-le-site-de-la-ville-de-bourges-victime-dune-cyberattaque-le-ministre-de-linterieur-interpelle-01-01-2027-PVXTTPD2MVAZTJDF76A3PDJYRQ.php",
+      "publishedAt": "2027-01-01T09:01:34.213Z",
+      "frontPage": false,
+      "datedAtCollection": true,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "ddc1b003f98c",
+      "outletId": "ouest-france",
+      "headline": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? » : le site de la ville de Bourges cyberattaqué, les pirates interpellent le ministre",
+      "url": "https://www.ouest-france.fr/societe/cyberattaque/salut-laurent-nunez-cest-ici-que-tu-as-grandi-le-site-de-la-ville-de-bourges-cyberattaque-les-pirates-interpellent-le-ministre-c7044eba-05b9-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "publishedAt": "2027-01-01T08:15:47.000Z",
+      "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNDViZGViMjgyZGFkZjgwNDUxYWYyOTZjOTQ3ZmVkMmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=acd284e7d9e3fb06c9d74a479b4ba3657d0a04ff9a1b0977b2a891578de64903",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
     {
       "id": "d9df7a53c45c",
       "outletId": "le-monde",
@@ -32,40 +55,10 @@
     }
   ],
   "topicId": "dcfd46914655",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798700400000,
-      "end": 1798704000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798704000000,
-      "end": 1798707600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798707600000,
-      "end": 1798711200000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798711200000,
       "end": 1798714800000,
@@ -275,19 +268,55 @@
         "droite": 0
       },
       "total": 1
+    },
+    {
+      "start": 1798786800000,
+      "end": 1798790400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798790400000,
+      "end": 1798794000000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
+    },
+    {
+      "start": 1798794000000,
+      "end": 1798797600000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
     "gauche": [
-      "Le site internet de la ville de Bourges a été la cible d'une cyberattaque revendiquée par le hackeur « 0xRuby ».",
-      "Un message provocateur interpellant directement le ministre de l’Intérieur Laurent Nuñez, en lien avec son enfance, est apparu sur la page d’accueil.",
-      "La compromission du site institutionnel s'est prolongée pendant plusieurs heures avant la résolution de l'incident."
+      "Le site institutionnel de la ville de Bourges a été la cible d'une intrusion informatique revendiquée par l'individu nommé « 0xRuby ».",
+      "Une phrase provocatrice visant directement le ministre de l’Intérieur Laurent Nuñez est apparue sur la page d’accueil du portail communal.",
+      "Le message affiché faisait allusion aux attaches personnelles du membre du gouvernement avec la municipalité berrichonne."
+    ],
+    "centre": [
+      "La plateforme web officielle de la commune de Bourges a subi une cyberattaque au cours de laquelle le ministre de l'Intérieur Laurent Nuñez a été pris à partie.",
+      "Les publications en ligne arboraient la provocation « Salut Laurent Nuñez, c’est ici que tu as grandi ? » pendant de nombreuses heures.",
+      "L'acte malveillant est attribué au même acteur suspecté d’avoir compromis d'autres infrastructures institutionnelles au cours de la même semaine."
     ]
   },
   "differences": [
-    "La gauche met l'accent sur l'aspect insolite et provocateur de l'intrusion informatique en soulignant l'interpellation directe de Laurent Nuñez par le pirate « 0xRuby » sur ses terres d'enfance à Bourges."
+    "La gauche se focalise sur l'identification précise du pirate « 0xRuby » et l'utilisation de pseudonymes numériques pour défier le gouvernement.",
+    "Le centre met l'accent sur la récurrence de ces agressions informatiques ciblant les institutions nationales et la dimension provocatrice du message adressé à Laurent Nuñez."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2027-01-01T08:01:31.693Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2027-01-01T09:01:34.213Z"
 }
