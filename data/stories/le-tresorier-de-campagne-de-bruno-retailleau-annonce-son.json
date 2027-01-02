@@ -6,13 +6,26 @@
   "storyDay": "2027-01-02",
   "articles": [
     {
+      "id": "0b1c7ba2a91e",
+      "outletId": "le-monde",
+      "headline": "Présidentielle 2027 : Daniel Fasquelle, trésorier de campagne de Bruno Retailleau, quitte le candidat de LR et rejoint David Lisnard",
+      "url": "https://www.lemonde.fr/politique/article/2027/01/02/presidentielle-2027-daniel-fasquelle-tresorier-de-campagne-de-bruno-retailleau-quitte-le-candidat-lr-et-rejoint-david-lisnard_6827501_823448.html",
+      "publishedAt": "2027-01-02T17:25:06.000Z",
+      "imageUrl": "https://img.lemde.fr/2027/01/02/455/0/6558/3279/644/322/60/0/43cd0cf_upload-1-sspcjzc9m8q2-afp-20261211-e29k6bj-v1-highres-france2027politicselection.jpg",
+      "photoCredit": "GUILLAUME SALIGOT/AFP",
+      "frontPage": true,
+      "kind": "news",
+      "section": "politics",
+      "everFrontPage": true
+    },
+    {
       "id": "ed0a86196b89",
       "outletId": "ouest-france",
       "headline": "Présidentielle 2027 : le vice-président des Républicains et trésorier de Bruno Retailleau annonce son ralliement à David Lisnard",
       "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-vice-president-des-republicains-et-tresorier-de-bruno-retailleau-annonce-son-ralliement-a-david-lisnard-4525ef80-06cb-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "publishedAt": "2027-01-02T16:55:44.000Z",
       "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxOThlYjZlOTFhNDVkOWJhZTdjZTViYzFhZDg4NGI3N2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=56ae0c5c2bb769daeccec104498b621101140f08e2ff61ad1f77d8c083125eab",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -25,7 +38,7 @@
       "publishedAt": "2027-01-02T16:14:22.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/31b7396bddb2d3657728772ca48777b4a9fd1a6429051068f732763204996809.jpg",
       "photoCredit": "François BOUCHON / Le Figaro",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "news",
       "section": "politics",
       "everFrontPage": true
@@ -103,16 +116,6 @@
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798822800000,
-      "end": 1798826400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798826400000,
       "end": 1798830000000,
@@ -342,6 +345,16 @@
         "droite": 1
       },
       "total": 3
+    },
+    {
+      "start": 1798909200000,
+      "end": 1798912800000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
