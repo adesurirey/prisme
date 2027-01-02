@@ -1,10 +1,33 @@
 {
   "id": "aea14f11506d",
   "slug": "le-tresorier-de-campagne-de-bruno-retailleau-annonce-son",
-  "title": "Le trésorier de campagne de Bruno Retailleau annonce son ralliement à David Lisnard",
+  "title": "Le trésorier de campagne de Bruno Retailleau rejoint David Lisnard pour la présidentielle 2027",
   "createdAt": "2027-01-02T12:01:35.522Z",
   "storyDay": "2027-01-02",
   "articles": [
+    {
+      "id": "e8b717160e50",
+      "outletId": "le-jdd",
+      "headline": "Présidentielle 2027 : le trésorier de la campagne de Retailleau annonce son ralliement à Lisnard",
+      "url": "https://www.lejdd.fr/politique/presidentielle-2027-le-tresorier-de-la-campagne-de-retailleau-annonce-son-ralliement-a-lisnard-192651",
+      "publishedAt": "2027-01-02T12:45:50.000Z",
+      "imageUrl": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2027/01/02/12/sipa_01077910_000015.jpg?VersionId=YqPTXzo_mAcbw8U5D9mh52I5C1YZXBEK",
+      "photoCredit": "Maxime Le Pihif",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
+      "id": "6bfca0bc15e0",
+      "outletId": "bfmtv",
+      "headline": "\"Plus de temps à perdre\": le trésorier de Bruno Retailleau rejoint David Lisnard pour la campagne présidentielle",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/plus-de-temps-a-perdre-le-tresorier-de-bruno-retailleau-rejoint-david-lisnard-pour-la-campagne-presidentielle_AN-202701020174.html",
+      "publishedAt": "2027-01-02T12:45:35.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lE_nlrbhSW1q0IP2qoTHO3K67zA=/0x3:2048x1155/800x0/images/Daniel-Fasquelle-1940472.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
     {
       "id": "1e54f398f974",
       "outletId": "le-point",
@@ -30,20 +53,10 @@
     }
   ],
   "topicId": "aea14f11506d",
-  "titledArticleCount": 2,
+  "titledArticleCount": 4,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798804800000,
-      "end": 1798808400000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798808400000,
       "end": 1798812000000,
@@ -273,19 +286,34 @@
         "droite": 1
       },
       "total": 1
+    },
+    {
+      "start": 1798891200000,
+      "end": 1798894800000,
+      "counts": {
+        "gauche": 0,
+        "centre": 1,
+        "droite": 1
+      },
+      "total": 2
     }
   ],
   "summaries": {
+    "centre": [
+      "Daniel Fasquelle quitte ses fonctions de trésorier de campagne pour soutenir David Lisnard en vue de la présidentielle de 2027.",
+      "Bruno Retailleau procède rapidement au remplacement de Daniel Fasquelle après cette défection surprise.",
+      "Le Point rapporte une ambiance de colère et un sentiment de trahison parmi les proches de Bruno Retailleau, en difficulté dans les sondages."
+    ],
     "droite": [
-      "Daniel Fasquelle, maire du Touquet et trésorier de la campagne de Bruno Retailleau, a annoncé son ralliement à David Lisnard.",
-      "L'édile estime qu'il est de son devoir d'homme de droite d'aider David Lisnard à remporter l'élection présidentielle.",
-      "Cette décision s'inscrit dans la continuité de son engagement passé en faveur d'un rassemblement de la droite et du centre."
+      "Daniel Fasquelle appelle la droite et le centre à se rassembler derrière David Lisnard afin d'éviter un second tour opposant Marine Le Pen à Jean-Luc Mélenchon.",
+      "Le maire du Touquet justifie son ralliement en affirmant prendre ses responsabilités pour aider David Lisnard à l'élection présidentielle."
     ]
   },
   "differences": [
-    "Les médias de droite mettent en avant la prise de responsabilité de Daniel Fasquelle et sa volonté de bâtir un rassemblement autour de David Lisnard, tout en omettant les critiques formulées par les proches de Bruno Retailleau."
+    "Les médias du centre se focalisent sur la surprise de la défection, le remplacement immédiat du trésorier et la colère des partisans de Bruno Retailleau.",
+    "Les médias de droite adoptent un angle programmatique et stratégique, en insistant sur la volonté de rassemblement pour contrer le duel entre Marine Le Pen et Jean-Luc Mélenchon."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 2,
-  "summarizedAt": "2027-01-02T12:01:35.522Z"
+  "summarizedArticleCount": 4,
+  "summarizedAt": "2027-01-02T13:01:20.682Z"
 }
