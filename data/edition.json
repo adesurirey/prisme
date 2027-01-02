@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T00:01:34.516Z",
+  "builtAt": "2027-01-02T01:01:31.368Z",
   "latestStories": [
     {
       "id": "8e69430f0663",
@@ -8,6 +8,39 @@
       "createdAt": "2027-01-01T23:01:29.960Z",
       "storyDay": "2027-01-01",
       "articles": [
+        {
+          "id": "a909325154de",
+          "outletId": "ouest-france",
+          "headline": "Les États-Unis et Israël frappent l’Iran, de nombreuses explosions entendues dans plusieurs villes dont Téhéran",
+          "url": "https://www.ouest-france.fr/monde/iran/les-etats-unis-et-israel-frappent-liran-de-nombreuses-explosions-entendues-dans-plusieurs-villes-dont-teheran-36865e1c-0638-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2027-01-02T00:59:53.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMjBmZmJmMjY2YjZhMzFlM2FkM2RlNjRjNDk2MWU2MTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8ccf454cce3b70d12cb5405c03c98d52560e55e7c0ba8eee81e5bbe108fa506c",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "41fbf5445a0c",
+          "outletId": "france-24",
+          "headline": "En direct : les États-Unis et Israël frappent l'Iran, Téhéran avertit de \"lourdes conséquences\"",
+          "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+          "publishedAt": "2027-01-02T00:35:23.000Z",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "a0e6c203efbe",
+          "outletId": "cnews",
+          "headline": "Guerre en Iran : les États-Unis et Israël ont frappé plusieurs villes du pays",
+          "url": "https://www.cnews.fr/monde/2027-01-02/guerre-en-iran-les-etats-unis-et-israel-ont-frappe-plusieurs-villes-du-pays",
+          "publishedAt": "2027-01-02T00:10:00.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20270102_e3te3fr_v1_highres_israeliranuswar_1_6b384596b43e9.jpg?h=1483d620&itok=l_Q-tQI9",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
         {
           "id": "130a46d551dc",
           "outletId": "le-parisien",
@@ -412,10 +445,10 @@
           "end": 1798851600000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
-            "droite": 1
+            "centre": 3,
+            "droite": 2
           },
-          "total": 2
+          "total": 5
         }
       ],
       "summaries": {
@@ -443,6 +476,296 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 14,
       "summarizedAt": "2027-01-02T00:01:34.516Z"
+    },
+    {
+      "id": "c5e04117d94c",
+      "slug": "le-frn-denonce-des-attaques-de-la-rdc-qui-fragilisent-la-treve",
+      "title": "Le FRN dénonce des attaques de la RDC qui fragilisent la trêve",
+      "createdAt": "2027-01-02T01:01:31.368Z",
+      "storyDay": "2027-01-01",
+      "articles": [
+        {
+          "id": "3dc327bc0105",
+          "outletId": "rfi",
+          "headline": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
+          "url": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
+          "publishedAt": "2027-01-01T22:19:14.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/3c8cd65a-13f2-11ea-8cf5-005056bf7c53/w:1024/p:16x9/Uvira-RDC_0.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "356de146ef7c",
+          "outletId": "france-24",
+          "headline": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+          "publishedAt": "2027-01-01T21:57:37.000Z",
+          "imageUrl": "https://s.france24.com/media/display/e235612c-0629-11f2-ab24-c96e65c7c051/w:1024/p:16x9/DN00025231-VOD-00062291-01.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "d88b0e80cbb3",
+      "titledArticleCount": 2,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798758000000,
+          "end": 1798761600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798761600000,
+          "end": 1798765200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798765200000,
+          "end": 1798768800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798776000000,
+          "end": 1798779600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798779600000,
+          "end": 1798783200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798783200000,
+          "end": 1798786800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798786800000,
+          "end": 1798790400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798790400000,
+          "end": 1798794000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798794000000,
+          "end": 1798797600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798797600000,
+          "end": 1798801200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798801200000,
+          "end": 1798804800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798804800000,
+          "end": 1798808400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798808400000,
+          "end": 1798812000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798812000000,
+          "end": 1798815600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798815600000,
+          "end": 1798819200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798819200000,
+          "end": 1798822800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798822800000,
+          "end": 1798826400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798826400000,
+          "end": 1798830000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798830000000,
+          "end": 1798833600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798833600000,
+          "end": 1798837200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798837200000,
+          "end": 1798840800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798840800000,
+          "end": 1798844400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "centre": [
+          "Un accord de pause humanitaire d'un mois renouvelable a été conclu dans l'est de la République démocratique du Congo entre l'exécutif et les insurgés du Front pour la refondation de la nation.",
+          "Le FRN dénonce des offensives subies dès les premières heures de la trêve, tandis que les observateurs doutent de sa mise en œuvre concrète.",
+          "Le texte a été arraché sous l'égide de médiateurs internationaux, incluant le Qatar et les États-Unis, afin de faciliter l'acheminement des secours d'urgence."
+        ]
+      },
+      "differences": [
+        "Le camp du centre se concentre sur la fragilité de l'accord humanitaire conclu entre Kinshasa et le FRN, en soulignant les accusations de violations immédiates formulées par les rebelles ainsi que le scepticisme général des observateurs quant à l'efficacité de la trêve."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 2,
+      "summarizedAt": "2027-01-02T01:01:31.368Z"
     },
     {
       "id": "9f5edf26e501",
@@ -7944,6 +8267,17 @@
       "storyDay": "2027-01-01",
       "articles": [
         {
+          "id": "058199821b60",
+          "outletId": "cnews",
+          "headline": "Cris «Allah akbar» dans des églises à Strasbourg : où en sont les enquêtes ?",
+          "url": "https://www.cnews.fr/france/2027-01-01/cris-allah-akbar-dans-des-eglises-strasbourg-ou-en-sont-les-enquetes-1982308",
+          "publishedAt": "2027-01-01T21:43:00.000Z",
+          "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261127_5129521_v1_highres_francebasrhinstrasbourgoldtownunescoplaceduchat-taille1200_6b3663ea7302a_1_6b38193249b44.jpg?itok=F2-Kog6r",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
           "id": "d09a7843dee8",
           "outletId": "le-parisien",
           "headline": "Cris « Allah akbar » à Strasbourg : gardes à vue levées, aucun lien entre les deux affaires",
@@ -8004,76 +8338,6 @@
       "section": "misc",
       "everInEdition": true,
       "activity": [
-        {
-          "start": 1798729200000,
-          "end": 1798732800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798732800000,
-          "end": 1798736400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798736400000,
-          "end": 1798740000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798740000000,
-          "end": 1798743600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798743600000,
-          "end": 1798747200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798747200000,
-          "end": 1798750800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798750800000,
-          "end": 1798754400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
         {
           "start": 1798754400000,
           "end": 1798758000000,
@@ -8241,6 +8505,76 @@
             "gauche": 0,
             "centre": 1,
             "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798815600000,
+          "end": 1798819200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798819200000,
+          "end": 1798822800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798822800000,
+          "end": 1798826400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798826400000,
+          "end": 1798830000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798830000000,
+          "end": 1798833600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798833600000,
+          "end": 1798837200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798837200000,
+          "end": 1798840800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
           },
           "total": 1
         }
@@ -10179,7 +10513,7 @@
           "publishedAt": "2027-01-01T12:26:01.000Z",
           "imageUrl": "https://img.lemde.fr/2027/01/01/0/0/5097/2548/644/322/60/0/571a644_upload-1-kz0xu1faczcd-afp-20230618-33k867m-v1-highres-britaineconomyretailfoodinflationprices.jpg",
           "photoCredit": "HENRY NICHOLLS/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -11786,373 +12120,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 3,
       "summarizedAt": "2027-01-01T06:01:32.715Z"
-    },
-    {
-      "id": "aad5a6780870",
-      "slug": "des-hackeurs-piratent-le-site-de-la-ville-de-bourges-et",
-      "title": "Le site de la ville de Bourges subit une cyberattaque et le hacker 0xRuby interpelle Laurent Nuñez",
-      "createdAt": "2027-01-01T08:01:31.693Z",
-      "storyDay": "2027-01-01",
-      "articles": [
-        {
-          "id": "d48b3008d1d1",
-          "outletId": "le-point",
-          "headline": "« Salut Laurent Nuñez » : le hacker 0xRuby frappe dans le fief natal du ministre",
-          "url": "https://www.lepoint.fr/politique/salut-laurent-nunez-le-hacker-0xruby-frappe-dans-le-fief-natal-du-ministre-5K5FDFJPZVCIFDWYQ6BLZNZ4AI/",
-          "publishedAt": "2027-01-01T16:29:28.000Z",
-          "imageUrl": "https://www.lepoint.fr/resizer/v2/742HQPCKKJKWXCJYLTPABX3TXA.jpg?auth=6704051ebced1a29cad81255ec3d000b1ef42c7a6428ec4238e010b8c0afb7b7&smart=true&width=1200&height=900",
-          "photoCredit": "Accorsini Jeanne",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "980bd135c02b",
-          "outletId": "liberation",
-          "headline": "«Salut Laurent Nuñez, c’est ici que tu as grandi ?» : le pirate à l’origine des attaques sur des sites gouvernementaux hacke celui de la ville de Bourges",
-          "url": "https://www.liberation.fr/economie/economie-numerique/salut-laurent-nunez-cest-ici-que-tu-as-grandi-le-pirate-a-lorigine-des-attaques-sur-des-sites-gouvernementaux-hacke-celui-de-la-ville-de-bourges-20270101_VXQZWU5SV5DELM4FY4CLZBJLK4/",
-          "publishedAt": "2027-01-01T15:18:34.000Z",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "d8afb8368ff7",
-          "outletId": "le-parisien",
-          "headline": "Photo de manga, ton moqueur et goût pour l’argent : qui se cache derrière 0xRuby, le pirate qui attaque des services de l’État ?",
-          "url": "https://www.leparisien.fr/high-tech/photo-de-manga-ton-moqueur-et-gout-pour-largent-qui-se-cache-derriere-0xruby-le-pirate-qui-attaque-des-services-de-letat-01-01-2027-7SMHVIDCSZFBTC5B67NX4EGVZU.php",
-          "publishedAt": "2027-01-01T15:01:38.613Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "e91757437e6b",
-          "outletId": "huffpost",
-          "headline": "Ciblé via une cyberattaque contre la mairie de Bourges, Laurent Nunez répond aux hackeurs",
-          "url": "https://www.huffingtonpost.fr/france/article/cible-via-une-cyberattaque-contre-la-mairie-de-bourges-laurent-nunez-repond-aux-hackeurs_381812.html",
-          "publishedAt": "2027-01-01T10:32:06.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2027/01/01/0/0/8256/4644/0/0/60/0/522c94e_upload-1-k2u6hda3zien-afp-20261231-e3qn9z7-v1-highres-francepoliticsnewyearsecurity.jpg",
-          "photoCredit": "LOU BENOIST / AFP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "1025597412a2",
-          "outletId": "le-parisien",
-          "headline": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? » : le site de la ville de Bourges victime d’une cyberattaque, le ministre de l’Intérieur interpellé",
-          "url": "https://www.leparisien.fr/high-tech/salut-laurent-nunez-cest-ici-que-tu-as-grandi-le-site-de-la-ville-de-bourges-victime-dune-cyberattaque-le-ministre-de-linterieur-interpelle-01-01-2027-PVXTTPD2MVAZTJDF76A3PDJYRQ.php",
-          "publishedAt": "2027-01-01T09:01:34.213Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "politics"
-        },
-        {
-          "id": "ddc1b003f98c",
-          "outletId": "ouest-france",
-          "headline": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? » : le site de la ville de Bourges cyberattaqué, les pirates interpellent le ministre",
-          "url": "https://www.ouest-france.fr/societe/cyberattaque/salut-laurent-nunez-cest-ici-que-tu-as-grandi-le-site-de-la-ville-de-bourges-cyberattaque-les-pirates-interpellent-le-ministre-c7044eba-05b9-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2027-01-01T08:15:47.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNDViZGViMjgyZGFkZjgwNDUxYWYyOTZjOTQ3ZmVkMmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=acd284e7d9e3fb06c9d74a479b4ba3657d0a04ff9a1b0977b2a891578de64903",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "d9df7a53c45c",
-          "outletId": "le-monde",
-          "headline": "Cyberattaques : des hackeurs provoquent le ministre de l’intérieur, Laurent Nuñez, en piratant le site de la ville de Bourges",
-          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html",
-          "publishedAt": "2027-01-01T06:45:06.000Z",
-          "imageUrl": "https://img.lemde.fr/2024/10/10/252/0/3008/1504/644/322/60/0/5aa9a14_1728546855706-papier-271-43.jpg",
-          "photoCredit": "« LE MONDE » D’APRÈS ISTOCK",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        },
-        {
-          "id": "731a3bf796c0",
-          "outletId": "20-minutes",
-          "headline": "Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
-          "url": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez?at_medium=display&at_campaign=149",
-          "publishedAt": "2027-01-01T00:50:28.000Z",
-          "imageUrl": "https://img.20mn.fr/FhXse0TQS1ywIZrvB2qtfyk/1200x768_le-ministre-de-l-interieur-laurent-nunez-et-sa-ministre-deleguee-marie-pierre-vedrenne-tiennent-une-conference-de-presse-en-fin-de-journee-a-l-issue-de-la-reunion-annuelle-des-ministres-de-l-interieur-du-g7-organisee-dans-le-cadre-de-la-presidence-francaise-cette-rencontre-rassemble-les-etats-unis-le-royaume-uni-le-canada-l-allemagne-l-italie-le-japon-et-la-france-avec-l-association-de-l-union-europeenne-afin-de-renforcer-la-coordination-face-a-la-criminalite-organisee-au-terrorisme-a-la-cybercriminalite-et-a-l-exploitation-sexuelle-des-mineurs-en-ligne-a-l-hotel-de-beauvau-paris-8e-a-paris-en-france-le-18-decembre-2026-interior-minister-laurent-nunez-and-his-minister-delegate-marie-pierre-vedrenne-hold-an-end-of-day-press-conference-following-the-annual-g7-interior-ministers-meeting-organized-under-the-french-presidency-the-gathering-brings-together-the-united-states-the-united-kingdom-canada-germany-italy-japan-and-france-alongside-the-european-union-to-strengthen-coordination-against-organized-crime-terrorism-cybercrime-and-the-online-sexual-exploitation-of-children-at-hotel-de-beauvau-paris-8th-district-paris-france-on-december-18-2026-nicolasmessyasz-2026-12-18b-105a-credit-nicolas-messyasz-sipa-2612182140",
-          "frontPage": false,
-          "kind": "news",
-          "section": "politics",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "dcfd46914655",
-      "titledArticleCount": 7,
-      "section": "politics",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798736400000,
-          "end": 1798740000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798740000000,
-          "end": 1798743600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798743600000,
-          "end": 1798747200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798747200000,
-          "end": 1798750800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798750800000,
-          "end": 1798754400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798754400000,
-          "end": 1798758000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798758000000,
-          "end": 1798761600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798761600000,
-          "end": 1798765200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798765200000,
-          "end": 1798768800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798768800000,
-          "end": 1798772400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798772400000,
-          "end": 1798776000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798776000000,
-          "end": 1798779600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798779600000,
-          "end": 1798783200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798783200000,
-          "end": 1798786800000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798786800000,
-          "end": 1798790400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798790400000,
-          "end": 1798794000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798794000000,
-          "end": 1798797600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798797600000,
-          "end": 1798801200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798801200000,
-          "end": 1798804800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798804800000,
-          "end": 1798808400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798808400000,
-          "end": 1798812000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798812000000,
-          "end": 1798815600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798815600000,
-          "end": 1798819200000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1798819200000,
-          "end": 1798822800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le site internet de la ville de Bourges a été la cible d'une cyberattaque perpétrée par le pirate 0xRuby.",
-          "Le hacker a affiché un message provocateur s'adressant directement au ministre de l'Intérieur Laurent Nuñez.",
-          "Cette action s'inscrit dans une série de piratages visant des infrastructures étatiques comme l'Assemblée nationale ou Parcoursup."
-        ],
-        "centre": [
-          "Le site municipal de Bourges a subi un piratage informatique revendiqué par le hacker 0xRuby.",
-          "Le ministre de l'Intérieur Laurent Nuñez a été personnellement interpellé par un message affiché sur la page d'accueil.",
-          "Les autorités enquêtent sur ce pirate informatique déjà suspecté d'être à l'origine d'une vague d'attaques contre plusieurs services de l'État."
-        ]
-      },
-      "differences": [
-        "La gauche insiste particulièrement sur le parcours politique de Laurent Nuñez en rappelant ses attaches locales à Bourges pour souligner la portée symbolique de l'attaque.",
-        "Le centre privilégie une approche centrée sur le profil du hacker 0xRuby et l'analyse de sa méthode pour défier les services de l'État."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 7,
-      "summarizedAt": "2027-01-01T16:01:34.934Z"
     }
   ],
   "feedStories": [
@@ -12163,6 +12130,39 @@
       "createdAt": "2027-01-01T23:01:29.960Z",
       "storyDay": "2027-01-01",
       "articles": [
+        {
+          "id": "a909325154de",
+          "outletId": "ouest-france",
+          "headline": "Les États-Unis et Israël frappent l’Iran, de nombreuses explosions entendues dans plusieurs villes dont Téhéran",
+          "url": "https://www.ouest-france.fr/monde/iran/les-etats-unis-et-israel-frappent-liran-de-nombreuses-explosions-entendues-dans-plusieurs-villes-dont-teheran-36865e1c-0638-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2027-01-02T00:59:53.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMjBmZmJmMjY2YjZhMzFlM2FkM2RlNjRjNDk2MWU2MTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8ccf454cce3b70d12cb5405c03c98d52560e55e7c0ba8eee81e5bbe108fa506c",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "41fbf5445a0c",
+          "outletId": "france-24",
+          "headline": "En direct : les États-Unis et Israël frappent l'Iran, Téhéran avertit de \"lourdes conséquences\"",
+          "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+          "publishedAt": "2027-01-02T00:35:23.000Z",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "a0e6c203efbe",
+          "outletId": "cnews",
+          "headline": "Guerre en Iran : les États-Unis et Israël ont frappé plusieurs villes du pays",
+          "url": "https://www.cnews.fr/monde/2027-01-02/guerre-en-iran-les-etats-unis-et-israel-ont-frappe-plusieurs-villes-du-pays",
+          "publishedAt": "2027-01-02T00:10:00.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20270102_e3te3fr_v1_highres_israeliranuswar_1_6b384596b43e9.jpg?h=1483d620&itok=l_Q-tQI9",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
         {
           "id": "130a46d551dc",
           "outletId": "le-parisien",
@@ -12567,10 +12567,10 @@
           "end": 1798851600000,
           "counts": {
             "gauche": 0,
-            "centre": 1,
-            "droite": 1
+            "centre": 3,
+            "droite": 2
           },
-          "total": 2
+          "total": 5
         }
       ],
       "summaries": {
@@ -15977,7 +15977,7 @@
           "publishedAt": "2027-01-01T12:26:01.000Z",
           "imageUrl": "https://img.lemde.fr/2027/01/01/0/0/5097/2548/644/322/60/0/571a644_upload-1-kz0xu1faczcd-afp-20230618-33k867m-v1-highres-britaineconomyretailfoodinflationprices.jpg",
           "photoCredit": "HENRY NICHOLLS/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -16299,6 +16299,352 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 10,
       "summarizedAt": "2027-01-01T21:01:32.027Z"
+    },
+    {
+      "id": "d362c7805c3e",
+      "slug": "a-strasbourg-les-gardes-a-vue-de-deux-suspects-apres-des-cris",
+      "title": "Cris « Allah Akbar » dans des églises à Strasbourg : les gardes à vue de deux suspects sont levées",
+      "createdAt": "2027-01-01T13:01:29.485Z",
+      "storyDay": "2027-01-01",
+      "articles": [
+        {
+          "id": "058199821b60",
+          "outletId": "cnews",
+          "headline": "Cris «Allah akbar» dans des églises à Strasbourg : où en sont les enquêtes ?",
+          "url": "https://www.cnews.fr/france/2027-01-01/cris-allah-akbar-dans-des-eglises-strasbourg-ou-en-sont-les-enquetes-1982308",
+          "publishedAt": "2027-01-01T21:43:00.000Z",
+          "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261127_5129521_v1_highres_francebasrhinstrasbourgoldtownunescoplaceduchat-taille1200_6b3663ea7302a_1_6b38193249b44.jpg?itok=F2-Kog6r",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "d09a7843dee8",
+          "outletId": "le-parisien",
+          "headline": "Cris « Allah akbar » à Strasbourg : gardes à vue levées, aucun lien entre les deux affaires",
+          "url": "https://www.leparisien.fr/faits-divers/cris-allah-akbar-a-strasbourg-gardes-a-vue-levees-aucun-lien-entre-les-deux-affaires-01-01-2027-KZN7GYLQ4RCO3N3J4HTJYGBF34.php",
+          "publishedAt": "2027-01-01T14:01:26.616Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "406d3e7d531b",
+          "outletId": "franceinfo",
+          "headline": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires",
+          "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2027-01-01T12:41:03.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/DXZCavH21z52dKj1Rp6yuNNieEI/0x544:5914x3871/432x243/filters:format(jpg)/2026/12/31/6b366cb3170f4768452778.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "b6085181258c",
+          "outletId": "la-croix",
+          "headline": "Cris « Allah Akbar » dans des églises à Strasbourg : gardes à vue levées, aucun lien entre les deux affaires",
+          "url": "https://www.la-croix.com/religion/cris-allah-akbar-dans-des-eglises-a-strasbourg-gardes-a-vue-levees-aucun-lien-entre-les-deux-affaires-20270101",
+          "publishedAt": "2027-01-01T12:37:44.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2027/01/01/2626000-les-forces-de-l-ordre-ont-ete-mobilisees-apres-lal.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "387663268439",
+          "outletId": "europe-1",
+          "headline": "Deux hommes qui crient «Allah Akbar» dans des églises à Strasbourg : gardes à vue levées et aucun lien entre les affaires",
+          "url": "https://www.europe1.fr/faits-divers/deux-hommes-qui-crient-allah-akbar-dans-des-eglises-a-strasbourg-gardes-a-vue-levees-et-aucun-lien-entre-les-affaires-1267198?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2027-01-01T12:23:31.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2027/01/01/13/afp_20261231_hl_amirdass_3431279_v1_highres_francesecurityalert_1_6b379a6e6e022.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "7db19487e51f",
+          "outletId": "bfmtv",
+          "headline": "Cris \"Allah Akbar\" dans des églises à Strasbourg: les gardes à vue des deux suspects levées, aucun lien entre les deux affaires",
+          "url": "https://www.bfmtv.com/alsace/bas-rhin/strasbourg/cris-allah-akbar-dans-des-eglises-a-strasbourg-les-gardes-a-vue-des-deux-suspects-levees-aucun-lien-entre-les-deux-affaires_AD-202701010216.html",
+          "publishedAt": "2027-01-01T12:02:20.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SEf8kSJbEZoDKky6NMEMtFrJiTM=/0x111:2048x1263/800x0/images/cathedrale-Notre-Dame-de-Strasbourg-2409172.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        }
+      ],
+      "topicId": "d362c7805c3e",
+      "titledArticleCount": 5,
+      "section": "misc",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798754400000,
+          "end": 1798758000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798758000000,
+          "end": 1798761600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798761600000,
+          "end": 1798765200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798765200000,
+          "end": 1798768800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798776000000,
+          "end": 1798779600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798779600000,
+          "end": 1798783200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798783200000,
+          "end": 1798786800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798786800000,
+          "end": 1798790400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798790400000,
+          "end": 1798794000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798794000000,
+          "end": 1798797600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798797600000,
+          "end": 1798801200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798801200000,
+          "end": 1798804800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798804800000,
+          "end": 1798808400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 2,
+            "droite": 1
+          },
+          "total": 4
+        },
+        {
+          "start": 1798808400000,
+          "end": 1798812000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798812000000,
+          "end": 1798815600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798815600000,
+          "end": 1798819200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798819200000,
+          "end": 1798822800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798822800000,
+          "end": 1798826400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798826400000,
+          "end": 1798830000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798830000000,
+          "end": 1798833600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798833600000,
+          "end": 1798837200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798837200000,
+          "end": 1798840800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Les gardes à vue des deux individus interpellés jeudi à Strasbourg ont été levées vendredi 1er novembre.",
+          "Le parquet confirme qu'aucun lien n'existe entre les deux incidents survenus dans des édifices religieux.",
+          "Une équipe de déminage a été dépêchée sur place après l'arrestation de l'un des mis en cause, qui était déjà connu des services de police."
+        ],
+        "centre": [
+          "Les gardes à vue des deux hommes suspectés d'avoir crié « Allah Akbar » dans des églises de Strasbourg ont été levées vendredi 1er novembre.",
+          "Le parquet de Strasbourg a indiqué qu'aucun lien n'était établi entre les deux affaires concernant la cathédrale Notre-Dame et l'église Saint-Jean.",
+          "Les autorités judiciaires ont précisé que le discernement de l'un des suspects était aboli, nécessitant une prise en charge psychiatrique."
+        ],
+        "droite": [
+          "Les gardes à vue des deux hommes interpellés pour avoir scandé des slogans religieux dans des édifices chrétiens de Strasbourg ont été levées.",
+          "Le parquet a officiellement écarté tout lien entre l'incident de la cathédrale et celui de l'église Saint-Jean.",
+          "La procureure de la République a précisé que la santé mentale du suspect principal justifiait une hospitalisation psychiatrique en raison d'un discernement aboli."
+        ]
+      },
+      "differences": [
+        "La gauche (représentée par franceinfo) insiste sur le profil de l'individu connu des services de police et la présence d'une équipe de déminage sur les lieux.",
+        "Le centre privilégie une relation factuelle et institutionnelle en s'appuyant sur les communiqués du parquet et le suivi de l'enquête.",
+        "La droite (représentée par Europe 1) détaille l'état de santé mentale du suspect et sa prise en charge psychiatrique annoncée par la procureure."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2027-01-01T14:01:26.616Z"
     },
     {
       "id": "e424c657d436",
@@ -18257,7 +18603,7 @@
           "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-vent-fort-pluies-diluviennes-neige-transports-interrompus-lentree-dans-lannee-2027-serieusement-bousculee-ec005f18-05e3-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2027-01-01T18:22:04.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMjk3NWQxOThlMGE0M2Q3NDJiYmZlMjBmNDYxY2Q1MWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d32ca53f46155739466cace011203de5c910e3ce71d8ba7228648085f6abf264",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "other",
           "everFrontPage": true
@@ -22488,6 +22834,296 @@
       "summarizedAt": "2027-01-02T00:01:34.516Z"
     },
     {
+      "id": "c5e04117d94c",
+      "slug": "le-frn-denonce-des-attaques-de-la-rdc-qui-fragilisent-la-treve",
+      "title": "Le FRN dénonce des attaques de la RDC qui fragilisent la trêve",
+      "createdAt": "2027-01-02T01:01:31.368Z",
+      "storyDay": "2027-01-01",
+      "articles": [
+        {
+          "id": "3dc327bc0105",
+          "outletId": "rfi",
+          "headline": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
+          "url": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
+          "publishedAt": "2027-01-01T22:19:14.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/3c8cd65a-13f2-11ea-8cf5-005056bf7c53/w:1024/p:16x9/Uvira-RDC_0.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "356de146ef7c",
+          "outletId": "france-24",
+          "headline": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+          "publishedAt": "2027-01-01T21:57:37.000Z",
+          "imageUrl": "https://s.france24.com/media/display/e235612c-0629-11f2-ab24-c96e65c7c051/w:1024/p:16x9/DN00025231-VOD-00062291-01.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        }
+      ],
+      "topicId": "d88b0e80cbb3",
+      "titledArticleCount": 2,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798758000000,
+          "end": 1798761600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798761600000,
+          "end": 1798765200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798765200000,
+          "end": 1798768800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798776000000,
+          "end": 1798779600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798779600000,
+          "end": 1798783200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798783200000,
+          "end": 1798786800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798786800000,
+          "end": 1798790400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798790400000,
+          "end": 1798794000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798794000000,
+          "end": 1798797600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798797600000,
+          "end": 1798801200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798801200000,
+          "end": 1798804800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798804800000,
+          "end": 1798808400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798808400000,
+          "end": 1798812000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798812000000,
+          "end": 1798815600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798815600000,
+          "end": 1798819200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798819200000,
+          "end": 1798822800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798822800000,
+          "end": 1798826400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798826400000,
+          "end": 1798830000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798830000000,
+          "end": 1798833600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798833600000,
+          "end": 1798837200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798837200000,
+          "end": 1798840800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798840800000,
+          "end": 1798844400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "centre": [
+          "Un accord de pause humanitaire d'un mois renouvelable a été conclu dans l'est de la République démocratique du Congo entre l'exécutif et les insurgés du Front pour la refondation de la nation.",
+          "Le FRN dénonce des offensives subies dès les premières heures de la trêve, tandis que les observateurs doutent de sa mise en œuvre concrète.",
+          "Le texte a été arraché sous l'égide de médiateurs internationaux, incluant le Qatar et les États-Unis, afin de faciliter l'acheminement des secours d'urgence."
+        ]
+      },
+      "differences": [
+        "Le camp du centre se concentre sur la fragilité de l'accord humanitaire conclu entre Kinshasa et le FRN, en soulignant les accusations de violations immédiates formulées par les rebelles ainsi que le scepticisme général des observateurs quant à l'efficacité de la trêve."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 2,
+      "summarizedAt": "2027-01-02T01:01:31.368Z"
+    },
+    {
       "id": "b809ebefa25b",
       "slug": "raul-castro-declare-que-cuba-peut-surmonter-tous-les-obstacles",
       "title": "Raul Castro déclare que Cuba peut surmonter tous les obstacles après les frappes américaines",
@@ -23158,611 +23794,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 2,
       "summarizedAt": "2027-01-01T21:01:32.027Z"
-    },
-    {
-      "id": "44fa041616d6",
-      "slug": "trois-enfants-sauves-d-un-immeuble-en-feu-a-nanterre-par-des",
-      "title": "Des agents municipaux sauvent trois enfants d'un immeuble en feu à Nanterre",
-      "createdAt": "2027-01-01T17:01:33.522Z",
-      "storyDay": "2027-01-01",
-      "articles": [
-        {
-          "id": "a72c56c6fe01",
-          "outletId": "huffpost",
-          "headline": "À Nanterre, trois enfants sauvés après avoir sauté du quatrième étage pour échapper aux flammes",
-          "url": "https://www.huffingtonpost.fr/france/article/a-nanterre-trois-enfants-sauves-apres-avoir-saute-du-quatrieme-etage-pour-echapper-aux-flammes_382010.html",
-          "publishedAt": "2027-01-01T18:47:13.000Z",
-          "imageUrl": "https://focus.huffingtonpost.fr/2027/01/01/231/0/526/295/0/0/60/0/ecfa6ed_upload-1-dhb7owaceekf-989475300-1591837052706760-2132357200881425493-n.jpg",
-          "photoCredit": "Raphaël Adam, maire de Nanterre",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "36283c62f6f1",
-          "outletId": "ouest-france",
-          "headline": "Trois enfants sautent d’un immeuble pour échapper à un incendie à Nanterre, ils ont été récupérés sains et saufs",
-          "url": "https://www.ouest-france.fr/societe/faits-divers/trois-enfants-sautent-dun-immeuble-pour-echapper-a-un-incendie-a-nanterre-ils-ont-ete-recuperes-sains-et-saufs-39c43e2e-0600-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "publishedAt": "2027-01-01T16:44:13.000Z",
-          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNTRkYWM2NmZlZGU2ZTVlNzA1ZmUyYTA3OGExNjcyZTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=46449afad63cf8d343e0ea7ceea131eae4b199963700c48e18a64519b81b2c33",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc",
-          "everFrontPage": true
-        },
-        {
-          "id": "50af74c440b8",
-          "outletId": "bfmtv",
-          "headline": "\"Un acte héroïque\": trois enfants sauvés d’un incendie à Nanterre grâce à des agents municipaux",
-          "url": "https://www.bfmtv.com/police-justice/un-acte-heroique-trois-enfants-sauves-d-un-incendie-a-nanterre-grace-a-des-agents-municipaux_AD-202701010283.html",
-          "publishedAt": "2027-01-01T16:29:19.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/o-Sr_JFsGgGEKQOcP0oMcjM5XZY=/0x74:2048x1226/800x0/images/Un-vehicule-de-sapeurs-pompiers-2258783.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        }
-      ],
-      "topicId": "44fa041616d6",
-      "titledArticleCount": 3,
-      "section": "misc",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798743600000,
-          "end": 1798747200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798747200000,
-          "end": 1798750800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798750800000,
-          "end": 1798754400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798754400000,
-          "end": 1798758000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798758000000,
-          "end": 1798761600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798761600000,
-          "end": 1798765200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798765200000,
-          "end": 1798768800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798768800000,
-          "end": 1798772400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798772400000,
-          "end": 1798776000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798776000000,
-          "end": 1798779600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798779600000,
-          "end": 1798783200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798783200000,
-          "end": 1798786800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798786800000,
-          "end": 1798790400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798790400000,
-          "end": 1798794000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798794000000,
-          "end": 1798797600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798797600000,
-          "end": 1798801200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798801200000,
-          "end": 1798804800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798804800000,
-          "end": 1798808400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798808400000,
-          "end": 1798812000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798812000000,
-          "end": 1798815600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798815600000,
-          "end": 1798819200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798819200000,
-          "end": 1798822800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 2,
-            "droite": 0
-          },
-          "total": 2
-        },
-        {
-          "start": 1798822800000,
-          "end": 1798826400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798826400000,
-          "end": 1798830000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Trois enfants ont sauté du quatrième étage d'un immeuble en feu à Nanterre.",
-          "La famille a pu échapper aux flammes en sautant dans le vide.",
-          "Les enfants ont été récupérés sains et saufs en bas du bâtiment."
-        ],
-        "centre": [
-          "Un incendie s'est déclaré le jeudi 31 décembre dans un immeuble de Nanterre.",
-          "Trois enfants ont dû sauter du quatrième étage pour fuir les flammes et ont été sauvés par des agents municipaux.",
-          "L'intervention est qualifiée d'acte héroïque et sept personnes ont été blessées au total."
-        ]
-      },
-      "differences": [
-        "La gauche se focalise strictement sur le sauvetage périlleux des enfants ayant sauté du quatrième étage pour échapper aux flammes.",
-        "Le centre met en avant le caractère héroïque de l'intervention des agents municipaux tout en précisant le bilan global de sept blessés."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 3,
-      "summarizedAt": "2027-01-01T19:01:34.612Z"
-    },
-    {
-      "id": "26b5ccab9475",
-      "slug": "le-president-argentin-javier-milei-affirme-qu-il-peut-etre",
-      "title": "Le président argentin Javier Milei affirme qu'il peut être réélu en 2027 sans abandonner l'austérité",
-      "createdAt": "2027-01-01T21:01:32.027Z",
-      "storyDay": "2027-01-01",
-      "articles": [
-        {
-          "id": "f0c273103d59",
-          "outletId": "bfmtv",
-          "headline": "Le président argentin Javier Milei assure qu'il peut être réélu en 2027 sans revenir sur l'austérité",
-          "url": "https://www.bfmtv.com/international/amerique-latine/le-president-argentin-javier-milei-assure-qu-il-peut-etre-reelu-en-2027-sans-revenir-sur-l-austerite_AD-202701010353.html",
-          "publishedAt": "2027-01-01T20:49:01.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/iN7T_ow8Y9zV1nIVjRe2sDerPM4=/0x106:2048x1258/800x0/images/Le-president-argentin-Javier-Milei-a-Madrid-le-21-octobre-2026-2369403.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "c6cc2afb50ae",
-          "outletId": "le-figaro",
-          "headline": "Argentine : Javier Milei assure qu'il peut être réélu en 2027 sans revenir sur l'austérité",
-          "url": "https://www.lefigaro.fr/flash-actu/argentine-javier-milei-assure-qu-il-peut-etre-reelu-en-2027-sans-revenir-sur-l-austerite-20270101",
-          "publishedAt": "2027-01-01T20:29:15.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/896ac2b82cf3dbc451b9ca3a43b772b78c4474d240771a4765aa4479239d4b39.jpg",
-          "photoCredit": "Eric Lee / REUTERS",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "26b5ccab9475",
-      "titledArticleCount": 2,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798750800000,
-          "end": 1798754400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798754400000,
-          "end": 1798758000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798758000000,
-          "end": 1798761600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798761600000,
-          "end": 1798765200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798765200000,
-          "end": 1798768800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798768800000,
-          "end": 1798772400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798772400000,
-          "end": 1798776000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798776000000,
-          "end": 1798779600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798779600000,
-          "end": 1798783200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798783200000,
-          "end": 1798786800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798786800000,
-          "end": 1798790400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798790400000,
-          "end": 1798794000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798794000000,
-          "end": 1798797600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798797600000,
-          "end": 1798801200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798801200000,
-          "end": 1798804800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798804800000,
-          "end": 1798808400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798808400000,
-          "end": 1798812000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798812000000,
-          "end": 1798815600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798815600000,
-          "end": 1798819200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798819200000,
-          "end": 1798822800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798822800000,
-          "end": 1798826400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798826400000,
-          "end": 1798830000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798830000000,
-          "end": 1798833600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798833600000,
-          "end": 1798837200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "centre": [
-          "Le chef de l'État argentin se montre persuadé de prolonger son mandat lors du scrutin d'octobre 2027.",
-          "Il maintient fermement son cap budgétaire rigoureux malgré les difficultés sociales."
-        ],
-        "droite": [
-          "Javier Milei exprime sa certitude d'obtenir un second mandat présidentiel en 2027.",
-          "Il écarte tout abandon de sa politique de stricte rigueur économique pour y parvenir."
-        ]
-      },
-      "differences": [
-        "Le camp centre met en avant la conviction du chef de l'État argentin de remporter le scrutin sans dévier de sa ligne.",
-        "Le camp droite braque les projecteurs sur la ferme promesse présidentielle de maintenir l'austérité budgétaire jusqu'en 2027."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 2,
-      "summarizedAt": "2027-01-01T21:01:32.027Z"
     }
   ],
   "stories": [
@@ -24026,7 +24057,7 @@
           "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-vent-fort-pluies-diluviennes-neige-transports-interrompus-lentree-dans-lannee-2027-serieusement-bousculee-ec005f18-05e3-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "publishedAt": "2027-01-01T18:22:04.000Z",
           "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMjk3NWQxOThlMGE0M2Q3NDJiYmZlMjBmNDYxY2Q1MWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d32ca53f46155739466cace011203de5c910e3ce71d8ba7228648085f6abf264",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "other",
           "everFrontPage": true
@@ -27615,6 +27646,482 @@
       "summarizedAt": "2027-01-01T14:01:26.616Z"
     },
     {
+      "id": "8e69430f0663",
+      "slug": "les-etats-unis-et-israel-menent-des-frappes-en-iran-et-des",
+      "title": "Les États-Unis et Israël mènent des frappes en Iran et des explosions retentissent à Téhéran et Machhad",
+      "createdAt": "2027-01-01T23:01:29.960Z",
+      "storyDay": "2027-01-01",
+      "articles": [
+        {
+          "id": "a909325154de",
+          "outletId": "ouest-france",
+          "headline": "Les États-Unis et Israël frappent l’Iran, de nombreuses explosions entendues dans plusieurs villes dont Téhéran",
+          "url": "https://www.ouest-france.fr/monde/iran/les-etats-unis-et-israel-frappent-liran-de-nombreuses-explosions-entendues-dans-plusieurs-villes-dont-teheran-36865e1c-0638-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "publishedAt": "2027-01-02T00:59:53.000Z",
+          "imageUrl": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMjBmZmJmMjY2YjZhMzFlM2FkM2RlNjRjNDk2MWU2MTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8ccf454cce3b70d12cb5405c03c98d52560e55e7c0ba8eee81e5bbe108fa506c",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "41fbf5445a0c",
+          "outletId": "france-24",
+          "headline": "En direct : les États-Unis et Israël frappent l'Iran, Téhéran avertit de \"lourdes conséquences\"",
+          "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+          "publishedAt": "2027-01-02T00:35:23.000Z",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "a0e6c203efbe",
+          "outletId": "cnews",
+          "headline": "Guerre en Iran : les États-Unis et Israël ont frappé plusieurs villes du pays",
+          "url": "https://www.cnews.fr/monde/2027-01-02/guerre-en-iran-les-etats-unis-et-israel-ont-frappe-plusieurs-villes-du-pays",
+          "publishedAt": "2027-01-02T00:10:00.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20270102_e3te3fr_v1_highres_israeliranuswar_1_6b384596b43e9.jpg?h=1483d620&itok=l_Q-tQI9",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "130a46d551dc",
+          "outletId": "le-parisien",
+          "headline": "Guerre en Iran : Donald Trump confirme une attaque contre Téhéran comme « rarement vue dans l’ère militaire moderne »",
+          "url": "https://www.leparisien.fr/international/iran/guerre-en-iran-donald-trump-confirme-une-attaque-contre-teheran-comme-rarement-vue-dans-lere-militaire-moderne-02-01-2027-C6PCSN2GIJGPFKQYQ7A6OVHHHY.php",
+          "publishedAt": "2027-01-02T00:01:34.516Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "3f67ed0732e6",
+          "outletId": "tf1-info",
+          "headline": "Guerre en Iran : Téhéran préparait des assassinats de responsables américains et des attaques chimiques, selon Trump",
+          "url": "https://www.tf1info.fr/international/guerre-en-iran-teheran-preparait-des-assassinats-de-responsables-americains-et-des-attaques-chimiques-selon-trump-2486070.html",
+          "publishedAt": "2027-01-02T00:00:20.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/720/480/donald-trump-melania-trump-mar-a-lago-2026-dc3835-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "ad7f147b6dbc",
+          "outletId": "20-minutes",
+          "headline": "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent l’Iran, Téhéran réplique…",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique?at_medium=display&at_campaign=149",
+          "publishedAt": "2027-01-01T23:55:22.000Z",
+          "imageUrl": "https://img.20mn.fr/cD2ZiQIzRGOCzznQzQkamyk/1200x768_de-la-fumee-et-des-flammes-s-elevent-sur-le-site-de-frappes-aeriennes-contre-un-depot-petrolier-a-teheran-le-7-mars-2026-les-etats-unis-et-israel-ont-lance-des-frappes-contre-l-iran-le-28-fevrier-provoquant-des-represailles-iraniennes-par-des-attaques-de-missiles-dans-la-region-et-intensifiant-les-inquietudes-concernant-les-perturbations-de-l-energie-et-des-transports-mondiaux-middleeastimages-mei-irn-ss-item-20260307-035-credit-sasan-mei-sipa-2603090856",
+          "frontPage": true,
+          "kind": "live",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "5f89b7b07c11",
+          "outletId": "le-figaro",
+          "headline": "EN DIRECT - Iran : Trump confirme des frappes américano-israéliennes dans une attaque «rarement vue dans l’ère militaire moderne»",
+          "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+          "publishedAt": "2027-01-01T23:53:03.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/2605x1737_crop/2027/01/02/ecb2a25e4cc4cc73be7179ee0ffa4f7fabc6377e0053d1ec16c8cb3298e5e57c.jpg",
+          "photoCredit": "Mussa Qawasma / REUTERS",
+          "frontPage": true,
+          "kind": "live",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "9de236101706",
+          "outletId": "le-point",
+          "headline": "« J’avais le devoir absolu d’agir » : Donald Trump et Israël lancent une vaste offensive contre l’Iran",
+          "url": "https://www.lepoint.fr/monde/javais-le-devoir-absolu-dagir-donald-trump-et-israel-lancent-une-EJRDBZFL5RDUHGKRU4EAGCIYUU/",
+          "publishedAt": "2027-01-01T23:44:03.000Z",
+          "imageUrl": "https://www.lepoint.fr/resizer/v2/F73TGLVRCBF6FCQAUCUM46OK5U.jpg?auth=dd604566c6942b59b02f243cef36fd1da219095a83f5f395a96421e397294476&smart=true&width=1200&height=900",
+          "photoCredit": "MANDEL NGAN",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "16ce94c8e270",
+          "outletId": "20-minutes",
+          "headline": "Guerre au Moyen-Orient : Les Etats-Unis et Israël lancent une nouvelle série de frappes contre l’Iran",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4273044-20270102-guerre-moyen-orient-etats-unis-israel-lancent-nouvelle-serie-frappes-contre-iran?at_medium=display&at_campaign=149",
+          "publishedAt": "2027-01-01T23:26:12.000Z",
+          "imageUrl": "https://img.20mn.fr/GTEIS1LpT8mNTSVW0-SyvSk/1200x768_des-panaches-d-epaisse-fumee-noire-s-elevent-des-reservoirs-des-depots-de-petrole-apres-des-frappes-aeriennes-nocturnes-qui-auraient-ete-menees-par-israel-avec-le-soutien-des-etats-unis-au-nord-ouest-de-teheran-en-iran-le-dimanche-8-mars-2026-les-attaques-ont-touche-plusieurs-installations-de-stockage-de-carburant-et-sites-de-distribution-de-petrole-dans-et-autour-de-la-capitale-provoquant-de-grands-incendies-visibles-dans-toute-la-ville-et-perturbant-certaines-parties-du-reseau-d-approvisionnement-en-carburant-les-autorites-iraniennes-ont-indique-que-plusieurs-installations-avaient-ete-endommagees-et-qu-au-moins-quatre-travailleurs-avaient-ete-tues-alors-que-les-equipes-de-secours-s-efforcaient-de-maitriser-les-incendies-farnood-sipa-24728-credit-farnood-sipa-2603090827",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "7a36f08331c2",
+          "outletId": "bfmtv",
+          "headline": "Guerre au Moyen-Orient : les États-Unis et Israël frappent l'Iran selon des médias américains",
+          "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-l-iran-selon-des-medias-americains_VN-202701010387.html",
+          "publishedAt": "2027-01-01T23:16:09.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dss6atPdeVEAZijpXbzKXWAkMf4=/0x0:1280x720/800x0/images/Guerre-au-Moyen-Orient-les-Etats-Unis-et-Israel-frappent-l-Iran-selon-des-medias-americains-2409578.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "9dc366c9a859",
+          "outletId": "tf1-info",
+          "headline": "EN DIRECT - Moyen-Orient : les États-Unis et Israël frappent l'Iran dans une attaque \"rarement vue dans l'ère militaire moderne\"",
+          "url": "https://www.tf1info.fr/international/direct-guerre-iran-etats-unis-les-etats-unis-et-israel-frappent-l-iran-des-explosions-entendues-dans-plusieurs-villes-2486069.html",
+          "publishedAt": "2027-01-01T23:10:09.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/682/missiles-iraniens-jerusalem-2-janvier-2027-4fc7c1-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "5a82e1d9c73f",
+          "outletId": "rfi",
+          "headline": "DIRECT - Les États-Unis et Israël bombardent l'Iran, Trump évoque une «attaque rarement vue»",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
+          "publishedAt": "2027-01-01T23:01:42.000Z",
+          "imageUrl": "https://s.rfi.fr/media/display/e95a82ce-fdec-11f1-a4b0-dda51d11c6f2/w:1024/p:16x9/AP26320428549489-1.jpg",
+          "frontPage": false,
+          "kind": "live",
+          "section": "world"
+        },
+        {
+          "id": "fd561e5117db",
+          "outletId": "bfmtv",
+          "headline": "Guerre en Iran: les États-Unis et Israël ont mené des frappes contre plusieurs cibles du pays",
+          "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-guerre-en-iran-les-etats-unis-et-israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays_VN-202701010385.html",
+          "publishedAt": "2027-01-01T22:58:51.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oJT_N0l6bwCCtRVKxWC8mFogxgg=/0x0:1280x720/800x0/images/Guerre-en-Iran-les-Etats-Unis-et-Israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays-2409575.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "c84c90f2710e",
+          "outletId": "bfmtv",
+          "headline": "Iran: des explosions entendues à Téhéran et à Machhad",
+          "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-iran-des-explosions-entendues-a-teheran-et-a-machhad_VN-202701010383.html",
+          "publishedAt": "2027-01-01T22:52:08.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fC7wUjUKiEGDZY0YOj5ubGZDm9k=/0x0:1280x720/800x0/images/Iran-des-explosions-entendues-a-Teheran-et-a-Machhad-2409574.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "bfdcda1f19a7",
+          "outletId": "bfmtv",
+          "headline": "Guerre en Iran: les États-Unis et Israël ont mené des frappes contre plusieurs cibles du pays, des explosions entendues à Téhéran et Machhad",
+          "url": "https://www.bfmtv.com/international/moyen-orient/iran/guerre-en-iran-les-etats-unis-et-israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays-des-explosions-entendues-a-teheran-et-machhad_AD-202701010380.html",
+          "publishedAt": "2027-01-01T22:49:33.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/p4-2JAFYMbt0yRpER5RKdWnCIng=/0x104:2048x1256/800x0/images/De-la-fumee-s-eleve-apres-les-frappes-americano-israeliennes-sur-Teheran-en-Iran-le-23-mars-2026-2257932.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "world"
+        },
+        {
+          "id": "10da59fe7da0",
+          "outletId": "le-figaro",
+          "headline": "Guerre en Iran : des explosions entendues à Téhéran et Machhad",
+          "url": "https://www.lefigaro.fr/international/iran-trois-explosions-entendues-a-machhad-dans-le-nord-est-du-pays-20270101",
+          "publishedAt": "2027-01-01T22:45:58.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/d87220ab83f12229d3f8f2f3f05f1f9578568a0a78bf098055b8820cf55f41de.jpg",
+          "photoCredit": "ATTA KENARE / AFP",
+          "frontPage": true,
+          "kind": "news",
+          "section": "world",
+          "everFrontPage": true
+        },
+        {
+          "id": "febac1f16145",
+          "outletId": "le-monde",
+          "headline": "EN DIRECT, Iran : des explosions entendues dans plusieurs villes dont Téhéran et Machhad",
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
+          "publishedAt": "2027-01-01T22:45:31.000Z",
+          "imageUrl": "https://img.lemde.fr/2027/01/01/720/0/8640/4320/644/322/60/0/c00d078_ftp-1-gbmiz42dvlkk-e5dac28aa0764212b08ca29ab0b91b4e-0-d010ade7ee2c4f718ef4086dc82a98cb.jpg",
+          "photoCredit": "VAHID SALEMI/AP PHOTO/VAHID SALEMI",
+          "frontPage": true,
+          "kind": "live",
+          "section": "world",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "8e69430f0663",
+      "titledArticleCount": 14,
+      "section": "world",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798765200000,
+          "end": 1798768800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798776000000,
+          "end": 1798779600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798779600000,
+          "end": 1798783200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798783200000,
+          "end": 1798786800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798786800000,
+          "end": 1798790400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798790400000,
+          "end": 1798794000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798794000000,
+          "end": 1798797600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798797600000,
+          "end": 1798801200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798801200000,
+          "end": 1798804800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798804800000,
+          "end": 1798808400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798808400000,
+          "end": 1798812000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798812000000,
+          "end": 1798815600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798815600000,
+          "end": 1798819200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798819200000,
+          "end": 1798822800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798822800000,
+          "end": 1798826400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798826400000,
+          "end": 1798830000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798830000000,
+          "end": 1798833600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798833600000,
+          "end": 1798837200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798837200000,
+          "end": 1798840800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798840800000,
+          "end": 1798844400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 3,
+            "droite": 1
+          },
+          "total": 5
+        },
+        {
+          "start": 1798844400000,
+          "end": 1798848000000,
+          "counts": {
+            "gauche": 2,
+            "centre": 2,
+            "droite": 3
+          },
+          "total": 7
+        },
+        {
+          "start": 1798848000000,
+          "end": 1798851600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 3,
+            "droite": 2
+          },
+          "total": 5
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Les États-Unis et l'Iran ont entamé des hostilités au Moyen-Orient ce samedi 2 janvier.",
+          "Des frappes conjointes américano-israéliennes ont touché Téhéran, Machhad et Ispahan.",
+          "L'Iran a riposté en envoyant des missiles vers Israël."
+        ],
+        "centre": [
+          "Donald Trump a confirmé le lancement d'une attaque conjointe d'envergure menée par les États-Unis et Israël contre l'Iran.",
+          "Des explosions ont retenti dans plusieurs villes iraniennes, notamment à Téhéran, Machhad et Ispahan.",
+          "Ces frappes surviennent peu avant l'investiture d'un nouveau Congrès américain à majorité démocrate."
+        ],
+        "droite": [
+          "Donald Trump qualifie l'offensive américano-israélienne contre l'Iran d'attaque « rarement vue dans l'ère militaire moderne ».",
+          "Le dirigeant américain justifie cette action en affirmant que Téhéran préparait des assassinats et des attaques chimiques.",
+          "Le guide suprême Mojtaba Khamenei aurait été visé par une tentative d'assassinat lors de ces bombardements."
+        ]
+      },
+      "differences": [
+        "La gauche met l'accent sur la chronologie en direct des événements et l'embrasement généralisé du conflit au Moyen-Orient.",
+        "Le centre adopte un format de suivi en direct en insistant sur la dimension géopolitique et le calendrier politique américain entourant l'opération.",
+        "La droite se focalise sur les déclarations martiales de Donald Trump et les justifications sécuritaires avancées pour légitimer l'offensive."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 14,
+      "summarizedAt": "2027-01-02T00:01:34.516Z"
+    },
+    {
       "id": "570e06ebaac7",
       "slug": "la-russie-vise-kiev-avec-une-attaque-massive-de-missiles-avant",
       "title": "Une trêve entre la Russie et l'Ukraine entre en vigueur après des frappes",
@@ -30570,7 +31077,7 @@
           "publishedAt": "2027-01-01T12:26:01.000Z",
           "imageUrl": "https://img.lemde.fr/2027/01/01/0/0/5097/2548/644/322/60/0/571a644_upload-1-kz0xu1faczcd-afp-20230618-33k867m-v1-highres-britaineconomyretailfoodinflationprices.jpg",
           "photoCredit": "HENRY NICHOLLS/AFP",
-          "frontPage": true,
+          "frontPage": false,
           "kind": "news",
           "section": "world",
           "everFrontPage": true
@@ -31658,449 +32165,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 9,
       "summarizedAt": "2027-01-01T13:01:29.485Z"
-    },
-    {
-      "id": "8e69430f0663",
-      "slug": "les-etats-unis-et-israel-menent-des-frappes-en-iran-et-des",
-      "title": "Les États-Unis et Israël mènent des frappes en Iran et des explosions retentissent à Téhéran et Machhad",
-      "createdAt": "2027-01-01T23:01:29.960Z",
-      "storyDay": "2027-01-01",
-      "articles": [
-        {
-          "id": "130a46d551dc",
-          "outletId": "le-parisien",
-          "headline": "Guerre en Iran : Donald Trump confirme une attaque contre Téhéran comme « rarement vue dans l’ère militaire moderne »",
-          "url": "https://www.leparisien.fr/international/iran/guerre-en-iran-donald-trump-confirme-une-attaque-contre-teheran-comme-rarement-vue-dans-lere-militaire-moderne-02-01-2027-C6PCSN2GIJGPFKQYQ7A6OVHHHY.php",
-          "publishedAt": "2027-01-02T00:01:34.516Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "3f67ed0732e6",
-          "outletId": "tf1-info",
-          "headline": "Guerre en Iran : Téhéran préparait des assassinats de responsables américains et des attaques chimiques, selon Trump",
-          "url": "https://www.tf1info.fr/international/guerre-en-iran-teheran-preparait-des-assassinats-de-responsables-americains-et-des-attaques-chimiques-selon-trump-2486070.html",
-          "publishedAt": "2027-01-02T00:00:20.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/720/480/donald-trump-melania-trump-mar-a-lago-2026-dc3835-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "ad7f147b6dbc",
-          "outletId": "20-minutes",
-          "headline": "EN DIRECT Guerre au Moyen-Orient : Les Etats-Unis et Israël frappent l’Iran, Téhéran réplique…",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique?at_medium=display&at_campaign=149",
-          "publishedAt": "2027-01-01T23:55:22.000Z",
-          "imageUrl": "https://img.20mn.fr/cD2ZiQIzRGOCzznQzQkamyk/1200x768_de-la-fumee-et-des-flammes-s-elevent-sur-le-site-de-frappes-aeriennes-contre-un-depot-petrolier-a-teheran-le-7-mars-2026-les-etats-unis-et-israel-ont-lance-des-frappes-contre-l-iran-le-28-fevrier-provoquant-des-represailles-iraniennes-par-des-attaques-de-missiles-dans-la-region-et-intensifiant-les-inquietudes-concernant-les-perturbations-de-l-energie-et-des-transports-mondiaux-middleeastimages-mei-irn-ss-item-20260307-035-credit-sasan-mei-sipa-2603090856",
-          "frontPage": true,
-          "kind": "live",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "5f89b7b07c11",
-          "outletId": "le-figaro",
-          "headline": "EN DIRECT - Iran : Trump confirme des frappes américano-israéliennes dans une attaque «rarement vue dans l’ère militaire moderne»",
-          "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-          "publishedAt": "2027-01-01T23:53:03.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/2605x1737_crop/2027/01/02/ecb2a25e4cc4cc73be7179ee0ffa4f7fabc6377e0053d1ec16c8cb3298e5e57c.jpg",
-          "photoCredit": "Mussa Qawasma / REUTERS",
-          "frontPage": true,
-          "kind": "live",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "9de236101706",
-          "outletId": "le-point",
-          "headline": "« J’avais le devoir absolu d’agir » : Donald Trump et Israël lancent une vaste offensive contre l’Iran",
-          "url": "https://www.lepoint.fr/monde/javais-le-devoir-absolu-dagir-donald-trump-et-israel-lancent-une-EJRDBZFL5RDUHGKRU4EAGCIYUU/",
-          "publishedAt": "2027-01-01T23:44:03.000Z",
-          "imageUrl": "https://www.lepoint.fr/resizer/v2/F73TGLVRCBF6FCQAUCUM46OK5U.jpg?auth=dd604566c6942b59b02f243cef36fd1da219095a83f5f395a96421e397294476&smart=true&width=1200&height=900",
-          "photoCredit": "MANDEL NGAN",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "16ce94c8e270",
-          "outletId": "20-minutes",
-          "headline": "Guerre au Moyen-Orient : Les Etats-Unis et Israël lancent une nouvelle série de frappes contre l’Iran",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4273044-20270102-guerre-moyen-orient-etats-unis-israel-lancent-nouvelle-serie-frappes-contre-iran?at_medium=display&at_campaign=149",
-          "publishedAt": "2027-01-01T23:26:12.000Z",
-          "imageUrl": "https://img.20mn.fr/GTEIS1LpT8mNTSVW0-SyvSk/1200x768_des-panaches-d-epaisse-fumee-noire-s-elevent-des-reservoirs-des-depots-de-petrole-apres-des-frappes-aeriennes-nocturnes-qui-auraient-ete-menees-par-israel-avec-le-soutien-des-etats-unis-au-nord-ouest-de-teheran-en-iran-le-dimanche-8-mars-2026-les-attaques-ont-touche-plusieurs-installations-de-stockage-de-carburant-et-sites-de-distribution-de-petrole-dans-et-autour-de-la-capitale-provoquant-de-grands-incendies-visibles-dans-toute-la-ville-et-perturbant-certaines-parties-du-reseau-d-approvisionnement-en-carburant-les-autorites-iraniennes-ont-indique-que-plusieurs-installations-avaient-ete-endommagees-et-qu-au-moins-quatre-travailleurs-avaient-ete-tues-alors-que-les-equipes-de-secours-s-efforcaient-de-maitriser-les-incendies-farnood-sipa-24728-credit-farnood-sipa-2603090827",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "7a36f08331c2",
-          "outletId": "bfmtv",
-          "headline": "Guerre au Moyen-Orient : les États-Unis et Israël frappent l'Iran selon des médias américains",
-          "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-l-iran-selon-des-medias-americains_VN-202701010387.html",
-          "publishedAt": "2027-01-01T23:16:09.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dss6atPdeVEAZijpXbzKXWAkMf4=/0x0:1280x720/800x0/images/Guerre-au-Moyen-Orient-les-Etats-Unis-et-Israel-frappent-l-Iran-selon-des-medias-americains-2409578.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "9dc366c9a859",
-          "outletId": "tf1-info",
-          "headline": "EN DIRECT - Moyen-Orient : les États-Unis et Israël frappent l'Iran dans une attaque \"rarement vue dans l'ère militaire moderne\"",
-          "url": "https://www.tf1info.fr/international/direct-guerre-iran-etats-unis-les-etats-unis-et-israel-frappent-l-iran-des-explosions-entendues-dans-plusieurs-villes-2486069.html",
-          "publishedAt": "2027-01-01T23:10:09.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/682/missiles-iraniens-jerusalem-2-janvier-2027-4fc7c1-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "live",
-          "section": "world"
-        },
-        {
-          "id": "5a82e1d9c73f",
-          "outletId": "rfi",
-          "headline": "DIRECT - Les États-Unis et Israël bombardent l'Iran, Trump évoque une «attaque rarement vue»",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
-          "publishedAt": "2027-01-01T23:01:42.000Z",
-          "imageUrl": "https://s.rfi.fr/media/display/e95a82ce-fdec-11f1-a4b0-dda51d11c6f2/w:1024/p:16x9/AP26320428549489-1.jpg",
-          "frontPage": false,
-          "kind": "live",
-          "section": "world"
-        },
-        {
-          "id": "fd561e5117db",
-          "outletId": "bfmtv",
-          "headline": "Guerre en Iran: les États-Unis et Israël ont mené des frappes contre plusieurs cibles du pays",
-          "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-guerre-en-iran-les-etats-unis-et-israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays_VN-202701010385.html",
-          "publishedAt": "2027-01-01T22:58:51.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oJT_N0l6bwCCtRVKxWC8mFogxgg=/0x0:1280x720/800x0/images/Guerre-en-Iran-les-Etats-Unis-et-Israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays-2409575.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "c84c90f2710e",
-          "outletId": "bfmtv",
-          "headline": "Iran: des explosions entendues à Téhéran et à Machhad",
-          "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-iran-des-explosions-entendues-a-teheran-et-a-machhad_VN-202701010383.html",
-          "publishedAt": "2027-01-01T22:52:08.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fC7wUjUKiEGDZY0YOj5ubGZDm9k=/0x0:1280x720/800x0/images/Iran-des-explosions-entendues-a-Teheran-et-a-Machhad-2409574.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "bfdcda1f19a7",
-          "outletId": "bfmtv",
-          "headline": "Guerre en Iran: les États-Unis et Israël ont mené des frappes contre plusieurs cibles du pays, des explosions entendues à Téhéran et Machhad",
-          "url": "https://www.bfmtv.com/international/moyen-orient/iran/guerre-en-iran-les-etats-unis-et-israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays-des-explosions-entendues-a-teheran-et-machhad_AD-202701010380.html",
-          "publishedAt": "2027-01-01T22:49:33.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/p4-2JAFYMbt0yRpER5RKdWnCIng=/0x104:2048x1256/800x0/images/De-la-fumee-s-eleve-apres-les-frappes-americano-israeliennes-sur-Teheran-en-Iran-le-23-mars-2026-2257932.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "world"
-        },
-        {
-          "id": "10da59fe7da0",
-          "outletId": "le-figaro",
-          "headline": "Guerre en Iran : des explosions entendues à Téhéran et Machhad",
-          "url": "https://www.lefigaro.fr/international/iran-trois-explosions-entendues-a-machhad-dans-le-nord-est-du-pays-20270101",
-          "publishedAt": "2027-01-01T22:45:58.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/d87220ab83f12229d3f8f2f3f05f1f9578568a0a78bf098055b8820cf55f41de.jpg",
-          "photoCredit": "ATTA KENARE / AFP",
-          "frontPage": true,
-          "kind": "news",
-          "section": "world",
-          "everFrontPage": true
-        },
-        {
-          "id": "febac1f16145",
-          "outletId": "le-monde",
-          "headline": "EN DIRECT, Iran : des explosions entendues dans plusieurs villes dont Téhéran et Machhad",
-          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
-          "publishedAt": "2027-01-01T22:45:31.000Z",
-          "imageUrl": "https://img.lemde.fr/2027/01/01/720/0/8640/4320/644/322/60/0/c00d078_ftp-1-gbmiz42dvlkk-e5dac28aa0764212b08ca29ab0b91b4e-0-d010ade7ee2c4f718ef4086dc82a98cb.jpg",
-          "photoCredit": "VAHID SALEMI/AP PHOTO/VAHID SALEMI",
-          "frontPage": true,
-          "kind": "live",
-          "section": "world",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "8e69430f0663",
-      "titledArticleCount": 14,
-      "section": "world",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798765200000,
-          "end": 1798768800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798768800000,
-          "end": 1798772400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798772400000,
-          "end": 1798776000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798776000000,
-          "end": 1798779600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798779600000,
-          "end": 1798783200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798783200000,
-          "end": 1798786800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798786800000,
-          "end": 1798790400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798790400000,
-          "end": 1798794000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798794000000,
-          "end": 1798797600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798797600000,
-          "end": 1798801200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798801200000,
-          "end": 1798804800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798804800000,
-          "end": 1798808400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798808400000,
-          "end": 1798812000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798812000000,
-          "end": 1798815600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798815600000,
-          "end": 1798819200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798819200000,
-          "end": 1798822800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798822800000,
-          "end": 1798826400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798826400000,
-          "end": 1798830000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798830000000,
-          "end": 1798833600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798833600000,
-          "end": 1798837200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798837200000,
-          "end": 1798840800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798840800000,
-          "end": 1798844400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 3,
-            "droite": 1
-          },
-          "total": 5
-        },
-        {
-          "start": 1798844400000,
-          "end": 1798848000000,
-          "counts": {
-            "gauche": 2,
-            "centre": 2,
-            "droite": 3
-          },
-          "total": 7
-        },
-        {
-          "start": 1798848000000,
-          "end": 1798851600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Les États-Unis et l'Iran ont entamé des hostilités au Moyen-Orient ce samedi 2 janvier.",
-          "Des frappes conjointes américano-israéliennes ont touché Téhéran, Machhad et Ispahan.",
-          "L'Iran a riposté en envoyant des missiles vers Israël."
-        ],
-        "centre": [
-          "Donald Trump a confirmé le lancement d'une attaque conjointe d'envergure menée par les États-Unis et Israël contre l'Iran.",
-          "Des explosions ont retenti dans plusieurs villes iraniennes, notamment à Téhéran, Machhad et Ispahan.",
-          "Ces frappes surviennent peu avant l'investiture d'un nouveau Congrès américain à majorité démocrate."
-        ],
-        "droite": [
-          "Donald Trump qualifie l'offensive américano-israélienne contre l'Iran d'attaque « rarement vue dans l'ère militaire moderne ».",
-          "Le dirigeant américain justifie cette action en affirmant que Téhéran préparait des assassinats et des attaques chimiques.",
-          "Le guide suprême Mojtaba Khamenei aurait été visé par une tentative d'assassinat lors de ces bombardements."
-        ]
-      },
-      "differences": [
-        "La gauche met l'accent sur la chronologie en direct des événements et l'embrasement généralisé du conflit au Moyen-Orient.",
-        "Le centre adopte un format de suivi en direct en insistant sur la dimension géopolitique et le calendrier politique américain entourant l'opération.",
-        "La droite se focalise sur les déclarations martiales de Donald Trump et les justifications sécuritaires avancées pour légitimer l'offensive."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 14,
-      "summarizedAt": "2027-01-02T00:01:34.516Z"
     },
     {
       "id": "73b36938366b",
@@ -33576,6 +33640,702 @@
       "summarizedAt": "2027-01-01T19:01:34.612Z"
     },
     {
+      "id": "d362c7805c3e",
+      "slug": "a-strasbourg-les-gardes-a-vue-de-deux-suspects-apres-des-cris",
+      "title": "Cris « Allah Akbar » dans des églises à Strasbourg : les gardes à vue de deux suspects sont levées",
+      "createdAt": "2027-01-01T13:01:29.485Z",
+      "storyDay": "2027-01-01",
+      "articles": [
+        {
+          "id": "058199821b60",
+          "outletId": "cnews",
+          "headline": "Cris «Allah akbar» dans des églises à Strasbourg : où en sont les enquêtes ?",
+          "url": "https://www.cnews.fr/france/2027-01-01/cris-allah-akbar-dans-des-eglises-strasbourg-ou-en-sont-les-enquetes-1982308",
+          "publishedAt": "2027-01-01T21:43:00.000Z",
+          "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261127_5129521_v1_highres_francebasrhinstrasbourgoldtownunescoplaceduchat-taille1200_6b3663ea7302a_1_6b38193249b44.jpg?itok=F2-Kog6r",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "d09a7843dee8",
+          "outletId": "le-parisien",
+          "headline": "Cris « Allah akbar » à Strasbourg : gardes à vue levées, aucun lien entre les deux affaires",
+          "url": "https://www.leparisien.fr/faits-divers/cris-allah-akbar-a-strasbourg-gardes-a-vue-levees-aucun-lien-entre-les-deux-affaires-01-01-2027-KZN7GYLQ4RCO3N3J4HTJYGBF34.php",
+          "publishedAt": "2027-01-01T14:01:26.616Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "406d3e7d531b",
+          "outletId": "franceinfo",
+          "headline": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires",
+          "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2027-01-01T12:41:03.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/DXZCavH21z52dKj1Rp6yuNNieEI/0x544:5914x3871/432x243/filters:format(jpg)/2026/12/31/6b366cb3170f4768452778.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "b6085181258c",
+          "outletId": "la-croix",
+          "headline": "Cris « Allah Akbar » dans des églises à Strasbourg : gardes à vue levées, aucun lien entre les deux affaires",
+          "url": "https://www.la-croix.com/religion/cris-allah-akbar-dans-des-eglises-a-strasbourg-gardes-a-vue-levees-aucun-lien-entre-les-deux-affaires-20270101",
+          "publishedAt": "2027-01-01T12:37:44.000Z",
+          "imageUrl": "https://i.la-croix.com/x/2027/01/01/2626000-les-forces-de-l-ordre-ont-ete-mobilisees-apres-lal.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "387663268439",
+          "outletId": "europe-1",
+          "headline": "Deux hommes qui crient «Allah Akbar» dans des églises à Strasbourg : gardes à vue levées et aucun lien entre les affaires",
+          "url": "https://www.europe1.fr/faits-divers/deux-hommes-qui-crient-allah-akbar-dans-des-eglises-a-strasbourg-gardes-a-vue-levees-et-aucun-lien-entre-les-affaires-1267198?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2027-01-01T12:23:31.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2027/01/01/13/afp_20261231_hl_amirdass_3431279_v1_highres_francesecurityalert_1_6b379a6e6e022.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "7db19487e51f",
+          "outletId": "bfmtv",
+          "headline": "Cris \"Allah Akbar\" dans des églises à Strasbourg: les gardes à vue des deux suspects levées, aucun lien entre les deux affaires",
+          "url": "https://www.bfmtv.com/alsace/bas-rhin/strasbourg/cris-allah-akbar-dans-des-eglises-a-strasbourg-les-gardes-a-vue-des-deux-suspects-levees-aucun-lien-entre-les-deux-affaires_AD-202701010216.html",
+          "publishedAt": "2027-01-01T12:02:20.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SEf8kSJbEZoDKky6NMEMtFrJiTM=/0x111:2048x1263/800x0/images/cathedrale-Notre-Dame-de-Strasbourg-2409172.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        }
+      ],
+      "topicId": "d362c7805c3e",
+      "titledArticleCount": 5,
+      "section": "misc",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798754400000,
+          "end": 1798758000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798758000000,
+          "end": 1798761600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798761600000,
+          "end": 1798765200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798765200000,
+          "end": 1798768800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798776000000,
+          "end": 1798779600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798779600000,
+          "end": 1798783200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798783200000,
+          "end": 1798786800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798786800000,
+          "end": 1798790400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798790400000,
+          "end": 1798794000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798794000000,
+          "end": 1798797600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798797600000,
+          "end": 1798801200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798801200000,
+          "end": 1798804800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798804800000,
+          "end": 1798808400000,
+          "counts": {
+            "gauche": 1,
+            "centre": 2,
+            "droite": 1
+          },
+          "total": 4
+        },
+        {
+          "start": 1798808400000,
+          "end": 1798812000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798812000000,
+          "end": 1798815600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798815600000,
+          "end": 1798819200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798819200000,
+          "end": 1798822800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798822800000,
+          "end": 1798826400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798826400000,
+          "end": 1798830000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798830000000,
+          "end": 1798833600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798833600000,
+          "end": 1798837200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798837200000,
+          "end": 1798840800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Les gardes à vue des deux individus interpellés jeudi à Strasbourg ont été levées vendredi 1er novembre.",
+          "Le parquet confirme qu'aucun lien n'existe entre les deux incidents survenus dans des édifices religieux.",
+          "Une équipe de déminage a été dépêchée sur place après l'arrestation de l'un des mis en cause, qui était déjà connu des services de police."
+        ],
+        "centre": [
+          "Les gardes à vue des deux hommes suspectés d'avoir crié « Allah Akbar » dans des églises de Strasbourg ont été levées vendredi 1er novembre.",
+          "Le parquet de Strasbourg a indiqué qu'aucun lien n'était établi entre les deux affaires concernant la cathédrale Notre-Dame et l'église Saint-Jean.",
+          "Les autorités judiciaires ont précisé que le discernement de l'un des suspects était aboli, nécessitant une prise en charge psychiatrique."
+        ],
+        "droite": [
+          "Les gardes à vue des deux hommes interpellés pour avoir scandé des slogans religieux dans des édifices chrétiens de Strasbourg ont été levées.",
+          "Le parquet a officiellement écarté tout lien entre l'incident de la cathédrale et celui de l'église Saint-Jean.",
+          "La procureure de la République a précisé que la santé mentale du suspect principal justifiait une hospitalisation psychiatrique en raison d'un discernement aboli."
+        ]
+      },
+      "differences": [
+        "La gauche (représentée par franceinfo) insiste sur le profil de l'individu connu des services de police et la présence d'une équipe de déminage sur les lieux.",
+        "Le centre privilégie une relation factuelle et institutionnelle en s'appuyant sur les communiqués du parquet et le suivi de l'enquête.",
+        "La droite (représentée par Europe 1) détaille l'état de santé mentale du suspect et sa prise en charge psychiatrique annoncée par la procureure."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2027-01-01T14:01:26.616Z"
+    },
+    {
+      "id": "e424c657d436",
+      "slug": "la-sncf-rouvre-le-rer-b-au-sud-de-paris-apres-deux-semaines-d",
+      "title": "La SNCF rouvre le RER B au sud de Paris après deux semaines d'interruption",
+      "createdAt": "2027-01-01T19:01:34.612Z",
+      "storyDay": "2027-01-01",
+      "articles": [
+        {
+          "id": "1961501fdfcf",
+          "outletId": "cnews",
+          "headline": "RER B : le trafic va reprendre au sud de Paris à partir de ce samedi",
+          "url": "https://www.cnews.fr/france/2027-01-01/rer-b-le-trafic-va-reprendre-au-sud-de-paris-partir-de-ce-samedi-1982272",
+          "publishedAt": "2027-01-01T19:36:46.000Z",
+          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261230_hl_ebroncard_3430846_v1_highres_franceparisianpublictransport_6b37f52d52824.jpg?h=df3c6bf4&itok=SuHxOw92",
+          "frontPage": false,
+          "kind": "news",
+          "section": "other"
+        },
+        {
+          "id": "59278790b3f4",
+          "outletId": "le-parisien",
+          "headline": "Fin de galère sur le RER B : après deux semaines de travaux jour et nuit, les trains vont de nouveau circuler sur toute la ligne",
+          "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/fin-de-galere-sur-le-rer-b-apres-deux-semaines-de-travaux-jour-et-nuit-les-trains-vont-de-nouveau-circuler-sur-toute-la-ligne-01-01-2027-4FOUNJAUJNATJAGUZZVFVNYWXQ.php",
+          "publishedAt": "2027-01-01T19:01:34.612Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "77ac2bd243f4",
+          "outletId": "bfmtv",
+          "headline": "Interrompu depuis deux semaines en raison d'un incendie, le trafic du RER B au sud de Paris va reprendre ce samedi",
+          "url": "https://www.bfmtv.com/economie/entreprises/transports/interrompu-depuis-deux-semaines-en-raison-d-un-incendie-le-trafic-du-rer-b-au-sud-de-paris-va-reprendre-ce-samedi_AD-202701010324.html",
+          "publishedAt": "2027-01-01T18:51:14.000Z",
+          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/si2QfqH54t6eFlkYHQUHMD3_YwM=/0x40:768x472/800x0/images/Le-trafic-sur-la-ligne-B-du-RER-en-region-parisienne-reprendra-normalement-a-partir-de-lundi-apres-quatre-jours-de-travaux-intensifs-dans-la-foulee-du-deraillement-dun-train-pres-de-la-gare-de-Denfert-Rochereau-370258.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "eb4afc9fdc67",
+          "outletId": "europe-1",
+          "headline": "RER B : reprise du trafic au sud de Paris à partir de samedi",
+          "url": "https://www.europe1.fr/societe/rer-b-reprise-du-trafic-au-sud-de-paris-a-partir-de-samedi-1267351?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2027-01-01T18:14:00.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2027/01/01/19/afp_20260713_hl_dperron_3230935_v1_highres_franceillustrationratparcueil_1_6b2cc9f7cd0d3_6b301f56b2ab5_6b37f1372d300.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "9f2c482968fe",
+          "outletId": "le-monde",
+          "headline": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
+          "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
+          "publishedAt": "2027-01-01T18:03:57.000Z",
+          "imageUrl": "https://img.lemde.fr/2026/12/20/1188/0/7223/3611/644/322/60/0/6671bed_upload-1-d7mvm5iqjk56-afp-20231218-34874xw-v1-highres-francetransportstrike.jpg",
+          "photoCredit": "DIMITAR DILKOFF/AFP",
+          "frontPage": false,
+          "kind": "news",
+          "section": "society"
+        },
+        {
+          "id": "2630b4cd91ed",
+          "outletId": "le-figaro",
+          "headline": "RER B : coupée depuis deux semaines après un incendie, la ligne va rouvrir samedi matin",
+          "url": "https://www.lefigaro.fr/conjoncture/rer-b-coupee-depuis-deux-semaines-apres-un-incendie-la-ligne-va-rouvrir-samedi-matin-20270101",
+          "publishedAt": "2027-01-01T17:21:03.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2027/01/01/7294db670a3ebc9d9d6bef5e6c86cf0e60734e593de29d60f2b60814ec1f5ef3.jpg",
+          "photoCredit": "Sébastien SORIANO / Le Figaro",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc",
+          "everFrontPage": true
+        }
+      ],
+      "topicId": "9e87a79595b6",
+      "titledArticleCount": 5,
+      "section": "society",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798747200000,
+          "end": 1798750800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798750800000,
+          "end": 1798754400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798754400000,
+          "end": 1798758000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798758000000,
+          "end": 1798761600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798761600000,
+          "end": 1798765200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798765200000,
+          "end": 1798768800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798776000000,
+          "end": 1798779600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798779600000,
+          "end": 1798783200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798783200000,
+          "end": 1798786800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798786800000,
+          "end": 1798790400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798790400000,
+          "end": 1798794000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798794000000,
+          "end": 1798797600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798797600000,
+          "end": 1798801200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798801200000,
+          "end": 1798804800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798804800000,
+          "end": 1798808400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798808400000,
+          "end": 1798812000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798812000000,
+          "end": 1798815600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798815600000,
+          "end": 1798819200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798819200000,
+          "end": 1798822800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798822800000,
+          "end": 1798826400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798826400000,
+          "end": 1798830000000,
+          "counts": {
+            "gauche": 1,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 3
+        },
+        {
+          "start": 1798830000000,
+          "end": 1798833600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 1
+          },
+          "total": 2
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Le trafic sur le RER B reprend ce samedi au sud de Paris après une interruption de quatorze jours.",
+          "La fermeture de la ligne faisait suite à un incendie survenu le 19 décembre.",
+          "Yann Gérard, directeur du RER B, a confirmé le retour d'un service normal."
+        ],
+        "centre": [
+          "La circulation des trains sur le RER B reprend ce samedi sur l'ensemble de la ligne après deux semaines d'arrêt.",
+          "L'interruption était localisée entre les stations Antony et Le Guichet à la suite d'un incendie déclaré le 19 décembre dans un local technique.",
+          "Des travaux menés jour et nuit ont permis de rétablir la situation à la date prévue."
+        ],
+        "droite": [
+          "La RATP a annoncé la reprise normale du trafic sur le RER B au sud de Paris dès samedi matin.",
+          "La ligne était coupée depuis quatorze jours entre Antony et Le Guichet en raison d'un incendie survenu le 19 décembre.",
+          "Le sinistre, localisé dans un local technique à Massy-Palaiseau, avait endommagé ou totalement fait fondre une centaine de câbles.",
+          "La RATP prévoit de maintenir une surveillance renforcée sur les installations."
+        ]
+      },
+      "differences": [
+        "Le camp gauche, représenté par Le Monde, se focalise strictement sur l'annonce officielle de la reprise du service par la direction.",
+        "Le camp centre insiste sur l'ampleur des efforts techniques en soulignant le travail continu jour et nuit pour achever les réparations.",
+        "Le camp droite détaille avec précision l'origine matérielle des dégâts à Massy-Palaiseau et mentionne la mise en place d'une surveillance renforcée par la RATP."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2027-01-01T19:01:34.612Z"
+    },
+    {
       "id": "aad5a6780870",
       "slug": "des-hackeurs-piratent-le-site-de-la-ville-de-bourges-et",
       "title": "Le site de la ville de Bourges subit une cyberattaque et le hacker 0xRuby interpelle Laurent Nuñez",
@@ -33943,356 +34703,6 @@
       "summarizedAt": "2027-01-01T16:01:34.934Z"
     },
     {
-      "id": "e424c657d436",
-      "slug": "la-sncf-rouvre-le-rer-b-au-sud-de-paris-apres-deux-semaines-d",
-      "title": "La SNCF rouvre le RER B au sud de Paris après deux semaines d'interruption",
-      "createdAt": "2027-01-01T19:01:34.612Z",
-      "storyDay": "2027-01-01",
-      "articles": [
-        {
-          "id": "1961501fdfcf",
-          "outletId": "cnews",
-          "headline": "RER B : le trafic va reprendre au sud de Paris à partir de ce samedi",
-          "url": "https://www.cnews.fr/france/2027-01-01/rer-b-le-trafic-va-reprendre-au-sud-de-paris-partir-de-ce-samedi-1982272",
-          "publishedAt": "2027-01-01T19:36:46.000Z",
-          "imageUrl": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/afp_20261230_hl_ebroncard_3430846_v1_highres_franceparisianpublictransport_6b37f52d52824.jpg?h=df3c6bf4&itok=SuHxOw92",
-          "frontPage": false,
-          "kind": "news",
-          "section": "other"
-        },
-        {
-          "id": "59278790b3f4",
-          "outletId": "le-parisien",
-          "headline": "Fin de galère sur le RER B : après deux semaines de travaux jour et nuit, les trains vont de nouveau circuler sur toute la ligne",
-          "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/fin-de-galere-sur-le-rer-b-apres-deux-semaines-de-travaux-jour-et-nuit-les-trains-vont-de-nouveau-circuler-sur-toute-la-ligne-01-01-2027-4FOUNJAUJNATJAGUZZVFVNYWXQ.php",
-          "publishedAt": "2027-01-01T19:01:34.612Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "77ac2bd243f4",
-          "outletId": "bfmtv",
-          "headline": "Interrompu depuis deux semaines en raison d'un incendie, le trafic du RER B au sud de Paris va reprendre ce samedi",
-          "url": "https://www.bfmtv.com/economie/entreprises/transports/interrompu-depuis-deux-semaines-en-raison-d-un-incendie-le-trafic-du-rer-b-au-sud-de-paris-va-reprendre-ce-samedi_AD-202701010324.html",
-          "publishedAt": "2027-01-01T18:51:14.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/si2QfqH54t6eFlkYHQUHMD3_YwM=/0x40:768x472/800x0/images/Le-trafic-sur-la-ligne-B-du-RER-en-region-parisienne-reprendra-normalement-a-partir-de-lundi-apres-quatre-jours-de-travaux-intensifs-dans-la-foulee-du-deraillement-dun-train-pres-de-la-gare-de-Denfert-Rochereau-370258.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "eb4afc9fdc67",
-          "outletId": "europe-1",
-          "headline": "RER B : reprise du trafic au sud de Paris à partir de samedi",
-          "url": "https://www.europe1.fr/societe/rer-b-reprise-du-trafic-au-sud-de-paris-a-partir-de-samedi-1267351?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2027-01-01T18:14:00.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2027/01/01/19/afp_20260713_hl_dperron_3230935_v1_highres_franceillustrationratparcueil_1_6b2cc9f7cd0d3_6b301f56b2ab5_6b37f1372d300.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "9f2c482968fe",
-          "outletId": "le-monde",
-          "headline": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
-          "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
-          "publishedAt": "2027-01-01T18:03:57.000Z",
-          "imageUrl": "https://img.lemde.fr/2026/12/20/1188/0/7223/3611/644/322/60/0/6671bed_upload-1-d7mvm5iqjk56-afp-20231218-34874xw-v1-highres-francetransportstrike.jpg",
-          "photoCredit": "DIMITAR DILKOFF/AFP",
-          "frontPage": false,
-          "kind": "news",
-          "section": "society"
-        },
-        {
-          "id": "2630b4cd91ed",
-          "outletId": "le-figaro",
-          "headline": "RER B : coupée depuis deux semaines après un incendie, la ligne va rouvrir samedi matin",
-          "url": "https://www.lefigaro.fr/conjoncture/rer-b-coupee-depuis-deux-semaines-apres-un-incendie-la-ligne-va-rouvrir-samedi-matin-20270101",
-          "publishedAt": "2027-01-01T17:21:03.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2027/01/01/7294db670a3ebc9d9d6bef5e6c86cf0e60734e593de29d60f2b60814ec1f5ef3.jpg",
-          "photoCredit": "Sébastien SORIANO / Le Figaro",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc",
-          "everFrontPage": true
-        }
-      ],
-      "topicId": "9e87a79595b6",
-      "titledArticleCount": 5,
-      "section": "society",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798747200000,
-          "end": 1798750800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798750800000,
-          "end": 1798754400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798754400000,
-          "end": 1798758000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798758000000,
-          "end": 1798761600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798761600000,
-          "end": 1798765200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798765200000,
-          "end": 1798768800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798768800000,
-          "end": 1798772400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798772400000,
-          "end": 1798776000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798776000000,
-          "end": 1798779600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798779600000,
-          "end": 1798783200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798783200000,
-          "end": 1798786800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798786800000,
-          "end": 1798790400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798790400000,
-          "end": 1798794000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798794000000,
-          "end": 1798797600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798797600000,
-          "end": 1798801200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798801200000,
-          "end": 1798804800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798804800000,
-          "end": 1798808400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798808400000,
-          "end": 1798812000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798812000000,
-          "end": 1798815600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798815600000,
-          "end": 1798819200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798819200000,
-          "end": 1798822800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798822800000,
-          "end": 1798826400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798826400000,
-          "end": 1798830000000,
-          "counts": {
-            "gauche": 1,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 3
-        },
-        {
-          "start": 1798830000000,
-          "end": 1798833600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 1
-          },
-          "total": 2
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Le trafic sur le RER B reprend ce samedi au sud de Paris après une interruption de quatorze jours.",
-          "La fermeture de la ligne faisait suite à un incendie survenu le 19 décembre.",
-          "Yann Gérard, directeur du RER B, a confirmé le retour d'un service normal."
-        ],
-        "centre": [
-          "La circulation des trains sur le RER B reprend ce samedi sur l'ensemble de la ligne après deux semaines d'arrêt.",
-          "L'interruption était localisée entre les stations Antony et Le Guichet à la suite d'un incendie déclaré le 19 décembre dans un local technique.",
-          "Des travaux menés jour et nuit ont permis de rétablir la situation à la date prévue."
-        ],
-        "droite": [
-          "La RATP a annoncé la reprise normale du trafic sur le RER B au sud de Paris dès samedi matin.",
-          "La ligne était coupée depuis quatorze jours entre Antony et Le Guichet en raison d'un incendie survenu le 19 décembre.",
-          "Le sinistre, localisé dans un local technique à Massy-Palaiseau, avait endommagé ou totalement fait fondre une centaine de câbles.",
-          "La RATP prévoit de maintenir une surveillance renforcée sur les installations."
-        ]
-      },
-      "differences": [
-        "Le camp gauche, représenté par Le Monde, se focalise strictement sur l'annonce officielle de la reprise du service par la direction.",
-        "Le camp centre insiste sur l'ampleur des efforts techniques en soulignant le travail continu jour et nuit pour achever les réparations.",
-        "Le camp droite détaille avec précision l'origine matérielle des dégâts à Massy-Palaiseau et mentionne la mise en place d'une surveillance renforcée par la RATP."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2027-01-01T19:01:34.612Z"
-    },
-    {
       "id": "c73aa11d9ee2",
       "slug": "donald-trump-affirme-s-attendre-a-un-depart-de-la-famille",
       "title": "Donald Trump affirme s'attendre à un départ de la famille Castro de Cuba",
@@ -34642,6 +35052,353 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 5,
       "summarizedAt": "2027-01-01T15:01:38.613Z"
+    },
+    {
+      "id": "b0aa9e48be14",
+      "slug": "une-maison-louee-pour-le-nouvel-an-est-saccagee-par-une",
+      "title": "Une maison louée pour le Nouvel An est saccagée par une centaine de personnes à Jouy-en-Josas dans les Yvelines",
+      "createdAt": "2027-01-01T21:01:32.027Z",
+      "storyDay": "2027-01-01",
+      "articles": [
+        {
+          "id": "7ffe37730d2f",
+          "outletId": "le-parisien",
+          "headline": "« Du sacage organisé » : elle loue ses appartements pour le Nouvel An et les retrouve détruits",
+          "url": "https://www.leparisien.fr/video/actualites/faits-divers/du-sacage-organise-elle-loue-ses-appartements-pour-le-nouvel-an-et-les-retrouve-saccages-01-01-2027-GRMJQ6EPQRH3XHHUVMOUPQWQLI.php",
+          "publishedAt": "2027-01-01T22:01:51.752Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "d1849c364ed1",
+          "outletId": "le-parisien",
+          "headline": "« Ils sont venus pour tout détruire » : à Jouy-en-Josas, une propriétaire retrouve ses trois appartements loués pour le réveillon saccagés",
+          "url": "https://www.leparisien.fr/yvelines-78/ils-sont-venus-pour-tout-detruire-a-jouy-en-josas-une-proprietaire-retrouve-ses-trois-appartements-loues-pour-le-reveillon-du-nouvel-an-saccages-01-01-2027-57IXA324VBGQVCNKMOLUZDH7Z4.php",
+          "publishedAt": "2027-01-01T21:01:32.027Z",
+          "frontPage": false,
+          "datedAtCollection": true,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "29f4c852e3ca",
+          "outletId": "tf1-info",
+          "headline": "Soirée du Nouvel An : 150 fêtards saccagent sa maison",
+          "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-soiree-du-nouvel-an-150-fetards-saccagent-sa-maison-43979-2486040.html",
+          "publishedAt": "2027-01-01T20:25:12.000Z",
+          "imageUrl": "https://photos.tf1info.fr/images/1024/576/soiree-du-nouvel-an-150-fetards-saccagent-sa-maison-6b2ffe-0@1x.jpeg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "00971500d9a5",
+          "outletId": "franceinfo",
+          "headline": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
+          "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html#xtor=RSS-3-[lestitres]",
+          "publishedAt": "2027-01-01T19:41:48.000Z",
+          "imageUrl": "https://www.franceinfo.fr/pictures/nWIR0_VnkrZXpIsvTa1rKYjrZyk/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b38008bedbd8547003999.png",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "ca466721f996",
+          "outletId": "le-figaro",
+          "headline": "«Trous dans les murs», invités volés, «porte arrachée»… Dans les Yvelines, une maison louée pour le réveillon est retrouvée saccagée",
+          "url": "https://www.lefigaro.fr/faits-divers/trous-dans-les-murs-invites-voles-porte-arrachee-dans-les-yvelines-une-maison-louee-pour-le-reveillon-est-retrouvee-saccagee-20270101",
+          "publishedAt": "2027-01-01T17:58:29.000Z",
+          "imageUrl": "https://i.f1g.fr/media/cms/orig/2027/01/01/04dc4aaf0fbb930dd9126cc248415467337610d2557e8f498f6fe76da8a0ef99.JPG",
+          "photoCredit": "Nicola K/peopleimages.com / ADOBE STOCK",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        },
+        {
+          "id": "4aeb87396959",
+          "outletId": "europe-1",
+          "headline": "INFO EUROPE 1 - Yvelines : une maison louée pour le Nouvel An saccagée par une centaine de personnes",
+          "url": "https://www.europe1.fr/police-justice/info-europe-1-yvelines-une-maison-louee-pour-le-nouvel-an-saccagee-par-une-centaine-de-personnes-1267258?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+          "publishedAt": "2027-01-01T14:23:31.000Z",
+          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Police/bastien_ohier_hans_lucas_hans_lucas_via_afp_699203074bba1.jpg",
+          "frontPage": false,
+          "kind": "news",
+          "section": "misc"
+        }
+      ],
+      "topicId": "b0aa9e48be14",
+      "titledArticleCount": 5,
+      "section": "misc",
+      "everInEdition": true,
+      "activity": [
+        {
+          "start": 1798758000000,
+          "end": 1798761600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798761600000,
+          "end": 1798765200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798765200000,
+          "end": 1798768800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798768800000,
+          "end": 1798772400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798772400000,
+          "end": 1798776000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798776000000,
+          "end": 1798779600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798779600000,
+          "end": 1798783200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798783200000,
+          "end": 1798786800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798786800000,
+          "end": 1798790400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798790400000,
+          "end": 1798794000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798794000000,
+          "end": 1798797600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798797600000,
+          "end": 1798801200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798801200000,
+          "end": 1798804800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798804800000,
+          "end": 1798808400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798808400000,
+          "end": 1798812000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798812000000,
+          "end": 1798815600000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798815600000,
+          "end": 1798819200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798819200000,
+          "end": 1798822800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798822800000,
+          "end": 1798826400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798826400000,
+          "end": 1798830000000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 0
+        },
+        {
+          "start": 1798830000000,
+          "end": 1798833600000,
+          "counts": {
+            "gauche": 1,
+            "centre": 0,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798833600000,
+          "end": 1798837200000,
+          "counts": {
+            "gauche": 0,
+            "centre": 0,
+            "droite": 1
+          },
+          "total": 1
+        },
+        {
+          "start": 1798837200000,
+          "end": 1798840800000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        },
+        {
+          "start": 1798840800000,
+          "end": 1798844400000,
+          "counts": {
+            "gauche": 0,
+            "centre": 1,
+            "droite": 0
+          },
+          "total": 1
+        }
+      ],
+      "summaries": {
+        "gauche": [
+          "Près de 150 personnes ont envahi trois appartements mitoyens à Jouy-en-Josas pour le réveillon du Nouvel An.",
+          "La propriétaire dénonce un événement commercial prémédité avec une entrée fixée à 20 euros.",
+          "Le mobilier de la location a été jeté directement par les fenêtres au cours des dégradations."
+        ],
+        "centre": [
+          "Une propriétaire a retrouvé ses trois logements situés à Jouy-en-Josas entièrement saccagés après le Nouvel An.",
+          "Un locataire avait réservé l'ensemble de la maison sur une plateforme en ligne pour y organiser une soirée.",
+          "Les auteurs ont transformé le pavillon en espace festif payant avec une entrée fixée à 20 euros."
+        ],
+        "droite": [
+          "Environ 150 fêtards ont participé à une soirée clandestine organisée dans un pavillon loué à Jouy-en-Josas.",
+          "Les forces de l'ordre sont intervenues vers 2h50 dans la nuit du 1er janvier pour constater les dégâts.",
+          "Le propriétaire a déposé une plainte pour des dégradations chiffrées à plusieurs milliers d'euros."
+        ]
+      },
+      "differences": [
+        "La gauche met l'accent sur le préjudice subi par la propriétaire et le caractère commercial de l'événement à travers des citations directes.",
+        "Le centre livre un compte-rendu factuel et synthétique des faits en insistant sur le détournement d'une location en ligne.",
+        "La droite détaille l'intervention des forces de l'ordre et le dépôt de plainte du propriétaire en qualifiant précisément les dégâts matériels constatés."
+      ],
+      "promptVersion": "sum-7",
+      "summarizedArticleCount": 5,
+      "summarizedAt": "2027-01-01T21:01:32.027Z"
     },
     {
       "id": "2b85500a4086",
@@ -35197,688 +35954,6 @@
       "promptVersion": "sum-7",
       "summarizedArticleCount": 23,
       "summarizedAt": "2027-01-01T10:01:20.461Z"
-    },
-    {
-      "id": "b0aa9e48be14",
-      "slug": "une-maison-louee-pour-le-nouvel-an-est-saccagee-par-une",
-      "title": "Une maison louée pour le Nouvel An est saccagée par une centaine de personnes à Jouy-en-Josas dans les Yvelines",
-      "createdAt": "2027-01-01T21:01:32.027Z",
-      "storyDay": "2027-01-01",
-      "articles": [
-        {
-          "id": "7ffe37730d2f",
-          "outletId": "le-parisien",
-          "headline": "« Du sacage organisé » : elle loue ses appartements pour le Nouvel An et les retrouve détruits",
-          "url": "https://www.leparisien.fr/video/actualites/faits-divers/du-sacage-organise-elle-loue-ses-appartements-pour-le-nouvel-an-et-les-retrouve-saccages-01-01-2027-GRMJQ6EPQRH3XHHUVMOUPQWQLI.php",
-          "publishedAt": "2027-01-01T22:01:51.752Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "d1849c364ed1",
-          "outletId": "le-parisien",
-          "headline": "« Ils sont venus pour tout détruire » : à Jouy-en-Josas, une propriétaire retrouve ses trois appartements loués pour le réveillon saccagés",
-          "url": "https://www.leparisien.fr/yvelines-78/ils-sont-venus-pour-tout-detruire-a-jouy-en-josas-une-proprietaire-retrouve-ses-trois-appartements-loues-pour-le-reveillon-du-nouvel-an-saccages-01-01-2027-57IXA324VBGQVCNKMOLUZDH7Z4.php",
-          "publishedAt": "2027-01-01T21:01:32.027Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "29f4c852e3ca",
-          "outletId": "tf1-info",
-          "headline": "Soirée du Nouvel An : 150 fêtards saccagent sa maison",
-          "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-soiree-du-nouvel-an-150-fetards-saccagent-sa-maison-43979-2486040.html",
-          "publishedAt": "2027-01-01T20:25:12.000Z",
-          "imageUrl": "https://photos.tf1info.fr/images/1024/576/soiree-du-nouvel-an-150-fetards-saccagent-sa-maison-6b2ffe-0@1x.jpeg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "00971500d9a5",
-          "outletId": "franceinfo",
-          "headline": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
-          "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2027-01-01T19:41:48.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/nWIR0_VnkrZXpIsvTa1rKYjrZyk/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b38008bedbd8547003999.png",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "ca466721f996",
-          "outletId": "le-figaro",
-          "headline": "«Trous dans les murs», invités volés, «porte arrachée»… Dans les Yvelines, une maison louée pour le réveillon est retrouvée saccagée",
-          "url": "https://www.lefigaro.fr/faits-divers/trous-dans-les-murs-invites-voles-porte-arrachee-dans-les-yvelines-une-maison-louee-pour-le-reveillon-est-retrouvee-saccagee-20270101",
-          "publishedAt": "2027-01-01T17:58:29.000Z",
-          "imageUrl": "https://i.f1g.fr/media/cms/orig/2027/01/01/04dc4aaf0fbb930dd9126cc248415467337610d2557e8f498f6fe76da8a0ef99.JPG",
-          "photoCredit": "Nicola K/peopleimages.com / ADOBE STOCK",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "4aeb87396959",
-          "outletId": "europe-1",
-          "headline": "INFO EUROPE 1 - Yvelines : une maison louée pour le Nouvel An saccagée par une centaine de personnes",
-          "url": "https://www.europe1.fr/police-justice/info-europe-1-yvelines-une-maison-louee-pour-le-nouvel-an-saccagee-par-une-centaine-de-personnes-1267258?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2027-01-01T14:23:31.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Police/bastien_ohier_hans_lucas_hans_lucas_via_afp_699203074bba1.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        }
-      ],
-      "topicId": "b0aa9e48be14",
-      "titledArticleCount": 5,
-      "section": "misc",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798758000000,
-          "end": 1798761600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798761600000,
-          "end": 1798765200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798765200000,
-          "end": 1798768800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798768800000,
-          "end": 1798772400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798772400000,
-          "end": 1798776000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798776000000,
-          "end": 1798779600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798779600000,
-          "end": 1798783200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798783200000,
-          "end": 1798786800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798786800000,
-          "end": 1798790400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798790400000,
-          "end": 1798794000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798794000000,
-          "end": 1798797600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798797600000,
-          "end": 1798801200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798801200000,
-          "end": 1798804800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798804800000,
-          "end": 1798808400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798808400000,
-          "end": 1798812000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798812000000,
-          "end": 1798815600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798815600000,
-          "end": 1798819200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798819200000,
-          "end": 1798822800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798822800000,
-          "end": 1798826400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798826400000,
-          "end": 1798830000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798830000000,
-          "end": 1798833600000,
-          "counts": {
-            "gauche": 1,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798833600000,
-          "end": 1798837200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 1
-          },
-          "total": 1
-        },
-        {
-          "start": 1798837200000,
-          "end": 1798840800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        },
-        {
-          "start": 1798840800000,
-          "end": 1798844400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Près de 150 personnes ont envahi trois appartements mitoyens à Jouy-en-Josas pour le réveillon du Nouvel An.",
-          "La propriétaire dénonce un événement commercial prémédité avec une entrée fixée à 20 euros.",
-          "Le mobilier de la location a été jeté directement par les fenêtres au cours des dégradations."
-        ],
-        "centre": [
-          "Une propriétaire a retrouvé ses trois logements situés à Jouy-en-Josas entièrement saccagés après le Nouvel An.",
-          "Un locataire avait réservé l'ensemble de la maison sur une plateforme en ligne pour y organiser une soirée.",
-          "Les auteurs ont transformé le pavillon en espace festif payant avec une entrée fixée à 20 euros."
-        ],
-        "droite": [
-          "Environ 150 fêtards ont participé à une soirée clandestine organisée dans un pavillon loué à Jouy-en-Josas.",
-          "Les forces de l'ordre sont intervenues vers 2h50 dans la nuit du 1er janvier pour constater les dégâts.",
-          "Le propriétaire a déposé une plainte pour des dégradations chiffrées à plusieurs milliers d'euros."
-        ]
-      },
-      "differences": [
-        "La gauche met l'accent sur le préjudice subi par la propriétaire et le caractère commercial de l'événement à travers des citations directes.",
-        "Le centre livre un compte-rendu factuel et synthétique des faits en insistant sur le détournement d'une location en ligne.",
-        "La droite détaille l'intervention des forces de l'ordre et le dépôt de plainte du propriétaire en qualifiant précisément les dégâts matériels constatés."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2027-01-01T21:01:32.027Z"
-    },
-    {
-      "id": "d362c7805c3e",
-      "slug": "a-strasbourg-les-gardes-a-vue-de-deux-suspects-apres-des-cris",
-      "title": "Cris « Allah Akbar » dans des églises à Strasbourg : les gardes à vue de deux suspects sont levées",
-      "createdAt": "2027-01-01T13:01:29.485Z",
-      "storyDay": "2027-01-01",
-      "articles": [
-        {
-          "id": "d09a7843dee8",
-          "outletId": "le-parisien",
-          "headline": "Cris « Allah akbar » à Strasbourg : gardes à vue levées, aucun lien entre les deux affaires",
-          "url": "https://www.leparisien.fr/faits-divers/cris-allah-akbar-a-strasbourg-gardes-a-vue-levees-aucun-lien-entre-les-deux-affaires-01-01-2027-KZN7GYLQ4RCO3N3J4HTJYGBF34.php",
-          "publishedAt": "2027-01-01T14:01:26.616Z",
-          "frontPage": false,
-          "datedAtCollection": true,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "406d3e7d531b",
-          "outletId": "franceinfo",
-          "headline": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires",
-          "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]",
-          "publishedAt": "2027-01-01T12:41:03.000Z",
-          "imageUrl": "https://www.franceinfo.fr/pictures/DXZCavH21z52dKj1Rp6yuNNieEI/0x544:5914x3871/432x243/filters:format(jpg)/2026/12/31/6b366cb3170f4768452778.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "b6085181258c",
-          "outletId": "la-croix",
-          "headline": "Cris « Allah Akbar » dans des églises à Strasbourg : gardes à vue levées, aucun lien entre les deux affaires",
-          "url": "https://www.la-croix.com/religion/cris-allah-akbar-dans-des-eglises-a-strasbourg-gardes-a-vue-levees-aucun-lien-entre-les-deux-affaires-20270101",
-          "publishedAt": "2027-01-01T12:37:44.000Z",
-          "imageUrl": "https://i.la-croix.com/x/2027/01/01/2626000-les-forces-de-l-ordre-ont-ete-mobilisees-apres-lal.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "387663268439",
-          "outletId": "europe-1",
-          "headline": "Deux hommes qui crient «Allah Akbar» dans des églises à Strasbourg : gardes à vue levées et aucun lien entre les affaires",
-          "url": "https://www.europe1.fr/faits-divers/deux-hommes-qui-crient-allah-akbar-dans-des-eglises-a-strasbourg-gardes-a-vue-levees-et-aucun-lien-entre-les-affaires-1267198?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-          "publishedAt": "2027-01-01T12:23:31.000Z",
-          "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2027/01/01/13/afp_20261231_hl_amirdass_3431279_v1_highres_francesecurityalert_1_6b379a6e6e022.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        },
-        {
-          "id": "7db19487e51f",
-          "outletId": "bfmtv",
-          "headline": "Cris \"Allah Akbar\" dans des églises à Strasbourg: les gardes à vue des deux suspects levées, aucun lien entre les deux affaires",
-          "url": "https://www.bfmtv.com/alsace/bas-rhin/strasbourg/cris-allah-akbar-dans-des-eglises-a-strasbourg-les-gardes-a-vue-des-deux-suspects-levees-aucun-lien-entre-les-deux-affaires_AD-202701010216.html",
-          "publishedAt": "2027-01-01T12:02:20.000Z",
-          "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SEf8kSJbEZoDKky6NMEMtFrJiTM=/0x111:2048x1263/800x0/images/cathedrale-Notre-Dame-de-Strasbourg-2409172.jpg",
-          "frontPage": false,
-          "kind": "news",
-          "section": "misc"
-        }
-      ],
-      "topicId": "d362c7805c3e",
-      "titledArticleCount": 5,
-      "section": "misc",
-      "everInEdition": true,
-      "activity": [
-        {
-          "start": 1798729200000,
-          "end": 1798732800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798732800000,
-          "end": 1798736400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798736400000,
-          "end": 1798740000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798740000000,
-          "end": 1798743600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798743600000,
-          "end": 1798747200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798747200000,
-          "end": 1798750800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798750800000,
-          "end": 1798754400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798754400000,
-          "end": 1798758000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798758000000,
-          "end": 1798761600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798761600000,
-          "end": 1798765200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798765200000,
-          "end": 1798768800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798768800000,
-          "end": 1798772400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798772400000,
-          "end": 1798776000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798776000000,
-          "end": 1798779600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798779600000,
-          "end": 1798783200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798783200000,
-          "end": 1798786800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798786800000,
-          "end": 1798790400000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798790400000,
-          "end": 1798794000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798794000000,
-          "end": 1798797600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798797600000,
-          "end": 1798801200000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798801200000,
-          "end": 1798804800000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798804800000,
-          "end": 1798808400000,
-          "counts": {
-            "gauche": 1,
-            "centre": 2,
-            "droite": 1
-          },
-          "total": 4
-        },
-        {
-          "start": 1798808400000,
-          "end": 1798812000000,
-          "counts": {
-            "gauche": 0,
-            "centre": 0,
-            "droite": 0
-          },
-          "total": 0
-        },
-        {
-          "start": 1798812000000,
-          "end": 1798815600000,
-          "counts": {
-            "gauche": 0,
-            "centre": 1,
-            "droite": 0
-          },
-          "total": 1
-        }
-      ],
-      "summaries": {
-        "gauche": [
-          "Les gardes à vue des deux individus interpellés jeudi à Strasbourg ont été levées vendredi 1er novembre.",
-          "Le parquet confirme qu'aucun lien n'existe entre les deux incidents survenus dans des édifices religieux.",
-          "Une équipe de déminage a été dépêchée sur place après l'arrestation de l'un des mis en cause, qui était déjà connu des services de police."
-        ],
-        "centre": [
-          "Les gardes à vue des deux hommes suspectés d'avoir crié « Allah Akbar » dans des églises de Strasbourg ont été levées vendredi 1er novembre.",
-          "Le parquet de Strasbourg a indiqué qu'aucun lien n'était établi entre les deux affaires concernant la cathédrale Notre-Dame et l'église Saint-Jean.",
-          "Les autorités judiciaires ont précisé que le discernement de l'un des suspects était aboli, nécessitant une prise en charge psychiatrique."
-        ],
-        "droite": [
-          "Les gardes à vue des deux hommes interpellés pour avoir scandé des slogans religieux dans des édifices chrétiens de Strasbourg ont été levées.",
-          "Le parquet a officiellement écarté tout lien entre l'incident de la cathédrale et celui de l'église Saint-Jean.",
-          "La procureure de la République a précisé que la santé mentale du suspect principal justifiait une hospitalisation psychiatrique en raison d'un discernement aboli."
-        ]
-      },
-      "differences": [
-        "La gauche (représentée par franceinfo) insiste sur le profil de l'individu connu des services de police et la présence d'une équipe de déminage sur les lieux.",
-        "Le centre privilégie une relation factuelle et institutionnelle en s'appuyant sur les communiqués du parquet et le suivi de l'enquête.",
-        "La droite (représentée par Europe 1) détaille l'état de santé mentale du suspect et sa prise en charge psychiatrique annoncée par la procureure."
-      ],
-      "promptVersion": "sum-7",
-      "summarizedArticleCount": 5,
-      "summarizedAt": "2027-01-01T14:01:26.616Z"
     },
     {
       "id": "d57b3bb63313",
