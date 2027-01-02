@@ -6,6 +6,29 @@
   "storyDay": "2027-01-02",
   "articles": [
     {
+      "id": "6a60211beb36",
+      "outletId": "tf1-info",
+      "headline": "Lorraine : un pompier de 29 ans meurt en luttant contre un incendie à Longwy, un autre grièvement blessé",
+      "url": "https://www.tf1info.fr/justice-faits-divers/lorraine-un-sapeur-pompier-de-29-ans-meurt-en-luttant-contre-un-incendie-a-longwy-2486089.html",
+      "publishedAt": "2027-01-02T11:32:37.000Z",
+      "imageUrl": "https://photos.tf1info.fr/images/1024/650/pompier-illustration-b9a960-0@1x.jpeg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
+    {
+      "id": "ef4d0f484181",
+      "outletId": "20-minutes",
+      "headline": "Lorraine : Un pompier de 29 ans meurt en intervenant sur un incendie, un autre grièvement blessé",
+      "url": "https://www.20minutes.fr/faits_divers/4273077-20270102-lorraine-pompier-29-ans-meurt-intervenant-incendie-autre-grievement-blesse?at_medium=display&at_campaign=149",
+      "publishedAt": "2027-01-02T11:07:38.000Z",
+      "imageUrl": "https://img.20mn.fr/63dU9MiaTxezdZS8z2_7hyk/1200x768_rugby-19-09-2026-stade-maurice-david-global-series-wxv-france-vs-australie-incendie-d-un-car-rtm-peut-etre-le-car-des-australiennes-neirdaprod-2h5a5513-credit-adrien-pittore-sipa-2609191927",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
+    },
+    {
       "id": "cb2db09d9dd4",
       "outletId": "le-parisien",
       "headline": "Meurthe-et-Moselle : « Il accomplissait son devoir », un sapeur-pompier de 29 ans perd tragiquement la vie dans un violent incendie à Longwy",
@@ -15,6 +38,19 @@
       "datedAtCollection": true,
       "kind": "news",
       "section": "misc"
+    },
+    {
+      "id": "a00aca430580",
+      "outletId": "le-monde",
+      "headline": "Un sapeur-pompier meurt dans un incendie à Longwy, en Meurthe-et-Moselle, un autre grièvement blessé ; « la nation tout entière est à leurs côtés », réagit Laurent Nuñez",
+      "url": "https://www.lemonde.fr/societe/article/2027/01/02/un-sapeur-pompier-meurt-dans-un-incendie-a-longwy-en-meurthe-et-moselle-un-autre-grievement-blesse-la-nation-tout-entiere-est-a-leurs-cotes-reagit-laurent-nunez_6827474_3224.html",
+      "publishedAt": "2027-01-02T11:00:36.000Z",
+      "imageUrl": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/a94eeda_upload-1-bou9ubiu1a9v-frame-1255.jpg",
+      "photoCredit": "« LE MONDE » D’APRÈS ISTOCK",
+      "frontPage": true,
+      "kind": "news",
+      "section": "misc",
+      "everFrontPage": true
     },
     {
       "id": "540ba0270185",
@@ -75,7 +111,7 @@
     }
   ],
   "topicId": "6cb084661c17",
-  "titledArticleCount": 6,
+  "titledArticleCount": 9,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -313,35 +349,36 @@
       "start": 1798887600000,
       "end": 1798891200000,
       "counts": {
-        "gauche": 0,
+        "gauche": 2,
         "centre": 1,
-        "droite": 0
+        "droite": 1
       },
-      "total": 1
+      "total": 4
     }
   ],
   "summaries": {
     "gauche": [
-      "Le SDIS 54 a confirmé le décès en service du sergent Bastien Baudesson de Chanville d’Arc à Longwy.",
-      "Un incendie s'est déclaré dans un bâtiment de la commune, entraînant la mort d'un pompier de 29 ans lors de l'intervention."
+      "Un sapeur-pompier professionnel de 29 ans est décédé lors de l'intervention sur un incendie d'immeuble à Longwy en Meurthe-et-Moselle dans la nuit de vendredi à samedi.",
+      "Le sergent Bastien Baudesson de Chanville d’Arc a perdu la vie dans le bâtiment touché.",
+      "Un second sapeur-pompier âgé de 28 ans a été hospitalisé après avoir été grièvement intoxiqué par les fumées."
     ],
     "centre": [
-      "Un sapeur-pompier de 29 ans a perdu la vie dans la nuit du vendredi 1er au samedi 2 janvier lors d'un incendie à Longwy.",
-      "Un second sapeur-pompier âgé de 28 ans a été grièvement blessé et intoxiqué au cours de la même intervention.",
-      "Le ministre de l'Intérieur Laurent Nuñez a salué la mémoire du pompier décédé en accomplissant son devoir."
+      "Un jeune sapeur-pompier de 29 ans a succombé lors d'un violent incendie survenu à Longwy dans la nuit de vendredi à samedi.",
+      "Le ministre de l'Intérieur Laurent Nuñez a souligné les risques encourus par les secours et affirmé que la nation tout entière se tient à leurs côtés.",
+      "Un autre membre de l'équipe, âgé de 28 ans, a été grièvement intoxiqué sans que son pronostic vital ne soit engagé."
     ],
     "droite": [
-      "Le sergent Bastien Baudesson de Chanville d’Arc, âgé de 29 ans, est décédé en luttant contre un violent incendie dans un immeuble de Longwy.",
-      "L'intervention a mobilisé une cinquantaine de sapeurs-pompiers, incluant des renforts belges, ainsi qu'une trentaine d'engins.",
-      "Le binôme de la victime, âgé de 28 ans, a été grièvement intoxiqué mais ses jours ne sont plus en danger."
+      "Le sergent Bastien Baudesson de Chanville d’Arc, sapeur-pompier âgé de 29 ans, est mort en combattant un incendie à Longwy.",
+      "L'intervention, débutée vers 1h20 dans un bâtiment à usage mixte de commerces et d'habitations, a mobilisé une cinquantaine de sapeurs-pompiers et des renforts belges.",
+      "Le binôme de la victime, âgé de 28 ans, a été grièvement intoxiqué et le ministre Laurent Nuñez a rendu hommage au pompier décédé."
     ]
   },
   "differences": [
-    "La gauche livre un compte-rendu laconique centré exclusivement sur le décès du sergent et l'intervention du SDIS 54.",
-    "Le centre livre un récit factuel et consensuel de l'accident en soulignant l'hommage institutionnel rendu par le ministre de l'Intérieur.",
-    "La droite adopte un traitement très documenté et émotionnel, en nommant précisément la victime, son grade, et en détaillant le dispositif des secours."
+    "La gauche se concentre exclusivement sur les faits bruts et la confirmation du décès par le SDIS 54.",
+    "Le centre met l'accent sur les déclarations institutionnelles de soutien du ministre de l'Intérieur.",
+    "La droite intègre des précisions opérationnelles détaillées sur l'intervention, l'identité complète du pompier et l'implication de pompiers belges."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 6,
-  "summarizedAt": "2027-01-02T11:01:38.531Z"
+  "summarizedArticleCount": 9,
+  "summarizedAt": "2027-01-02T12:01:35.522Z"
 }
