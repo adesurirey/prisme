@@ -1,10 +1,21 @@
 {
   "id": "022750ec1f34",
   "slug": "une-femme-a-ete-tuee-en-haute-savoie-pendant-la-nuit-du-nouvel",
-  "title": "Une femme est tuée en Haute-Savoie pendant la nuit du Nouvel An et son conjoint est placé en garde à vue",
+  "title": "Une femme est tuée en Haute-Savoie pendant la nuit du Nouvel An",
   "createdAt": "2027-01-01T18:01:56.736Z",
   "storyDay": "2027-01-01",
   "articles": [
+    {
+      "id": "be1dc8bfc2bb",
+      "outletId": "franceinfo",
+      "headline": "Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue",
+      "url": "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html#xtor=RSS-3-[lestitres]",
+      "publishedAt": "2027-01-01T21:45:04.000Z",
+      "imageUrl": "https://www.franceinfo.fr/pictures/LyhqNGml4WDvUtHV5YbfNAi_rL4/0x70:3912x2271/432x243/filters:format(jpg)/2027/01/01/6b381dac1f9d5885827754.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "misc"
+    },
     {
       "id": "b9dce227ee5a",
       "outletId": "cnews",
@@ -53,7 +64,7 @@
     }
   ],
   "topicId": "022750ec1f34",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "misc",
   "everInEdition": true,
   "activity": [
@@ -291,29 +302,36 @@
       "start": 1798837200000,
       "end": 1798840800000,
       "counts": {
-        "gauche": 0,
+        "gauche": 1,
         "centre": 0,
         "droite": 1
       },
-      "total": 1
+      "total": 2
     }
   ],
   "summaries": {
+    "gauche": [
+      "Une femme a été tuée à l'arme blanche durant la nuit du Nouvel An à Annemasse.",
+      "Le drame s'est produit après minuit dans le domicile de la victime en Haute-Savoie.",
+      "Le conjoint de la victime a été interpellé et placé en garde à vue."
+    ],
     "centre": [
-      "Une habitante d'Annemasse a succombé à des blessures par arme blanche au cours de la nuit du réveillon du Nouvel An en Haute-Savoie.",
-      "Le conjoint de la victime a été interpellé puis placé en garde à vue à la suite de ce drame."
+      "Une habitante d'Annemasse a succombé à des blessures par arme blanche pendant la nuit du réveillon.",
+      "Les faits se sont déroulés en Haute-Savoie dans la nuit du Nouvel An.",
+      "Le conjoint de la victime a été placé en garde à vue par les forces de l'ordre."
     ],
     "droite": [
-      "Une femme a été mortellement agressée à l'arme blanche au niveau de la gorge à son domicile d'Annemasse peu après minuit.",
-      "Son conjoint de nationalité serbe a été interpellé en état d'ébriété manifeste et placé en garde à vue.",
-      "Le suspect interpellé était déjà connu des services de police selon une source policière."
+      "Une femme a été poignardée à la gorge à son domicile d'Annemasse pendant la nuit du réveillon.",
+      "Le suspect interpellé est de nationalité serbe et se trouvait en état d'ébriété manifeste.",
+      "L'homme placé en garde à vue est déjà connu des services de police selon une source policière."
     ]
   },
   "differences": [
-    "Le centre relate l'homicide conjugal d'Annemasse avec concision en s'en tenant aux informations factuelles essentielles de l'enquête.",
-    "La droite détaille davantage les circonstances du drame en insistant sur l'état d'ébriété du conjoint interpellé, sa nationalité serbe et son passif judiciaire."
+    "La gauche livre un compte-rendu factuel et synthétique centré uniquement sur les faits essentiels et l'interpellation.",
+    "Le centre adopte un traitement factuel équivalent, privilégiant l'essentiel des circonstances du drame en Haute-Savoie.",
+    "La droite développe un angle plus incisif en détaillant le mode opératoire, l'état d'ébriété manifeste du suspect et son passif judiciaire."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2027-01-01T22:01:51.752Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2027-01-02T06:01:38.803Z"
 }
