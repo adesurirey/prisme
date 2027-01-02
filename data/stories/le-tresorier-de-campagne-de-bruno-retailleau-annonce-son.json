@@ -6,6 +6,16 @@
   "storyDay": "2027-01-02",
   "articles": [
     {
+      "id": "afbccf387c12",
+      "outletId": "liberation",
+      "headline": "Présidentielle 2027 : le trésorier de Retailleau se fait la malle chez Lisnard",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-le-tresorier-de-retailleau-se-fait-la-malle-chez-lisnard-20270102_4NXIYEC6INBDVGBI22IAW3T7BM/",
+      "publishedAt": "2027-01-02T14:12:36.000Z",
+      "frontPage": false,
+      "kind": "news",
+      "section": "politics"
+    },
+    {
       "id": "e8b717160e50",
       "outletId": "le-jdd",
       "headline": "Présidentielle 2027 : le trésorier de la campagne de Retailleau annonce son ralliement à Lisnard",
@@ -53,30 +63,10 @@
     }
   ],
   "topicId": "aea14f11506d",
-  "titledArticleCount": 4,
+  "titledArticleCount": 5,
   "section": "politics",
   "everInEdition": true,
   "activity": [
-    {
-      "start": 1798808400000,
-      "end": 1798812000000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
-    {
-      "start": 1798812000000,
-      "end": 1798815600000,
-      "counts": {
-        "gauche": 0,
-        "centre": 0,
-        "droite": 0
-      },
-      "total": 0
-    },
     {
       "start": 1798815600000,
       "end": 1798819200000,
@@ -296,24 +286,50 @@
         "droite": 1
       },
       "total": 2
+    },
+    {
+      "start": 1798894800000,
+      "end": 1798898400000,
+      "counts": {
+        "gauche": 0,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 0
+    },
+    {
+      "start": 1798898400000,
+      "end": 1798902000000,
+      "counts": {
+        "gauche": 1,
+        "centre": 0,
+        "droite": 0
+      },
+      "total": 1
     }
   ],
   "summaries": {
+    "gauche": [
+      "Daniel Fasquelle quitte ses fonctions de trésorier pour la campagne de Bruno Retailleau au profit de David Lisnard.",
+      "Le maire du Touquet-Paris-Plage a officialisé son ralliement au maire de Cannes sur le réseau social X."
+    ],
     "centre": [
-      "Daniel Fasquelle quitte ses fonctions de trésorier de campagne pour soutenir David Lisnard en vue de la présidentielle de 2027.",
-      "Bruno Retailleau procède rapidement au remplacement de Daniel Fasquelle après cette défection surprise.",
-      "Le Point rapporte une ambiance de colère et un sentiment de trahison parmi les proches de Bruno Retailleau, en difficulté dans les sondages."
+      "Bruno Retailleau doit désigner un nouveau trésorier pour sa campagne présidentielle après le départ de Daniel Fasquelle.",
+      "Daniel Fasquelle quitte l'équipe de campagne de Bruno Retailleau pour rejoindre David Lisnard.",
+      "Le Point rapporte une vive colère au sein du parti Les Républicains suite à cette défection surprise d'un pilier de la campagne."
     ],
     "droite": [
-      "Daniel Fasquelle appelle la droite et le centre à se rassembler derrière David Lisnard afin d'éviter un second tour opposant Marine Le Pen à Jean-Luc Mélenchon.",
-      "Le maire du Touquet justifie son ralliement en affirmant prendre ses responsabilités pour aider David Lisnard à l'élection présidentielle."
+      "Daniel Fasquelle quitte son poste de trésorier de campagne pour Bruno Retailleau afin de soutenir David Lisnard.",
+      "Le maire du Touquet appelle Les Républicains à s'unir derrière le candidat de Nouvelle Énergie pour éviter un second tour entre Marine Le Pen et Jean-Luc Mélenchon.",
+      "Le JDD souligne la volonté de faire bloc, tandis que CNews rappelle le parcours d'un élu engagé de longue date pour le rassemblement de la droite."
     ]
   },
   "differences": [
-    "Les médias du centre se focalisent sur la surprise de la défection, le remplacement immédiat du trésorier et la colère des partisans de Bruno Retailleau.",
-    "Les médias de droite adoptent un angle programmatique et stratégique, en insistant sur la volonté de rassemblement pour contrer le duel entre Marine Le Pen et Jean-Luc Mélenchon."
+    "La gauche réduit l'événement à un mouvement individuel de défection motivé par les mauvais sondages de Bruno Retailleau.",
+    "Le centre met l'accent sur la désorganisation interne du parti Les Républicains et la colère suscitée par ce départ en pleine campagne.",
+    "La droite insiste sur la dimension stratégique et programmatique de ce ralliement face au risque d'un second tour opposant les extrêmes."
   ],
   "promptVersion": "sum-7",
-  "summarizedArticleCount": 4,
-  "summarizedAt": "2027-01-02T13:01:20.682Z"
+  "summarizedArticleCount": 5,
+  "summarizedAt": "2027-01-02T15:01:41.407Z"
 }
