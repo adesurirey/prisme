@@ -6,6 +6,41 @@
   "storyDay": "2026-12-30",
   "articles": [
     {
+      "id": "82abd32f8928",
+      "outletId": "le-figaro",
+      "headline": "EN DIRECT - Tempête Eric : vigilance rouge dans les Landes et en Gironde, 12 départements en vigilance orange ce samedi",
+      "url": "https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102",
+      "publishedAt": "2027-01-02T06:58:02.000Z",
+      "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/1630c0e65a7113377f680513aae7a589cef2b44af5983b14e55c13a2ffb3bea6.jpg",
+      "photoCredit": "GUILLAUME SALIGOT / AFP",
+      "frontPage": true,
+      "kind": "live",
+      "section": "society",
+      "everFrontPage": true
+    },
+    {
+      "id": "65023ae4c780",
+      "outletId": "bfmtv",
+      "headline": "DIRECT. Tempête Éric: entre 500 et 700 chutes d'arbres sur le réseau ferroviaire, la circulation routière également perturbée",
+      "url": "https://www.bfmtv.com/meteo/intemperies/direct-tempete-eric-entre-500-et-700-chutes-d-arbres-sur-le-reseau-ferroviaire-la-circulation-routiere-egalement-perturbee_LN-202701020063.html",
+      "publishedAt": "2027-01-02T06:18:02.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/NLWEY6AUTZWt8IaNfE95GhGaKRI=/0x106:2048x1258/800x0/images/Un-arbre-sur-la-route-tempete-Eric-2409602.jpg",
+      "frontPage": false,
+      "kind": "live",
+      "section": "other"
+    },
+    {
+      "id": "d772c379aa1a",
+      "outletId": "bfmtv",
+      "headline": "Tempête Éric: le trafic ferroviaire toujours à l'arrêt en Normandie",
+      "url": "https://www.bfmtv.com/meteo/video-tempete-eric-le-trafic-ferroviaire-toujours-a-l-arret-en-normandie_VN-202701020061.html",
+      "publishedAt": "2027-01-02T06:03:54.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/gn0LR1W1XDxvQltGkdOtOAuQNtw=/0x0:1280x720/800x0/images/Tempete-Eric-le-trafic-ferroviaire-toujours-a-l-arret-en-Normandie-2409598.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "other"
+    },
+    {
       "id": "0ac557dc67c5",
       "outletId": "le-parisien",
       "headline": "Tempête Éric : cinq personnes blessées, la Gironde et les Landes maintenus en vigilance rouge aux pluies et inondations",
@@ -13,6 +48,28 @@
       "publishedAt": "2027-01-02T06:01:38.803Z",
       "frontPage": false,
       "datedAtCollection": true,
+      "kind": "news",
+      "section": "society"
+    },
+    {
+      "id": "2c0bc95f66de",
+      "outletId": "bfmtv",
+      "headline": "Tempête Éric: des records de pluie battus en Gironde",
+      "url": "https://www.bfmtv.com/meteo/video-tempete-eric-des-records-de-pluie-battus-en-gironde_VN-202701020060.html",
+      "publishedAt": "2027-01-02T06:01:07.000Z",
+      "imageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zssqJsqQxPcOGkiRoEqCIbaTvvk=/0x0:1280x720/800x0/images/Tempete-Eric-des-records-de-pluie-battus-en-Gironde-2409597.jpg",
+      "frontPage": false,
+      "kind": "news",
+      "section": "science"
+    },
+    {
+      "id": "cbd131368fc6",
+      "outletId": "europe-1",
+      "headline": "Tempête Éric : vigilance rouge dans les Landes et en Gironde, cinq blessés",
+      "url": "https://www.europe1.fr/meteo/tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-1267498?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+      "publishedAt": "2027-01-02T06:01:01.000Z",
+      "imageUrl": "https://static.europe1.fr/var/europe1/storage/media/image/2027/01/02/07/afp_20270101_hl_abourriquen_3431600_v1_highres_francetharonplagestormericwavesb_1_6b38946600fdc.jpg",
+      "frontPage": false,
       "kind": "news",
       "section": "society"
     },
@@ -1072,7 +1129,7 @@
       "publishedAt": "2027-01-01T06:52:54.000Z",
       "imageUrl": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/cbccf184c197debf7ced508bef019746e1642c61d1aa6d93f3c28350b38ef913.jpg",
       "photoCredit": "Stephane Mahe / REUTERS",
-      "frontPage": true,
+      "frontPage": false,
       "kind": "live",
       "section": "science",
       "everFrontPage": true
@@ -2234,10 +2291,10 @@
       "end": 1798930800000,
       "counts": {
         "gauche": 0,
-        "centre": 5,
-        "droite": 2
+        "centre": 8,
+        "droite": 4
       },
-      "total": 7
+      "total": 12
     }
   ],
   "summaries": {
